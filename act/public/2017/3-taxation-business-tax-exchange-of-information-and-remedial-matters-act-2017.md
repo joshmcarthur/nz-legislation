@@ -9,11 +9,19 @@ assent: "2017-02-21"
 
 # Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/3/en/2017-02-21B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/3/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2018
 
 **Assent:** 21 February 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -761,23 +769,13 @@ see section 2(10): Part 2 comes into force 1 April 2018
 
 #### 32 Section LA 6 amended (Remaining refundable credits: PAYE, RWT, and certain other items)
 
-(1) After [section LA 6(2)(d)](../2007/97-income-tax-act-2007.md#DLM1517903), insert:
+<details><summary>Amendment history</summary>
 
-> - (db) fifth, if the person is a company and uses the AIM method for provisional tax, transfer a tax credit to a shareholder of the company of the amount described in subsection (2C). The amount transferred does not give rise to a tax credit, but is treated as a transferred amount for the shareholder for the purposes of Part 7 of the Tax Administration Act 1994, for the tax year that the tax credit relates to, as provided by section 120LB of that Act. The amount is also treated as a refund of income tax paid to the company for the purposes of section OB 32 (ICA refund of income tax):
+- Section 32: repealed, on 1 April 2018, by [section 416](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12404) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
-(2) In [section LA 6(2)(e)](../2007/97-income-tax-act-2007.md#DLM1517903), replace “fifth” with “sixth”.
+</details>
 
-(3) Before [section LA 6(3)](../2007/97-income-tax-act-2007.md#DLM1517903), insert:
-
-> **AIM method amount**
->
-> (2C) The amount must not be more than the least of the following:
->
-> - (a) the amount chosen by the company; and
-> - (b) the shareholder’s residual income tax for the tax year, less the amount of the shareholder’s tax credit under section LB 2 for the tax year, treating a negative amount as zero; and
-> - (c) the amount of the company’s tax credit under section LB 2 for the tax year less its residual income tax for the tax year, treating a negative amount as zero.
-
-(4) In [section LA 6](../2007/97-income-tax-act-2007.md#DLM1517903), in the list of defined terms insert “company”, “income tax”, “residual income tax”, and “shareholder”.
+*\[Repealed\]*
 
 <a id="DLM6912490"></a>
 
@@ -1260,20 +1258,13 @@ see section 2(1): Part 2 comes into force 1 April 2018.
 
 #### 57 New section 120LB inserted (Meaning of unpaid tax and overpaid tax for tax credit transferees under AIM method)
 
-After [section 120L](../1994/166-tax-administration-act-1994.md#DLM355316), insert:
+<details><summary>Amendment history</summary>
 
-> #### 120LB Meaning of unpaid tax and overpaid tax for tax credit transferees under AIM method
->
-> (1) For the purposes of determining amounts of unpaid tax, overpaid tax, and interest under a provision of this Part in relation to an instalment date for a tax year, for a person that is a provisional taxpayer for the year,—
->
-> - (a) the total amounts transferred to them for the year as a shareholder under section LA 6(2)(db) of the Income Tax Act 2007 (the **total transferred amounts**), are pro-rated against all instalments for the year; and
-> - (b) if there is an amount of overpaid or underpaid tax under a provision for the instalment, the pro-rated amount for the instalment is subtracted from the underpaid tax amount or added to the overpaid tax amount under the provision; and
-> - (c) to the extent to which paragraph (b) does not apply for the pro-rated amount for the instalment, the amount is overpaid tax under the provision for an instalment.
->
-> (2) If section 120KBB(2) applies to the person, subsection (1) does not apply, and—
->
-> - (a) if there is an amount of overpaid or underpaid tax under section 120KBB for the last instalment, the person’s total transferred amounts are subtracted from the underpaid tax amount or added to the overpaid amount under section 120KBB; and
-> - (b) to the extent to which paragraph (a) does not apply for the total transferred amounts, the amounts are overpaid tax under section 120KBB(2) for the last instalment.
+- Section 57: repealed, on 1 April 2018, by [section 417](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12405) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6912545"></a>
 
@@ -2689,20 +2680,20 @@ In [section 27E(3)(b)](../2011/62-student-loan-scheme-act-2011.md#DLM6847473), r
 > - 24 In Section VIII, subparagraph D(5), the term **Participating Jurisdiction** includes New Zealand in addition to jurisdictions determined by the Commissioner to be participating jurisdictions.
 > - 25 In Section VIII, subparagraph E(4), the definition of the term **Related Entity** is the replacement definition given in paragraph 82 of the Commentary on Section VIII.
 
-**Legislative history**
+**Reprints notes**
 
-2016-08-08 Introduction (Bill 149–1)
+### 1 General
 
-2016-08-11 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-11-28 Reported from Finance and Expenditure Committee (Bill 149–2)
+### 2 Legal status
 
-2017-02-07 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2017-02-08 Committee of the whole House (Bill 149–3)
+### 3 Editorial and format changes
 
-2017-02-14 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2017-02-21 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Inland Revenue Department.
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 416](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12404), [417](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12405)
