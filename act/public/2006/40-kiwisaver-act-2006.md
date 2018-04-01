@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2017
+**Version as at:** 1 April 2018
 
 **Assent:** 6 September 2006
 
@@ -39,8 +39,8 @@ This Act is the KiwiSaver Act 2006.
 
 <details><summary>Amendment history</summary>
 
-- Section 2: KiwiSaver Act 2006 (except sections 10–21, 22, 23, 33–39, 40–43, 45, 66, and so much of Schedule 3 as relates to section NE 3(2)–(6) of the Income Tax Act 2004) brought into force, on 1 December 2006, by the [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
-- Section 2: sections 10–21, 22, 23, 33–39, 40–43, 45, 66, and so much of Schedule 3 as relates to section NE 3(2)–(6) of the Income Tax Act 2004 brought into force, on 1 July 2007, by the [KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357).
+- Section 2: KiwiSaver Act 2006 (except sections 10–21, 22, 23, 33–39, 40–43, 45, 66, and so much of Schedule 3 as relates to section NE 3(2)–(6) of the Income Tax Act 2004) brought into force, on 1 December 2006, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) of the KiwiSaver Act Commencement Order 2006 (SR 2006/357).
+- Section 2: sections 10–21, 22, 23, 33–39, 40–43, 45, 66, and so much of Schedule 3 as relates to section NE 3(2)–(6) of the Income Tax Act 2004 brought into force, on 1 July 2007, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418371) of the KiwiSaver Act Commencement Order 2006 (SR 2006/357).
 
 </details>
 
@@ -468,7 +468,7 @@ This Act binds the Crown.
 
 (5) [Part 5](#DLM379444) contains miscellaneous provisions.
 
-(6) This Act also contains some of the rules that apply to complying superannuation funds. However, other rules about those funds are contained in the Income Tax Act 2007.
+(6) This Act also contains some of the rules that apply to complying superannuation funds. However, other rules about those funds are contained in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 (7) Also, other rules about KiwiSaver schemes and complying superannuation funds are contained in the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (for example, rules about registration, governance, and offers of interests).
 
@@ -700,7 +700,7 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
   - (ii) the Commissioner did not send the product disclosure statement under [section 50(3)(c)](#DLM378898); or
   - (iii) the employer did not supply the product disclosure statement under [section 43](#DLM378885) (if an employer’s choice of KiwiSaver scheme is effective); or
   - (iv) events outside the control of the employee meant that the opt-out notice could not be given within the time limit and, in the opinion of the Commissioner, it is reasonable that a late opt-out notice be accepted; or
-  - (v) a mistake described in [section 59A(b)(i)](#DLM379028) has occurred.
+  - (v) a mistake described in [section 59A(b)(i)](#DLM1144698) has occurred.
 
 (2) The Commissioner may accept the opt-out notice, if it is received by the Commissioner or the employer in the period that ends 3 months after the date on which the Commissioner receives the first contribution in respect of the employee.
 
@@ -797,7 +797,7 @@ An opt-out notice given in respect of one employment terminates the application 
 
 #### 23A PAYE intermediaries
 
-For the purposes of [sections 22](#DLM378854) and [23](#DLM378855), a PAYE intermediary (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520574) of the Income Tax Act 2007) acting under [sections RP 2](../2007/97-income-tax-act-2007.md#DLM1520503) and [RP 6 to RP 16](../2007/97-income-tax-act-2007.md#DLM1520511)of that Act is treated as an employer.
+For the purposes of [sections 22](#DLM378854) and [23](#DLM378855), a PAYE intermediary (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) acting under [sections RP 2](../2007/97-income-tax-act-2007.md#DLM1520503) and [RP 6 to RP 16](../2007/97-income-tax-act-2007.md#DLM1520511)of that Act is treated as an employer.
 
 <details><summary>Amendment history</summary>
 
@@ -1814,6 +1814,8 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 (3) The new rate applies to the next payment of salary or wages that is calculated after the employer receives that notice.
 
+(3B) For a contribution rate under subsection (1)(a), when a change occurs to a rate in this Act, or in regulations made under this Act, affecting the contribution that must be deducted from a payment of salary or wages, the calculation of the amount of the contribution must be made at the rate applying on the day on which the salary or wages are paid.
+
 (4) An employee may not change his or her contribution rate in relation to an employer at intervals that are less than 3 months apart unless the employer agrees.
 
 <details><summary>Amendment history</summary>
@@ -1824,6 +1826,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 - Section 64(1)(ab): inserted, on 1 April 2009, by [section 43(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 64(2): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 721](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178975) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 64(2): amended, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 231(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986035) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 64(3B): inserted, on 1 April 2018, by [section 381](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175837) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -1911,7 +1914,7 @@ The employer must make deductions of contributions from each payment of the empl
 
 (3) However, the following do not apply to any amount required to be deducted under this subpart:
 
-- (a) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903),[RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 9](../2007/97-income-tax-act-2007.md#DLM1519959), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 17](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and [sections 24B to 24P](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994; and
+- (a) [sections BC 1](../2007/97-income-tax-act-2007.md#DLM1512331), [LA 6](../2007/97-income-tax-act-2007.md#DLM1517903),[RA 2](../2007/97-income-tax-act-2007.md#DLM1519728), [RD 9](../2007/97-income-tax-act-2007.md#DLM1519959), [RD 10](../2007/97-income-tax-act-2007.md#DLM1519961), [RD 10B](../2007/97-income-tax-act-2007.md#DLM7273014), [RD 13](../2007/97-income-tax-act-2007.md#DLM1519968), [RD 16](../2007/97-income-tax-act-2007.md#DLM1519974), [RD 17](../2007/97-income-tax-act-2007.md#DLM1519976), and [RD 18](../2007/97-income-tax-act-2007.md#DLM1519978) of the Income Tax Act 2007 and [sections 24B to 24P](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994; and
 - (b) [sections 139C](../1994/166-tax-administration-act-1994.md#DLM356158), [140 to 140DB](../1994/166-tax-administration-act-1994.md#DLM356176), [141FD](../1994/166-tax-administration-act-1994.md#DLM356602), [141JA](../1994/166-tax-administration-act-1994.md#DLM356619), [142E](../1994/166-tax-administration-act-1994.md#DLM356676), [144](../1994/166-tax-administration-act-1994.md#DLM356913), and [150B](../1994/166-tax-administration-act-1994.md#DLM356945) of the Tax Administration Act 1994.
 
 (4) Any deduction made under this subpart is not part of or included in any amount of tax withheld under the PAYE rules on account of income tax.
@@ -1923,7 +1926,7 @@ The employer must make deductions of contributions from each payment of the empl
 <details><summary>Amendment history</summary>
 
 - Section 67(1)(b): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 67(3)(a): amended, on 7 September 2010, by [section 185](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546440) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 67(3)(a): amended, on 1 April 2018, by [section 382(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175838) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 67(3)(a): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 67(4): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 67(5): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -2302,7 +2305,7 @@ Interest that is payable under [section 84](#DLM379063) on an amount of contribu
 
 #### 91 Overpaid interest
 
-Interest overpaid by the Commissioner under [sections 84 to 90](#DLM379063) may be recovered in the same manner as income tax that is payable under the Income Tax Act 2007.
+Interest overpaid by the Commissioner under [sections 84 to 90](#DLM379063) may be recovered in the same manner as income tax that is payable under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 <details><summary>Amendment history</summary>
 
@@ -2417,7 +2420,7 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 
 (3) In this section, **total deductions** means the total of the following:
 
-- (a) the total amount of combined tax and earner-related payments (within the meaning of the Income Tax Act 2007); and
+- (a) the total amount of combined tax and earner-related payments (within the meaning of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)); and
 - (b) the total child support deductions; and
 - (c) the total salary or wage deductions made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903); and
 - (d) the total contributions deducted under [subpart 1](#DLM379030); and
@@ -2437,7 +2440,7 @@ A person other than an employer (including a member of a KiwiSaver scheme) may m
 
 #### 98A Quantifying short payments for the purposes of Income Tax Act 2007 and Tax Administration Act 1994
 
-For the purposes of the Income Tax Act 2007 and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), an employer is treated as having an amount of short payment for a PAYE period equal to the difference between—
+For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), an employer is treated as having an amount of short payment for a PAYE period equal to the difference between—
 
 - (a) the amount of employer contribution that is treated as received by the Commissioner under [section 98(2)](#DLM379095) of this Act for the PAYE period; and
 - (b) the amount, for the PAYE period, of employer contribution shown on either or both of a PAYE payment form and an employer monthly schedule in accordance with this subpart.
@@ -2571,7 +2574,7 @@ If an employee opts out after an employer contribution is paid to the Commission
 - Section 101B: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 101B(4): substituted, on 15 December 2008, by [section 47](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764998) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 101B(4A): inserted, on 15 December 2008, by [section 47](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764998) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 101B(5): substituted, on 10 September 2008, by [section 10](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229712) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
+- Section 101B(5): substituted, on 10 September 2008, by [section 10](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1574606) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
 - Section 101B(5)(b): repealed, on 16 December 2008, by [section 10](../2008/106-employment-relations-amendment-act-2008.md#DLM1765625) of the Employment Relations Amendment Act 2008 (2008 No 106).
 
 </details>
@@ -2605,12 +2608,9 @@ For the purposes of [section 101A(1)](#DLM1233469), the requirements are that th
 
 (3) **Payment of gross salary or wages** is the amount of a payment of gross salary or wages from which the employer deducts or is required to deduct an amount for the employee’s KiwiSaver scheme or complying superannuation fund.
 
-(4) **CEC rate** is, for the payment of gross salary or wages,—
+(4) **CEC rate** is 3%.
 
-- (a) 1%, if the payment of gross salary or wages is made for a pay period that is in the year starting on 1 April 2008:
-- (b) 2%, if the payment of gross salary or wages is made for a pay period that starts on or before 31 March 2013, excluding a pay period to the extent to which paragraph (a) applies to it:
-- (c) 3%, if the payment of gross salary or wages is made for a pay period that is in a year starting on or after 1 April 2013, excluding a pay period that paragraph (b) applies to.
-- (d) *\[Repealed\]*
+(4B) When a change occurs to the CEC rate affecting the amount of a compulsory employer contribution, the calculation of the amount of the contribution must be made at the rate applying on the day on which the salary or wages are paid.
 
 (5) **Other contributions** is the total of amounts that the employer pays or credits in relation to the employee for the period to which the payment of gross salary or wages relates, to the extent to which the amounts are—
 
@@ -2644,9 +2644,8 @@ member’s contribution × vesting percentage.
 <details><summary>Amendment history</summary>
 
 - Section 101D: inserted, on 1 April 2008, by [section 65](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107266) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 101D(4)(b): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 234(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986038) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 101D(4)(c): replaced, on 1 April 2013 (applying for payments of salary or wages for pay periods that start on or after that date), by [section 234(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986038) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 101D(4)(d): repealed, on 1 April 2009, by [section 48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 101D(4): replaced, on 1 April 2018, by [section 389(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175846) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 101D(4B): inserted, on 1 April 2018, by [section 389(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175846) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 101D(5)(b): amended, on 1 December 2014, by [section 88(1)(a)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561385) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 101D(5)(b)(i): amended, on 1 December 2014, by [section 88(1)(b)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561385) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 101D(5)(b)(i): amended, on 1 May 2011, by [section 10](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638154) of the KiwiSaver Amendment Act 2011 (2011 No 8).
@@ -5608,7 +5607,7 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 A Crown contribution paid in respect of a member of a KiwiSaver scheme under [section 226](#DLM379476) is not—
 
-- (a) income for the purposes of the Income Tax Act 2007; or
+- (a) income for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); or
 - (b) a gift for the purposes of the [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591).
 
 <details><summary>Amendment history</summary>
@@ -6579,15 +6578,21 @@ Despite [rules 4 to 14C](#DLM379491), the amount of the Crown contribution arisi
 
 see section 2
 
+<a id="LMS35392"></a>
+
 #### 1 Title
 
 This Act is the [KiwiSaver Amendment Act 2011](../2011/8-kiwisaver-amendment-act-2011.md#DLM3638116).
+
+<a id="LMS35393"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 May 2011.
 
 ### Transitional provisions
+
+<a id="LMS35395"></a>
 
 #### 57 Interpretation
 
@@ -6607,6 +6612,8 @@ In this section and in sections 58 to 71, unless the context otherwise requires,
 
 **security** means an interest in a KiwiSaver scheme offered to the public for subscription.
 
+<a id="LMS35396"></a>
+
 #### 58 Transition period for existing schemes
 
 (1) To the extent that the relevant enactments as amended by this Act would otherwise apply to an existing KiwiSaver scheme, those enactments continue in force during the transition period described in subsection (2) as if they had not been amended by this Act.
@@ -6624,12 +6631,16 @@ In this section and in sections 58 to 71, unless the context otherwise requires,
 
 (6) This section is subject to section 59.
 
+<a id="LMS35397"></a>
+
 #### 59 Certain provisions have effect during transition period
 
 Despite section 58,—
 
 - (a) section 56(5) of the principal Act (as inserted by section 8 of this Act) applies to a KiwiSaver scheme during the scheme's transition period as if the reference in section 56(5) to the circumstances in section 56(6) were a reference to the trustees of the scheme having lodged a copy of a winding-up order or resolution with the FMA under section 173 of the principal Act; and
 - (b) section 116A(4) of the principal Act (as inserted by section 12 of this Act) applies to a KiwiSaver scheme listed in section 61 or 62 of this Act during the scheme's transition period.
+
+<a id="LMS35398"></a>
 
 #### 60 FMA must amend register
 
@@ -6639,6 +6650,8 @@ Despite section 58,—
 - (b) in the case of any other KiwiSaver scheme, amend the register to identify the name of the manager of the scheme.
 
 (2) The FMA must not amend the register to identify a KiwiSaver scheme as a restricted scheme other than in accordance with subsection (1)(a).
+
+<a id="LMS35399"></a>
 
 #### 61 Certain employer schemes to be restricted schemes
 
@@ -6655,6 +6668,8 @@ Each of the following KiwiSaver schemes is eligible, on its effective date, to b
 - (i) Stevenson Group KiwiSaver Scheme:
 - (j) Tait Electronics Ltd KiwiSaver Scheme.
 
+<a id="LMS35400"></a>
+
 #### 62 Certain restricted-entry schemes to be restricted schemes
 
 Each of the following KiwiSaver schemes is eligible, on its effective date, to be identified as a restricted scheme on the KiwiSaver schemes register:
@@ -6668,6 +6683,8 @@ Each of the following KiwiSaver schemes is eligible, on its effective date, to b
 - (g) SRF KiwiSaver Scheme:
 - (h) Supereasy KiwiSaver Superannuation Scheme:
 - (i) Waterfront Industry KiwiSaver Scheme.
+
+<a id="LMS35402"></a>
 
 #### 65 Providers must notify existing members of changes
 
@@ -6692,6 +6709,8 @@ Each of the following KiwiSaver schemes is eligible, on its effective date, to b
 
 (4) Until 31 December 2013, the provider must ensure that a copy of the information document is available, at all reasonable times, on an Internet site maintained by or on behalf of the provider.
 
+<a id="LMS35403"></a>
+
 #### 66 Application of Securities Act 1978: promoter
 
 (1) This section applies to a person who, in respect of a KiwiSaver scheme other than a restricted scheme,—
@@ -6700,6 +6719,8 @@ Each of the following KiwiSaver schemes is eligible, on its effective date, to b
 - (b) is a trustee of the scheme on or after the effective date.
 
 (2) For the purposes of the Securities Act 1978, the person is not a promoter in relation to interests in the scheme offered to the public for subscription on or after the effective date by reason only that the person was, before the effective date and in the person's capacity as trustee, instrumental in the formulation of a plan or programme pursuant to which interests in the scheme are offered to the public.
+
+<a id="LMS35405"></a>
 
 #### 67 Application of Securities Act 1978: offer of securities to public
 
@@ -6711,9 +6732,13 @@ To avoid doubt, none of the following constitutes an offer of a security to the 
 - (d) the change of issuer in relation to an interest in a KiwiSaver scheme other than a restricted scheme from the trustees to the manager (*see* the definition of **issuer** in section 2(1) of the Securities Act 1978 as amended by section 56 of this Act):
 - (e) any other variation in the terms or conditions of a security resulting from amendments to relevant enactments made by this Act.
 
+<a id="LMS35406"></a>
+
 #### 68 Certain participation agreements executed before registration continue to have effect
 
 The repeal of section 128 of the principal Act by section 22 of this Act does not affect the status of a participation agreement as forming part of the trust deed.
+
+<a id="LMS35407"></a>
 
 #### 69 Certain scheme provider agreements continue in force
 
@@ -6723,6 +6748,8 @@ The repeal of section 128 of the principal Act by section 22 of this Act does no
 - (b) was entered into before, and has effect immediately before, the effective date.
 
 (2) On and from the effective date, the scheme provider agreement is binding on and enforceable by, against, or in favour of the manager as provider of the scheme.
+
+<a id="LMS35408"></a>
 
 #### 70 References to department in instruments of appointment
 
@@ -6744,13 +6771,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 374–389](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175825)
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Compensation for Live Organ Donors Act 2016 (2016 No 96): [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074)
 
-Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 209–218](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516267)
+Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 209–218](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516265)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
@@ -6784,26 +6813,26 @@ Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedia
 
 Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [Part 4](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967)
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): [Part 4](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401719)
 
 Taxation (Budget Tax Measures) Act 2009 (2009 No 14): [section 5](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095416)
 
 Employment Relations Amendment Act 2008 (2008 No 106): [section 10](../2008/106-employment-relations-amendment-act-2008.md#DLM1765625)
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 43–46](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994), [48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999), [50](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765002)
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): [sections 43–46](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994), [50](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765002)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349)
 
-Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58): [section 10](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229712)
+Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58): [section 10](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1574606)
 
 Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): [section 58(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328113)
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 27–62](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191), [63(2), (3)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107264), [64–103](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107265)
 
-Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1512819)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): [sections 58–60](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408512), [62](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408520), [63](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408522), [65](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408524), [69(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408530)
 
 Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): [sections 222–225](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401666), [226(a), (c)](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401673), [227](81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401674)
 
-KiwiSaver Act Commencement Order 2006 (SR 2006/357)
+[KiwiSaver Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md#DLM418364) (SR 2006/357)
