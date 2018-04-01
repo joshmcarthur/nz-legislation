@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2018
+**Version as at:** 1 April 2018
 
 **Assent:** 1 November 2007
 
@@ -1893,7 +1893,7 @@ amount, effective look-through interest, income, look-through company
 (5) In the formula in subsection (4),—
 
 - (a) **untaxed reserves** is the amount given by the formula in subsection (6):
-- (b) **reserves imputation credit** is the total amount given by the formula in subsection (7B), up to the maximum permitted ratio for the untaxed reserves under [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios) and is treated as an attached imputation credit included in the dividend calculated under this section.
+- (b) **reserves imputation credit** is the total amount given by the formula in subsection (7B), up to the maximum permitted ratio for the untaxed reserves under [section OA 18](#DLM1518689) (Calculation of maximum permitted ratios) and is treated as an attached imputation credit included in the dividend calculated under this section:
 - (c) **effective interest** is the person’s effective look-through interest for an LTC on the relevant day under subsection (1)(a) or (b).
 
 **Formula**
@@ -4010,7 +4010,7 @@ accounting period, amount, amount of tax, CFC, Commissioner, company, dividend, 
 
 <details><summary>Amendment history</summary>
 
-- Section CD 39(9)(c): replaced (with effect on 1 April 2008), on 30 March 2017, by [section 20(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832343) (and [see section 20(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832343)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 39(9)(c): replaced (with effect on 1 April 2008), on 30 March 2017, by [section 20(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832343) (and see [section 20(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832343)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 39(9)(c)(ii): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 14(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12277) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 39(13) heading: repealed, on 24 February 2016, pursuant to [section 74(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391617) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CD 39(13): repealed, on 24 February 2016, by [section 74(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391617) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -7359,18 +7359,51 @@ income, petroleum permit
 
 #### CT 5 Petroleum mining operations outside New Zealand
 
-This subpart, and [sections CX 42](#DLM1513432) (Disposal of ownership interests in controlled petroleum mining entities) and [CX 43](#DLM1513434) (Farm-out arrangements for mining operations), apply, with any necessary modifications, to a petroleum miner who undertakes petroleum mining operations that are—
+This subpart, and [sections CX 42](#DLM1513432) (Disposal of ownership interests in controlled petroleum mining entities) and [CX 43](#DLM1513434) (Farm-out arrangements for mining operations), apply, with any necessary modifications, to a petroleum miner who undertakes petroleum mining operations that are, or decommissioning that is—
 
 - (a) outside New Zealand and undertaken through a branch or a controlled foreign company; and
 - (b) substantially the same as the petroleum mining activities governed by this subpart and sections [CX 42](#DLM1513432) and [CX 43](#DLM1513434).
 
-controlled foreign company, New Zealand, petroleum miner, petroleum mining operations
+controlled foreign company, decommissioning, New Zealand, petroleum miner, petroleum mining operations
 
 2004 No 35 s [CT 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CT 5: amended, on 1 April 2018, by [section 26(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175248) (and see [section 26(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175248) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CT 5: amended, on 1 April 2014, by [section 13](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198135) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CT 5 list of defined terms **decommissioning**: inserted, on 1 April 2018, by [section 26(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175248) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS43307"></a>
+
+#### CT 5B Resuming commercial production
+
+**When this section applies**
+
+(1) This section applies when a petroleum miner or a farm-in party undertakes commercial production in a permit area when a petroleum miner, or a farm-in party, has received a deduction under [section EJ 13](#DLM1515130) (Permanently ceasing petroleum mining operations) for permanently ceasing petroleum mining operations in the permit area.
+
+**Income**
+
+(2) An amount described in subsection (3) is treated as income of the petroleum miner who, at any time after the petroleum mining operations have ceased under [section EJ 13](#DLM1515130),—
+
+- (a) undertakes commercial production (the **resumed commercial production**) in the permit area:
+- (b) arranges for a farm-in party to undertake the resumed commercial production in the permit area.
+
+**Amount treated as income**
+
+(3) The amount referred to in subsection (2) that is treated as income is an amount that is equal to the amount of the deduction allowed under [section EJ 13](#DLM1515130) to the extent to which it relates to a petroleum mining asset that is used or is to be used in the resumed commercial production.
+
+**Allocation of income**
+
+(4) The amount is allocated to the income year in which the resumed commercial production in the permit area begins.
+
+amount, commercial production, deduction, farm-in party, farm-out arrangement, income, income year, permit area, petroleum development expenditure, petroleum miner, petroleum mining asset, petroleum mining operations, petroleum permit
+
+<details><summary>Amendment history</summary>
+
+- Section CT 5B: inserted, on 1 April 2018, by [section 27(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175249) (and see [section 27(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175249) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -7382,11 +7415,11 @@ controlled foreign company, New Zealand, petroleum miner, petroleum mining opera
 
 **Meaning**
 
-(1) **Petroleum miner**, for a permit area, means a person who undertakes petroleum mining operations in the permit area.
+(1) **Petroleum miner**, for a permit area, means a person who undertakes petroleum mining operations or decommissioning in the permit area.
 
 **Exclusion**
 
-(2) **Petroleum miner** does not include a person who undertakes petroleum mining operations for consideration that is not in the form of, or contingent on,—
+(2) **Petroleum miner** does not include a person who undertakes petroleum mining operations or decommissioning for consideration that is not in the form of, or contingent on,—
 
 - (a) the production of petroleum from the permit area; or
 - (b) profits from the production of petroleum from the permit area; or
@@ -7400,18 +7433,20 @@ controlled foreign company, New Zealand, petroleum miner, petroleum mining opera
 
 (4) *\[Repealed\]*
 
-consideration, permit area, petroleum, petroleum miner, petroleum mining operations, petroleum permit
+consideration, decommissioning, permit area, petroleum, petroleum miner, petroleum mining operations, petroleum permit
 
 2004 No 35 s [CT 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section CT 6(1): substituted, on 1 April 2008, by [section 326(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172390) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section CT 6(2): amended, on 1 April 2008, by [section 326(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172390) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CT 6(1): amended, on 1 April 2018, by [section 28(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175252) (and see [section 28(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175252) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CT 6(2): amended, on 1 April 2018, by [section 28(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175252) (and see [section 28(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175252) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CT 6(3) heading: repealed, on 1 April 2008, by [section 326(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172390) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CT 6(3): repealed, on 1 April 2008, by [section 326(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172390) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CT 6(4) heading: repealed, on 1 April 2008, by [section 326(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172390) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CT 6(4): repealed, on 1 April 2008, by [section 326(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172390) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CT 6 list of defined terms **decommissioning**: inserted, on 1 April 2018, by [section 28(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175252) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CT 6 list of defined terms **petroleum mining operations**: inserted, on 1 April 2008, by [section 326(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172390) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CT 6 list of defined terms **removal or restoration operations**: repealed, on 1 April 2008, by [section 326(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172390) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -7432,8 +7467,8 @@ consideration, permit area, petroleum, petroleum miner, petroleum mining operati
 - (a) prospecting or exploring for petroleum:
 - (b) developing a permit area for producing petroleum:
 - (c) producing petroleum:
-- (d) processing, storing, or transmitting petroleum before its dispatch to a buyer, consumer, processor, refinery, or user:
-- (e) removal or restoration operations.
+- (d) processing, storing, or transmitting petroleum before its dispatch to a buyer, consumer, processor, refinery, or user.
+- (e) *\[Repealed\]*
 
 **Activities: exclusions**
 
@@ -7446,13 +7481,15 @@ consideration, permit area, petroleum, petroleum miner, petroleum mining operati
   - (iii) for the production of derivative products; and
 - (c) it is not treatment at the production facilities.
 
-permit area, petroleum, removal or restoration operations
+permit area, petroleum
 
 2004 No 35 s [CT 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md).
 
 <details><summary>Amendment history</summary>
 
 - Section CT 6B: inserted, on 1 April 2008, by [section 327](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172392) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CT 6B(2)(e): repealed, on 1 April 2018, by [section 29(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175253) (and see [section 29(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175253) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CT 6B list of defined terms **removal or restoration operations**: repealed, on 1 April 2018, by [section 29(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175253) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -7484,7 +7521,7 @@ permit area, petroleum, removal or restoration operations
 - (a) developing a permit area for producing petroleum:
 - (b) producing petroleum:
 - (c) processing, storing, or transmitting petroleum before its dispatch to a buyer, consumer, processor, refinery, or user:
-- (d) removal or restoration operations.
+- (d) decommissioning.
 
 **Activities: exclusions**
 
@@ -7497,13 +7534,16 @@ permit area, petroleum, removal or restoration operations
   - (iii) for the production of derivative products; and
 - (c) it is not treatment at the production facilities.
 
-land, permit area, petroleum, petroleum miner, petroleum mining asset, petroleum permit, removal or restoration operations
+decommissioning, land, permit area, petroleum, petroleum miner, petroleum mining asset, petroleum permit
 
 2004 No 35 s [CT 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section CT 7(2): replaced, on 30 June 2014, by [section 21](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735848) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CT 7(3)(d): amended, on 1 April 2018, by [section 30(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175254) (and see [section 30(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175254) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CT 7 list of defined terms **decommissioning**: inserted, on 1 April 2018, by [section 30(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175254) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CT 7 list of defined terms **removal or restoration operations**: repealed, on 1 April 2018, by [section 30(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175254) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -21629,7 +21669,8 @@ consideration, dispose, exploratory material, income year, pay, petroleum explor
 (2) For an income year, an amount of the deduction is allocated to that year, as provided by—
 
 - (a) [section EJ 12](#DLM1515128) (Petroleum development expenditure: default allocation rule); or
-- (b) [section EJ 12B](#DLM2539827) (Petroleum development expenditure: reserve depletion method).
+- (b) [section EJ 12B](#DLM2539827) (Petroleum development expenditure: reserve depletion method); or
+- (c) [section EJ 13](#DLM1515130) (Permanently ceasing petroleum mining operations).
 
 **Relationship with section DZ 3**
 
@@ -21649,6 +21690,8 @@ capital limitation, deduction, general limitation, general permission, petroleum
 - Section DT 5(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 99(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400270) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 5(2) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 99(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400270) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DT 5(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 99(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400270) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 5(2)(b): amended, on 1 April 2018, by [section 52(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12294) (and see [section 52(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12294) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DT 5(2)(c): inserted, on 1 April 2018, by [section 52(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12294) (and see [section 52(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12294) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -21687,11 +21730,43 @@ permit area, petroleum, petroleum development expenditure, petroleum mining asse
 
 **Treatment of expenditure**
 
-(2) An amount equal to the amount that is treated as income is treated as petroleum development expenditure incurred by the petroleum miner in the income year in which commercial production from the well starts.
+(2) An amount equal to the amount that is treated as income is treated as petroleum development expenditure—
+
+- (a) incurred by the petroleum miner in the income year in which commercial production from the well starts; and
+- (b) allocated as provided by [section DT 5(2)](#DLM1514054).
 
 amount, commercial production, exploratory well expenditure, income, income year, petroleum, petroleum development expenditure, petroleum miner
 
-2004 No 35 s [DT 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 [s DT 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DT 7(2): replaced, on 1 April 2018, by [section 53(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175292) (and see [section 53(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175292) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS43333"></a>
+
+#### DT 7B Resuming commercial production: petroleum development expenditure
+
+**When this section applies**
+
+(1) This section applies when a petroleum miner has had an amount of petroleum development expenditure treated as income under [section CT 5B](#LMS43307) (Resuming commercial production).
+
+**Amount of income treated as petroleum development expenditure**
+
+(2) An amount equal to the amount that is treated as income under [section CT 5B](#LMS43307) is treated as petroleum development expenditure—
+
+- (a) incurred by the petroleum miner in the income year referred to in [section CT 5B](#LMS43307); and
+- (b) allocated as provided by [section DT 5(2)](#DLM1514054).
+
+amount, deduction, income, income year, petroleum development expenditure, petroleum miner
+
+<details><summary>Amendment history</summary>
+
+- Section DT 7B: inserted, on 1 April 2018, by [section 54(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175293) (and see [section 54(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175293) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1514060"></a>
 
@@ -21918,33 +21993,44 @@ capital limitation, deduction, exploratory well expenditure, farm-in expenditure
 
 - (a) the petroleum miner has some or all of an existing privilege; and
 - (b) the associated person—
-  - (i) undertakes petroleum mining operations in the licence area of the existing privilege; and
+  - (i) undertakes petroleum mining operations or decommissioning in the licence area of the existing privilege; and
   - (ii) does so under an arrangement for reward; and
-  - (iii) when doing so is not a petroleum miner in relation to the petroleum mining operations.
+  - (iii) when doing so is not a petroleum miner in relation to the petroleum mining operations or decommissioning.
 
 **Deduction**
 
-(2) The associated person is allowed a deduction for expenditure or loss that they incur in the petroleum mining operations described in subsection (1).
+(2) The associated person is allowed a deduction for expenditure or loss that they incur in the petroleum mining operations or decommissioning described in subsection (1).
 
 **Amount of deduction**
 
-(3) The amount of the deduction is limited to the extent of the amount of income that they derive from the petroleum mining operations.
+(3) The amount of the deduction is limited to the extent of the amount of income that they derive from the petroleum mining operations or decommissioning.
 
 **Link with subpart DA**
 
 (4) This section overrides the general permission.
 
-amount, arrangement, associated person, deduction, existing privilege, general permission, income, petroleum miner, petroleum mining operations
+amount, arrangement, associated person, decommissioning, deduction, existing privilege, general permission, income, petroleum miner, petroleum mining operations
 
 2004 No 35 s [DT 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section DT 15(1)(b)(i): amended, on 1 April 2018, by [section 55(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175296) (and see [section 55(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175296) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DT 15(1)(b)(iii): amended, on 1 April 2018, by [section 55(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175296) (and see [section 55(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175296) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DT 15(2): amended, on 1 April 2018, by [section 55(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175296) (and see [section 55(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175296) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DT 15(3): amended, on 1 April 2018, by [section 55(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175296) (and see [section 55(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175296) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DT 15 list of defined terms **decommissioning**: inserted, on 1 April 2018, by [section 55(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175296) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+-
+
+</details>
+
 <a id="DLM1514080"></a>
 
-#### DT 16 Removal or restoration operations
+#### DT 16 Decommissioning
 
 **Deduction**
 
-(1) A petroleum miner is allowed a deduction for expenditure that they incur on removal or restoration operations.
+(1) A petroleum miner is allowed a deduction for expenditure that they incur on decommissioning.
 
 **Timing of deduction**
 
@@ -21958,9 +22044,18 @@ amount, arrangement, associated person, deduction, existing privilege, general p
 
 (4) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation, deduction, general limitation, general permission, income year, petroleum miner, removal or restoration operations, supplement
+capital limitation, decommissioning, deduction, general limitation, general permission, income year, petroleum miner, supplement
 
 2004 No 35 s [DT 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DT 16 heading: amended, on 1 April 2018, by [section 56(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) (and see [section 56(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DT 16(1): amended, on 1 April 2018, by [section 56(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) (and see [section 56(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DT 16 list of defined terms **decommissioning**: inserted, on 1 April 2018, by [section 56(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DT 16 list of defined terms **removal or restoration operations**: repealed, on 1 April 2018, by [section 56(3)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175297) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 ### General provisions
 
@@ -21979,9 +22074,9 @@ capital limitation, deduction, general limitation, general permission, income ye
 - (a) the asset; and
 - (b) the permit area to which the asset relates.
 
-**Relationship with this subpart and sections GB 20 and IS 5**
+**Relationship between subpart and section GB 20**
 
-(3) This section applies for the purposes of this subpart, [sections GB 20](#DLM1516950) (Arrangements involving petroleum and mineral mining) and [IS 5](#DLM1517832) (Petroleum miners’ tax losses), and [section 91](../1994/166-tax-administration-act-1994.md#DLM353604) of the Tax Administration Act 1994.
+(3) This section applies for the purposes of this subpart, [sections GB 20](#DLM1516950) (Arrangements involving petroleum and mineral mining) and [section 91](../1994/166-tax-administration-act-1994.md#DLM353604) of the Tax Administration Act 1994.
 
 permit area, petroleum permit
 
@@ -21989,6 +22084,8 @@ permit area, petroleum permit
 
 <details><summary>Amendment history</summary>
 
+- Section DT 17(3) heading: replaced, on 1 April 2018, by [section 57(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175298) (and see [section 57(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175298) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DT 17(3): amended, on 1 April 2018, by [section 57(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175298) (and see [section 57(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175298) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DT 17(3): amended, on 1 April 2014, by [section 40](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198201) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
@@ -22020,14 +22117,21 @@ dispose, income, petroleum permit
 
 #### DT 20 Petroleum mining operations outside New Zealand
 
-This subpart applies, with any necessary modifications, to a petroleum miner undertaking petroleum mining operations that are—
+This subpart applies, with any necessary modifications, to a petroleum miner undertaking petroleum mining operations that are or decommissioning that is—
 
 - (a) outside New Zealand and undertaken through a branch or a controlled foreign company; and
 - (b) substantially the same as the petroleum mining activities governed by this subpart.
 
-controlled foreign company, New Zealand, petroleum miner, petroleum mining operations
+controlled foreign company, decommissioning, New Zealand, petroleum miner, petroleum mining operations
 
 2004 No 35 s [DT 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DT 20: amended, on 1 April 2018, by [section 58(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175299) (and see [section 58(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175299) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section DT 20 list of defined terms **decommissioning**: inserted, on 1 April 2018, by [section 58(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175299) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1514091"></a>
 
@@ -33544,13 +33648,14 @@ amount, Commissioner, deduction, income, income year, lessee, notice, return of 
 
 **Relationship with other petroleum mining provisions**
 
-(3) [Sections EJ 13 to EJ 16](#DLM1515130) override subsection (2). [Sections DT 7](#DLM1514058), [DT 8](#DLM1514060), [DT 10](#DLM1514064), [DT 11](#DLM1514068), [DT 16](#DLM1514080), and [IS 5](#DLM1517832) (which relate to petroleum miners) override this section.
+(3) [Sections EJ 13 to EJ 16](#DLM1515130) override subsection (2). [Sections DT 7](#DLM1514058), [DT 8](#DLM1514060), [DT 10](#DLM1514064), [DT 11](#DLM1514068), and [DT 16](#DLM1514080) (which relate to petroleum miners) override this section.
 
 amount, deduction, income year, permit area, petroleum development expenditure, petroleum miner, petroleum mining development
 
 <details><summary>Amendment history</summary>
 
 - Section EJ 12: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 127(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400296) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 12(3): amended, on 1 April 2018, by [section 70(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175322) (and see [section 70(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175322) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -33597,44 +33702,55 @@ amount, deduction, income year, permit area, petroleum development expenditure, 
 
 **Relationship with other petroleum mining provisions**
 
-(9) [Sections EJ 13 to EJ 16](#DLM1515130) override subsection (3). [Sections DT 7](#DLM1514058), [DT 8](#DLM1514060), [DT 10](#DLM1514064), [DT 11](#DLM1514068), [DT 16](#DLM1514080), and [IS 5](#DLM1517832) (which relate to petroleum miners) override this section.
+(9) [Sections EJ 13 to EJ 16](#DLM1515130) override subsection (3). [Sections DT 7](#DLM1514058), [DT 8](#DLM1514060), [DT 10](#DLM1514064), [DT 11](#DLM1514068), and [DT 16](#DLM1514080) (which relate to petroleum miners) override this section.
 
 amount, deduction, income year, permit area, petroleum development expenditure, petroleum miner, petroleum mining development
 
 <details><summary>Amendment history</summary>
 
 - Section EJ 12B: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 127(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400296) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 12B(9): amended, on 1 April 2018, by [section 71(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12297) (and see [section 71(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12297) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
 <a id="DLM1515130"></a>
 
-#### EJ 13 Relinquishing petroleum mining permit
+#### EJ 13 Permanently ceasing petroleum mining operations
 
 **When this section applies**
 
-(1) This section applies when a petroleum miner relinquishes a petroleum permit.
+(1) This section applies when a petroleum miner and each farm-in party to a farm-out arrangement, if any, to which the petroleum miner is a party, permanently ceases petroleum mining operations—
 
-**Amount of deduction**
+- (a) in a permit area for which the petroleum miner holds a petroleum permit; and
+- (b) for which petroleum development expenditure has been incurred.
 
-(2) The amount of the deduction that the miner is allowed on relinquishing the permit is the difference between—
+**Amount of deduction for petroleum miner**
 
-- (a) the amount of the deduction allowed under [section DT 5](#DLM1514054) (Petroleum development expenditure) and attributable to—
+(2) The amount of the deduction that the petroleum miner is allowed is the difference between—
+
+- (a) the amount of the deduction allowed for the petroleum miner under [section DT 5](#DLM1514054) (Petroleum development expenditure) and attributable to—
   - (i) the permit; or
   - (ii) an asset of the kind described in [section CT 7(1)(b) or (c)](#DLM1512971) (Meaning of petroleum mining asset) held solely in connection with the permit; and
-- (b) any part of the deduction allocated to earlier income years under [section EJ 12(2)](#DLM1515128) or [EJ 12B(3)](#DLM2539827).
+- (b) any part of the deduction for the petroleum miner allocated to, or treated as allocated to, earlier income years under [section EJ 12(2)](#DLM1515128) or [EJ 12B(3)](#DLM2539827).
+
+**Amount of deduction for farm-in party**
+
+(3) The amount of the deduction that the farm-in party is allowed is the difference between—
+
+- (a) the amount of the deduction allowed for the farm-in party under [section DT 14](#DLM1514076) (Farm-out arrangements) for petroleum development expenditure, and attributable to—
+  - (i) the permit; or
+  - (ii) an asset of the kind described in [section CT 7(1)(b) or (c)](#DLM1512971) held solely in connection with the permit; and
+- (b) any part of the deduction for the farm-in party allocated to, or treated as allocated to, earlier income years under [section EJ 12(2)](#DLM1515128) or [EJ 12B(3)](#DLM2539827).
 
 **Timing of deduction**
 
-(3) The deduction is allocated to the income year in which the miner relinquishes the permit.
+(4) For the purposes of [section DT 5(2)(c)](#DLM1514054) (Petroleum development expenditure), the deduction is allocated to the income year in which petroleum mining operations permanently cease.
 
-amount, deduction, income year, petroleum miner, petroleum permit
-
-2004 No 35 s [EJ 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+amount, deduction, farm-in party, farm-out arrangement, income year, permit area, petroleum development expenditure, petroleum miner, petroleum mining operations, petroleum permit
 
 <details><summary>Amendment history</summary>
 
-- Section EJ 13(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 128(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400302) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 13: replaced, on 1 April 2018, by [section 72(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175323) (and see [section 72(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175323) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -33693,21 +33809,13 @@ amount, deduction, income year, petroleum development expenditure
 
 #### EJ 14 Spreading deduction backwards
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a petroleum miner has a deduction whose amount has been reduced under [section IS 5](#DLM1517832) (Petroleum miners’ tax losses).
+- Section EJ 14: repealed, on 1 April 2018, by [section 73(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175326) (and see [section 73(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175326) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
-**Spreading backwards**
+</details>
 
-(2) The petroleum miner may allocate the amount of the deduction to the tax year before that in which the net loss arises, or allocate parts of it to earlier tax years.
-
-**Amending returns**
-
-(3) The petroleum miner may amend their returns of income for the relevant tax years despite the operation of the time bar.
-
-amount, deduction, petroleum miner, return of income, tax year, time bar
-
-2004 No 35 s [IH 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1515134"></a>
 
@@ -33782,14 +33890,22 @@ dispose, income, petroleum permit
 
 #### EJ 18 Petroleum mining operations outside New Zealand
 
-Sections [EJ 12 to EJ 17](#DLM1515128), [EJ 19](#DLM1515143), and [EJ 20](#DLM1515146) apply with any necessary modifications to a petroleum miner undertaking petroleum mining operations that are—
+[Sections EJ 12 to EJ 17](#DLM1515128) and [EJ 20](#DLM1515146) apply with any necessary modifications to a petroleum miner undertaking petroleum mining operations that are, or decommissioning that is,—
 
 - (a) outside New Zealand and undertaken through a branch or a controlled foreign company; and
-- (b) substantially the same as the petroleum mining activities governed by sections [EJ 12 to EJ 17](#DLM1515128), [EJ 19](#DLM1515143), and [EJ 20](#DLM1515146).
+- (b) substantially the same as the petroleum mining activities governed by sections [EJ 12 to EJ 17](#DLM1515128) and [EJ 20](#DLM1515146).
 
-controlled foreign company, New Zealand, petroleum miner, petroleum mining operations
+controlled foreign company, decommissioning, New Zealand, petroleum miner, petroleum mining operations
 
 2004 No 35 s [EJ 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EJ 18: amended, on 1 April 2018, by [section 74(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175327) (and see [section 74(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175327) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EJ 18(b): amended, on 1 April 2018, by [section 74(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175327) (and see [section 74(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175327) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EJ 18 list of defined terms **decommissioning**: inserted, on 1 April 2018, by [section 74(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175327) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 ### Definitions
 
@@ -33820,7 +33936,7 @@ controlled foreign company, New Zealand, petroleum miner, petroleum mining opera
 - (a) developing a permit area for producing petroleum:
 - (b) producing petroleum:
 - (c) processing, storing, or transmitting petroleum before its dispatch to a buyer, consumer, processor, refinery, or user:
-- (d) removal or restoration operations.
+- (d) decommissioning.
 
 **Activities: exclusions**
 
@@ -33833,11 +33949,14 @@ controlled foreign company, New Zealand, petroleum miner, petroleum mining opera
   - (iii) for the production of derivative products; and
 - (c) it is not treatment at the production facilities.
 
-permit area, petroleum, removal or restoration operations
+decommissioning, permit area, petroleum
 
 <details><summary>Amendment history</summary>
 
 - Section EJ 20: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 131(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400309) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EJ 20(2)(d): amended, on 1 April 2018, by [section 75(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175328) (and see [section 75(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175328) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EJ 20 list of defined terms **decommissioning**: inserted, on 1 April 2018, by [section 75(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175328) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EJ 20 list of defined terms **removal or restoration operations**: repealed, on 1 April 2018, by [section 75(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175328) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -39800,7 +39919,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 
 (14) The following provisions apply as if the CFC’s business activities were carried on in New Zealand:
 
-- (a) [sections CT 1 to CT 3](#DLM1512956), [CT 5 to CT 7](#DLM1512964), [CX 42](#DLM1513432), [CX 43](#DLM1513434), [CZ 8](#DLM1513516), [DT 1 to DT 15](#DLM1514039), [DT 17 to DT 19](#DLM1514083), and [IS 5](#DLM1517832) (which relate to petroleum mining):
+- (a) [sections CT 1 to CT 3](#DLM1512956), [CT 5 to CT 7](#DLM1512964), [CX 42](#DLM1513432), [CX 43](#DLM1513434), [CZ 8](#DLM1513516), [DT 1 to DT 15](#DLM1514039), and [DT 17 to DT 19](#DLM1514083) (which relate to petroleum mining):
 - (b) [sections DO 4 to DO 7](#DLM1513921), [DO 12](#DLM1513968), [DP 1 to DP 3](#DLM1513976), [DP 8](#DLM1513993), and [DP 11](#DLM1514001) (which relate to farming, aquacultural, and forestry expenditure):
 - (c) [section EZ 16](#DLM1516040) (Amount of depreciation loss for plant or machinery additional to [section EZ 15](#DLM1516035) amount):
 - (d) the definitions in [subpart YA](#DLM1520574) (General definitions) that specifically apply for the purposes of those sections.
@@ -39879,7 +39998,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 
 **Petroleum mining activities**
 
-(29) [Sections CT 1 to CT 3](#DLM1512956), [CT 5](#DLM1512964), [CX 42](#DLM1513432), [CX 43](#DLM1513434), [CZ 8](#DLM1513516), [DT 1 to DT 15](#DLM1513516), [DT 17 to DT 19](#DLM1514083), [and IS 5](#DLM1517832) (which relate to petroleum mining) apply, with any necessary modifications, if the CFC carries on petroleum mining activities outside New Zealand that are substantially the same as the petroleum mining activities to which those sections apply.
+(29) [Sections CT 1 to CT 3](#DLM1512956), [CT 5](#DLM1512964), [CX 42](#DLM1513432), [CX 43](#DLM1513434), [CZ 8](#DLM1513516), [DT 1 to DT 15](#DLM1513516), and [DT 17 to DT 19](#DLM1514083) (which relate to petroleum mining) apply, with any necessary modifications, if the CFC carries on petroleum mining activities outside New Zealand that are substantially the same as the petroleum mining activities to which those sections apply.
 
 **Finance leases and specified leases**
 
@@ -39932,6 +40051,7 @@ absolute value, accounting period, adjusted tax value, amount, annual gross inco
 - Section EX 21(13)(dc): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(13)(f): amended (with effect on 1 April 2011), on 17 July 2013, by [section 51(a)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166020) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EX 21(13)(f): amended (with effect on 1 April 2011), on 17 July 2013, by [section 51(b)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166020) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EX 21(14)(a): amended, on 1 April 2018, by [section 83(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175333) (and see [section 83(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175333) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 21(15): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 161(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(15): amended (with effect on 1 April 2008), on 6 October 2009, by [section 161(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(16) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 161(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -39943,6 +40063,7 @@ absolute value, accounting period, adjusted tax value, amount, annual gross inco
 - Section EX 21(26): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(11)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(26): amended (with effect on 1 April 2008), on 7 December 2009, by [section 26(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226532) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21(28): amended, on 1 April 2014, by [section 52](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198248) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EX 21(29): amended, on 1 April 2018, by [section 83(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175333) (and see [section 83(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175333) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 21(31): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 23(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708508) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21(32)(b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(12)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21(33)(b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 161(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -62094,6 +62215,34 @@ agent, income, trustee, unit trust
 
 2004 No 35 s [HE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="LMS43766"></a>
+
+#### HD 13B AIM companies
+
+**When this section applies**
+
+(1) This section applies when a company—
+
+- (a) uses the AIM provisional tax method; and
+- (b) makes a provision that relates to expenditure on employment income for a shareholder-employee of the company; and
+- (c) makes a payment of tax for the shareholder-employee.
+
+**Agency**
+
+(2) The company is treated as agent for the shareholder-employee for the purposes of the definition of **residual income tax**.
+
+**Relationship with subject matter**
+
+(3) [Section HD 2](#DLM1517382) does not apply to the agency, unless the agency does not arise only under this section.
+
+company, employment income, pay, shareholder-employee, tax
+
+<details><summary>Amendment history</summary>
+
+- Section HD 13B: inserted, on 1 April 2018, by [section 118](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12318) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 <a id="DLM1517411"></a>
 
 #### HD 14 Companies issuing debentures
@@ -64344,7 +64493,9 @@ company, investor, investor class, investor interest, resident in New Zealand, s
 
 #### HM 4 Who is an investor?
 
-An **investor** in a PIE or foreign PIE equivalent means—
+**Meaning of investor**
+
+(1) An **investor** in a PIE or foreign PIE equivalent means—
 
 - (a) for an entity that is a company, a shareholder in a company:
 - (b) for a life fund PIE, a person whose benefits under the relevant life insurance policy are directly linked to the value of investments held in the PIE:
@@ -64352,13 +64503,23 @@ An **investor** in a PIE or foreign PIE equivalent means—
   - (i) under the rules of the entity or terms of the trust under which the entity is established; and
   - (ii) as if the entity were a company and the person were a shareholder in the company.
 
-company, foreign PIE equivalent, investor, life fund PIE, life insurance policy, PIE, share, shareholder
+**Consequences of not providing tax file number**
+
+(2) An investor in a multi-rate PIE who is required under [section 28B](../1994/166-tax-administration-act-1994.md#DLM1261636) of the Tax Administration Act 1994 to provide a tax file number to the PIE and fails to do so within the time limit set out in that section is treated as an investor whose interest has reached the exit level.
+
+company, exit level, foreign PIE equivalent, investor, life fund PIE, life insurance policy, multi-rate PIE, PIE, share, shareholder, tax file number
 
 2007 No 97 s HL 5B(1)
 
 <details><summary>Amendment history</summary>
 
 - Section HM 4: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 4(1) heading: inserted, on 1 April 2018, by [section 124(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175370) (and see [section 124(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175370) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 4(2) heading: inserted, on 1 April 2018, by [section 124(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175370) (and see [section 124(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175370) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 4(2): inserted, on 1 April 2018, by [section 124(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175370) (and see [section 124(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175370) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 4 list of defined terms **exit level**: inserted, on 1 April 2018, by [section 124(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175370) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 4 list of defined terms **multi-rate PIE**: inserted, on 1 April 2018, by [section 124(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175370) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 4 list of defined terms **tax file number**: inserted, on 1 April 2018, by [section 124(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175370) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -66962,14 +67123,31 @@ foreign investment PIE, income, investor, multi-rate PIE, notified foreign inves
 
 #### HM 62 Exit levels for investors
 
-An investor in a multi-rate PIE is treated as reaching the exit level when the PIE’s tax liability for the investor is equal to, or more than, the value of the investor interest of the investor in the PIE at the end of the exit period (the **exit level**).
+**When tax liability and investor interests equal**
 
-exit level, investor, investor interest, multi-rate PIE, PIE
+(1) An investor in a multi-rate PIE is treated as reaching the exit level when the PIE’s tax liability for the investor is equal to, or more than, the value of the investor interest of the investor in the PIE at the end of the exit period (the **exit level**).
+
+**Consequences of not providing tax file number**
+
+(2) An investor in a multi-rate PIE is treated as reaching the exit level when they fail to provide a tax file number to the PIE by the date set out in [section 28B](../1994/166-tax-administration-act-1994.md#DLM1261636) of the Tax Administration Act 1994.
+
+**Treatment of investors when tax file numbers not provided**
+
+(3) The account of an investor to whom subsection (2) applies is treated as closed on the date referred to in that subsection. The PIE must pay the amount that is the balance of the investor’s investment to the investor, and calculate and pay tax for the exiting investor for the exit period using the exit calculation option under [section HM 42](#DLM2888801).
+
+amount, exit level, investor, investor interest, multi-rate PIE, PIE, tax file number
 
 <details><summary>Amendment history</summary>
 
 - Section HM 62: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 62: amended (with effect on 1 April 2010) on 21 December 2010 (applying for the 2010–11 and later income years), by [section 101(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123525) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 62(1) heading: inserted, on 1 April 2018, by [section 132(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175374) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 62(1): amended (with effect on 1 April 2010) on 21 December 2010 (applying for the 2010–11 and later income years), by [section 101(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123525) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 62(2) heading: inserted, on 1 April 2018, by [section 132(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175374) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 62(2): inserted, on 1 April 2018, by [section 132(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175374) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 62(3) heading: inserted, on 1 April 2018, by [section 132(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175374) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 62(3): inserted, on 1 April 2018, by [section 132(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175374) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 62 list of defined terms **amount**: inserted, on 1 April 2018, by [section 132(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175374) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HM 62 list of defined terms **tax file number**: inserted, on 1 April 2018, by [section 132(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175374) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -68618,7 +68796,7 @@ amount, tax loss
 - (d) a company (**company A**) if an Australian ICA company has chosen under [section OB 69(5)](#DLM1518881) (Further income tax paid satisfying liability for income tax) to have a payment converted into a tax loss component of company A: the amount calculated under [section OB 69(7)](#DLM1518881) for the tax year:
 - (e) a person who has an unused attributed controlled foreign company (CFC) net loss for the tax year: the amount referred to in [section IQ 2(3)](#DLM1517803) (Ring-fencing cap on attributed CFC net losses) for the tax year:
 - (f) a person who has an unused foreign investment fund (FIF) net loss for the tax year: the amount referred to in [section IQ 3(3)](#DLM1517805) (Ring-fencing cap on FIF net losses) for the tax year:
-- (g) a person with a specified activity net loss for the tax year: the amount referred to in [section IZ 1(1)](#DLM1517853) (Use of specified activity net losses) for the tax year.
+- (g) a person with an unused specified activity net loss: the amount of the unused specified activity net loss to the extent to which the amount has not been subtracted under [section IA 4(1)(a)](#DLM1517693) from net income for a tax year.
 
 **Ring-fenced amounts**
 
@@ -68637,7 +68815,7 @@ amount, tax loss
   - (i) an unused amount of a net loss or an amount treated as a net loss or as an available net loss of a person arising before the 2008–09 tax year which the person was entitled to have carried forward under [section IE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) (Net losses may be offset against future net income) of the Income Tax Act 2004 to that tax year:
   - (ii) an amount included in a company's loss balance at the end of the tax year to which [sections IZ 4 to IZ 6](#DLM1517883) (which relate to tax losses for tax years before 1992) apply, or other amounts in relation to which modified continuity rules apply.
 
-amount, annual gross income, attributed CFC net loss, Australian ICA company, company, deduction, FIF net loss, imputation credit, income, loss balance, net income, net loss, pay, specified activity net loss, supplementary dividend, tax loss, tax loss component, tax year, trustee
+amount, annual gross income, attributed CFC net loss, Australian ICA company, company, deduction, FIF net loss, imputation credit, income, loss balance, net income, net loss, pay, supplementary dividend, tax loss, tax loss component, tax year, trustee, unused specified activity net loss
 
 2004 No 35 ss [BC 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [DV 5(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [DV 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 1(1), (3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LB 2(3), (3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LE 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ME 9(5B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -68651,14 +68829,16 @@ amount, annual gross income, attributed CFC net loss, Australian ICA company, co
 - Section IA 2(4)(e): amended (with effect on 1 April 2008), on 7 December 2009, by [section 54(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(4)(f): amended (with effect on 1 April 2008), on 7 December 2009, by [section 54(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(4)(f): amended (with effect on 1 April 2008), on 7 December 2009, by [section 54(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IA 2(4)(g): amended (with effect on 1 April 2008), on 7 December 2009, by [section 54(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2(4)(g): replaced, on 1 April 2018, by [section 140(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175391) (and see [section 140(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175391) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 2(6) heading: repealed (with effect on 1 April 2008), on 7 December 2009, pursuant to [section 54(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(6): repealed (with effect on 1 April 2008), on 7 December 2009, by [section 54(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(7): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 54(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2 list of defined terms **corresponding income year**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2 list of defined terms **schedular income**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2 list of defined terms **schedular income tax liability**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2 list of defined terms **specified activity net loss**: repealed, on 1 April 2018, by [section 140(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175391) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 2 list of defined terms **trustee**: added (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 2 list of defined terms **unused specified activity net loss**: inserted, on 1 April 2018, by [section 140(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175391) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -68734,24 +68914,40 @@ amount, company, corresponding income year, loss balance, net income, non-comply
 
 **Priority uses**
 
-(1) A person’s loss balance carried forward under [section IA 3(4)](#DLM1517691) to a tax year, must—
+(1) A person’s loss balance carried forward under [section IA 3(4)](#DLM1517691) to a tax year, and a person’s unused specified activity net loss, must—
 
 - (a) first, be subtracted from their net income, so far as it extends, for the tax year; and
-- (b) secondly, to the extent of a remaining loss balance carried forward under [section IA 2(2)](#DLM1517687), be included in their tax loss for the tax year.
+- (b) secondly, to the extent of a remaining loss balance carried forward under [section IA 2(2)](#DLM1517687), or the amount of unused specified activity net loss referred to in section IA 2(4)(g), be included in their tax loss for the tax year.
+
+**Unused specified activity net losses subtracted before loss balance**
+
+(1B) In subsection (1)(a), the unused specified activity net loss is subtracted from net income before the loss balance.
+
+**Order for unused specified activity net losses**
+
+(1C) In subsection (1)(a), the unused specified activity net loss is subtracted in the order in which it arose. The order in which it arose is to be determined by applying [section IA 9(4)](#DLM1517711) to the unused specified activity net loss as if it were a tax loss component referred to in that section.
 
 **Relationship with other provisions in this subpart**
 
 (2) [Sections IA 5](#DLM1517695) and [IA 8 to IA 10](#DLM1517708) override this section.
 
-company, loss balance, net income, tax loss, tax year
+company, loss balance, net income, tax loss, tax loss component, tax year, unused specified activity net loss
 
 2004 No 35 s [IE 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section IA 4(1): amended, on 1 April 2018, by [section 141(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4(1)(b): amended, on 1 April 2018, by [section 141(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 4(1)(b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 56(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226550) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 4(1B) heading: inserted, on 1 April 2018, by [section 141(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4(1B): inserted, on 1 April 2018, by [section 141(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4(1C) heading: inserted, on 1 April 2018, by [section 141(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4(1C): inserted, on 1 April 2018, by [section 141(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) (and see [section 141(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 4(2) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 56(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226550) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 4(2): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 56(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226550) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IA 4 list of defined terms **tax loss component**: inserted, on 1 April 2018, by [section 141(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 4 list of defined terms **unused specified activity net loss**: inserted, on 1 April 2018, by [section 141(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175392) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -68869,7 +69065,7 @@ company, consolidated group, group of companies, tax loss
 
 **Petroleum net losses**
 
-(8) The general rules do not apply to a petroleum mining company’s net loss to the extent to which the net loss relates to a permit area. The provisions that deal with this net loss are [sections IS 5](#DLM1517832), [IZ 2](#DLM1517877), and [IZ 3](#DLM1517879) (which relate to petroleum mining companies’ use of loss balances).
+(8) *\[Repealed\]*
 
 **Amounts remitted**
 
@@ -68879,7 +69075,7 @@ company, consolidated group, group of companies, tax loss
 
 (10) The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under [section HM 44](#DLM2888805) (Provisional tax calculation option).
 
-amount, associated person, attributed CFC net loss, FIF net loss, loss balance, mineral miner, multi-rate PIE, net loss, pay, permit area, petroleum mining company, PIE, provisional tax, ring-fenced tax loss, tax, tax loss component
+amount, associated person, attributed CFC net loss, FIF net loss, loss balance, mineral miner, multi-rate PIE, net loss, pay, permit area, PIE, provisional tax, ring-fenced tax loss, tax, tax loss component
 
 2004 No 35 ss [DV 5(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [DV 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [EY 42(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 1(2BB), (2C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 7(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 3–IH 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [II 1(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -68899,6 +69095,8 @@ amount, associated person, attributed CFC net loss, FIF net loss, loss balance, 
 - Section IA 7(7): amended, on 1 April 2014, by [section 94(1)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7(7): amended, on 1 April 2014, by [section 94(1)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section IA 7(7): amended, on 1 April 2014, by [section 94(1)(c)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7(8) heading: repealed, on 1 April 2018, pursuant to [section 143(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175394) (and see [section 143(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175394) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 7(8): repealed, on 1 April 2018, by [section 143(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175394) (and see [section 143(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175394) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 7(9) heading: repealed, on 30 March 2017, pursuant to [section 149(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832506) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14)..
 - Section IA 7(9): repealed, on 30 March 2017, by [section 149(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832506) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 7(10) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 296(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -68913,6 +69111,7 @@ amount, associated person, attributed CFC net loss, FIF net loss, loss balance, 
 - Section IA 7 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **new start grant**: repealed, on 30 March 2017, by [section 149(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832506) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section IA 7 list of defined terms **non-resident mining operator**: repealed, on 1 April 2014, by [section 94(2)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198293) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section IA 7 list of defined terms **petroleum mining company**: repealed, on 1 April 2018, by [section 143(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175394) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section IA 7 list of defined terms **PIE**: inserted, on 1 April 2010, by [section 296(6)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **policyholder net loss**: repealed, on 1 July 2010, by [section 296(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 296(6)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400816) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -68975,9 +69174,21 @@ company, general insurance, group of companies, income, insurer, non-resident, n
 
 (3) For a consolidated group or on the amalgamation of companies, tax loss components that the consolidated group or the companies have for the same tax year must be used in the order decided, as applicable, by the consolidated group or the amalgamated company, who must also notify the Commissioner of the decision. Without notification, the amounts must be used on a pro rata basis.
 
-amalgamated company, amalgamation, amount, Commissioner, company, consolidated group, notify, ring-fenced tax loss, tax loss, tax loss component, tax year
+**Order for tax loss component from unused specified activity net loss**
+
+(4) For the purposes of subsection (1), the tax loss component under [section IA 2(4)(g)](#DLM1517687) arose when the specified activity net loss, that is referred to in the definition of unused specified activity net loss and that makes up the tax loss component, arose.
+
+amalgamated company, amalgamation, amount, Commissioner, company, consolidated group, notify, ring-fenced tax loss, tax loss, tax loss component, tax year, unused specified activity net loss
 
 2004 No 35 ss [IE 1(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IF 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IG 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IA 9(4) heading: inserted, on 1 April 2018, by [section 145(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175396) (and see [section 145(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175396) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 9(4): inserted, on 1 April 2018, by [section 145(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175396) (and see [section 145(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175396) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 9 list of defined terms **unused specified activity net loss**: inserted, on 1 April 2018, by [section 145(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175396) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1517713"></a>
 
@@ -70670,38 +70881,13 @@ amount, assessable income, company, mineral miner, mining development expenditur
 
 #### IS 5 Petroleum miners’ tax losses
 
-**When this section applies**
-
-(1) This section applies in a tax year in which a petroleum miner with a tax loss for the tax year—
-
-- (a) relinquishes a petroleum permit for which they have a deduction under [section DT 5](#DLM1514054) (Petroleum development expenditure); or
-- (b) incurs expenditure on removal or restoration operations for which they have a deduction under [section DT 16](#DLM1514080) (Removal or restoration operations).
-
-**Net losses reduced**
-
-(2) The petroleum miner's tax loss is reduced by the amount of the deduction, but only to the extent of the amount of the tax loss. For the reduction in their tax loss, the petroleum miner is allowed a deduction in an earlier tax year for an amount that is equal to the amount of the reduction. The deduction is allocated under [section EJ 14](#DLM1515132) (Spreading deduction backwards).
-
-**Petroleum mining activities outside New Zealand**
-
-(3) This section applies to a petroleum miner who undertakes petroleum mining activities that are—
-
-- (a) outside New Zealand and undertaken through a branch or a controlled foreign company (CFC); and
-- (b) substantially the same as the petroleum mining activities governed by this Act.
-
-**Using tax loss components**
-
-(4) A shareholder company may use a tax loss component referred to in [section IZ 2(2)](#DLM1517877) (Petroleum mining companies: treatment of payments from shareholders) but only in the way described in [section IZ 2(3) to (6)](#DLM1517877).
-
-amount, CFC, deduction, New Zealand, petroleum miner, petroleum permit, relinquishment, removal or restoration operations, tax loss, tax year
-
-2004 No 35 ss [IH 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IH 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section IS 5(1)(a): amended, on 29 March 2018 (with effect on 1 April 2008 and applying for the 2008–09 and later income years), by [section 147(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175398) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section IS 5(2): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 71(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226568) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IS 5: repealed, on 1 April 2018, by [section 148(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175399) (and see [section 148(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175399) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517834"></a>
 
@@ -70860,208 +71046,37 @@ amount, Commissioner, company, income tax liability, notify, pay, shortfall pena
 
 #### IZ 1 Use of specified activity net losses
 
-**Limit on amount**
-
-(1) A person’s specified activity net loss that is carried forward to a tax year and subtracted from the person’s net income for the tax year must be no more than the sum of the net income for the tax year from the conduct of the same specified activity that gave rise to the net loss and $10,000. If the person makes the net loss available to another person, the maximum amount that can be subtracted by the other person is $10,000.
-
-**When person conducts 2 or more specified activities**
-
-(2) For the purposes of subsection (1), if the specified activity net loss arises from the conduct of 2 or more specified activities—
-
-- (a) the amount subtracted from the net income for the tax year must be no more than the lesser of—
-  - (i) the sum of the person’s specified activity net income from each of the specified activities; and
-  - (ii) $10,000; and
-- (b) the person may choose by notice which amounts of net income from the specified activities to subtract from their net income.
-
-**When 2 or more persons conduct specified activity**
-
-(3) If 2 or more persons conduct a specified activity, this section applies as if every reference to—
-
-- (a) a person were a reference to each person; and
-- (b) an amount of specified activity net loss attributable to the conduct of the specified activity were a reference to the amount of each person’s share of the amount of any joint specified activity net loss for the tax year.
-
-**Income from personal exertion and hardship**
-
-(4) The Commissioner may determine that the limit under subsection (1) does not apply, and may increase the amount of specified activity net loss that may be subtracted from a person’s net income under that subsection if—
-
-- (a) the person is engaged mainly in conducting a specified activity as their livelihood, and they derive income from personal exertion that—
-  - (i) is derived as a result of the conduct of the specified activity but is not income from the specified activity; and
-  - (ii) is made for the purpose of enabling the person to meet expenditure essential for the maintenance of either them and their dependants or for the continuation of the specified activity; and
-- (b) the person, in the opinion of the Commissioner would suffer hardship from the application of subsections (1) to (3).
-
-**Relationship with general loss rules**
-
-(5) [Subparts IA](#DLM1517684), [IC](#DLM1517715), [ID](#DLM1517748), [IE](#DLM1517764), and [IP](#DLM1517775) (which relate to the general use of tax losses) apply to a specified net loss except to the extent to which subsections (1) to (3) override them.
-
-**Established activities excluded**
-
-(6) This section does not apply to a specified activity net loss that relates to an established activity.
-
-**Related activities**
-
-(7) A specified activity is related to another specified activity, and is treated as part of the other specified activity, if—
-
-- (a) it is usually conducted in association with and is complementary to the other specified activity that an existing farmer is already conducting; or
-- (b) it is conducted on land that an existing farmer has owned or held under lease, licence, or other agreement for 5 years before the activity is started and—
-  - (i) the existing farmer is carrying on the other specified activity immediately before the related activity is started; or
-  - (ii) the existing farmer elects by notice in their return of income for the tax year in which they start the activity to have the activity treated as related; or
-  - (iii) the Commissioner determines the activity is related.
-
-**Modification for specified activity**
-
-(8) If this section would have a more favourable effect if the following words in paragraph (c)(ii) of the definition of **specified activity** in [section YA 1](#DLM1520575) (Definitions) were omitted, this section applies as if those words were omitted:
-
-> not including crops for which the preparation of the land, the planting and cultivation of the tree or plant, and the harvesting of the crop are accomplished within 12 months
-
-**When subsections (10) and (11) apply**
-
-(9) Subsections (10) and (11) apply for the purposes of the definition of **established activity** in subsection (12) when—
-
-- (a) land is transferred under a settlement of relationship property; and
-- (b) the transferor conducted a specified activity on the land as at 1 October 1982, and the conduct of the activity constituted their livelihood or sole source of income; and
-- (c) the transferee conducts the same specified activity on the land.
-
-**Treatment of transferee**
-
-(10) The transferee is treated as continuing the specified activity, and that activity is treated as constituting their livelihood and sole source of income.
-
-**Date of commencement**
-
-(11) For the purposes of subsection (7), if the transferor was an existing farmer immediately before the date of transfer, the transferee is treated as having acquired the land on the date it was acquired by the transferor. However, if the transferee starts to conduct the same kind of specified activity on the land that the transferor conducted immediately before the date of transfer, the transferee is not treated as having acquired the land on that date.
-
-**Some definitions**
-
-(12) In this section,—
-
-**conduct** means carry on or engage in or hold an interest in a specified activity, whether or not jointly with another person
-
-**established activity**, for a person who is an existing farmer, means a specified activity, except an activity within the meaning of paragraph (j) of the definition of **specified activity** in [section YA 1](#DLM1520575), that the person conducted on 11 October 1982, if the Commissioner considers the conduct of the specified activity constituted the livelihood of the person and their principal source of income
-
-**existing farmer** means a person to whom both the following apply:
-
-- (a) the person conducts in an income year 1 or more of the specified activities described in paragraphs (a) to (i) of the definition of **specified activity**; and
-- (b) the person’s livelihood and the person’s sole or principal source of income is constituted, throughout the conduct of the specified activity or the specified activities in the income year, by the conduct of the specified activity or the specified activities
-
-**income from personal exertion** means income of a kind referred to in [sections CB 1](#DLM1512399) and [CE 1](#DLM1512779) (which relate to amounts derived from business and in connection with employment), but does not include income from a business of renting, or lending money, or making financial investments
-
-**land**,—
-
-- (a) includes a lease, or an interest under a lease, of a leased area as defined in the Marine Farming Act 1971; and
-- (b) includes a licence, or an interest under a licence, relating to a licensed area as defined in the Marine Farming Act 1971; and
-- (c) includes an improvement on or in relation to the leased area or the licensed area to which a lease or licence under the Marine Farming Act 1971 relates
-
-**related activity**, for a specified activity conducted by a person in a tax year, means another specified activity that is treated as a related activity under subsection (7), whether or not it is conducted on the same land as the specified activity
-
-**specified activity** means—
-
-- (a) the business of animal husbandry, including bee-keeping, the breeding of horses other than bloodstock, and poultry-keeping:
-- (b) otherwise deriving income from livestock including bees, horses other than bloodstock, and poultry:
-- (c) the business of growing trees or plants—
-  - (i) for disposal as growing trees or plants; or
-  - (ii) for the production of flowers; or
-  - (iii) for the production of fruit other than grapes, seeds, vegetables, or other crops, not including crops for which the preparation of the land, the planting and cultivation of the tree or plant, and the harvesting of the crop are accomplished within 12 months:
-- (d) the business of viticulture:
-- (e) the business of freshwater fish farming:
-- (f) the business of mussel farming:
-- (g) the business of rock oyster farming:
-- (h) the business of scallop farming:
-- (i) the business of sea-case salmon farming:
-- (j) acquiring or holding of land with a view to deriving, from some or all of the land, rents or other revenues from a lease, licence, or other agreement relating to the land
-
-**specified activity net income** means, for a specified activity conducted by a person in a tax year, the result of subtracting from the sum of the income of the person allocated to that activity and the tax year the sum of the deductions of the person allocated to that activity and the tax year, if that result is a positive amount
-
-**specified activity net loss** means, for a specified activity conducted by a person in a tax year preceding the 1986–87 tax year in the case of an activity referred to in paragraphs (a) to (i) of the definition of **specified activity** in [section YA 1](#DLM1520575), and the 1990–91 tax year in the case of an activity referred to in paragraph (j) of that definition, a loss from that specified activity referred to in section 188A of the Income Tax Act 1976.
-
-amount, business, Commissioner, conduct, deduction, established activity, existing farmer, income, income from personal exertion, land, net income, notice, related activity, return of income, settlement of relationship property, specified activity, specified activity net income, specified activity net loss, tax year
-
-2004 No 35 ss [FF 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IE 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section IZ 1(12) **specified activity** paragraph (c)(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section IZ 1: repealed, on 1 April 2018, by [section 149(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175400) (and see [section 149(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175400) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517877"></a>
 
 #### IZ 2 Petroleum mining companies: treatment of payments from shareholders
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies if—
+- Section IZ 2: repealed, on 1 April 2018, by [section 150(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175401) (and see [section 150(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175401) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
-- (a) a tax loss arises from the allowance to a petroleum mining company in the 1990–91 tax year, or earlier tax year, of a deduction or further deduction under sections 214B(6), (13)(b), (14)(b), and (18)(c) of the Income Tax Act 1976 (or under section DZ 6(4) or (9)(c) of the Income Tax Act 1994); and
-- (b) a payment has been made by a company, which is at the time of the payment a shareholder of the petroleum mining company, to the petroleum mining company an amount that was used for the purposes of petroleum development expenditure of the kind referred to in [section DZ 6(4)](#DLM1514223) for which the deduction or further deduction referred to in paragraph (a) is allowed.
+</details>
 
-**Shareholder companies’ tax loss components**
-
-(2) The shareholder company has a tax loss component equal to the amount that bears to the tax loss the same proportion as the payment bears to the petroleum development expenditure. However, the amount of the tax loss component must be no more than the total amount paid.
-
-**Elections by shareholder companies**
-
-(3) For the purposes of subsection (2), the shareholder company must make an election by notice under section 214B(22)(d) of the Income Tax Act 1976 or section DZ 6(12)(d) of the Income Tax Act 1994.
-
-**Treatment of tax losses**
-
-(4) The tax loss may not be carried forward and used except to the extent to which the amount of the tax loss is more than the total of all amounts deducted under subsection (2) in the tax year in which the tax loss arises.
-
-**Further deductions**
-
-(5) Despite subsection (4), if the tax loss arises from the allowance of a further deduction under the second proviso to section 214B(6) of the Income Tax Act 1976 or under section DZ 6(4) of the Income Tax Act 1994, the tax loss is treated as a tax loss arising in the tax year which in [section DZ 6(4)](#DLM1514223) is referred to as the year of cessation.
-
-**Relationship with section CV 1**
-
-(6) [Section CV 1](#DLM1513087) (Group companies) does not apply to—
-
-- (a) a tax loss referred to in this section except to the extent to which it is more than the total of all amounts deducted under subsection (2) in the tax year in which the tax loss arises; or
-- (b) a tax loss for the 1978–79 or earlier tax year.
-
-amount, company, deduction, group of companies, notice, petroleum development expenditure, petroleum mining company, shareholder, tax loss, tax year
-
-2004 No 35 s [IH 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1517879"></a>
 
 #### IZ 3 Petroleum mining companies: use of loss balances
 
-**When this section applies**
-
-(1) This section applies when—
-
-- (a) some or all of a loss balance of a petroleum mining company for the 1990–91 tax year or earlier tax year arises from the allowance of—
-  - (i) a deduction of an amount of petroleum exploration expenditure that the company incurs on or before 30 September 1990 in exploring or searching for petroleum in an area that is or is subsequently comprised in an existing privilege that was a mining licence or in 2 or more such areas; or
-  - (ii) a deduction of an amount for petroleum development expenditure that the company incurs before 30 September 1990; and
-- (b) at the start of a tax year following the tax year in which the tax loss arose, a loss balance relating to the permit area remains after taking into account any deductions that the petroleum mining company, or another company, has for the expenditure or any amounts the company has subtracted from its net income for earlier tax years; and
-- (c) the petroleum mining company was immediately before the commencement of section 214B of the Income Tax Act 1976 a company to which section 216 of that Act applied.
-
-**Using loss balances**
-
-(2) Despite [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward) or [GB 3](#DLM1516877) (Arrangements for carrying forward loss balances: companies), the loss balance may be subtracted from the petroleum mining company’s net income for the tax year referred to in subsection (1)(b) to the extent to which it is no more than the net income of the company for the tax year if the company’s only source of assessable income were from the relevant permit area.
-
-**Loss balances carried forward**
-
-(3) If, after applying subsection (2), the company has a loss balance remaining, the amount is carried forward to the next tax year and subsection (2) applies in that tax year, and so on.
-
-**References in section**
-
-(4) For the purposes of this section,—
-
-- (a) a reference in this section to expenditure in exploring or searching for petroleum in an area that is or is subsequently comprised in an existing privilege that was a mining licence is taken as including a reference to expenditure in exploring or searching for petroleum in an area that is outside but continuous or geologically contiguous with the area, being exploring or searching that was included, whether originally or additionally, in the programme of exploring or searching as a consequence of which application was made for the existing privilege:
-- (b) **permit area** means an area, and may include more than 1 area, of an existing privilege referred to paragraph (d) of the definition of **existing privilege** in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991.
-
-**Relationship with section IZ 2**
-
-(5) [Section IZ 2](#DLM1517877) overrides this section.
-
-amount, assessable income, company, deduction, existing privilege, loss balance, net income, permit area, petroleum development expenditure, petroleum exploration expenditure, petroleum mining company, tax loss, tax year
-
-2004 No 35 s [IH 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section IZ 3(4)(b): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section IZ 3: repealed, on 1 April 2018, by [section 151(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175402) (and see [section 151(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175402) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1517883"></a>
 
@@ -71273,6 +71288,7 @@ Commissioner, foreign attributed income, foreign income tax, imputation credit, 
 - (g) [section LS 2](#DLM1518354) (Tax credits for investors in multi-rate PIEs), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 - (h) [section LS 3](#DLM1518356) (Tax credits for zero-rated investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
 - (i) [section LS 4](#DLM1518358) (Tax credits for certain exiting investors), and the person is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
+- (ib) [subpart LT](#LMS43924) (Tax credits for petroleum miners):
 - (j) [section LU 1](#DLM6037628) (Tax credits for mineral miners).
 
 **Use of credits**
@@ -71306,6 +71322,7 @@ assessment, Commissioner, income tax liability, PAYE, provisional tax, RWT, tax 
 - Section LA 6(1)(g): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)(h): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LA 6(1)(i): inserted, on 17 July 2013, by [section 68(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section LA 6(1)(ib): inserted, on 1 April 2018, by [section 152(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175403) (and see [section 152(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175403) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LA 6(1)(j): inserted, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 102(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198303) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section LA 6(2)(d): amended, on 29 March 2018 (with effect on 1 April 2017), by [section 152(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175403) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section LA 6 compare note: amended (with effect on 1 April 2008), on 17 July 2013, by [section 68(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256376) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -74769,6 +74786,119 @@ attributed PIE income, exit period, foreign income tax, income tax liability, in
 
 </details>
 
+<a id="LMS43924"></a>
+
+### Subpart LT Tax credits for petroleum miners
+
+<details><summary>Amendment history</summary>
+
+- Subpart LT: inserted, on 1 April 2018, by [section 162(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175412) (and see [section 162(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175412) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS43927"></a>
+
+#### LT 1 Tax credits for petroleum miners
+
+**When this section applies**
+
+(1) This section applies for an income year if a petroleum miner or a farm-in party—
+
+- (a) has—
+  - (i) been allocated under [section EJ 13(4)](#DLM1515130) (Permanently ceasing petroleum mining operations) a deduction for the income year:
+  - (ii) incurred expenditure for which they are entitled to a deduction under [section DT 16](#DLM1514080) (Decommissioning); and
+- (b) notifies the Commissioner before they file the return of income for the income year; and
+- (c) has a net loss for the tax year corresponding to the income year.
+
+**Tax credits**
+
+(2) The petroleum miner or farm-in party has a tax credit for the tax year corresponding to the income year for an amount calculated using the formula—
+
+amount of loss × tax rate.
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **amount of loss** is the amount of the net loss described in subsection (1)(c) to the extent to which the amount does not exceed the total of the amounts for the deductions referred to in subsection (1)(a)(i) and (ii):
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, [part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+
+**Maximum amounts**
+
+(4) Despite subsection (2), the maximum amount of the credit must not be more than the lesser of—
+
+- (a) the result of the formula; and
+- (b) the amount of income tax paid by—
+  - (i) for a petroleum miner, the petroleum miner and any consolidated group of which they are a member on net income derived for all earlier tax years, calculated on a year-by-year basis and aggregated:
+  - (ii) for a farm-in party, the farm-in party and any consolidated group of which they are a member on net income derived for all earlier tax years, calculated on a year-by-year basis and aggregated.
+
+**Consolidated groups**
+
+(5) For the purposes of subsection (4)(b), the amount of income tax paid by the consolidated group includes income tax paid on net income derived for tax years before the petroleum miner or farm-in party joined the group.
+
+**Treatment of trustees**
+
+(6) For the purposes of subsection (4), if the petroleum miner or farm-in party is a trustee of a trust, the amount of tax paid for each earlier tax year is determined—
+
+- (a) first, by reference to the amount of income tax paid under the obligations of a trustee under [section HC 32](#DLM1517354) (Liability of trustee as agent); and
+- (b) secondly, by reference to the amount of tax paid on trustee income; and
+- (c) calculated on a year-by-year basis and aggregated.
+
+**Calculations on year-by-year basis**
+
+(7) In subsections (4)(b) and (6)(c) a reference to a calculation on a year-by-year basis refers to a calculation starting with the immediately preceding tax year and working backwards to earlier tax years until the amount of tax paid is equal to or more than the amount referred to in subsection (4)(a).
+
+**Treatment of tax losses**
+
+(8) To the extent to which the petroleum miner or farm-in party has a tax credit under this section, the amount of the net loss giving rise to the credit does not form part of a tax loss component for the petroleum miner or farm-in party.
+
+**Nature of tax credits**
+
+(9) The tax credit is available for use under [section LA 6(2)](#DLM1517903) (Remaining refundable credits: PAYE, RWT, and certain other items).
+
+**Relationship with other sections**
+
+(10) Subsection (8) overrides [section IA 2](#DLM1517687) (Tax losses).
+
+amount, amount of tax, Commissioner, consolidated group, decommissioning, deduction, farm-in party, income, income tax, income year, interest, net income, net loss, pay, permit area, petroleum miner, petroleum mining operations, petroleum permit, notify, return of income, tax credit, tax loss, tax loss component, tax year, trustee, trustee income
+
+<details><summary>Amendment history</summary>
+
+- Section LT 1: inserted, on 1 April 2018, by [section 162(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175412) (and see [section 162(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175412) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS44102"></a>
+
+#### LT 2 Petroleum mining operations outside New Zealand
+
+**Section LT 1 applies with modifications**
+
+(1) [Section LT 1](#LMS43927) applies as modified by this section to a petroleum miner undertaking petroleum mining operations or decommissioning outside New Zealand through a branch or a controlled foreign company in relation to those operations outside New Zealand.
+
+**Net losses**
+
+(2) The net loss referred to in [section LT 1(1)(c)](#LMS43927) for the petroleum miner is the net loss the petroleum miner would have if [section DT 1A(4)](#DLM2534875) (Ring-fenced allocations) did not apply.
+
+**Maximum amounts**
+
+(3) The maximum amount of the credit referred to in [section LT 1(4)](#LMS43927) for the petroleum miner in relation to the petroleum mining operations or decommissioning outside New Zealand must not be more than the lesser of—
+
+- (a) the result of the formula in [section LT 1(2)](#LMS43927); and
+- (b) the amount of income tax paid by the petroleum miner and any consolidated group of which the petroleum miner is a member on net income derived for all earlier tax years that relates to the petroleum mining operations or decommissioning outside New Zealand, calculated on a year-by-year basis and aggregated.
+
+**Consolidated groups, trustees, calculations on year-by year basis**
+
+(4) [Section LT 1(5), (6), and (7)](#LMS43927) applies, with any necessary modifications, for the purposes of subsection (3).
+
+amount, consolidated group, controlled foreign company, decommissioning, farm-in party, income tax, net income, net loss, New Zealand, pay, petroleum miner, petroleum mining operations, tax credit, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LT 2: inserted, on 1 April 2018, by [section 162(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175412) (and see [section 162(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175412) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 <a id="DLM6037627"></a>
 
 ### Subpart LU Tax credits for mineral miners
@@ -76430,12 +76560,12 @@ prescribed amount × days ÷ 365.
 (4) **Prescribed amount** is the sum of the following amounts:
 
 - (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, 1 of the following, as applicable:
-  - (i) $4,822, if the child is younger than 16:
-  - (ii) $5,303, if the child is 16 or older:
+  - (i) $5,614, if the child is younger than 16:
+  - (ii) $5,734, if the child is 16 or older:
   - (iii) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period; and
 - (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, 1 of the following, as applicable:
-  - (i) $3,351, if the child is younger than 13:
-  - (ii) $3,822, if the child is 13, 14, or 15:
+  - (i) $4,397, if the child is younger than 13:
+  - (ii) $4,514, if the child is 13, 14, or 15:
   - (iii) $4,745, if the child is 16 or older:
   - (iv) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 13 during the entitlement period:
   - (v) a weighted average of the amounts in subparagraphs (ii) and (iii) that reflects the proportion of the entitlement period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period.
@@ -76460,29 +76590,7 @@ amount, child, dependent child, entitlement period, family tax credit, principal
 
 - Section MD 3 heading: amended, on 1 April 2008, by [section 468(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 3(1): amended, on 1 April 2008, by [section 468(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MD 3(4)(a)(i): amended, on 1 April 2012 (applying in respect of the 2012–13 tax year and later tax years), by [clause 3(1)](../../../secondary-legislation/pco-drafted/2011/403-income-tax-family-tax-credit-order-2011.md#DLM4136816) of the Income Tax (Family Tax Credit) Order 2011 (SR 2011/403).
-- Section MD 3(4)(a)(i): amended, in 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 61(2)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MD 3(4)(a)(i): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 61(1)(a)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MD 3(4)(a)(i): amended, on 1 April 2009, by [section 5(2)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 3(4)(a)(i): amended (with effect from 1 April 2008), on 29 May 2008, by [section 5(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 3(4)(a)(ii): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 61(2)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MD 3(4)(a)(ii): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 61(1)(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MD 3(4)(a)(ii): amended, on 1 April 2009, by [section 5(2)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 3(4)(a)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by [section 5(1)(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 3(4)(b)(i): amended, on 1 April 2012 (applying in respect of the 2012–13 tax year and later tax years), by [clause 3(2)](../../../secondary-legislation/pco-drafted/2011/403-income-tax-family-tax-credit-order-2011.md#DLM4136816) of the Income Tax (Family Tax Credit) Order 2011 (SR 2011/403).
-- Section MD 3(4)(b)(i): amended, in 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 61(2)(c)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MD 3(4)(b)(i): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 61(1)(c)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MD 3(4)(b)(i): amended, on 1 April 2009, by [section 5(2)(c)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 3(4)(b)(i): amended (with effect from 1 April 2008), on 29 May 2008, by [section 5(1)(c)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 3(4)(b)(ii): amended, on 1 April 2012 (applying in respect of the 2012–13 tax year and later tax years), by [clause 3(3)](../../../secondary-legislation/pco-drafted/2011/403-income-tax-family-tax-credit-order-2011.md#DLM4136816) of the Income Tax (Family Tax Credit) Order 2011 (SR 2011/403).
-- Section MD 3(4)(b)(ii): amended, in 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 61(2)(d)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MD 3(4)(b)(ii): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 61(1)(d)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MD 3(4)(b)(ii): amended, on 1 April 2009, by [section 5(2)(d)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 3(4)(b)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by [section 5(1)(d)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 3(4)(b)(iii): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 61(2)(e)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MD 3(4)(b)(iii): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 61(1)(e)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MD 3(4)(b)(iii): amended, on 1 April 2009, by [section 5(2)(e)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 3(4)(b)(iii): amended (with effect from 1 April 2008), on 29 May 2008, by [section 5(1)(e)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328018) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 3(4): replaced, on 1 April 2018, by [section 48(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512402) (and see [section 48(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512402) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MD 3(7): amended, on 1 April 2008, by [section 468(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 3 list of defined terms **family support**: repealed, on 1 April 2008, by [section 468(5)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 3 list of defined terms **family tax credit**: inserted, on 1 April 2008, by [section 468(5)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172781) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -76950,8 +77058,8 @@ full-year abatement × days ÷ 365.
 (3) In the formula,—
 
 - (a) **full-year abatement** is,—
-  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $36,350, 22.5 cents for each complete dollar of the excess; or
-  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $36,350, 22.5 cents for each complete dollar of the excess:
+  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $41,116, 24.38 cents for each complete dollar of the excess; or
+  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $41,116, 24.38 cents for each complete dollar of the excess:
 - (b) **days** is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family tax credit as described in [section MD 14](#DLM1518559).
 
 **When 70-day period crosses 2 tax years and parental tax credit paid in instalments**
@@ -76980,14 +77088,8 @@ amount, civil union partner, de facto partner, entitlement period, family credit
 
 <details><summary>Amendment history</summary>
 
-- Section MD 13(3)(a)(i): amended, on 1 April 2016, by [section 5(a)](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653411) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
-- Section MD 13(3)(a)(i): amended, on 1 April 2012, by [section 5(1)(a)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741011) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section MD 13(3)(a)(i): amended, on 1 April 2009, by [section 6(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 13(3)(a)(i): amended (with effect from 1 April 2008), on 29 May 2008, by [section 6(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 13(3)(a)(ii): amended, on 1 April 2016, by [section 5(b)](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653411) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
-- Section MD 13(3)(a)(ii): amended, on 1 April 2012, by [section 5(1)(b)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741011) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section MD 13(3)(a)(ii): amended, on 1 April 2009, by [section 6(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MD 13(3)(a)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by [section 6(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 13(3)(a)(i): amended, on 1 April 2018, by [section 50(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512404) (and see [section 50(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512404) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MD 13(3)(a)(ii): amended, on 1 April 2018, by [section 50(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512404) (and see [section 50(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512404) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MD 13(3)(b): amended, on 1 April 2008, by [section 476(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172789) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 13(4) heading: replaced (with effect on 1 April 2014), on 30 March 2017, by [section 173(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832541) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section MD 13(4) heading: amended, on 1 April 2015 (applying for dependent children born on or after that date), by [section 8(1)](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111214) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
@@ -77131,7 +77233,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $23,816:
+- (a) **prescribed amount** is $26,156:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -77155,7 +77257,7 @@ amount, civil union partner, de facto partner, entitlement period, full-time ear
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 113(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)(a): the amount appearing as an item in the formula for the minimum family tax credit in that section is increased to $23,816, on 1 April 2017 (applying in respect of the 2017/18 tax year and later tax years), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/282-income-tax-minimum-family-tax-credit-order-2016.md) of the Income Tax (Minimum Family Tax Credit) Order 2016 (LI 2016/282).
+- Section ME 1(3)(a): amended, on 1 April 2018, by [section 52(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512406) (and see [section 52(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512406) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 480(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -77448,6 +77550,153 @@ amount, child tax credit, Commissioner, family credit abatement, family scheme i
 
 *\[Repealed\]*
 
+<a id="LMS43041"></a>
+
+#### MF 4F Calculation of instalments: 1 April 2018 to 30 June 2018
+
+**When this section applies**
+
+(1) This section applies for calculating the amount of an instalment by way of tax credit for the abating WFF tax credit for the period starting on 1 April 2018 and finishing on 30 June 2018.
+
+**Family tax credit formula: section MD 3**
+
+(2) The instalments for the relevant tax credit are calculated using, for the calculation of the family tax credit, the formula—
+
+prescribed amount × days ÷ 365.
+
+**Definition of items in formula**
+
+(3) The items in the formula in subsection (2) are defined in subsections (4) and (5).
+
+**Prescribed amount**
+
+(4) **Prescribed amount** is the sum of the following amounts:
+
+- (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, 1 of the following, as applicable:
+  - (i) $4,822, if the child is younger than 16:
+  - (ii) $5,303, if the child is 16 or older:
+  - (iii) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period; and
+- (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, 1 of the following, as applicable:
+  - (i) $3,351, if the child is younger than 13:
+  - (ii) $3,822, if the child is 13, 14, or 15:
+  - (iii) $4,745, if the child is 16 or older:
+  - (iv) a weighted average of the amounts in subparagraphs (i) and (ii) that reflects the proportion of the period for which those subparagraphs apply to the child, if the child turns 13 during the entitlement period:
+  - (v) a weighted average of the amounts in subparagraphs (ii) and (iii) that reflects the proportion of the entitlement period for which those subparagraphs apply to the child, if the child turns 16 during the entitlement period.
+
+**Days**
+
+(5) **Days** is the number of days in the entitlement period.
+
+**When another person cares for dependent child**
+
+(6) A family tax credit must be reduced in proportion to the time in the entitlement period that a dependent child spends in the exclusive care of another person who qualifies under [section MC 2](#DLM1518477) (Who qualifies for entitlements under family scheme?).
+
+**Family credit abatement formula: section MD 13**
+
+(7) The instalments for the relevant tax credit are calculated using, for the calculation of the family credit abatement, the formula—
+
+full-year abatement × days ÷ 365.
+
+**Definition of items in formula**
+
+(8) In the formula in subsection (7),—
+
+- (a) **full-year abatement** is,—
+  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $36,350, 22.5 cents for each complete dollar of the excess; or
+  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $36,350, 22.5 cents for each complete dollar of the excess:
+- (b) **days** is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family tax credit as described in [section MD 14](#DLM1518559) (Person receiving protected family tax credit).
+
+**When 70-day period includes 31 March**
+
+(9) If a person who qualifies under [section MC 2](#DLM1518477) receives instalments of the parental tax credit in a 70-day period that includes 31 March, the formula in subsection (7) is applied so that—
+
+- (a) instalments of the parental tax credit received in the first tax year are abated against the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for that tax year; and
+- (b) instalments of the parental tax credit received in the second tax year are abated against the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for that tax year.
+
+**Relationship with subject matter**
+
+(10) [Sections MD 14 to MD 16](#DLM1518559) (which relate to family credit abatement), with necessary modifications, apply to the calculation of the family credit abatement in subsection (7).
+
+amount, child, civil union partner, de facto partner, dependent child, entitlement period, family credit abatement, family scheme income, family tax credit, full-time earner, parental tax credit, principal caregiver, protected family tax credit, relationship period, spouse, tax credit, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section MF 4F: inserted, on 1 April 2018, by [section 55](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512409) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS43536"></a>
+
+#### MF 4G Calculation of instalments: 1 July 2018 to 31 March 2019
+
+**When this section applies**
+
+(1) This section applies for calculating the amount of an instalment by way of tax credit for the abating WFF tax credit for the period starting on 1 July 2018 and finishing on 31 March 2019.
+
+**Family tax credit formula: section MD 3**
+
+(2) The instalments for the relevant tax credit are calculated using, for the calculation of the family tax credit, the formula—
+
+prescribed amount × days ÷ 365.
+
+**Definition of items in formula**
+
+(3) The items in the formula in subsection (2) are defined in subsections (4) and (5).
+
+**Prescribed amount**
+
+(4) **Prescribed amount** is the sum of the following amounts:
+
+- (a) for the eldest dependent child for whom the person is a principal caregiver during the entitlement period, 1 of the following, as applicable:
+  - (i) $5,878, if the child is younger than 16:
+  - (ii) $5,878, if the child is 16 or older:
+- (b) for each dependent child for whom the person is a principal caregiver during the entitlement period, other than the eldest dependent child, 1 of the following, as applicable:
+  - (i) $4,745, if the child is younger than 13:
+  - (ii) $4,745, if the child is 13, 14, or 15:
+  - (iii) $4,745, if the child is 16 or older.
+
+**Days**
+
+(5) **Days** is the number of days in the entitlement period.
+
+**When another person cares for dependent child**
+
+(6) A family tax credit must be reduced in proportion to the time in the entitlement period that a dependent child spends in the exclusive care of another person who qualifies under [section MC 2](#DLM1518477) (Who qualifies for entitlements under family scheme?).
+
+**Family credit abatement formula: section MD 13**
+
+(7) The instalments for the relevant tax credit are calculated using, for the calculation of the family credit abatement, the formula—
+
+full-year abatement × days ÷ 365.
+
+**Definition of items in formula**
+
+(8) In the formula in subsection (7),—
+
+- (a) **full-year abatement** is,—
+  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $42,700, 25 cents for each complete dollar of the excess; or
+  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $42,700, 25 cents for each complete dollar of the excess:
+- (b) **days** is the number of days in the entitlement period, excluding the days of any calendar months in which the person receives protected family tax credit as described in [section MD 14](#DLM1518559) (Person receiving protected family tax credit).
+
+**When 70-day period includes 31 March**
+
+(9) If a person who qualifies under [section MC 2](#DLM1518477) receives instalments of the parental tax credit in a 70-day period that includes 31 March, the formula in subsection (7) is applied so that—
+
+- (a) instalments of the parental tax credit received in the first tax year are abated against the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for that tax year; and
+- (b) instalments of the parental tax credit received in the second tax year are abated against the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for that tax year.
+
+**Relationship with subject matter**
+
+(10) [Sections MD 14 to MD 16](#DLM1518559) (which relate to family credit abatement), with necessary modifications, apply to the calculation of the family credit abatement in subsection (7).
+
+amount, child, civil union partner, de facto partner, dependent child, entitlement period, family credit abatement, family scheme income, family tax credit, full-time earner, parental tax credit, principal caregiver, protected family tax credit, relationship period, spouse, tax credit, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section MF 4G: inserted, on 1 April 2018, by [section 55](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512409) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
 <a id="DLM1518593"></a>
 
 #### MF 5 Recovery of overpaid tax credit
@@ -77526,7 +77775,7 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 (1) The Governor-General may, by Order in Council,—
 
 - (a) increase the amounts in [section MD 3(4)(a)(i) and (b)(i) and (ii)](#DLM1518515) (Calculation of family tax credit) by amounts that—
-  - (i) correspond to the movement in the New Zealand Consumer Price Index that has not yet been taken into account by an increase:
+  - (i) correspond to the movement in the New Zealand Consumers Price Index that has not yet been taken into account by an increase:
   - (ii) are rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 - (ab) increase the amount in—
   - (i) [section MD 3(4)(a)(ii)](#DLM1518515) to equal the corresponding amount in section MD 3(4)(a)(i), if the amount in section MD 3(4)(a)(i) would otherwise be the greater:
@@ -77542,18 +77791,15 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 (2) An Order in Council under subsection (1)(a),—
 
 - (a) in the case of the first Order in Council made under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
-- (b) in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
+- (b) in the case of the second Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 July 2018 is 5% or more:
+- (c) in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
 
 **How movement in CPI determined**
 
-(2B) For the purposes of subsections (1)(a)(i) and (2)(a) and (b), a movement in the New Zealand Consumers Price Index over a period is determined by comparing the following numbers:
+(2B) For the purposes of subsections (1)(a)(i) and (2)(a), (b), and (c), a movement in the New Zealand Consumers Price Index over a period is determined by comparing the following numbers:
 
-- (a) the number that, when the period started, was the most recent quarterly index number of—
-  - (i) the New Zealand Consumers Price Index all groups, if the period starts before 29 April 2010; and
-  - (ii) the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products, if the period starts after 28 April 2010:
-- (b) the number that, when the period ended, was the most recent quarterly index number of—
-  - (i) the New Zealand Consumers Price Index all groups, if the period ends before 29 April 2010; and
-  - (ii) the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products, if the period ends after 28 April 2010.
+- (a) the number that, when the period started, was the most recent quarterly index number of the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products:
+- (b) the number that, when the period ended, was the most recent quarterly index number of the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products.
 
 **Order in Council under subsection (1)(ab)**
 
@@ -77584,19 +77830,18 @@ amount, family tax credit, in-work tax credit, minimum family tax credit, parent
 <details><summary>Amendment history</summary>
 
 - Section MF 7(1)(a): amended, on 24 May 2011, by [section 6(1)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
-- Section MF 7(1)(a): amended, on 24 October 2012 (applying for Working for Families entitlements for the 2014–15, 2015–16, 2016–17, and 2017–2018 tax years), by [section 3(1)](../2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md#DLM4767307) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80).
 - Section MF 7(1)(a): amended (with effect on 20 May 2010), on 28 May 2010, by [section 94(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(a): amended, on 1 April 2008, by [section 489(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7(1)(a)(i): amended (with effect on 1 October 2008), on 21 December 2010, by [section 114](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123534) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MF 7(1)(a)(i): replaced, on 1 April 2018, by [section 56(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(1)(ab): inserted, on 24 May 2011, by [section 6(2)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(1)(b): amended, on 1 April 2008, by [section 489(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 94(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(d): amended, on 1 April 2008, by [section 489(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7(2): amended, on 24 October 2012 (applying for Working for Families entitlements for the 2014–15, 2015–16, 2016–17, and 2017–2018 tax years), by [section 3(1)](../2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md#DLM4767307) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80).
-- Section MF 7(2)(a): amended (with effect from 1 April 2008), on 29 May 2008, by [section 35](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328076) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section MF 7(2B) heading: inserted (with effect on 29 April 2010), on 28 May 2010, by [section 94(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MF 7(2B): inserted (with effect on 29 April 2010), on 28 May 2010, by [section 94(5)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MF 7(2B): amended, on 24 October 2012 (applying for Working for Families entitlements for the 2014–15, 2015–16, 2016–17, and 2017–2018 tax years), by [section 3(1)](../2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md#DLM4767307) of the Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012 (2012 No 80).
+- Section MF 7(2)(a): replaced, on 1 April 2018, by [section 56(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2)(b): replaced, on 1 April 2018, by [section 56(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2)(c): inserted, on 1 April 2018, by [section 56(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2B) heading: replaced, on 1 April 2018, by [section 56(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2B): replaced, on 1 April 2018, by [section 56(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2C) heading: inserted, on 24 May 2011, by [section 6(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(2C): inserted, on 24 May 2011, by [section 6(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(4) heading: amended, on 1 April 2008, by [section 489(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -80295,6 +80540,13 @@ ICA company, imputation credit, imputation debit, life insurer, schedular income
 
 (1B) *\[Repealed\]*
 
+**Exclusion: refund after debit under section OB 41**
+
+(1C) Despite subsection (1), an ICA company has an imputation debit for a refundable tax credit arising in a tax year after a debit arises under [section OB 41](#DLM1518791), reduced by the lesser of—
+
+- (a) the debit under [section OB 41](#DLM1518791):
+- (b) the amount by which the refundable tax credit exceeds the total credits to the company’s imputation credit account, for amounts satisfying the company’s income tax liability, during the period from the date of the debit to the date on which the credit balance is to be determined under [sections RM 13](#DLM1520441) and [RM 14](#DLM1520443) (which relate to limits on refunds for ICA companies).
+
 **Table reference**
 
 (2) The imputation debit in subsection (1) is referred to in table O2: imputation debits, row 9 (refund of tax credit).
@@ -80318,6 +80570,8 @@ amount, ICA company, imputation debit, pay
 - Section OB 37(1)(c): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 198(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 37(1B) heading: repealed, on 1 April 2017, pursuant to [section 198(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 37(1B): repealed, on 1 April 2017, by [section 198(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OB 37(1C) heading: inserted, on 1 April 2018, by [section 169(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12332) (and see [section 169(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12332) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OB 37(1C): inserted, on 1 April 2018, by [section 169(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12332) (and see [section 169(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12332) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OB 37(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 393(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400949) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 37(3)(c): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 198(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OB 37 list of defined terms **FDPA company**: repealed, on 1 April 2017, by [section 198(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832568) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -86102,6 +86356,13 @@ ICA company, imputation credit, imputation debit, life insurer, schedular income
 
 (1B) *\[Repealed\]*
 
+**Exclusion: refund after debit under section OP 42**
+
+(1C) Despite subsection (1), a consolidated imputation group has an imputation debit for a refundable tax credit arising for a group company in a tax year after a debit arises under [section OP 42](#DLM1519499), reduced by the lesser of—
+
+- (a) the debit under [section OP 42](#DLM1519499):
+- (b) the amount by which the refundable tax credit exceeds the total credits to the group’s imputation credit account, for amounts satisfying the group’s income tax liability, during the period from the date of the debit to the date on which the credit balance is to be determined under [sections RM 13](#DLM1520441) and [RM 14](#DLM1520443) (which relate to limits on refunds for ICA companies).
+
 **Table reference**
 
 (2) The imputation debit in subsection (1) is referred to in table O20: imputation debits of consolidated imputation groups, row 9 (refund of tax credit).
@@ -86124,6 +86385,8 @@ amount, company, consolidated group, consolidated imputation group, dividend, im
 - Section OP 35(1)(c): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 236(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832618) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 35(1B) heading: repealed, on 1 April 2017, pursuant to [section 236(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832618) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 35(1B): repealed, on 1 April 2017, by [section 236(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832618) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section OP 35(1C) heading: inserted, on 1 April 2018, by [section 175(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12335) (and see [section 175(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12335) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section OP 35(1C): inserted, on 1 April 2018, by [section 175(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12335) (and see [section 175(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12335) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section OP 35(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 455(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401029) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 35(3)(c): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 236(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832618) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section OP 35 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 236(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832618) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -88625,11 +88888,17 @@ ask, Commissioner, corresponding income year, income statement, notify, pay, ret
 
 #### RA 14 Payment dates for provisional tax
 
-A person must pay their provisional tax for a tax year under [section RC 9](#DLM1519822) (Provisional tax payable in instalments) according to the relevant cycle of instalments set out in schedule 3, [part A](#DLM1523250), columns A to F (Payment of provisional tax and terminal tax).
+A person must pay their provisional tax for a tax year under [section RC 9](#DLM1519822) (Provisional tax payable in instalments) according to the relevant cycle of instalments set out in schedule 3, [part A](#DLM1523250), columns A to F1 (Payment of provisional tax and terminal tax).
 
 pay, provisional tax, tax year
 
 2004 No 35 s [MB 8(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RA 14: amended, on 1 April 2018, by [section 33(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912490) (and see [section 33(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912490) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1519761"></a>
 
@@ -89062,11 +89331,17 @@ amount of tax, Commissioner, Inland Revenue Acts
 
 **Instalment dates**
 
-(2) In this subpart, a reference to an instalment classified by the letters A to F is a reference to a date in the table in schedule 3, [part A](#DLM1523250) (Payment of provisional tax and terminal tax) on which an instalment of provisional tax is payable for an income year corresponding to a tax year.
+(2) In this subpart, a reference to an instalment classified by the alphanumeric designations A to F1 is a reference to a date in the table in schedule 3, [part A](#DLM1523250) (Payment of provisional tax and terminal tax) on which an instalment of provisional tax is payable for an income year corresponding to a tax year.
 
 amount, corresponding income year, income year, instalment date, pay, provisional tax, provisional tax rules, shortfall penalty, tax year, transitional year
 
 2004 No 35 s [MB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RC 1(2): amended, on 1 April 2018, by [section 34(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912491) (and see [section 34(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912491) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1519802"></a>
 
@@ -89177,6 +89452,25 @@ corresponding income year, final instalment, instalment date, pay, provisional t
 
 (5) The person may estimate their provisional tax liability for the tax year under [section RC 7](#DLM1519814).
 
+**AIM method**
+
+(5B) A person must use the AIM method under [section RC 7B](#LMS42723) to determine their provisional tax liability for the tax year (the **current tax year**), other than a transitional year, if the person—
+
+- (a) has chosen to use the AIM method for the current tax year on or before the first instalment date for them under the AIM method, and the current tax year is not a transitional year; and
+- (b) has an AIM-capable accounting system that is up-to-date for relevant tax law for the corresponding income year and for determinations under [section 91AAX](../1994/166-tax-administration-act-1994.md#LMS38235) of the Tax Administration Act 1994 for the corresponding income year; and
+- (c) has—
+  - (i) annual gross income of $5,000,000 or less for the tax year before the current tax year:
+  - (ii) annual gross income of $5,000,000 or less for the first tax year for which the person used the AIM method, and the Commissioner has approved under [section 15Z](../1994/166-tax-administration-act-1994.md#LMS38111) of the Tax Administration Act 1994 the person’s continued use of an AIM-capable accounting system for tax years in which the person has annual gross income of more than $5,000,000:
+  - (iii) a large business AIM-capable system; and
+- (d) has not been liable, in 1 of the last 4 tax years before the current tax year, for a shortfall penalty in relation to their use of the AIM method and an approved AIM provider’s AIM-capable accounting system; and
+- (e) has not returned tax liabilities using the AIM method with the sole purpose or effect of consistently, year-on-year, reducing their tax liabilities below the amounts of reasonably accurate assessments; and
+- (f) is not a member of a class of taxpayers that the Commissioner has determined, under [section 91AAY](../1994/166-tax-administration-act-1994.md#LMS38236) of the Tax Administration Act 1994, must not use the AIM method; and
+- (g) for the current tax year, has not failed more than twice to give the Commissioner information in the prescribed form, as provided by [section 45](../1994/166-tax-administration-act-1994.md#LMS38047) of the Tax Administration Act 1994.
+
+**AIM method: exception**
+
+(5C) A person who does not meet the requirements of subsection (5B) can not use the AIM method for the current tax year. If they can not use the AIM method for the current year because part-way through the corresponding income year the person stops meeting the requirements of subsection (5B), the person is treated as using the estimation method for the whole of the current tax year.
+
 **GST ratio method**
 
 (6) A person who is eligible under [section RC 16](#DLM1519846) and not excluded by [section RC 17](#DLM1519848) may choose to use a goods and services tax (GST) ratio under [section RC 8](#DLM1519816) to determine their provisional tax liability for the tax year.
@@ -89189,7 +89483,7 @@ corresponding income year, final instalment, instalment date, pay, provisional t
 
 (8) A person who carries on a business of providing life insurance and who is liable for income tax under the life insurance rules, must at the time they determine their provisional tax liability provide the Commissioner with details of the calculation of that liability. In particular, they must detail the extent to which the amount of provisional tax relates to the policyholder base.
 
-amount, business, Commissioner, corresponding income year, GST ratio, income tax, instalment date, life insurance, life insurance rules, notify, pay, policyholder base, provisional tax, residual income tax, return of income, tax year
+AIM-capable accounting system, amount, annual gross income, business, Commissioner, corresponding income year, GST ratio, income tax, instalment date, large business AIM-capable system, life insurance, life insurance rules, notify, pay, policyholder base, provisional tax, residual income tax, return of income, shortfall penalty, tax year, taxpayer, transitional year
 
 2004 No 35 s [MB 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -89198,6 +89492,16 @@ amount, business, Commissioner, corresponding income year, GST ratio, income tax
 - Section RC 5(4): amended (with effect on 1 October 2010), on 21 December 2010, by [section 121](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425649) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 5(4): amended, on 1 October 2010, by [section 25](../2010/27-taxation-budget-measures-act-2010.md#DLM2981043) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 5(4): amended, on 1 October 2008, by [section 39](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328080) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RC 5(5B) heading: inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5(5B): inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5(5C) heading: inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5(5C): inserted, on 1 April 2018, by [section 35(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 5 list of defined terms **AIM-capable accounting system**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms **annual gross income**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms **large business AIM-capable system**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms **shortfall penalty**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms **taxpayer**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
+- Section RC 5 list of defined terms **transitional year**: inserted, on 1 April 2018, by [section 35(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) (and see [section 35(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912492) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3)
 
 </details>
 
@@ -89287,6 +89591,44 @@ amount, Commissioner, corresponding income year, GST ratio, inform, instalment d
 - Section RC 7 list of defined terms **inform**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 7 list of defined terms **qualifying event**: repealed, on 6 October 2009, by [section 499(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 7 list of defined terms **self-assessed adverse event**: repealed, on 6 October 2009, by [section 499(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="LMS42723"></a>
+
+#### RC 7B AIM method
+
+**When this section applies**
+
+(1) This section applies to—
+
+- (a) a person who meets the requirements of [section RC 5(5B)](#DLM1519810); and
+- (b) the calculation of the amount of provisional tax payable for a tax year, other than a transitional year, under the AIM method.
+
+**AIM method**
+
+(2) A person must use an AIM-capable accounting system for the calculation of provisional tax payable for a tax year.
+
+**Meaning of AIM-capable accounting system**
+
+(3) **AIM-capable accounting system** means a double-entry accounting system that is an approved AIM provider’s product, and uses a core software package from an approved AIM provider, if the system has the following features:
+
+- (a) a core software accounting package and connected packages that provide the ability to—
+  - (i) generate and keep comprehensive financial accounts, including accounting income and expenditure, ledger accounts, trial balances, bank account reconciliations, and journals, on an on-demand basis, in accordance with good accounting and tax practice; and
+  - (ii) calculate tax liabilities for the tax year using tax adjustments for the financial accounts, in accordance with a determination under [section 91AAX](../1994/166-tax-administration-act-1994.md#LMS38235) of the Tax Administration Act 1994(a **section 91AAX determination**), and using tax rates under a section 91AAX determination; and
+  - (iii) for amounts for which there is no tax adjustment under a [section 91AAX](../1994/166-tax-administration-act-1994.md#LMS38235) determination, calculate tax liabilities for the tax year using tax rates under a section 91AAX determination, and using tax adjustments for the financial accounts that result in reasonably accurate assessments of tax liabilities for a person; and
+  - (iv) recalculate all financial accounts and tax liabilities, if retrospective adjustments are required for the year to date; and
+  - (v) produce reports and other information as required by the Commissioner, in formats prescribed by the Commissioner; and
+- (b) electronic communication facilities for—
+  - (i) giving information in the form prescribed by the Commissioner; and
+  - (ii) sending and receiving messages and notifications; and
+- (c) help documentation for end-users and their tax agents on the use of the package, with ongoing support provided by the approved AIM provider on the use of the package.
+
+AIM-capable accounting system, approved AIM provider, Commissioner, person, provisional tax, tax agent, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section RC 7B: inserted, on 1 April 2018, by [section 36(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912493) (and see [section 36(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912493) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -89412,8 +89754,17 @@ amount, assessment, base amount, Commissioner, corresponding income year, GST, G
 - (b) to a person with an initial provisional tax liability who—
   - (i) pays GST on a 6-monthly basis; or
   - (ii) pays GST on a monthly or 2-monthly basis, and starts a taxable activity within 30 days before the date of instalment B in their corresponding income year:
+- (bb) to a person that uses the AIM method for the tax year:
 - (c) to a person liable to pay provisional tax who has not provided a return of income for the preceding tax year, and whose residual income tax for the tax year before the preceding tax year was $2,500 or less:
 - (d) in a transitional year.
+
+**AIM method**
+
+(4B) A person liable to pay provisional tax who uses the AIM method for the current tax year must pay provisional tax—
+
+- (a) if the person is not registered for GST, or has a 6-month taxable period under [section 15](../1985/141-goods-and-services-tax-act-1985.md#DLM83096) of the Goods and Services Tax Act 1985, on the 6 instalment dates in the months set out in schedule 3, [part A](#DLM1523250), columns A, B, C, D, E, and F for their balance date. The amount of each instalment is provided by [section RC 10B](#LMS42733); or
+- (b) if the person has a 2-month taxable period under [section 15](../1985/141-goods-and-services-tax-act-1985.md#DLM83096) of the Goods and Services Tax Act 1985, on the group of 6 instalment dates in the months set out in either schedule 3, [part A](#DLM1523250), columns A, B, C, D, E, and F or in schedule 3, part A, columns A1, B1, C1, D1, E1, and F1 that corresponds to the due dates for their GST returns. The amount of each instalment is provided by [section RC 10B](#LMS42733); or
+- (c) if the person has a 1-month taxable period under [section 15](../1985/141-goods-and-services-tax-act-1985.md#DLM83096) of the Goods and Services Tax Act 1985, on the 12 instalment dates in the months set out in schedule 3, [part A](#DLM1523250), columns A to F1 for their corresponding income year. The amount of each instalment is provided by [section RC 10B](#LMS42733).
 
 **Provisional tax when GST paid on 6-monthly basis**
 
@@ -89421,7 +89772,7 @@ amount, assessment, base amount, Commissioner, corresponding income year, GST, G
 
 **Provisional tax determined using GST ratio**
 
-(6) A person liable to pay provisional tax who uses a GST ratio to determine the amount of provisional tax payable for a tax year, must pay provisional tax on the 6 ratio instalment dates in the months set out in schedule 3, [part A](#DLM1523250), columns A to F for their corresponding income year. The amount of each instalment is calculated under [section RC 11](#DLM1519833).
+(6) A person liable to pay provisional tax who uses a GST ratio to determine the amount of provisional tax payable for a tax year, must pay provisional tax on the 6 ratio instalment dates in the months set out in schedule 3, [part A](#DLM1523250), columns A, B, C, D, E, and F for their corresponding income year. The amount of each instalment is calculated under [section RC 11](#DLM1519833).
 
 **Changing calculation method**
 
@@ -89459,6 +89810,10 @@ amount, corresponding income year, final instalment, GST, GST ratio, initial pro
 
 <details><summary>Amendment history</summary>
 
+- Section RC 9(4)(bb): inserted, on 1 April 2018, by [section 37(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) (and see [section 37(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 9(4B) heading: inserted, on 1 April 2018, by [section 37(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) (and see [section 37(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 9(4B): inserted, on 1 April 2018, by [section 37(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) (and see [section 37(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RC 9(6): amended, on 1 April 2018, by [section 37(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) (and see [section 37(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912496) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RC 9(7): amended, on 1 April 2008, by [section 529(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172908) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 9(9): amended, on 1 April 2008, by [section 529(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172908) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 9(9)(b)(ii): substituted, on 1 April 2008, by [section 529(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172908) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -89471,8 +89826,10 @@ amount, corresponding income year, final instalment, GST, GST ratio, initial pro
 | --- | --- | --- | --- | --- | --- | --- |
 | Standard [RC 5(2), (3)](#DLM1519810) |  | [RC 6](#DLM1519812) | 3: [RC 9(3)](#DLM1519822) | B, D, F | [RC 10](#DLM1519824) | [120KBB](../1994/166-tax-administration-act-1994.md#DLM7227374), [120KE(1), (2)](../1994/166-tax-administration-act-1994.md#DLM355315) |
 | Estimation [RC 5(5)](#DLM1519810) |  | [RC 7](#DLM1519814) | 3: [RC 9(3)](#DLM1519822) | B, D, F | [RC 10](#DLM1519824) | [120KB](../1994/166-tax-administration-act-1994.md#DLM355312) |
-| GST ratio [RC 5(6)](#DLM1519810) | 1 month | [RC 8](#DLM1519816) | 6: [RC 9(6)](#DLM1519822) | A to F | [RC 11](#DLM1519833) | [120KE(3)](../1994/166-tax-administration-act-1994.md#DLM355315), [139C](../1994/166-tax-administration-act-1994.md#DLM356158) |
-|  | 2 month | [RC 8](#DLM1519816) | 6: [RC 9(6)](#DLM1519822) | A to F | [RC 11](#DLM1519833) | [120KE(3)](../1994/166-tax-administration-act-1994.md#DLM355315), [139C](../1994/166-tax-administration-act-1994.md#DLM356158) |
+| AIM | 2 month | [RC 7B](#LMS42723) | 6: [RC 9(4B)(a) and (b)](#DLM1519822) | A, B, C, D, E, and F, or A1, B1, C1, D1, E1, F1 | [RC 10B](#LMS42733) | [120KBC](../1994/166-tax-administration-act-1994.md#LMS38159) |
+| [RC 5(5B)](#DLM1519810) | 1 month | [RC 7B](#LMS42723) | 12: [RC 9(4B)(c)](#DLM1519822) | A to F1 | [RC 10B](#LMS42733) | [120KBC](../1994/166-tax-administration-act-1994.md#LMS38159) |
+| GST ratio [RC 5(6)](#DLM1519810) | 1 month | [RC 8](#DLM1519816) | 6: [RC 9(6)](#DLM1519822) | A, B, C, D, E, and F | [RC 11](#DLM1519833) | [120KE(3)](../1994/166-tax-administration-act-1994.md#DLM355315), [139C](../1994/166-tax-administration-act-1994.md#DLM356158) |
+|  | 2 month | [RC 8](#DLM1519816) | 6: [RC 9(6)](#DLM1519822) | A, B, C, D, E, and F | [RC 11](#DLM1519833) | [120KE(3)](../1994/166-tax-administration-act-1994.md#DLM355315), [139C](../1994/166-tax-administration-act-1994.md#DLM356158) |
 | GST 6-month [RC 9(4)](#DLM1519822) | standard | [RC 6](#DLM1519812) | 2: [RC 9(5)](#DLM1519822) | C and F | [RC 11](#DLM1519833) | [120KE(1)](../1994/166-tax-administration-act-1994.md#DLM355315) |
 |  | estimation | [RC 7](#DLM1519814) | 2: [RC 9(5)](#DLM1519822) | C and F | [RC 11](#DLM1519833) | [120KB](../1994/166-tax-administration-act-1994.md#DLM355312) |
 | **Categories**: exceptional |  |  |  |  |  |  |
@@ -89488,6 +89845,8 @@ amount, corresponding income year, final instalment, GST, GST ratio, initial pro
 
 <details><summary>Amendment history</summary>
 
+- Table R1: amended, on 1 April 2018, by [section 38(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034416) (and see [section 38(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034416) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Table R1: amended, on 1 April 2018, by [section 38(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034416) (and see [section 38(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034416) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Table R1: amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 85(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912592) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
@@ -89540,6 +89899,20 @@ amount, balance date, initial provisional tax liability, pay, provisional tax, r
 - Section RC 10(3)(a)(ii): amended (with effect on 1 October 2010), on 21 December 2010, by [section 123(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425651) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 10(3)(a)(ii): amended, on 1 October 2010, by [section 27(b)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981045) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 10(3)(a)(ii): amended, on 1 October 2008, by [section 41(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328082) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+</details>
+
+<a id="LMS42733"></a>
+
+#### RC 10B Calculating amount of instalment for periods using AIM method
+
+For a person who uses the AIM method, the amount of provisional tax payable on an instalment date for a tax year is the amount calculated using an AIM-capable accounting system for the 2-monthly or monthly period given by schedule 3, [part AB](#LMS42767) (Payment of provisional tax and terminal tax) for the applicable instalment date.
+
+AIM-capable accounting system, instalment date, person, provisional tax
+
+<details><summary>Amendment history</summary>
+
+- Section RC 10B: inserted, on 1 April 2018, by [section 39(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912498) (and see [section 39(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912498) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 
 </details>
 
@@ -90057,11 +90430,17 @@ amount, final instalment, instalment date, pay, provisional tax, tax year, trans
 
 **Adjustment if required**
 
-(2) For a period or part period before the start of the new income year, the person must apply the GST ratio under [section RC 11](#DLM1519833) on whichever dates of instalments A to F for their corresponding income year occur in the transitional year.
+(2) For a period or part period before the start of the new income year, the person must apply the GST ratio under [section RC 11](#DLM1519833) on whichever dates of instalments A, B, C, D, E, and F for their corresponding income year occur in the transitional year.
 
 corresponding income year, GST ratio, income year, pay, provisional tax, transitional year
 
 2004 No 35 s [MB 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RC 24(2): amended, on 1 April 2018, by [section 40(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912501) (and see [section 40(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912501) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1519888"></a>
 
@@ -90443,6 +90822,40 @@ amount, amount of tax, associated person, Commissioner, income, notice, notify, 
 amount, Commissioner, company, further income tax, ICA company, pay, provisional tax
 
 2004 No 35 s [MB 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="LMS43935"></a>
+
+#### RC 35B Treatment of overpaid provisional tax instalments calculated using AIM method
+
+**When this section applies**
+
+(1) This section applies for the purposes of [sections RC 5(5B)](#DLM1519810), [RC 7B](#LMS42723), [RC 9(4B)](#DLM1519822), [RC 10B](#LMS42733), and [RM 6B](#LMS42738) (Refunds for overpaid AIM method instalments) when—
+
+- (a) a company uses the AIM method to calculate and pay a provisional tax liability; and
+- (b) the amount of an instalment of provisional tax is overpaid.
+
+**Overpaid amounts credited to shareholders**
+
+(2) The company may ask the Commissioner to credit the overpaid amount to the account of a shareholder of the company, treating the amount as—
+
+- (a) an amount transferred for the purposes of [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 as provided by [section 120LB](../1994/166-tax-administration-act-1994.md#LMS38166) of that Act:
+- (b) a refund of income tax paid to the company for the purposes of [section OB 32](#DLM1518766) (ICA refund of income tax).
+
+**Maximum amount**
+
+(3) The amount that may be credited under subsection (2) must be no more than the least of the following:
+
+- (a) an amount chosen by the company; and
+- (b) the amount of the shareholder’s residual income tax for the relevant tax year less the amount of any tax credit that the shareholder has under [section LB 2](#DLM1517917) (Tax credits for provisional tax payments) for the tax year, treating a negative amount as zero; and
+- (c) the amount of the company’s tax credit under [section LB 2](#DLM1517917) for the relevant tax year less the amount of the company’s residual income tax for the tax year, treating a negative amount as zero.
+
+amount, Commissioner, company, income tax, pay, provisional tax, residual income tax, shareholder, tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section RC 35B: inserted, on 1 April 2018, by [section 185(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12342) (and see [section 185(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12342) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 ### Disaster relief
 
@@ -90975,17 +91388,14 @@ accommodation, amount, employee, employer, employment, pay, pay period, PAYE inc
   - (i) as a bonus, gratuity, or share of profits; or
   - (ii) as a redundancy payment; or
   - (iii) when the person retires from employment; or
-  - (iv) as a result of a retrospective increase in salary or wages, but only to the extent described in subsection (2); and
+  - (iv) as a result of a retrospective increase in salary or wages, but only to the extent to which it accrues from the start of the increase until the start of the first pay period in which the increase is included in salary or wages; and
 - (bb) includes a benefit under [section CE 2(2) or (4)](#DLM1512781) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under [section RD 7B](#DLM7269557) to withhold an amount of tax; and
 - (c) includes an amount of income that a person derives under [section CE 9](#DLM1512805) (Restrictive covenants) or [CE 10](#DLM1512809) (Exit inducements) if the income is derived in connection with an employment relationship between the person and the person who paid the amount; and
 - (d) does not include a payment of exempt income.
 
 **Limit on retrospective increase in salary or wages**
 
-(2) A payment described in subsection (1)(b)(iv) is included in extra pay only to the extent to which,—
-
-- (a) it accrues from the start of the increase until the start of the first pay period in which the increase is included in salary or wages; and
-- (b) when a week ends with a Saturday, the total of the increase for the week, and of the salary or wages for the week excluding the increase, and of any other salary or wages that the person earns for the week, is more than $4.
+(2) *\[Repealed\]*
 
 **Remedial payments for certain entitlements**
 
@@ -91012,7 +91422,10 @@ amount, amount of tax, employment, exempt income, income, pay, pay period, salar
 
 <details><summary>Amendment history</summary>
 
+- Section RD 7(1)(b)(iv): replaced, on 1 April 2018, by [section 193(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175442) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(1)(bb): inserted, on 1 April 2017, by [section 56(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065) (and see [section 56(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7(2) heading: repealed, on 1 April 2018, pursuant to [section 193(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175442) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7(2): repealed, on 1 April 2018, by [section 193(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175442) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(3) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(3): inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(4) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -91208,6 +91621,20 @@ amount of tax, company, non-resident contractor, non-resident entertainer, notif
 
 </details>
 
+<a id="LMS43941"></a>
+
+#### RD 10C Calculating amounts of tax following changes to rates or thresholds
+
+When a change occurs to a rate or threshold in this Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) affecting the amount of tax for a PAYE income payment, the calculation of the amount of tax must be made using the rate applying on the day on which the PAYE income payment is paid or is otherwise under this Act treated as paid.
+
+amount of tax, pay, PAYE income payment
+
+<details><summary>Amendment history</summary>
+
+- Section RD 10C: inserted, on 1 April 2018, by [section 200](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175448) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 <a id="DLM1519963"></a>
 
 #### RD 11 Reduction in certain circumstances
@@ -91276,31 +91703,51 @@ amount of tax, casual agricultural employee, election-day worker, employee, empl
 
 <a id="DLM1519968"></a>
 
-#### RD 13 Advance payments of salary or wages
+#### RD 13 Advance payments
 
-**When this section applies: increase in amount of tax**
+**When this section applies**
 
-(1) This section applies when—
+(1) This section applies when an employee receives from their employer—
 
-- (a) an employee receives from an employer a payment of salary or wages referred to in [section RA 5(1)(a) and (c)](#DLM1519735) (Tax obligations for employment-related taxes); and
-- (b) the amount of tax under [schedule 2](#DLM1523232) (Basic tax rates for PAYE income payments) for all or part of the payment is increased; and
-- (c) the payment is made before the date of the increase.
+- (a) an advance payment of salary or wages referred to in [section RA 5(1)(a) and (c)](#DLM1519735) (Tax obligations for employment-related taxes):
+- (b) an amount of holiday pay that is paid—
+  - (i) in a lump sum before the employee takes their holiday; and
+  - (ii) when the employee’s employment is continuing.
 
-**When this section applies: becoming subject to PAYE rules**
+**Employers’ elections**
 
-(2) This section also applies when all or part of a payment of salary or wages becomes subject to the PAYE rules, but the payment is made before the date on which it becomes subject to the rules.
+(2) The employer may choose to treat the amount as—
 
-**Addition to amount of tax for next payment**
+- (a) an extra pay; or
+- (b) a lump sum paid and spread over the pay period or periods to which it relates.
 
-(3) The amount of the difference caused by the increase referred to in subsection (1)(b) is added to the amount of tax for the next payment of salary or wages made by the employer to the employee.
+**Choosing to treat amounts as lump sum payments**
 
-amount of tax, employee, employer, pay, PAYE rules, salary or wages
+(3) Subsections (4) and (5) apply when an employer chooses under subsection (2)(b) to treat the amount as a lump sum.
 
-2004 No 35 s [NC 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+**Calculating amounts of tax for lump sum payments**
+
+(4) The amount of tax for the lump sum payment is determined by—
+
+- (a) apportioning the lump sum to the pay period or pay periods to which it relates based on the employee’s usual hours of work; and
+- (b) calculating the amount of tax for each portion of the lump sum, treating the portion as if it were the only payment of salary or wages paid by the employer to the employee for the particular pay period; and
+- (c) adding together the amounts of tax for each portion.
+
+**Calculating amounts of tax for salary or wages**
+
+(5) The amount of tax for a payment of salary or wages for a pay period referred to in subsection (4)(a) that is made after the payment of the lump sum is found by—
+
+- (a) adding together—
+  - (i) the amount of the payment of salary or wages for the pay period; and
+  - (ii) the portion of the lump sum that relates to the pay period as determined under subsection (4)(a); and
+- (b) calculating the amount of tax that must be withheld for the total amount referred to in paragraph (a), treating that amount as if it were a single payment of salary or wages paid by the employer to the employee for the pay period; and
+- (c) subtracting the amount of tax for the portion of the lump sum that relates to the pay period as described in subsection (4)(b).
+
+amount, amount of tax, employee, employer, employment, extra pay, pay, pay period, salary or wages
 
 <details><summary>Amendment history</summary>
 
-- Section RD 13(1)(a): substituted (with effect on 1 April 2008) on 6 October 2009, by [section 509(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 13: replaced, on 1 April 2018, by [section 202](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175454) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -91328,38 +91775,13 @@ employee, employer, employer monthly schedule, pay period, PAYE income payment, 
 
 #### RD 14 Changes to tax rates for salary or wages
 
-**When subsection (2) applies**
+<details><summary>Amendment history</summary>
 
-(1) Subsection (2) applies when a change occurs to the amounts of tax for PAYE income payments set out in [schedule 2](#DLM1523232) (Basic tax rates for PAYE income payments).
+- Section RD 14: repealed, on 1 April 2018, by [section 204](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175458) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
-**Determining amount of tax**
+</details>
 
-(2) The amount of tax for a payment of salary or wages for the pay period in which the change occurs is determined as follows:
-
-- (a) for a pay period of 1 month or less, the amount of tax for the full payment for the pay period is the altered amount:
-- (b) for a pay period of more than 1 month, the amount of tax is determined on the basis set out in [schedule 2](#DLM1523232), clause 2, by—
-  - (i) determining the proportionate parts of the payment before and after the change; and
-  - (ii) calculating each part of the relevant amount of tax; and
-  - (iii) adding together the relevant amounts of tax.
-
-**When subsection (4) applies**
-
-(3) Subsection (4) applies for a week when—
-
-- (a) a change occurs to the amounts of tax for PAYE income payments set out in [schedule 2](#DLM1523232); and
-- (b) an employee receives more than 1 payment of salary or wages for the week as described in [section RD 12](#DLM1519966).
-
-**Determining amount of tax**
-
-(4) The total amount of tax for all payments of salary or wages for the week in which the change occurs is the amount determined under [section RD 12](#DLM1519966).
-
-**Later payment for earlier services**
-
-(5) The amount of tax for a payment of salary or wages made after the date of the change for a pay period ending before the date in relation to services provided before the date must be calculated using the basic amounts of tax for PAYE income payments applicable in the pay period or week.
-
-amount of tax, employee, pay, pay period, PAYE income payment, salary or wages
-
-2004 No 35 s [NC 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1519972"></a>
 
@@ -93331,6 +93753,23 @@ amount, amount of tax, defined benefit fund, employer, employer's superannuation
 <details><summary>Amendment history</summary>
 
 - Section RD 67: replaced (with effect on 1 April 2012), on 2 November 2012, by [section 142](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985911) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
+<a id="LMS43948"></a>
+
+#### RD 67B Calculating amounts of tax following changes to rates or thresholds
+
+When a change occurs to a rate or threshold in this Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) affecting the amount of tax for an employer’s superannuation cash contribution, the calculation of the amount of tax must be made using the rate applying on—
+
+- (a) the day on which the PAYE income payment to which the contribution relates is paid or is otherwise under this Act treated as paid; or
+- (b) for a contribution that is not tied to a particular PAYE income payment, the day on which the contribution is paid.
+
+amount of tax, employer’s superannuation cash contribution, pay, PAYE income payment
+
+<details><summary>Amendment history</summary>
+
+- Section RD 67B: inserted, on 1 April 2018, by [section 217](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175468) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -96546,6 +96985,35 @@ amount of tax, Commissioner, income statement, refundable tax credit
 
 *\[Repealed\]*
 
+<a id="LMS42738"></a>
+
+#### RM 6B Refunds for overpaid AIM method instalments
+
+**Refund**
+
+(1) The Commissioner must refund to a person the amount given by the formula in subsection (2), if the person uses the AIM method for a tax year and gives the Commissioner the required information in the form prescribed under [section 45](../1994/166-tax-administration-act-1994.md#LMS38047) of the Tax Administration Act 1994 (the **form**).
+
+**Formula**
+
+(2) For the purposes of subsection (1) the refund amount is—
+
+> AIM payments year to date − AIM year to date.
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **AIM payments year to date** means the amount of provisional tax paid by the person for the tax year on and before the last day of the instalment period that the form relates to:
+- (b) **AIM year to date** means the amount of provisional tax liability that the person would have if the AIM method was applied for the period starting at the beginning of the tax year and finishing on the last day of the instalment period that the form relates to.
+
+Commissioner, instalment date, provisional tax, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section RM 6B: inserted, on 1 April 2018, by [section 41(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912502) (and see [section 41(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912502) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
+
 <a id="DLM1520426"></a>
 
 #### RM 7 Refunds to PAYE intermediaries
@@ -96769,8 +97237,8 @@ amount, apply, ask, Commissioner, instalment date, pay, provisional tax, request
 
 (1) This section applies when an ICA company is entitled to—
 
-- (a) a refund of income tax under [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422); or
-- (b) transfer an amount under [section RC 32](#DLM1519904) (Wholly-owned groups of companies).
+- (a) a refund of income tax under [sections RM 2](#DLM1520416), [RM 4](#DLM1520420), and [RM 5](#DLM1520422), other than a refund of provisional tax paid under the AIM method; or
+- (b) transfer an amount under [section RC 32](#DLM1519904) (Wholly-owned groups of companies), other than a transfer of provisional tax paid under the AIM method.
 
 **Amount of refund or transfer limited**
 
@@ -96793,7 +97261,9 @@ amount, annual ICA return, ICA company, imputation credit account, income tax, t
 
 <details><summary>Amendment history</summary>
 
+- Section RM 13(1)(a): amended, on 1 April 2018, by [section 42(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034417) (and see [section 42(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034417) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RM 13(1)(a): amended (with effect on 1 April 2013), on 17 July 2013, by [section 91](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166036) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 13(1)(b): amended, on 1 April 2018, by [section 42(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034417) (and see [section 42(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034417) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RM 13(3) heading: replaced, on 30 March 2017, by [section 283](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832698) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section RM 13(3): replaced, on 30 March 2017, by [section 283](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832698) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 
@@ -96827,9 +97297,23 @@ amount, company, ICA company, imputation credit account, tax year
 
 (2) A credit balance is treated as increased by an amount equal to a debit to the company’s imputation credit account under [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity) arising after a credit is made to the company’s imputation credit account for an amount that has satisfied the company’s income tax liability for the tax year and before the date on which the credit balance is to be determined under [sections RM 13](#DLM1520441) and [RM 14](#DLM1520443).
 
+**Credit balance increased: refund after debit under section OB 41**
+
+(3) For a company that has a refundable tax credit for a tax year after a debit to the company’s imputation credit account arises under [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity), a credit balance for the tax year is increased by an amount equal to the lesser of—
+
+- (a) the debit under [section OB 41](#DLM1518791):
+- (b) the amount by which the refundable tax credit exceeds the total credits to the company’s imputation credit account, for amounts satisfying the company’s income tax liability, during the period from the date of the debit to the date on which the credit balance is to be determined under [sections RM 13](#DLM1520441) and [RM 14](#DLM1520443).
+
 amount, company, imputation credit account, income tax liability, tax year
 
-2004 No 35 s [MD 2(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 [s MD 2(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- RM 15(3) heading: inserted, on 1 April 2018, by [section 234](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12353) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- RM 15(3): inserted, on 1 April 2018, by [section 234](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12353) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1520447"></a>
 
@@ -97569,7 +98053,7 @@ employee, employer, ESCT rules, pay period, PAYE intermediary
 
 (1) A person (**person A**) may ask a person who maintains a tax pooling account to act as a tax pooling intermediary between person A and the Commissioner in using funds in the tax pooling account to meet an obligation of person A to pay—
 
-- (a) provisional tax:
+- (a) provisional tax other than under the AIM method:
 - (b) terminal tax:
 - (c) an increased amount of tax described in [section RP 17B(3)](#DLM2630341):
 - (d) interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on an increased amount of tax described in [section RP 17B(3)](#DLM2630341).
@@ -97592,6 +98076,7 @@ amount, ask, Commissioner, company, group of companies, intermediary, provisiona
 - Section RP 17: amended (with effect on 1 April 2009), on 6 October 2009, by [section 550](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401110) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 17(1) heading: inserted, on 29 August 2011, by [section 125(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819726) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17(1): replaced (with effect on 3 July 2014), on 24 February 2016, by [section 229](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391846) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 17(1)(a): amended, on 1 April 2018, by [section 43(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912506) (and see [section 43(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912506) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RP 17(2) heading: added, on 29 August 2011, by [section 125(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819726) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17(2): added, on 29 August 2011, by [section 125(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819726) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17 list of defined terms **amount**: inserted, on 29 August 2011, by [section 125(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819726) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -97613,7 +98098,7 @@ amount, ask, Commissioner, company, group of companies, intermediary, provisiona
 
 (2) An amount held in a tax pooling account on behalf of a person may be refunded, transferred, sold, or used to satisfy a person’s liability for—
 
-- (a) provisional tax:
+- (a) provisional tax other than under the AIM method:
 - (b) terminal tax:
 - (c) an increased amount of tax described in subsection (3):
 - (d) interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on an increased amount of tax described in subsection (3).
@@ -97642,7 +98127,7 @@ amount, ask, Commissioner, company, group of companies, intermediary, provisiona
 
 **Transfers for provisional tax or terminal tax**
 
-(4) A person who chooses to use funds in a tax pooling account to satisfy an obligation for provisional tax or terminal tax for a tax year may ask the tax pooling intermediary to arrange the transfer of an amount to their tax account with the Commissioner as follows:
+(4) A person who chooses to use funds in a tax pooling account to satisfy an obligation for provisional tax other than under the AIM method or terminal tax for a tax year may ask the tax pooling intermediary to arrange the transfer of an amount to their tax account with the Commissioner as follows:
 
 - (a) on or before the date that is 75 days after their terminal tax date for the tax year unless paragraph (b) or (c) applies:
 - (b) on or before the date that is 76 days after their terminal tax date for the tax year if—
@@ -97713,12 +98198,14 @@ amount, amount of tax, apply, ask, assessment, balance date, Commissioner, corre
 
 - Section RP 17B: inserted, on 6 October 2009, by [section 551](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401111) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 17B(2): replaced (with effect on 3 July 2014), on 24 February 2016, by [section 230(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 17B(2)(a): amended, on 1 April 2018, by [section 44(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912507) (and see [section 44(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912507) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RP 17B(3)(ab): inserted, on 29 August 2011, by [section 126(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(3)(ac): inserted, on 29 August 2011, by [section 126(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(3)(bb): inserted (with effect on 3 July 2014), on 24 February 2016, by [section 230(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(3)(c): amended, on 29 August 2011, by [section 126(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4) heading: substituted, on 29 August 2011, pursuant to [section 126(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4): substituted, on 29 August 2011, by [section 126(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B(4): amended, on 1 April 2018, by [section 44(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912507) (and see [section 44(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912507) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RP 17B(4B) heading: inserted, on 29 August 2011, by [section 126(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4B): inserted, on 29 August 2011, by [section 126(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(5) heading: replaced (with effect on 3 July 2014), on 24 February 2016, by [section 230(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -97878,7 +98365,7 @@ amount, apply, Commissioner, income tax, intermediary, pay, provisional tax, pro
 
 (1) This section applies to a person who—
 
-- (a) expects to have an income tax or provisional tax liability for a tax year; and
+- (a) expects to have an income tax or provisional tax liability other than under the AIM method for a tax year; and
 - (b) has acquired funds in a tax pooling account other than by depositing them on their own account; and
 - (c) has not yet filed a return of income in relation to the liability for the tax year.
 
@@ -97891,11 +98378,11 @@ amount, apply, Commissioner, income tax, intermediary, pay, provisional tax, pro
 (3) At the time of making the request, the person must—
 
 - (a) for an income tax liability, have met all their return filing requirements for earlier tax years:
-- (b) for a provisional tax liability, have met all their obligations under the provisional tax rules for the tax year.
+- (b) for a provisional tax liability other than under the AIM method, have met all their obligations under the provisional tax rules for the tax year.
 
 **Effective date of transfer**
 
-(4) The effective date that the person nominates for the transfer of funds must correspond to the relevant instalment date set out in [schedule 3](#DLM1523249), part A (Payment of provisional tax and terminal tax).
+(4) The effective date that the person nominates for the transfer of funds must correspond to the relevant instalment date set out in schedule 3, [part A](#DLM1523250) (Payment of provisional tax and terminal tax).
 
 **Refunds**
 
@@ -97917,6 +98404,8 @@ amount, apply, Commissioner, instalment date, provisional tax, provisional tax r
 <details><summary>Amendment history</summary>
 
 - Section RP 19B: inserted, on 29 August 2011, by [section 128](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388864) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 19B(1)(a): amended, on 1 April 2018, by [section 45(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912508) (and see [section 45(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912508) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RP 19B(3)(b): amended, on 1 April 2018, by [section 45(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912508) (and see [section 45(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912508) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RP 19B(5): replaced (with effect on 3 July 2014), on 24 February 2016, by [section 232](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391849) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 19B(5)(b): amended, on 2 June 2016, by [section 67(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516078) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 19B list of defined terms **apply**: inserted, on 2 June 2016, by [section 67(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516078) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -98557,6 +99046,8 @@ In this Act, unless the context requires otherwise,—
 
 **agricultural, horticultural, or viticultural company** means a company that carries on a business that comprises or includes performing any work or rendering a service set out in schedule 4, [part C](#DLM1523264), clause 1(b) (Standard rates of tax for schedular payments)
 
+**AIM-capable accounting system** is defined in [section RC 7B](#LMS42723) (AIM method)
+
 **air transport from New Zealand** is defined in [section CW 56(3)](#DLM1513300) (Non-resident aircraft operators) for the purposes of that section
 
 **aircraft engine** means—
@@ -98680,6 +99171,8 @@ In this Act, unless the context requires otherwise,—
 **annual total deduction** is defined in [section BC 3](#DLM1512336) (Annual total deduction)
 
 **apply**, for a mode of communication, has the meaning set out in [section 14C](../1994/166-tax-administration-act-1994.md#DLM350165) of the Tax Administration Act 1994
+
+**approved AIM provider** means a person that the Commissioner has approved as an approved AIM provider under [section 15U](../1994/166-tax-administration-act-1994.md#LMS38106) of the Tax Administration Act 1994, if the approval has not been revoked under [section 15V](../1994/166-tax-administration-act-1994.md#LMS38107) of that Act
 
 **approved issuer** means a person for whom an approval under [section 32M](../1994/166-tax-administration-act-1994.md#DLM1264423) of the Tax Administration Act 1994 is in force
 
@@ -99143,7 +99636,7 @@ In this Act, unless the context requires otherwise,—
 - (h) includes a friendly society:
 - (i) includes a building society:
 - (j) is further defined in [section EX 30(7)](#DLM1515512) (Direct income interests in FIFs) for the purposes of that section:
-- (k) is defined in [section HD 15(9)](#DLM1517413) (Asset stripping of companies) for the purposes of that section:
+- (k) is defined in [section HD 15(9)](#DLM1517413) (Asset stripping of companies) for the purposes of that section
 
 **company dividend statement** means a statement required by [section 67](../1994/166-tax-administration-act-1994.md#DLM351841) of the Tax Administration Act 1994 to be completed and retained by a company for a dividend
 
@@ -99169,7 +99662,7 @@ In this Act, unless the context requires otherwise,—
 
 **compulsory employer contribution** has the same meaning as in the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)
 
-**conduct** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
+**conduct**
 
 **conduit company**
 
@@ -99211,7 +99704,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) [section GB 3](#DLM1516877) (Arrangements for carrying forward loss balances: companies); and
 - (b) [section GB 4](#DLM1516880) (Arrangements for grouping tax losses: companies); and
-- (bb) [Section HA 6](#DLM1517141) (Corporate requirements); and
+- (bb) [section HA 6](#DLM1517141) (Corporate requirements); and
 - (c) [sections IA 3](#DLM1517691) and [IA 4](#DLM1517693) (which relate to the use of tax losses); and
 - (d) [section IA 5](#DLM1517695) (Restrictions on companies’ loss balances carried forward); and
 - (e) [section IC 1](#DLM1517717) (Company A making tax loss available to company B); and
@@ -99269,7 +99762,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) 90% or more in value of its outstanding shares are held, directly or indirectly, by or for 5 or fewer persons; and
 - (b) the total market value of the following shares and trust interests held by the company is at least 75% of the value of its assets minus its liabilities, as set out in the company’s audited financial statement or accounts prepared according to generally accepted accounting practice:
-  - (i) shares in petroleum mining companies:
+  - (i) shares in petroleum miners that are companies:
   - (ii) shares in petroleum mining holding companies:
   - (iii) trust interests in petroleum miners that are trusts:
   - (iv) trust interests in petroleum mining holding trusts
@@ -99441,6 +99934,19 @@ In this Act, unless the context requires otherwise,—
 **debt security** is defined in [section FA 2B(4)](#DLM2546227) (Stapled debt securities)
 
 **debt value** is defined in [section DG 11(9)](#DLM5494500) (Interest expenditure: close companies) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets)
+
+**decommissioning**, for a petroleum miner or farm-in party, means—
+
+- (a) dismantling, demolishing, or removing petroleum mining assets other than those referred to in [section CT 6B(2)(a)](#DLM1614961) (Meaning of petroleum mining operations):
+- (b) plugging and abandoning the following wells on a site, or former site, of petroleum mining operations:
+  - (i) a well (a **commercial well**), including any associated processing facility connected to the well, used for the commercial production of petroleum:
+  - (ii) an exploratory well that has been plugged and abandoned in a permit area together with a commercial well geologically contiguous with the exploratory well as part of an arrangement between the petroleum miner or farm-in party and another person who plugs and abandons wells in the permit area:
+  - (iii) a well used for water injection, water disposal, gas reinjection, or gas disposal in the commercial production of petroleum:
+- (c) restoring a site, or former site, of petroleum mining operations other than a part of the site that has been used only for an activity referred to in [section CT 6B(2)(a)](#DLM1614961):
+- (d) the ongoing monitoring of—
+  - (i) a commercial well, exploratory well, or other well referred to in paragraph (b) that has been plugged and abandoned:
+  - (ii) a site or former site referred to in paragraph (c) that has been restored:
+- (e) planning and managing an activity referred to in paragraphs (a) to (d)
 
 **deductible foreign equity distribution** means a distribution by a foreign company to a company, in relation to a share in the foreign company,—
 
@@ -99840,7 +100346,7 @@ In this Act, unless the context requires otherwise,—
 
 **ESCT rules** means the provisions listed in [section RD 64](#DLM1520139) (ESCT rules and their application)
 
-**established activity** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
+**established activity**
 
 **estate** in relation to land, **interest** in relation to land, **estate or interest in land**, **estate in land**, **interest in land**, and similar terms—
 
@@ -99945,7 +100451,7 @@ In this Act, unless the context requires otherwise,—
 
 **existing business** is defined in [section EY 28](#DLM1515863) (Shareholder base other profit: profit participation policies that are existing business) for the purposes of that section and [section EY 29](#DLM1515880) (Shareholder base other profit: profit participation policies that are new business)
 
-**existing farmer** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
+**existing farmer**
 
 **existing privilege** is defined in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991, and includes mining privilege and mining licence under the Mining Act 1971 and prospecting licence or mining licence under the Petroleum Act 1937
 
@@ -100018,6 +100524,8 @@ In this Act, unless the context requires otherwise,—
 **farmer** is defined in [section EH 3(1)(a)](#DLM1514819) (Persons to whom main income equalisation scheme applies) for the purposes of the main income equalisation scheme
 
 **farm-in expenditure** means expenditure that a farm-in party under a farm-out arrangement agrees that they will incur
+
+**farm-in party**, in relation to petroleum miner, means the person referred to in the definition of farm-out arrangement who has an arrangement as described in that definition with the petroleum miner
 
 **farm-out arrangement**—
 
@@ -100747,14 +101255,14 @@ In this Act, unless the context requires otherwise,—
   - (iv) a self-employed person, as defined in [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Act, under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), for compensation paid under schedule 1, part 2, [clause 32](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104829) of that Act:
 - (c) in [sections DA 2(4)](#DLM1513558) and [DE 1](#DLM1513841), includes—
   - (i) salary or wages to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) (which relate to income other than PAYE) applies:
-  - (ii) income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) applies
+  - (ii) income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) applies:
 - (d) in [section DA 2(4)](#DLM1513558), includes excluded income derived by a person from employment
 
 **income from forestry** is defined in [section EH 34](#DLM1514895) (Meaning of income from forestry)
 
 **income from mining**
 
-**income from personal exertion** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
+**income from personal exertion**
 
 **income interest**,—
 
@@ -100992,7 +101500,7 @@ In this Act, unless the context requires otherwise,—
 - (b) includes an option to acquire land or an estate or interest in land:
 - (c) does not include a mortgage:
 - (d) is defined in [section CB 19(3)](#DLM1512452) (Business exclusion from [sections CB 6 to CB 11](#DLM1512414)) for the purposes of that section:
-- (e) is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section:
+- (e) *\[Repealed\]*
 - (f) in the definitions of **permit area**, **petroleum mining asset**, **prospecting expenditure**, and **residual expenditure**,—
   - (i) means all land within the territorial limits of New Zealand; and
   - (ii) includes land below the territorial sea of New Zealand or any other waters within the territorial limits of New Zealand; and
@@ -101029,6 +101537,8 @@ In this Act, unless the context requires otherwise,—
   - (ii) has a permanent establishment in New Zealand
 
 **large budget screen production grant**
+
+**large business AIM-capable system** means an AIM-capable accounting system approved by the Commissioner under [section 15Y](../1994/166-tax-administration-act-1994.md#LMS38110) of the Tax Administration Act 1994 for use by an approved class of taxpayers with annual gross income of more than $5,000,000
 
 **late balance date** has the meaning given in [section YE 1(7)](#DLM1523164) (References to balance dates and years)
 
@@ -102180,6 +102690,7 @@ In this Act, unless the context requires otherwise,—
 - (b) does not include—
   - (i) residual expenditure; or
   - (ii) petroleum exploration expenditure; or
+  - (iii) expenditure that relates to an amount for which a deduction is allowed under [section DT 7B](#LMS43333) (Resuming commercial production: petroleum development expenditure), except as provided in that section
   - (iii) other expenditure allowed as a deduction under any provision of this Act, other than a provision in [subpart DT](#DLM1514037) (Petroleum mining expenditure) or [DZ](#DLM1514203) (Terminating provisions), and allocated to the income year in which the expenditure is incurred
 
 **petroleum exploration expenditure**—
@@ -102196,7 +102707,7 @@ In this Act, unless the context requires otherwise,—
 
 **petroleum mining asset** is defined in [section CT 7](#DLM1512971) (Meaning of petroleum mining asset)
 
-**petroleum mining company** means a company to which sections [IZ 2](#DLM1517877) and IZ 3 (which relate to companies engaged in exploring for, searching for, or mining petroleum) apply
+**petroleum mining company**
 
 **petroleum mining development** is defined in [section EJ 20](#DLM1515146) (Meaning of petroleum mining development) for the purposes of [sections EJ 12](#DLM1515128) and [EJ 12B](#DLM2539827) (which relate to petroleum development expenditure)
 
@@ -102715,14 +103226,7 @@ In this Act, unless the context requires otherwise,—
 
 **redundancy payment**
 
-**refundable tax credit** means—
-
-- (a) a tax credit under [subpart LB](#DLM1517914) (Tax credits for payments, deductions, and family payments):
-- (b) *\[Repealed\]*
-- (bb) *\[Repealed\]*
-- (c) a tax credit under [subpart LO](#DLM1518260) (Tax credits for Maori authority credits):
-- (d) a tax credit under [sections LS 2](#DLM1518354), [LS 3(2)](#DLM1518356), and [LS 4(2)](#DLM1518358) (which relate to multi-rate PIEs and certain of their investors), if the person with the tax credit is not a natural person or is a natural person having the tax credit as a beneficiary of a trust:
-- (e) a tax credit under [section LS 1](#DLM1518352) (Tax credits for multi-rate PIEs) to the extent to which it arises under [section HM 53](#DLM2888827) or [HM 55](#DLM2888831) (which relate to the use of tax credits other than foreign tax credits)
+**refundable tax credit** means a tax credit under a provision that is listed in [section LA 6(1)(a) to (j)](#DLM1517903) (Remaining refundable credits: PAYE, RWT, and certain other items)
 
 **registered as a charitable entity**
 
@@ -102743,7 +103247,7 @@ In this Act, unless the context requires otherwise,—
 
 **reinvestment profit**
 
-**related activity** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
+**related activity**
 
 **related by employment** is defined in [section EY 11(14)](#DLM1515797) (Superannuation schemes providing life insurance) for the purposes of that section
 
@@ -102789,7 +103293,7 @@ In this Act, unless the context requires otherwise,—
 - (b) is defined in [section EJ 5(4)](#DLM1515105) (Expenditure incurred in acquiring film rights in films other than feature films) for the purposes of that section:
 - (c) is defined in [section EJ 8(5)](#DLM1515112) (Film production expenditure for films other than New Zealand films) for the purposes of that section
 
-**removal or restoration operations**, for a petroleum miner, means removing petroleum mining assets of the kind described in [section CT 7(1)(b) or (c)](#DLM1512971) (Meaning of petroleum mining asset), or restoring the site of petroleum mining operations, because of the relinquishment of the petroleum permit relating to the assets or the operations
+**removal or restoration operations**
 
 **rent** is defined in [section GC 5(5)](#DLM1517081) (Leases for inadequate rent) for the purposes of that section
 
@@ -103301,11 +103805,11 @@ In this Act, unless the context requires otherwise,—
 
 **special rate** is defined in [section EE 67](#DLM1514741) (Other definitions)
 
-**specified activity** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
+**specified activity**
 
-**specified activity net income** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
+**specified activity net income**
 
-**specified activity net loss** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
+**specified activity net loss**
 
 **specified base cost for 1983 income year property** means the greater of—
 
@@ -103829,6 +104333,11 @@ In this Act, unless the context requires otherwise,—
 
 **unpriced aircraft engine**, for a person and an aircraft, means an aircraft engine that the person acquires with the aircraft and that does not have, for the person, a price identified separately from the rest of the aircraft
 
+**unused specified activity net loss** is the amount of specified activity net loss, under [section IZ 1](#DLM1517853) as that section was immediately before its repeal by [section 148](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175399) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018, that—
+
+- (a) existed at the close of the 2017–18 income year; and
+- (b) had not been included in the tax loss for the 2017–18 tax year or for an earlier tax year
+
 **unwind** is defined in [section HR 10](#DLM2575746) (What happens when vehicle stops being financial institution special purpose vehicle?)
 
 **valuation premiums** is defined in [section EY 29(7)](#DLM1515880) (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
@@ -103956,6 +104465,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **after-income tax loss**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **agricultural, horticultural, or viticultural company**: amended, on 1 April 2017, by [section 98(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **agricultural, horticultural, or viticultural company**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **AIM-capable accounting system**: inserted, on 1 April 2018, by [section 46(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912509) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **aircraft engine**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **aircraft engine overhaul**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **amalgamated company**: substituted (with effect on 30 September 2010), on 29 August 2011, by [section 130(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -103974,6 +104484,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **annual FDPA return**: repealed, on 1 April 2017, by [section 288(4)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **annual PCA return**: repealed, on 30 March 2017, by [section 288(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **apply**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section YA 1 **approved AIM provider**: inserted, on 1 April 2018, by [section 46(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912509) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **ask**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **asset**: replaced, on 1 April 2014, by [section 127(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -104068,6 +104579,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **complying fund rules**: replaced, on 1 April 2012, by [section 13(2)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741021) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section YA 1 **complying superannuation fund**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **compulsory employer contribution**: inserted, on 1 April 2008, by [section 135(2)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 **conduct**: repealed, on 1 April 2018, by [section 243(8)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **conduit company**: repealed, on 24 February 2016, by [section 235(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **consideration** paragraph (aa): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(28)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **consideration** paragraph (a): amended, on 30 March 2017, by [section 288(14)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -104082,6 +104594,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **contract payment** paragraph (c): amended, on 1 April 2017, by [section 98(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **contractor R&D consideration**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **control**: repealed, on 1 April 2010, by [section 557(31)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **controlled petroleum mining holding company** paragraph (b)(i): replaced, on 1 April 2018, by [section 243(10)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **convert**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(32)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **convertible credit**: repealed, on 1 April 2017, by [section 288(17)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **conveyancer**: inserted, on 1 July 2016, by [section 50(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -104115,6 +104628,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **day of final decision**: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 144(8)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(39)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **debt value**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(12)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **decommissioning**: inserted, on 1 April 2018, by [section 243(12)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **deductible foreign equity distribution**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(40)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **deductible foreign equity distribution** paragraph (a): replaced (with effect on 27 October 2010), on 2 November 2012, by [section 154(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **deductible output tax**: inserted, on 1 April 2011, by [section 132(9)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -104221,6 +104735,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **equity instrument**: inserted, on 1 April 2008, by [section 550(14)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ESCT**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(58)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **ESCT rate threshold amount**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(59)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **established activity**: repealed, on 1 April 2018, by [section 243(27)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **estate**: replaced (with effect on 1 October 2015), on 16 November 2015, by [section 19(6)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **ETS unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(60)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(61)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -104234,6 +104749,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **exempt ESS**: inserted, on 29 March 2018, by [section 243(28)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **exempt interest** paragraph (f): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **existing business**: inserted, on 1 July 2010, by [section 557(65)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **existing farmer**: repealed, on 1 April 2018, by [section 243(31)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **existing privilege**: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section YA 1 **exit level**: inserted, on 1 April 2010, by [section 557(66)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **exit period**: inserted, on 1 April 2010, by [section 557(66)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -104249,6 +104765,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **family member**: inserted, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section YA 1 **family plus**: repealed, on 1 April 2008, by [section 550(17)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **family support**: repealed, on 1 April 2008, by [section 550(18)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **farm-in party**: inserted, on 1 April 2018, by [section 243(32)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **farm-out arrangement**: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(8)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **farmland**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(7)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **FDP**: repealed, on 1 April 2017, by [section 288(32)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -104386,6 +104903,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **income from employment** paragraph (c): replaced, on 29 March 2018 (with effect on 30 March 2017), by [section 243(38)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **income from employment** paragraph (d): added (with effect on 1 April 2008), on 6 October 2009, by [section 557(95)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income from mining**: repealed, on 1 April 2014, by [section 127(14)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **income from personal exertion**: repealed, on 1 April 2018, by [section 243(39)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **income interest** paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(96)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income tax liability** paragraph (a)(ii): substituted, on 1 April 2010, by [section 557(97)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **income-tested benefit** paragraph (a): replaced, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -104443,6 +104961,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **KiwiSaver scheme**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **know-how**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(28)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **Kyoto unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(105)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **land** paragraph (e): repealed, on 1 April 2018, by [section 243(40)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **land investment company**: substituted (with effect on 1 April 2010), on 21 December 2010, (applying for the 2010–11 and later income years) by [section 132(22)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **land investment company** paragraph (c): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by [section 130(9)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **land loss**: inserted, on 1 April 2010, by [section 557(106)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -104453,6 +104972,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **LAQC**: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(23)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **large budget film grant**: inserted (with effect on 1 January 2010), on 7 September 2010, by [section 117(14)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **large budget screen production grant**: repealed, on 1 January 2010, by [section 557(108)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **large business AIM-capable system**: inserted, on 1 April 2018, by [section 46(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912509) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section YA 1 **large business AIM-capable system**: amended, on 1 April 2018, by [section 288(58)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **lease** paragraph (d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(23)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **lease** paragraph (d)(v): replaced, on 1 April 2015, by [section 144(25)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **lease** paragraph (d)(vi): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -104701,7 +105222,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **personal service rehabilitation payment** paragraph (a): substituted (with effect on 1 July 2008), on 6 October 2009, by [section 557(148)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **personal service rehabilitation payment** paragraph (a): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **personal service rehabilitation payment** paragraph (c): substituted (with effect on 1 July 2008), on 6 October 2009, by [section 557(148)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **petroleum development expenditure** first paragraph (b)(iii): inserted, on 1 April 2018, by [section 243(57)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **petroleum exploration expenditure** paragraph (a)(iii): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years but not applying to a person in relation to a tax position taken by the person for an arrangement entered into before 26 February 2015; and relying upon this definition as it was before this amendment was made), on 24 February 2016, by [section 235(44)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **petroleum mining company**: repealed, on 1 April 2018, by [section 243(58)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **petroleum mining development**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(149)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **petroleum mining operations**: substituted, on 1 April 2008, by [section 550(39)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **petroleum permit**: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years except, for the purposes of applying section DT 2 (Arrangement for petroleum exploration expenditure and sale of property), for a person and for an arrangement to which the exception in section 235(68) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016, relating to the meaning of **petroleum exploration expenditure**, applies in relation to the person and a tax position; and for which the Commissioner has not issued to the person a binding ruling that is consistent with the definition of **petroleum permit** in section 235(45) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016), on 24 February 2016, by [section 235(45)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -104837,16 +105360,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **recourse property**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(32)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **reduced deficit debit**: repealed, on 1 April 2017, by [section 288(93)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **redundancy payment**: repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(6)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section YA 1 **refundable tax credit** paragraph (a): amended, on 1 April 2008, by [section 550(52)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 **refundable tax credit** paragraph (b): repealed, on 1 April 2017, by [section 288(94)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 **refundable tax credit** paragraph (bb): repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(95)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 **refundable tax credit** paragraph (d): substituted, on 1 April 2010, by [section 557(177)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **refundable tax credit** paragraph (d): amended, on 17 July 2013, by [section 98(39)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section YA 1 **refundable tax credit** paragraph (e): substituted, on 1 April 2010, by [section 557(177)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **refundable tax credit**: replaced, on 1 April 2018, by [section 243(61)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **registered as a charitable entity**: repealed, on 1 July 2008, by [section 48(4)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **reinsurance grandparenting start day**: inserted, on 1 July 2010, by [section 557(178)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **reinvestment profit**: repealed, on 1 April 2014, by [section 127(46)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **related-party debt**: inserted, on 30 March 2017, by [section 288(96)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **related activity**: repealed, on 1 April 2018, by [section 243(62)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **related person**: substituted, on 1 April 2010, by [section 557(179)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **relative**: substituted, on 1 April 2010, by [section 557(180)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **relative** paragraph (a): amended, on 2 November 2012 (applying for income years beginning on or after the date on which the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802) receives the Royal assent), by [section 154(34)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -104854,6 +105373,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **relative** paragraph (b): amended, on 1 April 2010, by [section 118(23)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **relative** paragraph (bb): inserted, on 2 November 2012 (applying for income years beginning on or after the date on which the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802) receives the Royal assent), by [section 154(35)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **relative** paragraph (c): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section YA 1 **removal or restoration operations**: repealed, on 1 April 2018, by [section 243(63)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **replacement ETS unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **replacement forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **replacement forest land emissions unit** paragraph (a): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 117(22)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -104963,6 +105483,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **special account**: repealed, on 2 June 2016, by [section 71(11)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **special excluded depreciable property**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(7)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 **special home ownership account**: repealed, on 2 June 2016, by [section 71(12)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section YA 1 **specified activity**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **specified activity net income**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **specified activity net loss**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **specified mineral**: repealed, on 1 April 2014, by [section 127(52)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **spouse**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(14)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **stapled**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -105036,6 +105559,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **UFTC**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(215)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **UFTC accounting period**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(216)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **unpriced aircraft engine**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(117)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **unused specified activity net loss**: inserted, on 1 April 2018, by [section 243(87)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **unwind**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(217)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **unwind**: amended (with effect on 1 June 2010), on 7 September 2010, by [section 117(31)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **valuation premiums**: inserted, on 1 July 2010, by [section 557(218)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -108345,10 +108869,11 @@ If an employee has notified their employer that the employee's tax code is “SB
 
 ## Schedule 3 Payment of provisional tax and terminal tax
 
-[ss EF 3](#DLM1514780), [RA 13](#DLM1519757), [RA 14](#DLM1519759), [RC 1](#DLM1519800), [RC 9](#DLM1519822), [RC 21](#DLM1519862), [RC 25](#DLM1519888), [RM 24](#DLM1520471), [YA 1](#DLM1520575)
+[ss EF 3](#DLM1514780), [RA 13](#DLM1519757), [RA 14](#DLM1519759), [RC 1](#DLM1519800), [RC 9](#DLM1519822), [RC 10B](#LMS42733), [RC 21](#DLM1519862), [RC 25](#DLM1519888), [RM 24](#DLM1520471), [YA 1](#DLM1520575)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 heading: amended, on 1 April 2018, by [section 47(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912516) (and see [section 47(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912516) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Schedule 3 heading: amended (with effect on 1 April 2008 and applying for the 2008–09 income year and later income years), on 17 July 2013, by [section 102(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166094) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -108357,26 +108882,58 @@ If an employee has notified their employer that the employee's tax code is “SB
 
 ### Part A Dates for payment of provisional tax and terminal tax
 
-| **Month of balance date** | **A** | **B** | **C** | **D** | **E** | **F** | **G** | **H** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| October | 28 Jan | 28 Mar | 28 May | 28 Jul | 28 Sep | 28 Nov | Sep | Nov |
-| November | 28 Feb | 7 May | 28 Jun | 28 Aug | 28 Oct | 15 Jan | Oct | Dec |
-| December | 28 Mar | 28 May | 28 Jul | 28 Sep | 28 Nov | 28 Jan | Nov | Jan |
-| January | 7 May | 28 Jun | 28 Aug | 28 Oct | 15 Jan | 28 Feb | Dec | Feb |
-| February | 28 May | 28 Jul | 28 Sep | 28 Nov | 28 Jan | 28 Mar | Jan | Mar |
-| March | 28 Jun | 28 Aug | 28 Oct | 15 Jan | 28 Feb | 7 May | Feb | Apr |
-| April | 28 Jul | 28 Sep | 28 Nov | 28 Jan | 28 Mar | 28 May | Feb | Apr |
-| May | 28 Aug | 28 Oct | 15 Jan | 28 Feb | 7 May | 28 Jun | Feb | Apr |
-| June | 28 Sep | 28 Nov | 28 Jan | 28 Mar | 28 May | 28 Jul | Feb | Apr |
-| July | 28 Oct | 15 Jan | 28 Feb | 7 May | 28 Jun | 28 Aug | Feb | Apr |
-| August | 28 Nov | 28 Jan | 28 Mar | 28 May | 28 Jul | 28 Sep | Feb | Apr |
-| September | 15 Jan | 28 Feb | 7 May | 28 Jun | 28 Aug | 28 Oct | Feb | Apr |
+| **Month of balance date** | **A** | **A1** | **B** | **B1** | **C** | **C1** | **D** | **D1** | **E** | **E1** | **F** | **F1** | **G** | **H** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| October | 28 Jan | 28 Feb | 28 Mar | 7 May | 28 May | 28 Jun | 28 Jul | 28 Aug | 28 Sep | 28 Oct | 28 Nov | 15 Jan | Sep | Nov |
+| November | 28 Feb | 28 Mar | 7 May | 28 May | 28 Jun | 28 Jul | 28 Aug | 28 Sep | 28 Oct | 28 Nov | 15 Jan | 28 Jan | Oct | Dec |
+| December | 28 Mar | 7 May | 28 May | 28 Jun | 28 Jul | 28 Aug | 28 Sep | 28 Oct | 28 Nov | 15 Jan | 28 Jan | 28 Feb | Nov | Jan |
+| January | 7 May | 28 May | 28 Jun | 28 Jul | 28 Aug | 28 Sep | 28 Oct | 28 Nov | 15 Jan | 28 Jan | 28 Feb | 28 Mar | Dec | Feb |
+| February | 28 May | 28 Jun | 28 Jul | 28 Aug | 28 Sep | 28 Oct | 28 Nov | 15 Jan | 28 Jan | 28 Feb | 28 Mar | 7 May | Jan | Mar |
+| March | 28 Jun | 28 Jul | 28 Aug | 28 Sep | 28 Oct | 28 Nov | 15 Jan | 28 Jan | 28 Feb | 28 Mar | 7 May | 28 May | Feb | Apr |
+| April | 28 Jul | 28 Aug | 28 Sep | 28 Oct | 28 Nov | 15 Jan | 28 Jan | 28 Feb | 28 Mar | 7 May | 28 May | 28 Jun | Feb | Apr |
+| May | 28 Aug | 28 Sep | 28 Oct | 28 Nov | 15 Jan | 28 Jan | 28 Feb | 28 Mar | 7 May | 28 May | 28 Jun | 28 Jul | Feb | Apr |
+| June | 28 Sep | 28 Oct | 28 Nov | 15 Jan | 28 Jan | 28 Feb | 28 Mar | 7 May | 28 May | 28 Jun | 28 Jul | 28 Aug | Feb | Apr |
+| July | 28 Oct | 28 Nov | 15 Jan | 28 Jan | 28 Feb | 28 Mar | 7 May | 28 May | 28 Jun | 28 Jul | 28 Aug | 28 Sep | Feb | Apr |
+| August | 28 Nov | 15 Jan | 28 Jan | 28 Feb | 28 Mar | 7 May | 28 May | 28 Jun | 28 Jul | 28 Aug | 28 Sep | 28 Oct | Feb | Apr |
+| September | 15 Jan | 28 Jan | 28 Feb | 28 Mar | 7 May | 28 May | 28 Jun | 28 Jul | 28 Aug | 28 Sep | 28 Oct | 28 Nov | Feb | Apr |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part A table: replaced, on 1 April 2018, by [section 47(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912516) (and see [section 47(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912516) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 For the purposes of this schedule, **balance date**, in relation to provisional tax or terminal tax payable by a person for a tax year to which an income year corresponds, means—
 
 - (a) if neither of paragraphs (b) and (c) apply, the person’s annual balance date for their accounts for the income year:
 - (b) if the person has an income year that coincides with the tax year or is not required to provide a return of income for the tax year, 31 March:
 - (c) if the person is a non-resident company that does not have a fixed establishment in New Zealand, 31 March.
+
+<a id="LMS42767"></a>
+
+### Part AB Calculation periods for AIM method
+
+| **Instalment date** | **6 instalments: 2-monthly period** | **12 instalments: monthly period** |
+| --- | --- | --- |
+| 15 Jan | Oct, Nov | Nov |
+| 28 Jan | Nov, Dec | Dec |
+| 28 Feb | Dec, Jan | Jan |
+| 28 Mar | Jan, Feb | Feb |
+| 7 May | Feb, Mar | Mar |
+| 28 May | Mar, Apr | Apr |
+| 28 Jun | Apr, May | May |
+| 28 Jul | May, Jun | Jun |
+| 28 Aug | Jun, Jul | Jul |
+| 28 Sep | Jul, Aug | Aug |
+| 28 Oct | Aug, Sep | Sep |
+| 28 Nov | Sep, Oct | Oct |
+| **How to use this table:**<br>Find the applicable instalment date in the first column, and use the period for that instalment in the second column if section RC 9(4B)(a) or (b) applies or use the period in the third column if section RC 9(4B)(c) applies. |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part AB: inserted, on 1 April 2018, by [section 47(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912516) (and see [section 47(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912516) for application) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+
+</details>
 
 <a id="DLM1523253"></a>
 
@@ -127140,7 +127697,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [Part 2](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175213)
 
-Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [sections 53](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512407), [54](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512408)
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [sections 48](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512402), [50](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512404), [52–56](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512406)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
@@ -127157,8 +127714,6 @@ Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3): [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912421) of Part 1, [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912487) of Part 2, [subpart 1](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912550) of Part 3
-
-Income Tax (Minimum Family Tax Credit) Order 2016 (LI 2016/282): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/282-income-tax-minimum-family-tax-credit-order-2016.md)
 
 [Taxation (Thresholds for Community Housing Entities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md#DLM6958714) (LI 2016/220)
 
@@ -127239,8 +127794,6 @@ State-Owned Enterprises Amendment Act 2012 (2012 No 44): [sections 10(1), (2), (
 Taxation (Budget Measures) Act 2012 (2012 No 38): [Part 1](../2012/38-taxation-budget-measures-act-2012.md#DLM4482511)
 
 Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): [Part 1](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324009)
-
-Income Tax (Family Tax Credit) Order 2011 (SR 2011/403): [clause 3](../../../secondary-legislation/pco-drafted/2011/403-income-tax-family-tax-credit-order-2011.md#DLM4136816)
 
 Local Government Borrowing Act 2011 (2011 No 77): [section 14](../2011/77-local-government-borrowing-act-2011.md#DLM3620730)
 
