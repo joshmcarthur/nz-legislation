@@ -10,9 +10,9 @@ gazetted: "2017-02-27"
 
 # Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/25/en/2018-03-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/25/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 March 2018
+**Version as at:** 1 April 2018
 
 Patsy Reddy, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Order 2017: revoked, on the close of 31 March 2018, by [clause 4](#DLM7117405).
+
+</details>
 
 This order is made under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) of the [Hurunui/Kaikōura Earthquakes Recovery Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md)—
 
@@ -525,3 +531,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/33-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-amendment.md) (LI 2018/33)
+
+Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Order 2017 (LI 2017/25): [clause 4](#DLM7117405)
