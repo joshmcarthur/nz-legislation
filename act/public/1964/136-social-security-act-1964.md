@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2018
+**Version as at:** 1 April 2018
 
 **Assent:** 4 December 1964
 
@@ -116,6 +116,11 @@ Every person exercising or performing a function, duty or power under this Act m
 
 **application** means an application for a benefit
 
+**Area 1, Area 2, Area 3, and Area 4**—
+
+- (a) are defined in regulations made under [section 61I](#DLM362991) for the purposes of [Part 1K](#DLM5468373) and [Schedule 18](#DLM366918) (accommodation supplement); but
+- (b) until the commencement of the first regulations made under that section, refer to the terms defined in clause 1 of [Part 1](#DLM366926) of Schedule 18
+
 **average wage** means, at any time, the before tax average ordinary time weekly wage (all sectors, male and female combined) as specified in—
 
 - (a) the latest Quarterly Employment Survey published by Statistics New Zealand; or
@@ -193,7 +198,7 @@ Every person exercising or performing a function, duty or power under this Act m
   - (i) of whom the person is a parent within the meaning of that Act; and
   - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
   - (iii) who, under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act, is placed in the charge of the person:
-- (d) for the purposes only of [Schedules 3](#DLM366364), [3A](#DLM360735), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), [17](#DLM366684), [18](#DLM366918), and [26](#DLM367410), does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
+- (d) for the purposes only of [Schedules 3](#DLM366364), [3A](#DLM5494605), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), [17](#DLM366684), [18](#DLM366918), and [26](#DLM367410), does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
 - (e) does not include a child in respect of whom a young parent payment is being paid except in relation to that child's parent or step-parent
 
 **disability services** has the same meaning as disability support services in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
@@ -610,6 +615,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **activity in the community**: inserted, on 2 July 2007, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) **Appeal Authority** or **Authority**: inserted, on 1 May 1974, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/34-social-security-amendment-act-1973.md) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 3(1) **application**: replaced, on 24 September 2007, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 3(1) **Area 1, Area 2, Area 3, and Area 4**: inserted, on 1 April 2018, by [section 76](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512464) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) **assessable income**: repealed, on 1 April 1992, by section 2 of the Social Security Amendment Act (No 4) 1991 (1991 No 124).
 - Section 3(1) **average wage**: inserted, on 1 April 1997, by section 2(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) **beneficiary** proviso: repealed, on 1 April 1991, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
@@ -3583,7 +3589,7 @@ A person must comply with the person's social obligations under [section 60RA(3)
 
 In addition to the benefit computed as provided in [section 40I](#DLM5469797), there shall be payable to every person who for the time being is in receipt of a supported living payment in respect of his total blindness and who is employed in any occupation an additional allowance equal to 25% of his average earnings for the year:
 
-provided that an allowance shall not be granted under this section of such an amount that the total amount from all sources, including any benefit and the value of any benefits in kind, received by the beneficiary for his own use in any year shall exceed the appropriate amount specified in clause 2 of Schedule 6.
+provided that an allowance shall not be granted under this section of such an amount that the total amount from all sources, including any benefit and the value of any benefits in kind, received by the beneficiary for his own use in any year shall exceed the appropriate amount specified in clause 2 of [Schedule 6](#DLM366525).
 
 1938 No 7 s 35; 1964 No 37 s 12(1)
 
@@ -5357,7 +5363,7 @@ If a person, other than a child, dies and the deceased person is survived by—
 - (b) a child or children whom he or she is liable in law to maintain; or
 - (c) any other dependent child or dependent children (whether dependent on the deceased or any other person) aged 16 years or 17 years of whom the deceased person was the parent—
 
-the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $2,030.91 to meet the deceased person's reasonable funeral expenses if—
+the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $2,058.52 to meet the deceased person's reasonable funeral expenses if—
 
 - (d) those funeral expenses cannot be paid from the aggregate of—
   - (i) the deceased's assessable estate before the payment of any other debts; and
@@ -5368,7 +5374,7 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 
 - Section 61DB: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DB heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61DB: amended, on 1 April 2017 (applying in respect of persons who die on or after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Section 61DB: amended, on 1 April 2018 (applying in respect of persons who die on or after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Section 61DB: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61DB(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61DB(d)(ii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
@@ -5382,13 +5388,13 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 
 #### 61DC Payment of funeral grants where there is no surviving spouse or partner or children
 
-If a person, other than a child, dies and [section 61DB](#DLM362709) does not apply, the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $2,030.91 to meet the deceased person's reasonable funeral expenses if those funeral expenses cannot be paid from the deceased's assessable estate before the payment of any other debts.
+If a person, other than a child, dies and [section 61DB](#DLM362709) does not apply, the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $2,058.52 to meet the deceased person's reasonable funeral expenses if those funeral expenses cannot be paid from the deceased's assessable estate before the payment of any other debts.
 
 <details><summary>Amendment history</summary>
 
 - Section 61DC: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DC heading: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61DC: amended, on 1 April 2017 (applying in respect of persons who die on or after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Section 61DC: amended, on 1 April 2018 (applying in respect of persons who die on or after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Section 61DC: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 
 </details>
@@ -5397,7 +5403,7 @@ If a person, other than a child, dies and [section 61DB](#DLM362709) does not ap
 
 #### 61DD Children's funeral grants
 
-If a child dies the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $2,030.91 to meet the deceased child's reasonable funeral expenses if—
+If a child dies the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $2,058.52 to meet the deceased child's reasonable funeral expenses if—
 
 - (a) those funeral expenses cannot be paid from the aggregate of—
   - (i) the deceased child's assessable estate before the payment of any other debts; and
@@ -5407,7 +5413,7 @@ If a child dies the chief executive may, in the chief executive's discretion, pa
 <details><summary>Amendment history</summary>
 
 - Section 61DD: replaced, on 1 August 1991, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/78-social-security-amendment-act-no-2-1991.md) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
-- Section 61DD: amended, on 1 April 2017 (applying in respect of persons who die on or after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Section 61DD: amended, on 1 April 2018 (applying in respect of persons who die on or after that date), by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Section 61DD: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 61DD(a)(ii): amended, on 1 April 2005, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61DD(b): amended, on 1 April 2005, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -5912,7 +5918,7 @@ shall be deemed to be $1 a week of income.
 - (b) amend the definitions, in [section 3(1)](#DLM359124), of the terms Income Test 1, Income Test 2, Income Test 3, and Income Test 4; and
 - (c) *\[Repealed\]*
 - (ca) amend [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; and
-- (d) amend [Schedules 3](#DLM366364), [3A](#DLM360735), [16](#DLM366671), and [31](#DLM367714), and [Schedules 4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [18](#DLM366918), [19](#DLM367136), [22](#DLM367163), [23](#DLM367400), [26](#DLM367410), [27](#DLM3313169), and [28](#DLM367486)—
+- (d) amend [Schedules 3](#DLM366364), [3A](#DLM5494605), [16](#DLM366671), and [31](#DLM367714), and [Schedules 4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [18](#DLM366918), [19](#DLM367136), [22](#DLM367163), [23](#DLM367400), [26](#DLM367410), [27](#DLM3313169), and [28](#DLM367486)—
 
 by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of any component, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those schedules, and by decreasing the amount of any average regional rental.
 
@@ -6004,28 +6010,15 @@ Sections 61HA(2A) and (7) repealed; see subs (7)
 
 <a id="DLM362991"></a>
 
-#### 61I Areas for accommodation supplement purposes may be altered by Order in Council
+#### 61I Regulations defining accommodation supplement areas
 
-(1) The Governor-General may by Order in Council, amend the definitions of the terms Area 1, Area 2, and Area 3—
-
-- (a) by adding to any one of those definitions any urban area, urban zone, or area unit of New Zealand (as those terms were on 26 June 2017 defined by the Government Statistician) that is in Area 4; or
-- (b) by omitting any urban area, urban zone, or area unit of New Zealand from the definition of Area 2 or Area 3 and adding it to the definition of Area 1; or
-- (c) by omitting any urban area, urban zone, or area unit of New Zealand from the definition of Area 3 and adding it to the definition of Area 2.
-- (d) *\[Repealed\]*
+(1) The Governor-General may, by Order in Council, make regulations that, for the purposes of [Part 1K](#DLM5468373) and [Schedule 18](#DLM366918), define Area 1, Area 2, Area 3, and Area 4 (*see* the definitions of those terms in [section 3(1)](#DLM359124), and [section 61IA](#DLM6711321)).
 
 (2) [Section 61H(2) and (5)](#DLM362960) applies, with any necessary modifications, to any Order in Council made under subsection (1) as if that order had been made under section 61H(1).
 
-(3) In this section **Area 1**, **Area 2**, **Area 3**, and **Area 4** refer to the terms defined in [clause 1](#DLM4705465) of Part 1 of Schedule 18.
-
 <details><summary>Amendment history</summary>
 
-- Section 61I: inserted, on 1 October 1996, by section 2 of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
-- Section 61I(1): replaced, on 1 April 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 61I(1)(a): amended, on 21 December 2017, by [section 72(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512456) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section 61I(1)(c): amended, on 21 December 2017, by [section 72(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512456) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section 61I(1)(d): repealed, on 21 December 2017, by [section 72(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512456) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
-- Section 61I(2): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 61I(3): inserted, on 1 April 2005, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61I: replaced, on 1 April 2018, by [section 77](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512467) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -14011,15 +14004,15 @@ The chief executive may assign a contracted service provider to a young person,�
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | To a beneficiary with 1 or more dependent children | $329.57 a week, subject to Income Test 1 |
-| 2 | To a beneficiary without any dependent children | $221.27 a week, subject to Income Test 1 |
+| 1 | To a beneficiary with 1 or more dependent children | $334.05 a week, subject to Income Test 1 |
+| 2 | To a beneficiary without any dependent children | $224.28 a week, subject to Income Test 1 |
 | 3 | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 1: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 3 clause 1: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 3 clause 2: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 3 clause 1: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 3 clause 2: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 
 </details>
 
@@ -14039,11 +14032,11 @@ The chief executive may assign a contracted service provider to a young person,�
 
 #### 1
 
-To a beneficiary with 1 or more dependent children: $329.57 a week, subject to Income Test 1.
+To a beneficiary with 1 or more dependent children: $334.05 a week, subject to Income Test 1.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3A clause 1: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 3A clause 1: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 
 </details>
 
@@ -14082,18 +14075,18 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 1 | (a) | In respect of a child aged 14 years or over | $206.71 a week |
-|  | (b) | In respect of a child aged over 10 years and under 14 years | $189.07 a week |
-|  | (c) | In respect of a child aged over 5 years and under 10 years | $171.35 a week |
-|  | (d) | In respect of a child aged under 5 years | $147.65 a week |
+| 1 | (a) | In respect of a child aged 14 years or over | $209.52 a week |
+|  | (b) | In respect of a child aged over 10 years and under 14 years | $191.64 a week |
+|  | (c) | In respect of a child aged over 5 years and under 10 years | $173.68 a week |
+|  | (d) | In respect of a child aged under 5 years | $149.66 a week |
 | 2 |  | The amount specified in clause 1 of this schedule shall be diminished by $1 for every complete $1 of the annual income of the child (other than personal earnings of the child) in excess of 50% of the appropriate amount specified under that clause. |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 1(a): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 4 clause 1(b): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 4 clause 1(c): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 4 clause 1(d): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 4 clause 1(a): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 4 clause 1(b): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 4 clause 1(c): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 4 clause 1(d): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 
 </details>
 
@@ -14125,47 +14118,47 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 1 | (a) | To a single beneficiary under the age of 18 years without dependent children | $214.88 a week, subject to Income Test 1 |
-|  | (b) | To any other single beneficiary without dependent children | $265.54 a week, subject to Income Test 1 |
-|  | (c) | To a single beneficiary with 1 or more dependent children | $374.10 a week, subject to Income Test 1 |
-|  | (d) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit other than a veteran’s pension | $221.27 a week, increased by—<br>- (i) $25.28 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children and the beneficiary’s spouse or partner has not been granted a main benefit under this Act, the total rate to be subject to Income Test 2; or<br>- (ii) $12.64 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children and the beneficiary’s spouse or partner has been granted a main benefit under this Act, the total rate to be subject to Income Test 2 |
-|  | (e) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran’s pension | $221.27 a week, increased by $25.28 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 1 |
-|  | (f) | To a beneficiary receiving a supported living payment under [section 40B](#DLM361695) on the ground of sickness, injury, disability, or total blindness who is married, in a civil union, or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $221.27 a week, increased by $221.27 a week in respect of his or her spouse or partner and a further $25.28 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 1 |
-|  | (g) | To a beneficiary receiving a supported living payment under [section 40D](#DLM5469766) on the ground of caring for a patient requiring care, if the beneficiary is married, in a civil union, or in a de facto relationship and the beneficiary’s spouse or partner is not granted a benefit in his or her own right | $221.27 a week, increased by $25.28 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 1 |
+| 1 | (a) | To a single beneficiary under the age of 18 years without dependent children | $217.80 a week, subject to Income Test 1 |
+|  | (b) | To any other single beneficiary without dependent children | $269.15 a week, subject to Income Test 1 |
+|  | (c) | To a single beneficiary with 1 or more dependent children | $379.19 a week, subject to Income Test 1 |
+|  | (d) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit other than a veteran’s pension | $224.28 a week, increased by—<br>- (i) $25.62 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children and the beneficiary’s spouse or partner has not been granted a main benefit under this Act, the total rate to be subject to Income Test 2; or<br>- (ii) $12.81 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children and the beneficiary’s spouse or partner has been granted a main benefit under this Act, the total rate to be subject to Income Test 2 |
+|  | (e) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran’s pension | $224.28 a week, increased by $25.62 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 1 |
+|  | (f) | To a beneficiary receiving a supported living payment under [section 40B](#DLM361695) on the ground of sickness, injury, disability, or total blindness who is married, in a civil union, or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right | $224.28 a week, increased by $224.28 a week in respect of his or her spouse or partner and a further $25.62 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 1 |
+|  | (g) | To a beneficiary receiving a supported living payment under [section 40D](#DLM5469766) on the ground of caring for a patient requiring care, if the beneficiary is married, in a civil union, or in a de facto relationship and the beneficiary’s spouse or partner is not granted a benefit in his or her own right | $224.28 a week, increased by $25.62 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 1 |
 |  | (h) | *\[Repealed\]* |  |
 | provided that, in computing the income of any beneficiary receiving a supported living payment under [section 40B](#DLM361695) for the purpose of this schedule, the chief executive shall— |  |  |  |
 |  | (a) | disregard that part of the beneficiary's income (not exceeding $20 a week) earned by the beneficiary's own efforts; and |  |
 |  | (b) | disregard all of the income of a totally blind beneficiary earned by the beneficiary's own efforts. |  |
-| 2 |  | Maximum amount from all sources where subsidy paid on earnings of blind beneficiary, in every case | $351.27 a week, increased by $44.27 a week if the beneficiary is a single person |
-| 3 |  | Despite clause 1(d), (e), and (g), the rate of a supported living payment on the ground of caring for a patient requiring care under any of those paragraphs must not be less than the rates that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive the benefit on those grounds; but the rate of benefit payable under this clause must not exceed—<br>- (a) $221.27 a week if the beneficiary and his or her spouse or partner have no dependent children; or<br>- (b) $246.55 a week if the beneficiary and his or her spouse have 1 or more dependent children. |  |
+| 2 |  | Maximum amount from all sources where subsidy paid on earnings of blind beneficiary, in every case | $354.28 a week, increased by $44.87 a week if the beneficiary is a single person |
+| 3 |  | Despite clause 1(d), (e), and (g), the rate of a supported living payment on the ground of caring for a patient requiring care under any of those paragraphs must not be less than the rates that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive the benefit on those grounds; but the rate of benefit payable under this clause must not exceed—<br>- (a) $224.28 a week if the beneficiary and his or her spouse or partner have no dependent children; or<br>- (b) $249.90 a week if the beneficiary and his or her spouse have 1 or more dependent children. |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 clause 1(a): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 6 clause 1(a): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 6 clause 1(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 6 clause 1(b): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 6 clause 1(b): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 6 clause 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 1(c): replaced, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
-- Schedule 6 clause 1(c): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 6 clause 1(c): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 6 clause 1(d): replaced, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
-- Schedule 6 clause 1(d): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 6 clause 1(d)(i): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 6 clause 1(d)(ii): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 6 clause 1(d): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 6 clause 1(d)(i): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 6 clause 1(d)(ii): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 6 clause 1(e): replaced, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
-- Schedule 6 clause 1(e): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 6 clause 1(e): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 6 clause 1(f): replaced, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
-- Schedule 6 clause 1(f): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 6 clause 1(f): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 6 clause 1(g): replaced, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
-- Schedule 6 clause 1(g): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 6 clause 1(g): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 6 clause 1(h): repealed, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 - Schedule 6 clause 1 proviso: amended, on 10 April 2015, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
 - Schedule 6 clause 1 proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Schedule 6 clause 2: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 6 clause 2: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 6 clause 2: amended, on 15 July 2013, by [section 94(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 6 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 6 clause 3: replaced, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
-- Schedule 6 clause 3(a): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 6 clause 3(b): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 6 clause 3(a): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 6 clause 3(b): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 
 </details>
 
@@ -14211,27 +14204,27 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-| 1 | (aa) | To a single beneficiary under the age of 20 years who is— |  | $141.62 a week, subject to Income Test 3 |
+| 1 | (aa) | To a single beneficiary under the age of 20 years who is— |  | $143.55 a week, subject to Income Test 3 |
 |  |  | (i) | living with a parent (as that term is defined in [section 3(1)](#DLM359124)); and |  |
 |  |  | (ii) | whose benefit commenced on or after 1 July 1998 |  |
-|  | (a) | To any other single beneficiary under the age of 25 years without dependent children |  | $177.03 a week, subject to Income Test 3 |
-|  | (ab) | To any other single beneficiary without dependent children and who was on 15 July 2013 transferred to jobseeker support— |  | $221.27 a week, subject to Income Test 1 |
+|  | (a) | To any other single beneficiary under the age of 25 years without dependent children |  | $179.44 a week, subject to Income Test 3 |
+|  | (ab) | To any other single beneficiary without dependent children and who was on 15 July 2013 transferred to jobseeker support— |  | $224.28 a week, subject to Income Test 1 |
 |  |  | (i) | by [clause 2(9) and (11)](#DLM5502382) of Schedule 32; or |  |
 |  |  | (ii) | by [clause 10(6) and (8)](#DLM5502393) of Schedule 32 |  |
-|  | (b) | To any other single beneficiary without dependent children |  | $212.45 a week, subject to Income Test 3 |
-|  | (ba) | To any single beneficiary whose youngest dependent child is aged at least 14 years (including, without limitation, any such beneficiary who is a beneficiary of a kind specified in clause 5A(a), (b), or (c), and *see also* the chief executive's discretion (to disregard specified income used to meet the cost of childcare) under clause 5B) |  | $329.57 a week, subject to Income Test 1 |
-|  | (c) | To any other single beneficiary with 1 or more dependent children |  | $329.57 a week, subject to Income Test 1 |
-|  | (d) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit other than a veteran’s pension |  | $177.03 a week, increased by—<br>- (i) $25.28 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children and the beneficiary’s spouse or partner has not been granted a main benefit under this Act, the total rate to be subject to Income Test 4; or<br>- (ii) $12.64 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children and the beneficiary’s spouse or partner has been granted a main benefit under this Act, the total rate to be subject to Income Test 4 |
-|  | (e) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran’s pension |  | $177.03 a week, increased by $25.28 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 3 |
-|  | (f) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right |  | $177.03 a week, increased by $177.03 a week in respect of his or her spouse or partner and a further $25.28 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 3 |
+|  | (b) | To any other single beneficiary without dependent children |  | $215.34 a week, subject to Income Test 3 |
+|  | (ba) | To any single beneficiary whose youngest dependent child is aged at least 14 years (including, without limitation, any such beneficiary who is a beneficiary of a kind specified in clause 5A(a), (b), or (c), and *see also* the chief executive's discretion (to disregard specified income used to meet the cost of childcare) under clause 5B) |  | $334.05 a week, subject to Income Test 1 |
+|  | (c) | To any other single beneficiary with 1 or more dependent children |  | $334.05 a week, subject to Income Test 1 |
+|  | (d) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a benefit other than a veteran’s pension |  | $179.44 a week, increased by—<br>- (i) $25.62 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children and the beneficiary’s spouse or partner has not been granted a main benefit under this Act, the total rate to be subject to Income Test 4; or<br>- (ii) $12.81 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children and the beneficiary’s spouse or partner has been granted a main benefit under this Act, the total rate to be subject to Income Test 4 |
+|  | (e) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is granted, in his or her own right, a veteran’s pension |  | $179.44 a week, increased by $25.62 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 3 |
+|  | (f) | To a beneficiary who is married, in a civil union, or in a de facto relationship, whose spouse or partner is not granted a benefit in his or her own right |  | $179.44 a week, increased by $179.44 a week in respect of his or her spouse or partner and a further $25.62 a week if the beneficiary and his or her spouse or partner have 1 or more dependent children, the total rate to be subject to Income Test 3 |
 |  | (g) | *\[Repealed\]* |  |  |
 |  | (h) | *\[Repealed\]* |  |  |
 |  | (i) | *\[Repealed\]* |  |  |
 |  | (j) | *\[Repealed\]* |  |  |
-| 2 | Maximum increase in respect of a housekeeper |  |  | $177.03 a week |
+| 2 | Maximum increase in respect of a housekeeper |  |  | $179.44 a week |
 | 3 | *\[Repealed\]* |  |  |  |
 | 4 | *\[Repealed\]* |  |  |  |
-| 5 | Special rate of benefit for persons to whom [section 88M(4)](#DLM5478541) applies |  |  | $177.03 a week, increased by $12.64 a week if the beneficiary has 1 or more dependent children, the total rate to be subject to Income Test 4 |
+| 5 | Special rate of benefit for persons to whom [section 88M(4)](#DLM5478541) applies |  |  | $179.44 a week, increased by $12.81 a week if the beneficiary has 1 or more dependent children, the total rate to be subject to Income Test 4 |
 | 5A | A single beneficiary whose youngest dependent child is aged at least 14 years, referred to in clause 1(ba), includes, without limitation, any such beneficiary who is— |  |  |  |
 |  | (a) | a beneficiary who (as a person with a dependent child aged under 14 years) was on 15 July 2013 transferred by [clause 2(6) and (8)](#DLM5502382) of Schedule 32 to sole parent support that after 14 July 2013 and under [section 20H(1) and (2)](#DLM5468362) expired, and was replaced with jobseeker support that commenced, on the date that the beneficiary's youngest dependent child turned 14 years old; or |  |  |
 |  | (b) | a beneficiary who (as a person without a dependent child aged under 14 years) was on 15 July 2013 transferred to jobseeker support by [clause 2(9) and (11)](#DLM5502382) of Schedule 32; or |  |  |
@@ -14242,40 +14235,40 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 <details><summary>Amendment history</summary>
 
 - Schedule 9 clause 1(aa): inserted, on 1 July 1998, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 9 clause 1(aa): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 9 clause 1(aa): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 9 clause 1(aa): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(aa): amended, on 1 July 2001, by [section 44(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Schedule 9 clause 1(a): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 9 clause 1(a): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 9 clause 1(a): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(a): amended, on 1 July 2001, by [section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
 - Schedule 9 clause 1(a): amended, on 1 July 1998, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Schedule 9 clause 1(ab): inserted, on 15 July 2013, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Schedule 9 clause 1(ab): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 9 clause 1(b): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 9 clause 1(ab): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 9 clause 1(b): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 9 clause 1(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(ba): inserted, on 15 July 2013, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Schedule 9 clause 1(ba): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 9 clause 1(ba): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 9 clause 1(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 9 clause 1(c): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 9 clause 1(c): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 9 clause 1(c): amended, on 15 July 2013, by [section 60(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 9 clause 1(c): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 9 clause 1(d): replaced, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
-- Schedule 9 clause 1(d): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 9 clause 1(d)(i): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 9 clause 1(d)(ii): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 9 clause 1(d): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 9 clause 1(d)(i): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 9 clause 1(d)(ii): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 9 clause 1(e): replaced, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
-- Schedule 9 clause 1(e): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 9 clause 1(e): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 9 clause 1(f): replaced, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
-- Schedule 9 clause 1(f): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 9 clause 1(f): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 9 clause 1(g): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 9 clause 1(h): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 9 clause 1(i): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 9 clause 1(j): repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 9 clause 2: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 9 clause 2: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 9 clause 3: repealed, on 1 July 1996, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/49-social-security-amendment-act-no-3-1996.md) of the Social Security Amendment Act (No 3) 1996 (1996 No 49).
 - Schedule 9 clause 4: repealed, on 1 January 1998, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/23-social-security-amendment-act-no-3-1997.md) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 - Schedule 9 clause 5: replaced, on 1 October 1998, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 9 clause 5: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 9 clause 5: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 9 clause 5: amended, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 - Schedule 9 clause 5: amended, on 15 July 2013, by [section 127(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 9 clause 5: amended, on 1 July 2001, by [section 44(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
@@ -14512,15 +14505,15 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | To a beneficiary with 1 or more dependent children | $329.57 a week, subject to Income Test 1 |
-| 2 | To a beneficiary without any dependent children | $221.27 a week, subject to Income Test 1 |
+| 1 | To a beneficiary with 1 or more dependent children | $334.05 a week, subject to Income Test 1 |
+| 2 | To a beneficiary without any dependent children | $224.28 a week, subject to Income Test 1 |
 | 3 | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 16 clause 1: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Schedule 16 clause 1: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 16 clause 2: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 16 clause 1: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 16 clause 2: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 
 </details>
 
@@ -14552,7 +14545,7 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 ## Part 1 Preliminary
 
-<a id="DLM4705465"></a>
+<a id="LMS34579"></a>
 
 #### 1
 
@@ -14562,40 +14555,23 @@ For the purposes of this schedule,—
 
 |  |
 | --- |
-| Central Auckland urban zone |
-| Northern Auckland urban zone |
-
-**Area 2** means the following parts of New Zealand (as on 26 June 2017 defined by the Government Statistician):
-
-|  |
-| --- |
-| Algies Bay–Mahurangi area unit |
 | Arrowtown urban area |
-| Awhitu area unit |
 | Bombay area unit |
-| Brightwater urban area |
-| Cape Rodney area unit |
+| Central Auckland urban zone |
 | Clevedon area unit |
 | Glenbrook area unit |
-| Great Barrier Island area unit |
+| Helensville South area unit |
 | Helensville urban area |
 | Hunua area unit |
-| Islands–Motutapu, Rangitoto, Rakino area unit |
 | Karekare area unit |
 | Kaukapakapa area unit |
-| Kawau area unit |
+| Kaukapakapa Rural area unit |
 | Kingseat area unit |
-| Leigh area unit |
-| Little Barrier Island area unit |
-| Mangatawhiri area unit |
-| Maramarua area unit |
-| Matheson Bay area unit |
-| Meremere area unit |
+| Mahurangi area unit |
 | Muriwai Beach area unit |
-| Nelson urban area |
-| Onewhero area unit |
-| Otaua area unit |
-| Parakai area unit |
+| Muriwai Valley area unit |
+| Northern Auckland urban zone |
+| Parakai Urban area unit |
 | Patumahoe area unit |
 | Pokeno area unit |
 | Pukekohe urban area |
@@ -14603,80 +14579,157 @@ For the purposes of this schedule,—
 | Rewiti area unit |
 | Riverhead area unit |
 | Snells Beach urban area |
-| South Head area unit |
 | Southern Auckland urban zone |
 | Tahekeroa area unit |
-| Tauhoa–Puhoi area unit |
 | Tauranga urban area |
 | Waiheke Island urban area |
+| Waitakere West area unit |
 | Waiuku urban area |
-| Wakefield urban area |
 | Wanaka urban area |
 | Warkworth urban area |
+| Western Auckland urban zone |
+
+**Area 2** means the following parts of New Zealand (as on 26 June 2017 defined by the Government Statistician):
+
+|  |
+| --- |
+| Amberley urban area |
+| Ashburton urban area |
+| Awhitu area unit |
+| Blenheim urban area |
+| Brightwater urban area |
+| Cambridge urban zone |
+| Cape Rodney area unit |
+| Cape Rodney South area unit |
+| Christchurch urban area |
+| Cromwell urban area |
+| Darfield urban area |
+| Great Barrier Island area unit |
+| Hamilton urban zone |
+| Hastings urban zone |
+| Islands–Motutapu, Rangitoto, Rakino area unit |
+| Kaiaua area unit |
+| Kapiti urban area |
+| Katikati Community urban area |
+| Kawakawa–Orere area unit |
+| Kawau area unit |
+| Kerikeri urban area |
+| Leeston urban area |
+| Leigh area unit |
+| Lincoln urban area |
+| Little Barrier Island area unit |
+| Lower Hutt urban zone |
+| Makara–Ohariu area unit |
+| Mangatawhiri area unit |
+| Mangawhai area unit |
+| Mangawhai Heads urban area |
+| Mapua urban area |
+| Maramarua area unit |
+| Matakana area unit |
+| Matamata urban area |
+| Matheson Bay area unit |
+| Meremere area unit |
+| Moonshine Valley area unit |
+| Motueka urban area |
+| Napier urban zone |
+| Nelson urban area |
+| New Plymouth urban area |
+| Ngunguru urban area |
+| Omaha area unit |
+| Onewhero area unit |
+| Otaua area unit |
+| Oxford urban area |
+| Paparata area unit |
+| Parakai Rural area unit |
+| Point Wells area unit |
+| Porirua urban zone |
+| Raglan urban area |
+| Rakaia urban area |
+| Rangiora urban area |
+| Rapaura area unit |
+| Rolleston urban area |
+| South Head area unit |
+| Tauhoa–Puhoi area unit |
+| Taupo urban area |
+| Te Awamutu urban zone |
+| Te Kauwhata urban area |
+| Te Puke Community urban area |
+| Upper Hutt urban zone |
+| Waihi Beach urban area |
+| Wakefield urban area |
 | Wellington urban zone |
 | Wellsford urban area |
-| Western Auckland urban zone |
+| Whangamata urban area |
+| Whangarei urban area |
+| Whitianga urban area |
+| Woodend urban area |
 
 **Area 3** means the following parts of New Zealand (as on 26 June 2017 defined by the Government Statistician):
 
 |  |
 | --- |
 | Alexandra urban area |
-| Blenheim urban area |
-| Cambridge urban zone |
-| Christchurch urban area |
+| Carterton urban area |
 | Cloustonville area unit |
-| Cromwell urban area |
-| Darfield urban area |
+| Coromandel urban area |
+| Dargaville urban area |
 | Dunedin urban area |
+| Edgecumbe urban area |
 | Feilding urban area |
-| Hamilton urban zone |
-| Hanmer Springs urban area |
-| Hastings urban zone |
+| Geraldine urban area |
+| Gisborne urban area |
+| Greymouth urban area |
+| Greytown urban area |
+| Hanmer Springs area unit |
+| Hawera urban area |
+| Hokitika urban area |
+| Huntly urban area |
+| Inglewood urban area |
+| Kaikohe urban area |
+| Kaikoura urban area |
 | Kaitaia urban area |
 | Kapiti Island area unit |
-| Kapiti urban area |
-| Katikati Community urban area |
-| Kerikeri urban area |
-| Leeston urban area |
-| Lincoln urban area |
-| Lower Hutt urban zone |
-| Makara–Ohariu area unit |
+| Kauwhata area unit |
+| Kawakawa urban area |
+| Levin urban area |
 | Mana Island area unit |
 | Mangaroa area unit |
-| Matamata urban area |
+| Martinborough urban area |
+| Masterton urban area |
 | Maungakotukutuku area unit |
-| Motueka urban area |
-| Nabhra area unit |
-| Napier urban zone |
-| New Plymouth urban area |
+| Methven urban area |
+| Morrinsville urban area |
+| Ngatea urban area |
+| Oamaru urban area |
 | Opiki area unit |
 | Otaki urban area |
+| Otorohanga urban area |
 | Paekakariki Hill area unit |
+| Paeroa urban area |
 | Paihia urban area |
 | Palmerston North urban area |
 | Pencarrow area unit |
-| Porirua urban zone |
-| Raglan urban area |
-| Rangiora urban area |
-| Rolleston urban area |
+| Picton urban area |
+| Pleasant Point urban area |
 | Rotorua urban area |
-| Russell urban area |
+| Russell area unit |
+| Shannon urban area |
 | Taipa Bay–Mangonui urban area |
 | Tairua urban area |
 | Takaka urban area |
-| Taupo urban area |
-| Te Awamutu urban zone |
-| Te Puke Community urban area |
+| Te Aroha urban area |
+| Temuka urban area |
 | Thames urban area |
+| Timaru urban area |
 | Tokomaru area unit |
-| Upper Hutt urban zone |
-| Waihi Beach urban area |
+| Tokorangi–Hiwinui area unit |
+| Twizel Community urban area |
+| Waihi urban area |
+| Waikouaiti urban area |
+| Waipawa urban area |
+| Waitara urban area |
 | Whakatane urban area |
-| Whangamata urban area |
-| Whangarei urban area |
-| Whitianga urban area |
-| Woodend urban area |
+| Winton urban area |
 
 **Area 4** means any part of New Zealand not included in Area 1, Area 2, or Area 3
 
@@ -14699,10 +14752,16 @@ For the purposes of this schedule,—
 <details><summary>Amendment history</summary>
 
 - Schedule 18 Part 1 clause 1 **Area 1**: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **Area 1**: amended, on 1 April 2018, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 1 clause 1 **Area 1**: amended, on 21 December 2017, by [section 73](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512457) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Schedule 18 Part 1 clause 1 **Area 2**: replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **Area 2**: amended, on 1 April 2018, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
+- Schedule 18 Part 1 clause 1 **Area 2**: amended, on 1 April 2018 (immediately after being amended by clause 5(1)), by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
+- Schedule 18 Part 1 clause 1 **Area 2**: amended, on 1 April 2018 (immediately after being amended by clause 5(1)), by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 1 clause 1 **Area 2**: amended, on 21 December 2017, by [section 73](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512457) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Schedule 18 Part 1 clause 1 **Area 3**: inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 1 clause 1 **Area 3**: amended, on 1 April 2018, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
+- Schedule 18 Part 1 clause 1 **Area 3**: amended, on 1 April 2018 (immediately after being amended by clause 5(1)), by [clause 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 1 clause 1 **Area 3**: amended, on 21 December 2017, by [section 73](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512457) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Schedule 18 Part 1 clause 1 **Area 4**: inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 18 Part 1 clause 1 **Auckland**: repealed, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -14790,7 +14849,7 @@ Every accommodation supplement assessed under this schedule shall be rounded up 
 
 #### 4A
 
-In determining the base rate in relation to a person in respect of any period that is wholly or partly within the period commencing on 1 October 2010 and ending on the close of 31 March 2011, the chief executive must, under paragraph (b) or (d) or (e)(ii) or (g)(ii) of the definition of base rate in [clause 1](#DLM4705465), use the applicable annual rate, or as the case requires, the maximum annual rate of family tax credit in force immediately before 1 October 2010 as if [sections 61 to 63](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 had not been enacted.
+In determining the base rate in relation to a person in respect of any period that is wholly or partly within the period commencing on 1 October 2010 and ending on the close of 31 March 2011, the chief executive must, under paragraph (b) or (d) or (e)(ii) or (g)(ii) of the definition of base rate in [clause 1](#LMS34579), use the applicable annual rate, or as the case requires, the maximum annual rate of family tax credit in force immediately before 1 October 2010 as if [sections 61 to 63](../2010/27-taxation-budget-measures-act-2010.md#DLM2981108) of the Taxation (Budget Measures) Act 2010 had not been enacted.
 
 <details><summary>Amendment history</summary>
 
@@ -14804,68 +14863,80 @@ In determining the base rate in relation to a person in respect of any period th
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $225 a week, if the applicant resides in Area 1:<br>- (b) $165 a week, if the applicant resides in Area 2:<br>- (c) $120 a week, if the applicant resides in Area 3:<br>- (d) $75 a week, if the applicant resides in Area 4 |
-| 2 | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $160 a week, if the applicant resides in Area 1:<br>- (b) $125 a week, if the applicant resides in Area 2:<br>- (c) $75 a week, if the applicant resides in Area 3:<br>- (d) $55 a week, if the applicant resides in Area 4 |
-| 3 | To any other person whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $145 a week, if the applicant resides in Area 1:<br>- (b) $100 a week, if the applicant resides in Area 2:<br>- (c) $65 a week, if the applicant resides in Area 3:<br>- (d) $45 a week, if the applicant resides in Area 4 |
-| 4 | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $225 a week, if the applicant resides in Area 1:<br>- (b) $165 a week, if the applicant resides in Area 2:<br>- (c) $120 a week, if the applicant resides in Area 3:<br>- (d) $75 a week, if the applicant resides in Area 4 |
-| 5 | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $160 a week, if the applicant resides in Area 1:<br>- (b) $125 a week, if the applicant resides in Area 2:<br>- (c) $75 a week, if the applicant resides in Area 3:<br>- (d) $55 a week, if the applicant resides in Area 4 |
-| 6 | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $145 a week, if the applicant resides in Area 1:<br>- (b) $100 a week, if the applicant resides in Area 2:<br>- (c) $65 a week, if the applicant resides in Area 3:<br>- (d) $45 a week, if the applicant resides in Area 4 |
+| 1 | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $305 a week, if the applicant resides in Area 1:<br>- (b) $220 a week, if the applicant resides in Area 2:<br>- (c) $160 a week, if the applicant resides in Area 3:<br>- (d) $120 a week, if the applicant resides in Area 4 |
+| 2 | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $235 a week, if the applicant resides in Area 1:<br>- (b) $155 a week, if the applicant resides in Area 2:<br>- (c) $105 a week, if the applicant resides in Area 3:<br>- (d) $80 a week, if the applicant resides in Area 4 |
+| 3 | To any other person whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—<br>- (a) $165 a week, if the applicant resides in Area 1:<br>- (b) $105 a week, if the applicant resides in Area 2:<br>- (c) $80 a week, if the applicant resides in Area 3:<br>- (d) $70 a week, if the applicant resides in Area 4 |
+| 4 | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $305 a week, if the applicant resides in Area 1:<br>- (b) $220 a week, if the applicant resides in Area 2:<br>- (c) $160 a week, if the applicant resides in Area 3:<br>- (d) $120 a week, if the applicant resides in Area 4 |
+| 5 | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $235 a week, if the applicant resides in Area 1:<br>- (b) $155 a week, if the applicant resides in Area 2:<br>- (c) $105 a week, if the applicant resides in Area 3:<br>- (d) $80 a week, if the applicant resides in Area 4 |
+| 6 | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $165 a week, if the applicant resides in Area 1:<br>- (b) $105 a week, if the applicant resides in Area 2:<br>- (c) $80 a week, if the applicant resides in Area 3:<br>- (d) $70 a week, if the applicant resides in Area 4 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 18 Part 2 clause 1: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 2 clause 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 2 clause 1: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 1(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 1(a): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 1(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
-- Schedule 18 Part 2 clause 1(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 1(b): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 1(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 - Schedule 18 Part 2 clause 1(c): replaced, on 1 April 2005, by[section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 1(c): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 1(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 1(d): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 2 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 2 clause 2: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 2(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 2(a): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 2(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
-- Schedule 18 Part 2 clause 2(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 2(b): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 2(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 - Schedule 18 Part 2 clause 2(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 2(c): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 2(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 2(d): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 3: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 3(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 3(a): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 3(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
-- Schedule 18 Part 2 clause 3(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 3(b): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 3(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 - Schedule 18 Part 2 clause 3(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 3(c): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 3(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 3(d): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 4: amended, on 1 April 2007, by[section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 2 clause 4: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 2 clause 4: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Schedule 18 Part 2 clause 4: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 4(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 4(a): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 4(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
-- Schedule 18 Part 2 clause 4(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 4(b): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 4(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 - Schedule 18 Part 2 clause 4(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 4(c): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 4(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 4(d): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 5: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 2 clause 5: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 18 Part 2 clause 5: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Schedule 18 Part 2 clause 5: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 5(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 5(a): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 5(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
-- Schedule 18 Part 2 clause 5(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 5(b): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 5(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 - Schedule 18 Part 2 clause 5(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 5(c): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 5(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 5(d): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 6: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Schedule 18 Part 2 clause 6: amended, on 1 July 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
-- Schedule 18 Part 2 clause 6(a): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 6(a): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 6(a): amended, on 1 October 1996, by section 3(2)(a) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
-- Schedule 18 Part 2 clause 6(b): amended, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 6(b): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 6(b): amended, on 1 October 1996, by section 3(2)(b) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 - Schedule 18 Part 2 clause 6(c): replaced, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 6(c): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 - Schedule 18 Part 2 clause 6(d): inserted, on 1 April 2005, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Schedule 18 Part 2 clause 6(d): amended, on 1 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) of the Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017 (LI 2017/133).
 
 </details>
 
@@ -14908,16 +14979,16 @@ In determining the base rate in relation to a person in respect of any period th
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | Rate of child disability allowance | $47.00 a week |
-| 2 | Maximum rate of disability allowance under [section 69C(1)](#DLM363196) | $62.37 a week |
-| 3 | Rate of special disability allowance under [section 69C(5)](#DLM363196) | $38.90 a week |
+| 1 | Rate of child disability allowance | $47.64 a week |
+| 2 | Maximum rate of disability allowance under [section 69C(1)](#DLM363196) | $63.22 a week |
+| 3 | Rate of special disability allowance under [section 69C(5)](#DLM363196) | $39.43 a week |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 19 clause 1: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 19 clause 1: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 19 clause 1: amended, on 1 September 1998, by [section 12(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
-- Schedule 19 clause 2: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 19 clause 3: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 19 clause 2: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 19 clause 3: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 
 </details>
 
@@ -14959,12 +15030,12 @@ In determining the base rate in relation to a person in respect of any period th
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a main benefit under this Act | $43.93 a week |
+| 1 | To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a main benefit under this Act | $44.53 a week |
 | 2 | *\[Repealed\]* |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 22 clause 1: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 22 clause 1: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 22 clause 1: amended, on 15 July 2013, by [section 61(26)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 22 clause 1: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 22 clause 1: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
@@ -15026,11 +15097,11 @@ In determining the base rate in relation to a person in respect of any period th
 
 |  | **$** |
 | --- | --- |
-| - (1) For a single young person without dependent children. | 177.03 a week subject to clause 10 |
-| - (2) For a single young person who—<br>- is aged 16 to 17 years; and<br>- is living with or being financially supported by a parent or guardian; and<br>- has a dependent child or children. | 166.90 a week subject to clause 10 |
-| - (3) For any other single young person with a dependent child or children. | 329.57 a week subject to clause 10 |
-| - (4) For a young person who is married, in a civil union, or in a de facto relationship and is without dependent children. | 177.03 a week subject to clause 11 |
-| - (5) For a young person who is married, in a civil union, or in a de facto relationship and has a dependent child or dependent children | 177.03 a week, increased by—<br>- (i) 25.28 a week if the young person’s spouse or partner is not receiving a young parent payment, the total rate to be subject to clause 11; or<br>- (ii) 12.64 a week if the young person’s spouse or partner is receiving a young parent payment, the total rate to be subject to clause 11 |
+| - (1) For a single young person without dependent children. | 179.44 a week subject to clause 10 |
+| - (2) For a single young person who—<br>- is aged 16 to 17 years; and<br>- is living with or being financially supported by a parent or guardian; and<br>- has a dependent child or children. | 169.17 a week subject to clause 10 |
+| - (3) For any other single young person with a dependent child or children. | 334.05 a week subject to clause 10 |
+| - (4) For a young person who is married, in a civil union, or in a de facto relationship and is without dependent children. | 179.44 a week subject to clause 11 |
+| - (5) For a young person who is married, in a civil union, or in a de facto relationship and has a dependent child or dependent children | 179.44 a week, increased by—<br>- (i) 25.62 a week if the young person’s spouse or partner is not receiving a young parent payment, the total rate to be subject to clause 11; or<br>- (ii) 12.81 a week if the young person’s spouse or partner is receiving a young parent payment, the total rate to be subject to clause 11 |
 
 <a id="DLM4686749"></a>
 
@@ -15056,22 +15127,22 @@ In determining the base rate in relation to a person in respect of any period th
 
 |  |
 | --- |
-| - (10) The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $214.30, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $264.30. |
-| - (11) The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and his or her spouse or partner that exceeds $214.30, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $314.30. |
+| - (10) The applicable rate of youth payment or young parent payment in clause 1, 2, or 3 must be reduced by $1 for every $1 of the young person’s weekly income that exceeds $217.22, but no amount of youth payment or young parent payment or incentive payment is payable if the young person’s weekly income exceeds $267.22. |
+| - (11) The applicable rate of youth payment or young parent payment in clause 4 or 5 must be reduced by 50 cents for every $1 of the combined weekly income of the young person and his or her spouse or partner that exceeds $217.22, but no amount of youth payment or young parent payment or incentive payment is payable if that combined income exceeds $317.22. |
 | - (12) For the purposes of clause 10 or 11 and a rate of young parent payment, the chief executive may, in his or her discretion, disregard up to $20 a week of the personal earnings of the young person used to meet the costs of child care for any of the person’s dependent children. |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 26 clause 1: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 26 clause 2: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 26 clause 3: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 26 clause 4: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 26 clause 1: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 26 clause 2: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 26 clause 3: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 26 clause 4: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 26 clause 5: replaced, on 1 April 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
-- Schedule 26 clause 5: amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 26 clause 5(i): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 26 clause 5(ii): amended, on 1 April 2017 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 26 clause 10: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 26 clause 11: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 26 clause 5: amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 26 clause 5(i): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 26 clause 5(ii): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 26 clause 10: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 26 clause 11: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 
 </details>
 
@@ -15453,19 +15524,19 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 |  |  |  |
 | --- | --- | --- |
-| 1 | For a single person without dependent children | $1,062.51 |
-| 2 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $1,770.44 |
-| 3 | For a sole parent with 1 dependent child | $1,395.12 |
-| 4 | For any other sole parent | $1,498.64 |
+| 1 | For a single person without dependent children | $1,076.96 |
+| 2 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $1,794.51 |
+| 3 | For a sole parent with 1 dependent child | $1,414.09 |
+| 4 | For any other sole parent | $1,519.01 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 31 clause 1: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 31 clause 2: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 31 clause 1: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 31 clause 2: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 31 clause 2: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 31 clause 2: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 clause 3: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 31 clause 4: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 31 clause 3: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 31 clause 4: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 
 </details>
 
@@ -15475,21 +15546,21 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 |  |  | **Per week** |
 | --- | --- | --- |
-| 5 | For a single person aged 16 or 17 years without dependent children | $485.32 |
-| 6 | For any other single person without dependent children | $557.78 |
-| 7 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $810.15 |
-| 8 | For a sole parent with 1 dependent child | $676.84 |
-| 9 | For any other sole parent | $713.09 |
+| 5 | For a single person aged 16 or 17 years without dependent children | $491.92 |
+| 6 | For any other single person without dependent children | $565.36 |
+| 7 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $821.16 |
+| 8 | For a sole parent with 1 dependent child | $686.04 |
+| 9 | For any other sole parent | $722.78 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 31 clause 5: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 31 clause 6: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 31 clause 7: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 31 clause 5: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 31 clause 6: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 31 clause 7: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 31 clause 7: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 31 clause 7: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 clause 8: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 31 clause 9: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 31 clause 8: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 31 clause 9: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 
 </details>
 
@@ -15499,21 +15570,21 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 |  |  | **Per week** |
 | --- | --- | --- |
-| 10 | For a single person aged 16 or 17 years without dependent children | $524.48 |
-| 11 | For any other single person without dependent children | $635.99 |
-| 12 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $944.49 |
-| 13 | For a sole parent with 1 dependent child | $731.47 |
-| 14 | For any other sole parent | $770.66 |
+| 10 | For a single person aged 16 or 17 years without dependent children | $531.61 |
+| 11 | For any other single person without dependent children | $648.92 |
+| 12 | For a person who is married or in a civil union or in a de facto relationship with or without dependent children | $963.80 |
+| 13 | For a sole parent with 1 dependent child | $741.41 |
+| 14 | For any other sole parent | $781.14 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 31 clause 10: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 31 clause 11: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 31 clause 12: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 31 clause 10: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 31 clause 11: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 31 clause 12: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 - Schedule 31 clause 12: amended, on 1 April 2007, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
 - Schedule 31 clause 12: amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 31 clause 13: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
-- Schedule 31 clause 14: amended, on 1 April 2017, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md) of the Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30).
+- Schedule 31 clause 13: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 31 clause 14: amended, on 1 April 2018 (applying to amounts payable or applicable on or after that date), by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
 
 </details>
 
@@ -17637,13 +17708,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): Part 2 [subpart 3](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512454)
+Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md), [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md)
+
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): Part 2 [subparts 3](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512454), [4](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512462)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
-[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) (LI 2017/96)
+[Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) (LI 2017/133)
 
-Social Security (Rates of Benefits and Allowances) Order 2017 (LI 2017/30): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md)
+[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) (LI 2017/96)
 
 Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
