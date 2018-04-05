@@ -10,9 +10,9 @@ gazetted: "1995-07-13"
 
 # Copyright (General Matters) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/146/en/2016-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/146/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2016
+**Version as at:** 5 April 2018
 
 Catherine A Tizard, Governor-General
 
@@ -80,21 +80,25 @@ The following classes of library are prescribed classes of libraries for the pur
 
 The following bodies are hereby declared to be prescribed bodies for the purposes of [section 69](../../../act/public/1994/143-copyright-act-1994.md#DLM346211) of the Act:
 
-- (a) the Christian Ministries with Disabled Trust, a trust incorporated under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795):
-- (ab) the Correspondence School Te Kura ā-Tuhi:
+- (aaa) Blind and Low Vision Education Network NZ:
+- (a) Elevate Christian Disability Trust:
+- (ab) *\[Revoked\]*
 - (b) New Zealand Radio for the Print Disabled Incorporated, a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
 - (c) the Royal New Zealand Foundation of the Blind Incorporated, a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
-- (d) the University of Auckland constituted under the [University of Auckland Act 1961](../../../act/public/1961/50-university-of-auckland-act-1961.md#DLM334955):
-- (e) the Wellington Braille Club Incorporated, a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).
+- (ca) Te Aho o Te Kura Pounamu:
+- (d) the University of Auckland constituted under the [University of Auckland Act 1961](../../../act/public/1961/50-university-of-auckland-act-1961.md#DLM334955).
+- (e) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(a): substituted, on 21 October 1996, by regulation 2 of the Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
-- Regulation 5(ab): inserted, on 17 January 2008, by [regulation 4](../2007/397-copyright-general-matters-amendment-regulations-2007.md#DLM1120009) of the Copyright (General Matters) Amendment Regulations 2007 (SR 2007/397).
+- Regulation 5(aaa): inserted, on 5 April 2018, by [regulation 4(1)](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11755) of the Copyright (General Matters) Amendment Regulations 2018 (LI 2018/37).
+- Regulation 5(a): replaced, on 5 April 2018, by [regulation 4(2)](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11755) of the Copyright (General Matters) Amendment Regulations 2018 (LI 2018/37).
+- Regulation 5(ab): revoked, on 5 April 2018, by [regulation 4(3)](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11755) of the Copyright (General Matters) Amendment Regulations 2018 (LI 2018/37).
 - Regulation 5(b): substituted, on 21 October 1996, by regulation 2 of the Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
 - Regulation 5(c): replaced, on 30 August 2016, by [section 4](../../../act/private/2016/2-royal-new-zealand-foundation-of-the-blind-act-repeal-act-2016.md#DLM6659610) of the Royal New Zealand Foundation of the Blind Act Repeal Act 2016 (2016 No 2 (P)).
+- Regulation 5(ca): inserted, on 5 April 2018, by [regulation 4(4)](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11755) of the Copyright (General Matters) Amendment Regulations 2018 (LI 2018/37).
 - Regulation 5(d) : added, on 21 October 1996, by regulation 2 of the Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
-- Regulation 5(e) : added, on 21 October 1996, by regulation 2 of the Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
+- Regulation 5(e): revoked, on 5 April 2018, by [regulation 4(5)](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11755) of the Copyright (General Matters) Amendment Regulations 2018 (LI 2018/37).
 
 </details>
 
@@ -760,7 +764,7 @@ Signature:
   | --- |
   | \*Select one. |
 
-- (4) This warrant may be executed \[*specify period in accordance with [section 134I(4)(g)](../../../act/public/1994/143-copyright-act-1994.md#DLM4127278) of the Copyright Act 1994*\] from the date of issue of the warrant.
+- (4) This warrant may be executed \[*specify period in accordance with [section 134I(4)(g)](../../../act/public/1994/143-copyright-act-1994.md#DLM4127201) of the Copyright Act 1994*\] from the date of issue of the warrant.
 - (5) This warrant is subject to the following conditions: \[*specify any conditions*\].
 - (6) This warrant may be executed on 1 occasion/\[*specify number*\] occasions\*.
 
@@ -808,6 +812,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Copyright (General Matters) Amendment Regulations 2018](../2018/37-copyright-general-matters-amendment-regulations-2018.md#LMS11748) (LI 2018/37)
+
 Royal New Zealand Foundation of the Blind Act Repeal Act 2016 (2016 No 2 (P)): [section 4](../../../act/private/2016/2-royal-new-zealand-foundation-of-the-blind-act-repeal-act-2016.md#DLM6659610)
 
 Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
@@ -815,8 +821,6 @@ Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [r
 [Copyright (General Matters) Amendment Regulations 2011](../2011/340-copyright-general-matters-amendment-regulations-2011.md#DLM4045100) (SR 2011/340)
 
 [Copyright (General Matters) Amendment Regulations 2008](../2008/352-copyright-general-matters-amendment-regulations-2008.md#DLM1646300) (SR 2008/352)
-
-[Copyright (General Matters) Amendment Regulations 2007](../2007/397-copyright-general-matters-amendment-regulations-2007.md#DLM1120000) (SR 2007/397)
 
 Public Records Act 2005 (2005 No 40): [section 67(2)](../../../act/public/2005/40-public-records-act-2005.md#DLM346105)
 
