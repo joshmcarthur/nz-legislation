@@ -10,9 +10,9 @@ gazetted: "2014-08-14"
 
 # Patents Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/275/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/275/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 5 April 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [subpart 5](../../../act/public/2013/68-patents-act-2013.md#DLM1419618) of Part 5 of the Patents Act 2013, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [subpart 5](../../../act/public/2013/68-patents-act-2013.md#DLM1419618) of Part 5 of the [Patents Act 2013](../../../act/public/2013/68-patents-act-2013.md#DLM1419000), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -52,7 +52,7 @@ These regulations come into force on 13 September 2014.
 
 **Act** means the [Patents Act 2013](../../../act/public/2013/68-patents-act-2013.md#DLM1419000)
 
-**address for service** means 1 of the following addresses in New Zealand:
+**address for service** means 1 of the following addresses in New Zealand or Australia:
 
 - (a) a postal address:
 - (b) a post office box or document exchange box
@@ -62,7 +62,7 @@ These regulations come into force on 13 September 2014.
 - (a) who is a patent attorney or a barrister or solicitor (to the extent that the barrister or solicitor is entitled to practise in matters under the Act or these regulations); and
 - (b) who is authorised by the person’s principal (**X**) to act for X in any proceeding in accordance with these regulations or to take any step on X's behalf under these regulations
 
-**anniversary date**, in relation to a maintenance or renewal fee, has the meaning set out in regulation [8](#DLM6166237)
+**anniversary date**, in relation to a maintenance or renewal fee, has the meaning set out in [regulation 8](#DLM6166237)
 
 **case management facility** means the case management facility that may be accessed through the Commissioner’s website or web services
 
@@ -105,6 +105,12 @@ These regulations come into force on 13 September 2014.
 - (b) if the example and the provision to which it relates are inconsistent, the provision prevails.
 
 SR 1992/316 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/316-patents-patent-cooperation-treaty-regulations-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **address for service**: amended, on 5 April 2018, by [regulation 4](../2018/34-patents-amendment-regulations-2018.md#LMS11840) of the Patents Amendment Regulations 2018 (LI 2018/34).
+
+</details>
 
 <a id="DLM6166227"></a>
 
@@ -336,10 +342,16 @@ SR 2003/187 [r 7](../2003/187-trade-marks-regulations-2003.md#DLM201917)
 (2) A document is in proper form only if—
 
 - (a) it is legible; and
-- (b) it complies with the requirements of the Act and these regulations; and
+- (b) *\[Revoked\]*
 - (c) it is accompanied by the prescribed fee or penalty, if any.
 
 SR 2003/187 [r 9](../2003/187-trade-marks-regulations-2003.md#DLM201920)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(2)(b): revoked, on 5 April 2018, by [regulation 5](../2018/34-patents-amendment-regulations-2018.md#LMS11841) of the Patents Amendment Regulations 2018 (LI 2018/34).
+
+</details>
 
 <a id="DLM6166270"></a>
 
@@ -866,12 +878,15 @@ SR 1954/211 Schedule 2 [form 8](../1954/211-patents-regulations-1954.md#DLM7778)
 - (a) be made at the time the divisional application is filed; and
 - (b) specify the earlier filing date that is requested for the divisional application or complete specification (or both).
 
-(3) The prescribed manner in which an application may be made for the purpose of [section 34(1)](../../../act/public/2013/68-patents-act-2013.md#DLM2843008) of the Act is as follows:
-
-- (a) the divisional application must not include a claim or claims for substantially the same matter as claimed in the parent application; and
-- (b) the parent application must not include a claim or claims for substantially the same matter as claimed in the divisional application.
+(3) *\[Revoked\]*
 
 SR 1954/211 [r 23](../1954/211-patents-regulations-1954.md#DLM7419)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52(3): revoked, on 5 April 2018, by [regulation 6](../2018/34-patents-amendment-regulations-2018.md#LMS11842) of the Patents Amendment Regulations 2018 (LI 2018/34).
+
+</details>
 
 <a id="DLM6166303"></a>
 
@@ -951,7 +966,7 @@ An amendment of a complete specification before acceptance under [section 40](..
 
 #### 59 Deposit requirements for micro-organisms
 
-(1) The prescribed period for the purposes of [section 43(1)(b)](../../../act/public/2013/68-patents-act-2013.md#DLM1419268) of the Act is 3 months after the date that the micro-organism is deposited with the prescribed depositary institution.
+(1) The prescribed period for the purposes of [section 43(1)(b)](../../../act/public/2013/68-patents-act-2013.md#DLM1419268) of the Act is 12 months after the date of issue of the first examination report under [section 65](../../../act/public/2013/68-patents-act-2013.md#DLM1419294) of the Act.
 
 (2) The prescribed form of receipt for the purposes of [section 43(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419268) of the Act is a copy of a receipt issued by a prescribed depositary institution under rule 7 of the Budapest Regulations, and, if that receipt is not in English, the applicant must provide a verified translation of the receipt.
 
@@ -961,6 +976,12 @@ An amendment of a complete specification before acceptance under [section 40](..
 - (b) includes any amendments from time to time made to those regulations.
 
 Patents Regulations 1991 r 3.23(2) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59(1): replaced, on 5 April 2018, by [regulation 7](../2018/34-patents-amendment-regulations-2018.md#LMS11843) of the Patents Amendment Regulations 2018 (LI 2018/34).
+
+</details>
 
 <a id="DLM6166312"></a>
 
@@ -978,7 +999,13 @@ The provisions prescribed for the purpose of [section 44(2)(b)](../../../act/pub
 
 #### 61 Amendments to documents forming part of complete specification
 
-The prescribed time limit for the purposes of [section 50(3)(b)](../../../act/public/2013/68-patents-act-2013.md#DLM1419276) of the Act is 19 months after the earliest priority date accorded to the international application.
+The prescribed time limit for the purposes of [section 50(3)(b)](../../../act/public/2013/68-patents-act-2013.md#DLM1419276) of the Act is 22 months after the earliest priority date accorded to the international application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61: amended, on 5 April 2018, by [regulation 8](../2018/34-patents-amendment-regulations-2018.md#LMS11844) of the Patents Amendment Regulations 2018 (LI 2018/34).
+
+</details>
 
 <a id="DLM6166318"></a>
 
@@ -1055,7 +1082,7 @@ The prescribed period for the purposes of [section 53(4)](../../../act/public/20
 
 The prescribed manner for making a convention application, and the information that must be included under [section 54(2)(a)](../../../act/public/2013/68-patents-act-2013.md#DLM1419281) of the Act, is as follows:
 
-- (a) the application must be made in accordance with Part [1](#DLM6166228) and regulation [50](#DLM6166300) of these regulations; and
+- (a) the application must be made in accordance with [Part 1](#DLM6166228) and [regulation 50](#DLM6166300) of these regulations; and
 - (b) the application must contain, or be accompanied by, the following information:
   - (i) the date on which the relevant basic application was made in a convention country; and
   - (ii) the convention country in which the relevant basic application was made; and
@@ -1125,9 +1152,9 @@ Patents Regulations 1991 r 3.17(2) (Aust)
 
 #### 75 Commissioner may refuse to proceed with application or require application or specification to be amended
 
-(1) If the Commissioner requires an applicant to amend a patent application or any specification before the Commissioner proceeds with the application, the applicant must comply with regulation [58](#DLM6166309).
+(1) If the Commissioner requires an applicant to amend a patent application or any specification before the Commissioner proceeds with the application, the applicant must comply with [regulation 58](#DLM6166309).
 
-(2) *See* regulations [169](#DLM6166470) to [174](#DLM6166477) (which relate to hearings).
+(2) *See* [regulations 169 to 174](#DLM6166470) (which relate to hearings).
 
 <a id="DLM6166341"></a>
 
@@ -1141,7 +1168,7 @@ SR 1954/211 [r 37](../1954/211-patents-regulations-1954.md#DLM7453)
 
 #### 77 Examination may be advanced out of turn
 
-(1) The Commissioner may advance the order of examination, despite regulation [76](#DLM6166341),—
+(1) The Commissioner may advance the order of examination, despite [regulation 76](#DLM6166341),—
 
 - (a) to expedite the business of IPONZ; or
 - (b) at the request of the applicant, if there are good and substantial reasons.
@@ -1195,13 +1222,23 @@ SR 1954/211 [r 38](../1954/211-patents-regulations-1954.md#DLM7455)
 
 (2) The Commissioner may require the applicant to file evidence in support of the notice of entitlement.
 
-(3) If the Commissioner requires the applicant to file evidence in support of the notice of entitlement, the applicant must file the evidence before the expiry of the period prescribed by regulation [80](#DLM6166346) or the expiry of the extension or last extension under [section 72](../../../act/public/2013/68-patents-act-2013.md#DLM2843016) of the Act (if the prescribed period is extended under that section).
+(3) If the Commissioner requires the applicant to file evidence in support of the notice of entitlement, the applicant must file the evidence before the expiry of the period prescribed by [regulation 80](#DLM6166346) or the expiry of the extension or last extension under [section 72](../../../act/public/2013/68-patents-act-2013.md#DLM2843016) of the Act (if the prescribed period is extended under that section).
 
 <a id="DLM6207211"></a>
 
 #### 82 Acceptance of complete specification
 
-The requirement prescribed for the purpose of [section 74(1)(b)](../../../act/public/2013/68-patents-act-2013.md#DLM1419309) of the Act is the requirement to pay any fee and penalty that has become due under the Act or these regulations.
+The requirements prescribed for the purpose of [section 74(1)(b)](../../../act/public/2013/68-patents-act-2013.md#DLM1419309) of the Act are—
+
+- (a) to pay any fee and penalty that has become due under the Act or these regulations; and
+- (b) in the case of a divisional application, if the Commissioner has accepted the complete specification relating to a parent application, that the divisional application must not include a claim or claims for substantially the same matter as accepted in the parent application; and
+- (c) in the case of a parent application, if the Commissioner has accepted the complete specification relating to a divisional application, that the parent application must not include a claim or claims for substantially the same matter as accepted in the divisional application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 82: replaced, on 5 April 2018, by [regulation 9](../2018/34-patents-amendment-regulations-2018.md#LMS11846) of the Patents Amendment Regulations 2018 (LI 2018/34).
+
+</details>
 
 <a id="DLM6166348"></a>
 
@@ -1412,9 +1449,9 @@ If the Commissioner receives a request for re-examination under [section 94(1)](
 
 (2) The Commissioner may extend the deadline prescribed by subclause (1) if the applicant or patentee files a response to the report that includes a request for an extension within 1 month after the expiry of the prescribed period.
 
-(3) A response to a re-examination report that amends the complete specification must include the information and documents described in regulation [58](#DLM6166309).
+(3) A response to a re-examination report that amends the complete specification must include the information and documents described in [regulation 58](#DLM6166309).
 
-(4) *See* regulations [169](#DLM6166470) to [174](#DLM6166477) (which relate to hearings).
+(4) *See* [regulations 169 to 174](#DLM6166470) (which relate to hearings).
 
 ### Grant of patent
 
@@ -1478,9 +1515,12 @@ SR 1954/211 [r 104](../1954/211-patents-regulations-1954.md#DLM7602)
 
 (1) The patentee must file a counter-statement to an application for revocation of a patent, within 2 months after receiving a copy of the application and of the statement of case, setting out the grounds on which the application for revocation is contested.
 
-(2) The patentee may request an extension of time for filing a counter-statement by filing a request no later than 2 months after the 2-month period in subclause (1) expires, including evidence (if any) in support of the request.
+(2) The Commissioner may extend the time limit for filing a counter-statement by up to 2 months if—
 
-(3) The Commissioner may extend the time for filing a counter-statement if the Commissioner is satisfied there are exceptional circumstances that justify the extension and, in that case, the period of the extension must be for no longer than 2 months after the date the counter-statement is required to be filed.
+- (a) the patentee files an extension request no later than 2 months after the date on which the counter-statement is required to be filed; and
+- (b) the Commissioner is satisfied there are exceptional circumstances that justify the extension.
+
+(3) A time limit may be extended under subclause (2) only once.
 
 (4) The person who applied for revocation (the **applicant**) may, within 4 months after receiving the copy of the counter-statement, file evidence in support of his or her case.
 
@@ -1490,15 +1530,28 @@ SR 1954/211 [r 104](../1954/211-patents-regulations-1954.md#DLM7602)
 
 SR 1954/211 [r 105](../1954/211-patents-regulations-1954.md#DLM7604)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 103(2): replaced, on 5 April 2018, by [regulation 10](../2018/34-patents-amendment-regulations-2018.md#LMS11847) of the Patents Amendment Regulations 2018 (LI 2018/34).
+- Regulation 103(3): replaced, on 5 April 2018, by [regulation 10](../2018/34-patents-amendment-regulations-2018.md#LMS11847) of the Patents Amendment Regulations 2018 (LI 2018/34).
+
+</details>
+
 <a id="DLM6207214"></a>
 
 #### 104 Procedure if no counter-statement to application for revocation of patent is filed
 
-(1) This regulation applies if the patentee fails to file a counter-statement to an application for revocation within the period prescribed by regulation [103](#DLM6166376) or any extension of that period under that regulation.
+(1) This regulation applies if the patentee fails to file a counter-statement to an application for revocation within the period during which the counter-statement is required to be filed.
 
 (2) The applicant may file evidence in support of his her case within 4 months after the time within which the patentee is required to file the counter-statement.
 
-(3) The Commissioner may determine the application for revocation under [sections 112](../../../act/public/2013/68-patents-act-2013.md#DLM1419358) to 114 of the Act after considering the application for revocation and any evidence filed in support of the application.
+(3) The Commissioner may determine the application for revocation under [sections 112 to 114](../../../act/public/2013/68-patents-act-2013.md#DLM1419358) of the Act after considering the application for revocation and any evidence filed in support of the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 104(1): amended, on 5 April 2018, by [regulation 11](../2018/34-patents-amendment-regulations-2018.md#LMS11848) of the Patents Amendment Regulations 2018 (LI 2018/34).
+
+</details>
 
 <a id="DLM6166459"></a>
 
@@ -1532,7 +1585,7 @@ SR 2003/187 [r 36](../2003/187-trade-marks-regulations-2003.md#DLM201960)
 - (a) the reasons for making the offer; and
 - (b) full particulars of every relevant proceeding before the court.
 
-(2) In regulations [107](#DLM6166378) to [109](#DLM6204903), **opponent** means the person who gives to the Commissioner a notice of opposition to the surrender under [section 116(3)](../../../act/public/2013/68-patents-act-2013.md#DLM1419365) of the Act.
+(2) In [regulations 107 to 109](#DLM6166378), **opponent** means the person who gives to the Commissioner a notice of opposition to the surrender under [section 116(3)](../../../act/public/2013/68-patents-act-2013.md#DLM1419365) of the Act.
 
 SR 1954/211 [r 107](../1954/211-patents-regulations-1954.md#DLM7608)
 
@@ -1555,7 +1608,7 @@ SR 1954/211 [r 108](../1954/211-patents-regulations-1954.md#DLM7610)
 
 #### 108 Patentee must file counter-statement
 
-(1) The patentee must file a counter-statement within 2 months after receiving a copy of the notice of opposition and of the statement of case under regulation [107](#DLM6166378).
+(1) The patentee must file a counter-statement within 2 months after receiving a copy of the notice of opposition and of the statement of case under [regulation 107](#DLM6166378).
 
 (2) The counter-statement must set out the grounds on which the opposition is contested.
 
@@ -1565,7 +1618,7 @@ SR 1954/211 [r 108](../1954/211-patents-regulations-1954.md#DLM7610)
 
 #### 109 Filing of evidence
 
-(1) The opponent may, within 2 months after receiving the copy of the counter-statement under regulation [108](#DLM6204404), file evidence in support of the opponent’s case.
+(1) The opponent may, within 2 months after receiving the copy of the counter-statement under [regulation 108](#DLM6204404), file evidence in support of the opponent’s case.
 
 (2) The patentee may file evidence in support of the patentee’s case within 2 months after receiving the copy of the opponent’s evidence or, if the opponent does not file any evidence, within 2 months after the expiry of the time within which the opponent’s evidence might have been filed under subclause (1).
 
@@ -1583,7 +1636,7 @@ SR 1954/211 [r 108](../1954/211-patents-regulations-1954.md#DLM7610)
 
 (3) If the Commissioner requires further evidence under [section 118(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419369) of the Act, the patentee must file further evidence in support of the request within 3 months after the date that the request for restoration is given.
 
-(4) In this regulation and [regulations 111](#DLM6166382) to 114, **patentee** means a person referred to in [section 119](../../../act/public/2013/68-patents-act-2013.md#DLM1419370) of the Act who makes a request for an order under [section 117](../../../act/public/2013/68-patents-act-2013.md#DLM1419368) of the Act.
+(4) In this regulation and [regulations 111 to 114](#DLM6166382), **patentee** means a person referred to in [section 119](../../../act/public/2013/68-patents-act-2013.md#DLM1419370) of the Act who makes a request for an order under [section 117](../../../act/public/2013/68-patents-act-2013.md#DLM1419368) of the Act.
 
 SR 1954/211 [r 85](../1954/211-patents-regulations-1954.md#DLM7558)
 
@@ -1617,7 +1670,7 @@ SR 1954/211 [r 85](../1954/211-patents-regulations-1954.md#DLM7558)
 
 (3) The Commissioner must give a copy of the notice of opposition and of the statement of case to the patentee.
 
-(4) In this regulation and regulation [114](#DLM6204408), **opponent** means the person who gives notice to the Commissioner of opposition to an order being made under [section 117](../../../act/public/2013/68-patents-act-2013.md#DLM1419368) of the Act.
+(4) In this regulation and [regulation 114](#DLM6204408), **opponent** means the person who gives notice to the Commissioner of opposition to an order being made under [section 117](../../../act/public/2013/68-patents-act-2013.md#DLM1419368) of the Act.
 
 SR 1954/211 [r 87](../1954/211-patents-regulations-1954.md#DLM7562)
 
@@ -1625,7 +1678,7 @@ SR 1954/211 [r 87](../1954/211-patents-regulations-1954.md#DLM7562)
 
 #### 113 Patentee must file counter-statement
 
-(1) The patentee must file a counter-statement within 2 months after receiving a copy of the notice of opposition and of the statement of case under regulation [112](#DLM6166383).
+(1) The patentee must file a counter-statement within 2 months after receiving a copy of the notice of opposition and of the statement of case under [regulation 112](#DLM6166383).
 
 (2) The counter-statement must set out the grounds on which the opposition is contested.
 
@@ -1635,7 +1688,7 @@ SR 1954/211 [r 87](../1954/211-patents-regulations-1954.md#DLM7562)
 
 #### 114 Filing of evidence
 
-(1) The opponent may file evidence in support of the opponent’s case within 2 months after receiving the copy of the counter-statement under regulation [113](#DLM6204406).
+(1) The opponent may file evidence in support of the opponent’s case within 2 months after receiving the copy of the counter-statement under [regulation 113](#DLM6204406).
 
 (2) The patentee may file evidence in support of the patentee’s case within 2 months after receiving the copy of the opponent’s evidence or, if the opponent does not file any evidence, within 2 months after the expiry of the time within which the opponent’s evidence might have been filed under subclause (1).
 
@@ -1708,7 +1761,7 @@ SR 1954/211 [r 95](../1954/211-patents-regulations-1954.md#DLM7582)
 
 (3) The Commissioner must give a copy of the notice of opposition and statement of case to the applicant.
 
-(4) In this regulation and regulation [120](#DLM6204414), **opponent** means the person who has given notice to the Commissioner of opposition to an order being made under [section 128](../../../act/public/2013/68-patents-act-2013.md#DLM1419380) of the Act.
+(4) In this regulation and [regulation 120](#DLM6204414), **opponent** means the person who has given notice to the Commissioner of opposition to an order being made under [section 128](../../../act/public/2013/68-patents-act-2013.md#DLM1419380) of the Act.
 
 SR 1954/211 [r 97](../1954/211-patents-regulations-1954.md#DLM7586)
 
@@ -1716,7 +1769,7 @@ SR 1954/211 [r 97](../1954/211-patents-regulations-1954.md#DLM7586)
 
 #### 119 Applicant must file counter-statement
 
-(1) The applicant must file a counter-statement within 2 months after receiving a copy of the notice of opposition and of the statement of case under regulation [118](#DLM6166396).
+(1) The applicant must file a counter-statement within 2 months after receiving a copy of the notice of opposition and of the statement of case under [regulation 118](#DLM6166396).
 
 (2) The counter-statement must set out the grounds on which the opposition is contested.
 
@@ -1726,7 +1779,7 @@ SR 1954/211 [r 97](../1954/211-patents-regulations-1954.md#DLM7586)
 
 #### 120 Filing of evidence
 
-(1) The opponent may, within 2 months after receiving the copy of the counter-statement under regulation [119](#DLM6204412), file evidence in support of the opponent’s case.
+(1) The opponent may, within 2 months after receiving the copy of the counter-statement under [regulation 119](#DLM6204412), file evidence in support of the opponent’s case.
 
 (2) The applicant may file evidence in support of the applicant’s case within 2 months after receiving the copy of the opponent’s evidence or, if the opponent does not file any evidence, within 2 months after the expiry of the time within which the opponent’s evidence might have been filed under subclause (1).
 
@@ -2024,7 +2077,7 @@ SR 1954/211 [r 135](../1954/211-patents-regulations-1954.md#DLM7670)
 
 #### 138 Applicant must file counter-statement
 
-(1) The applicant must file a counter-statement within 2 months after receiving a copy of the notice of opposition under [section 202(4)](../../../act/public/2013/68-patents-act-2013.md#DLM1419559) of the Act and of the statement of case under regulation [137](#DLM6166424).
+(1) The applicant must file a counter-statement within 2 months after receiving a copy of the notice of opposition under [section 202(4)](../../../act/public/2013/68-patents-act-2013.md#DLM1419559) of the Act and of the statement of case under [regulation 137](#DLM6166424).
 
 (2) The counter-statement must set out the grounds on which the opposition is contested.
 
@@ -2034,7 +2087,7 @@ SR 1954/211 [r 135](../1954/211-patents-regulations-1954.md#DLM7670)
 
 #### 139 Filing of evidence
 
-(1) The opponent may, within 4 months after receiving the copy of the counter-statement filed under regulation [138](#DLM6204418), file evidence in support of the opponent’s case.
+(1) The opponent may, within 4 months after receiving the copy of the counter-statement filed under [regulation 138](#DLM6204418), file evidence in support of the opponent’s case.
 
 (2) The applicant may file evidence in support of the applicant’s case within 4 months after receiving the copy of the opponent’s evidence or, if the opponent does not file any evidence, within 4 months after the expiry of the time within which the opponent’s evidence might have been filed under subclause (1).
 
@@ -2044,7 +2097,7 @@ SR 1954/211 [r 135](../1954/211-patents-regulations-1954.md#DLM7670)
 
 #### 140 Opposition to Commissioner-initiated correction
 
-(1) Any person may oppose a correction proposed by the Commissioner on his or her own initiative under section 202 of the Act by filing a notice within 2 months after the date on which the proposed correction is published in the journal.
+(1) Any person may oppose a correction proposed by the Commissioner on his or her own initiative under [section 202](../../../act/public/2013/68-patents-act-2013.md#DLM1419559) of the Act by filing a notice within 2 months after the date on which the proposed correction is published in the journal.
 
 (2) The notice must include—
 
@@ -2144,8 +2197,8 @@ SR 1954/211 [r 167](../1954/211-patents-regulations-1954.md#DLM7742)
 
 (2) However, this regulation does not apply—
 
-- (a) to a time limit prescribed for filing a notice of opposition of a kind referred to in regulation [152](#DLM6166442)(1)(a); or
-- (b) to a time limit prescribed for filing information or a document or taking a step in respect of a proceeding described in regulation [152](#DLM6166442)(1); or
+- (a) to a time limit prescribed for filing a notice of opposition of a kind referred to in [regulation 152(1)(a)](#DLM6166442); or
+- (b) to a time limit prescribed for filing information or a document or taking a step in respect of a proceeding described in [regulation 152](#DLM6166442)(1); or
 - (c) to the time prescribed by [regulation 154(3)](#DLM6166444) for filing a request for a hearing under [section 208](../../../act/public/2013/68-patents-act-2013.md#DLM2843047) of the Act; or
 - (d) if the Act precludes an extension being granted under these regulations (*see*, for example, [sections 21(1)](../../../act/public/2013/68-patents-act-2013.md#DLM1419239), [37(2)(b)](../../../act/public/2013/68-patents-act-2013.md#DLM1419263), and [71(2)](../../../act/public/2013/68-patents-act-2013.md#DLM1419305) of the Act).
 
@@ -2162,7 +2215,7 @@ SR 1954/211 [r 168](../1954/211-patents-regulations-1954.md#DLM7746)
 
 #### 148 Ability to request extension under other regulations must be exhausted
 
-If a regulation other than regulation [147](#DLM6166436) specifically provides for a power to extend a time limit in relation to a particular matter, a request for an extension under regulation [147](#DLM6166436) may be made only if the ability to request an extension under the other regulation has been exhausted.
+If a regulation other than [regulation 147](#DLM6166436) specifically provides for a power to extend a time limit in relation to a particular matter, a request for an extension under [regulation 147](#DLM6166436) may be made only if the ability to request an extension under the other regulation has been exhausted.
 
 ### Miscellaneous
 
@@ -2380,9 +2433,9 @@ SR 2003/187 [r 31A](../2003/187-trade-marks-regulations-2003.md#DLM5164660)
 
 (2) However, subclause (1) does not apply in any of the following circumstances:
 
-- (a) if a regulation that provides for the filing of a counter-statement already provides for the granting of an extension of the same period:
+- (a) if the time limit for filing a counter-statement has already been extended under [regulation 103(2)](#DLM6166376):
 - (b) in respect of the time limit prescribed for filing a notice of opposition of a kind referred to in [regulation 152(1)(a)](#DLM6166442):
-- (c) in respect of the time limit prescribed by [regulation 154(3)](#DLM6166444) for filing a request for a hearing under section 208 of the Act before the exercise of the Commissioner’s discretion:
+- (c) in respect of the time limit prescribed by [regulation 154(3)](#DLM6166444) for filing a request for a hearing under [section 208](../../../act/public/2013/68-patents-act-2013.md#DLM2843047) of the Act before the exercise of the Commissioner’s discretion:
 - (d) if the time limit for filing the information or document or taking the step has already expired before the extension request is filed.
 
 (3) An extension is granted by giving notice to the person filing the information or document or taking the step and to any other parties to the proceeding, and may be on any terms that the Commissioner thinks fit.
@@ -2395,11 +2448,18 @@ SR 2003/187 [r 31A](../2003/187-trade-marks-regulations-2003.md#DLM5164660)
 
 **Example**
 
-R wishes to file a notice of opposition to the grant of a patent under [section 92](../../../act/public/2013/68-patents-act-2013.md#DLM2843019) of the Act. R cannot apply for an extension of the time limit for filing the notice of opposition under this regulation, but R can apply for an extension under [Part 3](../../../act/public/2013/68-patents-act-2013.md#DLM1419255) (*see* [regulation 93(2)](#DLM6166362)).
+R wishes to file a notice of opposition to the grant of a patent under section 92 of the Act. R cannot apply for an extension of the time limit for filing the notice of opposition under this regulation, but R can apply for an extension under Part 3 (*see* regulation 93(2)).
 
-S, the applicant for the patent, can apply under this regulation for an extension of the time limit for filing the counter-statement because [Part 3](../../../act/public/2013/68-patents-act-2013.md#DLM1419255) does not provide for extensions for that counter-statement. S cannot apply for an extension of the time limit under [Part 5](../../../act/public/2013/68-patents-act-2013.md#DLM1419545) (*see* [regulation 147(2)(b)](#DLM6166436)).
+S, the applicant for the patent, can apply under this regulation for an extension of the time limit for filing the counter-statement. S cannot apply for an extension of the time limit under Part 5 (*see* regulation 147(2)(b)).
 
 SR 2003/187 [r 32](../2003/187-trade-marks-regulations-2003.md#DLM201954)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 161(2)(a): replaced, on 5 April 2018, by [regulation 12(1)](../2018/34-patents-amendment-regulations-2018.md#LMS11849) of the Patents Amendment Regulations 2018 (LI 2018/34).
+- Regulation 161 example: amended, on 5 April 2018, by [regulation 12(2)](../2018/34-patents-amendment-regulations-2018.md#LMS11849) of the Patents Amendment Regulations 2018 (LI 2018/34).
+
+</details>
 
 ### Evidence
 
@@ -2561,7 +2621,7 @@ SR 2003/187 [r 125](../2003/187-trade-marks-regulations-2003.md#DLM202388)
 - (a) in the case of a hearing by appearance, not less than 10 working days before the date set for the hearing:
 - (b) in the case of a hearing by submissions, when the party files the submissions.
 
-(3) In the case of a hearing required under regulation [154](#DLM6166444), the hearing fee must accompany the filing of the notice seeking a hearing.
+(3) In the case of a hearing required under [regulation 154](#DLM6166444), the hearing fee must accompany the filing of the notice seeking a hearing.
 
 (4) The Commissioner must refund a hearing fee paid by a party who withdraws from the hearing if the Commissioner receives notice of withdrawal not less than 5 working days before the date set for the hearing.
 
@@ -2645,8 +2705,8 @@ rr [5](#DLM6166231), [66](#DLM6166326)
 | [21(2)(c)](../../../act/public/2013/68-patents-act-2013.md#DLM1419239) | Penalty payable for request to extend the period for payment of a renewal fee | 50 |
 | [32](../../../act/public/2013/68-patents-act-2013.md#DLM1419258) | Patent application accompanied by a provisional specification | 100 |
 | [32](../../../act/public/2013/68-patents-act-2013.md#DLM1419258) | Patent application accompanied by a complete specification (including convention applications) | 250 |
-| [35(1)](../../../act/public/2013/68-patents-act-2013.md#DLM2843010) | Maintenance fee due on the 4th and each subsequent anniversary of the filing date of the complete specification if the fee is paid during the period prescribed by regulation [9(1)(a)](#DLM6166238) | 100 |
-| [35(1)](../../../act/public/2013/68-patents-act-2013.md#DLM2843010) | Maintenance fee due on the 4th and each subsequent anniversary of the filing date of the complete specification if the fee is paid during the further period prescribed by regulation [9(1)(b)](#DLM6166238) | 150 |
+| [35(1)](../../../act/public/2013/68-patents-act-2013.md#DLM2843010) | Maintenance fee due on the 4th and each subsequent anniversary of the filing date of the complete specification if the fee is paid during the period prescribed by [regulation 9(1)(a)](#DLM6166238) | 100 |
+| [35(1)](../../../act/public/2013/68-patents-act-2013.md#DLM2843010) | Maintenance fee due on the 4th and each subsequent anniversary of the filing date of the complete specification if the fee is paid during the further period prescribed by [regulation 9(1)(b)](#DLM6166238) | 150 |
 | [40](../../../act/public/2013/68-patents-act-2013.md#DLM2843011) | Amendment by applicant of complete specification before acceptance (other than in response to an objection raised in a report issued by the Commissioner under [section 65](../../../act/public/2013/68-patents-act-2013.md#DLM1419294) or [97](../../../act/public/2013/68-patents-act-2013.md#DLM1419339) of the Act) | 150 |
 | [64](../../../act/public/2013/68-patents-act-2013.md#DLM2843015), [94](../../../act/public/2013/68-patents-act-2013.md#DLM1419337), [95](../../../act/public/2013/68-patents-act-2013.md#DLM1419338) | Request for examination or re-examination | 500 |
 | [85(3)](../../../act/public/2013/68-patents-act-2013.md#DLM1419327) | Request for leave to amend complete specification after acceptance | 150 |
@@ -2687,5 +2747,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Patents Amendment Regulations 2018](../2018/34-patents-amendment-regulations-2018.md#LMS11832) (LI 2018/34)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
