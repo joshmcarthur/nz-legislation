@@ -10,7 +10,9 @@ gazetted: "2008-10-23"
 
 # United Nations Sanctions (Côte d'Ivoire) Amendment Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/389/en/2008-10-20B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/389-united-nations-sanctions-cote-divoire-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/389/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2018
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 20th day of October 2008
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946, His Excellency the Governor-General, acting—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- United Nations Sanctions (Côte d'Ivoire) Amendment Regulations 2008: revoked, on 5 April 2018, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/30-united-nations-sanctions-cote-divoire-regulations-revocation-order-2018.md) of the United Nations Sanctions (Côte d’Ivoire) Regulations Revocation Order 2018 (LI 2018/30).
+
+</details>
+
+Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), His Excellency the Governor-General, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) for the purpose of giving effect to resolution 1643 (2005) of the Security Council of the United Nations, adopted pursuant to the United Nations Charter on 15 December 2005, calling upon the Government of New Zealand and all other member States of the United Nations to apply in respect of Côte d'Ivoire the measures set out in that resolution,—
@@ -61,8 +75,6 @@ These regulations amend the [United Nations Sanctions (Côte d'Ivoire) Regulatio
 >
 > **UNOCI** means the United Nations Operation in Côte d'Ivoire
 
-.
-
 <a id="DLM1688112"></a>
 
 #### 5 Exportation of arms to Côte d'Ivoire prohibited
@@ -74,16 +86,16 @@ These regulations amend the [United Nations Sanctions (Côte d'Ivoire) Regulatio
 > - (a) arms, related materiel, and technical assistance intended solely for the support of, or use by,—
 >   - (i) UNOCI; or
 >   - (ii) the French forces acting in support of UNOCI; or
-> - (b) non-lethal military equipment and related technical assistance––
+> - (b) non-lethal military equipment and related technical assistance—
 >   - (i) that is intended solely for self-protection or humanitarian aid; and
 >   - (ii) the supply of which has been approved in advance by the committee; or
 > - (c) protective clothing (including flak jackets and military helmets) temporarily exported to Côte d'Ivoire by the following persons for their own personal use in that country:
 >   - (i) United Nations personnel:
 >   - (ii) representatives of the media, humanitarian and development workers, and associated personnel; or
-> - (d) arms, related materiel, and technical assistance temporarily exported to Côte d'Ivoire to the armed forces of any State taking action in that country if––
+> - (d) arms, related materiel, and technical assistance temporarily exported to Côte d'Ivoire to the armed forces of any State taking action in that country if—
 >   - (i) that action is taken, in accordance with international law, solely and directly to facilitate the evacuation of that State's citizens and those other persons for whom that State has consular responsibility in Côte d'Ivoire; and
 >   - (ii) the supply of those arms, that related materiel, or that technical assistance, as the case may be, is approved in advance by the committee; or
-> - (e) arms, related materiel, and technical assistance––
+> - (e) arms, related materiel, and technical assistance—
 >   - (i) that is intended solely for the support of, or use in, the process of restructuring defence and security forces in Côte d'Ivoire; and
 >   - (ii) the supply of which has been approved in advance by the committee.
 
@@ -133,8 +145,24 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 These regulations, which come into force 28 days after the date of their notification in the  *Gazette*, amend the [United Nations Sanctions (Côte d'Ivoire) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/339-united-nations-sanctions-cote-divoire-regulations-2005.md) to introduce a ban on the importation of diamonds from that country required by resolution 1643 of the Security Council of the United Nations and to set out the exceptions to the prohibition on the exportation of arms to that country permitted by resolution 1572 of the Security Council of the United Nations.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 October 2008.
 
-These regulations are administered by the Ministry of Foreign Affairs and Trade.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the United Nations Sanctions (Côte d'Ivoire) Amendment Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+United Nations Sanctions (Côte d’Ivoire) Regulations Revocation Order 2018 (LI 2018/30): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/30-united-nations-sanctions-cote-divoire-regulations-revocation-order-2018.md)
