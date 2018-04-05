@@ -2,6 +2,7 @@
 title: "United Nations Sanctions (Liberia) Amendment Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/464"
 number: "SR 2004/464"
+made: "2004-12-20"
 gazetted: "2004-12-23"
 ---
 
@@ -9,11 +10,21 @@ gazetted: "2004-12-23"
 
 # United Nations Sanctions (Liberia) Amendment Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/464-united-nations-sanctions-liberia-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/464-united-nations-sanctions-liberia-amendment-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/464-united-nations-sanctions-liberia-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/464/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/464-united-nations-sanctions-liberia-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/464-united-nations-sanctions-liberia-amendment-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/464-united-nations-sanctions-liberia-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/464/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Foreign Affairs and Trade.
+**Version as at:** 5 April 2018
 
-Pursuant to section [2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), Her Excellency the Governor-General, acting—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- United Nations Sanctions (Liberia) Amendment Regulations 2004: revoked, on 5 April 2018, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/31-united-nations-sanctions-liberia-regulations-revocation-order-2018.md) of the United Nations Sanctions (Liberia) Regulations Revocation Order 2018 (LI 2018/31).
+
+</details>
+
+Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), Her Excellency the Governor-General, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) for the purpose of giving effect to resolution 1532 (2004) of the Security Council of the United Nations, adopted pursuant to the United Nations Charter on 12 March 2004, calling upon the Government of New Zealand and all other member States of the United Nations to apply in respect of Liberia the measures set out in that resolution,—
@@ -36,7 +47,7 @@ These regulations come into force on 14 January 2005.
 
 <a id="DLM308383"></a>
 
-#### 3 New regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/134-united-nations-sanctions-liberia-regulations-2001.md) substituted
+#### 3 New regulation 3 substituted
 
 The principal regulations are amended by revoking regulation [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/134-united-nations-sanctions-liberia-regulations-2001.md), and substituting the following regulation:
 
@@ -99,7 +110,7 @@ SR 2000/223 r 3; SR 2001/26 r [3](https://github.com/joshmcarthur/nz-legislation
 
 <a id="DLM308912"></a>
 
-#### 4 New heading and regulations [16A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/134-united-nations-sanctions-liberia-regulations-2001.md) and [16B](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/134-united-nations-sanctions-liberia-regulations-2001.md) inserted
+#### 4 New heading and regulations 16A and 16B inserted
 
 The principal regulations are amended by inserting, after regulation [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/134-united-nations-sanctions-liberia-regulations-2001.md), the following heading and regulations:
 
@@ -146,20 +157,34 @@ These regulations, which come into force on 14 January 2005, amend the [United N
 
 Resolution 1532 (2004) calls for the imposition of sanctions in respect of
 
-- • the former Taylor regime (that is, the former president of Liberia Charles Taylor, and designated members of his immediate family); and
-- • designated close allies and associates of the former Taylor regime; and
-- • related designated entities.
+- the former Taylor regime (that is, the former president of Liberia Charles Taylor, and designated members of his immediate family); and
+- designated close allies and associates of the former Taylor regime; and
+- related designated entities.
 
 These amendment regulations—
 
-- • freeze assets, money, and securities (funds)—
-  - • owned or controlled by members, or designated close allies or associates, of the former Taylor regime; or
-  - • held by designated entities owned or controlled by—
-    - • members, or designated close allies or associates, of the former Taylor regime; or
-    - • a person acting on behalf, or at the direction, of members, or designated close allies or associates, of the former Taylor regime; and
-- • freeze funds derived or generated from those funds; and
-- • prohibit people in New Zealand, and New Zealand citizens outside New Zealand, from sending money or securities to, or for the benefit of, members, or designated close allies or associates, of the former Taylor regime.
+- freeze assets, money, and securities (funds)—
+  - owned or controlled by members, or designated close allies or associates, of the former Taylor regime; or
+  - held by designated entities owned or controlled by—
+    - members, or designated close allies or associates, of the former Taylor regime; or
+    - a person acting on behalf, or at the direction, of members, or designated close allies or associates, of the former Taylor regime; and
+- freeze funds derived or generated from those funds; and
+- prohibit people in New Zealand, and New Zealand citizens outside New Zealand, from sending money or securities to, or for the benefit of, members, or designated close allies or associates, of the former Taylor regime.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 December 2004.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the United Nations Sanctions (Liberia) Amendment Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+United Nations Sanctions (Liberia) Regulations Revocation Order 2018 (LI 2018/31): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/31-united-nations-sanctions-liberia-regulations-revocation-order-2018.md)
