@@ -10,9 +10,9 @@ gazetted: "2003-08-07"
 
 # Trade Marks Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/187/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 5 April 2018
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 199](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165253) of the Trade Marks Act 2002, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 199](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165253) of the [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -54,8 +54,8 @@ In these regulations, unless the context otherwise requires,—
 
 **address for service** means—
 
-- (a) a postal address in New Zealand; or
-- (b) a post office box or document exchange box in New Zealand
+- (a) a postal address in New Zealand or Australia; or
+- (b) a post office box or document exchange box in New Zealand or Australia
 
 **agent** has the meaning set out in [regulation 19](#DLM201934)
 
@@ -80,6 +80,8 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **address for service**: replaced, on 10 December 2012, by [regulation 4(1)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 3 **address for service** paragraph (a): amended, on 5 April 2018, by [regulation 4](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11803) of the Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35).
+- Regulation 3 **address for service** paragraph (b): amended, on 5 April 2018, by [regulation 4](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11803) of the Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35).
 - Regulation 3 **business address or residential address**: revoked, on 10 December 2012, by [regulation 4(2)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 - Regulation 3 **case management facility**: inserted, on 10 December 2012, by [regulation 4(3)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
 - Regulation 3 **filing date**: replaced, on 10 December 2012, by [regulation 4(3)](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860308) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
@@ -369,12 +371,14 @@ A notice of address or a notice of change of address must—
 
 The Commissioner may, for the purposes of any procedure involving the Commissioner, require the owner of a trade mark or an applicant to file an address for service if the owner or applicant—
 
-- (a) does not have an agent with a New Zealand address; and
-- (b) is not domiciled in New Zealand or does not have a real or effective industrial or commercial establishment in New Zealand.
+- (a) does not have an agent with a New Zealand or Australian address; and
+- (b) is not domiciled in New Zealand or Australia or does not have a real or effective industrial or commercial establishment in New Zealand or Australia.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 17A: inserted, on 10 December 2012, by [regulation 12](../2012/336-trade-marks-amendment-regulations-2012.md#DLM4860332) of the Trade Marks Amendment Regulations 2012 (SR 2012/336).
+- Regulation 17A(a): amended, on 5 April 2018, by [regulation 5(1)](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11804) of the Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35).
+- Regulation 17A(b): amended, on 5 April 2018, by [regulation 5(2)](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11804) of the Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35).
 
 </details>
 
@@ -3577,7 +3581,7 @@ Signature:
 - (1) I \[*full name of applicant*\], Customs officer, apply under [section 155G](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124779) of the Trade Marks Act 2002 for a search warrant to be issued authorising every Customs officer to enter and search \[*specify address or description of place or thing*\] at any time that is reasonable in the circumstances.
 - (2) The ground on which the application is made is that there are reasonable grounds for believing that there is/there are\* in, on, over, or under that place/that thing\* a thing that is/things that are\* evidence of, or of significant relevance to the investigation of, an offence against \[*specify relevant section(s) between [120](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165024) and [124](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165032) of the Trade Marks Act 2002*\] in respect of imported goods, namely \[*describe as specifically as possible the item or items believed to be in, on, over, or under the place or thing*\].
 - (3) I rely on the following in support of this application: \[*set out in reasonable detail all relevant information in support of the ground referred to in paragraph 2*\].
-- (4) The period of time, in accordance with [section 134I(4)(g)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165043) of the Trade Marks Act 2002, for which the warrant is sought is: \[*specify*\].
+- (4) The period of time, in accordance with [section 134I(4)(g)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4124331) of the Trade Marks Act 2002, for which the warrant is sought is: \[*specify*\].
 - (5) The number of occasions on which the warrant is sought to be exercised is 1/\[*specify number*\]\*.
 - (6) *Omit this paragraph if it does not apply*
 - The grounds on which the execution of the warrant on more than 1 occasion is believed to be necessary are: \[*set out in reasonable detail all relevant information concerning the grounds on which execution of the warrant more than once is believed to be necessary*\].
@@ -3680,6 +3684,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35): [Part 1](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11805)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
