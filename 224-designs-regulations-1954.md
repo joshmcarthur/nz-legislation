@@ -2,17 +2,17 @@
 title: "Designs Regulations 1954"
 work: "secondary-legislation/pco-drafted/1954/224"
 number: "SR 1954/224"
-made: "1954-12-15"
-gazetted: "1954-12-16"
+made: "1954-12-14"
+gazetted: "1954-12-15"
 ---
 
 <a id="DLM8146"></a>
 
 # Designs Regulations 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/224/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/224/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 5 April 2018
 
 C W M Norrie, Governor-General
 
@@ -334,7 +334,13 @@ In case of any such appointment, service upon the agent of any document relating
 
 #### 15 Refusal to recognize agent
 
-The Commissioner shall refuse to recognize as agent in respect of any proceedings under the Act a person who neither resides nor carries on business in New Zealand.
+The Commissioner shall refuse to recognize as agent in respect of any proceedings under the Act a person who neither resides nor carries on business in New Zealand or Australia.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: amended, on 5 April 2018, by [regulation 4](../2018/36-designs-amendment-regulations-2018.md#LMS11777) of the Designs Amendment Regulations 2018 (LI 2018/36).
+
+</details>
 
 <a id="DLM8304"></a>
 
@@ -358,13 +364,21 @@ In any particular case the Commissioner may, if he thinks fit, require the perso
 
 #### 18 Address for service
 
-(1) Every applicant in any proceedings to which these regulations relate, and every person registered as proprietor of, or as having an interest in, a registered design, shall furnish to the Commissioner, in addition to his full residential or business address, an address for service in New Zealand.
+(1) Every applicant in any proceedings to which these regulations relate, and every person registered as proprietor of, or as having an interest in, a registered design, shall furnish to the Commissioner, in addition to his full residential or business address, an address for service in New Zealand or in Australia.
 
 (2) The address for service may be treated, for all purposes connected with the proceedings or design, as the actual address of the applicant or person and shall, in the case of a registered proprietor, be entered on the register as the address for service of the proprietor.
 
 (3) Any written communication addressed to an applicant in any proceedings, or to any person registered as proprietor of or as having an interest in a registered design, at his address for service shall be deemed to be properly addressed.
 
-(4) Where an address for service has not been furnished to the Commissioner, the Commissioner may treat the residential or business address as the address for service, unless the residential or business address is out of New Zealand, in which case the Commissioner need not proceed with the examination of the application until an address for service in New Zealand has been furnished to him.
+(4) Where an address for service has not been furnished to the Commissioner, the Commissioner may treat the residential or business address as the address for service, unless the residential or business address is outside of New Zealand or Australia, in which case the Commissioner need not proceed with the examination of the application until an address for service in New Zealand or Australia has been furnished to him.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(1): amended, on 5 April 2018, by [regulation 5(1)](../2018/36-designs-amendment-regulations-2018.md#LMS11778) of the Designs Amendment Regulations 2018 (LI 2018/36).
+- Regulation 18(4): amended, on 5 April 2018, by [regulation 5(2)(a)](../2018/36-designs-amendment-regulations-2018.md#LMS11778) of the Designs Amendment Regulations 2018 (LI 2018/36).
+- Regulation 18(4): amended, on 5 April 2018, by [regulation 5(2)(b)](../2018/36-designs-amendment-regulations-2018.md#LMS11778) of the Designs Amendment Regulations 2018 (LI 2018/36).
+
+</details>
 
 <a id="DLM8309"></a>
 
@@ -678,7 +692,7 @@ A notice of opposition under [section 41I(1)](../../../act/public/1953/65-design
 
 #### 41 Extension of period of copyright for further 5 years
 
-An application under [section 12(2)](../../../act/public/1953/65-designs-act-1953.md#DLM281726) of the Act for an extension of the period of copyright for a second or a third period of 5 years must be made in [form 12](#DLM8496).
+An application under [section 12(2)](../../../act/public/1953/65-designs-act-1953.md#DLM281726) of the Act for an extension of the period of copyright for a second or a third period of 5 years must be made in [form 12](#DLM3694208).
 
 <details><summary>Amendment history</summary>
 
@@ -1165,7 +1179,7 @@ The design has been previously registered for 1 or more other articles under num
 
 The design consists of the design previously registered under number \[*specify*\] with modifications or variations not sufficient to alter the character, or substantially to affect the identity thereof. (*Delete if inapplicable*.)
 
-My (*or* Our) address for service in New Zealand is \[*address*\].
+My (*or* Our) address for service in New Zealand *or* Australia is \[*address*\].
 
 Signature:
 
@@ -1181,6 +1195,7 @@ Wellington C 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 2: amended, on 5 April 2018, by [regulation 6(1)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
 - Schedule 2 form 2: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Schedule 2 form 2: amended, on 19 April 2011, by [regulation 24(1)](../2011/75-designs-amendment-regulations-2011.md#DLM3614259) of the Designs Amendment Regulations 2011 (SR 2011/75).
 
@@ -1202,7 +1217,7 @@ The design consists of the design previously registered under number \[*specify*
 
 Application for protection of the design has been made in \[*insert the name of the convention country in which the first application was made*\], on the following official date, namely, \[*insert the official date the first application in a convention country*\]. That application is the first application made in a convention country in respect of the design, whether by the applicant(s) or by any person of whom he (they) claim(s) to be the legal representative(s) or assignee(s), and I (we) request that the design may be registered as of the date \[*insert the official date of the first application in a convention country*\].
 
-My (*or* Our) address for service in New Zealand is \[*address*\].
+My (*or* Our) address for service in New Zealand *or* Australia is \[*address*\].
 
 Signature:
 
@@ -1218,6 +1233,7 @@ Wellington C 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 3: amended, on 5 April 2018, by [regulation 6(1)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
 - Schedule 2 form 3: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Schedule 2 form 3: amended, on 19 April 2011, by [regulation 24(2)](../2011/75-designs-amendment-regulations-2011.md#DLM3614259) of the Designs Amendment Regulations 2011 (SR 2011/75).
 
@@ -1237,7 +1253,7 @@ The design has been previously registered for 1 or more other articles under num
 
 The design consists of the design previously registered under number \[*specify*\] with modifications or variations not sufficient to alter the character, or substantially to affect the identity thereof. (*Delete if inapplicable*.)
 
-My (*or* Our) address for service in New Zealand is \[*address*\].
+My (*or* Our) address for service in New Zealand *or* Australia is \[*address*\].
 
 Signature:
 
@@ -1253,6 +1269,7 @@ Wellington C 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 4: amended, on 5 April 2018, by [regulation 6(1)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
 - Schedule 2 form 4: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Schedule 2 form 4: amended, on 19 April 2011, by [regulation 24(3)](../2011/75-designs-amendment-regulations-2011.md#DLM3614259) of the Designs Amendment Regulations 2011 (SR 2011/75).
 
@@ -1274,7 +1291,7 @@ The design consists of the design previously registered under number \[*specify*
 
 Application for protection of the design has been made in \[*insert the name of the convention country in which the first application was made*\], on the following official date, namely, \[*insert the official date of the first application in a convention country*\]. Such application is the first application made in a convention country in respect of the design, whether by the applicant(s) or by any person of whom he (they) claim(s) to be the legal representative(s) or assignee(s), and I (we) request that the design may be registered as of the date \[*insert the official date of the first application in a convention country*\].
 
-My (*or* Our) address for service in New Zealand is \[*address*\].
+My (*or* Our) address for service in New Zealand *or* Australia is \[*address*\].
 
 Signature:
 
@@ -1290,6 +1307,7 @@ Wellington C 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 5: amended, on 5 April 2018, by [regulation 6(1)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
 - Schedule 2 form 5: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Schedule 2 form 5: amended, on 19 April 2011, by [regulation 24(4)](../2011/75-designs-amendment-regulations-2011.md#DLM3614259) of the Designs Amendment Regulations 2011 (SR 2011/75).
 
@@ -1451,7 +1469,7 @@ Wellington C 1
 
 <a id="DLM3694208"></a>
 
-### Form Designs No 12 Application for extension of copyright in design for period of 5 years
+### Designs No 12 Application for extension of copyright in design for period of 5 years
 
 [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md#DLM281070)
 
@@ -1551,7 +1569,7 @@ I (*or* We), \[*insert name, address, and nationality*\], hereby request that yo
 
 I am (*or* We are) entitled to the said design (*or* to a share or an interest in the said design) in pursuance of \[*insert full particulars of the instrument if any*\].
 
-My (*or* Our) address for service in New Zealand is \[*address*\].
+My (*or* Our) address for service in New Zealand *or* Australia is \[*address*\].
 
 Signature:
 
@@ -1567,6 +1585,7 @@ Wellington C 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 15: amended, on 5 April 2018, by [regulation 6(1)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
 - Schedule 2 form 15: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
@@ -1581,7 +1600,7 @@ I (*or* We) \[*insert name, address, and nationality*\], hereby request that you
 
 He is (*or* They are) entitled to the said design (*or* to a share or interest in the said design) by virtue of \[*insert full particulars of the instrument, if any*\].
 
-The address for service in New Zealand of the subsequent proprietor, mortgagee, or licensee, etc, is \[*insert the address for service in New Zealand of the subsequent proprietor, mortgagee, licensee, etc*\].
+The address for service in New Zealand *or* Australia of the subsequent proprietor, mortgagee, or licensee, etc, is \[*insert the address for service in New Zealand or Australia of the subsequent proprietor, mortgagee, licensee, etc*\].
 
 Signature:
 
@@ -1595,6 +1614,8 @@ Wellington C 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 16: amended, on 5 April 2018, by [regulation 6(1)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
+- Schedule 2 form 16: amended, on 5 April 2018, by [regulation 6(2)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
 - Schedule 2 form 16: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
@@ -1753,7 +1774,7 @@ The circumstances in and the grounds upon which this application is made are as 
 - (4) No duty is payable in New Zealand in the estate of the deceased, as is evidenced by the certificate by the Commissioner of Inland Revenue annexed.
 - (5) The interests of the creditors of the deceased and of all persons beneficially interested under his will or in his estate will be adequately safeguarded in the manner following: \[*specify*\]
 
-Communications should be sent to \[*specify*\] at \[*the address must be within New Zealand*\], who is (*or* are) hereby appointed to act for me (*or* us).
+Communications should be sent to \[*specify*\] at \[*the address must be within New Zealand or Australia*\], who is (*or* are) hereby appointed to act for me (*or* us).
 
 \[*To be signed by all persons making the application*\]
 
@@ -1765,6 +1786,7 @@ Wellington C 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 22: amended, on 5 April 2018, by [regulation 6(3)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
 - Schedule 2 form 22: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
@@ -1807,7 +1829,7 @@ I (*or* We), \[*state (in full) name and address*\], hereby give notice of oppos
 
 The grounds upon which the said Correction is opposed are as follows: \[*specify*\]
 
-Communications should be sent to \[*specify*\] at \[*the address must be within New Zealand*\], who is (*or* are) hereby appointed to act for me (*or* us).
+Communications should be sent to \[*specify*\] at \[*the address must be within New Zealand or Australia*\], who is (*or* are) hereby appointed to act for me (*or* us).
 
 \[*To be signed by opponent or opponents*\]
 
@@ -1819,6 +1841,7 @@ Wellington C 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 24: amended, on 5 April 2018, by [regulation 6(3)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
 - Schedule 2 form 24: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
@@ -1961,7 +1984,7 @@ Design No:
 
 I (*or* We), \[*specify*\], of \[*specify*\], hereby apply for the grant of a compulsory licence in respect of design number \[*specify*\] on the ground that the design is not applied in New Zealand by any industrial process or means to the article in respect of which it is registered to such an extent as it is reasonable in the circumstances of the case.
 
-My address for service in New Zealand is \[*address*\].
+My address for service in New Zealand *or* Australia is \[*address*\].
 
 Signature:
 
@@ -1975,6 +1998,7 @@ Wellington C 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 30: amended, on 5 April 2018, by [regulation 6(1)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
 - Schedule 2 form 30: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
@@ -2013,7 +2037,7 @@ Design No:
 
 I (*or* We), \[*specify*\], of \[*specify*\], hereby apply for cancellation of the registration of design number \[*specify*\] on the ground that \[*state ground(s) on which cancellation is requested*\].
 
-My address for service in New Zealand is \[*address*\].
+My address for service in New Zealand *or* Australia is \[*address*\].
 
 Signature:
 
@@ -2027,6 +2051,7 @@ Wellington C 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 32: amended, on 5 April 2018, by [regulation 6(1)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
 - Schedule 2 form 32: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
@@ -2067,7 +2092,7 @@ I (*or* We), \[*state name and address*\], hereby apply for an extension of the 
 
 The circumstances in and grounds upon which this application is made are as follows: \[*the circumstances and grounds must be stated in detail*\].
 
-Communications should be sent to \[*specify*\] at \[*the address must be in New Zealand*\].
+Communications should be sent to \[*specify*\] at \[*the address must be in New Zealand or Australia*\].
 
 Signature:
 
@@ -2079,6 +2104,7 @@ Wellington C 1
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 34: amended, on 5 April 2018, by [regulation 6(4)](../2018/36-designs-amendment-regulations-2018.md#LMS11779) of the Designs Amendment Regulations 2018 (LI 2018/36).
 - Schedule 2 form 34: amended, on 13 September 2014, by [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 
 </details>
@@ -2120,6 +2146,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Designs Amendment Regulations 2018](../2018/36-designs-amendment-regulations-2018.md#LMS11770) (LI 2018/36)
 
 Patents Act 2013 (2013 No 68): [section 249](../../../act/public/2013/68-patents-act-2013.md#DLM1419624)
 
