@@ -10,7 +10,9 @@ gazetted: "2016-10-20"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/235/en/2016-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/235/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2018
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 17th day of October 2016
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [sections 27(1)](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956172), [30(1)](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956176), and [35](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956184) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for the Environment.
+
+These regulations are made under [sections 27(1)](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956172), [30(1)](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956176), and [35](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956184) of the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for the Environment given after the requirements of [sections 32 to 34](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956179) of that Act have been met.
@@ -53,17 +61,13 @@ These regulations amend the [Exclusive Economic Zone and Continental Shelf (Envi
 
 #### 4 Revocation
 
-The following provisions of the principal regulations are revoked at the end of 20 October 2021:
+<details><summary>Amendment history</summary>
 
-- (a) the definitions of **authorised launch deposit area**, **authorised test launch deposit area**, and **space vehicle** in [regulation 3](../2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5270606):
-- (b) [regulation 8A](../2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM7015715):
-- (c) [Schedule 4A](../2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM7015717).
+- Regulation 4: revoked, on 5 April 2018, by [regulation 7(2)](../2018/53-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#LMS22701) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2018 (LI 2018/53).
 
-2021-10-21
+</details>
 
-[Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013](../2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5270600)
-
-Provisions to the principal regulations inserted on 21 October 2016 are revoked at the end of 20 October 2021 (PJ –3/11/16)
+*\[Revoked\]*
 
 <a id="DLM6980421"></a>
 
@@ -179,39 +183,24 @@ After [Schedule 4](../2013/283-exclusive-economic-zone-and-continental-shelf-env
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6980450"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 21 October 2016, amend the [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013](../2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5270600) (the **principal regulations**). The amendments provide that the deposit on the seabed of material from a space vehicle launched from New Zealand is a permitted activity for the purpose of the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) so long as stated conditions are met.
-
-*[Regulation 1](#DLM6980413)* relates to the Title.
-
-*[Regulation 2](#DLM6980415)* provides that the regulations come into force on 21 October 2016.
-
-*[Regulation 3](#DLM6980417)* provides that these regulations amend the principal regulations.
-
-*[Regulation 4](#DLM6980419)* provides that the provisions inserted by the amendments are revoked at the end of 20 October 2021.
-
-*[Regulation 5](#DLM6980421)* amends [regulation 3](../2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM5270606) of the principal regulations by inserting definitions of the terms authorised launch deposit area, authorised test launch deposit area, and space vehicle.
-
-*[Regulation 6](#DLM6980423)* inserts into the principal regulations *new regulation 8A*, which provides that the deposit on the seabed of material jettisoned from a space vehicle launch from New Zealand is a permitted activity if the person undertaking the activity complies with the conditions in that regulation.
-
-*[Regulation 7](#DLM6980411)* inserts *new Schedule 4A* into the principal regulations. *New Schedule 4A* sets out the pre-activity and post-activity reporting requirements of a person undertaking the permitted activity.
-
-**Regulatory impact statement**
-
-The Ministry for the Environment produced a regulatory impact statement on 5 October 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of the regulatory impact statement can be found at—
-
-- http://www.mfe.govt.nz/more/cabinet-papers-and-related-material-search/regulatory-impact-statements/ris-regulation-deposit
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 October 2016.
 
-These regulations are administered by the Ministry for the Environment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2018 (LI 2018/53): [regulation 7(2)](../2018/53-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#LMS22701)
