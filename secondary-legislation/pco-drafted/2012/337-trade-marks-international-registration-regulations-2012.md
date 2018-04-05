@@ -10,7 +10,9 @@ gazetted: "2012-11-08"
 
 # Trade Marks (International Registration) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/337/en/2012-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/337/en/2018-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 5 April 2018
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 5th day of November 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [sections 199(m)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165253) and [199A](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4025695) of the Trade Marks Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+Pursuant to [sections 199(m)](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165253) and [199A](../../../act/public/2002/49-trade-marks-act-2002.md#DLM4025695) of the [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -61,6 +69,11 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md#DLM164239)
 
+**address for service** means—
+
+- (a) a postal address in New Zealand or Australia; or
+- (b) a post office box or document exchange box in New Zealand or Australia
+
 **case management facility** means the case management facility that may be accessed through the Commissioner’s website or web services
 
 **Commissioner** means the Commissioner of Trade Marks, and includes an Assistant Commissioner of Trade Marks
@@ -92,6 +105,12 @@ In these regulations, unless the context otherwise requires,—
 **register** means the register of trade marks kept under [section 181](../../../act/public/2002/49-trade-marks-act-2002.md#DLM165221) of the Act
 
 **Trade Marks Regulations** means the [Trade Marks Regulations 2003](../2003/187-trade-marks-regulations-2003.md#DLM200880).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5 **address for service**: inserted, on 5 April 2018, by [regulation 7](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11810) of the Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35).
+
+</details>
 
 <a id="DLM4859346"></a>
 
@@ -137,7 +156,7 @@ Trade Marks (International Registration) Rules 2000 r 5 (Singapore)
 
 #### 8 No division of international registration
 
-[Regulations 49 to 53](../2003/187-trade-marks-regulations-2003.md#DLM201979) and 131A to 131C of the Trade Marks Regulations do not apply to—
+[Regulations 49 to 53](../2003/187-trade-marks-regulations-2003.md#DLM201979) and [131A to 131C](../2003/187-trade-marks-regulations-2003.md#DLM4926402) of the Trade Marks Regulations do not apply to—
 
 - (a) an international registration designating New Zealand; or
 - (b) a protected international trade mark (New Zealand).
@@ -223,12 +242,18 @@ Trade Marks (International Registration) Rules 2000 r 11 (Singapore)
 
 (2) An extension of time to respond—
 
-- (a) may be requested by the holder in accordance with [regulation 62](../2003/187-trade-marks-regulations-2003.md#DLM201998) or 62A of the Trade Marks Regulations; but
+- (a) may be requested by the holder in accordance with [regulation 62](../2003/187-trade-marks-regulations-2003.md#DLM201998) or [62A](../2003/187-trade-marks-regulations-2003.md#DLM4926032) of the Trade Marks Regulations; but
 - (b) must be filed with the Commissioner before the expiry of the period in question or any extended period previously granted by the Commissioner.
 
-(3) A holder must file with the Commissioner an address for service in New Zealand when making a response or when requesting an extension of time.
+(3) A holder must file with the Commissioner an address for service when making a response or when requesting an extension of time.
 
 Trade Marks (International Registration) Rules 2000 r 11(3) (Singapore)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(3): amended, on 5 April 2018, by [regulation 8](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11811) of the Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35).
+
+</details>
 
 <a id="DLM4859362"></a>
 
@@ -445,11 +470,17 @@ In this Part, unless the context otherwise requires,—
 - (a) the international registration number of the trade mark:
 - (b) the date of cancellation of the international registration:
 - (c) whether the transformation request relates to all the goods and services listed in the international registration and, if not, a list of goods and services to which the transformation request relates and their respective class numbers:
-- (d) an address for service in New Zealand if the international registration did not have one.
+- (d) an address for service if the international registration did not have one.
 
 (4) In this regulation, **holder** means the person who was the holder of the international registration immediately before its cancellation.
 
 Trade Marks (International Registration) Rules 2000 r 24 (Singapore)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27(3)(d): amended, on 5 April 2018, by [regulation 9](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11812) of the Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35).
+
+</details>
 
 <a id="DLM4859390"></a>
 
@@ -619,16 +650,24 @@ Despite any enactment or rule of law, the Commissioner may communicate to the In
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM4859407"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 10 December 2012, give effect to New Zealand's obligations under the Protocol Relating to the Madrid Agreement Concerning the International Registration of Marks.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 November 2012.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Trade Marks (International Registration) Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Trade Marks (Addresses in Australia) Amendment Regulations 2018 (LI 2018/35): [Part 2](../2018/35-trade-marks-addresses-in-australia-amendment-regulations-2018.md#LMS11813)
