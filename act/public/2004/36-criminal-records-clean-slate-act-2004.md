@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2018-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 10 April 2018
 
 **Assent:** 16 May 2004
 
@@ -79,6 +79,8 @@ In this Act, unless the context otherwise requires,—
 
 **conceal** means to protect the criminal record or information about the criminal record of an eligible individual from disclosure to a person, body, or agency (including, without limitation, a government department or law enforcement agency) for which there is no lawful authority under this Act to disclose the criminal record or any information about the criminal record
 
+**controlling public office** has the meaning given in [section 4](../2005/40-public-records-act-2005.md#DLM345537) of the Public Records Act 2005
+
 **conviction**—
 
 - (a) means a conviction entered by a court in New Zealand for an offence, including a conviction for a traffic offence; and
@@ -92,7 +94,7 @@ In this Act, unless the context otherwise requires,—
   - (iii) sentences imposed on him or her; and
   - (iv) orders imposed on him or her as a result of a conviction; and
 - (b) in relation to a request for disclosure or an obligation to conceal,—
-  - (i) any official record (including, without limitation, an electronic record) that is kept by, or on behalf of, the Crown of—
+  - (i) any public record (including, without limitation, an electronic public record) that is kept by, or on behalf of, the Crown of—
     - (A) charges that result in conviction; and
     - (B) convictions entered (including, without limitation, any item on a list of previous convictions); and
     - (C) sentences imposed (including, without limitation, any item on a list of previous sentences); and
@@ -122,6 +124,8 @@ In this Act, unless the context otherwise requires,—
 **prison officer** means a person who is an officer as defined in [section 3(1)](50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004
 
 **probation officer** has the same meaning as in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002
+
+**public record** has the meaning given in [section 4](../2005/40-public-records-act-2005.md#DLM345537) of the Public Records Act 2005
 
 **registrar** means a registrar of the District Court; and includes a deputy registrar of the District Court
 
@@ -203,12 +207,15 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **controlling public office**: inserted, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 4 **conviction** paragraph (b): substituted, on 1 July 2009, by [section 81](../2007/98-armed-forces-discipline-amendment-act-no-2-2007.md#DLM1034362) of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
+- Section 4 **criminal record** paragraph (b)(i): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 4 **criminal record** paragraph (b)(ii): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 4 **criminal record** paragraph (b)(ii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 4 **non-custodial sentence**: amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 4 **offence**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 4 **prison officer**: amended, on 1 June 2005, by [section 206](50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 4 **public record**: inserted, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 4 **registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4 **security officer**: amended, on 1 June 2005, by [section 206](50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4 **specified offence**: substituted, on 20 May 2005, by [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419) of the Crimes Amendment Act 2005 (2005 No 41).
@@ -400,30 +407,51 @@ This Act binds the Crown.
 
 (4) Subsections (1) and (2) are subject to the exceptions in [section 19](#DLM293515).
 
-### Effect of clean slate scheme on government departments and law enforcement agencies that hold or have access to criminal records
+### Effect of clean slate scheme on controlling public offices that hold or have access to criminal records
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+
+</details>
 
 <a id="DLM293509"></a>
 
 #### 15 Responsibility of chief executives
 
-(1) Subsection (2) applies to the Secretary for Justice and every other chief executive of a government department or law enforcement agency that holds, or has access to, criminal records.
+(1) Subsection (2) applies to the Secretary for Justice and every other chief executive of a controlling public office that holds, or has access to, criminal records.
 
-(2) A chief executive to whom this subsection applies must take all reasonable steps (including, without limitation, the development of policies and procedures) to ensure the government department or law enforcement agency for which he or she is chief executive, and any employee or contractor of that government department or law enforcement agency—
+(2) A chief executive to whom this subsection applies must take all reasonable steps (including, without limitation, the development of policies and procedures) to ensure the office for which he or she is chief executive, and any employee or contractor of that office—
 
 - (a) conceals the criminal records of eligible individuals when requests are made for their disclosure other than by the eligible individuals to whom the criminal records relate; and
 - (b) does not use the criminal records of eligible individuals other than for a purpose authorised under this Act.
 
 (3) Subsection (2)(a) is subject to the exceptions in [section 19](#DLM293515).
 
+<details><summary>Amendment history</summary>
+
+- Section 15(1): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+- Section 15(2): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+
+</details>
+
 <a id="DLM293510"></a>
 
-#### 16 Effect of clean slate scheme on government departments, law enforcement agencies, employees, and contractors
+#### 16 Effect of clean slate scheme on controlling public offices, employees, and contractors
 
-(1) A government department or law enforcement agency, or an employee or contractor of a government department or law enforcement agency, that holds or has access to criminal records and that is responding to a request for the disclosure of an eligible individual's criminal record or any information about an eligible individual's criminal record (other than from the eligible individual to whom the request relates) must not disclose the criminal record of the eligible individual.
+(1) A controlling public office, or an employee or contractor of a controlling public office, that holds or has access to criminal records and that is responding to a request for the disclosure of an eligible individual's criminal record or any information about an eligible individual's criminal record (other than from the eligible individual to whom the request relates) must not disclose the criminal record of the eligible individual.
 
-(2) A government department or law enforcement agency, or an employee or contractor of a government department or law enforcement agency, that holds or has access to the criminal records of eligible individuals may not use those criminal records other than for a purpose authorised under this Act.
+(2) A controlling public office, or an employee or contractor of a controlling public office, that holds or has access to the criminal records of eligible individuals may not use those criminal records other than for a purpose authorised under this Act.
 
 (3) Subsection (1) is subject to the exceptions in [section 19](#DLM293515).
+
+<details><summary>Amendment history</summary>
+
+- Section 16 heading: amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+- Section 16(1): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+- Section 16(2): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+
+</details>
 
 ### Offences
 
@@ -431,12 +459,19 @@ This Act binds the Crown.
 
 #### 17 Offence to unlawfully disclose information required to be concealed
 
-(1) A person commits an offence if the person has access to criminal records, and knowing that he or she does not have lawful authority under this Act, or being reckless as to whether or not he or she has lawful authority under this Act, discloses to any person, body, or agency the criminal record, or information about the criminal record, of an eligible individual that is required to be concealed.
+(1A) This section applies to a person who—
+
+- (a) is an officer, employee, or contractor of a controlling public office, government department, or law enforcement agency; and
+- (b) has access to criminal records that are held by, or accessible to, the office, department, or agency.
+
+(1) The person commits an offence if the person has access to criminal records, and knowing that he or she does not have lawful authority under this Act, or being reckless as to whether or not he or she has lawful authority under this Act, discloses to any person, body, or agency the criminal record, or information about the criminal record, of an eligible individual that is required to be concealed.
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $20,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1A): inserted, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+- Section 17(1): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 17(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -466,7 +501,7 @@ This Act binds the Crown.
 
 (1) An eligible individual must state that he or she has a criminal record if subsection (3) applies.
 
-(2) A government department or law enforcement agency, or an employee or contractor of a government department or law enforcement agency, that holds or has access to criminal records may disclose the criminal record or information about the criminal record of an eligible individual if subsection (3) applies.
+(2) A controlling public office, or an employee or contractor of a controlling public office, that holds or has access to criminal records may disclose the criminal record or information about the criminal record of an eligible individual if subsection (3) applies.
 
 (3) This subsection applies if—
 
@@ -482,15 +517,17 @@ This Act binds the Crown.
   - (iii) as a Police employee, prison officer, probation officer, or security officer; or
 - (e) the eligible individual has made an application to act in a role predominantly involving the care and protection of, but not predominantly involving the delivery of education to, a child or young person (for example, a foster parent or a caregiver of children or young persons); or
 - (f) the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to an investigation under [section 17](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149470) of the Oranga Tamariki Act 1989 of a report of ill-treatment or neglect of a child or young person or in relation to any procedure under [Part 2](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of that Act arising from an investigation of that kind (including, without limitation, holding a family group conference or the Family Court’s consideration of an application for a declaration that a child or young person is in need of care or protection); or
-- (g) the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to the undertaking of research that requires access to criminal history information to be given to any employee or person contracted to a government department or law enforcement agency or to any person undertaking research approved by a government department or law enforcement agency.
+- (g) the eligible individual's criminal record or information about an eligible individual's criminal record is relevant to the undertaking of research that requires access to criminal history information to be given to any employee or person contracted to a controlling public office or to any person undertaking research approved by a controlling public office.
 
 <details><summary>Amendment history</summary>
 
+- Section 19(2): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 - Section 19(3)(a)(iii): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 19(3)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)(d)(iii): amended, on 1 October 2008, by [section 123(2)](../2008/72-policing-act-2008.md#DLM1102361) of the Policing Act 2008 (2008 No 72).
 - Section 19(3)(f): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 19(3)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 19(3)(g): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
 
 </details>
 
@@ -500,9 +537,16 @@ This Act binds the Crown.
 
 #### 20 Limits on use of eligible individuals' criminal records
 
-(1) A person, body, or agency (including, without limitation, a government department or law enforcement agency) to whom the criminal record of an eligible individual, or information about the criminal record of an eligible individual, has been disclosed under [section 19](#DLM293515) must not use that criminal record or information about the criminal record for any purpose other than the purpose in relation to which it was disclosed to the person, body, or agency.
+(1) A person, body, or agency (including, without limitation, a controlling public office or government department or law enforcement agency) to whom the criminal record of an eligible individual, or information about the criminal record of an eligible individual, has been disclosed under [section 19](#DLM293515) must not use that criminal record or information about the criminal record for any purpose other than the purpose in relation to which it was disclosed to the person, body, or agency.
 
-(2) Any government department or law enforcement agency, or an employee or contractor of a government department or law enforcement agency, that holds or has access to the criminal records of eligible individuals (other than those that have been disclosed to it under [section 19](#DLM293515)) must not use those records or any information about those records for any purpose other than for a purpose for which those records or that information may also be disclosed under [section 19](#DLM293515).
+(2) Any controlling public office or government department or law enforcement agency, or an employee or contractor of a controlling public office or government department or law enforcement agency, that holds or has access to the criminal records of eligible individuals (other than those that have been disclosed to it under [section 19](#DLM293515)) must not use those records or any information about those records for any purpose other than for a purpose for which those records or that information may also be disclosed under [section 19](#DLM293515).
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+- Section 20(2): amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+
+</details>
 
 ### Relationship to other provisions
 
@@ -561,9 +605,16 @@ This Act binds the Crown.
 
 <a id="DLM293523"></a>
 
-#### 23 Application of Legal Services Act 2000
+#### 23 Application of Legal Services Act 2011
 
-All proceedings under this Act are civil proceedings for the purposes of the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md).
+All proceedings under this Act are civil proceedings for the purposes of the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702).
+
+<details><summary>Amendment history</summary>
+
+- Section 23 heading: amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+- Section 23: amended, on 10 April 2018, by [section 24(2)](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481) of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7).
+
+</details>
 
 ### Transitional provision
 
@@ -592,6 +643,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7): [section 24](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481)
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
@@ -618,4 +671,4 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 
 Corrections Act 2004 (2004 No 50): [section 206](50-corrections-act-2004.md#DLM297136)
 
-[Criminal Records (Clean Slate) Act Commencement Order 2004 (SR 2004/377)](../../../secondary-legislation/pco-drafted/2004/377-criminal-records-clean-slate-act-commencement-order-2004.md#DLM295650)
+[Criminal Records (Clean Slate) Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/377-criminal-records-clean-slate-act-commencement-order-2004.md#DLM295650) (SR 2004/377)
