@@ -10,7 +10,15 @@ gazetted: "2016-11-17"
 
 # Financial Markets Conduct (Incidental Offers) Exemption Notice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/267-financial-markets-conduct-incidental-offers-exemption-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/267-financial-markets-conduct-incidental-offers-exemption-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/267-financial-markets-conduct-incidental-offers-exemption-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/267/en/2016-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/267-financial-markets-conduct-incidental-offers-exemption-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/267-financial-markets-conduct-incidental-offers-exemption-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/267-financial-markets-conduct-incidental-offers-exemption-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/267/en/2018-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 April 2018
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
 
 Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Financial Markets Conduct Act 2013, the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
@@ -73,7 +81,7 @@ This notice is revoked on the close of 17 November 2021.
 
 #### 5 Exemptions for offers to existing holders
 
-(1) Every issuer (**A**), and every holder of financial products issued by A in reliance on this notice, is exempted from [Parts 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act in respect of an offer of any financial products of which A is the issuer if—
+(1) Every issuer (**A**), and every holder of financial products issued by A, is exempted from [Parts 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act in respect of an offer of any financial products of which A is the issuer if—
 
 - (a) the financial products are overseas listed products; and
 - (b) the only retail investors to whom the financial products are offered in New Zealand are—
@@ -87,22 +95,34 @@ This notice is revoked on the close of 17 November 2021.
 - (b) confer the right to acquire overseas listed products of which the associated person or related body corporate is the issuer; or
 - (c) will or may, in accordance with the terms of those financial products, be converted into overseas listed products of which the associated person or related body corporate is the issuer.
 
+<details><summary>Amendment history</summary>
+
+- Clause 5(1): amended, on 12 April 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/55-financial-markets-conduct-incidental-offers-exemption-amendment-notice-2018.md) of the Financial Markets Conduct (Incidental Offers) Exemption Amendment Notice 2018 (LI 2018/55).
+
+</details>
+
 <a id="DLM7033252"></a>
 
 #### 6 Exemptions for exchanges of overseas listed products
 
-Every issuer (**A**), and every holder of financial products issued by A in reliance on this notice, is exempted from [Parts 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act in respect of an offer of any financial products of which A is the issuer if—
+Every issuer (**A**), and every holder of financial products issued by A, is exempted from [Parts 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act in respect of an offer of any financial products of which A is the issuer if—
 
 - (a) the financial products are overseas listed products; and
 - (b) the financial products—
   - (i) are offered as all or part of the consideration for the acquisition or cancellation of any overseas listed products issued by another entity; or
   - (ii) are offered to holders of overseas listed products in another issuer under an arrangement that results in a capital reduction of that issuer.
 
+<details><summary>Amendment history</summary>
+
+- Clause 6: amended, on 12 April 2018, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/55-financial-markets-conduct-incidental-offers-exemption-amendment-notice-2018.md) of the Financial Markets Conduct (Incidental Offers) Exemption Amendment Notice 2018 (LI 2018/55).
+
+</details>
+
 <a id="DLM7033254"></a>
 
 #### 7 Exemptions for offers of interim financial products
 
-Every issuer (**A**), and every holder of financial products issued by A in reliance on this notice, is exempted from [Parts 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act in respect of an offer of any financial products of which A is the issuer if—
+Every issuer (**A**), and every holder of financial products issued by A, is exempted from [Parts 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act in respect of an offer of any financial products of which A is the issuer if—
 
 - (a) the financial products—
   - (i) are offered as all or part of the consideration for the acquisition or cancellation of any overseas listed products issued by another entity; or
@@ -110,6 +130,12 @@ Every issuer (**A**), and every holder of financial products issued by A in reli
 - (b) under the terms of the offer, the financial products will immediately on issue be—
   - (i) exchanged for other overseas listed products of which the issuer is A, an associated person of A, or a related body corporate of A; or
   - (ii) cancelled, and in consideration of the cancellation, investors will be issued other overseas listed products of which the issuer is A, an associated person of A, or a related body corporate of A.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7: amended, on 12 April 2018, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/55-financial-markets-conduct-incidental-offers-exemption-amendment-notice-2018.md) of the Financial Markets Conduct (Incidental Offers) Exemption Amendment Notice 2018 (LI 2018/55).
+
+</details>
 
 <a id="DLM7033256"></a>
 
@@ -204,6 +230,10 @@ Nick Kynoch,<br>General Counsel.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Financial Markets Conduct (Incidental Offers) Exemption Amendment Notice 2018**
+
 This notice comes into force on 18 November 2016 and is revoked on the close of 17 November 2021.
 
 The notice exempts issuers from the disclosure and governance requirements in [Parts 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Financial Markets Conduct Act 2013 (the **Act**) in relation to the following offers:
@@ -226,8 +256,28 @@ The Financial Markets Authority (the **FMA**), after satisfying itself as to the
 - as such, the FMA is satisfied that the granting of the exemptions is desirable in order to promote the purposes of the Act; specifically, it will avoid unnecessary compliance costs and promote flexibility in the financial markets:
 - given that the exemptions will be limited to exempt issuers subject to regulatory oversight broadly equivalent to New Zealand and making offers that only incidentally target New Zealand investors, the FMA is satisfied that the exemptions are not broader than is reasonably necessary to address the matters that gave rise to them.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Financial Markets Conduct (Incidental Offers) Exemption Amendment Notice 2018**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 17 November 2016.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (Incidental Offers) Exemption Notice 2016 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (Incidental Offers) Exemption Amendment Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/55-financial-markets-conduct-incidental-offers-exemption-amendment-notice-2018.md) (LI 2018/55)
