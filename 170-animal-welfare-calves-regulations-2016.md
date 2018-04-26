@@ -10,9 +10,9 @@ gazetted: "2016-07-26"
 
 # Animal Welfare (Calves) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/170-animal-welfare-calves-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/170-animal-welfare-calves-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/170-animal-welfare-calves-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/170/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/170-animal-welfare-calves-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/170-animal-welfare-calves-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/170-animal-welfare-calves-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/170/en/2018-04-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 26 April 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-These regulations are made under [sections 183(1)(a) and (g) to (i)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51943) and [183A(1)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM6476321) of the Animal Welfare Act 1999—
+<details><summary>Amendment history</summary>
+
+- Animal Welfare (Calves) Regulations 2016: revoked, on 26 April 2018, by [regulation 64(1)](../2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22938) of the Animal Welfare (Care and Procedures) Regulations 2018 (LI 2018/50).
+
+</details>
+
+These regulations are made under [sections 183(1)(a) and (g) to (i)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51943) and [183A(1)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM6476321) of the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Primary Industries made after complying with [sections 183A(10)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM6476321) and [184](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51946) of that Act.
@@ -329,5 +335,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Animal Welfare (Care and Procedures) Regulations 2018 (LI 2018/50): [regulation 64(1)](../2018/50-animal-welfare-care-and-procedures-regulations-2018.md#LMS22938)
 
 Animal Welfare (Calves) Regulations 2016 (LI 2016/170): [regulation 13](#DLM6905420)
