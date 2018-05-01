@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Vulnerable Children Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2018-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 May 2018
 
 **Assent:** 30 June 2014
 
@@ -43,7 +43,7 @@ This Act is the Vulnerable Children Act 2014.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): Part 3 brought into force, on 1 July 2015, by the [Vulnerable Children Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/107-vulnerable-children-act-commencement-order-2015.md#DLM6481023) (LI 2015/107).
+- Section 2(2): Part 3 brought into force, on 1 July 2015, by [section 2](../../../secondary-legislation/pco-drafted/2015/107-vulnerable-children-act-commencement-order-2015.md#DLM6481028) of the Vulnerable Children Act Commencement Order 2015 (LI 2015/107).
 
 </details>
 
@@ -874,13 +874,14 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 
 **Education services**
 
-- (25) education services provided at a registered school (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
-- (26) early childhood services (as defined in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
-- (27) education services provided by a trades academy, a service academy, or an alternative education provider for or on behalf of a school:
-- (28) education services provided at any off-site location for or on behalf of a registered school or early childhood service, including teen parent units, school camps, and learning centres:
+- (25) services provided at a registered school (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
+- (26) services provided at an early childhood service (as defined in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
+- (27) services provided by a trades academy, a service academy, or an alternative education provider for or on behalf of a school:
+- (28) services provided at any off-site location for or on behalf of a registered school or early childhood service, including teen parent units, school camps, and learning centres:
 - (29) services provided to ensure enrolment and attendance at school in accordance with [sections 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
 - (30) services provided at a playgroup (as defined in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
 - (31) services provided at any location on behalf of a limited child care centre (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992):
+- (31A) services provided at a hostel (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
 
 **Transport services**
 
@@ -909,6 +910,11 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 - Schedule 1 item 8: amended, on 14 July 2017, by [section 9](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329323) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
 - Schedule 1 item 8: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Schedule 1 item 14: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 item 25: amended, on 1 May 2018, by [regulation 4(1)](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11324) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
+- Schedule 1 item 26: amended, on 1 May 2018, by [regulation 4(2)](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11324) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
+- Schedule 1 item 27: amended, on 1 May 2018, by [regulation 4(3)](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11324) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
+- Schedule 1 item 28: amended, on 1 May 2018, by [regulation 4(5)](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11324) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
+- Schedule 1 item 31A: inserted, on 1 May 2018, by [regulation 4(6)](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11324) of the Vulnerable Children (Regulated Services) Regulations 2018 (LI 2018/45).
 - Schedule 1 item 34: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
 - Schedule 1 item 35: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
 - Schedule 1 item 36: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
@@ -1003,6 +1009,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Vulnerable Children (Regulated Services) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11317) (LI 2018/45)
 
 [Vulnerable Children Amendment Act 2017](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329305) (2017 No 32)
 
