@@ -10,7 +10,9 @@ gazetted: "2017-08-03"
 
 # Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/174/en/2017-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/174/en/2018-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2018
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 31st day of July 2017
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [sections 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) and [43A](../../../act/public/1991/69-resource-management-act-1991.md#DLM233307) of the Resource Management Act 1991—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+These regulations are made under [sections 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) and [43A](../../../act/public/1991/69-resource-management-act-1991.md#DLM233307) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for the Environment given in accordance with [section 44](../../../act/public/1991/69-resource-management-act-1991.md#DLM233335) of that Act.
@@ -107,6 +115,14 @@ These regulations come into force on 1 May 2018.
 - (a) classifies land into the following 4 categories of erosion susceptibility according to level of risk: low (green), moderate (yellow), high (orange), and very high (red); and
 - (b) is provided in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/erosion-susceptibility-classification/)
 
+**existing river crossing**—
+
+- (a) means a river crossing that was operational and able to be used at the commencement of these regulations; and
+- (b) includes a river crossing described in paragraph (a) that is used and maintained; but
+- (c) does not include a river crossing—
+  - (i) that is described in paragraph (a) that is upgraded, removed, or replaced in accordance with these regulations; or
+  - (ii) that is a ford or a temporary river crossing
+
 **fill** means soil or aggregate, placed to raise the land surface, normally under a strict compaction regime
 
 **fish spawning** means the bearing of live spawn or the deposit of eggs by fish
@@ -173,7 +189,7 @@ These regulations come into force on 1 May 2018.
 
 **National Policy Statement for Freshwater Management** includes the *National Policy Statement for Freshwater Management 2011*, the *National Policy Statement for Freshwater Management 2014*, and any current edition of the *National Policy Statement for Freshwater Management* that has legal effect when the edition is being used
 
-**orange zone** means the land mapped and classified with an erosion susceptibility rating of high in the electronic tool referred to in item 1 of [Schedule 2](../../../act/public/1991/69-resource-management-act-1991.md#DLM230272) (http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/erosion-susceptibility-classification/)
+**orange zone** means the land mapped and classified with an erosion susceptibility rating of high in the electronic tool referred to in item 1 of [Schedule 2](#DLM7371007) (http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/erosion-susceptibility-classification/)
 
 **outstanding freshwater body** means a freshwater body that—
 
@@ -187,7 +203,7 @@ These regulations come into force on 1 May 2018.
 
 **overburden** means the overlying soil and rock that is removed to allow quarrying of the underlying material
 
-**papakāinga** means a traditional layout of residential accommodation where dwellings are erected to exclusively house members of a whānau, hapū, or iwi, on land that is owned by the whānau, hapū, or iwi, and is Maori land within the meaning [section 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993 (including Māori customary land and Māori freehold land)
+**papakāinga** means a traditional layout of residential accommodation where dwellings are erected to exclusively house members of a whānau, hapū, or iwi, on land that is owned by the whānau, hapū, or iwi, and is Maori land within the meaning of [section 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993 (including Māori customary land and Māori freehold land)
 
 **perennial river** means a river that is a continually or intermittently flowing body of freshwater, if the intermittent flows provide habitats for the continuation of the aquatic ecosystem
 
@@ -316,6 +332,13 @@ These regulations come into force on 1 May 2018.
 - (a) a reference to matters over which control is reserved must be read as a reference to matters over which control is reserved for a territorial authority or regional council as a consent authority (*see* [section 87A(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) of the Act):
 - (b) a reference to matters to which discretion is restricted must be read as a reference to matters to which discretion is restricted for a territorial authority or regional council as a consent authority (*see* [section 87A(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414711) of the Act).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **existing river crossing**: inserted, on 1 May 2018, by [regulation 4(2)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38446) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 3(1) **papakāinga**: amended, on 1 May 2018, by [regulation 4(1)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38446) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
+
 <a id="DLM7372446"></a>
 
 #### 4 Transitional, savings, and related provisions
@@ -356,7 +379,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (1) A rule in a plan may be more stringent than these regulations if the rule gives effect to—
 
-- (a) a freshwater objective developed to give effect to the National Policy Statement for Freshwater Management:
+- (a) an objective developed to give effect to the National Policy Statement for Freshwater Management:
 - (b) any of policies 11, 13, 15, and 22 of the New Zealand Coastal Policy Statement 2010.
 
 **Matters of national importance**
@@ -399,6 +422,12 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
   - (i) anywhere within the lake that could affect the water quality at the abstraction point (in the lake):
   - (ii) upstream of any river that could affect the water quality at the abstraction point (in the lake):
   - (iii) up-gradient of any groundwater that could affect the water quality at the abstraction point (in the lake).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(1)(a): amended, on 1 May 2018, by [regulation 5](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38447) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7372448"></a>
 
@@ -475,10 +504,16 @@ The functions of regional councils and territorial authorities under [sections 3
 
 **Control measures**
 
-(5) All wilding conifers must be removed at least every 5 years after afforestation where established in wetlands or significant natural areas—
+(5) All wilding conifers resulting from the afforestation activity must be eradicated at least every 5 years after afforestation where established in wetlands or significant natural areas—
 
 - (a) on the same property on which the afforestation activity occurs; and
 - (b) on any other adjacent properties under the same ownership or management as that of the property on which the afforestation activity occurs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(5): amended, on 1 May 2018, by [regulation 6](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38448) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7371046"></a>
 
@@ -564,6 +599,16 @@ Afforestation must not occur within a visual amenity landscape if rules in the r
   - (ii) red zone where the land proposed for afforestation is 2 ha or less in any calendar year; or
 - (b) it is in any red zone and the land proposed for afforestation is more than 2 ha in any calendar year; or
 - (c) the land proposed for afforestation is undefined in the erosion susceptibility classification.
+
+**Relevant local authority for afforestation within significant natural area or outstanding natural feature or landscape**
+
+(3) If the land proposed for afforestation is within a significant natural area or an outstanding natural feature or landscape, a resource consent for the activity is required from the local authority that has identified that area, feature, or landscape within its plan or policy statement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(3): inserted, on 1 May 2018, by [regulation 7](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38449) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7371048"></a>
 
@@ -686,7 +731,7 @@ Earthworks are a permitted activity.
 
 #### 24 Permitted activity: regional council
 
-(1) Earthworks are a permitted activity if [regulations 25 to 33](#DLM7372010) are complied with and the activity is as specified in subclause (2), (3), or (4).
+(1) Earthworks are a permitted activity if [regulations 25 to 33](#DLM7372010) are complied with and the activity is as specified in subclause (2).
 
 (2) The earthworks may be—
 
@@ -698,6 +743,8 @@ Earthworks are a permitted activity.
 - (d) in a red zone and, in any 3-month period, comprise—
   - (i) side cutting less than 2 m deep over a continuous length of no more than 50 m; and
   - (ii) the deposition of less than 100 m<sup>3</sup> of spoil or fill.
+
+(2A) Earthworks referred to in subclauses (3) and (4) are exempted from the requirements in subclause (2)(c) and (d) and are a permitted activity if [regulations 25 to 33](#DLM7372010) are complied with.
 
 (3) The earthworks may be maintenance and upgrade of existing earthworks in any erosion susceptibility classification zone if the volume moved in any 3-month period is less than 5 000 m<sup>3</sup>.
 
@@ -711,6 +758,13 @@ Earthworks are a permitted activity.
   - (i) earthworks will be undertaken on a slope of more than 35 degrees; or
   - (ii) spoil cannot be benched in a manner that retains stability; and
 - (d) a record of any forestry road widening or realignment is maintained, and the record is available for inspection by the relevant council.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1): amended, on 1 May 2018, by [regulation 8(1)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38450) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 24(2A): inserted, on 1 May 2018, by [regulation 8(2)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38450) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7372010"></a>
 
@@ -727,10 +781,13 @@ Earthworks are a permitted activity.
 - (b) a minimum of 2 days before the date on which any earthworks that are required for salvage operations are planned to begin; or
 - (c) annually, in the case of ongoing earthworks.
 
-(3) If a forestry earthworks management plan is required under regulation 27(1),—
+(3) The council may request a copy of the forestry earthworks management plan and a copy must be given within 5 working days of the date by which the plan must be in place in accordance with [regulation 27(2)(c) or (d)](#DLM7372128).
 
-- (a) notice under subclause (1) must include notice that a forestry earthworks management plan is required:
-- (b) after notice is given under subclause (1), the council may request a copy of the forestry earthworks management plan and a copy must be given within 5 working days of the date by which the plan must be in place in accordance with regulation 27(2)(c) or (d).
+<details><summary>Amendment history</summary>
+
+- Regulation 25(3): replaced, on 1 May 2018, by [regulation 9](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38451) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7372022"></a>
 
@@ -877,7 +934,9 @@ Sediment originating from earthworks must be managed to ensure that after reason
 
 - (a) any orange zone with a land slope of 25 degrees or more where the threshold specified in [regulation 24(2)(c)](#DLM7372008) is exceeded; and
 - (b) any red zone where the threshold specified in [regulation 24(2)(d)](#DLM7372008) is exceeded; and
-- (c) any area where the land is undefined in the erosion susceptibility classification.
+- (c) any zone where the earthworks are the maintenance and upgrade of existing earthworks and exceed the threshold in [regulation 24(3)](#DLM7372008); and
+- (d) any zone where the earthworks are for forestry road widening or realignment and exceed the thresholds and standards in [regulation 24(4)](#DLM7372008); and
+- (e) any area where the land is undefined in the erosion susceptibility classification.
 
 (3) Discretion is restricted to—
 
@@ -891,6 +950,14 @@ Sediment originating from earthworks must be managed to ensure that after reason
 - (h) the placement and management of cuts, fill, or spoil likely to cause slope instability:
 - (i) the preparation and content of the forestry earthworks management plan:
 - (j) the information and monitoring requirements.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(2)(c): replaced, on 1 May 2018, by [regulation 10](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38452) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 35(2)(d): inserted, on 1 May 2018, by [regulation 10](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38452) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 35(2)(e): inserted, on 1 May 2018, by [regulation 10](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38452) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7373816"></a>
 
@@ -910,7 +977,7 @@ The functions of regional councils under [section 30](../../../act/public/1991/6
 
 #### 37 Permitted activity: regional council
 
-(1) Constructing, using, maintaining, or removing a river crossing that is a single or battery culvert, drift deck, single-span bridge, or ford is a permitted activity if [regulations 38 to 45](../../../act/public/1991/69-resource-management-act-1991.md#DLM233057) are complied with and—
+(1) Constructing, using, maintaining, or removing a river crossing that is a single or battery culvert, drift deck, single-span bridge, or ford is a permitted activity if [regulations 38 to 45](#DLM7372033) are complied with and—
 
 - (a) a single culvert complies with [regulation 46(1)](#DLM7372029):
 - (b) a battery culvert complies with [regulation 46(2)](#DLM7372029):
@@ -922,6 +989,14 @@ The functions of regional councils under [section 30](../../../act/public/1991/6
 
 - (a) a temporary river crossing complies with [regulation 46(6)](#DLM7372029):
 - (b) a temporary single-span bridge complies with [regulations 42](#DLM7372038) and [46(5)(b), (c), and (d), and (7)](#DLM7372029).
+
+(3) Using or maintaining an existing river crossing is a permitted activity if [regulations 39 to 42](#DLM7373818) are complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(3): inserted, on 1 May 2018, by [regulation 11](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38453) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7372033"></a>
 
@@ -1008,9 +1083,15 @@ If a river crossing is being constructed, maintained, or removed,—
 
 - (a) the document referred to in item 3 of [Schedule 2](#DLM7371007) (*Flood Estimation – A Revised Design Procedure*):
 - (b) the document referred to in item 4 of [Schedule 2](#DLM7371007) (*Technical Memorandum Number 61*):
-- (c) the document referred to in item 5 of [Schedule 2](#DLM7371007) (*Estimation of Mean Annual Flood in New Zealand*).
+- (c) the document referred to in item 5 of [Schedule 2](#DLM7371007) (*Comparison of a regional method for estimating design floods with two rainfall-based methods*).
 
 (2) On request by the relevant regional council, records of the calculations must be made available within 20 working days.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45(1)(c): amended, on 1 May 2018, by [regulation 12](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38454) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7372029"></a>
 
@@ -1149,6 +1230,8 @@ If a river crossing is being constructed, maintained, or removed,—
 
 (1) Constructing, using, maintaining, or removing any single or battery culvert, drift deck, single-span or temporary single-span bridge, ford, or temporary river crossing is a restricted discretionary activity if any provision of [regulations 38 to 46](#DLM7372033) is not complied with and the activity is not classified as a controlled activity.
 
+(1A) Using or maintaining an existing river crossing is a restricted discretionary activity if any provision of [regulations 39 to 42](#DLM7373818) is not complied with.
+
 **Matters to which discretion is restricted**
 
 (2) Discretion is restricted to—
@@ -1178,6 +1261,12 @@ If a river crossing is being constructed, maintained, or removed,—
 - (c) cumulative effects of multiple river crossings within a catchment:
 - (d) alternative roading and river crossing routes:
 - (e) the information and monitoring requirements.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(1A): inserted, on 1 May 2018, by [regulation 13](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38455) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7373824"></a>
 
@@ -1231,10 +1320,13 @@ The functions of regional councils and territorial authorities under [sections 3
 
 **Regional council**
 
-(3) If a quarry erosion and sediment management plan is required under [regulation 59(1)](#DLM7372075),—
+(3) The council may request a copy of the quarry erosion and sediment management plan, and the copy must be given within 5 working days of the date by which the plan must be in place in accordance with [regulation 59(3)](#DLM7372075).
 
-- (a) the written notice under subclause (1) must include notice that a quarry erosion and sediment management plan is required:
-- (b) after notice is given under subclause (1), the council may request a copy of the quarry erosion and sediment management plan, and the copy must be given within 5 working days of the date by which the plan must be in place in accordance with [regulation 59(3)](#DLM7372075).
+<details><summary>Amendment history</summary>
+
+- Regulation 52(3): replaced, on 1 May 2018, by [regulation 14](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38456) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7372056"></a>
 
@@ -1844,10 +1936,16 @@ The functions of regional councils and territorial authorities under [sections 3
 
 (5) A copy of the wilding tree risk calculator calculation sheet and score required under subclause (1) must be given to the relevant regional and territorial authority on request.
 
-(6) All wilding conifers must be removed before replanting begins, and every 5 years following replanting, where established in wetlands or significant natural areas—
+(6) Wilding conifers established in wetlands and significant natural areas must be eradicated—
 
-- (a) on the same property on which the replanting activity occurs; and
-- (b) on any other adjacent properties under the same ownership or management as that of the property on which the replanting activity occurs.
+- (a) before replanting begins, if the wilding conifer has resulted from the previous harvest:
+- (b) at least every 5 years after replanting, if the wilding conifer has resulted from the replanting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 79(6): replaced, on 1 May 2018, by [regulation 15](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38457) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7372160"></a>
 
@@ -1900,7 +1998,7 @@ The functions of regional councils and territorial authorities under [sections 3
 
 | **Provision**<br>[Regulation 95](#DLM7372175) | **Local authority with functions in relation to activity concerned**<br>Regional council and territorial authority |
 | --- | --- |
-| [Regulations 83(1)](#DLM7372156), [93](#DLM7372178), and [94](#DLM7372180) | Territorial authority |
+| [Regulations 83(1)](#DLM7372182), [93](#DLM7372178), and [94](#DLM7372180) | Territorial authority |
 | [Regulations 83(2)](#DLM7372182) and [84 to 92](#DLM7372184) | Regional council |
 
 ### Slash traps
@@ -1940,10 +2038,16 @@ The functions of regional councils and territorial authorities under [sections 3
 (1) The slash trap must be—
 
 - (a) inspected within 5 working days of the date of any significant rainfall event in the upstream catchment that is likely to mobilise debris:
-- (b) cleared of debris at least 20 working days of a 5% AEP flood event:
+- (b) cleared of debris at least within 20 working days following a 5% AEP flood event:
 - (c) maintained to avoid erosion of the river bed and maintained in a structurally sound and effective condition.
 
 (2) Slash cleared from the slash trap must be removed to a safe and stable location beyond river bed and land covered by the 5 % AEP flood event.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 86(1)(b): amended, on 1 May 2018, by [regulation 16](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38458) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7373855"></a>
 
@@ -2027,7 +2131,7 @@ Sediment originating from slash traps must be managed to ensure that after reaso
 
 #### 93 Permitted activity: territorial authority
 
-(1) Vegetation clearance of indigenous vegetation associated with a plantation forestry activity is a permitted activity if subclause (2), (3), or (4) is complied with and the clearance does not occur within a significant natural area, except that a clearance of a forestry track described in subclause (2)(d) may occur in a significant natural area.
+(1) Vegetation clearance of indigenous vegetation associated with a plantation forestry activity is a permitted activity if subclause (2) or (3) is complied with and the clearance does not occur within a significant natural area, except that a clearance of a forestry track described in subclause (2)(d) may occur in a significant natural area.
 
 (2) Vegetation clearance of indigenous vegetation may occur within an area of a plantation forest if the indigenous vegetation—
 
@@ -2041,15 +2145,26 @@ Sediment originating from slash traps must be managed to ensure that after reaso
 - (a) the area of indigenous vegetation and the plantation forest are held in the same ownership; and
 - (b) the cumulative clearance does not exceed 1 ha or 1.5% (whichever is the greater) of the total area of indigenous vegetation within or adjacent to the plantation forest in which the clearance is proposed, but excluding any vegetation clearance under subclause (2).
 
-(4) Vegetation clearance of indigenous vegetation that is incidental damage may occur in an area that is within or adjacent to any plantation forest, including a riparian zone.
+(4) Incidental damage is a permitted activity and may occur in an area that is within or adjacent to any plantation forest, including a riparian zone.
 
 (5) In this regulation, **incidental damage** means—
 
-- (a) damage where the ecosystem will recover to a state where it will be predominantly indigenous vegetation species common to the ecological district within 36 months of the occurrence of the damage; or
+- (a) damage where the ecosystem will recover to a state where, within 36 months of the damage occurring, it will be predominantly of the composition previously found at that location; or
 - (b) damage to indigenous vegetation canopy trees that are greater than 15 m in height, where the damage does not exceed—
   - (i) 30% of the crown of any indigenous vegetation canopy trees and no more than 30% of those trees per 100 m of the indigenous vegetation perimeter length; or
   - (ii) 10 m in continuous length per 100 m of a riparian zone length (with the applicable riparian zone width); or
-- (c) if it occurs adjacent to a significant natural area, damage that does not significantly affect the values of that significant natural area.
+- (c) if it occurs in a significant natural area, damage that—
+  - (i) does not significantly affect the values of that significant natural area; and
+  - (ii) allows the ecosystem to recover as specified in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 93(1): amended, on 1 May 2018, by [regulation 17(1)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38459) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 93(4): replaced, on 1 May 2018, by [regulation 17(2)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38459) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 93(5)(a): replaced, on 1 May 2018, by [regulation 17(3)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38459) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+- Regulation 93(5)(c): replaced, on 1 May 2018, by [regulation 17(4)](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38459) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7372180"></a>
 
@@ -2404,7 +2519,7 @@ There are no transitional, savings, or related provisions relating to these regu
 | 2 | Guidelines for the use of the Decision Support System “Calculating Wilding Spread Risk From New Plantings”, (Scion, 2015) Scion publication number S0019, T.S.H. Paul | http://www.mpi.govt.nz/growing-and-producing/forestry/overview/national-environmental-standards-for-plantation-forestry/wilding-tree-risk-calculator/ |
 | 3 | Pearson and McKerchar, Flood Estimation - A Revised Design Procedure, Transactions, Vol 16, No2/CE, November 1989 |  |
 | 4 | Technical Memorandum 61, A Method of Estimating Design Peak Discharge, MWD, 1980 |  |
-| 5 | “Estimation of Mean Annual Flood in New Zealand”, George A. Griffiths and Alastair I. McKerchar, NIWA, Journal of Hydrology (NZ) 51 (2):111-120 2012 |  |
+| 5 | “Comparison of a regional method for estimating design floods with two rainfall-based methods”. McKerchar, A. I. and Macky, G. H. 2001. *Journal of Hydrology* (NZ) 40(2): 129–138 |  |
 | 6 | NZS 6801: 2008 Acoustics – Measurement of environmental sound |  |
 | 7 | NZS 6802:2008 Acoustics – Environmental noise |  |
 | 8 | Conservation status of New Zealand birds, 2016. New Zealand Threat Classification Series 19. Department of Conservation, Wellington. P 23. Robertson, H.A.; Baird, K.; Dowding, J.E.; Elliott, G.P.; Hitchmough, R.A.; Miskelly, C.M.; McArthur, N.; O’Donnell, C.F.J.; Sagar, P.M.; Scofield, R.P.; Taylor, G.A. 2017 | http://www.mpi.govt.nz/document-vault/18845 |
@@ -2414,6 +2529,12 @@ There are no transitional, savings, or related provisions relating to these regu
 | 12 | ISO 4866:2010 Mechanical vibration and shock – Vibration of fixed structures – Guidelines for the measurement of vibrations and evaluation of their effects on structures |  |
 | 13 | Introduction to monitoring freshwater fish. Version 1.1. Grainger, N.; Goodman, J.; and West, D. Department of Conservation 2013 | http://www.doc.govt.nz/Documents/science-and-technical/inventory-monitoring/im-toolbox-freshwater-fish/im-toolbox-freshwater-fish-introduction-to-monitoring-freshwater-fish.pdf |
 | 14 | A revised methodology to survey and monitor New Zealand mudfish. Ling, N.; O’Brien, L.K.; Miller, R.; Lake, M. 2013: Department of Conservation, Wellington (unpublished) | http://www.doc.govt.nz/Documents/science-and-technical/inventory-monitoring/im-toolbox-freshwater-fish/im-toolbox-freshwater-fish-a-revised-methodology-to-survey-and-monitor-new-zealand-mudfish.pdf |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 item 5: replaced, on 1 May 2018, by [regulation 18](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38461) of the Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018 (LI 2018/63).
+
+</details>
 
 <a id="DLM7372012"></a>
 
@@ -2617,76 +2738,24 @@ The plan must include details of—
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7373907"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 1 May 2018, are made under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) (the **Act**) and prescribe national environmental standards for plantation forestry.
-
-#### Purpose of regulations
-
-*[Part 1](#DLM7372476)* of the regulations provides for matters of interpretation, application of the regulations, provision for plan rules to be more stringent in some circumstances, and identifies material incorporated by reference in the regulations.
-
-*[Part 2](#DLM7372478)* of the regulations provides for 8 main plantation forestry activities to be permitted activities when carried out in accordance with specified conditions that require foresters to manage the adverse environmental effects of the activities. The regulated activities are—
-
-- afforestation (*[regulations 8 to 17](#DLM7372480)*):
-- pruning and thinning to waste (*[regulations 18 to 21](#DLM7372482)*):
-- earthworks (*[regulations 22 to 35](#DLM7372484)*):
-- river crossings (*[regulations 36 to 49](#DLM7372486)*):
-- forestry quarrying (*[regulations 50 to 61](#DLM7372488)*):
-- harvesting (*[regulations 62 to 71](#DLM7372490)*):
-- mechanical land preparation (*[regulations 72 to 75](#DLM7372492)*):
-- replanting (*[regulations 76 to 81](#DLM7372494)*).
-
-The permitted activity conditions include—
-
-- standards to avoid, remedy, or mitigate environmental effects:
-- requirements for compliance with management plans for higher-risk activities:
-- the use of tools for risk assessment regarding erosion, wilding trees, and fish spawning.
-
-The risk assessment tools form part of the regulations. They enable a location specific assessment to be undertaken of the level of risk from plantation forestry activities in relation to erosion, wilding trees, and fish spawning. This allows the effects to be managed where risks are present.
-
-*[Part 2](#DLM7372478)* of the regulations also provides for ancillary activities in *[subpart 9](#DLM7372498)* for slash traps (*[regulations 83 to 92](#DLM7372182)*), indigenous vegetation clearance (*[regulations 93 and 94](#DLM7372178)*), and non-indigenous vegetation clearance (*[regulation 95](#DLM7372175)*) that occur when conducting the 8 main forestry activities. *[Subpart 10](#DLM7371036) of Part 2* provides for general provisions, including requirements and conditions for discharges, disturbances and diversions, noise and vibration, dust, indigenous bird nesting, and fuel storage and refuelling (*[regulations 96 to 105](#DLM7373503)*).
-
-*[Part 3](#DLM7373505)* (*[regulation 106](#DLM7373507)*) of the regulations enables a local authority to charge for monitoring permitted activities. These charges may be fixed in accordance with [section 36](../../../act/public/1991/69-resource-management-act-1991.md#DLM233023) of the Act.
-
-#### Classification of activities and consent requirements
-
-The regulations make certain forestry activities permitted, controlled, restricted discretionary, or discretionary under the Act. If an activity does not meet 1 or more of the relevant permitted activity terms and conditions, including those in the ancillary activities or general provisions, it will require resource consent under the Act.
-
-The regulations incorporate the erosion susceptibility classification (**ESC**) to determine activity status. The ESC classifies land into zones according to the erosion risk from plantation forestry activities. The zones are described in the following table:
-
-| **Erosion susceptibility classification zones** | **Risk** |
-| --- | --- |
-| Green zone | Low |
-| Yellow zone | Moderate |
-| Orange zone | High |
-| Red zone | Very high |
-
-#### Application of regulations and their relationship to local plan rules (including stringency)
-
-*[Regulation 5](#DLM7373510)* provides that the regulations apply to the plantation forestry activities specified in the regulations. Activities to which the regulations do not apply will continue to be addressed in regional and district plans.
-
-The regulations will generally prevail over regional and district plan rules that apply to plantation forestry activities. The regulations will generally take precedence over relevant rules for plantation forestry because plan rules may not be more lenient than a national environmental standard. More lenient means that a rule permits or authorises an activity that the standard prohibits or restricts.
-
-A plan rule cannot be more stringent than a national environmental standard unless the standard expressly provides for this. A plan rule is more stringent if it prohibits or restricts what the standard permits or authorises. The regulations allow plan rules to be more stringent in certain circumstances specified in *[regulation 6](#DLM7373512)*, where they give effect to certain national instruments, recognise and provide for certain matters of national importance under the Act, or manage specific unique and sensitive environments.
-
-There are also certain activities and effects that are excluded from the regulations where regional and district plan rules continue to apply. Where a national environment standard states that an activity is permitted, a plan may specify terms and conditions to deal with effects of that activity that are different from the effects dealt with in the standard. For example, the effects on cultural and historic heritage and the effects from logging truck movements are excluded from the regulations, which allows plan rules to continue to manage effects on them.
-
-**Regulatory impact statements**
-
-The Ministry for Primary Industries produced regulatory impact statements dated June 2016 and July 2017 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-Copies of these regulatory impact statements can be found at—
-
-- https://www.mpi.govt.nz/document-vault/19007
-- https://www.mpi.govt.nz/document-vault/19010
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 August 2017.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Resource Management (National Environmental Standards for Plantation Forestry) Amendment Regulations 2018](../2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md#LMS38436) (LI 2018/63)
