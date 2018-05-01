@@ -10,7 +10,9 @@ gazetted: "2018-03-29"
 
 # Animal Welfare (Care and Procedures) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2018-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2018-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 May 2018
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 26th day of March 2018
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 These regulations are made under [sections 183(1)(g) to (i)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM51943), [183A(1) and (2)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM6476321), and [183B(1)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM6476323) of the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663)—
 
@@ -1250,17 +1258,23 @@ The infringement fee for an infringement offence against [section 36(3)](../../.
 
 #### 63 Consequential amendments to animal codes of welfare
 
-(1) Amend the instruments specified in [Part 1](#LMS22941) of Schedule 2 as set out in that schedule.
+(1) *\[Revoked\]*
 
 (2) Amend the instruments specified in [Part 2](#LMS23061) of Schedule 2 as set out in that schedule.
 
 (3) Amend the instrument specified in [Part 3](#LMS23066) of Schedule 2 as set out in that schedule.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 63(1): revoked, on 1 May 2018, by [regulation 64(2)(a)](#LMS22938).
+
+</details>
+
 <a id="LMS22938"></a>
 
 #### 64 Revocations
 
-(1) The [Animal Welfare (Calves) Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/170-animal-welfare-calves-regulations-2016.md) (LI 2016/170) are revoked.
+(1) *\[Revoked\]*
 
 (2) Revoke—
 
@@ -1293,6 +1307,12 @@ See section 64(2)(b)
 
 See section 64(2)(c), (d)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 64(1): revoked, on 1 May 2018, by [regulation 64(2)(a)](#LMS22938).
+
+</details>
+
 <a id="LMS22942"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -1315,41 +1335,11 @@ There are no transitional, savings, or related provisions relating to these regu
 
 ### Part 1 Amendments that apply on and from the 28th day after the date of the notification of these regulations in the *Gazette*
 
-<a id="LMS22943"></a>
+<details><summary>Amendment history</summary>
 
-#### Code of Welfare: Commercial Slaughter 2016
+- Schedule 2 Part 1: revoked, on 1 May 2018, by [regulation 64(2)(a)](#LMS22938).
 
-In Minimum Standard No. 4(ga),—
-
-- (a) replace “regulation 5(2) of the Animal Welfare (Calves) Regulations 2016” with “regulation 8(3) of the Animal Welfare (Care and Procedures) Regulations 2018”:
-- (b) replace “regulation 5(1)” with “regulation 8(1)”.
-
-In Minimum Standard No. 4(ja),—
-
-- (a) replace “Animal Welfare (Calves) Regulations 2016” with “Animal Welfare (Care and Procedures) Regulations 2018”:
-- (b) replace “regulation 10(1) and (2)” with “regulation 9(1) and (2)”.
-
-<a id="LMS22944"></a>
-
-#### Code of Welfare: Dairy Cattle 2016
-
-In Minimum Standard No. 17(c)(iii), replace “regulation 5(1) of the Animal Welfare (Calves) Regulations 2016” with “regulation 8(1) of the Animal Welfare (Care and Procedures) Regulations 2018”.
-
-<a id="LMS22945"></a>
-
-#### Code of Welfare: Sheep and Beef Cattle 2016
-
-In Minimum Standard No. 20(f), replace “regulation 5(1) of the Animal Welfare (Calves) Regulations 2016” with “regulation 8(1) of the Animal Welfare (Care and Procedures) Regulations 2018”.
-
-<a id="LMS22946"></a>
-
-#### Code of Welfare: Transport within New Zealand 2016
-
-In Minimum Standard No. 10(d), replace “Animal Welfare (Calves) Regulations 2016” with “Animal Welfare (Care and Procedures) Regulations 2018”.
-
-In Minimum Standard No. 13(f), replace “regulation 5(2) of the Animal Welfare (Calves) Regulations 2016” with “regulation 8(3) of the Animal Welfare (Care and Procedures) Regulations 2018”.
-
-In Minimum Standard No. 13(f), replace “regulation 5(1)” with “regulation 8(1)”.
+</details>
 
 <a id="LMS23061"></a>
 
@@ -1917,49 +1907,24 @@ After Minimum Standard No.5(c)(iii), insert:
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS23068"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations—
-
-- prescribe standards and requirements for the care of, and conduct towards, animals by the owners and persons in charge of those animals (*see [Part 1](#LMS22911)*); and
-- prohibit specified surgical or painful procedures from being performed on animals (*see [Part 2](#LMS22933)*); and
-- prescribe requirements in relation to the performance of specified surgical or painful procedures on animals (*see [Part 2](#LMS22933)*); and
-- amend codes of welfare to ensure that they are consistent with these regulations (*see [regulation 63](#LMS22937)* and *[Schedule 2](#LMS23067)*).
-
-These regulations come into force on 1 October 2018, except for—
-
-- the regulations relating to young calves ([regulations 8 to 10](#LMS22828), [33 to 37](#LMS22881), [44](#LMS22896), [63(1)](#LMS22937), and [64(1) and (2)(a)](#LMS22938)), which come into force on the 28th day after the date of the notification of these regulations in the *Gazette* (these regulations replace the [Animal Welfare (Calves) Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/170-animal-welfare-calves-regulations-2016.md)):
-- other regulations that are required to be in force for the correct operation of the regulations relating to young calves ([regulations 3](#LMS22817), [4](#LMS22818), [60](#LMS22934), and [61](#LMS22935)), which also come into force on the 28th day after the date of the notification of these regulations in the *Gazette*:
-- the regulations relating to the disbudding and dehorning of cattle beasts ([regulations 57](#LMS22929), [58](#LMS22931), and [63(3)](#LMS22937)), which come into force on 1 October 2019.
-
-Many of the regulations contain offences. A person who commits an offence is liable to a penalty. There are 4 categories of penalty for offences against the regulations—
-
-- an infringement fee of $300, for offences that may cause mild short-term harm to an animal (such as failing to comply with [regulation 12](#LMS22834), which sets out requirements for the use of muzzles on dogs):
-- an infringement fee of $500, for offences that may cause mild to moderate short-term harm to an animal (such as failing to comply with [regulation 48](#LMS22908), which restricts the use of electric prodders):
-- a fine of up to $3000 for an individual or $15,000 for a body corporate, for offences that have caused mild to moderate and possible long-term harm to an animal (such as failure to comply with [regulation 50](#LMS22913), which prohibits docking cattle beasts’ tails):
-- a fine of up to $5,000 for an individual or $25,000 for a body corporate, for offences that have caused moderate and likely long-term harm to an animal (such as failure to comply with [regulation 46](#LMS22904), which prohibits the use of fireworks at rodeos).
-
-The offences that fall within the first 2 categories are infringement offences. This means that, because of [section 375(1)(a)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360592) of the Criminal Procedure Act 2011, a person who commits one of these offences cannot receive a conviction for the offence. The person is liable to the relevant infringement fee or, if the matter comes before the court, to a fine of up to the maximum prescribed level. (The matter may come before the court if the person challenges the infringement notice or fails to pay the infringement fee, or if the prosecutor decides to commence proceedings by filing a charging document rather than issuing an infringement notice. *See* [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 for the procedural rules relating to infringement offences.)
-
-For most of the infringement offences in these regulations, the maximum fine is 3 times the infringement fee. However, for some offences, the maximum fine is higher (15 times the infringement fee). This is restricted to circumstances where the prosecutor has chosen to commence proceedings against a body corporate by filing a charging document.
-
-The offences in these regulations are strict liability offences. This means that a prosecutor does not have to prove that a person being prosecuted for an offence intended to commit the offence. There are 2 defences that a defendant may rely on in certain circumstances: these are set out in [regulation 61](#LMS22935).
-
-**Regulatory impact assessment**
-
-The Ministry for Primary Industries produced a regulatory impact assessment on 10 July 2017 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mpi.govt.nz/law-and-policy/legal-overviews/regulatory-impact-statements
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 March 2018.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Animal Welfare (Care and Procedures) Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Animal Welfare (Care and Procedures) Regulations 2018 (LI 2018/50): [regulation 64(2)(a)](#LMS22938)
