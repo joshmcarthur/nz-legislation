@@ -10,9 +10,9 @@ gazetted: "2013-09-05"
 
 # Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Notice 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/377/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/377-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/377/en/2018-05-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2017
+**Version as at:** 5 May 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This notice is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the Fisheries Act 1996, the Secretary of Foreign Affairs and Trade gives the following notice.
+Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), the Secretary of Foreign Affairs and Trade gives the following notice.
 
 **Notice**
 
@@ -88,27 +88,28 @@ The following notices are revoked:
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 31 March 2017, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/48-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) of the Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Amendment Notice 2017 (LI 2017/48).
+- Schedule: replaced, on 5 May 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/65-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) of the Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Amendment Notice 2018 (LI 2018/65).
 
 </details>
 
 The conservation and management measures are—
 
-- (a) CMM 01-2017: Conservation and management measure for *Trachurus murphyi*:
-- (b) CMM 02-2017: Conservation and management measure on standards for the collection, reporting, verification, and exchange of data:
-- (c) CMM 03-2017: Conservation and management measure for the management of bottom fishing in the SPRFMO Convention Area:
-- (d) CMM 04-2017: Conservation and management measure establishing a list of vessels presumed to have carried out illegal, unreported, and unregulated fishing activities in the SPRFMO Convention Area:
+- (a) CMM 01-2018: Conservation and management measure for *Trachurus murphyi*:
+- (b) CMM 02-2018: Conservation and management measure on standards for the collection, reporting, verification, and exchange of data:
+- (c) CMM 03-2018: Conservation and management measure for the management of bottom fishing in the SPRFMO Convention Area:
+- (d) CMM 04-2017: Conservation and management measure establishing a list of vessels presumed to have carried out illegal, unreported and unregulated fishing activities in the SPRFMO Convention Area:
 - (e) CMM 05-2016: Conservation and management measure for the establishment of the Commission record of vessels authorised to fish in the Convention Area:
-- (f) CMM 06-2017: Conservation and management measure for the establishment of the vessel monitoring system in the SPRFMO Convention Area:
+- (f) CMM 06-2018: Conservation and management measure for the establishment of the vessel monitoring system in the SPRFMO Convention Area:
 - (g) CMM 07-2017: Conservation and management measure on minimum standards of inspection in port:
 - (h) CMM 08-2013: Conservation and management measure for gillnets in the SPRFMO Convention Area:
 - (i) CMM 09-2017: Conservation and management measure for minimising bycatch of seabirds in the SPRFMO Convention Area:
-- (j) CMM 10-2017: Conservation and management measure for the establishment of a compliance and monitoring scheme in the SPRFMO Convention Area:
+- (j) CMM 10-2018: Conservation and management measure for the establishment of a compliance and monitoring scheme in the SPRFMO Convention Area:
 - (k) CMM 11-2015: Conservation and management measure relating to boarding and inspection procedures in the SPRFMO Convention Area:
-- (l) CMM 12-2017: Conservation and management measure for the regulation of transhipment and other transfer activities:
+- (l) CMM 12-2018: Conservation and management measure for the regulation of transhipment and other transfer activities:
 - (m) CMM 13-2016: Conservation and management measure for the management of new and exploratory fisheries in the SPRFMO Convention Area:
-- (n) CMM 14-2016: Conservation and management measure for exploratory fishing for toothfish in the SPRFMO Convention Area:
-- (o) CMM 15-2016: Conservation and management measure on vessels without nationality in the SPRFMO Convention Area.
+- (n) CMM 14b-2018: Conservation and management measure for exploratory potting fishery in the SPRFMO Convention Area:
+- (o) CMM 15-2016: Conservation and management measure on vessels without nationality in the SPRFMO Convention Area:
+- (p) CMM 16-2018: Conservation and management measure for the SPRFMO Observer Programme (enters into force on 27 April 2019).
 
 Dated at Wellington this 23rd day of August 2013.
 
@@ -134,6 +135,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Amendment Notice 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/48-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) (LI 2017/48)
+[Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Amendment Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/65-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) (LI 2018/65)
 
 [Fisheries (High Seas Fishing Notifications—South Pacific Regional Fisheries Management Organisation) Amendment Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/76-fisheries-high-seas-fishing-notificationssouth-pacific-regional-fisheries.md) (LI 2015/76)
