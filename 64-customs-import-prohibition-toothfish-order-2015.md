@@ -10,9 +10,9 @@ gazetted: "2015-04-02"
 
 # Customs Import Prohibition (Toothfish) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/64-customs-import-prohibition-toothfish-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/64-customs-import-prohibition-toothfish-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/64-customs-import-prohibition-toothfish-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/64/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/64-customs-import-prohibition-toothfish-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/64-customs-import-prohibition-toothfish-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/64-customs-import-prohibition-toothfish-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/64/en/2018-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 2015
+**Version as at:** 11 May 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the New Zealand Customs Service.
 
-Pursuant to [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, His Excellency the Governor-General makes the following order,—
+<details><summary>Amendment history</summary>
+
+- Customs Import Prohibition (Toothfish) Order 2015: revoked, on 11 May 2018, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/57-customs-import-prohibition-toothfish-order-2018.md) of the Customs Import Prohibition (Toothfish) Order 2018 (LI 2018/57).
+
+</details>
+
+Pursuant to [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), His Excellency the Governor-General makes the following order,—
 
 - (a) acting on the advice and with the consent of the Executive Council; and
 - (b) being of the opinion that the prohibition effected by this order is necessary in the public interest.
@@ -144,5 +150,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs Import Prohibition (Toothfish) Order 2018 (LI 2018/57): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/57-customs-import-prohibition-toothfish-order-2018.md)
 
 Subordinate Legislation (Confirmation and Validation) Act 2015 (2015 No 119): [section 11(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/119-subordinate-legislation-confirmation-and-validation-act-2015.md)
