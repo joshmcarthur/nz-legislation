@@ -10,9 +10,17 @@ gazetted: "2016-06-02"
 
 # Education Council Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/122/en/2016-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/122/en/2018-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 388](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, the Education Council of Aotearoa New Zealand, after consulting in accordance with subsection (3) of that section, makes the following rules.
+**Version as at:** 19 May 2018
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Education Council of Aotearoa New Zealand.
+
+Pursuant to [section 388](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the Education Council of Aotearoa New Zealand, after consulting in accordance with subsection (3) of that section, makes the following rules.
 
 **Rules**
 
@@ -45,15 +53,17 @@ These rules come into force on 1 July 2016.
 **child or young person** means a person—
 
 - (a) who is under the age of 16 years; or
-- (b) who is, or was at the relevant time, a student at a school or an early childhood education service
+- (b) who is, or was at the relevant time, a learner at a school or an early childhood education service
 
-**competence assessor** means a person appointed by the Education Council to act as a competence assessor under these rules
+**Code of Professional Responsibility** means the code of conduct for teachers established and maintained by the Education Council under [section 387](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
-**Competence Authority** means the group of persons to whom functions relating to teacher competence are delegated by the Education Council under [section 389](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and these rules
+**Competence Authority** means the Competence Authority established under the Act and these rules
 
 **complaint** means a complaint described in [rule 7(2)](#DLM6851903)
 
 **Complaints Assessment Committee** means the Complaints Assessment Committee established under the Act and these rules
+
+**controlled drug** has the meaning given in [section 2(1)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
 
 **disciplinary body** means the Complaints Assessment Committee or the Disciplinary Tribunal
 
@@ -71,13 +81,33 @@ These rules come into force on 1 July 2016.
 
 **list of authorised persons** means the list of persons who have a limited authority to teach, kept under [section 371](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
-**panel** means a panel of the Complaints Assessment Committee or the Disciplinary Tribunal, as applicable
+**panel** means a panel of the Complaints Assessment Committee, the Competence Authority, or the Disciplinary Tribunal, as applicable
+
+**professional practice evaluator** means a person appointed by the Education Council to investigate and evaluate matters relating to competence
+
+**psychoactive substance** has the meaning given in [section 9](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013
 
 **register** means the register kept under [section 359](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+
+**Registration Panel** means the group of persons to whom the Education Council has delegated, under [section 389](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and [rule 60B](#LMS44790), powers relating to applications for teacher registration
 
 **report** means a mandatory report described in [rule 7(1)](#DLM6851903).
 
 (2) A term that is used in these rules and defined in the Act but not defined in these rules has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3(1) **child or young person** paragraph (b): amended, on 19 May 2018, by [rule 4(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **Code of Professional Responsibility**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **competence assessor**: revoked, on 19 May 2018, by [rule 4(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **Competence Authority**: replaced, on 19 May 2018, by [rule 4(3)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **controlled drug**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **panel**: amended, on 19 May 2018, by [rule 4(4)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **professional practice evaluator**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **psychoactive substance**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **Registration Panel**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6852026"></a>
 
@@ -90,12 +120,21 @@ These rules come into force on 1 July 2016.
 - (c) set out the criteria for reporting serious misconduct (*see* [Part 3](#DLM6851910)); and
 - (d) provide a procedure for the chief executive to deal with reports and complaints about teachers in the first instance (*see* [Part 4](#DLM6851912)); and
 - (e) provide for the practices and procedures of the disciplinary bodies when dealing with reports, complaints, and other matters (*see* [Parts 5](#DLM6851914) and [6](#DLM6851916)); and
-- (f) provide for the practices and procedures of competence assessors and the Competence Authority when dealing with matters relating to competence (*see* [Part 7](#DLM6851918)); and
-- (g) establish the disciplinary bodies and the Competence Authority and include provisions about their membership and operation (*see* [Part 8](#DLM6851920)); and
+- (f) provide for the practices and procedures of professional practice evaluators and the Competence Authority when dealing with matters relating to competence (*see* [Part 7](#DLM6851918)); and
+- (fa) provide for certain applications for teacher registration to be referred to a Registration Panel for determination (*see* [Part 7A](#LMS44740)); and
+- (g) establish the disciplinary bodies and the Competence Authority and include provisions about their membership and operation, and the membership and operation of the Registration Panel (*see* [Part 8](#DLM6851920)); and
 - (h) provide for procedural requirements for Police vetting of applicants for registration as a teacher or for an authority to teach (*see* [Part 9](#DLM6851922)); and
 - (i) revoke various rules (*see* [Part 10](#DLM6851924)).
 
 (2) This rule is by way of explanation only, and, if any other provision in the Act or rules conflicts with it, the other provision prevails.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4(1)(f): amended, on 19 May 2018, by [rule 5(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22510) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 4(1)(fa): inserted, on 19 May 2018, by [rule 5(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22510) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 4(1)(g): amended, on 19 May 2018, by [rule 5(3)](../2018/59-education-council-amendment-rules-2018.md#LMS22510) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6851973"></a>
 
@@ -161,28 +200,32 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 9 Criteria for reporting serious misconduct
 
-(1) For the purposes of [section 394](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, an employer of a teacher must immediately report to the Education Council if it has reason to believe that the teacher has engaged in any of the following kinds of serious misconduct:
+(1) A teacher’s employer must immediately report to the Education Council in accordance with [section 394](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act if the employer has reason to believe that the teacher has committed a serious breach of the Code of Professional Responsibility, including (but not limited to) 1 or more of the following:
 
-- (a) physical abuse of a child or young person (which includes physical abuse carried out under the direction, or with the connivance, of the teacher):
-- (b) sexual abuse of a child or young person (which includes sexual abuse carried out under the direction, or with the connivance, of the teacher):
-- (c) psychological abuse of a child or young person, which may include (but is not limited to) physical abuse of another person, or damage to property, inflicted in front of a child or young person, threats of physical or sexual abuse, and harassment:
-- (d) an inappropriate relationship with a person under the age of 16 years:
-- (e) an inappropriate relationship with a student with whom the teacher is, or was when the relationship commenced, in contact as a result of his or her position as a teacher:
-- (f) neglect or ill-treatment of a child or young person in the teacher's care:
-- (g) neglect or ill-treatment of an animal in the teacher's care:
-- (h) theft or fraud:
-- (i) manufacture of, cultivation of, supply of, dealing in, or use of controlled drugs:
-- (j) permitting, or acquiescing in, the manufacture of, cultivation of, supply of, dealing in, or use of controlled drugs by a child or young person:
-- (k) viewing, accessing, or possessing pornographic material while at a school or early childhood education service or engaged in the business of a school or early childhood education service:
-- (l) viewing, accessing, or possessing pornographic material that depicts children or young persons or that depicts animals engaged in sexual acts with humans:
-- (m) breaching the standards or rules of the school or early childhood education service concerning the use of alcohol at the school or while engaged in the business of the school or early childhood education service:
-- (n) any other act or omission that could be the subject of a prosecution for an offence punishable by imprisonment for a term of 3 months or more:
-- (o) any act or omission that brings, or is likely to bring, discredit to the teaching profession.
+- (a) using unjustified or unreasonable physical force on a child or young person or encouraging another person to do so:
+- (b) emotional abuse that causes harm or is likely to cause harm to a child or young person:
+- (c) neglecting a child or young person:
+- (d) failing to protect a child or young person due to negligence or misconduct, not including accidental harm:
+- (e) breaching professional boundaries in respect of a child or young person with whom the teacher is or was in contact as a result of the teacher’s position as a teacher; for example,—
+  - (i) engaging in an inappropriate relationship with the child or young person:
+  - (ii) engaging in, directing, or encouraging behaviour or communication of a sexual nature with, or towards, the child or young person:
+- (f) viewing, accessing, creating, sharing, or possessing pornographic material while at a school or an early childhood education service, or while engaging in business relating to a school or an early childhood education service:
+- (g) acting dishonestly in relation to the teacher’s professional role, or committing theft or fraud:
+- (h) being impaired by alcohol, a drug, or another substance while responsible for the care or welfare of a learner or a group of learners:
+- (i) permitting or acquiescing in the manufacture, cultivation, supply, offer for supply, administering, or dealing of a controlled drug or psychoactive substance by a child or young person:
+- (j) an act or omission that may be the subject of a prosecution for an offence punishable by imprisonment for a term of 3 months or more:
+- (k) an act or omission that brings, or is likely to bring, the teaching profession into disrepute.
 
-(2) Physical, sexual, or psychological abuse is reportable whether it occurs as—
+(2) Misconduct described in any of paragraphs (a) to (e) and (k) of subclause (1) may be—
 
 - (a) a single act; or
-- (b) a number of acts forming part of a pattern of behaviour, even if some or all of those acts, viewed in isolation, are minor or trivial.
+- (b) a number of acts forming part of a pattern of behaviour, even if some of the acts when viewed in isolation are minor or trivial.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9: replaced, on 19 May 2018, by [rule 6](../2018/59-education-council-amendment-rules-2018.md#LMS22512) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6851912"></a>
 
@@ -207,28 +250,46 @@ This Part applies to—
 
 - (a) request further information from any person in order to assess what further action, if any, to take:
 - (b) appoint an investigator to make an initial investigation of the report or complaint:
-- (c) refer the report or complaint, or part of the report or complaint, to the Complaints Assessment Committee, a competence assessor, the Education Council, or the teacher’s current employer, as applicable:
+- (c) refer the report or complaint, or part of the report or complaint, to the Complaints Assessment Committee, a professional practice evaluator, the Education Council, or the teacher’s current employer, as applicable:
 - (d) take no further action.
 
 (2) This rule does not limit the power of the Education Council (acting through the chief executive) to investigate and refer matters of its own motion in accordance with [section 400(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [410(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
 
 (3) When a matter is referred to the Complaints Assessment Committee or another body in accordance with [section 400(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [410(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, it is to be treated as if a report or complaint had been made, subject to all necessary modifications in procedure.
 
+<details><summary>Amendment history</summary>
+
+- Rule 11(1)(c): amended, on 19 May 2018, by [rule 7](../2018/59-education-council-amendment-rules-2018.md#LMS22513) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
 <a id="DLM6852031"></a>
 
-#### 12 Notification to teacher and current employer of referral of report or complaint to Complaints Assessment Committee, competence assessor, or Education Council
+#### 12 Notification to teacher and current employer of referral of report or complaint
 
-(1) If a referral is made to the Complaints Assessment Committee, a competence assessor, or the Education Council, the chief executive must notify the teacher concerned that a referral has been made.
+(1) If a referral is made to the Complaints Assessment Committee, a professional practice evaluator, or the Education Council, the chief executive must notify the teacher concerned that a referral has been made.
 
 (2) The notice of referral to the teacher must—
 
 - (a) include sufficient details so that the teacher understands the nature of the matter that the report or complaint is about (to the extent possible from the information received by the chief executive); and
 - (b) inform the teacher—
   - (i) of the next steps in the process; and
-  - (ii) that the teacher may make submissions to the Complaints Assessment Committee, the competence assessor, or the Education Council, as applicable; and
+  - (ii) that the teacher may make submissions to the Complaints Assessment Committee, the professional practice evaluator, or the Education Council, as applicable; and
   - (iii) that the teacher’s current employer is being notified of receipt of the report or complaint, if applicable.
 
-(3) The teacher’s current employer must also be notified that a referral has been made unless the chief executive considers that notification is not appropriate.
+(3) The chief executive must notify the teacher’s current employer of the referral, unless the chief executive considers notification is not appropriate.
+
+(4) A notice of referral to the teacher’s employer must describe the nature of the matter that the report or complaint is about.
+
+<details><summary>Amendment history</summary>
+
+- Rule 12 heading: amended, on 19 May 2018, by [rule 8(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22514) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 12(1): amended, on 19 May 2018, by [rule 8(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22514) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 12(2)(b)(ii): amended, on 19 May 2018, by [rule 8(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22514) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 12(3): replaced, on 19 May 2018, by [rule 8(3)](../2018/59-education-council-amendment-rules-2018.md#LMS22514) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 12(4): inserted, on 19 May 2018, by [rule 8(3)](../2018/59-education-council-amendment-rules-2018.md#LMS22514) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6851914"></a>
 
@@ -587,7 +648,13 @@ On receipt of an application for interim suspension under [section 402](https://
 
 #### 38 Application of this Part
 
-This Part applies to a matter concerning a teacher’s competence that has been referred by the chief executive to a competence assessor or directly to the Education Council.
+This Part applies to a matter concerning a teacher’s competence that has been referred by the chief executive to a professional practice evaluator or directly to the Education Council.
+
+<details><summary>Amendment history</summary>
+
+- Rule 38: amended, on 19 May 2018, by [rule 9](../2018/59-education-council-amendment-rules-2018.md#LMS22515) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 ### Investigation and report regarding competence issues
 
@@ -599,11 +666,11 @@ A matter concerning a teacher’s competence must be investigated only if it can
 
 <a id="DLM6852069"></a>
 
-#### 40 Investigation by competence assessor
+#### 40 Investigation by professional practice evaluator
 
-(1) When investigating a report or complaint referred to him or her, a competence assessor must determine whether he or she is satisfied that the teacher concerned has not attained the required level of competence, and, in doing so, the competence assessor may take any of the actions in subclause (2).
+(1) When investigating a report or complaint referred to him or her, a professional practice evaluator must determine whether he or she is satisfied that the teacher concerned has not attained the required level of competence, and, in doing so, the professional practice evaluator may take any of the actions in subclause (2).
 
-(2) The competence assessor may take any steps that the competence assessor considers are necessary, including 1 or more of the following:
+(2) The professional practice evaluator may take any steps that the professional practice evaluator considers are necessary, including 1 or more of the following:
 
 - (a) conducting, or arranging for, an evaluation or assessment of the teacher’s competence:
 - (b) arranging and, if necessary, attending meetings between the teacher and other people:
@@ -611,23 +678,45 @@ A matter concerning a teacher’s competence must be investigated only if it can
 - (d) referring the teacher to an impairment process:
 - (e) requiring the teacher’s employer or former employer to provide information in addition to information that has already been provided under [section 411](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Rule 40 heading: amended, on 19 May 2018, by [rule 10(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22516) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 40(1): amended, on 19 May 2018, by [rule 10(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22516) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 40(2): amended, on 19 May 2018, by [rule 10(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22516) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
 <a id="DLM6851960"></a>
 
-#### 41 Report prepared by competence assessor
+#### 41 Report prepared by professional practice evaluator
 
-(1) The competence assessor must prepare a report after completing the investigation.
+(1) The professional practice evaluator must prepare a report after completing the investigation.
 
-(2) The report must include an assessment from the competence assessor as to whether the teacher has attained the required level of competence.
+(2) The report must include an assessment from the professional practice evaluator as to whether the teacher has attained the required level of competence.
 
 (3) If the assessment is that the teacher has not attained the required level of competence, then the report may recommend an appropriate outcome (as set out in [section 412](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act).
 
 (4) A copy of the report must be provided to the teacher.
 
-### Actions following report prepared by competence assessor
+<details><summary>Amendment history</summary>
+
+- Rule 41 heading: amended, on 19 May 2018, by [rule 11(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22517) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 41(1): amended, on 19 May 2018, by [rule 11(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22517) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 41(2): amended, on 19 May 2018, by [rule 11(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22517) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+### Actions following report prepared by professional practice evaluator
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 19 May 2018, by [rule 12](../2018/59-education-council-amendment-rules-2018.md#LMS22518) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6852071"></a>
 
-#### 42 Actions following report prepared by competence assessor that recommends conditions be imposed
+#### 42 Actions following report prepared by professional practice evaluator that recommends conditions be imposed
 
 (1) This rule applies if a report prepared under [rule 41](#DLM6851960) recommends that—
 
@@ -636,64 +725,95 @@ A matter concerning a teacher’s competence must be investigated only if it can
   - (ii) any subsequent practising certificate or authority to teach issued to the teacher; or
 - (b) conditions be imposed under paragraph (a)(i) and the register or list of authorised persons be annotated in a specified manner in relation to the conditions imposed.
 
-(2) The competence assessor must use reasonable efforts to reach agreement with the teacher in order to impose conditions (and annotate the register or list of authorised persons, if applicable).
+(2) The professional practice evaluator must use reasonable efforts to reach agreement with the teacher in order to impose conditions (and annotate the register or list of authorised persons, if applicable).
 
-(3) If the competence assessor is unable to reach agreement with the teacher, the competence assessor may refer the report to the Competence Authority.
+(3) If the professional practice evaluator is unable to reach agreement with the teacher, the professional practice evaluator may refer the report to the Competence Authority.
+
+<details><summary>Amendment history</summary>
+
+- Rule 42 heading: amended, on 19 May 2018, by [rule 13(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22519) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 42(2): amended, on 19 May 2018, by [rule 13(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22519) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 42(3): amended, on 19 May 2018, by [rule 13(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22519) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6852072"></a>
 
-#### 43 Actions following report prepared by competence assessor that makes other recommendations
+#### 43 Actions following report prepared by professional practice evaluator that makes other recommendations
 
 (1) If a report prepared under [rule 41](#DLM6851960) recommends that—
 
-- (a) the teacher be referred to an impairment process, the competence assessor may refer the teacher to an impairment process; or
-- (b) the teacher’s practising certificate or authority to teach be cancelled, the competence assessor may refer the report to the Education Council; or
-- (c) there be no further action, the competence assessor may refer the report to the chief executive for a decision.
+- (a) the teacher be referred to an impairment process, the professional practice evaluator may refer the teacher to an impairment process; or
+- (b) the teacher’s practising certificate, authority to teach, or registration be cancelled, the professional practice evaluator may refer the report to the Competence Authority; or
+- (c) there be no further action, the professional practice evaluator may refer the report to the chief executive for a decision.
 
 (2) In any case, and instead of taking an action specified in subclause (1), the Chief Executive may refer the teacher directly to the Competence Authority.
 
+<details><summary>Amendment history</summary>
+
+- Rule 43 heading: amended, on 19 May 2018, by [rule 14(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22520) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 43(1)(a): amended, on 19 May 2018, by [rule 14(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22520) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 43(1)(b): replaced, on 19 May 2018, by [rule 14(3)](../2018/59-education-council-amendment-rules-2018.md#LMS22520) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 43(1)(c): amended, on 19 May 2018, by [rule 14(4)](../2018/59-education-council-amendment-rules-2018.md#LMS22520) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
 <a id="DLM6852073"></a>
 
-#### 44 Teacher’s response if report referred to Competence Authority or Education Council
+#### 44 Teacher’s response if report referred to Competence Authority
 
-(1) If a report is referred to the Competence Authority or the Education Council, the teacher concerned must be notified of the meeting at which the report is to be considered.
+(1) If a report is referred to the Competence Authority, the teacher concerned must be notified of the meeting at which the report is to be considered.
 
-(2) At the time of notification, the teacher must also be provided with the report and any documentation that is to be provided to the Competence Authority or the Education Council.
+(2) At the time of notification, the teacher must also be provided with the report and any documentation that is to be provided to the Competence Authority.
 
-(3) The teacher must be given a reasonable opportunity to be heard, in person or by counsel or another representative, at a meeting of the Competence Authority or the Education Council.
+(3) The teacher must be given a reasonable opportunity to be heard, in person or by counsel or another representative, at a meeting of the Competence Authority.
+
+<details><summary>Amendment history</summary>
+
+- Rule 44 heading: amended, on 19 May 2018, by [rule 15(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22521) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 44(1): amended, on 19 May 2018, by [rule 15(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22521) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 44(2): amended, on 19 May 2018, by [rule 15(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22521) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 44(3): amended, on 19 May 2018, by [rule 15(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22521) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6852074"></a>
 
 #### 45 Meeting of Competence Authority
 
-(1) On receiving a report from a competence assessor, the Competence Authority must consider the report at a meeting of the Competence Authority.
+(1) On receiving a report from a professional practice evaluator, the Competence Authority must consider the report at a meeting of the Competence Authority.
 
 (2) A meeting of the Competence Authority must include at least 3 members, and at least 1 of the members present must be from the same sector as the teacher (that is, early childhood, primary, or secondary).
 
-(3) If the Competence Authority is satisfied that a teacher has not attained the required level of competence, it may decide to—
+(3) The Competence Authority may do any of the following:
 
-- (a) impose conditions on the teacher’s practising certificate, a subsequent practising certificate, the teacher’s authority to teach, or a subsequent authority to teach; or
-- (b) annotate the register or list of authorised persons; or
-- (c) take no further action; or
-- (d) adjourn the matter for further consideration; or
-- (e) refer the matter back to the competence assessor for further consideration; or
-- (f) report to the Education Council; or
-- (g) refer the teacher to an impairment process.
+- (a) adjourn the matter for further consideration:
+- (b) decide to carry out any actions it has authority to take under the Act:
+- (c) take no further action:
+- (d) refer the matter back to the professional practice evaluator for further consideration.
 
 (4) A meeting of the Competence Authority may be in person, by telephone conference or video link, by exchange of email, or by any means that are necessary or convenient.
 
+<details><summary>Amendment history</summary>
+
+- Rule 45(1): amended, on 19 May 2018, by [rule 16(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22522) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 45(3): replaced, on 19 May 2018, by [rule 16(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22522) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
 <a id="DLM6852075"></a>
 
-#### 46 Meeting of Education Council
+#### 46 Replacement of member if conflict of interest
 
-(1) On receiving a report from a competence assessor or the Competence Authority, the Education Council must consider the report at a meeting of the Education Council.
+(1) A party may, by notice in writing sent within 5 days after receiving notice of the hearing, object to the assigning of a member of the Competence Authority to participate in the hearing on the grounds that the member was the initiator or otherwise has a conflict of interest.
 
-(2) The Education Council may—
+(2) The chief executive must determine whether the grounds of objection are valid and, if they are, must replace the member with another member in accordance with [rule 63](#DLM6851951).
 
-- (a) decide to carry out any actions it has authority to take under the Act; or
-- (b) take no further action; or
-- (c) adjourn the matter for further consideration; or
-- (d) refer the matter back to the competence assessor for further consideration.
+<details><summary>Amendment history</summary>
+
+- Rule 46: replaced, on 19 May 2018, by [rule 17](../2018/59-education-council-amendment-rules-2018.md#LMS22524) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6852076"></a>
 
@@ -704,27 +824,178 @@ A matter concerning a teacher’s competence must be investigated only if it can
 - (a) to improve the teacher’s competence; and
 - (b) to restrict the teacher’s practice.
 
-(2) The chief executive must monitor whether the teacher complies with the conditions and the chief executive may refer the teacher to a competence assessor if it appears that the teacher is not complying with or meeting the conditions.
+(2) The chief executive must monitor whether the teacher complies with the conditions and the chief executive may refer the teacher to a professional practice evaluator if it appears that the teacher is not complying with or meeting the conditions.
 
 (3) If the chief executive is satisfied that a teacher has satisfactorily complied with the conditions imposed, the chief executive may release the teacher from the conditions.
 
 (4) The chief executive may approve the removal of any annotation on the register or list of authorised persons.
 
+<details><summary>Amendment history</summary>
+
+- Rule 47(2): amended, on 19 May 2018, by [rule 18](../2018/59-education-council-amendment-rules-2018.md#LMS22525) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
 ### Notice of decision and disposal of matter
 
 <a id="DLM6852078"></a>
 
-#### 48 Notice of decision of Competence Authority or Education Council
+#### 48 Notice of decision of Competence Authority
 
-The chief executive must, as soon as practicable, give written notice of the decision of the Competence Authority or the Education Council (as the case may be) to the following people:
+The chief executive must, as soon as practicable, give written notice of the decision of the Competence Authority to the following people:
 
 - (a) the teacher concerned; and
 - (b) the teacher's current employer; and
 - (c) the initiator.
 
+<details><summary>Amendment history</summary>
+
+- Rule 48 heading: amended, on 19 May 2018, by [rule 19(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22526) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 48: amended, on 19 May 2018, by [rule 19(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22526) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44740"></a>
+
+## Part 7A Application for teacher registration referred to Registration Panel
+
+<details><summary>Amendment history</summary>
+
+- Part 7A: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44751"></a>
+
+#### 48A Application of this Part
+
+(1) This Part applies to an application for registration as a teacher if—
+
+- (a) the application raises concerns as to whether the applicant is of good character under [section 353(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
+- (b) the application raises concerns as to whether the applicant is fit to be a teacher under [section 353(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
+- (c) the applicant has previously applied to register as a teacher and that application was declined; or
+- (d) the applicant was previously registered as a teacher and that registration was cancelled under [section 357](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
+- (e) the applicant previously held a practising certificate that was cancelled under [section 362](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
+- (f) the application raises concerns relating to other criteria in [section 353](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act that the Education Council decides ought to be referred to the Registration Panel.
+
+(2) If any of the criteria in subclause (1) apply, the chief executive may refer the application to the Registration Panel.
+
+(3) The Registration Panel may make a decision on the whole application, not only the matter giving rise to the referral.
+
+<details><summary>Amendment history</summary>
+
+- Rule 48A: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+### Referral of application for registration to Registration Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44782"></a>
+
+#### 48B Notification of referral of application to Registration Panel
+
+(1) If an application for registration is referred to the Registration Panel, the chief executive must notify the applicant that a referral has been made.
+
+(2) The notice to the applicant must—
+
+- (a) include sufficient details so that the applicant understands the reason for the referral; and
+- (b) inform the applicant of the next steps in the process.
+
+(3) The applicant must be provided with any report or other documentation that will be provided to the Registration Panel.
+
+(4) The applicant must be given an opportunity to provide further information for the Registration Panel to consider, which may be in the form of written submissions.
+
+<details><summary>Amendment history</summary>
+
+- Rule 48B: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+### Procedure of Registration Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44784"></a>
+
+#### 48C Meeting of Registration Panel regarding application for registration
+
+(1) At a meeting of the Registration Panel, the Registration Panel must consider an application for registration that has been referred to it and decide if the application meets the criteria for registration in [section 353](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+
+(2) The applicant must be given a reasonable opportunity to be heard, in person or by counsel or another representative, at the meeting.
+
+(3) Before making a decision on an application for registration, the Registration Panel may do any of the following:
+
+- (a) request information from the applicant:
+- (b) request information from other persons, with the consent of the applicant:
+- (c) adjourn the matter for further consideration.
+
+(4) There must be at least 3 members at each meeting of the Registration Panel, where—
+
+- (a) at least 1 member must be a person who is not a teacher, an employer, or a member of an employing body; and
+- (b) at least 2 members must hold current practising certificates; and
+- (c) if appropriate, at least 1 member must be from the same sector as the teacher (that is, early childhood, primary, or secondary sector).
+
+(5) A meeting of the Registration Panel may be in person, by telephone conference or video link, by exchange of emails, or by any other means that are necessary or convenient.
+
+<details><summary>Amendment history</summary>
+
+- Rule 48C: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44785"></a>
+
+#### 48D Replacement of members if conflict of interest
+
+(1) A party may, by notice in writing sent within 5 days after receiving notice of the hearing, object to the assigning of a member of the Registration Panel to participate in the hearing on the grounds that the member has a conflict of interest.
+
+(2) The chief executive must determine whether the grounds of objection are valid and, if they are, must replace the member with another member.
+
+<details><summary>Amendment history</summary>
+
+- Rule 48D: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+### Notice of decision of Registration Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44787"></a>
+
+#### 48E Notice of Registration Panel’s decision
+
+A notice of the Registration Panel’s decision must be sent to the applicant as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Rule 48E: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
 <a id="DLM6851920"></a>
 
-## Part 8 Establishment, membership, and operation of disciplinary bodies and membership and operation of Competence Authority
+## Part 8 Establishment, membership, and operation of disciplinary bodies, Competence Authority, and Registration Panel
+
+<details><summary>Amendment history</summary>
+
+- Part 8 heading: replaced, on 19 May 2018, by [rule 21](../2018/59-education-council-amendment-rules-2018.md#LMS22538) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 ### Complaints Assessment Committee
 
@@ -796,7 +1067,7 @@ The chief executive must, as soon as practicable, give written notice of the dec
 
 <a id="DLM6852086"></a>
 
-#### 55 Operation of panels
+#### 55 Operation of panels of Disciplinary Tribunal
 
 (1) A panel of the Disciplinary Tribunal must consist of 3 members of the Tribunal, unless the chairperson directs that there be more than 3 members.
 
@@ -807,6 +1078,12 @@ The chief executive must, as soon as practicable, give written notice of the dec
 (4) A panel may perform and exercise, in relation to a matter allocated to it, all the functions and powers of the Tribunal.
 
 (5) The chairperson of the Tribunal may remove a member of a panel, and may substitute a different member, in order to comply with this rule or if it is otherwise in the interests of the just and efficient disposal of the proceedings before the panel.
+
+<details><summary>Amendment history</summary>
+
+- Rule 55 heading: replaced, on 19 May 2018, by [rule 22](../2018/59-education-council-amendment-rules-2018.md#LMS22539) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6852087"></a>
 
@@ -823,49 +1100,159 @@ The chief executive must, as soon as practicable, give written notice of the dec
 
 <a id="DLM6852089"></a>
 
-#### 57 Membership of Competence Authority
+#### 57 Establishment of Competence Authority
 
-(1) The Education Council must appoint the members of the Competence Authority.
+(1) A Competence Authority is established.
 
-(2) The Competence Authority must have at least 5 members.
+(2) The Education Council must appoint the members of the Competence Authority, subject to [section 410AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
 
-(3) All members of the Competence Authority must hold a current practising certificate under the Act.
+<details><summary>Amendment history</summary>
+
+- Rule 57: replaced, on 19 May 2018, by [rule 23](../2018/59-education-council-amendment-rules-2018.md#LMS22545) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6852090"></a>
 
-#### 58 Powers of Competence Authority
+#### 58 Membership of Competence Authority
 
-(1) The Competence Authority may exercise any or all of the functions and powers of the Education Council necessary for the Competence Authority to deal with matters under these rules.
+(1) The Competence Authority must have at least 5 members.
 
-(2) The Competence Authority must follow any guidelines and procedures that the Education Council publishes.
+(2) All members must hold a current practising certificate except for members appointed under [section 410AA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
 
-(3) Subclause (1) does not restrict the ability of the Education Council to exercise any of its functions or powers.
+<details><summary>Amendment history</summary>
 
-### Investigators and competence assessors
+- Rule 58: replaced, on 19 May 2018, by [rule 23](../2018/59-education-council-amendment-rules-2018.md#LMS22545) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44765"></a>
+
+#### 58A Operation of panels of Competence Authority
+
+(1) A panel of the Competence Authority must comprise at least 3 people.
+
+(2) A panel may perform and exercise, in relation to a complaint, a report, or any other matter referred to it, all of the functions and powers of the Competence Authority.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58A: inserted, on 19 May 2018, by [rule 23](../2018/59-education-council-amendment-rules-2018.md#LMS22545) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44788"></a>
+
+#### 58B Co-opted members
+
+The Competence Authority may co-opt up to 2 members onto the Authority for their specialist knowledge and expertise in relation to a particular complaint.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58B: inserted, on 19 May 2018, by [rule 23](../2018/59-education-council-amendment-rules-2018.md#LMS22545) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44768"></a>
+
+#### 58C Validity of proceedings
+
+(1) The validity of proceedings or a decision of the Competence Authority is not affected by—
+
+- (a) a defect or deficiency in the appointment of a member of the Competence Authority or a panel; or
+- (b) the temporary absence from a hearing of a member who is participating in the hearing.
+
+(2) However, all members must be present during the deliberations.
+
+<details><summary>Amendment history</summary>
+
+- Rule 58C: inserted, on 19 May 2018, by [rule 23](../2018/59-education-council-amendment-rules-2018.md#LMS22545) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+### Investigators and professional practice evaluators
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 19 May 2018, by [rule 24](../2018/59-education-council-amendment-rules-2018.md#LMS22546) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6852092"></a>
 
 #### 59 Powers of investigators and competence assessors
 
-(1) An investigator or a competence assessor may exercise any or all of the functions and powers of the Education Council necessary for the investigator or competence assessor to deal with matters under these rules.
+(1) An investigator or a professional practice evaluator may exercise any or all of the functions and powers of the Education Council necessary for the investigator or professional practice evaluator to deal with matters under these rules.
 
 (2) Subclause (1) does not restrict the ability of the Education Council to exercise any of its functions or powers.
 
+<details><summary>Amendment history</summary>
+
+- Rule 59(1): amended, on 19 May 2018, by [rule 25](../2018/59-education-council-amendment-rules-2018.md#LMS22547) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
 <a id="DLM6852093"></a>
 
-#### 60 Investigators and competence assessors not personally liable and indemnity
+#### 60 Investigators and professional practice evaluators not personally liable and indemnity
 
-(1) An investigator or a competence assessor is not personally liable for an act or omission of the investigator or the competence assessor acting in his or her capacity as an investigator or a competence assessor and in good faith.
+(1) An investigator or a professional practice evaluator is not personally liable for an act or omission of the investigator or the professional practice evaluator acting in his or her capacity as an investigator or a professional practice evaluator and in good faith.
 
-(2) The Education Council must indemnify an investigator or competence assessor for acts or omissions done in his or her capacity as an investigator or a competence assessor and in good faith.
+(2) The Education Council must indemnify an investigator or professional practice evaluator for acts or omissions done in his or her capacity as an investigator or a professional practice evaluator and in good faith.
+
+<details><summary>Amendment history</summary>
+
+- Rule 60 heading: amended, on 19 May 2018, by [rule 26(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22548) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 60(1): amended, on 19 May 2018, by [rule 26(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22548) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 60(2): amended, on 19 May 2018, by [rule 26(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22548) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+### Registration Panel
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 19 May 2018, by [rule 27](../2018/59-education-council-amendment-rules-2018.md#LMS22552) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44789"></a>
+
+#### 60A Membership of Registration Panel
+
+(1) The Registration Panel must have at least 5 members.
+
+(2) The Education Council must appoint the members of the Registration Panel.
+
+<details><summary>Amendment history</summary>
+
+- Rule 60A: inserted, on 19 May 2018, by [rule 27](../2018/59-education-council-amendment-rules-2018.md#LMS22552) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44790"></a>
+
+#### 60B Powers and functions of Registration Panel
+
+(1) The Education Council delegates its powers and functions under [sections 352 to 355](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to the Registration Panel in relation to applications for registration as a teacher to which [Part 7A](#LMS44740) applies.
+
+(2) Registration Panel members are appointed to exercise the powers and perform the functions delegated under subclause (1) in accordance with—
+
+- (a) these rules; and
+- (b) guidelines and procedures published by the Education Council.
+
+<details><summary>Amendment history</summary>
+
+- Rule 60B: inserted, on 19 May 2018, by [rule 27](../2018/59-education-council-amendment-rules-2018.md#LMS22552) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 ### Appointments to disciplinary bodies and Competence Authority
 
 <a id="DLM6852095"></a>
 
-#### 61 Term of appointment to disciplinary body or Competence Authority
+#### 61 Term of appointment to disciplinary body, Competence Authority, or Registration Panel
 
-(1) A term of appointment to a disciplinary body or the Competence Authority must be no longer than 3 years.
+(1) A term of appointment to a disciplinary body, the Competence Authority, or the Registration Panel must be no longer than 3 years.
 
 (2) Before appointing a person to a disciplinary body or the Competence Authority, the Education Council must—
 
@@ -875,9 +1262,17 @@ The chief executive must, as soon as practicable, give written notice of the dec
   - (ii) his or her knowledge of, and experience in, the type of work that he or she is likely to engage in if appointed; and
 - (c) consider the extent to which the person’s appointment ensures a spread of experience and a balance of skills on the disciplinary body or the Competence Authority, as the case may be.
 
-(3) A person who is a member of a disciplinary body or the Competence Authority may be reappointed as a member of that body.
+(3) A person who is a member of a disciplinary body, the Competence Authority, or the Registration Panel may be reappointed as a member of that body.
 
 (4) However, the person may not be reappointed to that body for more than 3 consecutive terms (or a lesser period determined by the Education Council).
+
+<details><summary>Amendment history</summary>
+
+- Rule 61 heading: amended, on 19 May 2018, by [rule 28(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22553) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 61(1): amended, on 19 May 2018, by [rule 28(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22553) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 61(3): amended, on 19 May 2018, by [rule 28(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22553) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
 
 <a id="DLM6852096"></a>
 
@@ -1021,43 +1416,52 @@ The following rules are revoked:
 
 (4) The alternative process is that the report, complaint, or other matter is determined or completed by the Education Council under these rules, from the point in the process it has reached, as if it had been made under these rules.
 
+<a id="LMS44876"></a>
+
+## Part 2 Provisions relating to Education Council Amendment Rules 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 19 May 2018, by [rule 29](../2018/59-education-council-amendment-rules-2018.md#LMS22554) of the Education Council Amendment Rules 2018 (LI 2018/59).
+
+</details>
+
+<a id="LMS44877"></a>
+
+#### 3 Possible serious misconduct by teacher that occurred before 19 May 2018
+
+(1) For the purposes of [section 394](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, possible serious misconduct by a teacher that occurred before 19 May 2018 must be reported and dealt with in accordance with the principal rules that were in force immediately before that date.
+
+(2) This clause applies even if the possible serious misconduct was discovered or reported on or after 19 May 2018.
+
+<a id="LMS44882"></a>
+
+#### 4 Registration applications received on or after 19 May 2018 may be considered by Registration Panel
+
+Only applications for registration as a teacher received by the Education Council on or after 19 May 2018 may be considered by the Registration Panel.
+
 Dated at Wellington this 25th day of May 2016.
 
 Barbara Ala’alatoa,<br>Chairperson of the Education Council of Aotearoa New Zealand.
-
-<a id="DLM6852105"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These are the Education Council Rules 2016 (the **Rules**).
-
-The Rules come into force on 1 July 2016. They revoke and replace the following rules:
-
-- [New Zealand Teachers Council (Competence) Rules 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/306-new-zealand-teachers-council-competence-rules-2007.md):
-- [New Zealand Teachers Council (Conduct) Rules 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md):
-- [New Zealand Teachers Council (Making Reports and Complaints) Rules 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md).
-
-The Rules cover a number of areas relating to relating to reports, complaints, and other matters concerning teacher conduct and competence. The Rules also contain provisions about Police vetting. In summary, the Rules—
-
-- set out how to make a mandatory report or a complaint to the Education Council about a teacher; and
-- set out the criteria for reporting serious misconduct and competence issues; and
-- provide a procedure for the chief executive of the Education Council to deal with reports and complaints about teachers in the first instance; and
-- provide for the membership of a Competence Authority, and for competence assessors, to carry out functions of the Education Council relating to competence matters; and
-- provide for investigators to investigate matters concerning a teacher’s conduct; and
-- establish a Complaints Assessment Committee to investigate matters relating to misconduct and reports of convictions; and
-- establish a Disciplinary Tribunal to conduct hearings relating to misconduct and convictions; and
-- provide for the practices and procedures of the Complaints Assessment Committee and the Disciplinary Tribunal; and
-- provide for procedural requirements for Police vetting of applicants for registration as a teacher or for an authority to teach.
-
-The Rules also revoke the following rules, which are not replaced:
-
-- [New Zealand Teachers Council (Amendment and Replacement of Rules) Rules 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/141-new-zealand-teachers-council-amendment-and-replacement-of-rules-rules-2004.md):
-- [New Zealand Teachers Council (Impairment Process) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/108-new-zealand-teachers-council-impairment-process-rules-2009.md).
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 June 2016.
 
-These rules are administered by the Education Council of Aotearoa New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Education Council Rules 2016 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Education Council Amendment Rules 2018](../2018/59-education-council-amendment-rules-2018.md#LMS22486) (LI 2018/59)
