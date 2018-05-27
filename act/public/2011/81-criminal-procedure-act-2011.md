@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2018-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 27 May 2018
 
 **Assent:** 17 October 2011
 
@@ -61,8 +61,8 @@ Any provision that has not earlier been brought into force was brought into forc
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 5, 7, 8, 60–65, 115(2), 116, 245, 252, 388, and 389, subpart 3 of Part 5, sections 390–393, 386, 387, 407, 408, and 409 brought into force, on 5 March 2012, by the [Criminal Procedure Act Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/413-criminal-procedure-act-commencement-order-2011.md#DLM4153826) (SR 2011/413).
-- Section 2(2): sections 3, 4, 6, 9–59, 66–114, 115(1), 117–193, 212–244, 246–251, 253–385, 394–406 and 410–413 brought into force, on 1 July 2013, by the [Criminal Procedure Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/162-criminal-procedure-act-commencement-order-2013.md#DLM5194836) (SR 2013/162).
+- Section 2(1): sections 5, 7, 8, 60–65, 115(2), 116, 245, 252, 388, and 389, subpart 3 of Part 5, sections 390–393, 386, 387, 407, 408, and 409 brought into force, on 5 March 2012, by [clause 2](../../../secondary-legislation/pco-drafted/2011/413-criminal-procedure-act-commencement-order-2011.md#DLM4153831) of the Criminal Procedure Act Commencement Order 2011 (SR 2011/413).
+- Section 2(2): sections 3, 4, 6, 9–59, 66–114, 115(1), 117–193, 212–244, 246–251, 253–385, 394–406 and 410–413 brought into force, on 1 July 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/162-criminal-procedure-act-commencement-order-2013.md#DLM5194841) of the Criminal Procedure Act Commencement Order 2013 (SR 2013/162).
 
 </details>
 
@@ -233,7 +233,7 @@ In this Act, unless the context otherwise requires,—
 
 **infringement offence** has the meaning given to it in [section 2](../1957/87-summary-proceedings-act-1957.md#DLM310749) of the Summary Proceedings Act 1957
 
-**Judge-alone trial** means a trial in accordance with [subparts 1](#DLM3360169) and [3](#DLM3360190) of Part 4 and any other applicable provision of [Part 5](#DLM3360198)
+**Judge-alone trial** means a trial in accordance with [subparts 1](#DLM3360170) and [3](#DLM3360190) of Part 4 and any other applicable provision of [Part 5](#DLM3360198)
 
 **judicial officer** means a High Court Judge, a District Court Judge, a Community Magistrate, or a Justice of the Peace
 
@@ -4120,7 +4120,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 214 Duty to determine appeal subject to sections 337 and 338
 
-The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM3360366) is subject to [sections 337](#DLM3360539) and [338](#DLM3360540) (when appeal abandoned or dismissed).
+The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM3360379) is subject to [sections 337](#DLM3360539) and [338](#DLM3360540) (when appeal abandoned or dismissed).
 
 <a id="DLM3360379"></a>
 
@@ -6267,7 +6267,7 @@ SR 2004/199 [r 46](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 
 (1) Subject to [section 354](#DLM3865797), the jurisdiction described in [section 9(1)](#DLM3360051) may be exercised by the District Court presided over by a District Court Judge.
 
-(2) Nothing in subsection (1) limits [sections 360 to 362](#DLM3865799).
+(2) Nothing in subsection (1) limits [sections 360 to 362](#DLM3360566).
 
 <details><summary>Amendment history</summary>
 
@@ -7595,10 +7595,16 @@ OIC SR 2013/162 2013-07-01
 
 ###### Maritime Crimes Act 1999
 
-| **Section** | **Offence** |
+|  |  |
 | --- | --- |
-| [Section 4](../1999/56-maritime-crimes-act-1999.md#DLM28233) | Crimes relating to ships |
-| [Section 5](../1999/56-maritime-crimes-act-1999.md#DLM28234) | Crimes relating to fixed platforms |
+| **Section** | **Offence** |
+| [Section 4](../1999/56-maritime-crimes-act-1999.md#DLM28233) | Offences relating to ships |
+| [Section 4A](../1999/56-maritime-crimes-act-1999.md#LMS46549) | Further offences relating to ships |
+| [Section 4B](../1999/56-maritime-crimes-act-1999.md#LMS46550) | Offences relating to transportation of weapons and nuclear material and equipment |
+| [Section 4C](../1999/56-maritime-crimes-act-1999.md#LMS46551) | Offences relating to transportation of fugitives by ship |
+| [Section 5](../1999/56-maritime-crimes-act-1999.md#DLM28234) | Offences relating to fixed platforms |
+| [Section 5A](../1999/56-maritime-crimes-act-1999.md#LMS46645) | Further offences relating to fixed platforms |
+| [Section 6](../1999/56-maritime-crimes-act-1999.md#DLM28235) | Offences relating to death and injury |
 
 <a id="DLM3360736"></a>
 
@@ -7647,6 +7653,12 @@ OIC SR 2013/162 2013-07-01
 | [Section 13C](../2002/34-terrorism-suppression-act-2002.md#DLM152732) | Offences involving physical protection of nuclear material |
 | [Section 13D](../2002/34-terrorism-suppression-act-2002.md#DLM152736) | Importation, acquisition, etc, of radioactive material |
 | [Section 13E](../2002/34-terrorism-suppression-act-2002.md#DLM1108405) | Offences involving radioactive material and radioactive devices |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2 Maritime Crimes Act 1999: replaced, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+
+</details>
 
 <a id="DLM3865855"></a>
 
@@ -7702,7 +7714,7 @@ OIC SR 2013/162 2013-07-01
 
 #### [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) (2006 No 69)
 
-[Section 116(3)(b)](../2006/69-evidence-act-2006.md#DLM393462): omit “section 138 of the Criminal Justice Act 1985” and substitute “section 197 of the Criminal Procedure Act 2011”.
+[Section 116(3)(b)](../2006/69-evidence-act-2006.md#DLM393953): omit “section 138 of the Criminal Justice Act 1985” and substitute “section 197 of the Criminal Procedure Act 2011”.
 
 <a id="DLM3865858"></a>
 
@@ -8058,7 +8070,7 @@ New section 168A: insert after [section 168](../1999/142-animal-welfare-act-1999
 
 #### [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) (1971 No 53)
 
-Definition of **civil court** in [section 2(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM2096913): omit “; and includes a court of summary jurisdiction”.
+Definition of **civil court** in [section 2(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM401069): omit “; and includes a court of summary jurisdiction”.
 
 [Section 20(3)(b)](../1971/53-armed-forces-discipline-act-1971.md#DLM402362): omit “an indictment or information may be laid” and substitute “a charging document may be filed”.
 
@@ -8813,7 +8825,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 >
 > (3) Any person who is disqualified by an order of the High Court from holding or obtaining an aviation document, and who applies for a removal of that disqualification and whose application is refused, may appeal to the Court of Appeal against the refusal in accordance with Part 6 of the Criminal Procedure Act 2011 and that Part applies with the necessary modifications as if the refusal were a sentence.
 
-Heading above section 65: repeal and substitute:
+Heading above [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md): repeal and substitute:
 
 > ### Charging documents and burden of proof
 
@@ -9041,7 +9053,7 @@ New section 100A: insert after section 100:
 
 [Section 26ZZP](../1987/65-conservation-act-1987.md#DLM106092): omit “summary”.
 
-[Section 26ZZQ(2)](../1987/65-conservation-act-1987.md#DLM106090): omit “summary”.
+[Section 26ZZQ(2)](../1987/65-conservation-act-1987.md#DLM106094): omit “summary”.
 
 [Section 26ZZR(2)](../1987/65-conservation-act-1987.md#DLM106096): omit “summary”.
 
@@ -9337,7 +9349,7 @@ Paragraph (b)(iii) of the definition of **prosecutor** in [section 5](../2009/8-
 
 [Section 150(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451361): omit “on indictment”.
 
-[Section 151(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451363): omit “on indictment”.
+[Section 151(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451362): omit “on indictment”.
 
 [Section 152(3)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451363): omit “indictment” and substitute “conviction”.
 
@@ -9671,7 +9683,7 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 [Section 137(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “summary”.
 
-Section 139AO(1): omit “summary”.
+[Section 139AO(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “summary”.
 
 [Section 139AY(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -9751,7 +9763,7 @@ Section 238C(1): omit “summary”.
 
 [Section 170(5)](../1993/87-electoral-act-1993.md#DLM309836): omit “summary”.
 
-[Section 174G(1)](../1993/87-electoral-act-1993.md#DLM309855): omit “summary”.
+[Section 174G(1)](../1993/87-electoral-act-1993.md#DLM309871): omit “summary”.
 
 [Section 196(4)](../1993/87-electoral-act-1993.md#DLM310059): omit “summary”.
 
@@ -10992,7 +11004,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 
 [Section 74AA(3)(b)](../1956/65-health-act-1956.md#DLM307228): insert “on conviction” after “liable”.
 
-[Section 91](../1956/65-health-act-1956.md#DLM307228): omit “summary”.
+[Section 91](../1956/65-health-act-1956.md#DLM307290): omit “summary”.
 
 [Section 92](../1956/65-health-act-1956.md#DLM307294): omit “summary”.
 
@@ -11231,7 +11243,7 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 
 [Section 128(4)(a)](../1993/82-human-rights-act-1993.md#DLM305468): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
-[Section 131(1)](../1993/82-human-rights-act-1993.md#DLM305425): omit “summary conviction” and substitute “conviction”.
+[Section 131(1)](../1993/82-human-rights-act-1993.md#DLM305478): omit “summary conviction” and substitute “conviction”.
 
 [Section 134(2)](../1993/82-human-rights-act-1993.md#DLM305486): omit “summary”.
 
@@ -12689,7 +12701,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 [Section 35(2)](../1955/92-marriage-act-1955.md#DLM292359): omit “summary”.
 
-[Section 56(1)](../1955/92-marriage-act-1955.md#DLM292618): omit “summary”.
+[Section 56(1)](../1955/92-marriage-act-1955.md#DLM292614): omit “summary”.
 
 [Section 57](../1955/92-marriage-act-1955.md#DLM292616): omit “summary”.
 
@@ -13955,7 +13967,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 [Section 156ZQ(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594833): omit “summary”.
 
-[Section 157ZP](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM2594831): omit “summary”.
+[Section 157ZP](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607398): omit “summary”.
 
 [Section 157ZU(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607405): omit “defendant be discharged” and substitute “charge against the defendant be dismissed”.
 
@@ -14026,7 +14038,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 [Section 90(1)](../1986/120-residential-tenancies-act-1986.md#DLM95596): insert “on conviction” after “liable”.
 
-[Section 109A(5)](../1986/120-residential-tenancies-act-1986.md#DLM95936): omit “summary”.
+[Section 109A(5)](../1986/120-residential-tenancies-act-1986.md#DLM3285731): omit “summary”.
 
 [Section 110(1)](../1986/120-residential-tenancies-act-1986.md#DLM95943): omit “summary”.
 
@@ -14769,7 +14781,7 @@ Definition of **is liable** in [section 2(1)](../1981/113-summary-offences-act-1
 
 [Section 44P](../1993/107-takeovers-act-1993.md#DLM326732): omit “on indictment”.
 
-Insert after the[subpart 5 heading](../1993/107-takeovers-act-1993.md#DLM326734) and before section 44Q:
+Insert after the [subpart 5](../1993/107-takeovers-act-1993.md#DLM326734) heading and before section 44Q:
 
 > #### 44PA Time limit for commencing proceedings for offence under section 44H, 44J, or 44P
 >
@@ -14835,7 +14847,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 [Section 112(3)](../2001/103-telecommunications-act-2001.md#DLM127408): omit “summary”.
 
-[Section 113(2)](../2001/103-telecommunications-act-2001.md#DLM127421): omit “summary”.
+[Section 113(2)](../2001/103-telecommunications-act-2001.md#DLM127409): omit “summary”.
 
 [Section 140(2)](../2001/103-telecommunications-act-2001.md#DLM127448): omit “summary”.
 
@@ -15431,7 +15443,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 #### [Otago Boys' and Girls' High School Act 1877](../../local/1877/52-otago-boys-and-girls-high-schools-act-1877.md#DLM13337) (1877 No 52)
 
-[Section 4](../../local/1877/52-otago-boys-and-girls-high-schools-act-1877.md#DLM13358): omit “indictable offence” and substitute “offence punishable by 2 or more years' imprisonment”.
+[Section 4](../../local/1877/52-otago-boys-and-girls-high-schools-act-1877.md#DLM13353): omit “indictable offence” and substitute “offence punishable by 2 or more years' imprisonment”.
 
 <a id="DLM3361509"></a>
 
@@ -16871,6 +16883,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Maritime Crimes Amendment Act 2017 (2017 No 49): [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
