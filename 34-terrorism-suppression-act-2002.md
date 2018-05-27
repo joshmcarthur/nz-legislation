@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2018-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2017
+**Version as at:** 27 May 2018
 
 **Assent:** 17 October 2002
 
@@ -43,7 +43,7 @@ This Act is the Terrorism Suppression Act 2002.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): sections 18, 63–66, 68, 69, 76, 79, and 80 brought into force, on 5 December 2002, by the [Terrorism Suppression Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/353-terrorism-suppression-act-commencement-order-2002.md#DLM166712) (SR 2002/353).
+- Section 2(2): sections 18, 63–66, 68, 69, 76, 79, and 80 brought into force, on 5 December 2002, by [clause 2](../../../secondary-legislation/pco-drafted/2002/353-terrorism-suppression-act-commencement-order-2002.md#DLM166717) of the Terrorism Suppression Act Commencement Order 2002 (SR 2002/353).
 
 </details>
 
@@ -1393,7 +1393,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Heading: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -1425,7 +1425,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <details><summary>Amendment history</summary>
 
-- Section 47A: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47A: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 47A(1)(a)(ia): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 47A(1)(c)(ii): amended, on 20 November 2007, by [section 25(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034456) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 47A(1)(d)(ii): substituted, on 20 November 2007, by [section 25(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034456) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
@@ -1447,7 +1447,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <details><summary>Amendment history</summary>
 
-- Section 47B: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47B: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -1476,7 +1476,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <details><summary>Amendment history</summary>
 
-- Section 47C: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47C: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 47C(5)(ab): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 47C(5)(d): substituted, on 1 December 2009, by [section 220](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451478) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
@@ -1505,7 +1505,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <details><summary>Amendment history</summary>
 
-- Section 47D: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47D: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 47D(3)(b): amended, on 20 November 2007, by [section 26](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034457) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
 </details>
@@ -1532,7 +1532,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <details><summary>Amendment history</summary>
 
-- Section 47E: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47E: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -1557,7 +1557,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <details><summary>Amendment history</summary>
 
-- Section 47F: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47F: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 
 </details>
 
@@ -1577,7 +1577,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 <details><summary>Amendment history</summary>
 
-- Section 47G: inserted, on 12 December 2003, by [section 9(1)](../../../secondary-legislation/pco-drafted/2003/317-terrorism-suppression-amendment-act-2003-commencement-order-2003.md#DLM223410) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47G: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 47G(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 47G(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -3812,6 +3812,30 @@ Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the Gene
 
 </details>
 
+<a id="LMS46877"></a>
+
+#### 11
+
+Protocol of 2005 to the Convention for the Suppression of Unlawful Acts Against the Safety of Maritime Navigation, done at London on 14 October 2005.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 11: inserted, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+
+</details>
+
+<a id="LMS46880"></a>
+
+#### 12
+
+Protocol of 2005 to the Convention for the Suppression of Unlawful Acts Against the Safety of Fixed Platforms Located on the Continental Shelf, done at London on 14 October 2005.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 12: inserted, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+
+</details>
+
 <a id="DLM154166"></a>
 
 ## Schedule 4 United Nations Security Council Resolution 1373 (2001)
@@ -4210,6 +4234,8 @@ This Act is the [Terrorism Suppression Amendment Act 2007](../2007/102-terrorism
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS46690"></a>
+
 ## Part 1 Amendments to principal Act
 
 <a id="DLM1034474_BUG_651273"></a>
@@ -4236,6 +4262,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Maritime Crimes Amendment Act 2017 (2017 No 49): [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210)
+
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
@@ -4260,7 +4288,7 @@ Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [sections 219–225](../2009/
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
-Terrorism Suppression Amendment Act 2007 (2007 No 102)
+[Terrorism Suppression Amendment Act 2007](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034390) (2007 No 102)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
 
