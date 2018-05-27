@@ -9,9 +9,9 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2018-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2017
+**Version as at:** 27 May 2018
 
 **Assent:** 25 September 1992
 
@@ -946,7 +946,7 @@ Mutual Assistance in Criminal Matters Act 1987 s 13(7)–(9) (Aust)
 
 #### 34 Certain persons entitled to appear and be legally represented at proceedings
 
-(1) The following persons may appear, and may be represented by counsel, at any hearing held under subsection (3) or subsection (4) of [section 31](#DLM274415):
+(1) The following persons may appear, and may be represented by counsel, at any hearing held under subsection (3) of [section 31](#DLM274415):
 
 - (a) the person to whom the proceedings in the foreign country relate:
 - (b) any other person giving evidence or producing documents or other articles at the hearing:
@@ -1765,12 +1765,18 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 | - (11) The Protocol for the Suppression of Unlawful Acts of Violence at Airports Serving International Civil Aviation, done at Montreal on 24 February 1988 |  | An offence against the following section of the [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116): |  |  |
 |  |  | *section* |  | *subject matter* |
 |  |  | [5A](../1972/137-aviation-crimes-act-1972.md#DLM409176) |  | crimes relating to international airports |
-| - (12) The Convention for the Suppression of Unlawful Acts Against the Safety of Maritime Navigation, done at Rome on 10 March 1988 |  | An offence against the following section of the [Maritime Crimes Act 1999](../1999/56-maritime-crimes-act-1999.md#DLM28200): |  |  |
+| - (12) The Convention for the Suppression of Unlawful Acts Against the Safety of Maritime Navigation, done at Rome on 10 March 1988<br>*or*<br>- (12A) The Protocol of 2005 to the Convention for the Suppression of Unlawful Acts Against the Safety of Maritime Navigation, done at London on 14 October 2005 |  | An offence against any of the following sections of the [Maritime Crimes Act 1999](../1999/56-maritime-crimes-act-1999.md#DLM28200): |  |  |
 |  |  | *section* |  | *subject matter* |
-|  |  | [4](../1999/56-maritime-crimes-act-1999.md#DLM28233) |  | crimes relating to ships |
-| - (13) The Protocol for the Suppression of Unlawful Acts Against the Safety of Fixed Platforms Located on the Continental Shelf, done at Rome on 10 March 1988 |  | An offence against the following section of the [Maritime Crimes Act 1999](../1999/56-maritime-crimes-act-1999.md#DLM28200): |  |  |
+|  |  | [4](../1999/56-maritime-crimes-act-1999.md#DLM28233) |  | offences relating to ships |
+| [4A](../1999/56-maritime-crimes-act-1999.md#LMS46549) |  | further offences relating to ships |  |  |
+| [4B](../1999/56-maritime-crimes-act-1999.md#LMS46550) |  | transportation of weapons and nuclear material and equipment by ship |  |  |
+| [4C](../1999/56-maritime-crimes-act-1999.md#LMS46551) |  | transportation of fugitives by ship |  |  |
+| [6](../1999/56-maritime-crimes-act-1999.md#DLM28235) |  | causing death or injury in connection with offence against [section 4](../1999/56-maritime-crimes-act-1999.md#DLM28233), [4A](../1999/56-maritime-crimes-act-1999.md#LMS46549), [4B](../1999/56-maritime-crimes-act-1999.md#LMS46550), or [4C](../1999/56-maritime-crimes-act-1999.md#LMS46551) of that Act |  |  |
+| - (13) The Protocol for the Suppression of Unlawful Acts Against the Safety of Fixed Platforms Located on the Continental Shelf, done at Rome on 10 March 1988<br>*or*<br>- (13A) The Protocol of 2005 to the Protocol for the Suppression of Unlawful Acts Against the Safety of Fixed Platforms Located on the Continental Shelf, done at London on 14 October 2005 |  | An offence against any of the following sections of the [Maritime Crimes Act 1999](../1999/56-maritime-crimes-act-1999.md#DLM28200): |  |  |
 |  |  | *section* |  | *subject matter* |
-|  |  | [5](../1999/56-maritime-crimes-act-1999.md#DLM28234) |  | crimes relating to fixed platforms |
+|  | [5](../1999/56-maritime-crimes-act-1999.md#DLM28234) |  | offences relating to fixed platforms |  |
+| [5A](../1999/56-maritime-crimes-act-1999.md#LMS46645) |  | further offences relating to fixed platforms |  |  |
+| [6](../1999/56-maritime-crimes-act-1999.md#DLM28235) |  | causing death or injury in connection with offence against [section 5](../1999/56-maritime-crimes-act-1999.md#DLM28234) or [5A](../1999/56-maritime-crimes-act-1999.md#LMS46645) of that Act |  |  |
 | - (14) The Convention on Combating Bribery of Foreign Public Officials in International Business Transactions, done at Paris on 17 December 1997 |  | An offence against any of the following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381): |  |  |
 |  |  | *section* |  | *subject matter* |
 |  |  | [105C](../1961/43-crimes-act-1961.md#DLM328761) |  | bribery of foreign public official |
@@ -1842,7 +1848,7 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 |  |  | An offence against the following section of the [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) |  |  |
 |  | section |  | subject matter |  |
 |  | [23(1)](../2003/28-prostitution-reform-act-2003.md#DLM197876) |  | Breach of prohibitions on use in prostitution of people under 18 |  |
-| - (30) The Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the General Assembly of the United Nations at New York on 13 April 2005 |  | An offence against the following section of the Terrorism Suppression Act 2002 |  |  |
+| - (30) The Convention for the Suppression of Acts of Nuclear Terrorism, adopted by the General Assembly of the United Nations at New York on 13 April 2005 |  | An offence against the following section of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) |  |  |
 |  | *section* |  | *subject matter* |  |
 |  | [13E](../2002/34-terrorism-suppression-act-2002.md#DLM1108405) |  | offences involving radioactive material and radioactive devices |  |
 | - (31) The Second Protocol to the Hague Convention of 1954 for the Protection of Cultural Property in the Event of Armed Conflict, done at The Hague on 26 March 1999. |  | An offence against the following section of the [Cultural Property (Protection in Armed Conflict) Act 2012](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559800): |  |  |
@@ -1885,6 +1891,10 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 <details><summary>Amendment history</summary>
 
 - Schedule 1 item 4: amended, on 22 June 2005, by [section 23](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356263) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Schedule 1 item 12: replaced, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Schedule 1 item 12A: inserted, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Schedule 1 item 13: replaced, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Schedule 1 item 13A: inserted, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Schedule 1 item 20: added, on 29 September 2003, by [section 15](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146249) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 - Schedule 1 item 21: added, on 1 January 2004, by [section 16](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146251) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
 - Schedule 1 item 22: added, on 1 January 2004, by [section 17](../2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md#DLM146253) of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
@@ -1917,21 +1927,31 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 
 see section 2
 
+<a id="LMS46259"></a>
+
 #### 1 Title
 
 This Act is the [Mutual Assistance in Criminal Matters Amendment Act 2009](../2009/9-mutual-assistance-in-criminal-matters-amendment-act-2009.md#DLM1935903).
+
+<a id="LMS46260"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 December 2009.
 
+<a id="LMS46261"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Mutual Assistance in Criminal Matters Act 1992.
 
+<a id="LMS46262"></a>
+
 #### 4 Purpose of Act
 
 The purpose of this Act is to amend the Mutual Assistance in Criminal Matters Act 1992 so that it applies to foreign restraining order and foreign forfeiture order schemes that are civil, as well as criminal, in nature.
+
+<a id="LMS46263"></a>
 
 #### 12 Savings and transitional provisions
 
@@ -1957,6 +1977,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Maritime Crimes Amendment Act 2017 (2017 No 49): [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210)
 
 [Mutual Assistance in Criminal Matters Amendment Act 2015](../2015/107-mutual-assistance-in-criminal-matters-amendment-act-2015.md#DLM6603902) (2015 No 107)
 
