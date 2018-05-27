@@ -9,9 +9,9 @@ assent: "2004-04-05"
 
 # Maritime Security Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2018-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 27 May 2018
 
 **Assent:** 5 April 2004
 
@@ -697,7 +697,7 @@ Code, Part A s 9
 
 (4) Despite subsection (3), the complainant is not liable to indemnify the Designated Authority for any costs arising from the detention of a ship incurred on or after a date 2 days after the Designated Authority determines that the information provided by the complainant was false.
 
-1994 No 104 [s 56](../1994/104-maritime-transport-act-1994.md#DLM334659)
+1994 No 104 [s 56](../1994/104-maritime-transport-act-1994.md#DLM335735)
 
 <a id="DLM241827"></a>
 
@@ -1331,7 +1331,8 @@ Code, Part A s 16
 - (a) [section 50](#DLM241846):
 - (b) [section 73](#DLM241874):
 - (c) [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (which relates to unlawful carriage of firearms or explosives):
-- (d) [section 4](../1999/56-maritime-crimes-act-1999.md#DLM28233) of the Maritime Crimes Act 1999 (which relates to crimes relating to ships).
+- (d) any of [sections 4](../1999/56-maritime-crimes-act-1999.md#DLM28233), [4A](../1999/56-maritime-crimes-act-1999.md#LMS46549), [4B](../1999/56-maritime-crimes-act-1999.md#LMS46550), and [4C](../1999/56-maritime-crimes-act-1999.md#LMS46551) of the Maritime Crimes Act 1999 (which relate to offences relating to ships):
+- (e) [section 6](../1999/56-maritime-crimes-act-1999.md#DLM28235) of the Maritime Crimes Act 1999 (in relation to causing death or injury in connection with an offence against any of [sections 4](../1999/56-maritime-crimes-act-1999.md#DLM28233), [4A](../1999/56-maritime-crimes-act-1999.md#LMS46549), [4B](../1999/56-maritime-crimes-act-1999.md#LMS46550), and [4C](../1999/56-maritime-crimes-act-1999.md#LMS46551) of that Act).
 
 (2) A person may, in good faith, assist an authorised person in arresting any person if called upon to do so by that authorised person.
 
@@ -1349,6 +1350,8 @@ Code, Part A s 16
 
 <details><summary>Amendment history</summary>
 
+- Section 56(1)(d): replaced, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
+- Section 56(1)(e): inserted, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Section 56(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 56(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
@@ -1901,6 +1904,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Maritime Crimes Amendment Act 2017 (2017 No 49): [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210)
 
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
 
