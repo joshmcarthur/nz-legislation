@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2018-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2018-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 March 2018
+**Version as at:** 27 May 2018
 
 **Assent:** 5 April 2012
 
@@ -6812,6 +6812,8 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [14(1)](../1978/80-marine-mammals-protection-act-1978.md#DLM25346) | Marine mammals officer may obtain and execute search warrant to search for evidence of offence against [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) or of any preparation to commit such offence | All |
 | [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837) | [18(1)(d)](../1971/15-marine-reserves-act-1971.md#DLM398166) | Ranger may, if he or she reasonably believes that person has committed offence against [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837) or any regulations made under that Act, stop any vessel, vehicle, or aircraft or parcel, package, luggage, or other container in transit and may enter or open and search any such thing | All (except [subpart 3](#DLM2136781)) |
 |  | [18A](../1971/15-marine-reserves-act-1971.md#DLM398171) | Ranger may, if he or she believes there has been breach of [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837) or any regulations made under that Act, exercise certain seizure powers | All (except [subpart 3](#DLM2136781)) |
+| [Maritime Crimes Act 1999](../1999/56-maritime-crimes-act-1999.md#DLM28200) | [10B](../1999/56-maritime-crimes-act-1999.md#LMS46905) | Enforcement officer may search ship if officer has reasonable grounds to suspect an offence against the [Maritime Crimes Act 1999](../1999/56-maritime-crimes-act-1999.md#DLM28200) has been, is, or is about to be committed | All (except [subpart 3](#DLM2136781)) |
+|  | [10C](../1999/56-maritime-crimes-act-1999.md#LMS46951) | Enforcement officer may search fixed platform if officer has reasonable grounds to suspect an offence against the [Maritime Crimes Act 1999](../1999/56-maritime-crimes-act-1999.md#DLM28200) has been, is, or is about to be committed | All (except [subpart 3](#DLM2136781)) |
 | [Maritime Security Act 2004](../2004/16-maritime-security-act-2004.md#DLM241098) | [51(4)](../2004/16-maritime-security-act-2004.md#DLM241847) | Authorised person may obtain and execute search warrant to search certain persons and their personal effects or a ship if issuing officer is satisfied that there are reasonable grounds to believe offence against [Maritime Security Act 2004](../2004/16-maritime-security-act-2004.md#DLM241098) has been, is being, or is likely to be committed | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 | [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) | [454](../1994/104-maritime-transport-act-1994.md#DLM338877) | Authorised person may obtain and execute warrant to inspect dwellinghouse or marae for purposes of carrying out his or her functions, duties, or powers under [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) if issuing officer is satisfied that entry is essential to enable inspection to be carried out | All (except [subpart 2](#DLM4355336) and that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 |  | [455(1)](../1994/104-maritime-transport-act-1994.md#DLM338879) | Authorised person may obtain and execute warrant to search place for evidence of offence against [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) or for any related thing | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
@@ -6873,6 +6875,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Schedule: amended, on 14 March 2018, by [section 22(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821055) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Schedule: amended, on 2 March 2018, by [section 256(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Schedule: amended, on 21 December 2017, by [section 90(2)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966564) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
@@ -6914,6 +6917,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Food Safety Law Reform Act 2018 (2018 No 3): [section 256](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
+
+Maritime Crimes Amendment Act 2017 (2017 No 49): [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
