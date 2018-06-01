@@ -10,9 +10,9 @@ gazetted: "2017-07-27"
 
 # Local Government Members (2017/18) (Local Authorities) Determination 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/167/en/2018-05-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/167/en/2018-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 May 2018
+**Version as at:** 1 June 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -1187,9 +1187,10 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 131,714 |
-| Deputy Mayor | 61,478 |
-| Standing Committee Chairperson (5) | 51,641 |
-| Portfolio Leader (3) | 46,723 |
+| Deputy Mayor | 61,565 |
+| Chairperson and Portfolio Leader A (4) | 49,255 |
+| Portfolio Leader A (not a Chairperson) (3) | 46,255 |
+| Portfolio Leader B (6) | 45,255 |
 | Councillor | 41,805 |
 
 |  |
@@ -2823,6 +2824,8 @@ Deemed to have come into force on 1 July 2017 (see cl 2)
 
 - Schedule Part 2 Ashburton District Council: amended (with effect on 5 April 2018), on 24 May 2018, by [clause 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination (No 2) 2018 (LI 2018/84).
 - Schedule Part 2 Ashburton District Council: amended (with effect on 5 April 2018), on 24 May 2018, by [clause 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination (No 2) 2018 (LI 2018/84).
+- Schedule Part 2 Hastings District Council: amended, on 1 June 2018, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination (No 2) 2018 (LI 2018/84).
+- Schedule Part 2 Hastings District Council: amended, on 1 June 2018, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination (No 2) 2018 (LI 2018/84).
 - Schedule Part 2 Hastings District Council: amended (with effect on 29 January 2018), on 22 February 2018, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018 (LI 2018/14).
 - Schedule Part 2 Masterton District Council: amended (with effect on 1 May 2018), on 24 May 2018, by [clause 4(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination (No 2) 2018 (LI 2018/84).
 - Schedule Part 2 Masterton District Council: amended (with effect on 1 May 2018), on 24 May 2018, by [clause 4(5)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) of the Local Government Members (2017/18) (Local Authorities) Amendment Determination (No 2) 2018 (LI 2018/84).
