@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2017-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2018-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2017
+**Version as at:** 1 June 2018
 
 **Assent:** 17 October 2002
 
@@ -1108,10 +1108,12 @@ Every Civil Defence Emergency Management Group must prepare and approve a civil 
 - (a) the local authorities that have united to establish the Civil Defence Emergency Management Group:
 - (b) the hazards and risks to be managed by the Group:
 - (c) the civil defence emergency management necessary to manage the hazards and risks described under paragraph (b):
+- (ca) the strategic planning for recovery from the hazards and risks referred to in paragraph (b):
 - (d) the objectives of the plan and the relationship of each objective to the national civil defence emergency management strategy:
 - (da) the area of the Group:
 - (e) the apportionment between local authorities of liability for the provision of financial and other resources for the activities of the Group, and the basis for that apportionment:
 - (f) the arrangements for declaring a state of emergency:
+- (fa) the arrangements for giving notice of a local transition period:
 - (g) the arrangements for co-operation and co-ordination with other Groups:
 - (h) the period for which the plan remains in force.
 
@@ -1121,9 +1123,11 @@ Every Civil Defence Emergency Management Group must prepare and approve a civil 
 
 <details><summary>Amendment history</summary>
 
-- Section 49(1A): inserted, at 9.59 pm on 29 November 2016, by section [19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 49(2)(da): inserted, at 9.59 pm on 29 November 2016, by section [19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
-- Section 49(2)(f): amended, at 9.59 pm on 29 November 2016, by section [19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 49(1A): inserted, at 9.59 pm on 29 November 2016, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 49(2)(ca): inserted, on 1 June 2018, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 49(2)(da): inserted, at 9.59 pm on 29 November 2016, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 49(2)(f): amended, at 9.59 pm on 29 November 2016, by [section 19(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 49(2)(fa): inserted, on 1 June 2018, by [section 19(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -2560,7 +2564,7 @@ A person commits an offence who intentionally personates or falsely represents h
 
 <details><summary>Amendment history</summary>
 
-- Section 103: amended, at 9.59 pm on 29 November 2016, by section [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 103: amended, at 9.59 pm on 29 November 2016, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
 
@@ -2773,7 +2777,7 @@ A person who commits an offence against this Act is liable on conviction,—
 
 #### 111 Restricted application of Resource Management Act 1991
 
-If a state of emergency is declared, or notice of a transition period is given, under this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applies to emergency works as provided for in [section 330B](../1991/69-resource-management-act-1991.md#DLM239003) of that Act.
+If a state of emergency is declared, or notice of a transition period is given, under this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applies to emergency works as provided for in [section 330B](../1991/69-resource-management-act-1991.md#DLM239014) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -3129,7 +3133,7 @@ An entity that provides a waste water or sewerage network or that disposes of se
 
 #### 5
 
-An entity that provides a telecommunications network (within the meaning of the [Telecommunications Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md)).
+An entity that provides a telecommunications network (within the meaning of the Telecommunications Act 1987).
 
 <a id="DLM151458"></a>
 
@@ -3159,7 +3163,7 @@ An entity that provides a rail network or service.
 
 #### Burial and Cremation Act 1964 (1964 No 75)
 
-*Amendment(s) incorporated in the [Act(s)](../1964/75-burial-and-cremation-act-1964.md#DLM355842)*.
+*Amendment(s) incorporated in the [Act(s)](../1964/75-burial-and-cremation-act-1964.md#DLM355078)*.
 
 <a id="DLM2455901"></a>
 
