@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2018-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 7 June 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [subpart 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091803) of Part 9, [sections 344](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091501), [382](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091556), [448](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091658), [576](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091849), and [581](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091854), and [clause 29](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of the Financial Markets Conduct Act 2013, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce and Consumer Affairs made in accordance with [sections 344(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091501), [382(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091556), [448(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091658), [547(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808), [549](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702294), [550](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091811), [576(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091849), and [581(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091854) and [clause 29(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of that Act, makes the following regulations.
+Pursuant to [subpart 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091803) of Part 9, [sections 344](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091501), [382](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091556), [448](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091658), [576](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091849), and [581](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091854), and [clause 29](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce and Consumer Affairs made in accordance with [sections 344(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091501), [382(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091556), [448(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091658), [547(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808), [549](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702294), [550](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091811), [576(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091849), and [581(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091854) and [clause 29(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -2026,7 +2026,9 @@ In this regulation and [regulations 61C to 61F](#DLM7399342),—
 
 (3) The report must—
 
-- (a) be made available on the site as soon as practicable after it is prepared (but in any event not later than 20 working days after it is prepared); and
+- (a) be made available on the site as soon as practicable after it is prepared, but in any event—
+  - (i) not less than 20 working days before the date fixed for the entity’s annual meeting of shareholders for the accounting period; or
+  - (ii) if the entity is not required to hold an annual meeting of shareholders for that period, not more than 20 working days after the annual report for the period is prepared; and
 - (b) remain available for at least 5 years after it is first made available.
 
 (4) This regulation applies for the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act.
@@ -2034,6 +2036,7 @@ In this regulation and [regulations 61C to 61F](#DLM7399342),—
 <details><summary>Amendment history</summary>
 
 - Regulation 61D: inserted, on 9 August 2017, by [regulation 7](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383628) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Regulation 61D(3)(a): replaced, on 7 June 2018, by [regulation 4](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14184) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
 
 </details>
 
@@ -2045,7 +2048,9 @@ In this regulation and [regulations 61C to 61F](#DLM7399342),—
 
 (2) A person is a **notifiable shareholder** for an accounting period if—
 
-- (a) the person is a shareholder of the entity on the last date by which the notice for that period must be sent under subclause (4); and
+- (a) the person is a shareholder of the entity on—
+  - (i) a date fixed by the board of the entity for the purpose (being a date that is no more than 20 working days before the last date by which the notice for that period must be sent under subclause (4)); or
+  - (ii) the working day before the last date by which the notice for that period must be sent under subclause (4) (if the board of the entity has not fixed a date under subparagraph (i)); and
 - (b) either—
   - (i) the entity has not previously sent the shareholder a notice under this regulation; or
   - (ii) the entity was not an e-reporting entity for 1 or more accounting periods since the shareholder was last sent a notice under this regulation.
@@ -2074,6 +2079,7 @@ In this regulation and [regulations 61C to 61F](#DLM7399342),—
 <details><summary>Amendment history</summary>
 
 - Regulation 61E: inserted, on 9 August 2017, by [regulation 7](../2017/181-financial-markets-conduct-amendment-regulations-2017.md#DLM7383628) of the Financial Markets Conduct Amendment Regulations 2017 (LI 2017/181).
+- Regulation 61E(2)(a): replaced, on 7 June 2018, by [regulation 5](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14185) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
 
 </details>
 
@@ -3456,6 +3462,42 @@ The following provisions are implied into the trust deed of a [Schedule 3](#DLM6
 <details><summary>Amendment history</summary>
 
 - Part 5 subpart 1AA: inserted, on 1 December 2016, by [regulation 11](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984846) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
+
+<a id="LMS48896"></a>
+
+#### 114A Exemption involving acquiring certain products by way of issue
+
+(1) Conduct by a person, to the extent that it is conduct falling within [section 241(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091310) of the Act, is exempt from being insider conduct if—
+
+- (a) the conduct is a trade in a quoted debt security, equity security, or managed investment product; and
+- (b) the trade is an acquisition of the debt security, equity security, or managed investment product by way of issue.
+
+(2) Conduct by a person (**A**), to the extent that it is conduct falling within [section 242(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091312) of the Act, is exempt from being insider conduct if—
+
+- (a) the conduct is directly or indirectly disclosing inside information to another person (**B**) where A knows or ought reasonably to know or believes that B will, or is likely to,—
+  - (i) trade in a quoted debt security, equity security, or managed investment product; or
+  - (ii) advise or encourage another person (**C**) to trade in a quoted debt security, equity security, or managed investment product; and
+- (b) the trade would be an acquisition of the debt security, equity security, or managed investment product by way of issue.
+
+(3) Conduct by a person (**A**), to the extent that it is conduct falling within [section 243(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091319) of the Act, is exempt from being insider conduct if—
+
+- (a) the conduct is—
+  - (i) advising or encouraging another person (**B**) to trade a quoted debt security, equity security, or managed investment product; or
+  - (ii) advising or encouraging B to advise or encourage another person (**C**) to trade a quoted debt security, equity security, or managed investment product; and
+- (b) the trade would be an acquisition of the debt security, equity security, or managed investment product by way of issue.
+
+(4) Despite subclauses (1) to (3), this regulation does not apply if—
+
+- (a) the trade referred to in any of those subclauses is an acquisition of a quoted managed investment product; and
+- (b) the manager of the scheme to which the product relates continuously offers those managed investment products in the ordinary course of its business.
+
+(5) For the purposes of subclause (4)(b), managed investment products are not continuously offered merely because they are offered under a dividend reinvestment plan of a kind referred to in [clause 10](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092398) of Schedule 1 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 114A: inserted, on 7 June 2018, by [regulation 6](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14193) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
 
 </details>
 
@@ -5055,7 +5097,7 @@ The SDS must contain all of the information specified in [Part 1](#DLM6294862) o
 
 #### 206 Investment proposal must be provided to investors
 
-(1) For the purposes of [section 428](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091617) of the Act, a licensee or an authorised body that provides a DIMS that is a retail service must make available an investment proposal to each retail investor at the same time as or before the investment authority is granted by the investor.
+(1) For the purposes of [section 426A](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS28995) of the Act, a licensee or an authorised body that provides a DIMS that is a retail service must make available an investment proposal to each retail investor at the same time as or before the investment authority is granted by the investor.
 
 (2) The **investment proposal** is a written document that contains all of the information specified in [Part 2](#DLM6294903) of Schedule 21 that is applicable.
 
@@ -5072,6 +5114,12 @@ The SDS must contain all of the information specified in [Part 1](#DLM6294862) o
 
 (6) In the case of subclause (3)(d), the investment proposal and the investment authority must be included after section 10 of the SDS.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 206(1): amended, on 7 June 2018, by [regulation 7](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14194) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
+
 <a id="DLM6293582"></a>
 
 #### 207 Presentation requirements for SDS and investment proposal
@@ -5084,7 +5132,7 @@ The SDS must contain all of the information specified in [Part 1](#DLM6294862) o
 
 #### 208 Information that must be available to investors
 
-(1) For the purposes of [section 428](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091617) of the Act, if [Schedule 21](#DLM6294851) requires an SDS or an investment proposal to refer to information that is available to the investor, the provider must ensure that the information is—
+(1) For the purposes of [section 426A](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS28995) of the Act, if [Schedule 21](#DLM6294851) requires an SDS or an investment proposal to refer to information that is available to the investor, the provider must ensure that the information is—
 
 - (a) available to the investor—
   - (i) through an electronic facility on a substantially continuous basis; and
@@ -5096,6 +5144,12 @@ The SDS must contain all of the information specified in [Part 1](#DLM6294862) o
 - (a) the provider must, after receiving a request from an investor, provide the information to the investor as soon as practicable but, in any event, within 5 working days after it receives the request; and
 - (b) the information must be provided by giving it to the investor or delivering or sending it to the investor’s address; and
 - (c) the information must be provided free of charge.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 208(1): amended, on 7 June 2018, by [regulation 8](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14195) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
 
 <a id="DLM6293584"></a>
 
@@ -5115,7 +5169,7 @@ The SDS must contain all of the information specified in [Part 1](#DLM6294862) o
 
 #### 210 Ongoing reporting for DIMS
 
-(1) For the purposes of [section 428](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091617) of the Act, a licensee or an authorised body that provides a DIMS that is a retail service must, in accordance with [regulation 212](#DLM6293603), make available the information specified in subclauses (2) to (4) to each retail investor who uses the service.
+(1) For the purposes of [section 426A](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS28995) of the Act, a licensee or an authorised body that provides a DIMS that is a retail service must, in accordance with [regulation 212](#DLM6293603), make available the information specified in subclauses (2) to (4) to each retail investor who uses the service.
 
 (2) The information is a record of all transactions made by the provider on behalf of the investor under the service during the reporting period, including for each transaction (to the extent applicable)—
 
@@ -5139,7 +5193,7 @@ The SDS must contain all of the information specified in [Part 1](#DLM6294862) o
 
 (5) If the information required under subclause (2), (3), or (4) is made available to an investor by a person (**A**) on behalf of the licensee or authorised body (for example, by a custodian), the information must be accompanied by a statement to that effect (and the statement must include A’s name and role).
 
-(6) For the purposes of [section 428](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091617) of the Act, a licensee or an authorised body that provides a DIMS that is a retail service must, within 5 working days after receiving a request, make available the following requested information to the retail investor who makes the request:
+(6) For the purposes of [section 426A](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS28995) of the Act, a licensee or an authorised body that provides a DIMS that is a retail service must, within 5 working days after receiving a request, make available the following requested information to the retail investor who makes the request:
 
 - (a) the current value or the most recent valuation of any of the financial products in the investor’s portfolio and a statement of—
   - (i) the basis on which that value is assessed or the valuation is carried out (for example, the value of quoted products is the market price); and
@@ -5172,11 +5226,18 @@ The SDS must contain all of the information specified in [Part 1](#DLM6294862) o
 
 (9) In this regulation and [regulations 211](#DLM6293601) and [212](#DLM6293603), financial products are of the same **class** if those financial products have attached to them identical rights, privileges, limitations, and conditions (including, in the case of debt securities, the same redemption date and interest rate).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 210(1): amended, on 7 June 2018, by [regulation 9](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14196) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+- Regulation 210(6): amended, on 7 June 2018, by [regulation 9](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14196) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
+
 <a id="DLM6293601"></a>
 
 #### 211 Annual information
 
-(1) For the purposes of [section 428](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091617) of the Act, a licensee or an authorised body that provides a DIMS that is a retail service must, in accordance with [regulation 212](#DLM6293603), make available to each retail investor who uses the service the following information in respect of the most recently completed disclosure year:
+(1) For the purposes of [section 426A](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS28995) of the Act, a licensee or an authorised body that provides a DIMS that is a retail service must, in accordance with [regulation 212](#DLM6293603), make available to each retail investor who uses the service the following information in respect of the most recently completed disclosure year:
 
 - (a) a description of—
   - (i) the investment strategy to which the information provided under this regulation relates (including the investment objectives and a diagram or other description summarising the target investment mix under the strategy); and
@@ -5214,6 +5275,7 @@ The SDS must contain all of the information specified in [Part 1](#DLM6294862) o
 
 <details><summary>Amendment history</summary>
 
+- Regulation 211(1): amended, on 7 June 2018, by [regulation 10](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14197) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
 - Regulation 211(2)(ea): inserted, on 1 April 2017, by [regulation 12](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984850) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Regulation 211(2)(eb): inserted, on 1 April 2017, by [regulation 12](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984850) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
@@ -5317,7 +5379,7 @@ The prescribed time under [section 424(1)(b)](../../../act/public/2013/69-financ
 
 #### 219 Prescribed intermediary service providers must provide transaction information to investors
 
-(1) For the purposes of [section 428](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091617) of the Act, a licensee or an authorised body that provides a prescribed intermediary service must, in accordance with [regulation 220](#DLM6293615), make available the information specified in subclause (2) to each investor who makes transactions under the service.
+(1) For the purposes of [section 426A](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS28995) of the Act, a licensee or an authorised body that provides a prescribed intermediary service must, in accordance with [regulation 220](#DLM6293615), make available the information specified in subclause (2) to each investor who makes transactions under the service.
 
 (2) The information is a record of all transactions made by the investor under the service, including for each transaction (to the extent applicable)—
 
@@ -5328,6 +5390,12 @@ The prescribed time under [section 424(1)(b)](../../../act/public/2013/69-financ
 - (e) the total amount of the transaction; and
 - (f) the date of the transaction; and
 - (g) in the case of a loan, any security given.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 219(1): amended, on 7 June 2018, by [regulation 11](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14198) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
 
 <a id="DLM6293615"></a>
 
@@ -5355,21 +5423,101 @@ The prescribed time under [section 424(1)(b)](../../../act/public/2013/69-financ
 - (a) each of the 4 quarters of a year ending on 30 June, 30 September, 31 December, and 31 March; or
 - (b) any period shorter than a quarter of a year that is agreed with A.
 
-### New SDS provided after defective SDS
+### False or misleading SDS
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 7 June 2018, by [regulation 12](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14208) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
 
 <a id="DLM6293619"></a>
 
-#### 221 Document that identifies defects and material changes must accompany new SDS
+#### 221 Application of regulations relating to defective SDS provided to investor
 
-(1) This regulation applies if a licensee or an authorised body—
+(1) [Regulations 221A to 221C](#LMS48921) apply for the purposes of [section 427(3) to (5)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act (which relate to the consequences of a defective SDS being provided to an investor).
 
-- (a) has provided to an investor (**A**) an SDS that is defective in terms of [section 427(1)(a) and (b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act; and
-- (b) provides to A a new SDS for the purposes of [section 427(5)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act.
+(2) In those regulations,—
 
-(2) For the purposes of [section 428](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091617) of the Act, the new SDS must be accompanied by a document that—
+**A** means the person A referred to in [section 427(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act (that is, the person to whom a defective SDS has already been provided)
 
-- (a) identifies the SDS that is defective and briefly explains why it is defective in terms of [section 427(1)(a) and (b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act; and
-- (b) describes the material changes that have been made in the new SDS to ensure that it is not defective in terms of [section 427(1)(a) and (b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act.
+**provider** means the person who is in the business of providing the service to which the SDS relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 221: replaced, on 7 June 2018, by [regulation 12](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14208) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
+
+<a id="LMS48921"></a>
+
+#### 221A Circumstance in which service may not continue to be provided
+
+For the purposes of [section 427(3)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act, the provider must not continue to provide the service to A if doing so would involve the provider acting otherwise than in the best interests of—
+
+- (a) the investors using the service to whom the defective SDS was provided (if the service is provided to a class of investors); or
+- (b) A (if the service is provided only to A).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 221A: inserted, on 7 June 2018, by [regulation 12](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14208) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
+
+<a id="LMS48952"></a>
+
+#### 221B Conditions for continuing to provide service
+
+(1) For the purposes of [section 427(3)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act, the provider must—
+
+- (a) provide to A a document that includes the information set out in subclause (3); and
+- (b) ensure that a report under [section 412](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091597) of the Act is sent in relation to the contravention of [section 427](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act (that is, the contravention of providing a defective SDS to A).
+
+(2) The document under subclause (1)(a) must be provided—
+
+- (a) as soon as practicable but, in any event, within 10 working days after the provider becomes aware that the SDS is defective; and
+- (b) by giving it to A or delivering or sending it to A’s last known address or an address (including an electronic address) specified by A for that purpose.
+
+(3) The document under subclause (1)(a) must—
+
+- (a) identify the SDS that is defective and briefly explain why it is defective in terms of [section 427(1)(a) and (b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act; and
+- (b) state the steps being taken to remedy the defect; and
+- (c) state that the provider will, as soon as practicable, provide a new SDS that is not defective; and
+- (d) state that the provider will continue to provide the service to A unless continuing to do so would involve the provider acting otherwise than in the best interests of—
+  - (i) the investors using the service to whom the defective SDS was provided (if the service is provided to a class of investors); or
+  - (ii) A (if the service is provided only to A); and
+- (e) explain what continuing to provide the service will involve; and
+- (f) explain what rights A has to withdraw from the service.
+
+(4) Subclauses (1)(a), (2), and (3) do not apply if the provider complies with [regulation 221C](#LMS48954) within 10 working days after the provider becomes aware that the SDS is defective.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 221B: inserted, on 7 June 2018, by [regulation 12](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14208) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
+
+<a id="LMS48954"></a>
+
+#### 221C Provision of new SDS that is not defective
+
+(1) For the purposes of [section 427(4) and (5)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act, the provider must—
+
+- (a) provide to A a new SDS that is not defective in terms of [section 427(1)(a) and (b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act as soon as practicable after the provider becomes aware that the original SDS is defective; and
+- (b) ensure that the new SDS is accompanied by a document that—
+  - (i) identifies the SDS that is defective and briefly explains why it is defective in terms of [section 427(1)(a) and (b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act; and
+  - (ii) describes the material changes that have been made in the new SDS to ensure that it is not defective in terms of [section 427(1)(a) and (b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act; and
+  - (iii) explains what rights A has to withdraw from the service.
+
+(2) The new SDS must be provided by giving it to A or delivering or sending it to A’s last known address or an address (including an electronic address) specified by A for that purpose.
+
+(3) Subclause (1)(b)(iii) does not apply if, before providing the new SDS, the provider has provided a document to A under [regulation 221B](#LMS48952) in respect of the same defect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 221C: inserted, on 7 June 2018, by [regulation 12](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14208) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
 
 ### Request disclosure
 
@@ -5379,7 +5527,7 @@ The prescribed time under [section 424(1)(b)](../../../act/public/2013/69-financ
 
 (1) This regulation applies if an SDS for a DIMS, a crowd funding service, or a peer-to-peer lending service contains a statement to the effect that a document or other information is available from the provider of the service on a request that is made by a particular person or a person of a particular class (**A**).
 
-(2) For the purposes of [section 428](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091617) of the Act, the provider must, after receiving a request from A, provide the document or other information to A as soon as practicable but, in any event, within 5 working days after the provider receives the request.
+(2) For the purposes of [section 426A](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS28995) of the Act, the provider must, after receiving a request from A, provide the document or other information to A as soon as practicable but, in any event, within 5 working days after the provider receives the request.
 
 (3) The document or other information must be provided by—
 
@@ -5388,6 +5536,12 @@ The prescribed time under [section 424(1)(b)](../../../act/public/2013/69-financ
 - (c) making it available to A in any other way agreed with A.
 
 (4) The document or other information must be provided free of charge (unless a charge is otherwise expressly permitted by these regulations).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 222(2): amended, on 7 June 2018, by [regulation 13](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14209) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
 
 ### Client agreement requirements apply to prescribed intermediary services
 
@@ -5601,9 +5755,9 @@ The reports that a DIMS licensee must provide to the FMA after the expiry of eac
 - (a) acquiring assets underlying derivatives:
 - (b) entering into, securing, or settling offsetting derivatives with a hedging counterparty
 
-**derivatives investor money** has the meaning given in [regulation 239(1) to (3)](#DLM6293663)
+**derivatives investor money** has the meaning given in [regulation 239(1) to (3) and (6)](#DLM6293663)
 
-**derivatives investor property** has the meaning given in [regulation 239(4) and (5)](#DLM6293663)
+**derivatives investor property** has the meaning given in [regulation 239(4) to (6)](#DLM6293663)
 
 **exchange-traded derivative** means a derivative that is quoted, or approved for trading, on a financial product market (whether a licensed market or not)
 
@@ -5626,6 +5780,13 @@ The reports that a DIMS licensee must provide to the FMA after the expiry of eac
 
 - (a) a designated settlement system (within the meaning of [Part 5C](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Reserve Bank of New Zealand Act 1989); or
 - (b) a clearing house of a licensed market.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 238(1) **derivatives investor money**: amended, on 7 June 2018, by [regulation 14(1)](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14212) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+- Regulation 238(1) **derivatives investor property**: amended, on 7 June 2018, by [regulation 14(2)](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14212) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
 
 <a id="DLM6293663"></a>
 
@@ -5670,6 +5831,21 @@ The reports that a DIMS licensee must provide to the FMA after the expiry of eac
   - (i) assets acquired in the course of the authorised hedging activity; or
   - (ii) offsetting derivatives that were entered into or secured in the course of the authorised hedging activity.
 
+(6) Despite subclauses (1)(a)(i) and (4)(a)(i), money or property received in connection with an exchange-traded derivative is not derivatives investor money or derivatives investor property if the derivative is not offered under a regulated offer and either or both of the following apply:
+
+- (a) the derivative is quoted, or approved for trading, on a financial product market that—
+  - (i) is not a licensed market; or
+  - (ii) is a market licensed under [section 317](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091467) of the Act:
+- (b) the derivatives issuer—
+  - (i) is not a participant in a market that is licensed under [section 316](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091466) of the Act; and
+  - (ii) does not have a place of business in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 239(6): inserted, on 7 June 2018, by [regulation 15](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14213) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
+
 <a id="DLM6293669"></a>
 
 #### 240 Derivatives issuer must ensure derivatives investor money and property held on trust for investor
@@ -5706,7 +5882,9 @@ SR 1990/227 rr 3, 4
 - (a) is repaid to the investor:
 - (b) is used in the settlement of the derivative with the investor:
 - (ba) is used to acquire a derivative with the issuer in accordance with the investor’s express instructions:
-- (c) is used to meet obligations relating to exchange-traded derivatives and the client agreement authorises the money to be used in this way:
+- (c) is used to meet obligations relating to exchange-traded derivatives, but only if—
+  - (i) the client agreement authorises the money to be used in that way; and
+  - (ii) the derivatives issuer is satisfied that the person who receives the money is a hedging counterparty or is subject, in respect of the money, to obligations that are the same as, or substantially similar to, the obligations in [regulations 238 to 250](#DLM6293646):
 - (d) is used for authorised hedging activities, but—
   - (i) only if the client agreement authorises the money to be used in this way; and
   - (ii) only so much of the money may be transferred to a hedging counterparty as is reasonably required for entering into derivatives with the hedging counterparty or for settling or securing those derivatives with the hedging counterparty:
@@ -5723,6 +5901,7 @@ SR 1990/227 rr 3, 4
 <details><summary>Amendment history</summary>
 
 - Regulation 242(1)(ba): inserted, on 1 December 2015, by [regulation 30(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650056) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Section 242(1)(c): replaced, on 7 June 2018, by [regulation 16](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14214) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
 - Regulation 242(1A): inserted, on 1 December 2015, by [regulation 30(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650056) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 242(1B): inserted, on 1 December 2015, by [regulation 30(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650056) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
@@ -5736,7 +5915,9 @@ SR 1990/227 rr 3, 4
 
 - (a) is returned to the investor:
 - (b) is used in the settlement of the derivative with the investor:
-- (c) is used to meet obligations relating to exchange-traded derivatives and the client agreement authorises the property to be used in this way:
+- (c) is used to meet obligations relating to exchange-traded derivatives, but only if—
+  - (i) the client agreement authorises the property to be used in that way; and
+  - (ii) the derivatives issuer is satisfied that the person who receives the property is a hedging counterparty or is subject, in respect of the property, to obligations that are the same as, or substantially similar to, the obligations in [regulations 238 to 250](#DLM6293646):
 - (d) is used for authorised hedging activities, but—
   - (i) only if the client agreement authorises the property to be used in this way; and
   - (ii) only so much of the property may be transferred to a hedging counterparty as is reasonably required for entering into derivatives with the hedging counterparty or for settling or securing those derivatives with the hedging counterparty:
@@ -5749,6 +5930,7 @@ SR 1990/227 rr 3, 4
 
 <details><summary>Amendment history</summary>
 
+- Section 243(1)(c): replaced, on 7 June 2018, by [regulation 17](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14215) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
 - Regulation 243(1A): inserted, on 1 December 2015, by [regulation 31](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650057) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -7464,6 +7646,41 @@ An FMC reporting entity that is an e-reporting entity under [regulation 61C(1)](
 #### 36 Transitional provision relating to register entry information supplied under section 48(1)(c) of Act
 
 The amendments made by [clauses 7 to 11](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490357) of the Financial Markets Conduct Amendment Regulations (No 2) 2017 do not apply to a register entry for which information was supplied under [section 48(1)(c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090981) of the Act before the commencement of the [Financial Markets Conduct Amendment Regulations (No 2) 2017](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490343).
+
+<a id="LMS49011"></a>
+
+## Part 6 Provision relating to Financial Markets Conduct Amendment Regulations 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6: inserted, on 7 June 2018, by [regulation 18](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14216) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
+
+<a id="LMS49012"></a>
+
+#### 37 Annual reports to be made available by e-reporting entities
+
+[Regulations 61D](#DLM7399345) and [61E](#DLM7401459), as amended by the [Financial Markets Conduct Amendment Regulations 2018](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14177), apply to an e-reporting entity in relation to the following accounting periods of the entity:
+
+- (a) an accounting period that commenced before, but ends on or after, the commencement of this clause:
+- (b) accounting periods that commence on or after the commencement of this clause.
+
+<a id="LMS49013"></a>
+
+#### 38 Defective SDS requirements
+
+(1) This clause applies if,—
+
+- (a) before the commencement of this clause, a provider (as defined in [regulation 221(2)](#DLM6293619)) became aware that an SDS was defective in terms of [section 427(1)(a) and (b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act; and
+- (b) the provider is required to provide a new SDS under [section 427(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act.
+
+(2) [Regulations 221B](#LMS48952) and [221C](#LMS48954) do not apply if the new SDS under [section 427(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act was provided before the commencement of this clause.
+
+(3) If, on the commencement of this clause, the new SDS has not yet been provided under [section 427(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091616) of the Act,—
+
+- (a) the document under [regulation 221B(1)(a)](#LMS48952) must be provided within 10 working days after the commencement of this clause (and this paragraph applies instead of regulation 221B(2)(a)); and
+- (b) [regulation 221B(4)](#LMS48952) applies as if the reference to 10 working days were a reference to 10 working days after the commencement of this clause.
 
 <a id="DLM6293903"></a>
 
@@ -15555,12 +15772,18 @@ These \[*name of debt securities*\] carry similar risks to shares but do not hav
 
 (2) In the case of an offer made in reliance on [clause 21(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act, the KIS must include—
 
-- (a) a statement to the effect that information about the issuer and the issuer’s financial statements are published quarterly in disclosure statements required under the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and
+- (a) a statement to the effect that information about the issuer and the issuer’s financial statements are published in disclosure statements required under the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363); and
 - (b) a link to the page on the issuer’s Internet site where its disclosure statements are published.
 
 (3) In the case of an offer made in reliance on [clause 22](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092425) of Schedule 1 of the Act, the KIS must include a statement referring to the availability of the Crown's financial statements published under the [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md#DLM160808).
 
 (4) In this clause, **disclosure statement** has the same meaning as in the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 6(2)(a): amended, on 7 June 2018, by [regulation 19](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14217) of the Financial Markets Conduct Amendment Regulations 2018 (LI 2018/66).
+
+</details>
 
 <a id="DLM6294711"></a>
 
@@ -19355,6 +19578,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct Amendment Regulations 2018](../2018/66-financial-markets-conduct-amendment-regulations-2018.md#LMS14177) (LI 2018/66)
 
 [Financial Markets Conduct Amendment Regulations (No 2) 2017](../2017/287-financial-markets-conduct-amendment-regulations-no-2-2017.md#DLM7490343) (LI 2017/287)
 
