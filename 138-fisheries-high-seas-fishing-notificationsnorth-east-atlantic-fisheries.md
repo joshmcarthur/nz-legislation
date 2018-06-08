@@ -10,9 +10,9 @@ gazetted: "2009-05-21"
 
 # Fisheries (High Seas Fishing Notifications—North East Atlantic Fisheries Commission) Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/138-fisheries-high-seas-fishing-notificationsnorth-east-atlantic-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/138-fisheries-high-seas-fishing-notificationsnorth-east-atlantic-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/138-fisheries-high-seas-fishing-notificationsnorth-east-atlantic-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/138/en/2014-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/138-fisheries-high-seas-fishing-notificationsnorth-east-atlantic-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/138-fisheries-high-seas-fishing-notificationsnorth-east-atlantic-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/138-fisheries-high-seas-fishing-notificationsnorth-east-atlantic-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/138/en/2018-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2014
+**Version as at:** 8 June 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This notice is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the Fisheries Act 1996, the Secretary of Foreign Affairs and Trade gives the following notice.
+Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), the Secretary of Foreign Affairs and Trade gives the following notice.
 
 **Notice**
 
@@ -62,7 +62,7 @@ Copies of the Convention on the Future Multilateral Cooperation in North East At
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 26 June 2014, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/186-fisheries-high-seas-fishing-notificationsnorth-east-atlantic-fisheries.md) of the Fisheries (High Seas Fishing Notifications—North East Atlantic Fisheries Commission) Amendment Notice 2014 (LI 2014/186).
+- Schedule: replaced, on 8 June 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/98-fisheries-high-seas-fishing-notificationsnorth-east-atlantic-fisheries.md) of the Fisheries (High Seas Fishing Notifications—North East Atlantic Fisheries Commission) Amendment Notice 2018 (LI 2018/98).
 
 </details>
 
@@ -71,40 +71,40 @@ The conservation and management measures adopted by the North East Atlantic Fish
 - (1) Recommendation 1 (1984): Minimum mesh size when fishing for capelin:
 - (2) Recommendation 2 (1986): Minimum mesh size when fishing for blue whiting:
 - (3) Recommendation (2004): Amendment to the NEAFC Convention—dispute settlement:
-- (4) Recommendation 13 (2005): Implementation of Annex VIII.b and Attachment 4.3 and 4.4 of the “Scheme of Control and Enforcement in respect of fishing vessels fishing in areas beyond the limits of national fisheries jurisdiction in the Convention Area”:
-- (5) Recommendation 3 (2006): Recommendation to temporarily prohibit the use of gillnets, entangling nets, and trammel nets in the NEAFC Regulatory Area:
-- (6) Recommendation (2009): Recommendation on the protection of vulnerable marine ecosystems from significant adverse impacts in the NEAFC Regulatory Area:
-- (7) Recommendation 16 (2010): Recommendation for a ban on discards in the NEAFC Regulatory Area:
-- (8) NEAFC Scheme of Control and Enforcement (2011):
-- (9) Recommendation (2011): Proposal for a recommendation by Denmark in respect of the Faroe Islands and Greenland, the European Union, Iceland and Norway on a multi-annual interim conservation and management measure for deep and shallow pelagic redfish in the Irminger Sea and adjacent waters to apply from 2011 to 2014 in the NEAFC Convention Area:
-- (10) Recommendation (2011): Consolidated text of all NEAFC recommendations on regulating bottom fishing:
-- (11) Recommendation 4 (2012): Recommendation for conservation and management measures for basking shark (*Cetorhinus maximus*) in the NEAFC Convention Area from 2012 to 2014:
-- (12) Recommendation 5 (2012): Recommendation for conservation and management measures for spurdog (*Squalus acanthias*) in the NEAFC Regulatory Area from 2012 to 2014:
-- (13) Recommendation 6 (2012): Recommendation for conservation and management measures for porbeagle (*Lamna nasus*) in the NEAFC Regulatory Area from 2012 to 2014:
-- (14) Recommendation 5 (2013): Recommendation to adopt regulatory measures for the protection of blue ling in the NEAFC Regulatory Area (ICES division XIV) from 2013 to 2016:
-- (15) Recommendation 6 (2013): Recommendation for management measures for orange roughy in 2013 and 2014:
-- (16) Recommendation 7 (2013): Recommendation to adopt conservation and management measures for deep-sea sharks in the NEAFC Regulatory Area from 2013:
-- (17) Recommendation 8 (2013): Recommendation to adopt regulatory measures for the protection of vulnerable marine ecosystems from significant adverse impacts from 2013:
-- (18) Recommendation 9 (2013): Recommendation to adopt regulatory measures for the protection of vulnerable marine ecosystems from significant adverse impacts from 2013 to 2015:
-- (19) Recommendation 10 (2013): Recommendation to provide VMS data to ICES and NEAFC constituent bodies:
-- (20) Recommendation 11 (2013): Recommendation to adopt an information security management system (ISMS) for NEAFC:
-- (21) Recommendation 14 (2013): Recommendation amending Recommendation 2 (2011) providing for the collection of statistical information relating to fisheries beyond and under the fisheries jurisdiction of contracting parties:
-- (22) Recommendation 1 (2014): Recommendation on the management of *Sebastes mentella* in the Regulatory Area (ICES sub-areas I and II) in 2014:
-- (23) Recommendation 2 (2014): Recommendation on conservation and management measures for haddock in the NEAFC Regulatory Area (ICES VIb) in 2014:
-- (24) Recommendation 3 (2014): Recommendation on conservation and management measures for deep sea species in the NEAFC Regulatory Area:
-- (25) Recommendation 4 (2014): Recommendation on the conservation and management of roundnose grenadier (*Coryphaenoides rupestris*) in the NEAFC Regulatory Area (divisions Xb and XIIc, and subdivisions XIIa<sub>1</sub> and XIVb<sub>1</sub>) for 2014:
-- (26) Recommendation 5 (2014): Recommendation to provide VMS and catch data to ICES for scientific purposes:
-- (27) Recommendation 6 (2014): Recommendation to amend the NEAFC Scheme of Control and Enforcment, Annex II Notification of fishing vessels:
-- (28) Recommendation 7 (2014): Recommendation for amendments to Recommendation 11 (2013) on an information security management system (ISMS):
-- (29) Recommendation 8 (2014): Recommendation on guidelines and terms and conditions for the NEAFC information security management system:
-- (30) Recommendation 9 (2014): Recommendation to amend the Scheme of Control and Enforcement in order to be aligned with the FAO Port State Measures Agreement:
-- (31) Recommendation 10 (2014): Recommendation to add new points 4 and 5 to Article 35 of the NEAFC Scheme of Control and Enforcement:
-- (32) Recommendation 11 (2014): Recommendation to amend Article 11 of the NEAFC Scheme of Control and Enforcement:
-- (33) Recommendation 12 (2014): Recommendation to add a new Annex IX D 2c) on Identification of duplicate messages and reports to the NEAFC Scheme of Control and Enforcement:
-- (34) Recommendation 13 (2014): Recommendation to amend Annex IX D 2b) of the NEAFC Scheme of Control and Enforcement on return error numbers:
-- (35) Recommendation 14 (2014): Recommendation for amendments to the NEAFC Scheme of Control and Enforcement, Article 14.2 and Annex IX B:
-- (36) Recommendation 15 (2014): Recommendation to amend Article 12 b—Communication of catches of the NEAFC Scheme of Control and Enforcement from weekly to daily reporting:
-- (37) Recommendation 16 (2014): Recommendation amending Appendix 1 to Annex IX of the NEAFC Scheme of Control and Enforcement on confidential treatment of electronic data.
+- (4) Recommendation 3 (2006): Recommendation to temporarily prohibit the use of gillnets, entangling nets and trammel nets in the NEAFC Regulatory Area:
+- (5) Recommendation 16 (2010): Recommendation for a ban on discards in the NEAFC Regulatory Area:
+- (6) Recommendation 2 (2011): Monthly Statistics (as amended by Recommendations 13:2016, 17:2015 and 14: 2013):
+- (7) Recommendation 11 (2013): Recommendation to adopt an information security management system for NEAFC:
+- (8) Recommendation 8 (2014): Recommendation on guidelines and terms and conditions for the NEAFC information security management system:
+- (9) Recommendation 19 (2014): Recommendation on the protection of vulnerable marine ecosystems in the NEAFC Regulatory Area (as amended by Recommendations 9:2015 and 10:2018):
+- (10) Recommendation 10 (2015): Recommendation on conservation of sharks caught in association with fisheries managed by the North-East Atlantic Fisheries Commission:
+- (11) Recommendation 11 (2015): Recommendation on shrimp fisheries in the NEAFC Regulatory Area—sorting grids:
+- (12) Recommendation 07 (2016): Recommendation on conservation and management measures for porbeagle (*Lamna nasus*) in the NEAFC Regulatory Area from 2016 to 2019:
+- (13) Recommendation 08 (2016): Recommendation on conservation and management measures for basking shark (*Cetorhinus maximus*) in the NEAFC Convention Area for 2016 to 2019:
+- (14) Recommendation 13 (2016): Recommendation on amending Recommendation 02:2011, on providing for the collection of statistical information relating to fisheries beyond and under the fisheries jurisdiction of the Contracting Parties:
+- (15) Recommendation 07 (2017): Recommendation on regulatory measures for the protection of blue ling in the NEAFC Regulatory Area (ICES division XIV) from 2017-2020:
+- (16) Recommendation 10 (2017): Recommendation on conservation and management measures for deep-sea sharks in the NEAFC Regulatory Area for 2017 to 2019:
+- (17) Recommendation 11 (2017): Recommendation on conservation and management measures for deep-sea rays (Rajiformes) in the NEAFC Regulatory Area:
+- (18) Recommendation 12 (2017): Recommendation on conservation and management measure for deep-sea chimaeras in the NEAFC Regulatory Area:
+- (19) Recommendation 13 (2017): Recommendation on conservation and management measures for spurdog (*Squalus acanthias*) in the NEAFC Regulatory Area for 2017 and 2018:
+- (20) Recommendation 14 (2017): Recommendation to provide VMS and catch data to ICES for scientific purposes:
+- (21) Recommendation 01 (2018): Recommendation on conservation and management measures for deep and shallow pelagic redfish in the Irminger Sea and adjacent waters in the NEAFC Convention Area for 2018:
+- (22) Recommendation 03 (2018): Recommendation on conservation and management measures for Norwegian spring-spawning (Atlanto-Scandian) herring in the NEAFC Regulatory Area for 2018:
+- (23) Recommendation 04 (2018): Recommendation on conservation and management measures for mackerel in the NEAFC Regulatory Area for 2018:
+- (24) Recommendation 05 (2018): Recommendation to adopt conservation and management measures for haddock in the NEAFC Regulatory Area (ICES 6b) in 2018:
+- (25) Recommendation 06 (2018): Recommendation on conservation and management measures for deep-sea species in the NEAFC Regulatory Area in 2018:
+- (26) Recommendation 07 (2018): Recommendation on deep-sea fisheries within the NEAFC Regulatory Area:
+- (27) Recommendation 08 (2018): Recommendation on the conservation and management of roundnose grenadier (*Coryphaenoides rupestris*), roughhead grenadier (*Macrourus berglax*), and roughsnout grenadier (*Trachyrinchus scabrus*) and other grenadiers (Macrouridae) in the NEAFC Regulatory Area (divisions Xb and XIIc, and subdivisions XIIa1 and XIVb1) for 2018:
+- (28) Recommendation 09 (2018): Recommendation on the conservation and management of roundnose grenadier (*Coryphaenoides rupestris*), roughhead grenadier (*Macrourus berglax*), and roughsnout grenadier (*Trachyrinchus scabrus*) and other grenadiers (Macrouridae) in the NEAFC Regulatory Area on Hatton Bank and Rockall (ICES subdivisions VIb1 and VIIc1 and VIIk1, and subdivisions Vb1a and division XIIb) for 2018:
+- (29) Recommendation 10 (2018): Recommendation to amend Recommendation 19:2014 on the protection of vulnerable marine ecosystems in the NEAFC Regulatory Area, as amended:
+- (30) Recommendation 11 (2018): Recommendation to amend Article 22.3 of the NEAFC Scheme of Control and Enforcement:
+- (31) Recommendation 12 (2018): Recommendation to amend Article 23 of the NEAFC Scheme of Control and Enforcement:
+- (32) Recommendation 13 (2018): Recommendation to amend Article 25.1 of the NEAFC Scheme of Control and Enforcement:
+- (33) Recommendation 14 (2018): Recommendation to add a new Annex XII C) to the NEAFC Scheme of Control and Enforcement:
+- (34) Recommendation 15 (2018): Recommendation to amend Annex XV a – Form PSC 1 and Annex XV b – Form PSC 2 of the NEAFC Scheme of Control and Enforcement:
+- (35) Recommendation 16 (2018): Recommendation to adopt the UN/CEFACT international standard for communications between the NEAFC Secretariat and Fisheries Monitoring Centres:
+- (36) Recommendation 17 (2018): Recommendation on access to meeting documents:
+- (37) Recommendation 18 (2018): Recommendation on conservation and management measures for blue whiting in the NEAFC Regulatory Area for 2018.
 
 Dated at Wellington this 11th day of May 2009.
 
@@ -130,4 +130,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Fisheries (High Seas Fishing Notifications—North East Atlantic Fisheries Commission) Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/186-fisheries-high-seas-fishing-notificationsnorth-east-atlantic-fisheries.md) (LI 2014/186)
+[Fisheries (High Seas Fishing Notifications—North East Atlantic Fisheries Commission) Amendment Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/98-fisheries-high-seas-fishing-notificationsnorth-east-atlantic-fisheries.md) (LI 2018/98)
