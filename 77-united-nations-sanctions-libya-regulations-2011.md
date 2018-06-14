@@ -10,7 +10,9 @@ gazetted: "2011-03-31"
 
 # United Nations Sanctions (Libya) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/77-united-nations-sanctions-libya-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/77-united-nations-sanctions-libya-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/77-united-nations-sanctions-libya-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/77/en/2011-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/77-united-nations-sanctions-libya-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/77-united-nations-sanctions-libya-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/77-united-nations-sanctions-libya-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/77/en/2018-06-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 June 2018
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 28th day of March 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946, His Excellency the Governor-General, acting—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- United Nations Sanctions (Libya) Regulations 2011: revoked, on 14 June 2018, by [regulation 26](../2018/69-united-nations-sanctions-libya-regulations-2018.md#LMS39134) of the United Nations Sanctions (Libya) Regulations 2018 (LI 2018/69).
+
+</details>
+
+Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), His Excellency the Governor-General, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) for the purpose of giving effect to resolutions 1970 (2011) and 1973 (2011) of the Security Council of the United Nations, adopted pursuant to the United Nations Charter on 26 February 2011 and 17 March 2011, calling upon the Government of New Zealand and all other member States of the United Nations to apply in respect of Libya the measures set out in those resolutions,—
@@ -393,8 +407,24 @@ The regulations—
 - require New Zealand firms to exercise vigilance when doing business with Libyan firms in cases where transactions could contribute to violence and use of force against civilians:
 - freeze the assets of senior members of the Libyan government named in the resolutions or who may later be designated by the sanctions committee, to the extent that such assets are located in New Zealand.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 March 2011.
 
-These regulations are administered by the Ministry of Foreign Affairs and Trade.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the United Nations Sanctions (Libya) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+United Nations Sanctions (Libya) Regulations 2018 (LI 2018/69): [regulation 26](../2018/69-united-nations-sanctions-libya-regulations-2018.md#LMS39134)
