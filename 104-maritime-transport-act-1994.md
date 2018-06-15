@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2018-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 15 June 2018
 
 **Assent:** 17 November 1994
 
@@ -353,6 +353,18 @@ and includes a consular officer of New Zealand in any other country
 - Section 2(1) **serious harm**: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **significant hazard**: repealed, on 5 May 2003, by [section 35(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) **territorial sea of New Zealand** or **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+
+</details>
+
+<a id="LMS51722"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS52918) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 15 June 2018, by [section 6](../2017/48-maritime-transport-amendment-act-2017.md#DLM7506125) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
@@ -4204,7 +4216,7 @@ The provisions of the LLMC Convention as amended by the LLMC Protocol have the f
 
 (2) *\[Repealed\]*
 
-(3) The limitation of liability under the LLMC Convention also—
+(3) The limitation of liability under the LLMC Convention (as amended by the LLMC Protocol)—
 
 - (a) *\[Repealed\]*
 - (b) *\[Repealed\]*
@@ -4222,6 +4234,7 @@ The provisions of the LLMC Convention as amended by the LLMC Protocol have the f
 
 - Section 86(1): repealed, on 23 October 2013, by [section 26(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 86(2): repealed, on 23 October 2013, by [section 26(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 86(3): amended, on 15 June 2018, by [section 7](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028268) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 86(3): amended, on 23 October 2013, by [section 26(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 86(3)(a): repealed, on 23 October 2013, by [section 26(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 86(3)(b): repealed, on 23 October 2013, by [section 26(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698837) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -4242,7 +4255,7 @@ The provisions of the LLMC Convention as amended by the LLMC Protocol have the f
 
 (4) *\[Repealed\]*
 
-(5) For the purposes of Articles 6 and 7 of the LLMC Convention,—
+(5) For the purposes of Articles 6 and 7 of the LLMC Convention (as amended by the LLMC Protocol),—
 
 - (a) *\[Repealed\]*
 - (b) *\[Repealed\]*
@@ -4259,6 +4272,7 @@ The provisions of the LLMC Convention as amended by the LLMC Protocol have the f
 - Section 87(2): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 87(3): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 87(4): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 87(5): amended, on 15 June 2018, by [section 8](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028269) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 87(5): amended, on 23 October 2013, by [section 27(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 87(5)(a): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 87(5)(b): repealed, on 23 October 2013, by [section 27(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698838) of the Maritime Transport Amendment Act 2013 (2013 No 84).
@@ -4289,18 +4303,19 @@ The provisions of the LLMC Convention as amended by the LLMC Protocol have the f
 
 (1) *\[Repealed\]*
 
-(2) For the purposes of paragraph 1 of Article 8 of the LLMC Convention, a certificate given by or on behalf of the Secretary to the Treasury stating—
+(2) For the purposes of paragraph 1 of Article 8 of the LLMC Convention (as amended by the LLMC Protocol), a certificate given by or on behalf of the Secretary to the Treasury stating—
 
 - (a) that a particular sum in New Zealand currency has been fixed as the equivalent of 1 special drawing right for a particular date; or
 - (b) that no sum has been fixed for that date, and that a particular sum has been so fixed for the date most recently preceding a particular date,—
 
-shall, in any proceedings, be received in evidence and, in the absence of proof to the contrary, be sufficient evidence of the value of the New Zealand currency for the purposes of paragraph 1 of Article 8 of the LLMC Convention.
+shall, in any proceedings, be received in evidence and, in the absence of proof to the contrary, be sufficient evidence of the value of the New Zealand currency for the purposes of paragraph 1 of Article 8 of the LLMC Convention (as amended by the LLMC Protocol).
 
 1952 No 49 s 463; 1987 No 184 s 22(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 88(1): repealed, on 23 October 2013, by [section 29(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698841) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 88(2): amended, on 15 June 2018, by [section 9](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028270) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 88(2): amended, on 23 October 2013, by [section 29(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698841) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
@@ -9462,7 +9477,7 @@ The Authority shall consult the Oil Pollution Advisory Committee before advising
 
 #### 342 Interpretation
 
-In this Part, unless the context otherwise requires,—
+(1) In this Part, unless the context otherwise requires,—
 
 **bunker oil** means—
 
@@ -9486,12 +9501,7 @@ In this Part, unless the context otherwise requires,—
 - (b) in the case of an unregistered CLC ship, the person who owns the ship; or
 - (c) in the case of a CLC ship owned by a State and operated by a person registered as the ship’s operator, the person registered as its operator
 
-**CLC ship** means—
-
-- (a) any ship carrying oil in bulk as cargo; or
-- (b) any ship on a voyage immediately following a voyage where that ship was carrying oil in bulk as cargo (unless it is proved that it has no residues of the carriage of oil in bulk aboard),—
-
-if the ship is registered in, or (if unregistered) flying the flag of, a CLC State
+**CLC ship** has the same meaning as ship has in the Civil Liability Convention
 
 **CLC State** means any State that is a party to the Civil Liability Convention
 
@@ -9533,21 +9543,24 @@ if the ship is registered in, or (if unregistered) flying the flag of, a CLC Sta
 - (a) has the meaning defined in any regulations or maritime rules made under this Act that apply to the ship, unless the term is defined differently for different purposes, or is not defined, by such regulations or rules:
 - (b) where the tonnage cannot be ascertained under paragraph (a), means the gross tonnage calculated in accordance with the tonnage measurement regulations contained in Annex I of the International Convention on Tonnage Measurement of Ships, 1969.
 
+(2) In the Civil Liability Convention, **ship** means any sea-going vessel and seaborne craft of any type whatsoever constructed or adapted for the carriage of oil in bulk as cargo, provided that a ship capable of carrying oil and other cargoes shall be regarded as a ship only when it is actually carrying oil in bulk as cargo and during any voyage following such carriage unless it is proved that it has no residues of such carriage of oil in bulk aboard.
+
 <details><summary>Amendment history</summary>
 
-- Section 342 **bunker oil**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 **Bunker Oil Convention**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 **Bunker Oil Convention ship**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 **Bunker Oil Convention State**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 **Civil Liability Convention**: amended, on 23 October 2013, by [section 54(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 **CLC ship**: substituted, on 25 June 1999, by [section 3(1)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 342 **harmful substance**: replaced, on 1 October 2014, by [section 92(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 **oil**: substituted, on 25 June 1999, by [section 3(3)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 342 **pollution damage**: substituted, on 25 June 1999, by [section 3(4)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 342 **pollution damage**: amended, on 23 October 2013, by [section 54(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 **regulated offshore installation**: repealed, on 23 October 2013, by [section 54(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 **regulated ship**: replaced, on 23 October 2013, by [section 54(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
-- Section 342 **tonnage** paragraph (b): substituted, on 25 June 1999, by [section 3(5)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342(1) **bunker oil**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) **Bunker Oil Convention**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) **Bunker Oil Convention ship**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) **Bunker Oil Convention State**: inserted, on 1 October 2014, by [section 92(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) **Civil Liability Convention**: amended, on 23 October 2013, by [section 54(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) **CLC ship**: replaced, on 15 June 2018, by [section 10(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028271) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 342(1) **harmful substance**: replaced, on 1 October 2014, by [section 92(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644508) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) **oil**: substituted, on 25 June 1999, by [section 3(3)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342(1) **pollution damage**: substituted, on 25 June 1999, by [section 3(4)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342(1) **pollution damage**: amended, on 23 October 2013, by [section 54(2)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) **regulated offshore installation**: repealed, on 23 October 2013, by [section 54(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) **regulated ship**: replaced, on 23 October 2013, by [section 54(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698882) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 342(1) **tonnage** paragraph (b): substituted, on 25 June 1999, by [section 3(5)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426681) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 342(2): inserted, on 15 June 2018, by [section 10(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028271) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
@@ -10053,7 +10066,13 @@ The master of a ship must produce any certificate of insurance required by [sect
 
 <a id="DLM338171"></a>
 
-## Part 26 Compensation from International Oil Pollution Compensation Fund for pollution damage
+## Part 26 Compensation from International Oil Pollution Compensation Fund and Supplementary Fund for pollution damage
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 15 June 2018, by [section 11](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028276) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
 
 <a id="DLM338172"></a>
 
@@ -10067,23 +10086,21 @@ In this Part, unless the context otherwise requires,—
 
 **CLC State** has the meaning given to it by [section 342](#DLM337864)
 
-**Convention ship** means a ship registered in, or (if unregistered) flying the flag of, any State which is a party to the Fund Convention
+**fund** means the International Oil Pollution Fund or the Supplementary Fund (as the case may be)
 
 **Fund Convention** means the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1971; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
-**International Oil Pollution Fund** or **the Fund** means the International Oil Pollution Compensation Fund established under Article 2 of the Fund Convention
+**International Oil Pollution Fund** means the International Oil Pollution Compensation Fund established under Article 2 of the Fund Convention
+
+**International Oil Pollution Supplementary Fund** or **Supplementary Fund** means the International Oil Pollution Compensation Supplementary Fund established under Article 2 of the Supplementary Fund Protocol
 
 **oil** means any persistent hydrocarbon mineral oil
 
-**owner**, in relation to a CLC ship, means the CLC owner of that ship as defined in [section 342](#DLM337864)
-
-**owner**, in relation to any convention ship, means,—
-
-- (a) in the case of a convention ship that is registered, the person registered as owner of that ship; or
-- (b) in the case of a convention ship that is not registered, the person who owns the ship; or
-- (c) in the case of a convention ship owned by a State which is operated by a person registered as the ship’s operator, the person registered as its operator
+**owner**, in relation to a CLC ship, has the same meaning as CLC owner in [section 342](#DLM337864)
 
 **pollution damage** has the meaning given to it by [section 342](#DLM337864)
+
+**Supplementary Fund Protocol** means the Protocol of 2003 to the Fund Convention and includes any subsequent protocol or amendment to, or revision of, that protocol accepted or ratified by New Zealand
 
 **tonnage** has the meaning given to it by [section 342](#DLM337864).
 
@@ -10091,60 +10108,92 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 370 **Convention ship**: repealed, on 15 June 2018, by [section 12(1)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028277) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 370 **fund**: inserted, on 15 June 2018, by [section 12(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028277) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 370 **International Oil Pollution Fund**: amended, on 15 June 2018, by [section 12(1)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028277) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 370 **International Oil Pollution Supplementary Fund** or **Supplementary Fund**: inserted, on 15 June 2018, by [section 12(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028277) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 370 **oil**: substituted, on 25 June 1999, by [section 8(1)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426686) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 370 **owner** (in relation to a CLC ship): inserted, on 25 June 1999, by [section 8(2)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426686) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 370 **owner**: inserted, on 15 June 2018, by [section 12(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028277) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 370 **owner** (in relation to a CLC ship): repealed, on 15 June 2018, by [section 12(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028277) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 370 **owner** (in relation to any convention ship): repealed, on 15 June 2018, by [section 12(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028277) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 370 **pollution damage**: inserted, on 25 June 1999, by [section 8(3)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426686) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 370 **Supplementary Fund Protocol**: inserted, on 15 June 2018, by [section 12(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028277) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
-### Compensation and indemnity from International Oil Pollution Fund
+### Compensation and indemnity from International Oil Pollution Fund and Supplementary Fund
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 15 June 2018, by [section 13](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028290) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
 
 <a id="DLM338300"></a>
 
-#### 371 International Oil Pollution Fund to have legal personality
+#### 371 International Oil Pollution Fund and Supplementary Fund declared to be legal entities
 
-The International Oil Pollution Fund shall be deemed for the purposes of New Zealand law to be a body corporate and to have and to be able to exercise all the rights, powers, and privileges, and to incur all the liabilities and obligations, of a natural person of full age and capacity.
+The International Oil Pollution Fund and the Supplementary Fund are legal entities and each fund has all the rights, powers, duties, and liabilities of a legal person.
 
-1974 No 14 s 48
+<details><summary>Amendment history</summary>
+
+- Section 371: replaced, on 15 June 2018, by [section 14](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028291) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
 
 <a id="DLM338301"></a>
 
-#### 372 Compensation from International Oil Pollution Fund for certain pollution damage
+#### 372 Compensation from International Oil Pollution Fund and Supplementary Fund for certain pollution damage
 
-Subject to the provisions of this Part, the International Oil Pollution Fund shall pay compensation, up to a maximum amount determined under [section 373](#DLM338303), for pollution damage in New Zealand, the internal waters of New Zealand, or New Zealand marine waters, or the seabed below such waters caused by the discharge or escape of oil from a convention ship—
+(1) Subject to the provisions of this Part, the International Oil Pollution Fund must pay compensation, up to a maximum amount determined under [section 373(1)](#DLM338303), for pollution damage in New Zealand, the internal waters of New Zealand, or New Zealand marine waters, or the seabed below such waters caused by the discharge or escape of oil from a CLC ship—
 
 - (a) if the owner of the ship is not liable for the pollution damage under [Part 25](#DLM337863); or
 - (b) if, and to the extent that, the pollution damage exceeds the maximum amount of liability of the owner of the ship determined under [section 347](#DLM338115); or
 - (c) if, and to the extent that, the pollution damage exceeds the maximum amount of liability of the owner of the ship determined under any convention (other than the Civil Liability Convention) which is in force between New Zealand and a State that is not a CLC State; or
 - (d) if, and to the extent that, a person (after pursuing that person’s legal remedies against the owner of the ship), and any insurer of the owner, does not recover payment in full of any damages and costs awarded by a court under [section 345](#DLM338112) or [section 366](#DLM338165).
 
+(2) Subject to the provisions of this Part, the Supplementary Fund must pay compensation, up to a maximum amount determined under [section 373(1A)](#DLM338303), for pollution damage if, and to the extent that, the maximum amount of compensation payable under subsection (1) is insufficient to compensate for the pollution damage.
+
 1974 No 14 s 49(3)
 
 <details><summary>Amendment history</summary>
 
-- Section 372: amended, on 25 June 1999, by [section 9](../1998/53-maritime-transport-amendment-act-1998.md#DLM426687) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 372 heading: amended, on 15 June 2018, by [section 15(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028293) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 372(1): amended, on 15 June 2018, by [section 15(2)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028293) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 372(1): amended, on 15 June 2018, by [section 15(2)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028293) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 372(1): amended, on 15 June 2018, by [section 15(2)(c)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028293) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 372(1): amended, on 25 June 1999, by [section 9](../1998/53-maritime-transport-amendment-act-1998.md#DLM426687) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 372(2): inserted, on 15 June 2018, by [section 15(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028293) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
 <a id="DLM338303"></a>
 
-#### 373 Maximum amount of liability of International Oil Pollution Fund
+#### 373 Maximum amount of liability of International Oil Pollution Fund and Supplementary Fund
 
-(1) The maximum amount for which the International Oil Pollution Fund shall be liable for pollution damage under [section 372](#DLM338301) shall be fixed from time to time, by Order in Council, and, until such time as the maximum amount is so fixed, shall be,—
+(1) The maximum amount for which the International Oil Pollution Fund is liable for pollution damage under [section 372(1)](#DLM338301) must be fixed by Order in Council and, until that maximum amount is fixed, is,—
 
 - (a) where the pollution damage resulted from a natural phenomenon of an exceptional, inevitable, and irresistible character, the amount of 135 million units of account:
 - (b) where no liability arises because of the provisions of [section 348](#DLM338121) giving effect to the Civil Liability Convention, the amount of 135 million units of account:
 - (c) where liability has been incurred under [section 345](#DLM338112) by the owner of a CLC ship, 135 million units of account, less the amount of compensation actually paid by the owner, or the owner’s insurer, or by both pursuant to a direction of the court under [section 351](#DLM338132).
 
-(2) The maximum amount of liability fixed by this section shall apply to the total liability incurred on each distinct occasion, and shall so apply in respect of each distinct occasion without regard to any liability incurred on another occasion.
+(1A) The maximum amount for which the Supplementary Fund is liable for pollution damage under [section 372(2)](#DLM338301) must be fixed by Order in Council and, until that maximum amount is fixed, is the amount of 750 million units of account less any amount paid by the International Oil Pollution Fund under section 372(1).
+
+(2) A maximum amount of liability fixed by this section applies to the total liability incurred on each distinct occasion, and applies in respect of each distinct occasion without regard to any liability incurred on another occasion.
 
 1974 No 14 s 49(6)–(8)
 
 <details><summary>Amendment history</summary>
 
+- Section 373 heading: amended, on 15 June 2018, by [section 16(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028294) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 373(1): amended, on 15 June 2018, by [section 16(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028294) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 373(1)(a): amended, on 25 June 1999, by [section 10(1)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426688) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 373(1)(b): amended, on 25 June 1999, by [section 10(1)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426688) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 373(1)(c): substituted, on 25 June 1999, by [section 10(2)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426688) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 373(1A): inserted, on 15 June 2018, by [section 16(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028294) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 373(2): amended, on 15 June 2018, by [section 16(4)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028294) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 373(2): amended, on 15 June 2018, by [section 16(4)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028294) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 373(2): amended, on 15 June 2018, by [section 16(4)(c)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028294) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
@@ -10154,7 +10203,7 @@ Subject to the provisions of this Part, the International Oil Pollution Fund sha
 
 (1) The provisions of this section apply only in respect of a CLC ship carrying persistent hydrocarbon mineral oil in bulk as cargo.
 
-(2) The International Oil Pollution Fund shall not be liable under [section 372](#DLM338301) to pay compensation for pollution damage in the following circumstances:
+(2) The International Oil Pollution Fund is not liable under [section 372(1)](#DLM338301) to pay compensation for pollution damage in the following circumstances:
 
 - (a) if it is proved that the pollution damage resulted from an act of war, hostilities, civil war, or insurrection, or was caused by oil which had been discharged from a warship, or from any other ship owned or operated by a State, and which at the time of the discharge was being used by the Government of that State for purposes other than commercial purposes:
 - (b) if the person making the claim in respect of the pollution damage is unable to prove that the pollution damage was the result of the discharge of oil from 1 or more ships.
@@ -10164,24 +10213,42 @@ Subject to the provisions of this Part, the International Oil Pollution Fund sha
 - (a) that person’s own negligence; or
 - (b) any act or omission by that person done or omitted with intent to cause pollution damage,—
 
-the compensation recoverable from the International Oil Pollution Fund under [section 372](#DLM338301) shall be reduced to the extent that the court thinks just and equitable having regard to that person’s share in the responsibility for the damage suffered.
+the compensation recoverable from the International Oil Pollution Fund under [section 372](#DLM338301) is reduced to the extent that the court thinks just and equitable having regard to that person’s share in the responsibility for the damage suffered.
 
-(4) Nothing in subsection (3) shall apply to any claim against the International Oil Pollution Fund that relates to—
+(4) Nothing in subsection (3) applies to any claim against the International Oil Pollution Fund that relates to—
 
 - (a) expenses reasonably incurred or sacrifices reasonably made by the owner of a ship voluntarily to prevent or reduce pollution damage; or
 - (b) expenses relating to measures carried out by the owner of a ship pursuant to an instruction of the Director under [Part 20](#DLM337315).
 
 1974 No 14 s 49(4), (5)
 
+<details><summary>Amendment history</summary>
+
+- Section 374(2): amended, on 15 June 2018, by [section 17(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028295) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 374(3): amended, on 15 June 2018, by [section 17(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028295) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 374(4): amended, on 15 June 2018, by [section 17(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028295) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
 <a id="DLM338307"></a>
 
 #### 375 Several claims for compensation from International Oil Pollution Fund
 
-(1) Subject to subsection (2), where liability to pay compensation is incurred under [section 372](#DLM338301) by the International Oil Pollution Fund in respect of several claims for pollution damage arising out of the same event, the court shall determine the amount of the International Oil Pollution Fund’s liability and apportion that amount rateably among the several claimants.
+(1) Subject to subsection (2), where liability to pay compensation is incurred under [section 372(1)](#DLM338301) by the International Oil Pollution Fund in respect of several claims for pollution damage arising out of the same event, the court must determine the amount of the International Oil Pollution Fund’s liability and apportion that amount rateably among the several claimants.
 
-(2) Where the amount of claims for compensation established under [section 372](#DLM338301) against the International Oil Pollution Fund exceeds the maximum amount determined under [section 373](#DLM338303), the court shall order the maximum amount available to be distributed in such a way that the ratio between any established claim and the amount recovered by a claimant from the owner of a CLC ship and the owner’s insurer, under [section 345](#DLM338112) or [section 366](#DLM338165), and from the International Oil Pollution Fund under section 372, is the same for all claimants.
+(2) Where the amount of claims for compensation established under [section 372(1)](#DLM338301) against the International Oil Pollution Fund exceeds the maximum amount determined under [section 373(1)](#DLM338303), the court must order the maximum amount available to be distributed in such a way that the ratio between any established claim and the amount recovered by a claimant from the owner of a CLC ship and the owner’s insurer, under [section 345](#DLM338112) or [section 366](#DLM338165), and from the International Oil Pollution Fund under section 372(1), is the same for all claimants.
 
 1974 No 14 s 50
+
+<details><summary>Amendment history</summary>
+
+- Section 375(1): amended, on 15 June 2018, by [section 18(1)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028296) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 375(1): amended, on 15 June 2018, by [section 18(1)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028296) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 375(2): amended, on 15 June 2018, by [section 18(2)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028296) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 375(2): amended, on 15 June 2018, by [section 18(2)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028296) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 375(2): amended, on 15 June 2018, by [section 18(2)(c)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028296) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
 
 <a id="DLM338308"></a>
 
@@ -10207,13 +10274,19 @@ the compensation recoverable from the International Oil Pollution Fund under [se
 
 *\[Repealed\]*
 
-### Provisions in respect of proceedings against International Oil Pollution Fund
+### Provisions in respect of proceedings against International Oil Pollution Fund or Supplementary Fund
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 15 June 2018, by [section 19](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028297) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
 
 <a id="DLM338313"></a>
 
-#### 378 Time for bringing proceedings against International Oil Pollution Fund
+#### 378 Time for bringing proceedings against International Oil Pollution Fund or Supplementary Fund
 
-(1) No action to enforce a claim against the International Oil Pollution Fund for compensation under [section 372](#DLM338301) shall be brought in any court, unless the proceedings are commenced, or a notice is served on the International Oil Pollution Fund in accordance with the provisions of [section 380](#DLM338319), not later than 3 years after the claim arose; and in any case no such action shall be brought later than 6 years after the occurrence of the event or, as the case may be, the first of the events giving rise to the claim.
+(1) No action to enforce a claim against the International Oil Pollution Fund or the Supplementary Fund for compensation under [section 372](#DLM338301) may be brought in any court, unless the proceedings are commenced, or a notice is served on the fund in accordance with the provisions of [section 380](#DLM338319), not later than 3 years after the claim arose; and in any case no such action may be brought later than 6 years after the occurrence of the event or, as the case may be, the first of the events giving rise to the claim.
 
 (2) *\[Repealed\]*
 
@@ -10221,6 +10294,10 @@ the compensation recoverable from the International Oil Pollution Fund under [se
 
 <details><summary>Amendment history</summary>
 
+- Section 378 heading: amended, on 15 June 2018, by [section 20(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028298) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 378(1): amended, on 15 June 2018, by [section 20(2)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028298) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 378(1): amended, on 15 June 2018, by [section 20(2)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028298) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 378(1): amended, on 15 June 2018, by [section 20(2)(c)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028298) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 378(1): amended, on 25 June 1999, by [section 12(1)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426690) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 - Section 378(2): repealed, on 25 June 1999, by [section 12(2)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426690) of the Maritime Transport Amendment Act 1998 (1998 No 53).
 
@@ -10228,88 +10305,103 @@ the compensation recoverable from the International Oil Pollution Fund under [se
 
 <a id="DLM338316"></a>
 
-#### 379 Jurisdiction of court in respect of claims against International Oil Pollution Fund
+#### 379 Jurisdiction of court in respect of claims against International Oil Pollution Fund or Supplementary Fund
 
-(1) Subject to this section, no action may be brought in a court to enforce a claim against the International Oil Pollution Fund under [section 372](#DLM338301) in respect of pollution damage in or to the territory, territorial sea, or exclusive economic zone of a country other than New Zealand in respect of which the Civil Liability Convention is in force.
+(1) Subject to this section, no action may be brought in a court to enforce a claim against the International Oil Pollution Fund or the Supplementary Fund under [section 372](#DLM338301) in respect of pollution damage in or to the territory, territorial sea, or exclusive economic zone of a country other than New Zealand in respect of which the Civil Liability Convention is in force.
 
-(2) Where an action to enforce a claim for compensation for pollution damage under the Civil Liability Convention has been brought before a court in a State that is a party to that Convention but is not a party to the Fund Convention, an action by the claimant against the International Oil Pollution Fund for compensation under Article 4 of the Fund Convention may be brought before a court in New Zealand, and the provisions of this Part shall apply accordingly.
+(2) If an action to enforce a claim for compensation for pollution damage under the Civil Liability Convention has been brought before a court in a State that is a party to that convention but is not a party to the Fund Convention or the Supplementary Fund Protocol, an action by the claimant against the International Oil Pollution Fund for compensation under Article 4 of the Fund Convention (or against both that fund under Article 4 of the Fund Convention and the Supplementary Fund under Article 4 of the Supplementary Fund Protocol) may be brought before a court in New Zealand, and the provisions of this Part apply accordingly.
 
 1974 No 14 s 54(1), (2)
 
 <details><summary>Amendment history</summary>
 
+- Section 379 heading: amended, on 15 June 2018, by [section 21(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028299) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 379(1): substituted, on 25 June 1999, by [section 13(1)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426691) of the Maritime Transport Amendment Act 1998 (1998 No 53).
-- Section 379(2): amended, on 25 June 1999, by [section 13(2)](../1998/53-maritime-transport-amendment-act-1998.md#DLM426691) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 379(1): amended, on 15 June 2018, by [section 21(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028299) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 379(2): replaced, on 15 June 2018, by [section 21(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028299) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
 <a id="DLM338319"></a>
 
-#### 380 Notice of proceedings against International Oil Pollution Fund
+#### 380 Notice of proceedings against International Oil Pollution Fund or Supplementary Fund
 
-Where proceedings are brought against the International Oil Pollution Fund under [section 372](#DLM338301), copies of the documents commencing the proceedings shall be sent to the Director by the Registrar of the court in which the documents are filed.
-
-1974 No 14 s 54(3); 1993 No 48 [s 6](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525)
+If proceedings are brought against the International Oil Pollution Fund or the Supplementary Fund under [section 372](#DLM338301), the Registrar of the court in which the documents commencing the proceedings are filed must send copies of those documents to the Director.
 
 <details><summary>Amendment history</summary>
 
-- Section 380: amended, on 25 June 1999, by [section 14](../1998/53-maritime-transport-amendment-act-1998.md#DLM426692) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 380: replaced, on 15 June 2018, by [section 22](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028300) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
 <a id="DLM338321"></a>
 
-#### 381 Notice to and joining of International Oil Pollution Fund in certain proceedings
+#### 381 Notice to and joining of International Oil Pollution Fund and Supplementary Fund in certain proceedings
 
-(1) Where proceedings have been brought in a court against the owner of a CLC ship, or the owner’s insurer, to enforce a claim in respect of any liability incurred under [section 372](#DLM338301),—
+(1) In proceedings brought in a court against the owner of a CLC ship, or the owner’s insurer, to enforce a claim in respect of any liability incurred under [section 372](#DLM338301),—
 
-- (a) either party to the proceedings may serve a notice on the International Oil Pollution Fund or its representative in New Zealand:
-- (b) either party may join the International Oil Pollution Fund in the action:
-- (c) the International Oil Pollution Fund may apply to the court to be joined in the action.
+- (a) either party to the proceedings may serve a notice on the International Oil Pollution Fund or on the Supplementary Fund; and
+- (b) either party may join the fund served in the action; and
+- (c) the fund served may apply to the court to be joined in the action.
 
-(2) A notice served on the International Oil Pollution Fund, or its representative, under subsection (1)(a)—
+(2) A notice served under subsection (1)(a) must—
 
-- (a) shall give sufficient details of the cause of action to allow the International Oil Pollution Fund to decide whether to apply to be joined in the action; and
-- (b) shall specify a period of 30 days, or such lesser period as the court may order, for the International Oil Pollution Fund to apply to be joined in the action.
+- (a) give sufficient details of the cause of action to allow the fund served to decide whether to apply to be joined in the action; and
+- (b) specify a period of 30 days, or a lesser period ordered by the court, for the fund served to apply to be joined in the action.
 
-(3) Where the International Oil Pollution Fund applies to be joined under subsection (1)(c) in any proceedings, the court shall join the International Oil Pollution Fund in those proceedings.
+(3) If the fund served applies to be joined in the action, the court must join the fund in the proceedings.
 
-(4) Where the International Oil Pollution Fund, or its representative, has been served with a notice under subsection (1)(a) but the International Oil Pollution Fund has not been joined in the proceedings, the judgment of the court shall be final and binding on the International Oil Pollution Fund to the extent that the findings of the court may not be challenged by the International Oil Pollution Fund in any proceedings relating to the same cause of action.
-
-1974 No 14 s 54(4)–(7)
+(4) If a fund has been served under subsection (1)(a) but has not been joined in the proceedings, the judgment of the court is final and binding on the fund to the extent that the fund may not challenge the findings of the court in any proceedings relating to the same cause of action.
 
 <details><summary>Amendment history</summary>
 
-- Section 381(1): amended, on 25 June 1999, by [section 15](../1998/53-maritime-transport-amendment-act-1998.md#DLM426693) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 381: replaced, on 15 June 2018, by [section 23](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028302) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
 <a id="DLM338323"></a>
 
-#### 382 Reciprocal enforcement of judgments against International Oil Pollution Fund
+#### 382 Reciprocal enforcement of judgments against International Oil Pollution Fund or Supplementary Fund
 
-(1) [Part 1](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216464) of the Reciprocal Enforcement of Judgments Act 1934 shall apply to any judgment given by a court against the International Oil Pollution Fund in a country in respect of which the Fund Convention is in force.
+(1) [Part 1](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216464) of the Reciprocal Enforcement of Judgments Act 1934 applies to any judgment given by a court against the International Oil Pollution Fund or the Supplementary Fund in a country in respect of which the Fund Convention or the Supplementary Fund Protocol (as the case may be) is in force.
 
-(2) Subsections (3) and (4) of [section 6](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216486) of the Reciprocal Enforcement of Judgments Act 1934 shall have no effect in the case of any such judgment.
+(2) Subsections (3) and (4) of [section 6](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216486) of the Reciprocal Enforcement of Judgments Act 1934 have no effect in the case of any such judgment.
 
-(3) Where a court in a country in respect of which the Fund Convention is in force has directed the distribution of the amounts available for distribution in accordance with the provisions of paragraph 5 of Article 4 of that Convention, then, for the purpose of enforcing the judgment of that court in New Zealand, the judgment to be enforced shall be the judgment of that court as modified by that direction as to distribution.
+(3) Where a court in a country in respect of which the Fund Convention or the Supplementary Fund Protocol is in force has directed the distribution of the amounts available for distribution in accordance with the provisions of paragraph 5 of Article 4 of that convention or paragraph 3 of Article 4 of that protocol (as the case may be), then, for the purpose of enforcing the judgment of that court in New Zealand, the judgment to be enforced is the judgment of that court as modified by that direction as to distribution.
 
 1974 No 14 s 55
 
+<details><summary>Amendment history</summary>
+
+- Section 382 heading: amended, on 15 June 2018, by [section 24(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028304) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 382(1): amended, on 15 June 2018, by [section 24(2)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028304) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 382(1): amended, on 15 June 2018, by [section 24(2)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028304) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 382(2): amended, on 15 June 2018, by [section 24(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028304) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 382(3): amended, on 15 June 2018, by [section 24(4)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028304) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 382(3): amended, on 15 June 2018, by [section 24(4)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028304) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 382(3): amended, on 15 June 2018, by [section 24(4)(c)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028304) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
 <a id="DLM338324"></a>
 
-#### 383 Rights of subrogation of International Oil Pollution Fund
+#### 383 Rights of subrogation of International Oil Pollution Fund or Supplementary Fund
 
-Where any person has received compensation from the International Oil Pollution Fund under [section 372](#DLM338301), then the International Oil Pollution Fund shall (up to the amount of compensation paid) be subrogated to the rights and remedies of that person against—
+Where any person has received compensation from the International Oil Pollution Fund or the Supplementary Fund under [section 372](#DLM338301), the fund is (up to the amount of compensation paid) subrogated to the rights and remedies of that person against—
 
 - (a) the owner of any CLC ship, or the owner’s insurer, in respect of the liability incurred by that owner or that owner’s insurer under [section 345](#DLM338112) or [section 366](#DLM338165):
-- (b) any other person in respect of the pollution damage for which compensation has been paid and the rights of the International Oil Pollution Fund against any person referred to in this paragraph shall be as favourable as any right or remedy that the insurer of any person referred to in paragraph (a) would have by way of subrogation.
+- (b) any other person in respect of the pollution damage for which compensation has been paid and the rights of the fund against any person referred to in this paragraph must be as favourable as any right or remedy that the insurer of any person referred to in paragraph (a) would have by way of subrogation.
 
 1974 No 14 s 56
 
 <details><summary>Amendment history</summary>
 
+- Section 383 heading: amended, on 15 June 2018, by [section 25(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028305) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 383: amended, on 15 June 2018, by [section 25(2)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028305) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 383: amended, on 15 June 2018, by [section 25(2)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028305) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Section 383(a): amended, on 25 June 1999, by [section 16](../1998/53-maritime-transport-amendment-act-1998.md#DLM426694) of the Maritime Transport Amendment Act 1998 (1998 No 53).
+- Section 383(b): amended, on 15 June 2018, by [section 25(3)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028305) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 383(b): amended, on 15 June 2018, by [section 25(3)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028305) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
@@ -10339,9 +10431,11 @@ Where any person has received compensation from the International Oil Pollution 
 
 #### 385 Levies on oil imports
 
-(1) For the purpose of complying with the requirements of Articles 10, 11, 12, 13, 14, and 15 of the Fund Convention, the Governor-General may from time to time, by Order in Council, impose a levy on oil carried by sea and landed from a ship in any port or oil transfer site in New Zealand (whether or not landed from a country outside New Zealand).
+(1) For the purpose of complying with the requirements of Articles 10, 12, 13, 14, and 15 of the Fund Convention, the Governor-General may, by Order in Council, impose a levy on oil carried by sea and landed from a ship in any port or oil transfer site in New Zealand (whether or not landed from a country outside New Zealand).
 
-(2) Without limiting anything in subsection (1), any such Order in Council may prescribe all or any of the following matters:
+(1A) For the purpose of complying with the requirements of Articles 10 to 15 of the Supplementary Fund Protocol, the Governor-General may, by Order in Council, impose a levy on oil carried by sea and landed from a ship in any port or oil transfer site in New Zealand (whether or not landed from a country outside New Zealand).
+
+(2) Without limiting anything in subsections (1) and (1A), an Order in Council under this section may prescribe all or any of the following matters:
 
 - (a) the rate of the levy, and the basis on which it is to be assessed in any one calendar year, whether for that year or the preceding calendar year or for any other calendar year:
 - (b) any additional rate of levy, and the basis on which it is to be assessed:
@@ -10353,6 +10447,15 @@ Where any person has received compensation from the International Oil Pollution 
 
 - (a) crude oil, namely, any liquid hydrocarbon mixture occurring naturally in the earth, whether or not treated to render it suitable for transportation; and includes crude oils from which certain distillate fractions have been removed (topped crudes) or to which certain distillate fractions have been added (spiked or reconstituted crudes):
 - (b) fuel oil, namely, heavy distillates or residues from crude oil, or blends of such materials, intended for use as a fuel for the production of heat or power of a quality equivalent to or heavier than the American Society for Testing and Materials’ Specification for Number Four Fuel Oil (Designation D396-69).
+
+<details><summary>Amendment history</summary>
+
+- Section 385(1): amended, on 15 June 2018, by [section 26(1)(a)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028306) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 385(1): amended, on 15 June 2018, by [section 26(1)(b)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028306) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 385(1A): inserted, on 15 June 2018, by [section 26(2)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028306) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Section 385(2): amended, on 15 June 2018, by [section 26(3)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028306) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
 
 <a id="DLM5693032"></a>
 
@@ -12792,6 +12895,40 @@ Notwithstanding anything in [section 282](#DLM337658),—
 (5) Where, before the repeal of the Shipping and Seamen Act 1952 by [section 202](#DLM336918), the Ministry or any officer of the Ministry had commenced an investigation under that Act or regulations made under that Act, the investigation may be continued and completed after the repeal of that Act as if the Director had commenced it.
 
 (6) References to the Maritime Safety Authority of New Zealand or the Director of Maritime Safety in any Act, regulation, rule, order, other enactment, agreement, deed, instrument, application, notice, or other document whatever in force at the commencement of this Act shall, unless the context otherwise requires, be read as references to the Authority continued by [section 429](#DLM338397) or the Director appointed or deemed to be appointed under [section 439](#DLM338836), as the case may require.
+
+<a id="LMS52918"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#LMS51722)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 15 June 2018, by [section 27](../2017/48-maritime-transport-amendment-act-2017.md#DLM7506127) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
+<a id="LMS52917"></a>
+
+## Part 1 Maritime Transport Amendment Act 2017
+
+<a id="LMS52914"></a>
+
+#### 1 Interpretation
+
+In this Part, **commencement date** means the date on which [Part 2](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028266) of the Maritime Transport Amendment Act 2017 comes into force under [section 2(1)](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028223) of that Act.
+
+<a id="LMS52915"></a>
+
+#### 2 Amendments apply to pollution damage occurring after commencement
+
+The amendments made by [Part 2](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028266) of the Maritime Transport Amendment Act 2017 apply in relation to pollution damage only if that damage is caused by or results from an escape or a discharge of oil from a ship that occurs on or after the commencement date.
+
+<a id="LMS52916"></a>
+
+#### 3 References to Maritime Transport (Fund Convention) Levies Order 1996
+
+Every reference in any enactment or document to the Maritime Transport (Fund Convention) Levies Order 1996 must, unless the context otherwise requires, be read as a reference to the [Maritime Transport (International Oil Pollution Compensation Levies) Order 1996](../../../secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225065).
 
 <a id="DLM339228"></a>
 
