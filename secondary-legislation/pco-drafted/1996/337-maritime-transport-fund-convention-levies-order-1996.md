@@ -1,5 +1,5 @@
 ---
-title: "Maritime Transport (Fund Convention) Levies Order 1996"
+title: "Maritime Transport (International Oil Pollution Compensation Levies) Order 1996"
 work: "secondary-legislation/pco-drafted/1996/337"
 number: "SR 1996/337"
 made: "1996-11-18"
@@ -8,11 +8,13 @@ gazetted: "1996-11-21"
 
 <a id="DLM225065"></a>
 
-# Maritime Transport (Fund Convention) Levies Order 1996
+# Maritime Transport (International Oil Pollution Compensation Levies) Order 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/337/en/2005-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/337/en/2018-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2005
+**Version as at:** 15 June 2018
+
+**Former title:** Maritime Transport (Fund Convention) Levies Order 1996
 
 Michael Hardie Boys, Governor-General
 
@@ -22,13 +24,19 @@ At Wellington this 18th day of November 1996
 
 Present:<br> His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry of Transport.
 
-Pursuant to [section 385](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338330) of the Maritime Transport Act 1994, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
+<details><summary>Amendment history</summary>
+
+- Order name: amended, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
+Pursuant to [section 385](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338330) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
 **Order**
 
@@ -36,9 +44,15 @@ Pursuant to [section 385](../../../act/public/1994/104-maritime-transport-act-19
 
 #### 1 Title and commencement
 
-(1) This order may be cited as the Maritime Transport (Fund Convention) Levies Order 1996.
+(1) This order may be cited as the Maritime Transport (International Oil Pollution Compensation Levies) Order 1996.
 
 (2) This order shall come into force on 20 February 1997.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1(1): amended, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
 
 <a id="DLM225070"></a>
 
@@ -46,24 +60,25 @@ Pursuant to [section 385](../../../act/public/1994/104-maritime-transport-act-19
 
 (1) In this order,—
 
-**Assembly** means the Assembly of the Fund
+**Assembly** means the Assembly of the International Oil Pollution Fund or the Supplementary Fund (as the case may be)
 
 **contributing oil** means oil carried by sea and landed from a ship in any port or oil transfer site in New Zealand (whether or not landed from a country outside New Zealand)
 
-**contributor** means a person liable to pay an annual levy under this order
+**contributor** means a person liable to pay a levy under this order
 
-**Director** means the Director of the Fund
+**Director** means the Director of the International Oil Pollution Fund or the Supplementary Fund (as the case may be)
 
-**the Fund** means the International Oil Pollution Compensation Fund established under Article 2 of the Fund Convention
+**Fund Convention** means the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992 (Articles 10, and 12 to 15 of the English text of which are set out in [Schedule 1](#DLM225602)) and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
-**the Fund Convention**—
-
-- (a) subject to paragraph (b), means the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992 (articles 10, and 12 to 15, of the English text of which are set out in the [Schedule](#DLM225602)), as from time to time amended by any later protocols, amendments, and revisions accepted or ratified by New Zealand:
-- (b) in relation to matters occurring, or obligations arising, before New Zealand became a party to the convention referred to in paragraph (a), means the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1971 (articles 10 to 15 of the English text of which were formerly set out in the [Schedule](#DLM225602)), as from time to time amended by any later protocols, amendments, and revisions accepted or ratified by New Zealand while New Zealand was a party to it
+**International Oil Pollution Fund** means the International Oil Pollution Compensation Fund established under Article 2 of the Fund Convention
 
 **oil** has the meaning given to that term by [section 385(3)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338330) of the Maritime Transport Act 1994
 
 **SDR** means the special drawing right as defined by the International Monetary Fund
+
+**Supplementary Fund** means the International Oil Pollution Compensation Supplementary Fund, 2003 established under Article 2 of the Supplementary Fund Protocol
+
+**Supplementary Fund Protocol** means the Protocol of 2003 to the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992 (Articles 10 to 15 of the English text of which are set out in [Schedule 2](#LMS51784)) and includes any subsequent protocol or amendment to, or revision of, that protocol accepted or ratified by New Zealand
 
 **ton**, in relation to oil, means a metric ton.
 
@@ -74,9 +89,16 @@ Pursuant to [section 385](../../../act/public/1994/104-maritime-transport-act-19
 
 <details><summary>Amendment history</summary>
 
+- Clause 2(1) **Assembly**: amended, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Clause 2(1) **contributor**: amended, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Clause 2(1) **contributor**: amended, on 9 September 1999, by [clause 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) of the Maritime Transport (Fund Convention) Levies Amendment Order 1999 (SR 1999/262).
-- Clause 2(1) **the Fund Convention**: substituted, on 9 September 1999, by [clause 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) of the Maritime Transport (Fund Convention) Levies Amendment Order 1999 (SR 1999/262).
+- Clause 2(1) **Director**: amended, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Clause 2(1) **Fund**: repealed, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Clause 2(1) **Fund Convention**: replaced, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Clause 2(1) **International Oil Pollution Fund**: inserted, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 - Clause 2(1) **relevant calendar years**: revoked, on 9 September 1999, by [clause 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) of the Maritime Transport (Fund Convention) Levies Amendment Order 1999 (SR 1999/262).
+- Clause 2(1) **Supplementary Fund**: inserted, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Clause 2(1) **Supplementary Fund Protocol**: inserted, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
@@ -94,18 +116,25 @@ Pursuant to [section 385](../../../act/public/1994/104-maritime-transport-act-19
 
 <a id="DLM225096"></a>
 
-#### 4 Annual contribution
+#### 4 Levies payable as annual contributions to International Oil Pollution Fund and Supplementary Fund
 
-(1) A person is liable to pay an annual contribution to the Fund in respect of a calendar year if, in that year, the person received, in total,—
+(1) A person is liable to pay an annual contribution to the International Oil Pollution Fund in respect of a calendar year if, in that year, the person received, in total,—
 
 - (a) more than 150 000 tons of contributing oil; or
 - (b) a quantity of contributing oil that, when aggregated with the quantity of contributing oil in total received by any associated person or persons in that year, was more than 150 000 tons.
 
-(2) The amount of the annual contribution payable in respect of a calendar year by a person liable to pay it under subclause (1)(b) must be calculated in respect of the actual quantity of contributing oil received by the person in that year.
+(1A) A person is liable to pay an annual contribution to the Supplementary Fund in respect of a calendar year if, in that year, the person received, in total,—
 
-(3) The amount of a person's annual contribution must be calculated by the Director, on the basis of the total amount of contributions to be levied decided by the Assembly, in accordance with Article 12 of the Fund Convention.
+- (a) more than 150,000 tons of contributing oil; or
+- (b) a quantity of contributing oil that, when aggregated with the quantity of contributing oil in total received by any associated person or persons in that year, was more than 150,000 tons.
 
-(4) On receiving an invoice from the Director, a person liable to pay an annual contribution to the Fund must pay the amount specified in the invoice directly to the Fund, in accordance with the terms, and by the due date, specified in the invoice.
+(2) The amount of the annual contribution payable in respect of a calendar year by a person liable to pay it under subclause (1)(b) or (1A)(b) must be calculated in respect of the actual quantity of contributing oil received by the person in that year.
+
+(3) The amount of a person's annual contribution payable under subclause (1) must be calculated by the Director, on the basis of the total amount of contributions to be levied decided by the Assembly, in accordance with Article 12 of the Fund Convention.
+
+(3A) The amount of the annual contribution payable under subclause (1A) must be calculated by the Director, on the basis of the total amount of contributions to be levied decided by the Assembly, in accordance with Article 11 of the Supplementary Fund Protocol.
+
+(4) On receiving an invoice from the Director of the International Oil Pollution Fund or the Supplementary Fund (as the case may be), a person liable to pay an annual contribution to the International Oil Pollution Fund or the Supplementary Fund (as the case may be) must pay the amount specified in the invoice directly to that fund, in accordance with the terms, and by the due date, specified in the invoice.
 
 (5) An annual contribution is payable—
 
@@ -115,6 +144,13 @@ Pursuant to [section 385](../../../act/public/1994/104-maritime-transport-act-19
 <details><summary>Amendment history</summary>
 
 - Clause 4: substituted, on 9 September 1999, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) of the Maritime Transport (Fund Convention) Levies Amendment Order 1999 (SR 1999/262).
+- Clause 4 heading: replaced, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Clause 4(1): amended, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Clause 4(1A): inserted, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Clause 4(2): amended, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Clause 4(3): amended, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Clause 4(3A): inserted, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+- Clause 4(4): amended, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
 
 </details>
 
@@ -122,9 +158,15 @@ Pursuant to [section 385](../../../act/public/1994/104-maritime-transport-act-19
 
 #### 5 Interest for late payment
 
-(1) If any initial levy or annual levy payable by a contributor remains unpaid after the date when it became due for payment, the contributor shall be liable to pay to the Fund, in addition to the levy outstanding, an amount of interest calculated in accordance with subclause (2).
+(1) If any amount of levy payable by a contributor remains unpaid after the date when it became due for payment, the contributor shall be liable to pay to the International Oil Pollution Fund or the Supplementary Fund (as the case may be), in addition to the levy outstanding, an amount of interest calculated in accordance with subclause (2).
 
 (2) The amount of interest payable shall be calculated on the unpaid levy from the date on which payment is due at an annual rate which for each period of 12 months from 1 February in any year shall be 2% higher than the lowest London clearing bank base rate prevailing on 1 February in that year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(1): amended, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
 
 <a id="DLM225099"></a>
 
@@ -149,11 +191,11 @@ Any bank charges that arise in connection with the payment of any levy under thi
 
 <a id="DLM225602"></a>
 
-## Schedule Articles 10, 12 to 15 of the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992
+## Schedule 1 Articles 10, 12 to 15 of the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 9 September 1999, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) of the Maritime Transport (Fund Convention) Levies Amendment Order 1999 (SR 1999/262).
+- Schedule 1: substituted, on 9 September 1999, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) of the Maritime Transport (Fund Convention) Levies Amendment Order 1999 (SR 1999/262).
 
 </details>
 
@@ -226,89 +268,97 @@ Any bank charges that arise in connection with the payment of any levy under thi
 - (3) For the purposes of ascertaining who are, at any given time, the persons liable to contribute to the Fund in accordance with article 10, paragraph 1, and of establishing, where applicable, the quantities of oil to be taken into account for any such person when determining the amount of his contribution, the list shall be *prima facie* evidence of the facts stated therein.
 - (4) Where a Contracting State does not fulfil its obligations to submit to the Director the communication referred to in paragraph 2 and this results in a financial loss for the Fund, that Contracting State shall be liable to compensate the Fund for such loss. The Assembly shall, on the recommendation of the Director, decide whether such compensation shall be payable by that Contracting State.
 
+<a id="LMS51784"></a>
+
+## Schedule 2 Articles 10 to 15 of the Protocol of 2003 to the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 15 June 2018, by [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
+<a id="LMS51774"></a>
+
+#### *Article 10*
+
+- (1.) Annual contributions to the Supplementary Fund shall be made in respect of each Contracting State by any person who, in the calendar year referred to in article 11, paragraph 2(a) or (b), has received in total quantities exceeding 150,000 tons:
+  - (a) in the ports or terminal installations in the territory of that State contributing oil carried by seas to such ports or terminal installations; and
+  - (b) in any installations situated in the territory of that Contracting State contributing oil which has been carried by sea and discharged in a port or terminal installation of a non-Contracting State, provided that contributing oil shall only be taken into account by virtue of this sub-paragraph on first receipt in a Contracting State after its discharge in that non-Contracting State.
+- (2.) The provisions of article 10, paragraph 2, of the 1992 Fund Convention shall apply in respect of the obligation to pay contributions to the Supplementary Fund.
+
+<a id="LMS51777"></a>
+
+#### *Article 11*
+
+- (1.) With a view to assessing the amount of annual contributions due, if any, and taking account of the necessity to maintain sufficient liquid funds, the Assembly shall for each calendar year make an estimate in the form of a budget of:
+  - (i) **Expenditure**
+    - (a) costs and expenses of the administration of the Supplementary Fund in the relevant year and any deficit from operations in preceding years;
+    - (b) payments to be made by the Supplementary Fund in the relevant year for the satisfaction of claims against the Supplementary Fund due under article 4, including repayments on loans previously taken by the Supplementary Fund for the satisfaction of such claims;
+  - (ii) **Income**
+    - (a) surplus funds from operations in preceding years, including any interest;
+    - (b) annual contributions, if required to balance the budget;
+    - (c) any other income.
+- (2.) The Assembly shall decide the total amount of contributions to be levied. On the basis of that decision, the Director of the Supplementary Fund shall, in respect of each Contracting State, calculate for each person referred to in article 10, the amount of that person’s annual contribution.
+  - (a) in so far as the contribution is for the satisfaction of payments referred to in paragraph 1(i)(a) on the basis of a fixed sum for each ton of contributing oil received in the relevant State by such person during the preceding calendar year; and
+  - (b) in so far as the contribution is for the satisfaction of payments referred to in paragraph 1(i)(b) on the basis of a fixed sum for each ton of contributing oil received by such person during the calendar year preceding that in which the incident in question occurred, provided that State was a Contracting State to this Protocol at the date of the incident.
+- (3.) The sums referred to in paragraph 2 shall be arrived at by dividing the relevant total amount of contributions required by the total amount of contributing oil received in all Contracting States in the relevant year.
+- (4.) The annual contribution shall be due on the date to be laid down in the Internal Regulations of the Supplementary Fund. The Assembly may decide on a different date of payment.
+- (5.) The Assembly may decide, under conditions to be laid down in the Financial Regulations of the Supplementary Fund, to make transfers between funds received in accordance with paragraph 2(a) and funds received in accordance with paragraph 2(b).
+
+<a id="LMS51778"></a>
+
+#### *Article 12*
+
+- (1.) The provisions of article 13 of the 1992 Fund Convention shall apply to contributions to the Supplementary Fund.
+- (2.) A Contracting State itself may assume the obligation to pay contributions to the Supplementary Fund in accordance with the procedure set out in article 14 of the 1992 Fund Convention.
+
+<a id="LMS51779"></a>
+
+#### *Article 13*
+
+- (1.) Contracting States shall communicate to the Director of the Supplementary Fund information on oil receipts in accordance with article 15 of the 1992 Fund Convention provided, however, that communications made to the Director of the 1992 Fund under article 15, paragraph 2, of the 1992 Fund Convention shall be deemed to have been made also under this Protocol.
+- (2.) Where a Contracting State does not fulfil its obligations to submit the communication referred to in paragraph 1 and this results in a financial loss for the Supplementary Fund, that Contracting State shall be liable to compensate the Supplementary Fund for such loss. The Assembly shall, on the recommendation of the Director of the Supplementary Fund, decide whether such compensation shall be payable by that Contracting State.
+
+<a id="LMS51780"></a>
+
+#### *Article 14*
+
+- (1.) Notwithstanding article 10, for the purposes of this Protocol there shall be deemed to be a minimum receipt of 1 million tons of contributing oil in each Contracting State.
+- (2.) When the aggregate quantity of contributing oil received in a Contracting State is less than 1 million tons, the Contracting State shall assume the obligations that would be incumbent under this Protocol on any person who would be liable to contribute to the Supplementary Fund in respect of oil received within the territory of that State in so far as no liable person exists for the aggregated quantity of oil received.
+
+<a id="LMS51781"></a>
+
+#### *Article 15*
+
+- (1.) If in a Contracting State there is no person meeting the conditions of article 10, that Contracting State shall for the purposes of this Protocol inform the Director of the Supplementary Fund thereof.
+- (2.) No compensation shall be paid by the Supplementary Fund for pollution damage in the territory, territorial sea or exclusive economic zone or area determined in accordance with article 3(a)(ii), of this Protocol, of a Contracting State in respect of a given incident or for preventive measures, wherever taken, to prevent or minimize such damage, until the obligations to communicate to the Director of the Supplementary Fund according to article 13, paragraph 1 and paragraph 1 of this article have been complied with in respect of that Contracting State for all years prior to the occurrence of that incident. The Assembly shall determine in the Internal Regulations the circumstances under which a Contracting State shall be considered as having failed to comply with its obligations.
+- (3.) Where compensation has been denied temporarily in accordance with paragraph 2, compensation shall be denied permanently in respect of that incident if the obligations to communicate to the Director of the Supplementary Fund under article 13, paragraph 1 and paragraph 1 of this article, have not been complied with within one year after the Director of the Supplementary Fund has notified the Contracting State of its failure to report.
+- (4.) Any payments of contributions due to the Supplementary Fund shall be set off against compensation due to the debtor, or the debtor’s agents.
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 November 1996.
 
-**Maritime Transport (Fund Convention) Levies Amendment Order 1999**
-
-Sian Elias, Administrator of the Government
-
-**Order in Council**
-
-At Wellington this 9th day of August 1999
-
-Present:<br>Her Excellency the Administrator of the Government in Council
-
-Pursuant to section 385 of the Maritime Transport Act 1994, Her Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, makes the following order.
-
-**Order**
-
-#### 1 Title and commencement
-
-(1) This order may be cited as the Maritime Transport (Fund Convention) Levies Amendment Order 1999, and is part of the [Maritime Transport (Fund Convention) Levies Order 1996](#DLM225065) (SR 1996/337) (“the principal order”).
-
-(2) This order comes into force on the 28th day after the date of its notification in the *Gazette*.
-
-#### 3 Initial levy
-
-(1) *Amendment(s) incorporated in the order(s).*
-
-(2) Subclause (1) does not affect the liability of any person who—
-
-- (a) was required by the former clause 3(3) of the principal order to pay any amount not later than 20 May 1997; and
-- (b) immediately before the commencement of this order, had failed or refused to pay the amount (or any part of it).
-
-Marie Shroff,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 12 August 1999.
-
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Maritime Transport (Fund Convention) Levies Order 1996. The reprint incorporates all the amendments to the order as at 1 July 2005, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maritime Transport (Fund Convention) Levies Order 1996 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Maritime Transport Amendment Act 2017 (2017 No 48): [section 29(1)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313)
 
 Maritime Transport Amendment Act 2004 (2004 No 98): [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600)
 
