@@ -2,6 +2,7 @@
 title: "Maritime Transport (Fund Convention) Levies Amendment Order 1999"
 work: "secondary-legislation/pco-drafted/1999/262"
 number: "SR 1999/262"
+made: "1999-08-09"
 gazetted: "1999-08-12"
 ---
 
@@ -9,11 +10,21 @@ gazetted: "1999-08-12"
 
 # Maritime Transport (Fund Convention) Levies Amendment Order 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/262/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/262/en/2018-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 June 2018
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This order is administered in the Ministry of Transport
 
-PURSUANT to section [385](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338330) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), Her Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, makes the following order.
+<details><summary>Amendment history</summary>
+
+- Maritime Transport (Fund Convention) Levies Amendment Order 1999: revoked, on 15 June 2018, by [section 29(2)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313) of the Maritime Transport Amendment Act 2017 (2017 No 48).
+
+</details>
+
+PURSUANT to [section 385](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338330) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), Her Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, makes the following order.
 
 <a id="DLM291161"></a>
 
@@ -27,26 +38,26 @@ PURSUANT to section [385](../../../act/public/1994/104-maritime-transport-act-19
 
 #### 2 Interpretation
 
-(1) Clause [2(1)](../1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225070) of the principal order is amended by omitting from the definition of “contributor” the words “an initial levy or”.
+(1) [Clause 2(1)](../1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225070) of the principal order is amended by omitting from the definition of “contributor” the words “an initial levy or”.
 
-(2) Clause [2(1)](../1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225070) of the principal order is amended by revoking the definition of **the Fund Convention**, and substituting the following definition:
+(2) [Clause 2(1)](../1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225070) of the principal order is amended by revoking the definition of **the Fund Convention**, and substituting the following definition:
 
 > **the Fund Convention**—
 >
 > - (a) Subject to paragraph (b), means the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992 (articles 10, and 12 to 15 of the English text of which are set out in the Schedule), as from time to time amended by any later protocols, amendments, and revisions accepted or ratified by New Zealand.
 > - (b) In relation to matters occurring, or obligations arising, before New Zealand became a party to the convention referred to in paragraph (a), means the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1971 (articles 10 to 15 of the English text of which were formerly set out in the Schedule), as from time to time amended by any later protocols, amendments, and revisions accepted or ratified by New Zealand while New Zealand was a party to it:.
 
-(3) Clause [2(1)](../1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225070) of the principal order is amended by revoking the definition of **relevant calendar years**.
+(3) [Clause 2(1)](../1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225070) of the principal order is amended by revoking the definition of **relevant calendar years**.
 
 <a id="DLM291166"></a>
 
 #### 3 Initial levy
 
-(1) Clause [3](../1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225094) of the principal order is revoked.
+(1) [Clause 3](../1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225094) of the principal order is revoked.
 
-(2) Subclause [(1)](#DLM291166) does not affect the liability of any person who—
+(2) Subclause (1) does not affect the liability of any person who—
 
-- (a) Was required by the former clause [3(3)](../1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225094) of the principal order to pay any amount not later than 20 May 1997; and
+- (a) Was required by the former [clause 3(3)](../1996/337-maritime-transport-fund-convention-levies-order-1996.md#DLM225094) of the principal order to pay any amount not later than 20 May 1997; and
 - (b) Immediately before the commencement of this order, had failed or refused to pay the amount (or any part of it).
 
 <a id="DLM291167"></a>
@@ -81,7 +92,7 @@ The principal order is amended by revoking the Schedule and substituting the sch
 
 <a id="DLM291170"></a>
 
-## Schedule Articles [10](#DLM291172), [12 to 15](#DLM291174) of the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992
+## Schedule Articles 10, 12 to 15 of the International Convention on the Establishment of an International Fund for Compensation for Oil Pollution Damage, 1992
 
 <a id="DLM291171"></a>
 
@@ -91,7 +102,7 @@ The principal order is amended by revoking the Schedule and substituting the sch
 
 #### Article 10 Contributions
 
-(1) Annual contributions to the Fund shall be made in respect of each Contracting State by any person who, in the calendar year referred to in article 12, paragraph [2(a)](#DLM291174) or [(b)](#DLM291174), has received in total quantities exceeding 150,000 tons:
+(1) Annual contributions to the Fund shall be made in respect of each Contracting State by any person who, in the calendar year referred to in article 12, paragraph 2(a) or (b), has received in total quantities exceeding 150,000 tons:
 
 - (a) in the ports or terminal installations in the territory of that State contributing oil carried by sea to such ports or terminal installations: and
 
@@ -99,7 +110,7 @@ in any installations situated in the territory of that Contracting State contrib
 
 (2)
 
-- (a) For the purposes of paragraph [1](#DLM291172), where the quantity of contributing oil received in the territory of a Contracting State by any person in a calendar year when aggregated with the quantity of contributing oil received in the same Contracting State in that year by any associated person or persons exceeds 150,000 tons, such person shall pay contributions in respect of the actual quantity received by him notwithstanding that that quantity did not exceed 150,000 tons.
+- (a) For the purposes of paragraph 1, where the quantity of contributing oil received in the territory of a Contracting State by any person in a calendar year when aggregated with the quantity of contributing oil received in the same Contracting State in that year by any associated person or persons exceeds 150,000 tons, such person shall pay contributions in respect of the actual quantity received by him notwithstanding that that quantity did not exceed 150,000 tons.
 - (b) *Associated person* means any subsidiary or commonly controlled entity. The question whether a person comes within this definition shall be determined by the national law of the State concerned.
 
 <a id="DLM291173"></a>
@@ -125,10 +136,10 @@ in any installations situated in the territory of that Contracting State contrib
 
 (2) The Assembly shall decide the total amount of contributions to be levied. On the basis of that decision, the Director shall, in respect of each Contracting State, calculate for each person referred to in article 10 the amount of his annual contribution:
 
-- (a) in so far as the contribution is for the satisfaction of payments referred to in paragraph [1(i)(a)](#DLM291174) and [(b)](#DLM291174) on the basis of a fixed sum for each ton of contributing oil received in the relevant State by such person during the preceding calendar year; and
-- (b) in so far as the contribution is for the satisfaction of payments referred to in paragraph [1(i)(c)](#DLM291174) of this article on the basis of a fixed sum for each ton of contributing oil received by such person during the calendar year preceding that in which the incident in question occurred, provided that the State was a Party to this Convention at the date of the incident.
+- (a) in so far as the contribution is for the satisfaction of payments referred to in paragraph 1(i)(a) and (b) on the basis of a fixed sum for each ton of contributing oil received in the relevant State by such person during the preceding calendar year; and
+- (b) in so far as the contribution is for the satisfaction of payments referred to in paragraph 1(i)(c) of this article on the basis of a fixed sum for each ton of contributing oil received by such person during the calendar year preceding that in which the incident in question occurred, provided that the State was a Party to this Convention at the date of the incident.
 
-(3) The sums referred to in paragraph [2](#DLM291174) above shall be arrived at by dividing the relevant total amount of contributions required by the total amount of contributing oil received in all Contracting States in the relevant year.
+(3) The sums referred to in paragraph 2 above shall be arrived at by dividing the relevant total amount of contributions required by the total amount of contributing oil received in all Contracting States in the relevant year.
 
 (4) The annual contribution shall be due on the date to be laid down in the Internal Regulations of the Fund. The Assembly may decide on a different date of payment.
 
@@ -148,11 +159,11 @@ in any installations situated in the territory of that Contracting State contrib
 
 #### Article 14
 
-(1) Each Contracting State may at the time when it deposits its instrument of ratification or accession or at any time thereafter declare that it assumes itself obligations that are incumbent under this Convention on any person who is liable to contribute to the Fund in accordance with article 10, paragraph [1](#DLM291172), in respect of oil received within the territory of that State. Such declaration shall be made in writing and shall specify which obligations are assumed.
+(1) Each Contracting State may at the time when it deposits its instrument of ratification or accession or at any time thereafter declare that it assumes itself obligations that are incumbent under this Convention on any person who is liable to contribute to the Fund in accordance with article 10, paragraph 1, in respect of oil received within the territory of that State. Such declaration shall be made in writing and shall specify which obligations are assumed.
 
-(2) Where a declaration under paragraph [1](#DLM291176) is made to the entry into force of this Convention in accordance with article 40, it shall be deposited with the Secretary-General of the Organization who shall after the entry into force of the Convention communicate the declaration to the Director.
+(2) Where a declaration under paragraph 1 is made to the entry into force of this Convention in accordance with article 40, it shall be deposited with the Secretary-General of the Organization who shall after the entry into force of the Convention communicate the declaration to the Director.
 
-(3) A declaration under paragraph [1](#DLM291176) which is made after the entry into force of this Convention shall be deposited with the Director.
+(3) A declaration under paragraph 1 which is made after the entry into force of this Convention shall be deposited with the Director.
 
 (4) A declaration made in accordance with this article may be withdrawn by the relevant State giving notice thereof in writing to the Director. Such notification shall take effect three months after the Director's receipt thereof.
 
@@ -164,11 +175,11 @@ in any installations situated in the territory of that Contracting State contrib
 
 (1) Each Contracting State shall ensure that any person who receives contributing oil within its territory in such quantities that he is liable to contribute to the Fund appears on a list to be established and kept up to date by the Director in accordance with the subsequent provisions of this article.
 
-(2) For the purposes set out in paragraph [1](#DLM291177), each Contracting State shall communicate, at a time and in the manner to be prescribed in the Internal Regulations, to the Director the name and address of any person who in respect of that State is liable to contribute to the Fund pursuant to article 10, as well as data on the relevant quantities of contributing oil received by any such person during the preceding calendar year.
+(2) For the purposes set out in paragraph 1, each Contracting State shall communicate, at a time and in the manner to be prescribed in the Internal Regulations, to the Director the name and address of any person who in respect of that State is liable to contribute to the Fund pursuant to article 10, as well as data on the relevant quantities of contributing oil received by any such person during the preceding calendar year.
 
 (3) For the purposes of ascertaining who are, at any given time, the persons liable to contribute to the Fund in accordance with article 10, paragraph 1, and of establishing, where applicable, the quantities of oil to be taken into account for any such person when determining the amount of his contribution, the list shall be *prima facie* evidence of the facts stated therein.
 
-(4) Where a Contracting State does not fulfil its obligations to submit to the Director the communication referred to in paragraph [2](#DLM291177) and this results in a financial loss for the Fund, that Contracting State shall be liable to compensate the Fund for such loss. The Assembly shall, on the recommendation of the Director, decide whether such compensation shall be payable by that contracting State.
+(4) Where a Contracting State does not fulfil its obligations to submit to the Director the communication referred to in paragraph 2 and this results in a financial loss for the Fund, that Contracting State shall be liable to compensate the Fund for such loss. The Assembly shall, on the recommendation of the Director, decide whether such compensation shall be payable by that contracting State.
 
 MARIE SHROFF,
 
@@ -192,6 +203,20 @@ The 1992 convention, which replaces a predecessor arrived at in 1971,—
 
 • imposes on contracting states liability for losses incurred by the fund as a result of failures by contracting states to submit data on persons liable to contribute to the fund.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 August 1999.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Maritime Transport (Fund Convention) Levies Amendment Order 1999 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Maritime Transport Amendment Act 2017 (2017 No 48): [section 29(2)](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md#DLM7028313)
