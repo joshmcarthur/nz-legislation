@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 18 June 2018
 
 **Assent:** 20 December 1994
 
@@ -124,7 +124,7 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 
 **award** is defined in [section 130(6)](#DLM355677) for the purposes of that section
 
-**bank** is defined in section 157(10) for the purposes of that section
+**bank** is defined in [section 157(10)](#DLM356984) for the purposes of that section
 
 **bank account** means, for a person, the identifying number of an account—
 
@@ -209,7 +209,7 @@ as the context requires
 
 **co-operative company**, in [section 64](#DLM351818), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**Corporation** is defined in section 82(9) for the purposes of that section
+**Corporation** is defined in [section 82(9)](#DLM352455) for the purposes of that section
 
 **correct tax position** means the correct tax position established under 1 or more tax laws
 
@@ -263,7 +263,7 @@ as the context requires
 
 **discovery obligation** means an order of a court or Taxation Review Authority, or notice of discovery in proceedings before a court or Authority, requiring the disclosure of information to the Commissioner in relation to proceedings before the court or Authority
 
-**discretion** is defined in section 91B for the purposes of [Part 5A](#DLM353678)
+**discretion** is defined in [section 91B](#DLM353682) for the purposes of [Part 5A](#DLM353678)
 
 **disposition**, in [section 65](#DLM351823), has a meaning corresponding to paragraph (e) of the definition of dispose in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -309,7 +309,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **duty of the Commissioner** is defined in [section 81(8)](#DLM352409) for the purposes of section 81
 
-**earnings related compensation** is defined in section 82(9) for the purposes of that section
+**earnings related compensation** is defined in [section 82(9)](#DLM352455) for the purposes of that section
 
 **employee** is defined in [section 46(7)](#DLM351398) for the purposes of that section
 
@@ -478,7 +478,7 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **officer of the department** includes any person employed in the service of the department and any person employed in the service of the Government of any overseas country or territory who is for the time being attached or seconded to the department
 
-**offshore payment** is defined in section 21(8) for the purposes of that section
+**offshore payment** is defined in [section 21(8)](#DLM350437) for the purposes of that section
 
 **offshore person** means,—
 
@@ -544,7 +544,7 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 - (b) the payment is the largest payment derived by the employee in the pay period, if the employee derives payments in the period from 2 or more employers:
 - (c) the payment is derived in the pay period and is of the same amount as another payment that the employee chooses, if the employee derives payments in the period from 2 or more employers and 2 or more of the payments are of the same amount
 
-**private dwelling** is defined in section 16(7) for the purposes of that section
+**private dwelling** is defined in [section 16(7)](#DLM350182) for the purposes of that section
 
 **proceedings** means proceedings commenced before a hearing authority under [Part 8](#DLM355624) or [Part 8A](#DLM355922); and includes a document that a tax law requires to be filed with a hearing authority, or to be served on a person, in connection with the proceedings
 
@@ -584,7 +584,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **record**—
 
-- (a) is defined in section 152(18) for the purposes of that section:
+- (a) is defined in [section 152(18)](#DLM356959) for the purposes of that section:
 - (b) is defined in [section 22(7)](#DLM350462) for the purposes of that section and [section 26](#DLM350752)
 
 **record holder** is defined in [section 220(18)](#DLM359096) for the purposes of that section and [section 26](#DLM350752)
@@ -690,7 +690,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
   - (vi) interest imposed under [Part 7](#DLM354985):
   - (vii) subject to paragraph (b), a civil penalty:
   - (viii) an amount of short payment under [Part 3](../2006/40-kiwisaver-act-2006.md#DLM379029), subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
-  - (ix) financial support (as defined in section 2(1) of the Child Support Act 1991):
+  - (ix) financial support (as defined in [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991):
   - (x) an end-of-year repayment obligation or an overseas-based repayment obligation (as those terms are defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011):
   - (xi) a tax credit under [section 41A](#DLM351302):
   - (xii) is a tax prescribed in [section 173D](#DLM357939):
@@ -801,7 +801,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **tax to pay** is defined in [section 139B](#DLM356138)
 
-**taxation law** is defined in section 91B for the purposes of [Part 5A](#DLM353678)
+**taxation law** is defined in [section 91B](#DLM353682) for the purposes of [Part 5A](#DLM353678)
 
 **Taxation Review Authority**, or **Authority**, means a Taxation Review Authority established or continued in existence under the [Taxation Review Authorities Act 1994](165-taxation-review-authorities-act-1994.md#DLM347443)
 
@@ -5905,7 +5905,7 @@ unadjusted business net × year days ÷ income year days.
 
 (3) In the case of partners,—
 
-- (a) if the partnership of the partner is a limited partnership registered under the [Limited Partnerships Act 2008](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185002) or is a partnership that would carry on a business in New Zealand ignoring [section HG 2](../2007/97-income-tax-act-2007.md#DLM1185059) of the Income Tax Act 2007, then the partners must make a joint return of income that includes—
+- (a) if the partnership of the partner is a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100) or is a partnership that would carry on a business in New Zealand ignoring [section HG 2](../2007/97-income-tax-act-2007.md#DLM1185059) of the Income Tax Act 2007, then the partners must make a joint return of income that includes—
   - (i) the total amount of income derived by the partners as members of the partnership; and
   - (ii) the partners’ partnership shares in the income; and
   - (iii) a summary of the deductions of each partner:
@@ -9129,8 +9129,8 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (d) communicating to any officer, being an employee of Statistics New Zealand, any information, being information—
   - (i) which that officer is authorised by that department to receive; and
   - (ii) which the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that officer to carry out any official duty lawfully imposed on the officer by the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md):
-- (e) communicating to any officer, being an employee of the Treasury (as defined in section 2 of the Public Finance Act 1989), any information, being information—
-  - (i) which that officer is authorised by the Secretary (as defined in section 2 of the Public Finance Act 1989) to receive; and
+- (e) communicating to any officer, being an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information, being information—
+  - (i) which that officer is authorised by the Secretary (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) to receive; and
   - (ii) which the Commissioner considers is not undesirable to disclose and is essential to enable that officer to carry out any duty lawfully conferred on that officer relating to the preparation of taxation revenue forecasts:
 - (eb) communicating to a person who is an employee of the Department of Internal Affairs or the Ministry of Health information that—
   - (i) the person is authorised by the department or Ministry to receive; and
@@ -16339,7 +16339,7 @@ A disputant is entitled to challenge a disputable decision that is not an assess
   - (i) the PAYE rules; or
   - (ii) the provisional tax rules; or
   - (iii) any of [sections CD 15](../2007/97-income-tax-act-2007.md#DLM1512572), [CD 19](../2007/97-income-tax-act-2007.md#DLM1512588), [HD 2](../2007/97-income-tax-act-2007.md#DLM1517382), [HD 3(2)](../2007/97-income-tax-act-2007.md#DLM1517384), [HD 5(4)](../2007/97-income-tax-act-2007.md#DLM1517388), [HD 15](../2007/97-income-tax-act-2007.md#DLM1517413), [HD 24](../2007/97-income-tax-act-2007.md#DLM1517442), [HD 26 to HD 29](../2007/97-income-tax-act-2007.md#DLM1517447), [LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [LJ 1 to LJ 7](../2007/97-income-tax-act-2007.md#DLM1518100), [RD 3](../2007/97-income-tax-act-2007.md#DLM1519941), [RM 2 to RM 4](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 and [sections 33](#DLM351027), [89](#DLM353134), [92A](#DLM354426), [139](#DLM356112) (insofar as it applies to unpaid tax for periods before 1 April 1997) and [184](#DLM358785) of the Tax Administration Act 1994; or
-  - (iv) any of [sections 21 to 23](#DLM350437), [34B](#DLM1189134), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [88](#DLM353130), [89C](#DLM353145), [89K](#DLM353191), [89L](#DLM353304), [89M](#DLM353308), [89N(1)(c)(viii)](#DLM353314) and (3), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113](#DLM354948), [114](#DLM354955), [120A to 120U](#DLM354989), [138I(2B)](#DLM355965), [138N](#DLM355994), [139B](#DLM356138), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM356984), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), [183F](#DLM358771), and [225B](#DLM1265215) of this Act; or
+  - (iv) any of [sections 21 to 23](#DLM350437), [34B](#DLM1189134), [36 to 46](#DLM351127), [58](#DLM351594), [62](#DLM351815), [63](#DLM351816), [78B](#DLM1258167), [78C](#DLM1261613), [80](#DLM352124), [88](#DLM353130), [89C](#DLM353145), [89K](#DLM353191), [89L](#DLM353304), [89M](#DLM353308), [89N(1)(c)(viii) and (3)](#DLM353314), [92](#DLM354189), [106](#DLM354673), [107](#DLM354680), [108A](#DLM354908), [108B](#DLM354915), [109](#DLM354925), [110](#DLM354929), [111](#DLM354936), [113](#DLM354948), [114](#DLM354955), [120A to 120U](#DLM354989), [138I(2B)](#DLM355965), [138N](#DLM355994), [139B](#DLM356138), [142A](#DLM356659), [142C](#DLM356671), [146](#DLM356920), [150A](#DLM356942), [157](#DLM356984), [160](#DLM357425), [166](#DLM357448), [166B](#DLM1265118), [167](#DLM357456), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), [177A to 177D](#DLM358350), [183A](#DLM358729), [183D](#DLM358762), [183F](#DLM358771), and [225B](#DLM1265215) of this Act; or
   - (ivb) any of [Parts 1 to 3](../2006/40-kiwisaver-act-2006.md#DLM378377) of the KiwiSaver Act 2006; or
   - (v) any of [Parts 4](../1985/141-goods-and-services-tax-act-1985.md#DLM84330), [6](../1985/141-goods-and-services-tax-act-1985.md#DLM84516), [7](../1985/141-goods-and-services-tax-act-1985.md#DLM84559) and [11](../1985/141-goods-and-services-tax-act-1985.md#DLM85280) (other than [section 76](../1985/141-goods-and-services-tax-act-1985.md#DLM85289)) of the Goods and Services Tax Act 1985—
 
@@ -18218,7 +18218,8 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 <details><summary>Amendment history</summary>
 
-- Section 142AB: inserted, on 1 April 2018 (not yet in force), by [section 359](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175803) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 142AB: inserted, on 1 April 2018, by [section 359](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175803) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 142AB: so far as it relates to goods and services tax, brought into force, on 18 June 2018, by [clause 2](../../../secondary-legislation/pco-drafted/2018/73-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2018.md#LMS40506) of the Taxation (New Due Date for New and Increased Assessments) Commencement Order 2018 (LI 2018/73).
 
 </details>
 
@@ -21262,7 +21263,7 @@ If a double tax agreement exempts from tax any income derived before the date of
 - (b) a refund allowed under [section 41A](#DLM351302):
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
-- (e) financial support, as defined in section 2 of the Child Support Act 1991:
+- (e) financial support, as defined in [section 2](../1991/142-child-support-act-1991.md#DLM253157) of the Child Support Act 1991:
 - (f) a repayment obligation, as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, if the borrower has chosen to receive a refund under [section 132](../2011/62-student-loan-scheme-act-2011.md#DLM3885563) of that Act.
 
 (6) This section applies to the direct crediting of a type of tax once an Order in Council has been promulgated specifying the date from which the type of tax may be refunded by direct credit.
@@ -23798,6 +23799,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Taxation (New Due Date for New and Increased Assessments) Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/73-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2018.md#LMS40502) (LI 2018/73)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [Part 3](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175609)
 
