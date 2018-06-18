@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # Land Transport (Infringement and Reminder Notices) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/111/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/111-land-transport-infringement-and-reminder-notices-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/111/en/2018-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 18 June 2018
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,13 +22,13 @@ At Wellington this 5th day of June 2012
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the Land Transport Act 1998, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -48,7 +48,27 @@ These regulations come into force on 1 August 2012.
 
 #### 3 Infringement offences
 
-An infringement notice in respect of an infringement offence, other than a moving vehicle offence, a special vehicle lane offence, an overloading offence, a toll offence, or a stationary vehicle offence, must be in the form set out in [Schedule 1](#DLM4506513).
+An infringement notice in respect of an infringement offence, other than a public transport service offence, a moving vehicle offence, a special vehicle lane offence, an overloading offence, a toll offence, or a stationary vehicle offence, must be in the form set out in [Schedule 1](#DLM4506513).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: amended, on 18 June 2018, by [regulation 4](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38362) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
+
+</details>
+
+<a id="LMS52797"></a>
+
+#### 3A Public transport service offences
+
+(1) An infringement notice for a public transport service offence must be in the form set out in [Schedule 1A](#LMS52924).
+
+(2) In these regulations, **public transport service offence** means an offence against [section 79M(2)](../../../act/public/1998/110-land-transport-act-1998.md#DLM434870) of the Land Transport Act 1998.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 18 June 2018, by [regulation 5](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38365) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
+
+</details>
 
 <a id="DLM4506543"></a>
 
@@ -86,9 +106,15 @@ An infringement notice for a toll offence must be in the form set out in [Schedu
 
 #### 9 Reminder notice
 
-(1) If an infringement notice is issued in a form set out in [Schedule 1](#DLM4506513), [2](#DLM4506515), [3](#DLM4506520), [4](#DLM4506522), or [8](#DLM4506517), a reminder notice must be in the form set out in [Schedule 5](#DLM4506531).
+(1) If an infringement notice is issued in a form set out in [Schedule 1](#DLM4506513), [1A](#LMS52924), [2](#DLM4506515), [3](#DLM4506520), [4](#DLM4506522), or [8](#DLM4506517), a reminder notice must be in the form set out in [Schedule 5](#DLM4506531).
 
 (2) If an infringement notice is issued in the form set out in [Schedule 6](#DLM4506524), a reminder notice must be in the form set out in [Schedule 7](#DLM4506534).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 18 June 2018, by [regulation 6](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38366) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
+
+</details>
 
 <a id="DLM4506703"></a>
 
@@ -225,6 +251,113 @@ If there is anything in these notes you do not understand, you should consult a 
 If you do not request a hearing and you do not pay the infringement fee (including any towage fees) within the 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
 **Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
+
+<a id="LMS52924"></a>
+
+## Schedule 1A Public transport service offence infringement notice
+
+[r 3A](#LMS52797)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 18 June 2018, by [regulation 7](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38367) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
+
+</details>
+
+<a id="LMS52923"></a>
+
+### Public transport service offence infringement notice
+
+(Issued under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612))
+
+Notice No:
+
+Enforcement authority:
+
+Address for correspondence and payment:
+
+###### To:
+
+Full name: \[*first name(s), family name*\]
+
+Full address:
+
+Occupation:
+
+Date of birth:
+
+Sex:
+
+Telephone number:
+
+###### Alleged infringement offence(s) details
+
+Date:
+
+Time:
+
+Day of week:
+
+Service number:
+
+Service operator:
+
+Locality:
+
+|  |  |  |
+| --- | --- | --- |
+| **Offence No** | **Offence** | **Infringement fee payable ($)** |
+| 1 |  |  |
+| 2 |  |  |
+| 3 |  |  |
+
+###### Payment of infringement fee(s)
+
+The infringement fee(s) is/are payable within 28 days after: \[*Earliest date notice delivered personally or posted*\]
+
+###### Procedures for payment of penalty
+
+\[*Payment verification stamp*\]
+
+\[*Specify method(s) of payment.*\]
+
+###### Information
+
+If there is anything in these notes you do not understand, you should consult a lawyer.
+
+###### Payment
+
+- (1) If you pay the infringement fee(s) within 28 days after the service of this notice, no further enforcement action will be taken against you.
+
+###### Defence
+
+- (2) You will have a complete defence against proceedings relating to an alleged offence if the infringement fee is paid to the enforcement authority and received at the address shown on this notice within 28 days after the service of this notice.
+- (3) Late payment, or payment made to any other address, will not constitute a defence to proceedings in respect of the alleged offence.
+
+###### Further action
+
+- (4) You must write to the enforcement authority if you wish to do any of the following things:
+  - (a) raise a matter concerning the circumstances of an alleged offence for consideration by the enforcement authority; or
+  - (b) deny liability for the alleged offence and request a court hearing; or
+  - (c) admit liability for the offence, but have the court consider submissions as to penalty or otherwise. In your letter, you must request a hearing, admit liability in respect of the offence, and set out the submissions that you would like the court to consider.
+
+  You must ensure that your request is received on or before the last day for payment.
+
+  If you deny liability and request a court hearing, the enforcement authority will then, if it decides to commence court proceedings in respect of the alleged offence, serve you with a notice of hearing setting out the place and time at which the matter will be heard by the court.
+
+  If you admit liability but wish to have the court consider submissions, the enforcement authority will then, if it decides to commence court proceedings in respect of the offence, file your letter with the court. You are not entitled to make oral submissions to the court.
+
+  If the court finds you guilty or you make submissions, costs will be imposed in addition to any penalty.
+
+  Each offence identified by a number is a separate infringement offence. You may decide what to do in respect of each alleged offence individually, and may act in the same way in respect of all alleged offences or in different ways in respect of different alleged offences.
+
+  If it is not clear which alleged offence any payment relates to, your payment may be treated as relating to the alleged offences in the order in which they are set out on this notice.
+
+###### Next steps
+
+If you do not request a hearing and you do not pay the infringement fee within the 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
+
+**Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence and your address for replies.
 
 <a id="DLM4506515"></a>
 
@@ -621,35 +754,22 @@ If there is anything in these notes you do not understand, you should consult a 
 
   If the court finds you guilty or you make submissions, costs will be imposed in addition to any penalty.
 
-###### Information relating to stationary vehicle offences
+<a id="LMS52927"></a>
 
-- (5) [Section 133A](../../../act/public/1998/110-land-transport-act-1998.md#DLM3820350) of the Land Transport Act 1998 provides that proceedings for a stationary vehicle offence may be taken against 1 or more of the following persons (whether or not, if item (b) or (c) applies, the person is an individual or was the driver, person in charge, or user of the vehicle at the time the alleged offence was committed):
-  - (a) the person who allegedly committed the offence:
-  - (b) the person who, at the time of the alleged offence, was registered under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or [Part 17](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the vehicle involved in the offence:
-  - (c) the person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle involved in the offence (whether jointly with any other person or not).
-- (6) Where proceedings in respect of a stationary vehicle offence are taken against you not as the person who allegedly committed the offence but as a person referred to in paragraph 5(b) or (c), the acts or omissions of the driver, person in charge, or user of the vehicle at the time of the alleged offence are presumed to be your acts or omissions unless you establish the defence described below in paragraph 8.
+###### Information for owner of vehicle (or registered person): presumed actions and defence
 
-###### Defences related to stationary vehicle offences
-
-- (7) You have a defence if you prove another person has, by virtue of an order under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902) or the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), become liable to pay a fine or costs, or both, in respect of the offence.
-- (8) Where the acts or omissions of another person are presumed to be yours (as set out in paragraph 6), you may have a complete defence (in addition to those indicated in paragraphs 2 and 7) to any proceedings against you for the stationary vehicle offence if you prove that—
-  - (a) at the time the alleged offence was committed,—
-    - (i) you were not lawfully entitled to possession of the vehicle (either jointly with any other person or as an individual); or
-    - (ii) another person was unlawfully in charge of the vehicle; and
-  - (b) you advised the enforcement authority in writing of this as soon as practicable after becoming aware of the alleged offence; and
-  - (c) you gave the enforcement authority a statutory declaration—
-    - (i) identifying another person who was, at the time of the alleged offence, lawfully entitled to possession, or was unlawfully in charge of the vehicle by providing the full name and full address and any other identifying particulars of the other person that you know, for example, the other person's date of birth, occupation, and telephone number; or
-    - (ii) establishing that you could not identify the other person after taking all reasonable steps to do so.
+- (5) If you are the owner of the vehicle involved in the alleged offence or if you are registered in respect of the vehicle (whether or not you were the driver, person in charge, or user of the vehicle at the time of the alleged offence), proceedings may be taken against you. In those proceedings, the actions of the person who allegedly committed the offence are presumed to be your actions, but you can establish a defence by proving, for example, that the alleged offence was committed by someone other than yourself. See [section 133A](../../../act/public/1998/110-land-transport-act-1998.md#DLM3820350) of the Land Transport Act 1998.
 
 ###### Next steps
 
-If you do not request a hearing and you do not pay the infringement fee (including any towage fees) within 28 days after the service of this notice, a reminder notice will be sent to you. Please note that in some circumstances if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
+If you do not request a hearing and do not pay the infringement fee (including any towage fees) within 28 days after the service of this notice, a reminder notice may be sent to you. Please note that, in some circumstances, if you do not receive a reminder notice you may still become liable to pay a fine and court costs.
 
 **Note**: All payments, queries, and correspondence regarding this infringement notice must be directed to the enforcement authority at the address shown on this notice. When writing, please include the date of the alleged infringement offence, the vehicle registration number (if shown on this form), and your address for replies.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Schedule 4: amended, on 18 June 2018, by [regulation 8(1)](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38369) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
+- Schedule 4: amended, on 18 June 2018, by [regulation 8(2)](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38369) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
 
 </details>
 
@@ -701,6 +821,7 @@ This is an offence against \[*specify enactment and provision applicable.*\]
 
 Being:
 
+- (\*1AA) A public transport service offence
 - (\*1) A moving vehicle infringement offence
 - (\*2) A special vehicle lane offence
 - (\*3) An overloading infringement offence
@@ -828,6 +949,12 @@ If there is anything in these notes you do not understand, you should consult a 
     - (i) identifying another person who was, at the time of the alleged offence, lawfully entitled to possession, or was unlawfully in charge of the vehicle, by providing the full name and full address and any other identifying particulars of the other person that you know, for example, the other person's date of birth, occupation, and telephone number; or
     - (ii) establishing that you could not identify the other person after taking all reasonable steps to do so.
 
+<a id="LMS53009"></a>
+
+###### Defence relating to public transport service offences
+
+- (13) You have a defence if you made reasonable attempts to pay the fare and there were no available means of paying.
+
 ###### Next steps
 
 If you do not request a hearing and you do not pay the infringement fee or the amount of the infringement fee remaining unpaid (including any towage fees) within 28 days after the service of this notice, you will become liable to pay a fine and court costs.
@@ -836,6 +963,8 @@ If you do not request a hearing and you do not pay the infringement fee or the a
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 18 June 2018, by [regulation 9(1)](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38371) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
+- Schedule 5: amended, on 18 June 2018, by [regulation 9(2)](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38371) of the Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018 (LI 2018/70).
 - Schedule 5: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -1226,7 +1355,7 @@ If you do not request a hearing and you do not pay the infringement fee (includi
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 June 2012.
 
@@ -1238,12 +1367,14 @@ This is a reprint of the Land Transport (Infringement and Reminder Notices) Regu
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Infringement and Reminder Notices) Amendment Regulations 2018](../2018/70-land-transport-infringement-and-reminder-notices-amendment-regulations-2018.md#LMS38356) (LI 2018/70)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
