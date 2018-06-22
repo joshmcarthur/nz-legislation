@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-06-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 22 June 2018
 
 **Assent:** 1 November 2007
 
@@ -22076,7 +22076,7 @@ capital limitation, decommissioning, deduction, general limitation, general perm
 
 **Relationship between subpart and section GB 20**
 
-(3) This section applies for the purposes of this subpart, [sections GB 20](#DLM1516950) (Arrangements involving petroleum and mineral mining) and [section 91](../1994/166-tax-administration-act-1994.md#DLM353604) of the Tax Administration Act 1994.
+(3) This section applies for the purposes of this subpart, [section GB 20](#DLM1516950) (Arrangements involving petroleum and mineral mining), and [section 91](../1994/166-tax-administration-act-1994.md#DLM353604) of the Tax Administration Act 1994.
 
 permit area, petroleum permit
 
@@ -37866,7 +37866,7 @@ amount, consideration, financial arrangement, legal defeasance, money
 - (a) having paid all the consideration paid, or that is or will be payable, by them for or under the relevant financial arrangement, multiplied by the proportion of their owner’s interests or partner’s interests in the financial arrangement in their non-private capacity; and
 - (b) having been paid the market value, on the date of disposal, of the accrued entitlement, multiplied by the proportion of their owner’s interests or partner’s interests in the financial arrangement in their non-private capacity.
 
-dispose, financial arrangement, owner’s interestpartner, partner’s interests
+dispose, financial arrangement, owner’s interests, partner, partner’s interests
 
 <details><summary>Amendment history</summary>
 
@@ -42439,8 +42439,8 @@ amount, attributing interest, calculation method, deemed rate of return method, 
 
 <details><summary>Amendment history</summary>
 
-- Section EX 55(4)(b): 6.28% is the deemed rate applying for the 2016–17 income year, on 4 August 2017, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/178-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017 (LI 2017/178).
-- Section EX 55(6)(c): 6.28% is the deemed rate applying for the 2016–17 income year, on 4 August 2017, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/178-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017 (LI 2017/178).
+- Section EX 55(4)(b): 6.44% is the deemed rate applying for the 2017–18 income year, on 22 June 2018, by [clause 2](../../../secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS48990) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100).
+- Section EX 55(6)(c): 6.44% is the deemed rate applying for the 2017–18 income year, on 22 June 2018, by [clause 2](../../../secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS48990) of the Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100).
 - Section EX 55(8)(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -102690,7 +102690,7 @@ In this Act, unless the context requires otherwise,—
 - (b) does not include—
   - (i) residual expenditure; or
   - (ii) petroleum exploration expenditure; or
-  - (iii) expenditure that relates to an amount for which a deduction is allowed under [section DT 7B](#LMS43333) (Resuming commercial production: petroleum development expenditure), except as provided in that section
+  - (iib) expenditure that relates to an amount for which a deduction is allowed under [section DT 7B](#LMS43333) (Resuming commercial production: petroleum development expenditure), except as provided in that section
   - (iii) other expenditure allowed as a deduction under any provision of this Act, other than a provision in [subpart DT](#DLM1514037) (Petroleum mining expenditure) or [DZ](#DLM1514203) (Terminating provisions), and allocated to the income year in which the expenditure is incurred
 
 **petroleum exploration expenditure**—
@@ -105222,7 +105222,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **personal service rehabilitation payment** paragraph (a): substituted (with effect on 1 July 2008), on 6 October 2009, by [section 557(148)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **personal service rehabilitation payment** paragraph (a): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **personal service rehabilitation payment** paragraph (c): substituted (with effect on 1 July 2008), on 6 October 2009, by [section 557(148)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **petroleum development expenditure** first paragraph (b)(iii): inserted, on 1 April 2018, by [section 243(57)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **petroleum development expenditure** paragraph (b)(iib): inserted, on 1 April 2018, by [section 243(57)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **petroleum exploration expenditure** paragraph (a)(iii): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years but not applying to a person in relation to a tax position taken by the person for an arrangement entered into before 26 February 2015; and relying upon this definition as it was before this amendment was made), on 24 February 2016, by [section 235(44)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **petroleum mining company**: repealed, on 1 April 2018, by [section 243(58)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **petroleum mining development**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(149)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -127695,13 +127695,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100): [clause 2](../../../secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS48990)
+
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [Part 2](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175213)
 
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [sections 48](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512402), [50](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512404), [52–56](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512406)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
-
-Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017 (LI 2017/178): [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/178-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [sections 146](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064736), [149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
