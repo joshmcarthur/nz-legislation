@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Legislation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 27 June 2018
 
 **Assent:** 11 December 2012
 
@@ -4083,6 +4083,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 | KiwiSaver Act 2006 | [65(1)](../2006/40-kiwisaver-act-2006.md#DLM379039) |
 | Land Transport Act 1998 | [269](../1998/110-land-transport-act-1998.md#DLM2214275) and [270](../1998/110-land-transport-act-1998.md#DLM2214276)—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
 | Land Transport Act 1998 | [269A](../1998/110-land-transport-act-1998.md#DLM6087601) and [270](../1998/110-land-transport-act-1998.md#DLM2214276)—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
+| Land Transport Management Act 2003 | [65ZJ(1)](../2003/118-land-transport-management-act-2003.md#LMS56402) |
 | Maritime Security Act 2004 | [78(4)(b)](../2004/16-maritime-security-act-2004.md#DLM241880) |
 | National Animal Identification and Tracing Act 2012 | [62](2-national-animal-identification-and-tracing-act-2012.md#DLM3331503) |
 | National Animal Identification and Tracing Act 2012 | [67(2)](2-national-animal-identification-and-tracing-act-2012.md#DLM3430562) |
@@ -4107,6 +4108,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 27 June 2018, by [section 9(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24697) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Schedule 2: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
 </details>
@@ -4126,6 +4128,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](#DLM2998532) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 9](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24697)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
