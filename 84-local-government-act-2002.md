@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 27 June 2018
 
 **Assent:** 24 December 2002
 
@@ -2344,7 +2344,7 @@ A local authority must not lend money, or provide any other financial accommodat
 
 #### 64 Statements of intent for council-controlled organisations
 
-(1) A council-controlled organisation must have a statement of intent that complies with [clauses 9](#DLM176034) and [10](#DLM3415449) of Schedule 8.
+(1) A council-controlled organisation must have a statement of intent that complies with [clauses 9](#DLM175656) and [10](#DLM3415449) of Schedule 8.
 
 (2) *\[Repealed\]*
 
@@ -2592,7 +2592,7 @@ This Part—
 
 (4) A policy adopted under subsection (1) may be amended from time to time.
 
-(5) When adopting or amending a policy under this section, the local authority must consult in accordance with [section 8](#DLM172327)2 unless it considers on reasonable grounds that it has sufficient information about community interests and preferences to enable the purpose of the policy to be achieved.
+(5) When adopting or amending a policy under this section, the local authority must consult in accordance with [section 82](#DLM172327) unless it considers on reasonable grounds that it has sufficient information about community interests and preferences to enable the purpose of the policy to be achieved.
 
 (6) To avoid doubt, [section 80](#DLM172324) applies when a local authority deviates from this policy.
 
@@ -3191,7 +3191,7 @@ The local authority must ensure that the contents of the consultation document a
 
 #### 93G Information to be adopted by local authority in relation to long-term plan and consultation document
 
-Before adopting a consultation document under [section 93A](#DLM6236844), the local authority must prepare and adopt the information that—
+Before adopting a consultation document under [section 93A](#DLM6236838), the local authority must prepare and adopt the information that—
 
 - (a) is relied on by the content of the consultation document adopted under [section 93A](#DLM6236838); and
 - (b) is necessary to enable the Auditor-General to give the reports required by [sections 93C(4)](#DLM6236840) and [93D(4)](#DLM6236841); and
@@ -3675,6 +3675,7 @@ If a local authority carries out consultation in relation to an amendment to a l
 - (g) development contributions:
 - (h) financial contributions under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (i) grants and subsidies:
+- (ia) regional fuel taxes under the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229):
 - (j) any other source.
 
 (3) A policy adopted under [section 102(1)](#DLM172359) must also show how the local authority has, in relation to the sources of funding identified in the policy, complied with [section 101(3)](#DLM172358).
@@ -3687,6 +3688,7 @@ If a local authority carries out consultation in relation to an amendment to a l
 
 - Section 103(1): amended, on 27 November 2010, by [section 20(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 103(2)(ba): inserted, on 28 June 2006, by [section 15(4)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374356) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 103(2)(ia): inserted, on 27 June 2018, by [section 10(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 103(3): amended, on 27 November 2010, by [section 20(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 103(4): added, on 27 November 2010, by [section 20(3)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 103(4): amended, on 8 August 2014, by [section 75](#DLM172316) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -4879,7 +4881,7 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 - (a) meets the requirements of subsection (2), it must give written notice of its decision to the local board:
 - (b) does not meet the requirements of subsection (2), it must give written notice of its decision (with reasons) to the local board.
 
-(4) In this section and [sections 150C to 150F](#DLM172990),—
+(4) In this section and [sections 150C to 150F](#DLM6239540),—
 
 - (a) a reference to the governing body in relation to a local board means the governing body of the unitary authority for the district that includes the local board area of that local board; and
 - (b) a reference to the unitary authority in relation to a local board means the unitary authority for the district that includes the local board area of that local board.
@@ -4944,7 +4946,7 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 - (a) meets the requirements of subsection (2), it must give written notice of its decision to the local board:
 - (b) does not meet the requirements of subsection (2), it must give written notice of its decision (with reasons) to the local board.
 
-(4) If the local board receives notice under subsection (3)(a), [section 150C(2), (3), and (5)](#DLM6239539) applies, with any necessary modifications, as if the proposed revocation were a proposed bylaw.
+(4) If the local board receives notice under subsection (3)(a), [section 150C(2), (3), and (5)](#DLM6239540) applies, with any necessary modifications, as if the proposed revocation were a proposed bylaw.
 
 <details><summary>Amendment history</summary>
 
@@ -5125,8 +5127,8 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 
 <details><summary>Amendment history</summary>
 
-- Section 155 heading: amended, on 28 June 2006, by [section 16(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373939) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Section 155(1AA): inserted, on 28 June 2006, by [section 16(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373939) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 155 heading: amended, on 28 June 2006, by [section 16(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373940) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 155(1AA): inserted, on 28 June 2006, by [section 16(2)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373940) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 155(1AA): amended, on 23 October 2013, by [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
@@ -6109,7 +6111,7 @@ All persons exercising duties and functions under this subpart must take into ac
 
 **methodology** means the methodology for calculating development contributions set out in [Schedule 13](#DLM176090)
 
-**network utility operator** has the meaning given to it by [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991.
+**network utility operator** has the meaning given to it by section 166 of the Resource Management Act 1991.
 
 (2) In this Act, unless the context otherwise requires,—
 
@@ -6565,7 +6567,8 @@ A territorial authority must supply all secretarial and administrative services 
   - (ii) fees and charges:
   - (iii) interest and dividends from investments:
   - (iv) borrowings:
-  - (v) proceeds from asset sales; or
+  - (v) proceeds from asset sales:
+  - (vi) regional fuel tax; or
 - (b) a person required to make the development contribution is also a ratepayer in the territorial authority’s district or has paid or will pay fees or charges in respect of the facilities.
 
 (4) Despite subsection (1)(ba), a territorial authority may require another development contribution to be made for the same purpose if the further development contribution is required to reflect an increase in the scale or intensity of the development since the original contribution was required.
@@ -6575,6 +6578,8 @@ A territorial authority must supply all secretarial and administrative services 
 - Section 200(1)(ba): inserted, on 8 August 2014, by [section 56(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 200(1)(c): replaced, on 8 August 2014, by [section 56(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 200(3): inserted, on 8 August 2014, by [section 56(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 200(3)(a)(v): amended, on 27 June 2018, by [section 10(3)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+- Section 200(3)(a)(vi): inserted, on 27 June 2018, by [section 10(4)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 200(4): inserted, on 8 August 2014, by [section 56(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707281) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
@@ -9829,7 +9834,7 @@ All applications, actions, appeals, proceedings, and other matters under any Act
 
 #### 310 Saving in respect of bylaws of Transit New Zealand
 
-The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.md#DLM423807) and of section 684(2) of the Local Government Act 1974 by this Act does not affect any bylaws made by Transit New Zealand under [section 61(3)](../1989/75-transit-new-zealand-act-1989.md#DLM175419) of the Transit New Zealand Act 1989 or the power of the New Zealand Transport Agency to make further bylaws under section 61(3) of the Government Roading Powers Act 1989.
+The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.md#DLM423807) and of section 684(2) of the Local Government Act 1974 by this Act does not affect any bylaws made by Transit New Zealand under section 61(3) of the Transit New Zealand Act 1989 or the power of the New Zealand Transport Agency to make further bylaws under [section 61(3)](../1989/75-transit-new-zealand-act-1989.md#DLM175419) of the Government Roading Powers Act 1989.
 
 <details><summary>Amendment history</summary>
 
@@ -13626,7 +13631,7 @@ A transfer of liabilities in relation to an undertaking from a local authority t
 
 (2) For the purposes of [sections CB 6 to CB 23](../2007/97-income-tax-act-2007.md#DLM1512414) of the Income Tax Act 2007, if any land or asset is acquired by a council-controlled organisation from a local authority, that land or asset is deemed to have been acquired by the council-controlled organisation on the date on which it was acquired by that local authority.
 
-(3) Nothing in [sections EE 40(1) to (3)](../2007/97-income-tax-act-2007.md#DLM1514638) and [EZ 12](../2007/97-income-tax-act-2007.md#DLM1514526) of the Income Tax Act 2007 applies to any property acquired by a council-controlled organisation from a local authority under this schedule.
+(3) Nothing in [sections EE 40(1) to (3)](../2007/97-income-tax-act-2007.md#DLM1514638) and [EZ 12](../2007/97-income-tax-act-2007.md#DLM1516024) of the Income Tax Act 2007 applies to any property acquired by a council-controlled organisation from a local authority under this schedule.
 
 (4) For the purposes of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), a transfer of an undertaking from a local authority to a council-controlled organisation under this schedule is deemed to be a transfer of a part of a taxable activity as a going concern that is capable of separate operation.
 
@@ -14285,6 +14290,27 @@ An annual report must state, as at the end of the financial year,—
 
 </details>
 
+<a id="LMS57870"></a>
+
+#### 34B Additional information: RFT schemes
+
+(1) The regional council of an RFT region, in its annual report, must report on—
+
+- (a) the revenue from an RFT scheme paid to the council by the Agency; and
+- (b) how that revenue was applied by the council, including to which projects and for what purposes (for example, capital expenditures, debt repayment, operational expenditures); and
+- (c) progress with respect to the programme of capital projects supported by the RFT scheme.
+
+(2) In this clause,—
+
+- (a) **regional council**, **RFT region**, and **RFT scheme** have the same meanings as in [section 65A](../2003/118-land-transport-management-act-2003.md#LMS56340) of the Land Transport Management Act 2003; and
+- (b) **Agency** has the same meaning as in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 34B: inserted, on 27 June 2018, by [section 10(5)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
+
+</details>
+
 <a id="DLM3419247"></a>
 
 #### 35 General
@@ -14303,7 +14329,7 @@ An annual report must include a report on the activities that the local authorit
 
 - (a) for the 3 financial years immediately preceding the date of the election,—
   - (i) the funding impact statement referred to in [clause 30](#DLM3419241); and
-  - (ii) a summary balance sheet based on the financial statements referred to in [clause 29(1)(a)](#DLM3419241) that discloses public debt and financial assets separately; and
+  - (ii) a summary balance sheet based on the financial statements referred to in [clause 29(1)(a)](#DLM3419240) that discloses public debt and financial assets separately; and
   - (iii) a statement that compares—
     - (A) rates, rate increases, and borrowing with the quantified limits specified in the financial strategy; and
     - (B) returns on investments with the quantified targets for returns on those investments specified in the financial strategy; and
@@ -19336,17 +19362,25 @@ A removal order may be made under [section 216](#DLM173893) even if the fence, s
 
 see section 2
 
+<a id="LMS56874"></a>
+
 #### 1 Title
 
 This Act is the [Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404000).
+
+<a id="LMS56875"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS56878"></a>
+
 ## Part 1 Amendments to Statutes
 
 ### Amendments to Local Government Act 2002
+
+<a id="LMS56877"></a>
 
 #### 7 Amendments to Local Government Act 2002
 
@@ -19362,9 +19396,13 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 see section 2
 
+<a id="LMS56879"></a>
+
 #### 1 Title
 
 This Act is the [Local Government Act 2002 Amendment Act 2010](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922402).
+
+<a id="LMS56880"></a>
 
 #### 2 Commencement
 
@@ -19372,9 +19410,13 @@ This Act is the [Local Government Act 2002 Amendment Act 2010](../2010/124-local
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS56888"></a>
+
 ## Part 2 Consequential amendments and transitional provisions
 
 ### Transitional provisions
+
+<a id="LMS56882"></a>
 
 #### 51 Transitional provision for long-term plan beginning on 1 July 2009
 
@@ -19384,6 +19426,8 @@ This Act is the [Local Government Act 2002 Amendment Act 2010](../2010/124-local
 
 (3) Until a local authority has adopted a financial strategy under section 101A of the principal Act (as inserted by section 18 of this Act), it must amend its liability management policy or investment policy only as an amendment to its long-term plan as if the amendments enacted by this Act had not been made.
 
+<a id="LMS56883"></a>
+
 #### 52 Transitional provision for annual plans
 
 (1) This section applies to an annual plan that relates to the period—
@@ -19392,6 +19436,8 @@ This Act is the [Local Government Act 2002 Amendment Act 2010](../2010/124-local
 - (b) 1 July 2011 to 30 June 2012.
 
 (2) The amendments made by this Act to section 85(2)(a) and Schedule 10 of the principal Act do not apply to an annual plan specified in subsection (1), and nothing in this Act requires that annual plan to be amended to ensure it complies with the requirements of the principal Act as amended by this Act.
+
+<a id="LMS56884"></a>
 
 #### 53 Transitional provision for audit of information in annual report and summary
 
@@ -19405,6 +19451,8 @@ This Act is the [Local Government Act 2002 Amendment Act 2010](../2010/124-local
 
 (3) The amendments made by this Act to section 99 of the principal Act do not apply to the auditor's report on the annual reports specified in subsection (1).
 
+<a id="LMS56885"></a>
+
 #### 54 Transitional provision for pre-election report
 
 (1) Despite section 99A of the principal Act (as inserted by section 17 of this Act), a pre-election report required in relation to the triennial general election of local authorities in 2013 need not comply with clause 36(1)(a)(i) and (iii) of Schedule 10 of the principal Act (as substituted by this Act), but must instead include—
@@ -19414,9 +19462,13 @@ This Act is the [Local Government Act 2002 Amendment Act 2010](../2010/124-local
 
 (2) The summary of cash flows must disclose income from rates and payments for property, plant, equipment, and intangible assets separately.
 
+<a id="LMS56886"></a>
+
 #### 55 Transitional provision for identification and reporting of community outcomes
 
 A local authority is not required to comply with, or complete the compliance with, an obligation under section 91 or 92 of the principal Act that existed before the repeal of those provisions by section 13 of this Act.
+
+<a id="LMS56887"></a>
 
 #### 56 Transitional provision for review of certain funding and financial policies
 
@@ -19434,9 +19486,13 @@ A local authority is not required to comply with, or complete the compliance wit
 
 see section 2
 
+<a id="LMS56889"></a>
+
 #### 1 Title
 
 This Act is the [Local Government Act 2002 Amendment Act 2012](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499201).
+
+<a id="LMS56890"></a>
 
 #### 2 Commencement
 
@@ -19444,15 +19500,23 @@ This Act is the [Local Government Act 2002 Amendment Act 2012](../2012/93-local-
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS56892"></a>
+
 #### 3 Principal Act
 
 This Act amends the Local Government Act 2002 (the **principal Act**).
 
+<a id="LMS56895"></a>
+
 ## Part 2 Transitional provision and consequential amendments
+
+<a id="LMS56893"></a>
 
 #### 41 Commissioners and commissions currently appointed under principal Act
 
 A Commissioner appointed under section 255 or a commission appointed under clause 14(a) of Schedule 15 of the principal Act and in office immediately before the commencement of this section is, on and from the commencement of this section, deemed to be a Commission appointed under Part 10 of the principal Act (as replaced by section 31 of this Act), and that Part applies with all necessary modifications.
+
+<a id="LMS56894"></a>
 
 #### 42 Transitional provision relating to reorganisation proposals
 
@@ -19522,6 +19586,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 10](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [sections 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752), [199](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7073050)
 
