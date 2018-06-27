@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 27 June 2018
 
 **Assent:** 8 December 1998
 
@@ -46,10 +46,10 @@ An Act—
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): sections 5(4), 23, 24, 25, 28, 31(1)(c), 95, 96(1), (2), (3), and (5), and 199 brought into force, on 3 May 1999, by the [Land Transport (Commencement of Provisions) Order 1999](../../../secondary-legislation/pco-drafted/1999/96-land-transport-commencement-of-provisions-order-1999.md#DLM279584) (SR 1999/96).
-- Section 1(3): Schedule 2 Part 4 clause 9 brought into force, on 1 March 1999, by the [Land Transport (Commencement of Repeals) Order 1999](../../../secondary-legislation/pco-drafted/1999/28-land-transport-commencement-of-repeals-order-1999.md#DLM275440) (SR 1999/28).
-- Section 1(3): Schedule 2 Part 4 clauses 3, 5, and 13 brought into force, on 3 May 1999, by the [Land Transport (Commencement of Repeals) Order (No 2) 1999](../../../secondary-legislation/pco-drafted/1999/97-land-transport-commencement-of-repeals-order-no-2-1999.md#DLM279592) (SR 1999/97).
-- Section 1(3): Schedule 2 Part 4 clause 1 brought into force, on 27 February 2005, by the [Land Transport (Commencement of Repeals) Order 2004](../../../secondary-legislation/pco-drafted/2004/452-land-transport-commencement-of-repeals-order-2004.md#DLM306183) (SR 2004/452).
+- Section 1(2): sections 5(4), 23, 24, 25, 28, 31(1)(c), 95, 96(1), (2), (3), and (5), and 199 brought into force, on 3 May 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/96-land-transport-commencement-of-provisions-order-1999.md#DLM279589) of the Land Transport (Commencement of Provisions) Order 1999 (SR 1999/96).
+- Section 1(3): Schedule 2 Part 4 clause 9 brought into force, on 1 March 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/28-land-transport-commencement-of-repeals-order-1999.md#DLM275445) of the Land Transport (Commencement of Repeals) Order 1999 (SR 1999/28).
+- Section 1(3): Schedule 2 Part 4 clauses 3, 5, and 13 brought into force, on 3 May 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/97-land-transport-commencement-of-repeals-order-no-2-1999.md#DLM279597) of the Land Transport (Commencement of Repeals) Order (No 2) 1999 (SR 1999/97).
+- Section 1(3): Schedule 2 Part 4 clause 1 brought into force, on 27 February 2005, by [clause 2](../../../secondary-legislation/pco-drafted/2004/452-land-transport-commencement-of-repeals-order-2004.md#DLM306188) of the Land Transport (Commencement of Repeals) Order 2004 (SR 2004/452).
 - Section 1(4): repealed, on 29 June 2009, by [section 4](../2009/17-land-transport-amendment-act-2009.md#DLM2014908) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 </details>
@@ -913,7 +913,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **toll**: inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **toll offence**: inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **towage fee**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) **traction engine**: inserted, on 22 June 2005, by section [4(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **traction engine**: inserted, on 22 June 2005, by [section 4(4)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **traction engine** paragraph (b): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) **Transit** and **Transit New Zealand**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **transport service**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -4118,7 +4118,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) If a person is convicted of a third or subsequent offence against subsection (1) or any of [sections 56(1)](#DLM434807), 56(2), [57A(1)](#DLM2507342), [58(1)](#DLM434697), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
+(3) If a person is convicted of a third or subsequent offence against subsection (1) or any of [sections 56(1), 56(2)](#DLM434692), [57A(1)](#DLM2507342), [58(1)](#DLM434697), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
@@ -7190,7 +7190,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
   - (i) was not the person driving the vehicle when the vehicle failed to stop (or remain stopped); and
   - (ii) either—
     - (A) did not know, and could not reasonably have been expected to know, the identity of the driver; or
-    - (B) has otherwise provided the information requested under [section 118(4)](#DLM435105); or
+    - (B) has otherwise provided the information requested under [section 118(4)](#DLM435112); or
 - (h) if [section 96A](#DLM435045) applies, the owner did not know, and could not reasonably have been expected to know, that the operator of the transport service in which the vehicle was being used—
   - (i) was disqualified from holding a transport service licence; or
   - (ii) had the relevant transport service licence suspended or revoked; or
@@ -9676,7 +9676,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 - (a) is 60 demerit points in the case of—
   - (i) an offence against any of [sections 35(1)](#DLM434650), [36(1)](#DLM434651), [38(1)](#DLM434659), and [39(1)](#DLM434662) (which relate to reckless or dangerous driving, careless or inconsiderate driving causing injury or death, and failing to stop after an accident):
-  - (ii) an offence against any of [sections 56](#DLM434692), [57](#DLM434696), [57A](#DLM2507342), [58(1)](#DLM434697), [60(1)](#DLM434802), [61(1)](#DLM434807), 61(2), [62(1)](#DLM434811), and 62(1B) (which relate to offences involving alcohol or drugs):
+  - (ii) an offence against any of [sections 56](#DLM434692), [57](#DLM434696), [57A](#DLM2507342), [58(1)](#DLM434697), [60(1)](#DLM434802), [61(1), 61(2)](#DLM434807), [62(1), and 62(1B)](#DLM434811) (which relate to offences involving alcohol or drugs):
   - (iii) an offence against [section 33(1)](#DLM434645) (which relates to applying for or obtaining a driver licence while disqualified from doing so):
   - (iv) a first or second offence against [section 32(1)](#DLM434641) (which relates to offences involving driving while disqualified or contrary to a limited licence or contrary to an alcohol interlock licence or a zero alcohol licence or while a licence is suspended or revoked) where the court does not order that the defendant be disqualified:
 - (b) is 50 demerit points in the case of any other offence.
@@ -10564,6 +10564,7 @@ The functions of the Minister under this Act are—
 
 - (a) an enforcement officer for the purposes of—
   - (i) any of [Parts 4A](#DLM434587), [4B](#DLM434620), [6A](#DLM434857), and [6B](#DLM434871), including any rules or regulations made in relation to transport services, or [sections 22B](#DLM434546), [22C](#DLM434549), [36B](#DLM434655), [113(2)(f)](#DLM435099), [113A](#DLM435104), [115](#DLM435107), [118(6)](#DLM435112), [124](#DLM435124), [128A](#DLM435129), [128B](#DLM435130), [135(1A)](#DLM435149), [138](#DLM435154), and [139](#DLM435155):
+  - (ia) [subpart 3](../2003/118-land-transport-management-act-2003.md#LMS56407) of Part 2 of the Land Transport Management Act 2003:
   - (ii) [Part 5](../2003/118-land-transport-management-act-2003.md#DLM5285410) of the Land Transport Management Act 2003:
   - (iii) any provision in the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) relating to tolls; or
 - (b) a dangerous goods enforcement officer.
@@ -10587,6 +10588,7 @@ The functions of the Minister under this Act are—
 - Section 208(2): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 208(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(3)(a): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 208(3)(a)(ia): inserted, on 27 June 2018, by [section 8(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24694) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 208(3)(a)(ii): replaced, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 208(3)(a)(iii): inserted, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 208(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -10825,7 +10827,7 @@ Without limiting the powers conferred by [section 167](#DLM435407), the Governor
 
 (1) The following regulations are to be treated as regulations made under this Act:
 
-- (a) the [Goods Service Vehicle (Constructional) Regulations 1936](../../../secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md#DLM1987) (Reprinted SR 1961/94):
+- (a) the Goods Service Vehicle (Constructional) Regulations 1936 (Reprinted SR 1961/94):
 - (b) the [Transport (Vehicular Traffic Road Closure) Regulations 1965](../../../secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md#DLM21321) (SR 1965/63):
 - (c) the [Heavy Motor Vehicle Regulations 1974](../../../secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md#DLM43788) (SR 1974/218):
 - (d) the [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037) (SR 1976/227).
@@ -11267,7 +11269,7 @@ The purposes of the register are to facilitate—
   - (ii) subsection (2)(d), but only if the enactment in question was the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
 - (b) the purpose of any such disclosure.
 
-1986 No 6 [s 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (3)
+1986 No 6 [s 19(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <details><summary>Amendment history</summary>
 
@@ -11476,7 +11478,7 @@ The purposes of the register are to facilitate—
 
 (4) In relation to a vehicle treated by virtue of [section 242(4)](#DLM3701427) as if it were registered under this Part, a licence issued for the vehicle under the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) and in force immediately before the commencement of this section continues to have effect as if it had been issued for the vehicle under this Part.
 
-1986 No 6 [ss 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), (2), [13(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
+1986 No 6 [ss 10(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), [13(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
 <details><summary>Amendment history</summary>
 
@@ -12790,9 +12792,13 @@ Taxi stands, shuttle stands, and transit lanes that may be used by any type of s
 
 see section 2
 
+<a id="LMS56687"></a>
+
 #### 1 Title
 
 This Act is the [Land Transport (Enforcement Powers) Amendment Act 2009](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095500).
+
+<a id="LMS56688"></a>
 
 #### 2 Commencement
 
@@ -12808,7 +12814,11 @@ This Act is the [Land Transport (Enforcement Powers) Amendment Act 2009](../2009
 
 </details>
 
+<a id="LMS56690"></a>
+
 ## Part 2 Transitional provision and consequential amendments
+
+<a id="LMS56689"></a>
 
 #### 37 Transitional provision in relation to Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
@@ -12829,6 +12839,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 8](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24694)
 
 Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274): [clause 3](../../../secondary-legislation/pco-drafted/2017/274-land-transport-facilitated-cost-sharing-arrangement-maximum-reimbursement.md#DLM7445906)
 
@@ -12892,7 +12904,7 @@ Public Transport Management Act 2008 (2008 No 87): [section 63(2)](https://githu
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(ii), (vii), (b), (d)](../2008/72-policing-act-2008.md#DLM1102349), [124](../2008/72-policing-act-2008.md#DLM1102363), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
-Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622), [clause 40(2) Schedule 2](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313731)
+Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622), [Schedule 2 clause 40(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313640)
 
 Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41): [section 18](../2008/41-summary-proceedings-amendment-act-no-2-2008.md#DLM1380050)
 
