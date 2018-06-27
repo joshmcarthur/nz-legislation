@@ -10,7 +10,7 @@ gazetted: "2018-06-27"
 
 # Land Transport Management (Regional Fuel Tax) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/102/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/102-land-transport-management-regional-fuel-tax-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/102/en/2018-06-27B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,10 +20,10 @@ At Wellington this 27th day of June 2018
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-These regulations are made under [section 65ZE](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472903) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229)—
+These regulations are made under [section 65ZK](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56404) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229)—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister of Transport made in accordance with [section 65ZE(2)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472903) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229).
+- (b) on the recommendation of the Minister of Transport made in accordance with [section 65ZK(2)](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56404) of the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229).
 
 **Regulations**
 
@@ -49,9 +49,9 @@ These regulations come into force on 28 June 2018.
 
 **RFT registration** means a registration as a registered RF taxpayer under [regulation 10](#LMS52840) or as a user of fuel for exempt uses under regulation 12
 
-**RFT return** means a return filed under [section 65Q](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472485) of the Act.
+**RFT return** means a return filed under [section 65V](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56373) of the Act.
 
-(2) Unless the context otherwise requires, any other expression used in these regulations that is defined in [section 5(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226238) or [65A](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472445) of the Act has the same meaning in these regulations as in that section.
+(2) Unless the context otherwise requires, any other expression used in these regulations that is defined in [section 5(1)](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226238) or [65A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56340) of the Act has the same meaning in these regulations as in that section.
 
 <a id="LMS52828"></a>
 
@@ -67,9 +67,9 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 5 Exempt uses of fuel
 
-(1) For the purposes of paragraph (e) of the definition of exempt use in [section 65A](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472445) of the Act, a use of fuel for a purpose that falls within [regulation 5(1)(a) or (c) to (e)](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM277702) of the [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771) is a use exempt from regional fuel tax.
+(1) For the purposes of paragraph (e) of the definition of exempt use in [section 65A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56340) of the Act, a use of fuel for a purpose that falls within [regulation 5(1)(a) or (c) to (e)](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM277702) of the [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md#DLM276771) is a use exempt from regional fuel tax.
 
-(2) To avoid doubt, for the purposes of this regulation and the Act, the uses described in subclause (1) are exempt uses in relation to all fuel within the meaning of [section 65A](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472445) of the Act (not only motor spirits).
+(2) To avoid doubt, for the purposes of this regulation and the Act, the uses described in subclause (1) are exempt uses in relation to all fuel within the meaning of [section 65A](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56340) of the Act (not only motor spirits).
 
 <a id="LMS52837"></a>
 
@@ -79,7 +79,7 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 #### 6 Exempt use rebate
 
-(1) A person is entitled to an RFT rebate if the person applies for the rebate in accordance with [section 65X](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472493) of the Act and satisfies the Agency that—
+(1) A person is entitled to an RFT rebate if the person applies for the rebate in accordance with [section 65ZC](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56390) of the Act and satisfies the Agency that—
 
 - (a) the person was supplied with a quantity of fuel in an RFT region in the period beginning on the start date of the RFT scheme that applies in that RFT region and ending on the end date of that RFT scheme; and
 - (b) that fuel has been fully paid for; and
@@ -116,7 +116,7 @@ where—
 
 #### 7 Bad debts rebate
 
-(1) An RF taxpayer who applies in accordance with [section 65X](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472493) of the Act for an RFT rebate in respect of fuel supplied by the RF taxpayer is entitled to an RFT rebate if the RF taxpayer satisfies the Agency that—
+(1) An RF taxpayer who applies in accordance with [section 65ZC](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56390) of the Act for an RFT rebate in respect of fuel supplied by the RF taxpayer is entitled to an RFT rebate if the RF taxpayer satisfies the Agency that—
 
 - (a) the RF taxpayer has paid regional fuel tax on the fuel supplied; and
 - (b) the fuel supplied has not been paid for in full; and
@@ -152,7 +152,7 @@ where—
 
 #### 8 Double tax paid rebate
 
-(1) An RF taxpayer who applies in accordance with [section 65X](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472493) of the Act for an RFT rebate in respect of fuel supplied by the RF taxpayer is entitled to an RFT rebate if the RF taxpayer satisfies the Agency that—
+(1) An RF taxpayer who applies in accordance with [section 65ZC](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56390) of the Act for an RFT rebate in respect of fuel supplied by the RF taxpayer is entitled to an RFT rebate if the RF taxpayer satisfies the Agency that—
 
 - (a) the RF taxpayer has paid regional fuel tax on the fuel supplied by the RF taxpayer; and
 - (b) regional fuel tax was also payable by another RF taxpayer on the same fuel; and
@@ -201,16 +201,16 @@ A separate registry of registered RF taxpayers must be maintained by the Agency 
 (1) The Agency must register an applicant as a registered RF taxpayer for an RFT scheme if the Agency is satisfied that—
 
 - (a) the applicant will pay regional fuel tax under that scheme more often than occasionally; and
-- (b) the applicant has fully disclosed all its relevant business operations so as to allow the Agency to determine what qualifications, if any, to the registration are desirable to ensure that regional fuel tax under that scheme is paid in accordance with the Act (*see* sections 65NA and 65OA of the Act); and
-- (c) the applicant’s record-keeping systems and procedures comply with [section 65P](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472483) of the Act and are suitable to allow the Agency to readily verify—
-  - (i) what supplies or transfers of fuel by the applicant are subject to regional fuel tax in relation to that RFT scheme under [section 65O](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472482) of the Act; and
+- (b) the applicant has fully disclosed all its relevant business operations so as to allow the Agency to determine what qualifications, if any, to the registration are desirable to ensure that regional fuel tax under that scheme is paid in accordance with the Act (*see* [sections 65O](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56363) and [65Q](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56366) of the Act); and
+- (c) the applicant’s record-keeping systems and procedures comply with [section 65U](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56372) of the Act and are suitable to allow the Agency to readily verify—
+  - (i) what supplies or transfers of fuel by the applicant are subject to regional fuel tax in relation to that RFT scheme under [section 65P](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56365) of the Act; and
   - (ii) whether the applicant has paid regional fuel tax on all those supplies or transfers; and
 - (d) the applicant will maintain its fuel-related records in accordance with the record-keeping systems and procedures; and
-- (e) the applicant will file returns in relation to that RFT scheme as required under [section 65Q](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472485) of the Act; and
-- (f) the applicant will pay, in accordance with [section 65S](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472487) of the Act, the amount of any fuel tax for which the applicant is liable; and
-- (g) the applicant will co-operate with any inspection or request made under [section 65ZA](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472497) of the Act.
+- (e) the applicant will file returns in relation to that RFT scheme as required under [section 65V](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56373) of the Act; and
+- (f) the applicant will pay, in accordance with [section 65X](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56377) of the Act, the amount of any fuel tax for which the applicant is liable; and
+- (g) the applicant will co-operate with any inspection or request made under [section 65ZG](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56397) of the Act.
 
-(2) The registration of a registered RF taxpayer may, in accordance with section 65OA(4) of the Act, be qualified as to particular business operations or locations or in any other way that is consistent with that section.
+(2) The registration of a registered RF taxpayer may, in accordance with [section 65Q(4)](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56366) of the Act, be qualified as to particular business operations or locations or in any other way that is consistent with that section.
 
 (3) The Agency must notify an applicant in writing of its decision on an application under this regulation within 5 working days after the decision is made.
 
@@ -230,9 +230,9 @@ Unless the Agency considers it useful for its administration of RFT schemes to h
 
 - (a) the applicant will use fuel for 1 or more exempt uses; and
 - (b) there is at least 1 clearly identifiable location where any fuel supplied to the applicant will be used exclusively for exempt uses (an **exempt-use-only location**); and
-- (c) the applicant’s systems and procedures for record keeping comply with [section 65P](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472483) of the Act and are suitable to allow the Agency to readily verify that fuel supplied to the applicant at an exempt-use-only location is used only for exempt uses; and
+- (c) the applicant’s systems and procedures for record keeping comply with [section 65U](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56372) of the Act and are suitable to allow the Agency to readily verify that fuel supplied to the applicant at an exempt-use-only location is used only for exempt uses; and
 - (d) the applicant will maintain its fuel-related records in accordance with the record-keeping systems and procedures; and
-- (e) the applicant will co-operate with any inspection or request made under [section 65ZA](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472497) of the Act.
+- (e) the applicant will co-operate with any inspection or request made under [section 65ZG](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56397) of the Act.
 
 (2) The registration of a user of fuel for exempt uses must specify and clearly describe the exempt-use-only locations associated with that user.
 
@@ -259,7 +259,7 @@ A person who is registered under an RFT registration must promptly advise the Ag
 - (a) any material change in the information provided by the person to the Agency in or with the person’s application for the RFT registration or in relation to the registration; and
 - (b) any new information that the person knows or ought reasonably to know is relevant—
   - (i) to the registration itself; or
-  - (ii) to the issue of what, if any, qualifications the registration under regulation 10 ought to be subject to; or
+  - (ii) to the issue of what, if any, qualifications the registration under [regulation 10](#LMS52840) ought to be subject to; or
   - (iii) to the issue of what exempt-use-only locations ought to be associated with the registration under [regulation 12](#LMS52844).
 
 <a id="LMS52851"></a>
@@ -369,7 +369,7 @@ An RF taxpayer must, for a period of 4 years after making a supply of fuel that 
 
 #### 21 Decisions prescribed as reviewable
 
-Each of the following decisions is a reviewable decision for the purposes of section 65XA(1)(g) of the Act:
+Each of the following decisions is a reviewable decision for the purposes of [section 65ZD(1)(g)](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56392) of the Act:
 
 - (a) a decision to amend an RFT registration:
 - (b) a decision to cancel an RFT registration:
@@ -395,7 +395,7 @@ Michael Webster,<br>Clerk of the Executive Council.
 
 **This note is not part of the regulations, but is intended to indicate their general effect.**
 
-These regulations, which come into force on 28 June 2018, are made under the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229) (the **Act**) and provide for various matters related to [subpart 3](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM1472443) of Part 2 of the Act, including—
+These regulations, which come into force on 28 June 2018, are made under the [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md#DLM226229) (the **Act**) and provide for various matters related to [subpart 3](../../../act/public/2003/118-land-transport-management-act-2003.md#LMS56407) of Part 2 of the Act, including—
 
 - prescribing uses of fuel that are exempt from regional fuel tax:
 - providing for various types of rebates related to regional fuel tax:
