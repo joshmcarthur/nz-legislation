@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2017-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2017
+**Version as at:** 27 June 2018
 
 **Assent:** 22 July 1991
 
@@ -20476,7 +20476,7 @@ shall be entitled to compensation from the authority in respect of any damage wh
 
 - (a) this Act, any regulations, a rule of a plan, a resource consent, [section 10](#DLM231927) (certain existing uses protected), or [section 10A](#DLM231936) (certain existing activities allowed), or [section 20A](#DLM232526) (certain lawful existing activities allowed) is being complied with; or
 - (b) an enforcement order, interim enforcement order, abatement notice, or water shortage direction is being complied with; or
-- (c) any person is contravening a rule in a proposed plan in a manner prohibited by any of [sections 9](#DLM231918), [12(3)](#DLM231949), [14(1)](#DLM231974), [15(2)](#DLM231978), and 15(2A).
+- (c) any person is contravening a rule in a proposed plan in a manner prohibited by any of [sections 9](#DLM231918), [12(3)](#DLM231949), [14(1)](#DLM231974), [15(2), and 15(2A)](#DLM231978).
 - (d) *\[Repealed\]*
 
 (2) For the purposes of subsection (1), an enforcement officer may take samples of water, air, soil, or organic matter.
@@ -28726,6 +28726,8 @@ Where an esplanade strip is created for public recreational use, the instrument 
 
 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008
 
+Heretaunga Tamatea Claims Settlement Act 2018
+
 Hineuru Claims Settlement Act 2016
 
 Maraeroa A and B Blocks Claims Settlement Act 2012
@@ -28825,6 +28827,7 @@ Waitaha Claims Settlement Act 2013
 <details><summary>Amendment history</summary>
 
 - Schedule 11 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008: inserted, on 4 June 2009, by [section 48](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375785) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
+- Schedule 11 Heretaunga Tamatea Claims Settlement Act 2018: inserted, on 27 June 2018, by [section 34(2)](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317768) of the Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14).
 - Schedule 11 Hineuru Claims Settlement Act 2016: inserted, on 5 July 2016, by [section 46(2)](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491800) of the Hineuru Claims Settlement Act 2016 (2016 No 33).
 - Schedule 11 Maraeroa A and B Blocks Claims Settlement Act 2012: inserted, on 31 July 2012, by [section 36](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329092) of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
 - Schedule 11 Maungaharuru-Tangitū Hapū Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 50](../2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5323134) of the Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12).
@@ -29724,6 +29727,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14): [section 34](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317768)
 
 Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41): [section 40](../2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md#DLM6774972)
 
