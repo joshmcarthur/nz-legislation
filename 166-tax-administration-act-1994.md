@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 June 2018
+**Version as at:** 27 June 2018
 
 **Assent:** 20 December 1994
 
@@ -2567,6 +2567,8 @@ For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#
 - (a) in determining whether a non-resident is controlled by a New Zealand resident, the New Zealand resident is treated as holding anything held by a person who is resident in New Zealand, or is a controlled foreign company, and is associated with the New Zealand resident; and
 - (b) a law of a foreign country that relates to the secrecy of information must be ignored.
 
+(1CB) For the purpose of subsection (1) and [sections 139AB](#LMS57676), [143(2)](#DLM356684) and [143A(2)](#DLM356691), information or a document is treated as being in the knowledge, possession, or control of a member of a large multinational group in an income year, disregarding any law of a foreign country relating to the secrecy of information, if the information or document is relevant to the taxation of the large multinational group and is in the knowledge, possession, or control of the member or another member of the large multinational group.
+
 (1D) If information is required, or documents must be produced, the Commissioner may require that the information be furnished, or the documents be produced, to a particular office of the department.
 
 (2) *\[Repealed\]*
@@ -2591,6 +2593,7 @@ For the purposes of [section RC 5(5B)(c)(ii)](../2007/97-income-tax-act-2007.md#
 - Section 17(1C): inserted, on 26 March 2003, by [section 85](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186597) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1C): amended, on 25 November 2003, by [section 105(2)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 17(1C)(a): replaced, on 1 April 2010, by [section 599(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 17(1CB): inserted, on 27 June 2018, by [section 56](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506028) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section 17(1D): inserted, on 26 March 2003, by [section 85](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186597) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 17(1D): amended, on 2 June 2016, by [section 81(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516127) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 17(1D): amended, on 29 August 2011, by [section 146(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -3122,6 +3125,41 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 - Section 21(8) **assessment**: repealed, on 1 October 1996, by [section 9(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392961) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 21(8) **information requisition**, or **requisition**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 21(8) **information requisition**, or **requisition** paragraph (b): amended, on 29 August 2011, by [section 156](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389008) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+</details>
+
+<a id="LMS57670"></a>
+
+#### 21BA Information required to be provided by large multinational group
+
+(1) This section applies if the Commissioner notifies a member of a large multinational group by a notice (the **information demand**) that the member is required under [section 17](#DLM350197) to provide information relating to the large multinational group or to a member of the large multinational group, and the member—
+
+- (a) fails to provide, by the date that is 3 months after the information demand (the **demand date**), a response to the information demand:
+- (b) provides, by the demand date, a response that the Commissioner considers to be misleading because it contains misleading information or omits relevant information:
+- (c) provides, by the demand date, a response that the Commissioner considers omits information, whether or not in the knowledge, possession, or control of the member, required by the information demand for the calculation of—
+  - (i) an arm’s length amount for a cross-border transaction:
+  - (ii) an amount of profit attributable to a permanent establishment in New Zealand of the member or another member of the large multinational group:
+- (d) provides, by the demand date, a response that the Commissioner considers does not fulfil the requirements of the information demand.
+
+(2) The Commissioner must notify the member by a further notice that if the member does not provide a satisfactory response to the information demand before the date (the **information deadline**) that is 1 month after the date of the further notice,—
+
+- (a) the Commissioner may rely on the information held by the Commissioner in exercising the Commissioner’s powers to prosecute, penalise, assess, or reassess the member or other members of the large multinational group for a tax year to which the information required by the information demand relates; and
+- (b) information required by the information demand and not provided to the Commissioner by the information deadline will not be allowed as evidence for use by the member or other member of the large multinational group in a dispute concerning an action of the Commissioner referred to in paragraph (a).
+
+(3) If a member of a large multinational group disputes a prosecution, imposition of a penalty, assessment, or reassessment, relating to a tax year, and information that is required by an information demand and relates to the tax year is not provided to the Commissioner before the information deadline, the information that is not the subject of a court order under subsection (4) is not—
+
+- (a) allowed as evidence for use by the member in a disputes procedure under [Part 4A](#DLM353135):
+- (b) admissible as evidence for the member in proceedings under [Part 8](#DLM355624) or [Part 8A](#DLM355922), or other proceedings.
+
+(4) A member of a large multinational group is allowed to use information in a way that would otherwise be prevented by subsection (3) if a court or Authority—
+
+- (a) determines that obtaining the information in response to the information demand would have required an investment by the member of time and resources that would have been unreasonable in relation to the relevance of the information to the tax issues involved; and
+- (b) determines that admission of the evidence is necessary to avoid manifest injustice to the member; and
+- (c) orders that the information be allowed or admissible as evidence in the proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 21BA: inserted, on 27 June 2018, by [section 57](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506029) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -8069,6 +8107,23 @@ A taxpayer who has a tax credit under [section LB 3](../2007/97-income-tax-act-2
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS57673"></a>
+
+#### 78G Country-by-country report from large multinational group
+
+(1) A large multinational group with an ultimate owner that is a New Zealand resident must provide to the Commissioner a report, for each period set by the Commissioner, that includes—
+
+- (a) the information described in the OECD transfer pricing guidelines, Chapter V, Annex III; and
+- (b) other information that is required by the Commissioner.
+
+(2) The report for a period must be provided to the Commissioner by the date that is 12 months after the end of the period.
+
+<details><summary>Amendment history</summary>
+
+- Section 78G: inserted, on 27 June 2018, by [section 58](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506031) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
 
 <a id="DLM352122"></a>
 
@@ -16860,6 +16915,23 @@ The purposes of this Part are—
 
 </details>
 
+<a id="LMS57676"></a>
+
+#### 139AB Penalty for member of large multinational group failing to provide information
+
+(1) A member of a large multinational group is liable to pay a penalty under this section if—
+
+- (a) the Commissioner requires the member under [section 17](#DLM350197) to provide information or a document that is treated under section 17(1CB) as being in the knowledge, possession, or control of the company; and
+- (b) the member fails to provide the information or document within the time allowed by the Commissioner.
+
+(2) The penalty under this section is the amount specified by the Commissioner, which must not exceed $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 139AB: inserted, on 27 June 2018, by [section 59](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506033) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
 <a id="DLM356138"></a>
 
 #### 139B Late payment penalty
@@ -23799,6 +23871,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16): [Part 2](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506026)
 
 [Taxation (New Due Date for New and Increased Assessments) Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/73-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2018.md#LMS40502) (LI 2018/73)
 
