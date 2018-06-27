@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 27 June 2018
 
 **Assent:** 3 December 1985
 
@@ -291,6 +291,8 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **refiner of fine metal** means any person who satisfies the Commissioner that, in the regular course of business, that person converts or refines any fine metal
 
+**regional fuel tax** has the same meaning as in [section 65A](../2003/118-land-transport-management-act-2003.md#LMS56340) of the Land Transport Management Act 2003
+
 **registered person** means a person who is registered or is liable to be registered under this Act
 
 **registration number**, in relation to any registered person, means the number allocated to that registered person for the purposes of this Act
@@ -479,6 +481,7 @@ where—
 - Section 2(1) **Railways assets and liabilities, Railways assets**, and **Railways liabilities**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 120(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166115) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) **Railways vesting**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 120(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166115) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) **refiner of fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **regional fuel tax**: inserted, on 27 June 2018, by [section 7(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24692) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 2(1) **remote services**: inserted, on 1 October 2016, by [section 52(9)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) **request**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **resident**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -863,6 +866,11 @@ provided that a supply of services shall, in respect of any such contract, be de
 
 (6B) For the purposes of this Act, any amount of road user charges paid pursuant to the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) is deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
+(6BB) For the purposes of this Act,—
+
+- (a) any amount of regional fuel tax (**RFT**) that is paid is treated as being consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency, as agent for and on behalf of the local authority responsible for the RFT scheme under which the RFT is paid:
+- (b) any amount of RFT rebate paid under [section 65ZC](../2003/118-land-transport-management-act-2003.md#LMS56390) of the Land Transport Management Act 2003 to a registered person is treated as being consideration for a supply of services in the course or furtherance of the registered person’s taxable activity to the extent to which the RFT rebate relates to fuel used by the person for, or available for use by the person in, making taxable supplies.
+
 (6C) For the purposes of this Act, the amount of any deposit specified in, and paid under, [section 127A](../1993/87-electoral-act-1993.md#DLM309440) or [section 144](../1993/87-electoral-act-1993.md#DLM309498) or [section 146F](../1993/87-electoral-act-1993.md#DLM309617) of the Electoral Act 1993 is deemed to be consideration (inclusive of tax) for a supply of services by the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) in the course or furtherance of a taxable activity, and that supply is deemed to take place when and if the deposit is forfeited under section 127A(3) or section 144(3) or section 146F(3) of that Act.
 
 (6CA) For the purposes of this Act, the amount of any deposit referred to in, and paid under, [section 55](../2001/35-local-electoral-act-2001.md#DLM94331) of the Local Electoral Act 2001 is deemed to be consideration (inclusive of tax) for a supply of services by the relevant local authority in the course or furtherance of a taxable activity, and that supply is deemed to take place when and if the deposit is forfeited under [section 59](../2001/35-local-electoral-act-2001.md#DLM94350) of that Act.
@@ -1063,6 +1071,7 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(6AB): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by [section 147](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226671) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 5(6B): replaced, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+- Section 5(6BB): inserted, on 27 June 2018, by [section 7(3)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24692) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 5(6C): substituted, on 28 February 2002, by [section 102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6CA): inserted, on 28 February 2002, by [section 102(1)](../2002/1-electoral-amendment-act-2002.md#DLM131139) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 5(6D): inserted (with effect on 1 October 1986), on 28 June 1991, by [section 2(1)](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229837) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
@@ -7553,6 +7562,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 7](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24692)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 396–402](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175855)
 
