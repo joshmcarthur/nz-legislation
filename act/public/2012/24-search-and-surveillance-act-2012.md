@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2018-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 May 2018
+**Version as at:** 27 June 2018
 
 **Assent:** 5 April 2012
 
@@ -123,7 +123,7 @@ The rest of this Act brought into force. (section 302 and the item in the Schedu
 **enforcement officer** means—
 
 - (a) a constable; or
-- (b) any person authorised by an enactment specified in [column 2 of the Schedule](#DLM4356950), or by any other enactment that expressly applies any provision in [Part 4](#DLM2136770), to exercise a power of entry, search, inspection, examination, or seizure
+- (b) any person authorised by an enactment specified in column 2 of the [Schedule](#DLM4356950), or by any other enactment that expressly applies any provision in [Part 4](#DLM2136770), to exercise a power of entry, search, inspection, examination, or seizure
 
 **equipment** includes fingerprint powder and any chemical or other substance used for law enforcement purposes
 
@@ -196,8 +196,8 @@ The rest of this Act brought into force. (section 302 and the item in the Schedu
 
 **search power**, in relation to any provision in this Act, means—
 
-- (a) every search warrant issued under this Act or an enactment set out in [column 2 of the Schedule](#DLM4356950) to which that provision is applied; and
-- (b) every power, conferred under this Act or an enactment set out in [column 2 of the Schedule](#DLM4356950) to which that provision is applied, to enter and search, or enter and inspect or examine (without warrant) any place, vehicle, or other thing, or to search a person
+- (a) every search warrant issued under this Act or an enactment set out in column 2 of the [Schedule](#DLM4356950) to which that provision is applied; and
+- (b) every power, conferred under this Act or an enactment set out in column 2 of the [Schedule](#DLM4356950) to which that provision is applied, to enter and search, or enter and inspect or examine (without warrant) any place, vehicle, or other thing, or to search a person
 
 **strip search** means a search where the person conducting the search may require the person being searched to undress, or to remove, raise, lower, or open any item or items of clothing so that the genitals, buttocks, or (in the case of a female) breasts are—
 
@@ -1054,7 +1054,7 @@ Nothing in this Part affects the common law defence of necessity as it applies t
 The conditions for issuing a surveillance device warrant are that—
 
 - (a) there are reasonable grounds—
-  - (i) to suspect that an offence has been committed, or is being committed, or will be committed in respect of which this Act or any enactment specified in [column 2 of the Schedule](#DLM4356950) authorises the enforcement officer to apply for a warrant to enter premises for the purpose of obtaining evidence about the suspected offence; and
+  - (i) to suspect that an offence has been committed, or is being committed, or will be committed in respect of which this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) authorises the enforcement officer to apply for a warrant to enter premises for the purpose of obtaining evidence about the suspected offence; and
   - (ii) to believe that the proposed use of the surveillance device will obtain information that is evidential material in respect of the offence; and
 - (b) the restrictions in [section 45](#DLM3330212) do not prevent the issuing of a surveillance device warrant in the circumstances.
 
@@ -1396,7 +1396,7 @@ In this subpart,—
 
 The conditions for making a production order are that there are reasonable grounds—
 
-- (a) to suspect that an offence has been committed, or is being committed, or will be committed (being an offence in respect of which this Act or any enactment specified in [column 2 of the Schedule](#DLM4356950) authorises an enforcement officer to apply for a search warrant); and
+- (a) to suspect that an offence has been committed, or is being committed, or will be committed (being an offence in respect of which this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) authorises an enforcement officer to apply for a search warrant); and
 - (b) to believe that the documents sought by the proposed order—
   - (i) constitute evidential material in respect of the offence; and
   - (ii) are in the possession or under the control of the person against whom the order is sought, or will come into his or her possession or under his or her control while the order is in force.
@@ -1603,12 +1603,12 @@ A rub-down search may include a visual examination (whether or not facilitated b
 
 (2) This Part also applies in respect of powers conferred by—
 
-- (a) the enactments listed in [column 2 of the Schedule](#DLM4356950), to the extent identified in column 4 of the Schedule:
+- (a) the enactments listed in column 2 of the [Schedule](#DLM4356950), to the extent identified in column 4 of the Schedule:
 - (b) any other enactment, to the extent that the other enactment expressly applies any provisions in this Part.
 
 (3) To the extent of any inconsistency between the [Schedule](#DLM4356950) and any other enactment, the other enactment prevails.
 
-(4) [Column 3 of the Schedule](#DLM4356950) does not limit, or affect the interpretation of, any enactment described in that column.
+(4) Column 3 of the [Schedule](#DLM4356950) does not limit, or affect the interpretation of, any enactment described in that column.
 
 (5) If any provision in this Part applies (because of subsection (2)) in respect of any warrant or any power that authorises entry and inspection, or entry and examination, every reference in that provision to a search must, in relation to that warrant and its execution, or in relation to that power and its exercise, be read instead, as the case requires, as a reference to an inspection, or a power of inspection, or an examination, or a power of examination.
 
@@ -1698,7 +1698,7 @@ In this subpart, unless the context otherwise requires,—
 **applicant**, in relation to any provision in this subpart, means any of the following persons:
 
 - (a) a constable:
-- (b) any other person authorised to apply for a search warrant by this Act or any enactment specified in [column 2 of the Schedule](#DLM4356950) to which that provision applies
+- (b) any other person authorised to apply for a search warrant by this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) to which that provision applies
 
 **thing** includes an intangible thing (for example, an email address or access information to an Internet data storage facility).
 
@@ -1833,7 +1833,7 @@ An issuing officer must not issue a warrant to seize any thing held by a lawyer 
 - (l) an explanation of the availability of relevant privileges and an outline of how any of those privileges may be claimed (where applicable):
 - (m) a statement that,—
   - (i) in the case of a search under a search warrant issued in relation to offences under the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100), any person found in the place or vehicle to be searched may also be searched; or
-  - (ii) in the case of any other search authorised by this Act or any enactment specified in [column 2 of the Schedule](#DLM4356950) to which [section 119](#DLM2136815) applies, any person found in the place or vehicle to be searched may be searched if there are reasonable grounds to believe that an item being searched for is on that person.
+  - (ii) in the case of any other search authorised by this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) to which [section 119](#DLM2136815) applies, any person found in the place or vehicle to be searched may be searched if there are reasonable grounds to believe that an item being searched for is on that person.
 
 (5) A search warrant may authorise the search of more than 1 place, vehicle, or thing.
 
@@ -1881,7 +1881,7 @@ A search warrant is executed when the person executing the warrant and any perso
 
 (1) A search warrant is invalid—
 
-- (a) if, having regard to the information contained in the application, the grounds or conditions for lawful issue of a warrant set out in [section 6](#DLM2136635) or, if applicable, the relevant enactment specified in [column 2 of the Schedule](#DLM4356950) to which this section applies were not satisfied at the time the search warrant was issued:
+- (a) if, having regard to the information contained in the application, the grounds or conditions for lawful issue of a warrant set out in [section 6](#DLM2136635) or, if applicable, the relevant enactment specified in column 2 of the [Schedule](#DLM4356950) to which this section applies were not satisfied at the time the search warrant was issued:
 - (b) if the warrant contains a defect, irregularity, omission, or want of form that is likely to mislead anyone executing or affected by the warrant as to its purpose or scope.
 
 (2) If a warrant is invalid under this section, neither [section 204](../1957/87-summary-proceedings-act-1957.md#DLM314078) of the Summary Proceedings Act 1957 nor [section 379](../2011/81-criminal-procedure-act-2011.md#DLM3360596) of the Criminal Procedure Act 2011 applies to that warrant.
@@ -2098,9 +2098,9 @@ Every person called on to assist a person executing a search warrant authorising
 
 #### 121 Stopping vehicles with or without warrant for purposes of search
 
-(1) An enforcement officer may stop a vehicle to conduct a search under a power to search without a warrant conferred on that officer by this Act or any enactment specified in [column 2 of the Schedule](#DLM4356950) to which this section applies if he or she is satisfied that he or she has grounds to search the vehicle.
+(1) An enforcement officer may stop a vehicle to conduct a search under a power to search without a warrant conferred on that officer by this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) to which this section applies if he or she is satisfied that he or she has grounds to search the vehicle.
 
-(2) An enforcement officer may stop a vehicle to conduct a search under a power to search with a warrant issued under this Act or any enactment specified in [column 2 of the Schedule](#DLM4356950) to which this section applies if he or she is satisfied that the warrant has been issued and is in force.
+(2) An enforcement officer may stop a vehicle to conduct a search under a power to search with a warrant issued under this Act or any enactment specified in column 2 of the [Schedule](#DLM4356950) to which this section applies if he or she is satisfied that the warrant has been issued and is in force.
 
 (3) A person who exercises a power under this section must, on the request of any person affected by the exercise of the power,—
 
@@ -2907,7 +2907,7 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 
 (1) Any constable who exercises a warrantless entry power, search power, or surveillance power conferred by [Part 2](#DLM2136632) or [3](#DLM2136693) of this Act must provide a written report on the exercise of that power to the Commissioner or a Police employee designated to receive reports of that kind by the Commissioner as soon as practicable after the exercise of the power.
 
-(2) Any person (other than a constable) who exercises a warrantless entry power, search power, or surveillance power conferred by this Act or by an enactment specified in [column 2 of the Schedule](#DLM4356950) must provide a written report on the exercise of that power to an employee designated to receive reports of that kind by the chief executive of the law enforcement agency concerned as soon as is practicable after the exercise of the power.
+(2) Any person (other than a constable) who exercises a warrantless entry power, search power, or surveillance power conferred by this Act or by an enactment specified in column 2 of the [Schedule](#DLM4356950) must provide a written report on the exercise of that power to an employee designated to receive reports of that kind by the chief executive of the law enforcement agency concerned as soon as is practicable after the exercise of the power.
 
 (3) A report referred to in subsection (1) or (2) must—
 
@@ -2961,7 +2961,7 @@ If there is any inconsistency between any of [sections 164 to 167](#DLM2136878) 
 
 #### 171 Annual reporting of search and surveillance powers by agencies other than Police
 
-(1) The chief executive of a law enforcement agency (other than the Police) that employs or engages persons who may exercise an entry power, a search power, or a surveillance power conferred by this Act or by an enactment specified in [column 2 of the Schedule](#DLM4356950) must include in every annual report prepared by the chief executive for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989, or any other applicable enactment requiring an annual report to Parliament,—
+(1) The chief executive of a law enforcement agency (other than the Police) that employs or engages persons who may exercise an entry power, a search power, or a surveillance power conferred by this Act or by an enactment specified in column 2 of the [Schedule](#DLM4356950) must include in every annual report prepared by the chief executive for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989, or any other applicable enactment requiring an annual report to Parliament,—
 
 - (a) the number of occasions on which entry or search powers were exercised without a warrant in the period covered by the report:
 - (b) the number of occasions on which warrantless surveillance powers were exercised in the period covered by the report that involved the use of a surveillance device:
@@ -6327,19 +6327,19 @@ OIC SR 2012/229 2012-10-01
 
 (2) [Sections 37 to 39](../2008/72-policing-act-2008.md#DLM1102237) are repealed.
 
-(3) [Clause 1(a) of Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by omitting “36, and 37” and substituting “and 36”.
+(3) Clause 1(a) of [Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by omitting “36, and 37” and substituting “and 36”.
 
-(4) [Clause 1 of Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by inserting the following paragraph after paragraph (a):
+(4) Clause 1 of [Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by inserting the following paragraph after paragraph (a):
 
 > - (ab) the powers of a constable under section 11 of the Search and Surveillance Act 2012:
 
-(5) [Clause 4(e) of Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by omitting “32, 33, and 37” and substituting “32 and 33”.
+(5) Clause 4(e) of [Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by omitting “32, 33, and 37” and substituting “32 and 33”.
 
-(6) [Clause 4 of Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by inserting the following paragraph after paragraph (e):
+(6) Clause 4 of [Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by inserting the following paragraph after paragraph (e):
 
 > - (ea) the powers of a constable under section 11 of the Search and Surveillance Act 2012:
 
-(7) [Clause 5 of Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by omitting “314B of the Crimes Act 1961” and substituting “121 of the Search and Surveillance Act 2012”.
+(7) Clause 5 of [Schedule 1](../2008/72-policing-act-2008.md#DLM1102384) is amended by omitting “314B of the Crimes Act 1961” and substituting “121 of the Search and Surveillance Act 2012”.
 
 OIC SR 2012/229 2012-10-01
 
@@ -6359,7 +6359,7 @@ OIC SR 2012/229 2012-10-01
 
 (4) The heading above section 200A and [sections 200A to 200P](../1957/87-summary-proceedings-act-1957.md#DLM314024) are repealed.
 
-(5) [Part 2 of Schedule 1](../1957/87-summary-proceedings-act-1957.md#DLM314307) is amended by inserting the following item after the item relating to the Sales Tax Act 1974:
+(5) Part 2 of [Schedule 1](../1957/87-summary-proceedings-act-1957.md#DLM314307) is amended by inserting the following item after the item relating to the Sales Tax Act 1974:
 
 |  |  |  |
 | --- | --- | --- |
@@ -6596,7 +6596,7 @@ Section 348 expires.
 - (a) is in force; and
 - (b) refers to the specified provision.
 
-(2) The specified provisions are [sections 14(2)](#DLM2136647) and [18(2)](#DLM2136653), the definition of **document** in [section 79](#DLM2136754), [sections 81(2)(a) to (d)](#DLM2136760), [98(2)](#DLM2136789), [99 to 101](#DLM2136790), [105](#DLM2136797), and [107](#DLM2136799), and [columns 1 and 2 of the Schedule](#DLM4356950).
+(2) The specified provisions are [sections 14(2)](#DLM2136647) and [18(2)](#DLM2136653), the definition of **document** in [section 79](#DLM2136754), [sections 81(2)(a) to (d)](#DLM2136760), [98(2)](#DLM2136789), [99 to 101](#DLM2136790), [105](#DLM2136797), and [107](#DLM2136799), and columns 1 and 2 of the [Schedule](#DLM4356950).
 
 <a id="DLM4356944"></a>
 
@@ -6803,6 +6803,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [119(1) and (2)](../1998/110-land-transport-act-1998.md#DLM435114) | Enforcement officer may enter any premises if he or she is in fresh pursuit of driver suspected of committing certain offences against [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612), or of driver who has failed to provide certain information | All (except [subpart 3](#DLM2136781)) |
 |  | [119(3)](../1998/110-land-transport-act-1998.md#DLM435114) | Enforcement officer may enter premises without warrant, in exigent circumstances, to seize and impound vehicle liable to impoundment under various provisions of [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | All (except [subpart 3](#DLM2136781)) |
 |  | [119(5)](../1998/110-land-transport-act-1998.md#DLM435114) | Enforcement officer may obtain and execute warrant to enter premises and seize and impound vehicle liable to impoundment under various provisions of [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) | All |
+| [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) | [65ZH](../2003/118-land-transport-management-act-2003.md#LMS56398) | Enforcement officer may obtain and execute warrant to search for evidence of offences against [section 65ZI](../2003/118-land-transport-management-act-2003.md#LMS56400) of Land Transport Management Act 2003 | All |
 | [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) | [165](../2002/84-local-government-act-2002.md#DLM173427) | Enforcement officer may obtain and execute warrant to enter private land involved in commission of offence and seize and impound property | All (except [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [172](../2002/84-local-government-act-2002.md#DLM173447) | Warranted enforcement officer may enter land for purpose of detecting breach of bylaw or commission of offence against [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), if officer has reasonable grounds for suspecting such breach or offence has occurred, or is occurring, on the land (note: warrant must be obtained before this power can be exercised in respect of dwellinghouse) | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
 |  | [173(1)](../2002/84-local-government-act-2002.md#DLM173448) | Local authority, for purposes of doing anything it is authorised to do under [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872), may enter property without giving prior notice in certain circumstances involving sudden emergency or if there is danger to any works or to adjoining property | All (except [subparts 2](#DLM4355336) and [3](#DLM2136781) and sections 118 and 119) |
@@ -6875,6 +6876,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 27 June 2018, by [section 11(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24707) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Schedule: amended, on 27 May 2018, by [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210) of the Maritime Crimes Amendment Act 2017 (2017 No 49).
 - Schedule: amended, on 14 March 2018, by [section 22(2)](../2016/43-smoke-free-environments-tobacco-standardised-packaging-amendment-act-2016.md#DLM5821055) of the Smoke-free Environments (Tobacco Standardised Packaging) Amendment Act 2016 (2016 No 43).
 - Schedule: amended, on 2 March 2018, by [section 256(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
@@ -6915,6 +6917,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 11](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24707)
 
 Food Safety Law Reform Act 2018 (2018 No 3): [section 256](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
 
