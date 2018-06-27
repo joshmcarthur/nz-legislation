@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-06-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 June 2018
+**Version as at:** 27 June 2018
 
 **Assent:** 1 November 2007
 
@@ -657,7 +657,7 @@ Commissioner, income tax, tax avoidance arrangement
 
 **Overriding effect**
 
-(4) Despite anything in this Act, except subsection (5) or (5B) or [section BG 1](#DLM1512382) (Tax avoidance), or in any other Inland Revenue Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), a double tax agreement has effect in relation to—
+(4) Despite anything in this Act, except subsection (5), or [section RF 11C](#LMS58049) (Interest paid by non-resident companies to non-residents) or (5B) or [section BG 1](#DLM1512382) (Tax avoidance), or in any other Inland Revenue Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), a double tax agreement has effect in relation to—
 
 - (a) income tax:
 - (b) any other tax imposed by this Act:
@@ -687,6 +687,7 @@ associated, business, double tax agreement, income, income tax, Inland Revenue A
 
 - Section BH 1(1)(b)(i): amended (with effect on 21 October 2013), on 21 February 2017, by [section 4](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912423) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section BH 1(3): replaced, on 30 March 2017, by [section 6(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832321) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section BH 1(4): amended (with effect on 1 April 2008), on 27 June 2018, by [section 4(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) (and see [section 4(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section BH 1(4): amended, on 30 March 2017, by [section 6(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832321) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section BH 1(5B) heading: inserted, on 1 July 2014, by [section 6(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735815) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section BH 1(5B): inserted, on 1 July 2014, by [section 6(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735815) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -1132,7 +1133,7 @@ amount, business, dispose, income, land, year
 
 (1) An amount that a person derives from disposing of land is income of the person if—
 
-- (a) the amount is not income under any of [sections CB 6A to CB 12](#DLM6662300) and [CB 14](#DLM1512439); and
+- (a) the amount is not income under any of [sections CB 6A to CB 12](#DLM6662300) and [CB 14](#DLM1512437); and
 - (b) the amount is derived in the following circumstances:
   - (i) an undertaking or scheme, which is not necessarily in the nature of a business, is carried on; and
   - (ii) the undertaking or scheme involves the development of the land or the division of the land into lots; and
@@ -4221,11 +4222,11 @@ amount, company, dividend, pay
 (6C) Subsection (6D) also applies if [section EW 46C(1)(c)](#DLM7217226) applies to a creditor or single creditor group under that section, and the company for which the calculation in subsection (1) is being performed (the **calculation company**)—
 
 - (a) is the creditor’s debtor, to whom [section EW 46C(1)(c)](#DLM7217226) applies:
-- (b) has, before the application of [section YC 4](#DLM1523065), either voting interests in the creditor’s debtor, to whom [section EW 46C(1)(c)](#DLM1515229) applies, or market value interests in the creditor’s debtor, to whom [section EW 46C(1)(c)](#DLM1515229) applies, if a market value circumstance exists for the debtor.
+- (b) has, before the application of [section YC 4](#DLM1523065), either voting interests in the creditor’s debtor, to whom [section EW 46C(1)(c)](#DLM7217226) applies, or market value interests in the creditor’s debtor, to whom [section EW 46C(1)(c)](#DLM7217226) applies, if a market value circumstance exists for the debtor.
 
 **Subscriptions amount: debt forgiven within economic group**
 
-(6D) For the calculation company, the subscriptions amount is treated as including the amount of debt to which [section EW 46C(5)](#DLM1515229) applies for the creditor, for the class of shares that the creditor has the most voting interests for, or, if the creditor is the single creditor group under [section EW 46C(1)(c)](#DLM1515229), for the class of shares for which a member has the most voting interests. The maximum subscriptions amount included for an amount of debt for a calculation company is—
+(6D) For the calculation company, the subscriptions amount is treated as including the amount of debt to which [section EW 46C(5)](#DLM7217226) applies for the creditor, for the class of shares that the creditor has the most voting interests for, or, if the creditor is the single creditor group under [section EW 46C(1)(c)](#DLM7217226), for the class of shares for which a member has the most voting interests. The maximum subscriptions amount included for an amount of debt for a calculation company is—
 
 - (a) if the calculation company is the debtor, the amount of debt:
 - (b) if the calculation company is not the debtor, the amount of debt multiplied by 1 of the following interests, determined before the application of [section YC 4](#DLM1523065):
@@ -9252,7 +9253,7 @@ accommodation, amount, distant workplace, employee, employer, employment, employ
 
 **Exempt income: expenditure on account**
 
-(1) Expenditure on account of an employee, being a payment to which [section CE 5](#DLM1513183) (Meaning of expenditure on account of an employee) applies, that is incurred by an employer in connection with the employee’s employment or service is exempt income of the employee to the extent to which the expenditure is expenditure for which the employee would be allowed a deduction if they incurred the expenditure and if the employment limitation did not exist.
+(1) Expenditure on account of an employee, being a payment to which [section CE 5](#DLM1512790) (Meaning of expenditure on account of an employee) applies, that is incurred by an employer in connection with the employee’s employment or service is exempt income of the employee to the extent to which the expenditure is expenditure for which the employee would be allowed a deduction if they incurred the expenditure and if the employment limitation did not exist.
 
 **Exempt income: reimbursement**
 
@@ -10434,7 +10435,7 @@ amount, exempt income, income
 
 <details><summary>Amendment history</summary>
 
-- Section CW 40C: inserted, on 21 March 2017, by [section 26(3)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830821) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
+- Section CW 40C: inserted, on 21 March 2017, by [section 26(3)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831481) of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7).
 - Section CW 40C(1) heading: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 36(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12285) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 40C(2) heading: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 36(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12285) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CW 40C list of defined terms **amount**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 36(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12285) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -18425,7 +18426,7 @@ amount, amount of tax, assessable income, capital limitation, general limitation
 - (b) the funding payment is not a grant-related suspensory loan; and
 - (c) the person receives a government screen production payment for the project in addition to the funding payment; and
 - (d) the person would be allowed a deduction for the expenditure in the absence of this section; and
-- (e) the payment is excluded income under [section CX 48C](#DLM1513450) (Government funding additional to government screen production payments).
+- (e) the payment is excluded income under [section CX 48C](#DLM2540344) (Government funding additional to government screen production payments).
 
 **No deduction for expenditure**
 
@@ -18812,7 +18813,7 @@ expenditure × income-earning days ÷ (income-earning days + counted days).
   - (ii) the private use of the asset:
   - (iii) a use of the asset for which the expenditure is of a capital nature:
 - (b) **income-earning days** is the total number of days in the income year for which the person derives income from the use of the asset, other than exempt income, including any days on which—
-  - (i) the use made of the asset is use described in [section DG 4(3) to (5)](#DLM5494500):
+  - (i) the use made of the asset is use described in [section DG 4(3) to (5)](#DLM5494511):
   - (ii) the asset has become unavailable for use because another person who had earlier reserved the asset for their own use, subsequently did not take advantage of that reservation:
   - (iii) a fringe benefit tax liability arises:
 - (c) **counted days** is the total number of days in the income year on which the asset is in use, and the day is not an income-earning day as described in paragraph (b).
@@ -28634,7 +28635,7 @@ diminishing value rate, economic rate, international aircraft, minibus, small pa
 (3) To set the diminishing value rate for a kind of item of depreciable property, the Commissioner—
 
 - (a) obtains a figure by applying the formula in subsection (4) to items of that kind; and
-- (b) rounds the figure up or down to the nearest rate specified in [schedule 11](#DLM1523336), column 1 (New banded rates of depreciation); and
+- (b) rounds the figure up or down to the nearest rate specified in [schedule 11](#DLM1523342), column 1 (New banded rates of depreciation); and
 - (c) sets the same rate for some or all of the kinds of items of depreciable property that are similar to one another, if the Commissioner thinks it is appropriate to do so having regard to—
   - (i) the rate calculated for each kind; and
   - (ii) the reduction in compliance costs that is likely to be achieved.
@@ -33765,7 +33766,7 @@ amount, deduction, farm-in party, farm-out arrangement, income year, permit area
 - (a) the petroleum miner has petroleum development expenditure for a well, the drilling of which stops in an income year, and, from the time of stopping, the well—
   - (i) will never produce petroleum in commercial quantities; and
   - (ii) is abandoned; and
-- (b) part of a deduction under [section DT 5](#DLM1514054) (Petroleum development expenditure) for the petroleum development expenditure described in paragraph (a) has not been allocated under [section EJ 12](#DLM1515128) or [EJ 12B.](#DLM2539827)
+- (b) part of a deduction under [section DT 5](#DLM1514054) (Petroleum development expenditure) for the petroleum development expenditure described in paragraph (a) has not been allocated under [section EJ 12](#DLM1515128) or [EJ 12B](#DLM2539827).
 
 **Allocation**
 
@@ -35735,7 +35736,7 @@ agreement for the sale and purchase of property or services, arrangement, bloods
 
 **Income or expenditure under specific excepted financial arrangements**
 
-(2) If an excepted financial arrangement described in any of [section EW 5(2) to (16)](#DLM1515418) is part of a financial arrangement, an amount solely attributable to the excepted financial arrangement is not an amount taken into account under the financial arrangements rules.
+(2) If an excepted financial arrangement described in any of [section EW 5(2) to (16)](#DLM1515242) is part of a financial arrangement, an amount solely attributable to the excepted financial arrangement is not an amount taken into account under the financial arrangements rules.
 
 **Income or expenditure under remaining excepted financial arrangements**
 
@@ -36755,7 +36756,7 @@ financial arrangement, IFRS, income year, spreading method
 
 **Market valuation method**
 
-(4) A person who starts to use a market valuation method for a financial arrangement must use it over the arrangement’s remaining term until [section EW 29](#DLM1515300) requires them to calculate a base price adjustment for the arrangement, unless [section EW 6(1)](#DLM1515288) applies.
+(4) A person who starts to use a market valuation method for a financial arrangement must use it over the arrangement’s remaining term until [section EW 29](#DLM1515300) requires them to calculate a base price adjustment for the arrangement, unless [section EW 6(1)](#DLM1515245) applies.
 
 **Increase in specified sum**
 
@@ -36799,7 +36800,7 @@ financial arrangement, income year
 
 **Modification**
 
-(4) [Section EZ 52B](#DLM1516249) (Consistency of use of IFRS method: *Determination G3* change allowed) modifies subsection (2).
+(4) [Section EZ 52B](#DLM2573110) (Consistency of use of IFRS method: *Determination G3* change allowed) modifies subsection (2).
 
 creditor workout, fair value method, financial arrangement, IFRS, income year
 
@@ -37654,7 +37655,7 @@ amount, associated person, consideration, pay
 - (a) a trust is a debtor; and
 - (b) the trust was established mainly to benefit 1 or both of the following:
   - (i) a natural person for whom the creditor has natural love and affection:
-  - (ii) an organisation or a trust whose income is exempt under [section CW 41](#DLM1515333) (Charities: non-business income) or [CW 42](#DLM1513271) (Charities: business income); and
+  - (ii) an organisation or a trust whose income is exempt under [section CW 41](#DLM1513269) (Charities: non-business income) or [CW 42](#DLM1513271) (Charities: business income); and
 - (c) the creditor is a natural person; and
 - (d) the creditor forgives the debtor’s debt.
 
@@ -37991,7 +37992,7 @@ amount, associated person, deduction, income
 - (a) a trust is a debtor; and
 - (b) the trust was established mainly to benefit 1 or both of the following:
   - (i) a natural person for whom the creditor has natural love and affection; or
-  - (ii) an organisation or a trust whose income is exempt under [section CW 41](#DLM1515333) (Charities: non-business income) or [CW 42](#DLM1513271) (Charities: business income); and
+  - (ii) an organisation or a trust whose income is exempt under [section CW 41](#DLM1513269) (Charities: non-business income) or [CW 42](#DLM1513271) (Charities: business income); and
 - (c) the creditor is a natural person; and
 - (d) the creditor forgives the debtor’s debt; and
 - (e) a trustee of the trust makes a distribution, including a distribution of beneficiary income, to a beneficiary; and
@@ -39998,7 +39999,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 
 **Petroleum mining activities**
 
-(29) [Sections CT 1 to CT 3](#DLM1512956), [CT 5](#DLM1512964), [CX 42](#DLM1513432), [CX 43](#DLM1513434), [CZ 8](#DLM1513516), [DT 1 to DT 15](#DLM1513516), and [DT 17 to DT 19](#DLM1514083) (which relate to petroleum mining) apply, with any necessary modifications, if the CFC carries on petroleum mining activities outside New Zealand that are substantially the same as the petroleum mining activities to which those sections apply.
+(29) [Sections CT 1 to CT 3](#DLM1512956), [CT 5](#DLM1512964), [CX 42](#DLM1513432), [CX 43](#DLM1513434), [CZ 8](#DLM1513516), [DT 1 to DT 15](#DLM1514039), and [DT 17 to DT 19](#DLM1514083) (which relate to petroleum mining) apply, with any necessary modifications, if the CFC carries on petroleum mining activities outside New Zealand that are substantially the same as the petroleum mining activities to which those sections apply.
 
 **Finance leases and specified leases**
 
@@ -41701,7 +41702,7 @@ net attributable FIF income or loss × income interest.
 - (i) [section EX 21D(1)(a)](#DLM2550753) required that none of the other companies in the test group be a CFC:
 - (j) [section EX 21D(1)(b)](#DLM2550753) required that the CFC hold a voting interest of more than 50% in each of the other companies in the test group:
 - (k) [section EX 21D(3)(b)](#DLM2550753) were omitted:
-- (l) [section EX 21E(2)(b](#DLM2550753)) required that none of the other companies in the test group be a CFC:
+- (l) [section EX 21E(2)(b](#DLM2550756)) required that none of the other companies in the test group be a CFC:
 - (m) [section EX 21E(2)(c)](#DLM2550756) required that the CFC hold a voting interest of more than 50% in each of the other companies in the test group:
 - (n) [section EX 21E(2)(d)](#DLM2550756) were omitted:
 - (o) [section EX 21E(4)(c)](#DLM2550756) were omitted:
@@ -42871,7 +42872,7 @@ amount, attributing interest, comparative value method, deemed rate of return me
   - (i) [section EX 46(6)](#DLM1515559) prevents its continued use:
   - (ii) it is impossible to find out the end-of-year market value of the interest:
 - (d) *\[Repealed\]*
-- (e) in the case of the deemed rate of return method, the person is required by [section EX 47](#DLM4335592) to use the comparative value method:
+- (e) in the case of the deemed rate of return method, the person is required by [section EX 47](#DLM1515561) to use the comparative value method:
 - (f) in the case of the fair dividend rate method, it is impossible to find out the start-of-year market value of the interest except by an independent valuation:
 - (g) in the case of the cost method, [section EX 46(9)](#DLM1515559) prevents its continued use.
 
@@ -46078,7 +46079,7 @@ amount, associated person, Commissioner, depreciation loss, pay, relationship ag
 
 **What this section is about**
 
-(1) This section is about the annual rate that applies to an item of depreciable property that a person acquires before the end of their 1994–95 income year (not including fixed life intangible property or excluded depreciable property, for which rates are set in [sections EE 33](#DLM1514433) (Annual rate for fixed life intangible property) and [EZ 15](#DLM1516035) respectively).
+(1) This section is about the annual rate that applies to an item of depreciable property that a person acquires before the end of their 1994–95 income year (not including fixed life intangible property or excluded depreciable property, for which rates are set in [sections EE 33](#DLM1514611) (Annual rate for fixed life intangible property) and [EZ 15](#DLM1516035) respectively).
 
 **Rate**
 
@@ -46809,7 +46810,7 @@ adjusted tax value, amount, assessable income, building, commercial building, co
   - (i) not depreciable intangible property; and
   - (ii) included in 1 of the categories (an **affected class**) of the person’s depreciable property referred to in subsection (11)(b); and
 - (b) is entitled to the earthquake compensation because each item of the affected property, as a result of a Hurunui/Kaikōura earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/102-hurunui-kaikoura-earthquakes-recovery-act-2016.md) of the Hurunui/Kaikōura Earthquakes Recovery Act 2016, is affected by—
-  - (i) damage meeting the requirements of [section EE 47(4)](#DLM1515965) (Events for purposes of [section EE 44](#DLM1514649)); or
+  - (i) damage meeting the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)); or
   - (ii) a disposal and reacquisition under [section EZ 78](#DLM7219607); and
 - (c) would have, in the absence of this section, from the earthquake compensation for the affected property in the affected class, depreciation recovery income under [section EE 48](#DLM1514660) (Effect of disposal or event) in or before the current year; and
 - (d) has a total amount of depreciation loss under [section EE 48](#DLM1514660) for the affected property in the affected class that, treated as a positive amount, is less than the total amount of depreciation recovery income referred to in paragraph (c) by an amount (the **excess recovery**); and
@@ -50049,7 +50050,7 @@ net balance due on termination − buyer’s termination payment <br>+ seller’
 - (c) **seller’s termination payment** is the sum of the following amounts, as applicable:
   - (i) an amount paid by the seller, or an associated person, to the buyer, or an associated person, under the agreement; and
   - (ii) an amount paid as a consequence of the ending of the agreement; and
-  - (iii) an amount required to be taken into account by the buyer under the base price adjustment in [section EW 31](#DLM1515304) or by the seller in item “b” or “c” of the formula in [section EZ 38(1) or (2)](#DLM1514633).
+  - (iii) an amount required to be taken into account by the buyer under the base price adjustment in [section EW 31](#DLM1515304) or by the seller in item “b” or “c” of the formula in [section EZ 38(1) or (2)](#DLM1516116).
 
 **Base price adjustment**
 
@@ -50599,7 +50600,7 @@ herd scheme, settlement of relationship property, specified livestock
 
 **Transferee not acquiring land for production**
 
-(5) For the purposes of [section EC 31(1)(a)(ii) and (iii)](#DLM1514607), if land is transferred on a settlement of relationship property, the transferee is treated as having acquired the land on the date it was acquired by the transferor.
+(5) For the purposes of [section EC 31(1)(a)(ii) and (iii)](#DLM1514428), if land is transferred on a settlement of relationship property, the transferee is treated as having acquired the land on the date it was acquired by the transferor.
 
 income, income year, land, non-specified livestock, settlement of relationship property, standard value, year of transfer
 
@@ -50623,7 +50624,7 @@ income, income year, land, non-specified livestock, settlement of relationship p
 
 **When diminishing value chosen**
 
-(4) If the transferor had chosen to apply the diminishing value method to the valuation of the livestock, the transferee is treated as also having made that choice, and the reduction is calculated under [section EC 34(3)](#DLM1514436). But if the transferor had not chosen to apply the diminishing value method, the transferee may make a choice between the methods set out in [section EC 34(2) and (3)](#DLM1514616) only if the livestock was acquired by the transferor in the year of transfer.
+(4) If the transferor had chosen to apply the diminishing value method to the valuation of the livestock, the transferee is treated as also having made that choice, and the reduction is calculated under [section EC 34(3)](#DLM1514436). But if the transferor had not chosen to apply the diminishing value method, the transferee may make a choice between the methods set out in [section EC 34(2) and (3)](#DLM1514436) only if the livestock was acquired by the transferor in the year of transfer.
 
 amount, cost price, depreciation percentage, diminishing value method, dispose, high-priced livestock, settlement of relationship property, straight-line method, year of transfer
 
@@ -50820,7 +50821,7 @@ amount, attributing interest, cash basis person, company, deduction, de facto pa
 
 **Exceptions to general rule**
 
-(3) Sections [ED 2B](#LMS33554) (Transfers to shareholders by ASX-listed Australian company of shares in subsidiary) and [FC 3 to FC 6](#DLM1516383) and [FC 10](#DLM1516372) override this section.
+(3) Sections [ED 2B](#LMS33554) (Transfers to shareholders by ASX-listed Australian company of shares in subsidiary) and [FC 3 to FC 6](#DLM1516383) and [FC 10](#DLM7219648) override this section.
 
 dispose, market value, property
 
@@ -51531,7 +51532,7 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
 
 (3) In the formula,—
 
-- (a) **total deduction** is the whole amount of the excess debt entity’s deduction for interest allowed under any of [sections DB 6 to DB 8](#DLM1513590) (which relate to deductions for interest expenditure) less—
+- (a) **total deduction** is the whole amount of the excess debt entity’s deduction for interest allowed under any of [sections DB 6 to DB 8](#DLM1513584) (which relate to deductions for interest expenditure) less—
   - (i) the total amount allowed in relation to interest payable to a company that is a member of the entity’s New Zealand group under [sections FE 3](#DLM1516402) and [FE 28](#DLM1516517), but this does not include an amount referred to in subparagraph (ii); and
   - (ii) the total amount allowed in relation to interest payable under a financial arrangement excluded from the total group debt of its New Zealand group under [section FE 15](#DLM1516452):
 - (ab) **FRD** is the total amount of dividends paid by the excess debt entity in relation to fixed-rate foreign equity or fixed-rate shares—
@@ -54064,7 +54065,7 @@ amount, assessable income, business, company, consolidated group, deduction, dep
 
 (2) The company is denied a deduction for an amount under [section DV 17](#DLM1514177) (Consolidated groups: expenditure or loss incurred by group companies) if the deduction would be denied to the consolidated group, treating the group as if it were 1 company, except to the extent to which the expenditure or loss or amount of depreciation loss is interest on money that the company has borrowed from a person that is not part of the consolidated group, and the company—
 
-- (a) is allowed a deduction under [section DB 7](#DLM1513991) (Interest: most companies need no nexus with income) or [DB 8](#DLM1513590) (Interest: money borrowed to acquire shares in group companies):
+- (a) is allowed a deduction under [section DB 7](#DLM1513586) (Interest: most companies need no nexus with income) or [DB 8](#DLM1513590) (Interest: money borrowed to acquire shares in group companies):
 - (b) would be allowed a deduction under [section DB 7](#DLM1513586) or [DB 8](#DLM1513590) because the company is treated as having used the money borrowed, to the extent of the actual acquisition cost, to acquire certain shares when, through interposed intra-group borrowings, the money borrowed was in fact used by another group company in acquiring the shares.
 
 amount, company, consolidated group, deduction, depreciation loss, interest, loss, share, tax year
@@ -59410,7 +59411,7 @@ company, dividend, imputation credit account, qualifying company, tax year
 
 **When this section applies**
 
-(1) This section applies when a qualifying company pays a dividend that is treated either as a fully imputed distribution under [section HA 15](#DLM1517172) or as exempt income under [sections HA 14](#DLM1517158) and [HA 16](#DLM1517172).
+(1) This section applies when a qualifying company pays a dividend that is treated either as a fully imputed distribution under [section HA 15](#DLM1517160) or as exempt income under [sections HA 14](#DLM1517158) and [HA 16](#DLM1517172).
 
 **Credit accounts**
 
@@ -60853,7 +60854,7 @@ amount, beneficiary income, income, income year, pay, return of income, superann
 
 **Exclusions from corpus**
 
-(3) The amount that is the market value of a property settlement referred to in [section HC 4(3) to (5)](#DLM1517136) is treated as trustee income of the trustee of the recipient trust derived in the income year of settlement.
+(3) The amount that is the market value of a property settlement referred to in [section HC 4(3) to (5)](#DLM1517257) is treated as trustee income of the trustee of the recipient trust derived in the income year of settlement.
 
 amount, beneficiary income, corpus, income, income year, minor, pay, return of income, settlement, trustee, trustee income
 
@@ -62002,7 +62003,7 @@ amount, beneficiary income, minor, settlement, settlor
 
 - (a) [section EY 49(5)](#DLM1515970) (Non-resident life insurer becoming resident):
 - (b) [sections FM 34(2)](#DLM1516722) (Nominated companies):
-- (c) [sections FN 6(3)](#DLM1516636) (Nominated companies):
+- (c) [sections FN 6(3)](#DLM1516756) (Nominated companies):
 - (d) [section HA 8](#DLM1517145) (Shareholders’ personal liability):
 - (e) [section HC 29(3)](#DLM1517335) (Settlors’ liability to income tax):
 - (f) [section HC 32](#DLM1517354) (Liability of trustee as agent):
@@ -62713,6 +62714,23 @@ agent, business, Commissioner, income, income tax, New Zealand, pay, resident in
 - Section HD 29(2)(c): amended, on 21 December 2010, by [section 80(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123507) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HD 29 list of defined terms **derived from New Zealand**: repealed, on 21 December 2010, by [section 80(2)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123507) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HD 29 list of defined terms **source in New Zealand**: inserted, on 21 December 2010, by [section 80(2)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123507) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+</details>
+
+<a id="LMS58077"></a>
+
+#### HD 30 Members of wholly-owned large multinational group
+
+A member of a wholly-owned large multinational group who is a New Zealand resident or has a permanent establishment in New Zealand is treated as an agent of a member of the large multinational group (the **principal member**) who is a non-resident in relation to unpaid tax of the principal member if—
+
+- (a) the principal member fails to pay the unpaid tax; and
+- (b) the Commissioner notifies the member that the member has the obligations of an agent for the principal member and the unpaid tax.
+
+agent, large multinational group, New Zealand resident, permanent establishmenttax
+
+<details><summary>Amendment history</summary>
+
+- Section HD 30: inserted, on 27 June 2018, by [section 43](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505954) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -67108,7 +67126,7 @@ foreign investment PIE, income, investor, multi-rate PIE, notified foreign inves
 - Section HM 61: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 61: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 51(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516256) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 61(1) heading: inserted, on 29 August 2011, by [section 83(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819691) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section HM 61(1)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 100(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 61(1)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 100(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123524) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 61(2) heading: added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 83(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819691) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 61(2): added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 83(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819691) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 61 list of defined terms **foreign investment PIE**: inserted, on 29 August 2011, by [section 83(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819691) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -67966,7 +67984,7 @@ airport, airport operator, airport operator’s activities
 
 (1) When a foreign-sourced amount is derived by a transitional resident, the following provisions apply to produce a result for income tax purposes that is the same as if the transitional resident were non-resident:
 
-- (a) [sections CD 45](#DLM1512725), [CE 2](#DLM1512781), [CF 3,](#DLM6033105) [CQ 2](#DLM1512878), [CQ 5](#DLM1512887), and [CW 27](#DLM1513226) (which relate to income):
+- (a) [sections CD 45](#DLM1512725), [CE 2](#DLM1512781), [CF 3](#DLM6033105), [CQ 2](#DLM1512878), [CQ 5](#DLM1512887), and [CW 27](#DLM1513226) (which relate to income):
 - (b) [sections DN 2](#DLM1513896) and [DN 6](#DLM1513906) (which relate to deductions):
 - (c) [sections EW 5](#DLM1515242), [EW 37](#DLM1515324), [EW 41](#DLM1515333), [EX 16](#DLM1515452), [EX 41](#DLM1515544), and [EX 64](#DLM1515708) (which relate to the financial arrangements rules and to the CFC and FIF rules):
 - (d) [sections HC 25](#DLM1517322), [HC 26](#DLM1517324), and [HC 30](#DLM1517338) (which relate to the trust rules):
@@ -68619,13 +68637,13 @@ company, income year, look-through company, tax position
 
 **Intention of new law**
 
-(1) The PIE rules are the provisions of the [Income Tax Act 2007](#DLM1512300) relating to portfolio investment entities in rewritten form, and are intended to have the same effect as the relevant corresponding provisions of the Income Tax Act 2007. Subsection (3) overrides this subsection.
+(1) The PIE rules are the provisions of the Income Tax Act 2007 relating to portfolio investment entities in rewritten form, and are intended to have the same effect as the relevant corresponding provisions of the Income Tax Act 2007. Subsection (3) overrides this subsection.
 
 **Using old law as interpretation guide**
 
 (2) Unless subsection (3) applies, in circumstances where the meaning of a PIE rule (the **new law**) is unclear or gives rise to absurdity—
 
-- (a) the wording of the provisions of the [Income Tax Act 2007](#DLM1512300) relating to portfolio investment entities that correspond to and are replaced by the PIE rules (the **old law**) must be used to determine the correct meaning of the new law; and
+- (a) the wording of the provisions of the Income Tax Act 2007 relating to portfolio investment entities that correspond to and are replaced by the PIE rules (the **old law**) must be used to determine the correct meaning of the new law; and
 - (b) it can be assumed that a corresponding old law provision exists for each new law provision.
 
 **Limits to subsections (1) and (2)**
@@ -68655,7 +68673,7 @@ PIE rules, portfolio investment entity
 - (a) before the commencement of this Act,—
   - (i) an applicant has applied for a private ruling, a product ruling, or a status ruling, on an arrangement that is entered into, or that the applicant seriously contemplates will be entered into, before the commencement of this Act:
   - (ii) a public ruling is issued; and
-- (b) the binding ruling is about a provision of the [Income Tax Act 2007](#DLM1512300) relating to portfolio investment entities (the **old law**) that corresponds to and is replaced by the PIE rules; and
+- (b) the binding ruling is about a provision of the Income Tax Act 2007 relating to portfolio investment entities (the **old law**) that corresponds to and is replaced by the PIE rules; and
 - (c) the PIE rules corresponding to the old law (the **new law**) come into force on 1 April 2010; and
 - (d) the binding ruling—
   - (i) continues to exist at the commencement of this Act:
@@ -69712,7 +69730,7 @@ company, consolidated group, mineral miner, mining company, tax loss
 
 **Relationship with sections IA 3, IA 4, IC 5, and provisions in this subpart**
 
-(5) This section overrides [sections IA 3](#DLM1517691), [IA 4](#DLM1517693), and [IC 5](#DLM1517695) (which relate to the general use and grouping of tax losses). [Sections ID 3 to ID 5](#DLM1517753) override this section.
+(5) This section overrides [sections IA 3](#DLM1517691), [IA 4](#DLM1517693), and [IC 5](#DLM1517730) (which relate to the general use and grouping of tax losses). [Sections ID 3 to ID 5](#DLM1517753) override this section.
 
 amount, company, consolidated group, net income, loss balance, tax year
 
@@ -69890,7 +69908,7 @@ amalgamated company, amalgamating company, amount, company, net income, resident
 (3) A tax loss component included in the pre-amalgamation loss may be used or made available by the amalgamated company for subtraction from net income calculated for the part of the amalgamation tax year (the **post-amalgamation part year**) that corresponds to the part of the income year beginning from the date of amalgamation, if—
 
 - (a) [section IA 5](#DLM1517695) allows the tax loss component to be carried forward from the pre-amalgamation part year to the post-amalgamation part year; and
-- (b) [sections IC 2](#DLM1517687) and [IC 5](#DLM1517730) would have allowed the tax loss component to be made available to an amalgamating company for subtraction from net income calculated for the pre-amalgamation part year; and
+- (b) [sections IC 2](#DLM1517721) and [IC 5](#DLM1517730) would have allowed the tax loss component to be made available to an amalgamating company for subtraction from net income calculated for the pre-amalgamation part year; and
 - (c) for a tax loss component that is an attributed CFC net loss or a FIF net loss and is made available by the amalgamated company, the tax loss component is made available to a wholly-owned group of companies.
 
 **Treatment of part years**
@@ -75213,7 +75231,7 @@ Commissioner, home vendor mortgage, loan, notice
 
 This Part identifies the tax credits to which a natural person is entitled—
 
-- (a) under the family scheme for a tax year, *see* [subparts MA to MF](#DLM1518407) and [MZ](#DLM1518621) (which relate to working for families tax credits):
+- (a) under the family scheme for a tax year, *see* [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to working for families tax credits):
 - (b) under the superannuation savings scheme for a year beginning on 1 July and ending on 30 June, *see* [subpart MK](#DLM1518599) (Tax credits for KiwiSaver schemes and complying superannuation funds):
 - (bb) for R&D tax losses for an income year beginning on or after 1 April 2015, *see* [subpart MX](#DLM6767131) (Tax credits for R&D tax losses).
 - (c) *\[Repealed\]*
@@ -77407,7 +77425,7 @@ ask, Commissioner, pay, principal caregiver, relationship period, selected perio
   - (ii) applies under [section 80KP](../1994/166-tax-administration-act-1994.md#DLM1259624) of the Tax Administration Act 1994 to the chief executive for payment of a tax credit for a period after an income-tested benefit has ended; and
 - (b) the chief executive—
   - (i) is authorised by [section 80KN](../1994/166-tax-administration-act-1994.md#DLM1258192) of that Act to pay an abating WFF tax credit to the person; and
-  - (ii) does not ask the Commissioner under [section 80KQ](../1994/166-tax-administration-act-1994.md#DLM1264712) of that Act to accept from the person an application for a notice of entitlement.
+  - (ii) does not ask the Commissioner under [section 80KQ](../1994/166-tax-administration-act-1994.md#DLM1259620) of that Act to accept from the person an application for a notice of entitlement.
 
 **No entitlement**
 
@@ -79953,7 +79971,7 @@ amount, ICA company, imputation credit, imputation credit account, income tax, m
 
 **Credit**
 
-(1) An ICA company that uses a tax loss made available under [section IC 5](#DLM1517730) (Company B using company A’s tax loss) by another company has an imputation credit for the amount of an imputation credit transferred to it by an ICA company under an election under [section OB 83](#DLM1518747) relating to the tax loss.
+(1) An ICA company that uses a tax loss made available under [section IC 5](#DLM1517730) (Company B using company A’s tax loss) by another company has an imputation credit for the amount of an imputation credit transferred to it by an ICA company under an election under [section OB 83](#DLM7224185) relating to the tax loss.
 
 **Table reference**
 
@@ -88519,9 +88537,9 @@ amount, Commissioner, employer’s superannuation contribution, ESCT, FBT, fring
 
 <details><summary>Amendment history</summary>
 
-- Section RA 1(g): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 488(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400192) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 1(g): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 488(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401076) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 1(gb): inserted, on 1 April 2008, by [section 521(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172896) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RA 1 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 488(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400192) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 1 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 488(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401076) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 1 list of defined terms **retirement scheme contribution**: inserted, on 1 April 2008, by [section 521(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172896) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RA 1 list of defined terms **RSCT**: inserted, on 1 April 2008, by [section 521(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172896) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -89446,7 +89464,7 @@ corresponding income year, final instalment, instalment date, pay, provisional t
 
 **Relationships and modification of standard method**
 
-(4) Subsections (5) to (7) override subsection (3). [Sections RZ 3](#DLM1519810) (Standard method: 2010–11 to 2012–13 income years) and [RZ 5D](#DLM3547100) (Standard method or GST method: transition for Maori authorities) modify subsections (2) and (3).
+(4) Subsections (5) to (7) override subsection (3). [Sections RZ 3](#DLM1520553) (Standard method: 2010–11 to 2012–13 income years) and [RZ 5D](#DLM3547100) (Standard method or GST method: transition for Maori authorities) modify subsections (2) and (3).
 
 **Estimation method**
 
@@ -89875,7 +89893,7 @@ amount, corresponding income year, final instalment, GST, GST ratio, initial pro
 (3) In the formula,—
 
 - (a) **residual income tax** is a person’s residual income tax, as applicable—
-  - (i) for the preceding tax year, uplifted by 5% (modified as applicable by [sections RZ 5](#DLM1519810) (Calculating amounts under standard method: 2010–11 to 2012–13 income years) and [RZ 5D](#DLM3547100) (Standard method or GST method: transition for Maori authorities); or
+  - (i) for the preceding tax year, uplifted by 5% (modified as applicable by [sections RZ 5](#DLM1520557) (Calculating amounts under standard method: 2010–11 to 2012–13 income years) and [RZ 5D](#DLM3547100) (Standard method or GST method: transition for Maori authorities); or
   - (ii) for the tax year before the preceding tax year, uplifted by 10% (modified as applicable by [sections RZ 5](#DLM1520557) and [RZ 5D](#DLM3547100)); or
   - (iii) the amount estimated by them:
 - (b) **instalment number** is the number of the instalment for the tax year, whether first, second, or third:
@@ -95805,6 +95823,29 @@ company, direct voting interest, dividend, fully imputed, imputation credits, no
 
 </details>
 
+<a id="LMS58049"></a>
+
+#### RF 11C Interest paid by non-resident companies to non-residents
+
+**When this section applies**
+
+(1) This section applies in relation to an amount of non-resident passive income that consists of interest and is paid—
+
+- (a) by a company that is resident in a country or territory outside New Zealand for the purposes of a double tax agreement; and
+- (b) to a person that is resident in a country or territory outside New Zealand for the purposes of the double tax agreement.
+
+**Application of double tax agreement and NRWT rules to amount**
+
+(2) The double tax agreement and the NRWT rules apply to the amount as being interest, despite any provision in the double tax agreement that would otherwise require the amount to be treated as being a dividend.
+
+amount, company, dividend, double tax agreement, interest, New Zealand, non-resident passive income, NRWT rules, pay, tax
+
+<details><summary>Amendment history</summary>
+
+- Section RF 11C: inserted (with effect on 1 April 2008), on 27 June 2018, by [section 47(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505960) (and see [section 47(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505960) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
 <a id="DLM1520364"></a>
 
 #### RF 12 Interest paid by approved issuers or transitional residents
@@ -99206,7 +99247,7 @@ In this Act, unless the context requires otherwise,—
 
 **asset**—
 
-- (a) is defined in [section DG 3](#DLM5494506) (Meaning of asset for this subpart) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets) and [sections CC 1(2B)](#DLM1512507) and [CW 8B](#DLM1513142) (which relate to the treatment of certain income):
+- (a) is defined in [section DG 3](#DLM5494506) (Meaning of asset for this subpart) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets) and [sections CC 1(2B)](#DLM1512507) and [CW 8B](#DLM5490851) (which relate to the treatment of certain income):
 - (b) is defined in [section EZ 68](#DLM5505269) (Definitions) for the purposes of [sections EZ 64 to EZ 67](#DLM5505261) (which relate to New Zealand Railways Corporation restructure):
 - (c) is defined in [section HR 12(6)](#DLM6200551) (Non-exempt charities: treatment of tax exempt accumulations) for the purposes of that section
 
@@ -99419,7 +99460,7 @@ In this Act, unless the context requires otherwise,—
 - (a) in [sections CG 8](#DLM3019315), [DB 64](#DLM3019326), and [EE 48](#DLM1514660) (which relate to capital contributions), means an amount that—
   - (i) is paid by a person (the **payer**) to a person (the **recipient**) under an agreement between them; and
   - (ii) is paid by the payer other than in their capacity of settlor, partner, or shareholder of the recipient; and
-  - (iii) is not income of the recipient, ignoring [sections CC 1B](#DLM5490808) (Consideration relating to grant, renewal, extension, or transfer of leasehold estate or licence) and [CG 8](#DLM1512522); and
+  - (iii) is not income of the recipient, ignoring [sections CC 1B](#DLM5490808) (Consideration relating to grant, renewal, extension, or transfer of leasehold estate or licence) and [CG 8](#DLM3019315); and
   - (iv) is paid, under the express terms and conditions of the agreement, as a contribution for capital contribution property; and
   - (v) if the agreement is a contract of insurance, indemnity, or compensation, is paid in relation to an interruption or impairment of business activities:
 - (b) is defined in [section HG 11(12)](#DLM1185092) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
@@ -99933,7 +99974,7 @@ In this Act, unless the context requires otherwise,—
 
 **debt security** is defined in [section FA 2B(4)](#DLM2546227) (Stapled debt securities)
 
-**debt value** is defined in [section DG 11(9)](#DLM5494500) (Interest expenditure: close companies) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets)
+**debt value** is defined in [section DG 11(9)](#DLM5494531) (Interest expenditure: close companies) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets)
 
 **decommissioning**, for a petroleum miner or farm-in party, means—
 
@@ -100138,7 +100179,7 @@ In this Act, unless the context requires otherwise,—
   - (i) includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of [sections CD 26(2)(b)](#DLM1512630) and [CD 44](#DLM1512703); and
   - (ii) does not include any non-cash dividend; and
   - (iii) does not include any dividend derived by a life insurer from a company treated as resident in New Zealand because of the Commissioner granting an application under [section EY 49](#DLM1515970) (Non-resident life insurer becoming resident):
-- (e) in [section GB 38](#DLM1517010) (When sections GB 35 to GB 37 apply to consolidated groups), [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), the imputation rules, and the definitions of **benchmark dividend**, **company dividend statement**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include any amount treated as a dividend under [section CB 34(5)](#DLM1516995), [GB 23](#DLM1516959), or [GB 25](#DLM1516963) (which relate to mutual associations, family-owned businesses, and close companies):
+- (e) in [section GB 38](#DLM1517010) (When sections GB 35 to GB 37 apply to consolidated groups), [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), the imputation rules, and the definitions of **benchmark dividend**, **company dividend statement**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include any amount treated as a dividend under [section CB 34(5)](#DLM1512503), [GB 23](#DLM1516959), or [GB 25](#DLM1516963) (which relate to mutual associations, family-owned businesses, and close companies):
 - (f) in [section GB 38](#DLM1517010) (When sections GB 35 to GB 37 apply to consolidated groups), [subpart OE](#DLM1519177) (Branch equivalent tax accounts (BETA)), the imputation rules, and the definitions of **benchmark dividend**, **company dividend statement**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include an amount treated as a dividend under [section GB 1(3)](#DLM1516871) (Arrangements involving dividend stripping)
 
 **dividend treated as interest** means a dividend that is paid in relation to a share issued by a company that is at the time of payment—
@@ -100759,7 +100800,7 @@ In this Act, unless the context requires otherwise,—
 
 **fixed-rate share**,—
 
-- (a) in [sections CD 22](#DLM1512596) (Returns of capital: off-market share cancellations), [CX 55(4)](#DLM1513472) (Proceeds from disposal of investment shares), [GC 8](#DLM1517096), and [GC 14](#DLM1517114) (which relate to transfer pricing arrangements between associated persons), and in the definitions of **excluded fixed rate security** and **pre-1991 budget security**, means a share issued by a company if the only dividend payable on the share, disregarding any dividend payable on the issue of the share, and any imputation credits attached to any dividend, is payable at a rate that—
+- (a) in [sections CD 22](#DLM1512596) (Returns of capital: off-market share cancellations), [CX 55(4)](#DLM1513475) (Proceeds from disposal of investment shares), [GC 8](#DLM1517096), and [GC 14](#DLM1517114) (which relate to transfer pricing arrangements between associated persons), and in the definitions of **excluded fixed rate security** and **pre-1991 budget security**, means a share issued by a company if the only dividend payable on the share, disregarding any dividend payable on the issue of the share, and any imputation credits attached to any dividend, is payable at a rate that—
   - (i) is described in paragraph (b), (c), or (d); and
   - (ii) is not set with a purpose and does not have an effect of defeating the intent and application of any provision of this Act whose application is dependent on the measurement of voting and market value interests:
 - (b) for the purposes of paragraph (a)(i), the rate is a specific fixed percentage of the amount subscribed for the issue of the share:
@@ -101009,7 +101050,7 @@ In this Act, unless the context requires otherwise,—
 
 **gifting settlor** is defined in [section EX 46(12)](#DLM1515559) (Limits on choice of calculation methods)
 
-**goods**, in [subpart MX](#DLM6767131) (Tax credits for R&D tax losses), in sections[CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), and [EA 3](#DLM1514272) (Prepayments), and in the definitions of **R&D expenditure**, **R&D material**, and **services**, is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
+**goods**, in [subpart MX](#DLM6767131) (Tax credits for R&D tax losses), in sections [CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), and [EA 3](#DLM1514272) (Prepayments), and in the definitions of **R&D expenditure**, **R&D material**, and **services**, is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
 **government screen production payment**
 
@@ -101540,6 +101581,12 @@ In this Act, unless the context requires otherwise,—
 
 **large business AIM-capable system** means an AIM-capable accounting system approved by the Commissioner under [section 15Y](../1994/166-tax-administration-act-1994.md#LMS38110) of the Tax Administration Act 1994 for use by an approved class of taxpayers with annual gross income of more than $5,000,000
 
+**large multinational group**, for an income year or a period set by the Commissioner under [section 78G](../1994/166-tax-administration-act-1994.md#LMS57673) of the Tax Administration Act 1994, means a consolidated accounting group that, in the income year or period,—
+
+- (a) has a member resident in New Zealand or income with a source in New Zealand; and
+- (b) has a member resident in a country or territory other than New Zealand; and
+- (c) in the preceding income year or period, has annual consolidated group revenue equal to or exceeding the exemption threshold referred to in paragraph 5.53 of the OECD transfer pricing guidelines
+
 **late balance date** has the meaning given in [section YE 1(7)](#DLM1523164) (References to balance dates and years)
 
 **lease**—
@@ -102014,7 +102061,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) permanently affixed to the motor vehicle; and
   - (iii) neither collapsible nor capable of being folded down
 
-**minimum family tax credit** is defined in [section MA8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**minimum family tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **minimum market value interest**—
 
@@ -102042,7 +102089,7 @@ In this Act, unless the context requires otherwise,—
 
 **mining outgoing excess**
 
-**mining permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM5239332) of the Crown Minerals Act 1991
+**mining permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
 **mining permit area**
 
@@ -102505,7 +102552,7 @@ In this Act, unless the context requires otherwise,—
 
 **other amortisation provision** means a provision of this Act that has similar intent and application to [sections EE 1](#DLM1514491) (What this subpart does), [EZ 7](#DLM1516008) (Acquiring patent rights before 1 April 1993), and [EZ 8](#DLM1516011) (Premium paid on land leased before 1 April 1993)
 
-**out-of-town secondment** is defined in [section CW 16B(5)](#DLM1513125) (Accommodation expenditure: out-of-town secondments and projects)
+**out-of-town secondment** is defined in [section CW 16B(5)](#DLM6439779) (Accommodation expenditure: out-of-town secondments and projects)
 
 **output tax** is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
 
@@ -102937,7 +102984,7 @@ In this Act, unless the context requires otherwise,—
 
 **prescribed interest** is defined in [section RD 34(3)](#DLM1520028) (Employment-related loans: value using prescribed interest rates) for the purposes of that section
 
-**prescribed investor rate**, for a multi-rate PIE and an investor, means an applicable tax rate set out in [schedule 6](#DLM2918738), tables 1 and 1B (Prescribed rates: PIE investments and retirement scheme contributions), modified as necessary by [section HM 56(2)](#DLM4385302) (Prescribed investor rates: schedular rates) or [HM 57B](#DLM4385302) (Prescribed investor rates for new residents)
+**prescribed investor rate**, for a multi-rate PIE and an investor, means an applicable tax rate set out in [schedule 6](#DLM2918738), tables 1 and 1B (Prescribed rates: PIE investments and retirement scheme contributions), modified as necessary by [section HM 56(2)](#DLM2888834) (Prescribed investor rates: schedular rates) or [HM 57B](#DLM4385302) (Prescribed investor rates for new residents)
 
 **prescribed period**
 
@@ -103644,7 +103691,7 @@ In this Act, unless the context requires otherwise,—
 
 **share-lending right** means, for a share supplier under a share-lending arrangement, a conditional or unconditional right to acquire the original share or an identical share under the share-lending arrangement
 
-**share purchase agreement** is defined in [sections CE 7](#DLM1512798) (Meaning of share purchase agreement) and [CZ 1](#DLM1513492) (Share purchase agreement income before 19 July 1968) for the purposes of [sections CE 1 to CE 4](#DLM1512779) (which relate to employment income), [EX 38](#DLM1515537) (Exemption for employee share purchase scheme of grey list company), HC 27B(3B) (Who is a settlor?), and the definition of **profit distribution plan**
+**share purchase agreement** is defined in [sections CE 7](#DLM1512798) (Meaning of share purchase agreement) and [CZ 1](#DLM1513493) (Share purchase agreement income before 19 July 1968) for the purposes of [sections CE 1 to CE 4](#DLM1512779) (which relate to employment income), [EX 38](#DLM1515537) (Exemption for employee share purchase scheme of grey list company), HC 27B(3B) (Who is a settlor?), and the definition of **profit distribution plan**
 
 **share purchase scheme**
 
@@ -104974,6 +105021,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **large budget screen production grant**: repealed, on 1 January 2010, by [section 557(108)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **large business AIM-capable system**: inserted, on 1 April 2018, by [section 46(4)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912509) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **large business AIM-capable system**: amended, on 1 April 2018, by [section 288(58)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **large multinational group**: inserted, on 27 June 2018, by [section 49(15)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **lease** paragraph (d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(23)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **lease** paragraph (d)(v): replaced, on 1 April 2015, by [section 144(25)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **lease** paragraph (d)(vi): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -109961,7 +110009,7 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 
 ## Schedule 14 Depreciable intangible property
 
-[ss DZ 11](#DLM1514234), [EE 43](#DLM1514645), [EE 2](#DLM1514724), [EZ 12](#DLM1516024)
+[ss DZ 11](#DLM1514234), [EE 43](#DLM1514645), [EE 2](#DLM1514496), [EZ 12](#DLM1516024)
 
 <details><summary>Amendment history</summary>
 
@@ -110284,6 +110332,88 @@ expenditure related to the acquisition of land
 | 12 | Management studies or efficiency surveys. |
 | 13 | Reproduction of a commercial product or process by a physical examination of an existing system or from plans, blueprints, detailed specifications, or publicly available information. |
 | 14 | Pre-production activities, such as a demonstration of commercial viability, tooling-up, and trial runs. |
+
+<a id="LMS58227"></a>
+
+## Schedule 23 Meaning of permanent establishment
+
+s YD 4B(3)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 23: inserted, on 27 June 2018, by [section 54(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506025) (and see [section 54(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506025) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS58226"></a>
+
+#### Permanent establishment
+
+(1) The term **permanent establishment** means a fixed place of business through which the business of a person or other entity (an **enterprise**) is wholly or partly carried on.
+
+(2) The term **permanent establishment** includes especially—
+
+- (a) a place of management; and
+- (b) a branch; and
+- (c) an office; and
+- (d) a factory; and
+- (e) a workshop; and
+- (f) a mine, an oil or gas well, a quarry or any other place of extraction of natural resources.
+
+(3) A building site, or a construction, installation or assembly project, or supervisory activities in connection with that building site or construction, installation or assembly project, constitutes a permanent establishment if it lasts more than 6 months.
+
+(4) An enterprise shall be deemed to have a permanent establishment in a country or territory (the **State**) and to carry on business through that permanent establishment if for more than 183 days in any 12-month period—
+
+- (a) it carries on activities in that State which consist of, or which are connected with, the exploration for or exploitation of natural resources, including standing timber, situated in that State; or
+- (b) it operates substantial equipment in that State.
+
+(5) Notwithstanding the provisions of clauses 1 and 2 where an enterprise of a State performs services in another State (the **other State**)—
+
+- (a) through an individual who is present in that other State for a period or periods exceeding in the aggregate 183 days in any 12-month period, and more than 50% of the gross revenues attributable to active business activities of the enterprise during this period or periods are derived from the services performed in that other State through that individual; or
+- (b) for a period or periods exceeding in the aggregate 183 days in any 12-month period, and these services are performed for the same project or for connected projects through 1 or more individuals who are present and performing such services in that other State—
+
+the activities carried on in that other State in performing these services shall be deemed to be carried on through a permanent establishment of the enterprise situated in that other State, unless these services are limited to those mentioned in clause 7 which, if performed through a fixed place of business, would not make this fixed place of business a permanent establishment under the provisions of that clause. For the purposes of this clause, services performed by an individual on behalf of one enterprise shall not be considered to be performed by another enterprise through that individual unless that other enterprise supervises, directs or controls the manner in which these services are performed by the individual.
+
+(6) For the sole purpose of determining whether the time period referred to in clauses 3, 4, and 5 has been exceeded,—
+
+- (a) where an enterprise of a State carries on activities referred to in clause 3, 4, or 5 for a period of more than 30 days and these activities are carried on during periods of time that do not last more than the period stipulated in those clauses; and
+- (b) connected activities are carried on in that other State during different periods of time, each exceeding 30 days, by 1 or more enterprises closely related to the first-mentioned enterprise.
+
+These different periods of time shall be added to the period of time during which the first-mentioned enterprise has carried on the activities referred to in clause 3, 4, or 5.
+
+(7) Notwithstanding the preceding provisions of this section, the term **permanent establishment** shall be deemed not to include—
+
+- (a) the use of facilities solely for the purpose of storage, display, or delivery of goods or merchandise belonging to the enterprise:
+- (b) the maintenance of a stock of goods or merchandise belonging to the enterprise solely for the purpose of storage, display, or delivery:
+- (c) the maintenance of a stock of goods or merchandise belonging to the enterprise solely for the purpose of processing by another enterprise:
+- (d) the maintenance of a fixed place of business solely for the purpose of purchasing goods or merchandise or of collecting information, for the enterprise:
+- (e) the maintenance of a fixed place of business solely for the purpose of carrying on, for the enterprise, any other activity:
+- (f) the maintenance of a fixed place of business solely for any combination of activities mentioned in subclauses (a) to (e)—
+
+Provided that such activity, or in the case of subclause (f), the overall activity of the fixed place of business, is of a preparatory or auxiliary character.
+
+(7.1) Clause 7 shall not apply to a fixed place of business that is used or maintained by an enterprise if the same enterprise or a closely related enterprise carries on business activities at the same place or at another place in the same State and—
+
+- (a) that place or other place constitutes a permanent establishment for the enterprise or the closely related enterprise under the provisions of this Schedule; or
+- (b) the overall activity resulting from the combination of the activities carried on by the 2 enterprises at the same place, or by the same enterprise or closely related enterprises at the 2 places, is not of a preparatory or auxiliary character—
+
+Provided that the business activities carried on by the 2 enterprises at the same place, or by the same enterprise or closely related enterprises at the 2 places, constitute complementary functions that are part of a cohesive business operation.
+
+(8) Notwithstanding the provisions of clauses 1 and 2 but subject to the provisions of clause 9, where a person is acting in a State on behalf of an enterprise and, in doing so,—
+
+- (a) habitually concludes contracts, or habitually plays the principal role leading to the conclusion of contracts that are routinely concluded without material modification by the enterprise, and these contracts are—
+  - (i) in the name of the enterprise; or
+  - (ii) for the transfer of the ownership of, or for the granting of the right to use, property owned by that enterprise or that the enterprise has the right to use; or
+  - (iii) for the provision of services by that enterprise; or
+- (b) manufactures or processes in a State for the enterprise goods or merchandise belonging to the enterprise,—
+
+that enterprise shall be deemed to have a permanent establishment in that State in respect of any activities which that person undertakes for the enterprise, unless the activities of such person are limited to those mentioned in clause 7 which, if exercised through a fixed place of business (other than a fixed place of business to which clause 7.1 would apply), would not make this fixed place of business a permanent establishment under the provisions of that subsection.
+
+(9) Clause 8 shall not apply where the person acting in a State on behalf of an enterprise of the other State carries on business in the first-mentioned State as an independent agent and acts for the enterprise in the ordinary course of that business. Where, however, a person acts exclusively or almost exclusively on behalf of 1 or more enterprises to which it is closely related, that person shall not be considered to be an independent agent within the meaning of this clause with respect to any such enterprise.
+
+(10) The fact that a company which is a resident of a State controls or is controlled by a company which is a resident of the other State, or which carries on business in that other State (whether through a permanent establishment or otherwise), shall not of itself constitute either company a permanent establishment of the other.
+
+(11) For the purposes of this clause, a person or enterprise is closely related to an enterprise if, based on all the relevant facts and circumstances, 1 has control of the other or both are under the control of the same persons or enterprises. In any case, a person or enterprise shall be considered to be closely related to an enterprise if 1 possesses directly or indirectly more than 50% of the beneficial interest in the other (or, in the case of a company, more than 50% of the aggregate vote and value of the company’s shares or of the beneficial equity interest in the company) or if another person or enterprise possesses directly or indirectly more than 50% of the beneficial interest (or, in the case of a company, more than 50% of the aggregate vote and value of the company’s shares or of the beneficial equity interest in the company) in the person and the enterprise or in the 2 enterprises.
 
 <a id="DLM1523375"></a>
 
@@ -111318,81 +111448,81 @@ Tannery buildings affected by acid
 
 <a id="DLM4327855"></a>
 
-#### [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) (1999 No 93)
+#### Animal Products Act 1999 (1999 No 93)
 
-Sections 22(1)(c) and 54(3)(a): “section OE 1 or section OE 2 of the Income Tax Act 2004” is replaced by “section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007” in each place where it appears.
+[Sections 22(1)(c)](../1999/93-animal-products-act-1999.md#DLM34351) and [54(3)(a)](../1999/93-animal-products-act-1999.md#DLM34820): “section OE 1 or section OE 2 of the Income Tax Act 2004” is replaced by “section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4327856"></a>
 
-#### [Carter Observatory Act 1938](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/9-carter-observatory-act-1938.md) (1938 No 9)
+#### Carter Observatory Act 1938 (1938 No 9)
 
-Section 22(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/9-carter-observatory-act-1938.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4327857"></a>
 
-#### [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) (2005 No 39)
+#### Charities Act 2005 (2005 No 39)
 
-Section 13(2)(a)(i): “section CW 34 of the Income Tax Act 2004” is replaced by “section CW 41 of the Income Tax Act 2007”.
+[Section 13(2)(a)(i)](../2005/39-charities-act-2005.md#DLM345023): “section CW 34 of the Income Tax Act 2004” is replaced by “section CW 41 of the Income Tax Act 2007”.
 
-Section 13(2)(a)(ii): “section CW 35 of the Income Tax Act 2004” is replaced by “section CW 42 of the Income Tax Act 2007”.
+[Section 13(2)(a)(ii)](../2005/39-charities-act-2005.md#DLM345023): “section CW 35 of the Income Tax Act 2004” is replaced by “section CW 42 of the Income Tax Act 2007”.
 
-Section 13(3): “section CW 34 or section CW 35 of the Income Tax Act 2004” is replaced by “section CW 41 or CW 42 of the Income Tax Act 2007”.
+[Section 13(3)](../2005/39-charities-act-2005.md#DLM345023): “section CW 34 or section CW 35 of the Income Tax Act 2004” is replaced by “section CW 41 or CW 42 of the Income Tax Act 2007”.
 
-Section 20(4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 20(4)](../2005/39-charities-act-2005.md#DLM345032): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Example after section 30(2): “section KC 5 of the Income Tax Act 2004” is replaced by “subpart LD of the Income Tax Act 2007” in each place where it appears.
+Example after [section 30(2)](../2005/39-charities-act-2005.md#DLM345046): “section KC 5 of the Income Tax Act 2004” is replaced by “subpart LD of the Income Tax Act 2007” in each place where it appears.
 
-Section 47(a)(ii): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 47(a)(ii)](../2005/39-charities-act-2005.md#DLM345074): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 73(2): “section KC 5 of the Income Tax Act 2004” is replaced by “subpart LD of the Income Tax Act 2007”.
+[Section 73(2)](../2005/39-charities-act-2005.md#DLM345517): “section KC 5 of the Income Tax Act 2004” is replaced by “subpart LD of the Income Tax Act 2007”.
 
 <a id="DLM4327858"></a>
 
-#### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+#### Child Support Act 1991 (1991 No 142)
 
-Section 2, definitions of **employee** and **employer**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 2](../1991/142-child-support-act-1991.md#DLM253157), definitions of **employee** and **employer**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Section 2, definition of **income from employment**: “section OB 1 of the Income Tax Act 2004, and includes a payment made to a specified office holder (as defined in section OB 1 of the Income Tax Act 2004)” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2](../1991/142-child-support-act-1991.md#DLM253157), definition of **income from employment**: “section OB 1 of the Income Tax Act 2004, and includes a payment made to a specified office holder (as defined in section OB 1 of the Income Tax Act 2004)” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **source deduction payment**: replace by the following:
+[Section 2](../1991/142-child-support-act-1991.md#DLM253157), definition of **source deduction payment**: replace by the following:
 
 > **source deduction payment** means a PAYE income payment (as defined in section RD 3 of the Income Tax Act 2007)
 
-Section 2, definition of **withholding income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 2](../1991/142-child-support-act-1991.md#DLM253157), definition of **withholding income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Section 14(1)(ea): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 14(1)(ea)](../1991/142-child-support-act-1991.md#DLM253542): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 29(1)(b), definitions of **tax year** and **taxable income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 29(1)(b)](../1991/142-child-support-act-1991.md#DLM253571), definitions of **tax year** and **taxable income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Section 30(5), definitions of **gross married rate of invalid’s benefit**, **gross married rate of unemployment benefit**, and **gross single rate of invalid’s benefit**: “section NC 6(1D) of the Income Tax Act 2004” is replaced by “section RD 11(3) of the Income Tax Act 2007” in each place where it appears.
+[Section 30(5)](../1991/142-child-support-act-1991.md#DLM253914), definitions of **gross married rate of invalid’s benefit**, **gross married rate of unemployment benefit**, and **gross single rate of invalid’s benefit**: “section NC 6(1D) of the Income Tax Act 2004” is replaced by “section RD 11(3) of the Income Tax Act 2007” in each place where it appears.
 
-Sections 40(3)(ba)(ii), 44(1), 44A(1)(b), and 45(3)(a) to (c): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Sections 40(3)(ba)(ii)](../1991/142-child-support-act-1991.md#DLM254018), [44(1)](../1991/142-child-support-act-1991.md#DLM254043), [44A(1)(b)](../1991/142-child-support-act-1991.md#DLM254052), and [45(3)(a) to (c)](../1991/142-child-support-act-1991.md#DLM254058): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 55(1)(da): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 55(1)(da)](../1991/142-child-support-act-1991.md#DLM254087): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 77: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 77](../1991/142-child-support-act-1991.md#DLM254378): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 89B, definition of **income**, paragraph (a): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 89B](../1991/142-child-support-act-1991.md#DLM254718), definition of **income**, paragraph (a): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 89B, definition of **income**, paragraph (b): “and the Income Tax Act 2004” is inserted after “Income Tax Act 1994”.
+[Section 89B](../1991/142-child-support-act-1991.md#DLM254718), definition of **income**, paragraph (b): “and the Income Tax Act 2004” is inserted after “Income Tax Act 1994”.
 
-Section 90(1)(ca): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 90(1)(ca)](../1991/142-child-support-act-1991.md#DLM255121): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 165(1) and (3): “section OB 1 of the Income Tax Act 2004” is replaced by “YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 165(1) and (3)](../1991/142-child-support-act-1991.md#DLM256577): “section OB 1 of the Income Tax Act 2004” is replaced by “YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Section 165(1): “the amount of any tax deduction made therefrom under the PAYE rules of the Income Tax Act 2004” is replaced by “the amount of any tax withheld or deducted under the PAYE rules of the Income Tax Act 2007”.
+[Section 165(1)](../1991/142-child-support-act-1991.md#DLM256577): “the amount of any tax deduction made therefrom under the PAYE rules of the Income Tax Act 2004” is replaced by “the amount of any tax withheld or deducted under the PAYE rules of the Income Tax Act 2007”.
 
-Section 166(2): “the amount of any tax deductions made under the PAYE rules of the Income Tax Act 2004” is replaced by “the amount of any tax withheld under the PAYE rules of the Income Tax Act 2007”.
+[Section 166(2)](../1991/142-child-support-act-1991.md#DLM256585): “the amount of any tax deductions made under the PAYE rules of the Income Tax Act 2004” is replaced by “the amount of any tax withheld under the PAYE rules of the Income Tax Act 2007”.
 
-Section 166(3): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 166(3)](../1991/142-child-support-act-1991.md#DLM256585): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 216(5): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 216(5)](../1991/142-child-support-act-1991.md#DLM257312): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4327859"></a>
 
-#### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
+#### Companies Act 1993 (1993 No 105)
 
-Schedule 7, clause 1(5), paragraphs (b) to (d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Schedule 7](../1993/105-companies-act-1993.md#DLM323545), clause 1(5), paragraphs (b) to (d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4327860"></a>
 
@@ -111402,165 +111532,165 @@ Section 37: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4327861"></a>
 
-#### [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052) (1993 No 91)
+#### Consumer Guarantees Act 1993 (1993 No 91)
 
-Section 5(1)(c)(i): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 5(1)(c)(i)](../1993/91-consumer-guarantees-act-1993.md#DLM312802): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4327862"></a>
 
-#### [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) (1996 No 24)
+#### Co-operative Companies Act 1996 (1996 No 24)
 
-Section 24(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 24(1)](../1996/24-co-operative-companies-act-1996.md#DLM376853): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4327863"></a>
 
-#### [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) (1989 No 11)
+#### Corporations (Investigation and Management) Act 1989 (1989 No 11)
 
-Sections 71(7) and 71A(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Sections 71(7)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145330) and [71A(2)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM145336): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4327864"></a>
 
-#### [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) (2001 No 51)
+#### Dairy Industry Restructuring Act 2001 (2001 No 51)
 
-Sections 151(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Sections 151(1)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109564): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 152, words before paragraph (a): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 152](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109566), words before paragraph (a): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 152(c) and (e): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 152(c) and (e)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109566): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 152(e): “section OB 1” is replaced by “section YA 1”.
+[Section 152(e)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109566): “section OB 1” is replaced by “section YA 1”.
 
-Section 154(2): “sections OD 3(3) and OD 4(3) of the Income Tax Act 2004” is replaced by “sections YC 4 and YC 5 of the Income Tax Act 2007”.
+[Section 154(2)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109569): “sections OD 3(3) and OD 4(3) of the Income Tax Act 2004” is replaced by “sections YC 4 and YC 5 of the Income Tax Act 2007”.
 
-Section 154(3): “sections IF 4 and IF 6 and subpart IG of the Income Tax Act 2004” is replaced by “subpart IE of the Income Tax Act 2007 and the provisions relevant to section IA 6 of that Act”.
+[Section 154(3)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109569): “sections IF 4 and IF 6 and subpart IG of the Income Tax Act 2004” is replaced by “subpart IE of the Income Tax Act 2007 and the provisions relevant to section IA 6 of that Act”.
 
-Section 154(4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 154(4)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109569): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 155(2) to (4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 155(2) to (4)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109577): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 156(1), (2), (3) and (6): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 156(1), (2), (3) and (6)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109582): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 156(3): “section CW 35(5)(b)” is replaced by “section CW 42(5)(b)”.
+[Section 156(3)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109582): “section CW 35(5)(b)” is replaced by “section CW 42(5)(b)”.
 
-Section 156(3)(a)(i): “section CB 4(1)(g)” is replaced by “section CB 5(1)(g)” in each place where it appears.
+[Section 156(3)(a)(i)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109582): “section CB 4(1)(g)” is replaced by “section CB 5(1)(g)” in each place where it appears.
 
-Section 156(3)(c): “section CW 43” is replaced by “section CW 51”.
+[Section 156(3)(c)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109582): “section CW 43” is replaced by “section CW 51”.
 
-Section 157(1) and (2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 157(1) and (2)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109591): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4327865"></a>
 
-#### [Disabled Persons Employment Promotion Repeal Act 2007](11-disabled-persons-employment-promotion-repeal-act-2007.md#DLM405993) (2007 No 11)
+#### Disabled Persons Employment Promotion Repeal Act 2007 (2007 No 11)
 
-Section 9: “and section CW 33(1)(d) of the Income Tax Act 2007” is inserted after “Income Tax Act 2004”.
+[Section 9](11-disabled-persons-employment-promotion-repeal-act-2007.md#DLM406416): “and section CW 33(1)(d) of the Income Tax Act 2007” is inserted after “Income Tax Act 2004”.
 
 <a id="DLM4327866"></a>
 
-#### [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) (1993 No 84)
+#### Earthquake Commission Act 1993 (1993 No 84)
 
-Section 10(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4327867"></a>
 
-#### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+#### Education Act 1989 (1989 No 80)
 
-Sections 205(2)(a), 218(2)(a), 219(2)(a), 244(2)(a), 294(2)(a), 298(2)(a), and 300(2)(a): “section IF 1(1)(a) of the Income Tax Act 2004” is replaced by “section IA 5(2) of the Income Tax Act 2007” in each place where it appears.
+[Sections 205(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [218(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [219(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [244(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [294(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [298(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [300(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): “section IF 1(1)(a) of the Income Tax Act 2004” is replaced by “section IA 5(2) of the Income Tax Act 2007” in each place where it appears.
 
-Sections 205(2)(b), 218(2)(b), 219(2)(b), 244(2)(b), 294(2)(b), 298(2)(b), and 300(2)(b): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007” in each place where it appears.
+[Sections 205(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [218(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [219(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [244(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [294(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [298(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [300(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007” in each place where it appears.
 
-Sections 205(2)(c), 218(2)(c), 219(2)(c), 244(2)(c), 294(2)(c), 298(2)(c), and 300(2)(c): “section ME 5(1)(i) of the Income Tax Act 2004, or in a taxpayer’s dividend withholding payment account under section MG 5(1)(i) of that Act, or in a taxpayer’s branch equivalent tax account under section MF 4(3)(d) of that Act” is replaced by “section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act” in each place where it appears.
+[Sections 205(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [218(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [219(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [244(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [294(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [298(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and 300(2)(c): “section ME 5(1)(i) of the Income Tax Act 2004, or in a taxpayer’s dividend withholding payment account under section MG 5(1)(i) of that Act, or in a taxpayer’s branch equivalent tax account under section MF 4(3)(d) of that Act” is replaced by “section OB 41 of the Income Tax Act 2007, or in a taxpayer’s FDP account under section OC 24 of that Act, or in a taxpayer’s branch equivalent tax account under section OE 15 of that Act” in each place where it appears.
 
-Section 307A(1), definition of **tax file number**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 307A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **tax file number**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4327868"></a>
 
-#### [Electricity Industry Reform Act 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md) (1998 No 88)
+#### Electricity Industry Reform Act 1998 (1998 No 88)
 
-Section 60(d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 60(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 63(1): “Section FD 10(9) of the Income Tax Act 2004” is replaced by “Section FM 22 of the Income Tax Act 2007”.
+[Section 63(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md): “Section FD 10(9) of the Income Tax Act 2004” is replaced by “Section FM 22 of the Income Tax Act 2007”.
 
-Section 66(1) and (2): “sections CB 3 and CB 4 of the Income Tax Act 2004” is replaced by “sections CB 4 and CB 5 of the Income Tax Act 2007” in each place where it appears.
+[Section 66(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md): “sections CB 3 and CB 4 of the Income Tax Act 2004” is replaced by “sections CB 4 and CB 5 of the Income Tax Act 2007” in each place where it appears.
 
-Section 67(1): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/88-electricity-industry-reform-act-1998.md): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4327869"></a>
 
-#### [Energy Companies Act 1992](../1992/56-energy-companies-act-1992.md#DLM267121) (1992 No 56)
+#### Energy Companies Act 1992 (1992 No 56)
 
-Section 54(2), words before paragraph (a): “sections IE 1, IF 1, IG 2(1) and IG 2(2)(e) of the Income Tax Act 2004” is replaced by “section IA 5 of the Income Tax Act 2007”.
+[Section 54(2)](../1992/56-energy-companies-act-1992.md#DLM267798), words before paragraph (a): “sections IE 1, IF 1, IG 2(1) and IG 2(2)(e) of the Income Tax Act 2004” is replaced by “section IA 5 of the Income Tax Act 2007”.
 
-Section 54(2), words after paragraph (b): “deemed by the Income Tax Act 2004 to hold” is replaced by “treated by the Income Tax Act 2007 as holding”.
+[Section 54(2)](../1992/56-energy-companies-act-1992.md#DLM267798), words after paragraph (b): “deemed by the Income Tax Act 2004 to hold” is replaced by “treated by the Income Tax Act 2007 as holding”.
 
-Section 54(4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 54(4)](../1992/56-energy-companies-act-1992.md#DLM267798): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 62(2) and (3): “sections IE 1, IF 1, IG 2(1) and IG 2(2)(e) of the Income Tax Act 2004” is replaced by “section IA 5 of the Income Tax Act 2007” in each place where it appears.
+[Section 62(2) and (3)](../1992/56-energy-companies-act-1992.md#DLM268318): “sections IE 1, IF 1, IG 2(1) and IG 2(2)(e) of the Income Tax Act 2004” is replaced by “section IA 5 of the Income Tax Act 2007” in each place where it appears.
 
-Section 62(2): “deemed by the Income Tax Act 2004 to hold” is replaced by “treated by the Income Tax Act 2007 as holding”.
+[Section 62(2)](../1992/56-energy-companies-act-1992.md#DLM268318): “deemed by the Income Tax Act 2004 to hold” is replaced by “treated by the Income Tax Act 2007 as holding”.
 
-Section 62(3): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 62(3)](../1992/56-energy-companies-act-1992.md#DLM268318): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Section 62(5): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 62(5)](../1992/56-energy-companies-act-1992.md#DLM268318): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4327870"></a>
 
-#### [Energy Resources Levy Act 1976](../1976/71-energy-resources-levy-act-1976.md#DLM439694) (1976 No 71)
+#### Energy Resources Levy Act 1976 (1976 No 71)
 
-Section 17(3): “Income Tax Act 2004 or the Tax Administration Act 1994, the provisions of section MH 1 of the Income Tax Act 2004” is replaced by “Income Tax Act 2007 or the Tax Administration Act 1994, the provisions of section RA 7 of the Income Tax Act 2007”.
+[Section 17(3)](../1976/71-energy-resources-levy-act-1976.md#DLM439879): “Income Tax Act 2004 or the Tax Administration Act 1994, the provisions of section MH 1 of the Income Tax Act 2004” is replaced by “Income Tax Act 2007 or the Tax Administration Act 1994, the provisions of section RA 7 of the Income Tax Act 2007”.
 
-Section 27: “Income Tax Act 2004, section HK 11” is replaced by “Income Tax Act 2007, section HD 15”.
+[Section 27](../1976/71-energy-resources-levy-act-1976.md#DLM439912): “Income Tax Act 2004, section HK 11” is replaced by “Income Tax Act 2007, section HD 15”.
 
 <a id="DLM4327871"></a>
 
-#### [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) (1968 No 35)
+#### Estate and Gift Duties Act 1968 (1968 No 35)
 
-Section 74A: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 74A](../1968/35-estate-and-gift-duties-act-1968.md#DLM387157): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 74B: “defined in the Income Tax Act 2004” is replaced by “defined in the Income Tax Act 2007”.
+[Section 74B](../1968/35-estate-and-gift-duties-act-1968.md#DLM387161): “defined in the Income Tax Act 2004” is replaced by “defined in the Income Tax Act 2007”.
 
-Section 74B: “Income Tax Act 2004, or would constitute such a dividend but for the application of section CD 19” is replaced by “that Act, or would constitute such a dividend but for the application of section CD 27”.
+[Section 74B](../1968/35-estate-and-gift-duties-act-1968.md#DLM387161): “Income Tax Act 2004, or would constitute such a dividend but for the application of section CD 19” is replaced by “that Act, or would constitute such a dividend but for the application of section CD 27”.
 
-Sections 74C(1): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Sections 74C(1)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387169): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 74D: “section CD 24B of the Income Tax Act 2004” is replaced by “section CD 34 of the Income Tax Act 2007”.
+[Section 74D](../1968/35-estate-and-gift-duties-act-1968.md#DLM387173): “section CD 24B of the Income Tax Act 2004” is replaced by “section CD 34 of the Income Tax Act 2007”.
 
-Section 75(1)(b)(ii) and (c)(ii), and (2): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 75(1)(b)(ii) and (c)(ii), and (2)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387175): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Section 75(1)(e): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 75(1)(e)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387175): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 75B, heading: “**Income Tax Act 2004**” is replaced by “**Income Tax Act 2007**”.
+[Section 75B](../1968/35-estate-and-gift-duties-act-1968.md#DLM387329), heading: “**Income Tax Act 2004**” is replaced by “**Income Tax Act 2007**”.
 
-Section 75B(1)(a): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 75B(1)(a)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387329): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 75B(1)(c): “Income Tax Act 2004” is replaced by “that Act”.
+[Section 75B(1)(c)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387329): “Income Tax Act 2004” is replaced by “that Act”.
 
 <a id="DLM4327872"></a>
 
-#### [Fencing of Swimming Pools Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) (1987 No 178)
+#### Fencing of Swimming Pools Act 1987 (1987 No 178)
 
-Section 2, definition of **owner**, paragraph (a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md), definition of **owner**, paragraph (a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4327873"></a>
 
-#### [Finance Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md) (1987 No 200)
+#### Finance Act 1987 (1987 No 200)
 
-Section 6(2): “Neither of subsection (1) nor subsection (6) of section IF 1 of the Income Tax Act 2004 applies” is replaced by “Sections IA 5 and IZ 5 of the Income Tax Act 2007 do not apply”.
+[Section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md): “Neither of subsection (1) nor subsection (6) of section IF 1 of the Income Tax Act 2004 applies” is replaced by “Sections IA 5 and IZ 5 of the Income Tax Act 2007 do not apply”.
 
-Section 6(3): “Income Tax Act 2004, no deduction shall be made under section IG 2(2)” is replaced by “Income Tax Act 2007, no deduction shall be made under section IC 5”.
+[Section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md): “Income Tax Act 2004, no deduction shall be made under section IG 2(2)” is replaced by “Income Tax Act 2007, no deduction shall be made under section IC 5”.
 
-Section 6(4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/200-finance-act-1987.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4327874"></a>
 
-#### [Finance Act 1988](../1988/107-finance-act-1988.md#DLM133221) (1988 No 107)
+#### Finance Act 1988 (1988 No 107)
 
-Section 7: “fringe benefit tax (within the meaning of the Income Tax Act 2004)” is replaced by “FBT (within the meaning of the Income Tax Act 2007)”.
+[Section 7](../1988/107-finance-act-1988.md#DLM133235): “fringe benefit tax (within the meaning of the Income Tax Act 2004)” is replaced by “FBT (within the meaning of the Income Tax Act 2007)”.
 
 <a id="DLM4327875"></a>
 
-#### [Finance Act (No 2) 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) (1988 No 128)
+#### Finance Act (No 2) 1988 (1988 No 128)
 
-Section 23: replace by the following:
+[Section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md): replace by the following:
 
 > #### 23 Amendment to Income Tax Act 2007
 >
@@ -111568,9 +111698,9 @@ Section 23: replace by the following:
 
 <a id="DLM4327876"></a>
 
-#### [Finance Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) (1991 No 93)
+#### Finance Act 1991 (1991 No 93)
 
-Section 26: replace by the following:
+[Section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md): replace by the following:
 
 > #### 26 Amendment to Income Tax Act 2007
 >
@@ -111578,311 +111708,311 @@ Section 26: replace by the following:
 
 <a id="DLM4327877"></a>
 
-#### [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) (1996 No 88)
+#### Fisheries Act 1996 (1996 No 88)
 
-Section 59(10)(c): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 59(10)(c)](../1996/88-fisheries-act-1996.md#DLM396334): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 59(10)(d): “section OD 7 of the Income Tax Act 2004, except that paragraph (e) of the definition of **market value circumstance** in section OB 1” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), except that paragraph (e) of the definition of **market value circumstance** in section YA 1”.
+[Section 59(10)(d)](../1996/88-fisheries-act-1996.md#DLM396334): “section OD 7 of the Income Tax Act 2004, except that paragraph (e) of the definition of **market value circumstance** in section OB 1” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), except that paragraph (e) of the definition of **market value circumstance** in section YA 1”.
 
 <a id="DLM4327878"></a>
 
-#### [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) (1985 No 141)
+#### Goods and Services Tax Act 1985 (1985 No 141)
 
-Section 2, definition of **hire purchase agreement**: “section OB 1 of the Income Tax Act 2004; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (g)” is replaced by “section YA 1 of the Income Tax Act 2007; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (f)”.
+[Section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), definition of **hire purchase agreement**: “section OB 1 of the Income Tax Act 2004; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (g)” is replaced by “section YA 1 of the Income Tax Act 2007; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (f)”.
 
-Section 2, definitions of **income year**, **New Zealand**, **provisional tax**, **tax file number**, and **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), definitions of **income year**, **New Zealand**, **provisional tax**, **tax file number**, and **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Section 2, the definition of **resident**: “sections OE 1 and OE 2(1) of the Income Tax Act 2004” is replaced by “sections YD 1 and YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007”.
+[Section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), the definition of **resident**: “sections OE 1 and OE 2(1) of the Income Tax Act 2004” is replaced by “sections YD 1 and YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007”.
 
-Section 2A(2), (3)(a) to (c), and (7): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 2A(2), (3)(a) to (c), and (7)](../1985/141-goods-and-services-tax-act-1985.md#DLM81798): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Sections 5(6E)(b)(ii) “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Sections 5(6E)(b)(ii)](../1985/141-goods-and-services-tax-act-1985.md#DLM81877) “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 10(3)(c), (3C), and (3D): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 10(3)(c), (3C), and (3D)](../1985/141-goods-and-services-tax-act-1985.md#DLM82442): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 10(7)(a): “sections CX 18, and ND 1S to ND 1V of the Income Tax Act 2004” is replaced by “sections CX 27, and RD 54 to RD 57 of the Income Tax Act 2007”.
+[Section 10(7)(a)](../1985/141-goods-and-services-tax-act-1985.md#DLM82442): “sections CX 18, and ND 1S to ND 1V of the Income Tax Act 2004” is replaced by “sections CX 27, and RD 54 to RD 57 of the Income Tax Act 2007”.
 
-Section 10(15C): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007” in each place where it appears.
+[Section 10(15C)](../1985/141-goods-and-services-tax-act-1985.md#DLM82442): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007” in each place where it appears.
 
-Section 11A(1)(r): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007”.
+[Section 11A(1)(r)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007”.
 
-Section 15B(2): “schedule 13, part A of the Income Tax Act 2004” is replaced by “schedule 3, part A of the Income Tax Act 2007”.
+[Section 15B(2)](../1985/141-goods-and-services-tax-act-1985.md#DLM83418): “schedule 13, part A of the Income Tax Act 2004” is replaced by “schedule 3, part A of the Income Tax Act 2007”.
 
-Section 15D(4): “Sections MB 26 and MB 27 of the Income Tax Act 2004” is replaced by “Section RC 27 of the Income Tax Act 2007”.
+[Section 15D(4)](../1985/141-goods-and-services-tax-act-1985.md#DLM83420): “Sections MB 26 and MB 27 of the Income Tax Act 2004” is replaced by “Section RC 27 of the Income Tax Act 2007”.
 
-Section 15E(3)(b): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 15E(3)(b)](../1985/141-goods-and-services-tax-act-1985.md#DLM83421): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 19D(2): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 19D(2)](../1985/141-goods-and-services-tax-act-1985.md#DLM83476): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 20A(1), definitions of **taxable income**, **tax year**, and **taxpayer**: “taxpayer have the same meaning as in section OB 1 of the Income Tax Act 2004” is replaced by “**taxpayer** have the same meanings as in section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 20A(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM83849), definitions of **taxable income**, **tax year**, and **taxpayer**: “taxpayer have the same meaning as in section OB 1 of the Income Tax Act 2004” is replaced by “**taxpayer** have the same meanings as in section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Section 21I(1) and (4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 21I(1) and (4)](../1985/141-goods-and-services-tax-act-1985.md#DLM83958): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 21I(5): “section CW 13 or CW 14 of the Income Tax Act 2004” is replaced by “section CW 17 or CW 18 of the Income Tax Act 2007”.
+[Section 21I(5)](../1985/141-goods-and-services-tax-act-1985.md#DLM83958): “section CW 13 or CW 14 of the Income Tax Act 2004” is replaced by “section CW 17 or CW 18 of the Income Tax Act 2007”.
 
-Section 23A(1): “sections ND 9, ND 10, ND 13 and ND 14 of the Income Tax Act 2004” is replaced by “sections RA 15, and RD 59 to RD 62 of the Income Tax Act 2007 and sections 46B to 46D of the Tax Administration Act 1994”.
+[Section 23A(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM83971): “sections ND 9, ND 10, ND 13 and ND 14 of the Income Tax Act 2004” is replaced by “sections RA 15, and RD 59 to RD 62 of the Income Tax Act 2007 and sections 46B to 46D of the Tax Administration Act 1994”.
 
-Section 23A(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 23A(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM83971): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 23A(1) and (2): “fringe benefit tax” is replaced by “FBT” in each place where it appears.
+[Section 23A(1) and (2)](../1985/141-goods-and-services-tax-act-1985.md#DLM83971): “fringe benefit tax” is replaced by “FBT” in each place where it appears.
 
-Section 48A(1): “section OB 1 of the Income Tax Act 1994” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 48A(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM84806): “section OB 1 of the Income Tax Act 1994” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 55(1): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007”.
+[Section 55(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM84853): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007”.
 
-Section 61: “Section HK 11 of the Income Tax Act 2004” is replaced by “Section HD 15 of the Income Tax Act 2007”.
+[Section 61](../1985/141-goods-and-services-tax-act-1985.md#DLM85233): “Section HK 11 of the Income Tax Act 2004” is replaced by “Section HD 15 of the Income Tax Act 2007”.
 
-Section 61A: “Section OB1 of the Income Tax Act 2004” is replaced by “Section YA 1 of the Income Tax Act 2007”.
+[Section 61A](../1985/141-goods-and-services-tax-act-1985.md#DLM85237): “Section OB1 of the Income Tax Act 2004” is replaced by “Section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4331736"></a>
 
 #### Government Superannuation Fund Act 1956 (1956 No 47)
 
-Section 15D(2): “section HJ 1 of the Income Tax Act 2004” is replaced by “section HR 4 of the Income Tax Act 2007”.
+[Section 15D(2)](../1956/47-superannuation-act-1956.md#DLM446296): “section HJ 1 of the Income Tax Act 2004” is replaced by “section HR 4 of the Income Tax Act 2007”.
 
 <a id="DLM4331737"></a>
 
-#### [Government Superannuation Fund Amendment Act 1990](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207525) (1990 No 30)
+#### Government Superannuation Fund Amendment Act 1990 (1990 No 30)
 
-Section 10(1)(b) and (3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 10(1)(b) and (3)](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207547): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 32(1)(b): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 32(1)(b)](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207577): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 33(1)(b) and (3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 33(1)(b) and (3)](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207581): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4331738"></a>
 
 #### Health and Safety in Employment Act 1992 (1992 No 96)
 
-Section 59(2)(c): “section OB 2(2) of the Income Tax Act 2004” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007”.
+[Section 59(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): “section OB 2(2) of the Income Tax Act 2004” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007”.
 
 <a id="DLM4331739"></a>
 
-#### [Health Sector (Transfers) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914) (1993 No 23)
+#### Health Sector (Transfers) Act 1993 (1993 No 23)
 
-Section 8(4): “sections CB 5 to CB 21 or EE 37 to EE 44 of the Income Tax Act 2004” is replaced by “sections CB 6 to CB 23 or EE 44 to EE 52 of the Income Tax Act 2007”.
+[Section 8(4)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294998): “sections CB 5 to CB 21 or EE 37 to EE 44 of the Income Tax Act 2004” is replaced by “sections CB 6 to CB 23 or EE 44 to EE 52 of the Income Tax Act 2007”.
 
-Section 8(5): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 8(5)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294998): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 8(6): “sections EE 34 to EE 36 of the Income Tax Act 2004” is replaced by “sections EE 41 to EE 43 of the Income Tax Act 2007”.
+[Section 8(6)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294998): “sections EE 34 to EE 36 of the Income Tax Act 2004” is replaced by “sections EE 41 to EE 43 of the Income Tax Act 2007”.
 
 <a id="DLM4331740"></a>
 
-#### [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md) (1974 No 51)
+#### Home Ownership Savings Act 1974 (1974 No 51)
 
-Section 14A(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 14A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 14D(5): “a rebate is allowable under section KG 1(1) of the Income Tax Act 2004” is replaced by “tax credit is allowed under section LZ 9 of the Income Tax Act 2007”.
+[Section 14D(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md): “a rebate is allowable under section KG 1(1) of the Income Tax Act 2004” is replaced by “tax credit is allowed under section LZ 9 of the Income Tax Act 2007”.
 
-Section 14L(b): “subpart ID of the Income Tax Act 2004” is replaced by “sections RZ 7 to RZ 10 of the Income Tax Act 2007”.
+[Section 14L(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md): “subpart ID of the Income Tax Act 2004” is replaced by “sections RZ 7 to RZ 10 of the Income Tax Act 2007”.
 
-Section 14M(1), words before paragraph (a): “subpart ID of the Income Tax Act 2004” is replaced by “sections RZ 7 to RZ 10 of the Income Tax Act 2007”.
+[Section 14M(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md), words before paragraph (a): “subpart ID of the Income Tax Act 2004” is replaced by “sections RZ 7 to RZ 10 of the Income Tax Act 2007”.
 
 <a id="DLM4331741"></a>
 
-#### [Hop Industry Restructuring Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/16-hop-industry-restructuring-act-2003.md) (2003 No 16)
+#### Hop Industry Restructuring Act 2003 (2003 No 16)
 
-Section 11: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/16-hop-industry-restructuring-act-2003.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 11(2)(b): “OD 5(5)” is replaced by “YC 10”.
+[Section 11(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/16-hop-industry-restructuring-act-2003.md): “OD 5(5)” is replaced by “YC 10”.
 
-Section 11(3): “OB 1” is replaced by “YA 1”.
+[Section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/16-hop-industry-restructuring-act-2003.md): “OB 1” is replaced by “YA 1”.
 
 <a id="DLM4331742"></a>
 
-#### [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) (1974 No 19)
+#### Housing Corporation Act 1974 (1974 No 19)
 
-Section 56(2)(a): “subparagraphs (v) and (vi) of section FE 6(5)(a) and subparagraphs (iv) and (v) of section FE 7(1)(a) of the Income Tax Act 2004” is replaced by “section FO 12(1)(b) and (d) of the Income Tax Act 2007”.
+[Section 56(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md): “subparagraphs (v) and (vi) of section FE 6(5)(a) and subparagraphs (iv) and (v) of section FE 7(1)(a) of the Income Tax Act 2004” is replaced by “section FO 12(1)(b) and (d) of the Income Tax Act 2007”.
 
 <a id="DLM4331743"></a>
 
-#### [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) (1992 No 76)
+#### Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76)
 
-Section 42(1), definition of **standard tax**: “section NC 8 of the Income Tax Act 2004” is replaced by “section 24B of the Tax Administration Act 1994”.
+[Section 42(1)](../1992/76-housing-restructuring-act-1992.md#DLM269660), definition of **standard tax**: “section NC 8 of the Income Tax Act 2004” is replaced by “section 24B of the Tax Administration Act 1994”.
 
-Section 46(2)(c) and (3)(b): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007” in each place where it appears.
+[Section 46(2)(c) and (3)(b)](../1992/76-housing-restructuring-act-1992.md#DLM269812): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007” in each place where it appears.
 
-Schedule 2, clauses 5, 9(c), and 10(a)(ii): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007” in each place where it appears.
+[Schedule 2](../1992/76-housing-restructuring-act-1992.md#DLM270302), clauses 5, 9(c), and 10(a)(ii): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4331745"></a>
 
-#### [Injury Prevention, Rehabilitation, and Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+#### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
-Section 6, definition of **close company**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **close company**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 6, definition of **employee**, paragraph (a): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **employee**, paragraph (a): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 6, definition of **employee**, paragraph (b): “section OB 2(2) of the Income Tax Act 2004” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007”.
+[Section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **employee**, paragraph (b): “section OB 2(2) of the Income Tax Act 2004” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007”.
 
-Section 6, definition of **employer**, paragraph (a): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **employer**, paragraph (a): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Section 6, definition of **employer**, paragraph (a)(ii): “section OB 2(2) of the Income Tax Act 2004” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007”.
+[Section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **employer**, paragraph (a)(ii): “section OB 2(2) of the Income Tax Act 2004” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007”.
 
-Section 6, definition of **employer**, paragraph (b): “paragraph (b)(ix) or (xi) to (xvi) of the definition of salary or wages in section OB 1 of the Income Tax Act 2004” is replaced by “section RD 5(1)(b)(iii), (6)(b), or (c) of the Income Tax Act 2007”.
+[Section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **employer**, paragraph (b): “paragraph (b)(ix) or (xi) to (xvi) of the definition of salary or wages in section OB 1 of the Income Tax Act 2004” is replaced by “section RD 5(1)(b)(iii), (6)(b), or (c) of the Income Tax Act 2007”.
 
-Section 6, after the definition of **partner**: insert the following:
+[Section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), after the definition of **partner**: insert the following:
 
 > **PAYE income payment** has the same meaning as in section RD 3(1) of the Income Tax Act 2007
 
-Section 6, definition of **private domestic worker**: “section NC 16 of the Income Tax Act 2004” is replaced by “section RD 4 of the Income Tax Act 2007”.
+[Section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **private domestic worker**: “section NC 16 of the Income Tax Act 2004” is replaced by “section RD 4 of the Income Tax Act 2007”.
 
-Section 6, definition of **source deduction payment**: omit.
+[Section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **source deduction payment**: omit.
 
-Section 6, definition of **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 9(1): “source deduction payments” is replaced by “PAYE income payments”.
+[Section 9(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100608): “source deduction payments” is replaced by “PAYE income payments”.
 
-Sections 10(2) and (4)(c): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Sections 10(2) and (4)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100611): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 11(1)(a): “withholding payment” is replaced by “schedular payment”.
+[Section 11(1)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100620): “withholding payment” is replaced by “schedular payment”.
 
-Section 11(1)(c): “section GD 3 of the Income Tax Act 2004” is replaced by “sections CD 11, CW 63, DB 58, GB 23, and GB 24 of the Income Tax Act 2007”.
+[Section 11(1)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100620): “section GD 3 of the Income Tax Act 2004” is replaced by “sections CD 11, CW 63, DB 58, GB 23, and GB 24 of the Income Tax Act 2007”.
 
-Section 11(1)(d): “section GD 5 of the Income Tax Act 2004” is replaced by “section GB 25 of the Income Tax Act 2007”.
+[Section 11(1)(d)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100620): “section GD 5 of the Income Tax Act 2004” is replaced by “section GB 25 of the Income Tax Act 2007”.
 
-Section 11(1)(h)(i): after “Income Tax Act 2004” insert “or section DC 2 of the Income Tax Act 2007”.
+[Section 11(1)(h)(i)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100620): after “Income Tax Act 2004” insert “or section DC 2 of the Income Tax Act 2007”.
 
-Section 11(1)(h)(ii): after “Income Tax Act 2004” insert “or section DC 3 of the Income Tax Act 2007”.
+[Section 11(1)(h)(ii)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100620): after “Income Tax Act 2004” insert “or section DC 3 of the Income Tax Act 2007”.
 
-Section 11(1)(h)(iii): “section FF 17 of the Income Tax Act 2004” is replaced by “sections FB 11 and FB 12 of the Income Tax Act 2007”.
+[Section 11(1)(h)(iii)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100620): “section FF 17 of the Income Tax Act 2004” is replaced by “sections FB 11 and FB 12 of the Income Tax Act 2007”.
 
-Section 11(2): “**withholding payment** have the same meanings as in section OB 1 of the Income Tax Act 2004” is replaced by “**schedular payment** have the same meanings as in section YA 1 of the Income Tax Act 2007”.
+[Section 11(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100620): “**withholding payment** have the same meanings as in section OB 1 of the Income Tax Act 2004” is replaced by “**schedular payment** have the same meanings as in section YA 1 of the Income Tax Act 2007”.
 
-Section 14(2)(a) and (3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 14(2)(a) and (3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100638): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 15(2)(a): “source deduction payments” is replaced by “PAYE income payments”.
+[Section 15(2)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100645): “source deduction payments” is replaced by “PAYE income payments”.
 
-Section 15(2)(b): “source deduction payments under section OB 2(2) of the Income Tax Act 2004” is replaced by “PAYE income payments under section RD 3(2) to (4) of the Income Tax Act 2007”.
+[Section 15(2)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100645): “source deduction payments under section OB 2(2) of the Income Tax Act 2004” is replaced by “PAYE income payments under section RD 3(2) to (4) of the Income Tax Act 2007”.
 
-Section 99(b): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 99(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101450): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 169A(1)(a): “section IE 1 of the Income Tax Act 2004” is replaced by “sections IA 1 to IA 4, IA 7(9) and IA 9 of the Income Tax Act 2007”.
+[Section 169A(1)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101888): “section IE 1 of the Income Tax Act 2004” is replaced by “sections IA 1 to IA 4, IA 7(9) and IA 9 of the Income Tax Act 2007”.
 
-Section 169A(1)(b): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 169A(1)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101888): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 169A(1)(b): “section HG 16 of the Income Tax Act 2004” is replaced by “sections HA 20, HA 24, HA 26, HA 27, and IA 7(2) of the Income Tax Act 2007”.
+[Section 169A(1)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101888): “section HG 16 of the Income Tax Act 2004” is replaced by “sections HA 20, HA 24, HA 26, HA 27, and IA 7(2) of the Income Tax Act 2007”.
 
-Section 193(5)(b): “section MC 1 of the Income Tax Act 2004” is replaced by “section RA 3 of the Income Tax Act 2007”.
+[Section 193(5)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102454): “section MC 1 of the Income Tax Act 2004” is replaced by “section RA 3 of the Income Tax Act 2007”.
 
-Section 193(9)(a): “section NC 2(1) of the Income Tax Act 2004” is replaced by “section RD 16 of the Income Tax Act 2007”.
+[Section 193(9)(a)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102454): “section NC 2(1) of the Income Tax Act 2004” is replaced by “section RD 16 of the Income Tax Act 2007”.
 
-Section 193(9)(c): “section OB 2(2) of the Income Tax Act 2004” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007”.
+[Section 193(9)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102454): “section OB 2(2) of the Income Tax Act 2004” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007”.
 
-Section 204(1)(b): ““loss attributing qualifying company” (as defined in section OB 1 of the Income Tax Act 2004)” is replaced by “**loss-attributing qualifying company** (as defined in section YA 1 of the Income Tax Act 2007)”.
+[Section 204(1)(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102489): ““loss attributing qualifying company” (as defined in section OB 1 of the Income Tax Act 2004)” is replaced by “**loss-attributing qualifying company** (as defined in section YA 1 of the Income Tax Act 2007)”.
 
-Section 221(3): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 221(3)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102837): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 236(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 236(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102894): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 246(1), (3) and (4): “section OB 2(2) of the Income Tax Act 2004” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007” in each place where it appears.
+[Section 246(1), (3) and (4)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103110): “section OB 2(2) of the Income Tax Act 2004” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007” in each place where it appears.
 
-Section 316(6): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 316(6)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103467): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Schedule 1, clause 30: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Schedule 1](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104541), clause 30: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Schedule 4, clause 1, words before paragraph (a): “the PAYE rules of the Income Tax Act 2004” is replaced by “the PAYE rules of the Income Tax Act 2007”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 1, words before paragraph (a): “the PAYE rules of the Income Tax Act 2004” is replaced by “the PAYE rules of the Income Tax Act 2007”.
 
-Schedule 4, clause 1(a): “source deduction payment (or, as the case may require, salary or wages)” is replaced by “PAYE income payment (or, as the case may require, salary or wages under section RD 5 of the Income Tax Act 2007)”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 1(a): “source deduction payment (or, as the case may require, salary or wages)” is replaced by “PAYE income payment (or, as the case may require, salary or wages under section RD 5 of the Income Tax Act 2007)”.
 
-Schedule 4, clause 1(c): “a tax deduction, which tax deduction” is replaced by “an amount of tax, which amount”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 1(c): “a tax deduction, which tax deduction” is replaced by “an amount of tax, which amount”.
 
-Schedule 4, clause 1(db): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 1(db): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Schedule 4, clause 2: “tax deduction made” is replaced by “amount of tax withheld”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 2: “tax deduction made” is replaced by “amount of tax withheld”.
 
-Schedule 4, clause 3: “section NC 4 of the Income Tax Act 2004” is replaced by “section RD 6 of the Income Tax Act 2007”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 3: “section NC 4 of the Income Tax Act 2004” is replaced by “section RD 6 of the Income Tax Act 2007”.
 
-Schedule 4, clause 4(a): “the amount of any tax deduction” is replaced by “any amount of tax”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 4(a): “the amount of any tax deduction” is replaced by “any amount of tax”.
 
-Schedule 4, clause 4(b): “tax deductions” is replaced by “amounts of tax”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 4(b): “tax deductions” is replaced by “amounts of tax”.
 
-Schedule 4, clause 4(b): “a tax deduction” is replaced by “an amount of tax withheld and”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 4(b): “a tax deduction” is replaced by “an amount of tax withheld and”.
 
-Schedule 4, clause 5: “section NC 16 of the Income Tax Act 2004” is replaced by “section RD 4 of the Income Tax Act 2007”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 5: “section NC 16 of the Income Tax Act 2004” is replaced by “section RD 4 of the Income Tax Act 2007”.
 
-Schedule 4, clause 7(b): “section MC 1 of the Income Tax Act 2004” is replaced by “section RA 3 of the Income Tax Act 2007”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 7(b): “section MC 1 of the Income Tax Act 2004” is replaced by “section RA 3 of the Income Tax Act 2007”.
 
-Schedule 4, clause 8: “section KC 2 of the Income Tax Act 2004” is replaced by “section LC 3 of the Income Tax Act 2007”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 8: “section KC 2 of the Income Tax Act 2004” is replaced by “section LC 3 of the Income Tax Act 2007”.
 
-Schedule 4, clause 8: “makes a tax deduction” is replaced by “withholds an amount of tax”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 8: “makes a tax deduction” is replaced by “withholds an amount of tax”.
 
-Schedule 4, clause 9: “sections LD 1(2), LD 1(3), NC 2(1), NC 6, NC 7, NC 8, NC 9, NC 13, and NC 14 of the Income Tax Act 2004” is replaced by “sections LA 3, LA 6, RA 2, RD 10, RD 11, RD 16, RD 18 of the Income Tax Act 2007 and sections 24B to 24P of the Tax Administration Act 1994”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 9: “sections LD 1(2), LD 1(3), NC 2(1), NC 6, NC 7, NC 8, NC 9, NC 13, and NC 14 of the Income Tax Act 2004” is replaced by “sections LA 3, LA 6, RA 2, RD 10, RD 11, RD 16, RD 18 of the Income Tax Act 2007 and sections 24B to 24P of the Tax Administration Act 1994”.
 
-Schedule 4, clause 14: “combined tax and earner levy deduction” is replaced by “combined tax and earner-related payment”.
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 14: “combined tax and earner levy deduction” is replaced by “combined tax and earner-related payment”.
 
-Schedule 4, clause 22: is replaced by the following:
+[Schedule 4](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM105479), clause 22: is replaced by the following:
 
 > (22) For the purposes of this schedule, **combined tax and earner-related payment, Commissioner, employee, employer, income tax, PAYE intermediary, PAYE income payment, salary or wages**, and **shareholder-employee** have the same meanings as in the Income Tax Act 2007.
 
 <a id="DLM4331763"></a>
 
-#### [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) (2006 No 55)
+#### Insolvency Act 2006 (2006 No 55)
 
-Section 182(1): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
+[Section 182(1)](../2006/55-insolvency-act-2006.md#DLM386927): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
 
-Section 274(5)(b) to (d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 274(5)(b) to (d)](../2006/55-insolvency-act-2006.md#DLM387286): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4331764"></a>
 
 #### Insurance Companies Deposits Act 1953 (1953 No 50)
 
-Section 22A, definition of **New Zealand person**: “section OE 1 of the Income Tax Act 2004” is replaced by “section YD 1 of the Income Tax Act 2007”.
+[Section 22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md), definition of **New Zealand person**: “section OE 1 of the Income Tax Act 2004” is replaced by “section YD 1 of the Income Tax Act 2007”.
 
 <a id="DLM4331766"></a>
 
-#### [Investment Advisers (Disclosure) Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/104-investment-advisers-disclosure-act-1996.md) (1996 No 104)
+#### Investment Advisers (Disclosure) Act 1996 (1996 No 104)
 
-Section 2(3)(a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 2(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/104-investment-advisers-disclosure-act-1996.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4331767"></a>
 
-#### [Kiwifruit Industry Restructuring Act 1999](../1999/95-kiwifruit-industry-restructuring-act-1999.md#DLM38168) (1999 No 95)
+#### Kiwifruit Industry Restructuring Act 1999 (1999 No 95)
 
-Section 23(1), (2), (3), (4), and (6): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 23(1), (2), (3), (4), and (6)](../1999/95-kiwifruit-industry-restructuring-act-1999.md#DLM38630): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 23(2)(b): “OD 5(5)” is replaced by “YC 10”.
+[Section 23(2)(b)](../1999/95-kiwifruit-industry-restructuring-act-1999.md#DLM38630): “OD 5(5)” is replaced by “YC 10”.
 
-Section 23(3): “OB 1” is replaced by “YA 1”.
+[Section 23(3)](../1999/95-kiwifruit-industry-restructuring-act-1999.md#DLM38630): “OB 1” is replaced by “YA 1”.
 
-Section 23(4): “HF 1(9)” is replaced by “HE 3”.
+[Section 23(4)](../1999/95-kiwifruit-industry-restructuring-act-1999.md#DLM38630): “HF 1(9)” is replaced by “HE 3”.
 
 <a id="DLM4331768"></a>
 
-#### [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (2006 No 40)
+#### KiwiSaver Act 2006 (2006 No 40)
 
-Section 4, definition of **employer monthly schedule**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 4](../2006/40-kiwisaver-act-2006.md#DLM378380), definition of **employer monthly schedule**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 4, definition of **employment**: replace by the following:
+[Section 4](../2006/40-kiwisaver-act-2006.md#DLM378380), definition of **employment**: replace by the following:
 
 > **employment** means employment (including the activities referred to in paragraph (a) of the definition of that term in section YA 1 of the Income Tax Act 2007) for which salary or wages is payable
 >
 > **ESCT rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-Section 4, definition of **pay period**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007)”.
+[Section 4](../2006/40-kiwisaver-act-2006.md#DLM378380), definition of **pay period**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007)”.
 
-Section 4, definition of **PAYE period**: “has the same meaning as in section NC 15(8) of the Income Tax Act 2004” is replaced by “means, as the case may require, the **first payment period** or the **second payment period**, (as those terms are defined in the Income Tax Act 2007)”.
+[Section 4](../2006/40-kiwisaver-act-2006.md#DLM378380), definition of **PAYE period**: “has the same meaning as in section NC 15(8) of the Income Tax Act 2004” is replaced by “means, as the case may require, the **first payment period** or the **second payment period**, (as those terms are defined in the Income Tax Act 2007)”.
 
-Section 4, definition of **PAYE rules**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 4](../2006/40-kiwisaver-act-2006.md#DLM378380), definition of **PAYE rules**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 4, definition of **remittance certificate**: “has the same meaning as in section OB 1 of the Income Tax Act 2004” is replaced by “means a PAYE payment form as defined in section YA 1 of the Income Tax Act 2007”.
+[Section 4](../2006/40-kiwisaver-act-2006.md#DLM378380), definition of **remittance certificate**: “has the same meaning as in section OB 1 of the Income Tax Act 2004” is replaced by “means a PAYE payment form as defined in section YA 1 of the Income Tax Act 2007”.
 
-Section 4, definition of **salary or wages**: “paragraphs (a) to (c) of the definition of salary or wages in section OB 1 of the Income Tax Act 2004” is replaced by “section RD 5(1)(a) to (c) of the Income Tax Act 2007”.
+[Section 4](../2006/40-kiwisaver-act-2006.md#DLM378380), definition of **salary or wages**: “paragraphs (a) to (c) of the definition of salary or wages in section OB 1 of the Income Tax Act 2004” is replaced by “section RD 5(1)(a) to (c) of the Income Tax Act 2007”.
 
-Section 4, definition of **salary or wages**, paragraph (a): “subparagraphs (iv), (v), (viii), (ix), or (xi) of paragraph (b) of that definition” is replaced by “sections RD 5(4), (6)(a) to (c), and RD 68”.
+[Section 4](../2006/40-kiwisaver-act-2006.md#DLM378380), definition of **salary or wages**, paragraph (a): “subparagraphs (iv), (v), (viii), (ix), or (xi) of paragraph (b) of that definition” is replaced by “sections RD 5(4), (6)(a) to (c), and RD 68”.
 
-Section 4, definition of **salary or wages**, paragraph (b): “section OB 1 of the Income Tax Act 2004” is replaced by “section RD 7 of the Income Tax Act 2007”.
+[Section 4](../2006/40-kiwisaver-act-2006.md#DLM378380), definition of **salary or wages**, paragraph (b): “section OB 1 of the Income Tax Act 2004” is replaced by “section RD 7 of the Income Tax Act 2007”.
 
-Section 4, definition of **SSCWT rules**: repeal.
+[Section 4](../2006/40-kiwisaver-act-2006.md#DLM378380), definition of **SSCWT rules**: repeal.
 
-Section 4, definition of **tax file number**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 4](../2006/40-kiwisaver-act-2006.md#DLM378380), definition of **tax file number**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 6(2)(a): “a New Zealand resident (within the meaning of sections OE 1 and OE 2 of the Income Tax Act 2004)” is replaced by “a New Zealand resident (within the meaning of sections YD 1 or YD 2 (excluding section YD 2(2) of the Income Tax Act 2007)”.
+[Section 6(2)(a)](../2006/40-kiwisaver-act-2006.md#DLM378821): “a New Zealand resident (within the meaning of sections OE 1 and OE 2 of the Income Tax Act 2004)” is replaced by “a New Zealand resident (within the meaning of sections YD 1 or YD 2 (excluding section YD 2(2) of the Income Tax Act 2007)”.
 
-Section 6(2)(b): “carries on a business from a fixed establishment in New Zealand (within the meaning of section OB 1 of the Income Tax Act 2004)” is replaced by “carries on a business from a fixed establishment in New Zealand (within the meaning of section YA 1 of the Income Tax Act 2007)”.
+[Section 6(2)(b)](../2006/40-kiwisaver-act-2006.md#DLM378821): “carries on a business from a fixed establishment in New Zealand (within the meaning of section OB 1 of the Income Tax Act 2004)” is replaced by “carries on a business from a fixed establishment in New Zealand (within the meaning of section YA 1 of the Income Tax Act 2007)”.
 
-Section 12(1)(a) and (2)(a): “casual agricultural worker within the meaning of section OB 1 of the Income Tax Act 2004” is replaced by “casual agricultural worker within the meaning of section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 12(1)(a) and (2)(a)](../2006/40-kiwisaver-act-2006.md#DLM378834): “casual agricultural worker within the meaning of section OB 1 of the Income Tax Act 2004” is replaced by “casual agricultural worker within the meaning of section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Section 14(1)(a) and (b): replace by the following:
+[Section 14(1)(a) and (b)](../2006/40-kiwisaver-act-2006.md#DLM378843): replace by the following:
 
 > - (a) if the person is an employee only because they are in receipt of payments of salary or wages of a type referred to in any of the following sections in the Income Tax Act 2007:
 >   - (i) section RD 5(1)(b)(iii) (which relates to certain ACC payments):
@@ -111890,547 +112020,547 @@ Section 14(1)(a) and (b): replace by the following:
 >   - (iii) section RD 5(7) (which relates to parental leave payments paid under Part 7A of the Parental Leave and Employment Protection Act 1987):
 > - (b) if the new employment is as an election day worker or a private domestic worker as those terms are defined in section YA 1 of the Income Tax Act 2007:
 
-Section 17(5): “section NC 15 of the Income Tax Act 2004” is replaced by “sections RA 5, RA 20, RD 2(3), RD 4(1), and RD 22 of the Income Tax Act 2007 and sections 24J and 24P of the Tax Administration Act 1994”.
+[Section 17(5)](../2006/40-kiwisaver-act-2006.md#DLM378848): “section NC 15 of the Income Tax Act 2004” is replaced by “sections RA 5, RA 20, RD 2(3), RD 4(1), and RD 22 of the Income Tax Act 2007 and sections 24J and 24P of the Tax Administration Act 1994”.
 
-Section 23(2): “section NC 15 of the Income Tax Act 2004” is replaced by “sections RA 5, RA 20, RD 2(3), RD 4(1), and RD 22 of the Income Tax Act 2007 and sections 24J and 24P of the Tax Administration Act 1994”.
+[Section 23(2)](../2006/40-kiwisaver-act-2006.md#DLM378855): “section NC 15 of the Income Tax Act 2004” is replaced by “sections RA 5, RA 20, RD 2(3), RD 4(1), and RD 22 of the Income Tax Act 2007 and sections 24J and 24P of the Tax Administration Act 1994”.
 
-Section 26(1)(d): “specified superannuation contribution withholding tax payable under the SSCWT rules” is replaced by “ESCT payable under the ESCT rules”.
+[Section 26(1)(d)](../2006/40-kiwisaver-act-2006.md#DLM378864): “specified superannuation contribution withholding tax payable under the SSCWT rules” is replaced by “ESCT payable under the ESCT rules”.
 
-Section 34(4): “section NC 15 of the Income Tax Act 2004” is replaced by “sections RA 5, RA 20, RD 2(3), RD 4(1), and RD 22 of the Income Tax Act 2007 and sections 24J and 24P of the Tax Administration Act 1994”.
+[Section 34(4)](../2006/40-kiwisaver-act-2006.md#DLM378873): “section NC 15 of the Income Tax Act 2004” is replaced by “sections RA 5, RA 20, RD 2(3), RD 4(1), and RD 22 of the Income Tax Act 2007 and sections 24J and 24P of the Tax Administration Act 1994”.
 
-Section 63: “section OB 1 of the Income Tax Act 2004) who is acting under subpart NBA of Part N of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007) who is acting under sections RP 1 to RP 16 of that Act”.
+[Section 63](../2006/40-kiwisaver-act-2006.md#DLM379035): “section OB 1 of the Income Tax Act 2004) who is acting under subpart NBA of Part N of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007) who is acting under sections RP 1 to RP 16 of that Act”.
 
-Section 65(2): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 65(2)](../2006/40-kiwisaver-act-2006.md#DLM379039): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 66(b)(i): “a specified superannuation contribution within the meaning of section OB 1 of the Income Tax Act 2004” is replaced by “an employer’s superannuation contribution within the meaning of section YA 1 of the Income Tax Act 2007”.
+[Section 66(b)(i)](../2006/40-kiwisaver-act-2006.md#DLM379040): “a specified superannuation contribution within the meaning of section OB 1 of the Income Tax Act 2004” is replaced by “an employer’s superannuation contribution within the meaning of section YA 1 of the Income Tax Act 2007”.
 
-Section 67(1)(b): “tax deductions” is replaced by “amounts of tax withheld”.
+[Section 67(1)(b)](../2006/40-kiwisaver-act-2006.md#DLM379041): “tax deductions” is replaced by “amounts of tax withheld”.
 
-Section 67(3)(a): “sections BC 1, LD 1, NC 2(1), NC 2(5), NC 6, NC 7, NC 8, NC 8A, NC 9, NC 13, and NC 14 of the Income Tax Act 2004” is replaced by “sections BC 1, LA 6, RA 2, RD 9 to RD 11, RD 16, RD 17, and RD 18 of the Income Tax Act 2007 and sections 24B to 24P of the Tax Administration Act 1994”.
+[Section 67(3)(a)](../2006/40-kiwisaver-act-2006.md#DLM379041): “sections BC 1, LD 1, NC 2(1), NC 2(5), NC 6, NC 7, NC 8, NC 8A, NC 9, NC 13, and NC 14 of the Income Tax Act 2004” is replaced by “sections BC 1, LA 6, RA 2, RD 9 to RD 11, RD 16, RD 17, and RD 18 of the Income Tax Act 2007 and sections 24B to 24P of the Tax Administration Act 1994”.
 
-Section 67(4): “tax deduction made” is replaced by “amount of tax withheld”.
+[Section 67(4)](../2006/40-kiwisaver-act-2006.md#DLM379041): “tax deduction made” is replaced by “amount of tax withheld”.
 
-Section 67(5): “tax deductions required to be made” is replaced by “amounts of tax required to be withheld”.
+[Section 67(5)](../2006/40-kiwisaver-act-2006.md#DLM379041): “tax deductions required to be made” is replaced by “amounts of tax required to be withheld”.
 
-Section 69(1)(b): “section NC 15 of the Income Tax Act 2004” is replaced by “section RA 15 of the Income Tax Act 2007”.
+[Section 69(1)(b)](../2006/40-kiwisaver-act-2006.md#DLM379043): “section NC 15 of the Income Tax Act 2004” is replaced by “section RA 15 of the Income Tax Act 2007”.
 
-Section 73(b): “employer monthly schedule delivered under section NC 15 of the Income Tax Act 2004” is replaced by “employer monthly schedule delivered under section RD 4 of the Income Tax Act 2007”.
+[Section 73(b)](../2006/40-kiwisaver-act-2006.md#DLM379051): “employer monthly schedule delivered under section NC 15 of the Income Tax Act 2004” is replaced by “employer monthly schedule delivered under section RD 4 of the Income Tax Act 2007”.
 
-Section 78: “pay the deduction to the Commissioner under section NC 15 of the Income Tax Act 2004” is replaced by “pay the deduction to the Commissioner under section RD 4 of the Income Tax Act 2007”.
+[Section 78](../2006/40-kiwisaver-act-2006.md#DLM379056): “pay the deduction to the Commissioner under section NC 15 of the Income Tax Act 2004” is replaced by “pay the deduction to the Commissioner under section RD 4 of the Income Tax Act 2007”.
 
-Section 86, definition of **lowest tax rate**: replace by the following:
+[Section 86](../2006/40-kiwisaver-act-2006.md#DLM379065), definition of **lowest tax rate**: replace by the following:
 
 > **lowest tax rate** is the tax rate in schedule 1, part A, table 1, row 1, column 2 of the Income Tax Act 2007
 
-Section 91: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 91](../2006/40-kiwisaver-act-2006.md#DLM379083): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 93(1): “a specified superannuation contribution within the meaning of section OB 1 of the Income Tax Act 2004” is replaced by “an employer’s superannuation contribution within the meaning of section YA 1 of the Income Tax Act 2007”.
+[Section 93(1)](../2006/40-kiwisaver-act-2006.md#DLM379086): “a specified superannuation contribution within the meaning of section OB 1 of the Income Tax Act 2004” is replaced by “an employer’s superannuation contribution within the meaning of section YA 1 of the Income Tax Act 2007”.
 
-Section 93(2): “remittance certificate” is replaced by “PAYE payment form”.
+[Section 93(2)](../2006/40-kiwisaver-act-2006.md#DLM379086): “remittance certificate” is replaced by “PAYE payment form”.
 
-Section 93(3): “section NC 15 of the Income Tax Act 2004” is replaced by “section RD 4 of the Income Tax Act 2007”.
+[Section 93(3)](../2006/40-kiwisaver-act-2006.md#DLM379086): “section NC 15 of the Income Tax Act 2004” is replaced by “section RD 4 of the Income Tax Act 2007”.
 
-Section 93(3): “of tax deductions, as if the contribution were a tax deduction” is replaced by “of amounts of tax withheld, as if the contribution were an amount of tax”.
+[Section 93(3)](../2006/40-kiwisaver-act-2006.md#DLM379086): “of tax deductions, as if the contribution were a tax deduction” is replaced by “of amounts of tax withheld, as if the contribution were an amount of tax”.
 
-Section 93(4): “section NC 15” is replaced by “section RD 4”.
+[Section 93(4)](../2006/40-kiwisaver-act-2006.md#DLM379086): “section NC 15” is replaced by “section RD 4”.
 
-Section 96(2): “specified superannuation contribution withholding tax payable under the SSCWT rules” is replaced by “ESCT payable under the ESCT rules”.
+[Section 96(2)](../2006/40-kiwisaver-act-2006.md#DLM379093): “specified superannuation contribution withholding tax payable under the SSCWT rules” is replaced by “ESCT payable under the ESCT rules”.
 
-Section 98(2): “specified superannuation contribution withholding tax payable under the SSCWT rules” is replaced by “ESCT payable under the ESCT rules”.
+[Section 98(2)](../2006/40-kiwisaver-act-2006.md#DLM379095): “specified superannuation contribution withholding tax payable under the SSCWT rules” is replaced by “ESCT payable under the ESCT rules”.
 
-Section 98(3)(a): “combined tax and earner premium deductions (within the meaning of the Income Tax Act 2004)” is replaced by “combined tax and earner-related payments (within the meaning of the Income Tax Act 2007)”.
+[Section 98(3)(a)](../2006/40-kiwisaver-act-2006.md#DLM379095): “combined tax and earner premium deductions (within the meaning of the Income Tax Act 2004)” is replaced by “combined tax and earner-related payments (within the meaning of the Income Tax Act 2007)”.
 
-Section 99(2): “specified superannuation contribution withholding tax payable under the SSCWT rules” is replaced by “ESCT payable under the ESCT rules”.
+[Section 99(2)](../2006/40-kiwisaver-act-2006.md#DLM379097): “specified superannuation contribution withholding tax payable under the SSCWT rules” is replaced by “ESCT payable under the ESCT rules”.
 
-Section 144(3)(a): “definition of **settlement** in section OB 1 of the Income Tax Act 2004” is replaced by “definition of **settlement** in section YA 1 of the Income Tax Act 2007”.
+[Section 144(3)(a)](../2006/40-kiwisaver-act-2006.md#DLM379163): “definition of **settlement** in section OB 1 of the Income Tax Act 2004” is replaced by “definition of **settlement** in section YA 1 of the Income Tax Act 2007”.
 
-Section 215(4)(a): “tax deductions payable and specified superannuation contribution withholding tax payable” is replaced by “tax deductions or withholdings payable and ESCT payable”.
+[Section 215(4)(a)](../2006/40-kiwisaver-act-2006.md#DLM379461): “tax deductions payable and specified superannuation contribution withholding tax payable” is replaced by “tax deductions or withholdings payable and ESCT payable”.
 
-Section 215(4)(b): “specified superannuation contribution withholding tax” is replaced by “ESCT”.
+[Section 215(4)(b)](../2006/40-kiwisaver-act-2006.md#DLM379461): “specified superannuation contribution withholding tax” is replaced by “ESCT”.
 
-Section 227(a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 227(a)](../2006/40-kiwisaver-act-2006.md#DLM379478): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4331791"></a>
 
-#### [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) (2000 No 42)
+#### Legal Services Act 2000 (2000 No 42)
 
-Schedule 1, clause 2(1)(e): “subparts MA to MF and MZ of the Income Tax Act 2007 or” is inserted before “subpart KD of the Income Tax Act 2004”.
+[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md), clause 2(1)(e): “subparts MA to MF and MZ of the Income Tax Act 2007 or” is inserted before “subpart KD of the Income Tax Act 2004”.
 
 <a id="DLM4331792"></a>
 
-#### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
+#### Local Government Act 1974 (1974 No 66)
 
-Section 707ZZZS(2)(b): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 707ZZZS(2)(b)](../1974/66-local-government-act-1974.md#DLM425024): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 707ZZZT: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 707ZZZT](../1974/66-local-government-act-1974.md#DLM425029): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 707ZZZT(b): “sections IG 1 and IG 2” is replaced by “section IA 6”.
+[Section 707ZZZT(b)](../1974/66-local-government-act-1974.md#DLM425029): “sections IG 1 and IG 2” is replaced by “section IA 6”.
 
 <a id="DLM4331793"></a>
 
-#### [Local Government Amendment Act 1989](../1989/1-local-government-amendment-act-1989.md#DLM142034) (1989 No 1)
+#### Local Government Amendment Act 1989 (1989 No 1)
 
-Section 29A: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 29A](../1989/1-local-government-amendment-act-1989.md#DLM142099): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4331794"></a>
 
-#### [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (2002 No 84)
+#### Local Government Act 2002 (2002 No 84)
 
-Schedule 3, clause 69(6): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Schedule 3](../2002/84-local-government-act-2002.md#DLM174270), clause 69(6): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Schedule 9, clause 6, heading: “**Income Tax Act 2004**” is replaced by “**Income Tax Act 2007**”.
+[Schedule 9](../2002/84-local-government-act-2002.md#DLM176035), clause 6, heading: “**Income Tax Act 2004**” is replaced by “**Income Tax Act 2007**”.
 
-Schedule 9, clause 6(1) and (2): “sections CB 5 to CB 21 of the Income Tax Act 2004” is replaced by “sections CB 6 to CB 23 of the Income Tax Act 2007” in each place where it appears.
+[Schedule 9](../2002/84-local-government-act-2002.md#DLM176035), clause 6(1) and (2): “sections CB 5 to CB 21 of the Income Tax Act 2004” is replaced by “sections CB 6 to CB 23 of the Income Tax Act 2007” in each place where it appears.
 
-Schedule 9, clause 6(3): “sections EE 34(1) to (3) and EZ 11 of the Income Tax Act 2004” is replaced by “sections EE 41(1) to (3) and EZ 12 of the Income Tax Act 2007”.
+[Schedule 9](../2002/84-local-government-act-2002.md#DLM176035), clause 6(3): “sections EE 34(1) to (3) and EZ 11 of the Income Tax Act 2004” is replaced by “sections EE 41(1) to (3) and EZ 12 of the Income Tax Act 2007”.
 
 <a id="DLM4331795"></a>
 
-#### [Local Government (Auckland) Amendment Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md) (2004 No 57)
+#### Local Government (Auckland) Amendment Act 2004 (2004 No 57)
 
-Section 30(5): “section YA 1 of the Income Tax Act 2007 and in” is inserted before “section OB 1 of the Income Tax Act 1994”.
+[Section 30(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md): “section YA 1 of the Income Tax Act 2007 and in” is inserted before “section OB 1 of the Income Tax Act 1994”.
 
 <a id="DLM4331796"></a>
 
-#### [Maori Reserved Land Amendment Act 1997](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418642) (1997 No 101)
+#### Maori Reserved Land Amendment Act 1997 (1997 No 101)
 
-Section 22(2): “section CW 28(1)(g) of the Income Tax Act 2004” is replaced by “section CW 34(1)(g) of the Income Tax Act 2007”.
+[Section 22(2)](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418696): “section CW 28(1)(g) of the Income Tax Act 2004” is replaced by “section CW 34(1)(g) of the Income Tax Act 2007”.
 
 <a id="DLM4331797"></a>
 
-#### [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314) (1955 No 37)
+#### Maori Trust Boards Act 1955 (1955 No 37)
 
-Section 24B(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 24B(2)](../1955/37-maori-trust-boards-act-1955.md#DLM289520): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 41A(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 41A(1)](../1955/37-maori-trust-boards-act-1955.md#DLM289575): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4331798"></a>
 
-#### [Misuse of Drugs Amendment Act 2005](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356223) (2005 No 81)
+#### Misuse of Drugs Amendment Act 2005 (2005 No 81)
 
-Section 31, definition of **manufacturer**: “section OD 7 of the Income Tax Act 2004” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)”.
+[Section 31](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356285), definition of **manufacturer**: “section OD 7 of the Income Tax Act 2004” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)”.
 
 <a id="DLM4332200"></a>
 
-#### [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) (2003 No 12)
+#### Motor Vehicle Sales Act 2003 (2003 No 12)
 
-Section 6(1), in the definition of **hire purchase agreement**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 6(1)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188116), in the definition of **hire purchase agreement**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332202"></a>
 
-#### [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563) (1990 No 126)
+#### National Provident Fund Restructuring Act 1990 (1990 No 126)
 
-Section 25(1)(c): “section EZ 45 of the Income Tax Act 2004” is replaced by “section EZ 48 of the Income Tax Act 2007”.
+[Section 25(1)(c)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225894): “section EZ 45 of the Income Tax Act 2004” is replaced by “section EZ 48 of the Income Tax Act 2007”.
 
-Section 35(2)(a): “section IF 1(1)(a) of the Income Tax Act 2004” is replaced by “section IA 5(2) of the Income Tax Act 2007”.
+[Section 35(2)(a)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226010): “section IF 1(1)(a) of the Income Tax Act 2004” is replaced by “section IA 5(2) of the Income Tax Act 2007”.
 
-Section 35(2)(b): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007”.
+[Section 35(2)(b)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226010): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007”.
 
-Section 35(2)(c): “dividend withholding payment account, or branch equivalent tax account under section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 2004” is replaced by “FDP account, or branch equivalent tax account under section OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of the Income Tax Act 2007”.
+[Section 35(2)(c)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226010): “dividend withholding payment account, or branch equivalent tax account under section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 2004” is replaced by “FDP account, or branch equivalent tax account under section OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of the Income Tax Act 2007”.
 
 <a id="DLM4332203"></a>
 
-#### [National Provident Fund Restructuring Amendment Act 1997](../1997/83-national-provident-fund-restructuring-amendment-act-1997.md#DLM413617) (1997 No 83)
+#### National Provident Fund Restructuring Amendment Act 1997 (1997 No 83)
 
-Schedule 2, clause 8(a): “section IF 1(1)(a) of the Income Tax Act 2004” is replaced by “section IA 5(2) of the Income Tax Act 2007”.
+[Schedule 2](../1997/83-national-provident-fund-restructuring-amendment-act-1997.md#DLM413694), clause 8(a): “section IF 1(1)(a) of the Income Tax Act 2004” is replaced by “section IA 5(2) of the Income Tax Act 2007”.
 
-Schedule 2, clause 8(b): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of that Act”.
+[Schedule 2](../1997/83-national-provident-fund-restructuring-amendment-act-1997.md#DLM413694), clause 8(b): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of that Act”.
 
-Schedule 2, clause 8(c): “dividend withholding payment account, or branch equivalent tax account under section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 2004” is replaced by “FDP account, or branch equivalent tax account under section OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of that Act”.
+[Schedule 2](../1997/83-national-provident-fund-restructuring-amendment-act-1997.md#DLM413694), clause 8(c): “dividend withholding payment account, or branch equivalent tax account under section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 2004” is replaced by “FDP account, or branch equivalent tax account under section OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of that Act”.
 
-Schedule 2, clause 9(a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Schedule 2](../1997/83-national-provident-fund-restructuring-amendment-act-1997.md#DLM413694), clause 9(a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332204"></a>
 
-#### [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923) (2001 No 84)
+#### New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84)
 
-Section 5(1), definition of **net cost**: “any tax deduction made or required to be made under the PAYE rules in the Income Tax Act 2004” is replaced by “any amount of tax deducted or withheld, or required to be deducted or withheld under the PAYE rules in the Income Tax Act 2007”.
+[Section 5(1)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113939), definition of **net cost**: “any tax deduction made or required to be made under the PAYE rules in the Income Tax Act 2004” is replaced by “any amount of tax deducted or withheld, or required to be deducted or withheld under the PAYE rules in the Income Tax Act 2007”.
 
-Section 15(1), definition of **standard tax**: “section NC 8 of the Income Tax Act 2004” is replaced by “section 24B of the Tax Administration Act 1994”.
+[Section 15(1)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207), definition of **standard tax**: “section NC 8 of the Income Tax Act 2004” is replaced by “section 24B of the Tax Administration Act 1994”.
 
-Section 43, item **net cost** in formula: “any tax deduction made or required to be made under the PAYE rules in the Income Tax Act 2004” is replaced by “any amount of tax deducted or withheld, or required to be deducted or withheld under the PAYE rules in the Income Tax Act 2007”.
+[Section 43](../2001/84-new-zealand-superannuation-act-2001.md#DLM114296), item **net cost** in formula: “any tax deduction made or required to be made under the PAYE rules in the Income Tax Act 2004” is replaced by “any amount of tax deducted or withheld, or required to be deducted or withheld under the PAYE rules in the Income Tax Act 2007”.
 
-Section 76(1) and (2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 76(1) and (2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114869): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 76(4): “section ME 1 of the Income Tax Act 2004” is replaced by “section OB 1 of the Income Tax Act 2007”.
+[Section 76(4)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114869): “section ME 1 of the Income Tax Act 2004” is replaced by “section OB 1 of the Income Tax Act 2007”.
 
-Schedule 1: “section NC 8 of the Income Tax Act 2004” is replaced by “section 24B of the Tax Administration Act 1994”.
+[Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004): “section NC 8 of the Income Tax Act 2004” is replaced by “section 24B of the Tax Administration Act 1994”.
 
 <a id="DLM4332208"></a>
 
-#### [New Zealand Tourism Board Act 1991](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249324) (1991 No 110)
+#### New Zealand Tourism Board Act 1991 (1991 No 110)
 
-Schedule 1, clause 21: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Schedule 1](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249397), clause 21: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332209"></a>
 
-#### [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) (1987 No 129)
+#### Parental Leave and Employment Protection Act 1987 (1987 No 129)
 
-Section 71C, definition of **net income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 71C](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121514), definition of **net income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332211"></a>
 
-#### [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) (1964 No 47)
+#### Perpetuities Act 1964 (1964 No 47)
 
-Section 19(1): “section DC 6 of the Income Tax Act 2004” is replaced by “section DC 7 of that Act”.
+[Section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md): “section DC 6 of the Income Tax Act 2004” is replaced by “section DC 7 of that Act”.
 
-Section 19(1) and (1A): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 19(1) and (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 19(1A): “section OB 1” is replaced by “section YA 1”.
+[Section 19(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md): “section OB 1” is replaced by “section YA 1”.
 
 <a id="DLM4332212"></a>
 
-#### [Petroleum Sector Reform Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/95-petroleum-sector-reform-act-1988.md) (1988 No 95)
+#### Petroleum Sector Reform Act 1988 (1988 No 95)
 
-Section 3, heading and provisions: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/95-petroleum-sector-reform-act-1988.md), heading and provisions: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4332213"></a>
 
-#### [Port Companies Act 1988](../1988/91-port-companies-act-1988.md#DLM131682) (1988 No 91)
+#### Port Companies Act 1988 (1988 No 91)
 
-Section 38(4)(a): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 38(4)(a)](../1988/91-port-companies-act-1988.md#DLM132194): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332214"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
-Section 6, principle 12(2): “section OD 7 of the Income Tax Act 2004” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)”.
+[Section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), principle 12(2): “section OD 7 of the Income Tax Act 2004” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)”.
 
-Section 103(1B): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”.
+[Section 103(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”.
 
 <a id="DLM4332215"></a>
 
-#### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+#### Public Audit Act 2001 (2001 No 10)
 
-Section 43: “sections CW 31 and CW 32 of the Income Tax Act 2004” is replaced by “sections CW 38 and CW 39 of the Income Tax Act 2007”.
+[Section 43](../2001/10-public-audit-act-2001.md#DLM88937): “sections CW 31 and CW 32 of the Income Tax Act 2004” is replaced by “sections CW 38 and CW 39 of the Income Tax Act 2007”.
 
 <a id="DLM4332216"></a>
 
-#### [Public Service Investment Society Management Act (No 2) 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) (1979 No 9)
+#### Public Service Investment Society Management Act (No 2) 1979 (1979 No 9)
 
-Section 2(2): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
+[Section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332217"></a>
 
-#### [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) (1989 No 148)
+#### Radiocommunications Act 1989 (1989 No 148)
 
-Sections 153(2) and 161(2): “section OD 7 of the Income Tax Act 2004” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)” in each place where it appears.
+[Sections 153(2)](../1989/148-radiocommunications-act-1989.md#DLM197974) and [161(2)](../1989/148-radiocommunications-act-1989.md#DLM197990): “section OD 7 of the Income Tax Act 2004” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)” in each place where it appears.
 
 <a id="DLM4332218"></a>
 
-#### [Rates Rebate Act 1973](../1973/5-rates-rebate-act-1973.md#DLM409295) (1973 No 5)
+#### Rates Rebate Act 1973 (1973 No 5)
 
-Section 2(1), definition of **income**, paragraphs (c) and (d)(vi): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 2(1)](../1973/5-rates-rebate-act-1973.md#DLM409601), definition of **income**, paragraphs (c) and (d)(vi): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 2(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 2(2)](../1973/5-rates-rebate-act-1973.md#DLM409601): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332219"></a>
 
-#### [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (1978 No 103)
+#### Securities Act 1978 (1978 No 103)
 
-Section 2, definition of **associated persons** or **persons associated with each other**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), definition of **associated persons** or **persons associated with each other**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 2, definition of **convertible note**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), definition of **convertible note**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **relative**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), definition of **relative**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 5(1)(h): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 5(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332224"></a>
 
-#### [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9)
+#### Sentencing Act 2002 (2002 No 9)
 
-Section 127(1), definition of **hire purchase agreement**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 127(1)](../2002/9-sentencing-act-2002.md#DLM136837), definition of **hire purchase agreement**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332226"></a>
 
-#### [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190) (1990 No 108)
+#### Smoke-free Environments Act 1990 (1990 No 108)
 
-Section 2(1), definition of **manufacturer**: “section OD 7 of the Income Tax Act 2004” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)”.
+[Section 2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196), definition of **manufacturer**: “section OD 7 of the Income Tax Act 2004” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)”.
 
 <a id="DLM4332228"></a>
 
-#### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
-Section 3(1), definition of **income**, paragraph (f)(xviii): “subparts MA to MF and MZ of the Income Tax Act 2007 or” is inserted before “subpart KD of the Income Tax Act 2004”.
+[Section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **income**, paragraph (f)(xviii): “subparts MA to MF and MZ of the Income Tax Act 2007 or” is inserted before “subpart KD of the Income Tax Act 2004”.
 
-Section 3(1), definition of **income tax**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **income tax**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 3(3)(c)(i): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(3)(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(3)(c)(ii): “section OE 1 or section OE 2(1) of the Income Tax Act 2004” is replaced by “section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007”.
+[Section 3(3)(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): “section OE 1 or section OE 2(1) of the Income Tax Act 2004” is replaced by “section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007”.
 
-Section 11A(10): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 11A(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 61G(7), definition of **tax credit**: “subparts MA to MF and MZ of the Income Tax Act 2007 or” is inserted before “subpart KD of the Income Tax Act 2004”.
+[Section 61G(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **tax credit**: “subparts MA to MF and MZ of the Income Tax Act 2007 or” is inserted before “subpart KD of the Income Tax Act 2004”.
 
-Section 70(4): “section CW 23 of the Income Tax Act 2004” is replaced by “section CW 28 of the Income Tax Act 2007”.
+[Section 70(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): “section CW 23 of the Income Tax Act 2004” is replaced by “section CW 28 of the Income Tax Act 2007”.
 
-Section 80B, definition of **income**, paragraph (b): “tax deduction on any of those benefits under the fourth proviso to section NC 6(1) of the Income Tax Act 2004” is replaced by “tax withheld or deducted for any of those benefits under section RD 11(3) of the Income Tax Act 2007”.
+[Section 80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **income**, paragraph (b): “tax deduction on any of those benefits under the fourth proviso to section NC 6(1) of the Income Tax Act 2004” is replaced by “tax withheld or deducted for any of those benefits under section RD 11(3) of the Income Tax Act 2007”.
 
 Section 82A(5): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 83(3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 83(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 83A(4)(b)(iii): replace by the following:
+[Section 83A(4)(b)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): replace by the following:
 
 > - (iii) the Income Tax Act 2004, be considered to be income of the person; or
 > - (iv) the Income Tax Act 2007, be considered to be income of the person.
 
-Section 83A(6), definition of **income-tested benefit**: after “Income Tax Act 2004” insert “or section YA 1 of the Income Tax Act 2007”.
+[Section 83A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **income-tested benefit**: after “Income Tax Act 2004” insert “or section YA 1 of the Income Tax Act 2007”.
 
-Section 83A(6), definition of **source deduction payment**: add “and includes a PAYE income payment, as that term is defined in section RD 3 of the Income Tax Act 2007 (if applicable)”.
+[Section 83A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **source deduction payment**: add “and includes a PAYE income payment, as that term is defined in section RD 3 of the Income Tax Act 2007 (if applicable)”.
 
-Section 83A(6), definition of **specified provision**, paragraph (d): replace by the following:
+[Section 83A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **specified provision**, paragraph (d): replace by the following:
 
 > - (d) section NC 6(1D) of the Income Tax Act 2004; or
 > - (e) section RD 11(3) of the Income Tax Act 2007.
 
-Section 86G(2): “tax deductions that would be required to be made in accordance with the PAYE rules of the Income Tax Act 2004” is replaced by “amount of tax required to be withheld or deducted in accordance with the PAYE rules of the Income Tax Act 2007”.
+[Section 86G(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): “tax deductions that would be required to be made in accordance with the PAYE rules of the Income Tax Act 2004” is replaced by “amount of tax required to be withheld or deducted in accordance with the PAYE rules of the Income Tax Act 2007”.
 
-Section 132H(2)(i): “loss-attributing qualifying companies (within the meaning of the Income Tax Act 2004)” is replaced by “loss-attributing qualifying companies (within the meaning of the Income Tax Act 2007)”.
+[Section 132H(2)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): “loss-attributing qualifying companies (within the meaning of the Income Tax Act 2004)” is replaced by “loss-attributing qualifying companies (within the meaning of the Income Tax Act 2007)”.
 
-Schedule 18, clause 1, definition of **base rate**, paragraphs (b) and (d): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007” in each place where it appears.
+[Schedule 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), clause 1, definition of **base rate**, paragraphs (b) and (d): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007” in each place where it appears.
 
-Schedule 18, clause 1, definition of **base rate**, paragraphs (e)(ii) and (g)(ii): “subparts MA to MF and MZ of the Income Tax Act 2007 or” is inserted before “subpart KD of the Income Tax Act 2004”.
+[Schedule 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), clause 1, definition of **base rate**, paragraphs (e)(ii) and (g)(ii): “subparts MA to MF and MZ of the Income Tax Act 2007 or” is inserted before “subpart KD of the Income Tax Act 2004”.
 
-Schedule 22, clause 2: “deducted pursuant to tax code “G” (as specified in section NC 8 of the Income Tax Act 2004)” is replaced by “withheld pursuant to tax code “M” (as specified in section 24B(3) of the Tax Administration Act 1994)”.
+[Schedule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), clause 2: “deducted pursuant to tax code “G” (as specified in section NC 8 of the Income Tax Act 2004)” is replaced by “withheld pursuant to tax code “M” (as specified in section 24B(3) of the Tax Administration Act 1994)”.
 
 <a id="DLM4332238"></a>
 
-#### [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728) (1971 No 51)
+#### Stamp and Cheque Duties Act 1971 (1971 No 51)
 
-Section 86F, definition of **approved issuer**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 86F](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400842), definition of **approved issuer**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 86F, definition of **interest**: “paragraphs (a) and (c) of the definition of “interest” in section OB 1 of the Income Tax Act 2004” is replaced by “paragraphs (a) and (b) of the definition of **interest** in section YA 1 of the Income Tax Act 2007”.
+[Section 86F](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400842), definition of **interest**: “paragraphs (a) and (c) of the definition of “interest” in section OB 1 of the Income Tax Act 2004” is replaced by “paragraphs (a) and (b) of the definition of **interest** in section YA 1 of the Income Tax Act 2007”.
 
-Section 86F, definition of **money lent**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 86F](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400842), definition of **money lent**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 86F, definition of **paid** and **payment**: “paragraph (c) of the definition of “pay” in section OB 1 of the Income Tax Act 2004” is replaced by “paragraph (c) of the definition of **pay** in section YA 1 of the Income Tax Act 2007”.
+[Section 86F](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400842), definition of **paid** and **payment**: “paragraph (c) of the definition of “pay” in section OB 1 of the Income Tax Act 2004” is replaced by “paragraph (c) of the definition of **pay** in section YA 1 of the Income Tax Act 2007”.
 
-Section 86I: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 86I](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400872): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 86L(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 86L(2)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM400887): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332246"></a>
 
-#### [State Insurance Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) (1990 No 36)
+#### State Insurance Act 1990 (1990 No 36)
 
-Section 13(5): “section MD 2 of the Income Tax Act 2004” is replaced by “sections RM 13 to RM 17 of the Income Tax Act 2007”.
+[Section 13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md): “section MD 2 of the Income Tax Act 2004” is replaced by “sections RM 13 to RM 17 of the Income Tax Act 2007”.
 
-Section 13(6): “section ME 5 of the Income Tax Act 2004” is replaced by “section OA 6(2), as described in table O2 of the Income Tax Act 2007”.
+[Section 13(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md): “section ME 5 of the Income Tax Act 2004” is replaced by “section OA 6(2), as described in table O2 of the Income Tax Act 2007”.
 
-Section 13(7): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 13(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332247"></a>
 
-#### [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) (1986 No 124)
+#### State-Owned Enterprises Act 1986 (1986 No 124)
 
-Section 10A(2)(c): “Schedule 18 of the Income Tax Act 2004” is replaced by “schedule 36 of the Income Tax Act 2007”.
+[Section 10A(2)(c)](../1986/124-state-owned-enterprises-act-1986.md#DLM98032): “Schedule 18 of the Income Tax Act 2004” is replaced by “schedule 36 of the Income Tax Act 2007”.
 
-Section 12(2)(d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 12(2)(d)](../1986/124-state-owned-enterprises-act-1986.md#DLM98038): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4332248"></a>
 
-#### [State-Owned Enterprises Amendment Act 1996](../1996/82-state-owned-enterprises-amendment-act-1996.md#DLM394107) (1996 No 82)
+#### State-Owned Enterprises Amendment Act 1996 (1996 No 82)
 
-Section 6, heading and provision: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 6](../1996/82-state-owned-enterprises-amendment-act-1996.md#DLM394118), heading and provision: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 6: “Schedule 18” is replaced by “schedule 36”.
+[Section 6](../1996/82-state-owned-enterprises-amendment-act-1996.md#DLM394118): “Schedule 18” is replaced by “schedule 36”.
 
 <a id="DLM4332249"></a>
 
-#### [State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007](21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md#DLM409062) (2007 No 21)
+#### State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 (2007 No 21)
 
-Section 8(1)(a): “Schedule 18 of the Income Tax Act 2004” is replaced by “Schedule 36 of the Income Tax Act 2006”.
+[Section 8(1)(a)](21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md#DLM409097): “Schedule 18 of the Income Tax Act 2004” is replaced by “Schedule 36 of the Income Tax Act 2006”.
 
 <a id="DLM4332250"></a>
 
-#### [State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act 1999](../1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM30514) (1999 No 65)
+#### State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act 1999 (1999 No 65)
 
-Section 3(9): “Income Tax Act 2004 is amended by omitting from Schedule 18” is replaced by “Income Tax Act 2007 is amended by omitting from schedule 36”.
+[Section 3(9)](../1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM30522): “Income Tax Act 2004 is amended by omitting from Schedule 18” is replaced by “Income Tax Act 2007 is amended by omitting from schedule 36”.
 
 <a id="DLM4332251"></a>
 
-#### [Student Loan Scheme Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) (1992 No 141)
+#### Student Loan Scheme Act 1992 (1992 No 141)
 
-Section 2, definition of **employee**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **employee**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **employer**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **employer**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **extra emolument** by: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **extra emolument** by: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **gross income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **gross income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **income-tested benefit**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **income-tested benefit**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **net income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **net income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **non-resident**: “section OE 1 of the Income Tax Act 2004” is replaced by “section YD 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **non-resident**: “section OE 1 of the Income Tax Act 2004” is replaced by “section YD 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **PAYE intermediary**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **PAYE intermediary**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **primary employment earnings**: “section OB 1 of the Income Tax Act 2004” is replaced by “section 3(1) of the Tax Administration Act 1994”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **primary employment earnings**: “section OB 1 of the Income Tax Act 2004” is replaced by “section 3(1) of the Tax Administration Act 1994”.
 
-Section 2, definition of **resident**: “section OE 1 of the Income Tax Act 2004” is replaced by “section YD 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **resident**: “section OE 1 of the Income Tax Act 2004” is replaced by “section YD 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **salary or wages**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **salary or wages**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 2, definition of **secondary employment earnings**: “section OB 1 of the Income Tax Act 2004” is replaced by “section 3(1) of the Tax Administration Act 1994”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **secondary employment earnings**: “section OB 1 of the Income Tax Act 2004” is replaced by “section 3(1) of the Tax Administration Act 1994”.
 
-Section 2, definition of **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 14A(2): “section OE 4 of the Income Tax Act 2004” is replaced by “section YD 4 of the Income Tax Act 2007.”
+[Section 14A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section OE 4 of the Income Tax Act 2004” is replaced by “section YD 4 of the Income Tax Act 2007.”
 
-Section 15(5): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007.”
+[Section 15(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007.”
 
-Section 16, heading: “**Income Tax Act 2004**” is replaced by “**Income Tax Act 2007**”.
+[Section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), heading: “**Income Tax Act 2004**” is replaced by “**Income Tax Act 2007**”.
 
-Section 16: “section KB 2 and paragraph (b) of the definition of “applicable basic tax rate” in section OB 1 of the Income Tax Act 2004” is replaced by “section LC 10 and paragraph (b) of the definition of **basic tax rate** in section YA 1 of the Income Tax Act 2007”.
+[Section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section KB 2 and paragraph (b) of the definition of “applicable basic tax rate” in section OB 1 of the Income Tax Act 2004” is replaced by “section LC 10 and paragraph (b) of the definition of **basic tax rate** in section YA 1 of the Income Tax Act 2007”.
 
-Section 17(2): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 17B: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 18(2)(b): “section NC 8(1) of the Income Tax Act 2004” is replaced by “section 24B(3) of the Tax Administration Act 1994”.
+[Section 18(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section NC 8(1) of the Income Tax Act 2004” is replaced by “section 24B(3) of the Tax Administration Act 1994”.
 
-Section 19(3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 21(2) and (3): “section NC 14 of the Income Tax Act 2004” is replaced by “section 24F of the Tax Administration Act 1994” in each place where it appears.
+[Section 21(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section NC 14 of the Income Tax Act 2004” is replaced by “section 24F of the Tax Administration Act 1994” in each place where it appears.
 
-Section 25, heading: “**Income Tax Act 2004**” is replaced by “**Income Tax Act 2007**”.
+[Section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), heading: “**Income Tax Act 2004**” is replaced by “**Income Tax Act 2007**”.
 
-Section 25(1): “section OB 1” is replaced by “section YA 1”.
+[Section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section OB 1” is replaced by “section YA 1”.
 
-Section 25(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 25(1)(b): “tax deductions” is replaced by “withholding or deducting an amount of tax”.
+[Section 25(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “tax deductions” is replaced by “withholding or deducting an amount of tax”.
 
-Section 25(2): “sections BC 1, LD 1(2) and (3), NC 2(1), NC 6, NC 7, NC 16, and NC 17 of the Income Tax Act 2004” is replaced by “sections BC 1, LD 1(2) and (3), RC 2(1), RC 6, RC 7, RC 16, and RC 17 of the Income Tax Act 2007”.
+[Section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “sections BC 1, LD 1(2) and (3), NC 2(1), NC 6, NC 7, NC 16, and NC 17 of the Income Tax Act 2004” is replaced by “sections BC 1, LD 1(2) and (3), RC 2(1), RC 6, RC 7, RC 16, and RC 17 of the Income Tax Act 2007”.
 
-Section 25(3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 27(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 28(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 28(2)(b): “provisional taxpayer” is replaced by “provisional taxpayer or a person liable to pay provisional tax”.
+[Section 28(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “provisional taxpayer” is replaced by “provisional taxpayer or a person liable to pay provisional tax”.
 
-Section 28(3)(a): “sections MB 2(3) and MB 4(3)(a) of the Income Tax Act 2004 (which determine the amount of provisional tax payable) and section LD 7” is replaced by “sections RC 3 and RC 5(2) of the Income Tax Act 2007 and section LB 2”.
+[Section 28(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “sections MB 2(3) and MB 4(3)(a) of the Income Tax Act 2004 (which determine the amount of provisional tax payable) and section LD 7” is replaced by “sections RC 3 and RC 5(2) of the Income Tax Act 2007 and section LB 2”.
 
-Section 28(3)(b): “section MB 4(3)(b) of the Income Tax Act 2004” is replaced by “section RC 5(3) of the Income Tax Act 2007”.
+[Section 28(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section MB 4(3)(b) of the Income Tax Act 2004” is replaced by “section RC 5(3) of the Income Tax Act 2007”.
 
-Section 28(3)(c): “section MB 7 of the Income Tax Act 2004” is replaced by “section RC 8 of the Income Tax Act 2007”.
+[Section 28(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section MB 7 of the Income Tax Act 2004” is replaced by “section RC 8 of the Income Tax Act 2007”.
 
-Section 28(3)(d): “section MB 8(3)(a)(i) and (ii) and (b)(i) of the Income Tax Act 2004 (which provide for exceptions to the requirements of section MB 8(2)” is replaced by “section RC 9(4)(a)(i) and (ii) and (b)(i) of the Income Tax Act 2007 (which provide for exceptions to the requirements of section RC 9(3)”.
+[Section 28(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section MB 8(3)(a)(i) and (ii) and (b)(i) of the Income Tax Act 2004 (which provide for exceptions to the requirements of section MB 8(2)” is replaced by “section RC 9(4)(a)(i) and (ii) and (b)(i) of the Income Tax Act 2007 (which provide for exceptions to the requirements of section RC 9(3)”.
 
-Section 28(3)(e): “section MB 8(4) of the Income Tax Act 2004” is replaced by “section RC 9(5) of the Income Tax Act 2007”.
+[Section 28(3)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section MB 8(4) of the Income Tax Act 2004” is replaced by “section RC 9(5) of the Income Tax Act 2007”.
 
-Section 28(3)(f): “sections MB 10, MB 15, MB 17, MB 18, MB 23, and MB 32 of the Income Tax Act 2004” is replaced by “sections RC 11, RC 16 to RC 19, RC 24, and RC 31 of the Income Tax Act 2007”.
+[Section 28(3)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “sections MB 10, MB 15, MB 17, MB 18, MB 23, and MB 32 of the Income Tax Act 2004” is replaced by “sections RC 11, RC 16 to RC 19, RC 24, and RC 31 of the Income Tax Act 2007”.
 
-Section 30(1): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 38AH(c)(i): “source deduction payment, as defined in section OB 2(1) of the Income Tax Act 2004” is replaced by “PAYE income payment as defined in section RD 3(1) of the Income Tax Act 2007”.
+[Section 38AH(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “source deduction payment, as defined in section OB 2(1) of the Income Tax Act 2004” is replaced by “PAYE income payment as defined in section RD 3(1) of the Income Tax Act 2007”.
 
-Section 44(3), definition of **due date**, paragraphs (a) and (b): “schedule 13 of the Income Tax Act 2004” is replaced by “schedule 3 of the Income Tax Act 2007” in each place where it appears.
+[Section 44(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), definition of **due date**, paragraphs (a) and (b): “schedule 13 of the Income Tax Act 2004” is replaced by “schedule 3 of the Income Tax Act 2007” in each place where it appears.
 
-Section 44A(3)(a) and (b): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 44A(3)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 44A(4)(b): “schedule 13, part A, of the Income Tax Act 2004” is replaced by “schedule 3, part A of the Income Tax Act 2007”.
+[Section 44A(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “schedule 13, part A, of the Income Tax Act 2004” is replaced by “schedule 3, part A of the Income Tax Act 2007”.
 
-Section 55B(4): “Section NC 14 of the Income Tax Act 2004” is replaced by “Section 24F of the Tax Administration Act 1994”.
+[Section 55B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md): “Section NC 14 of the Income Tax Act 2004” is replaced by “Section 24F of the Tax Administration Act 1994”.
 
 <a id="DLM4332267"></a>
 
-#### [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) (1989 No 10)
+#### Superannuation Schemes Act 1989 (1989 No 10)
 
-Section 23(1): “section GD 8 of the Income Tax Act 2004” is replaced by “section EY 11 of the Income Tax Act 2007”.
+[Section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md): “section GD 8 of the Income Tax Act 2004” is replaced by “section EY 11 of the Income Tax Act 2007”.
 
-Section 30(a): “section GD 8 of the Income Tax Act 2004” is replaced by “section EY 11 of the Income Tax Act 2007”.
+[Section 30(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md): “section GD 8 of the Income Tax Act 2004” is replaced by “section EY 11 of the Income Tax Act 2007”.
 
 <a id="DLM4332268"></a>
 
-#### [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508) (1993 No 107)
+#### Takeovers Act 1993 (1993 No 107)
 
-Section 44L, definition of **associated person**, paragraph (a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 44L](../1993/107-takeovers-act-1993.md#DLM326716), definition of **associated person**, paragraph (a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332269"></a>
 
-#### [Tarawera Forest Act 1967](../1967/45-tarawera-forest-act-1967.md#DLM382281) (1967 No 45)
+#### Tarawera Forest Act 1967 (1967 No 45)
 
-Section 16, heading: “**Income Tax Act 1976**” is replaced by “**Income Tax Act 2007**”.
+[Section 16](../1967/45-tarawera-forest-act-1967.md#DLM382329), heading: “**Income Tax Act 1976**” is replaced by “**Income Tax Act 2007**”.
 
-Section 16: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 16](../1967/45-tarawera-forest-act-1967.md#DLM382329): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332270"></a>
 
-#### [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443) (1994 No 165)
+#### Taxation Review Authorities Act 1994 (1994 No 165)
 
-Section 3(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 3(2)](../1994/165-taxation-review-authorities-act-1994.md#DLM347451): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 17(4), definition of **widely-held company**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 17(4)](../1994/165-taxation-review-authorities-act-1994.md#DLM347495), definition of **widely-held company**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332272"></a>
 
-#### [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397) (2006 No 43)
+#### Te Arawa Lakes Settlement Act 2006 (2006 No 43)
 
-Section 84(2), definitions of **market value** and **voting interest**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 84(2)](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382135), definitions of **market value** and **voting interest**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4332275"></a>
 
-#### [Trustee Companies Management Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) (1975 No 25)
+#### Trustee Companies Management Act 1975 (1975 No 25)
 
-Section 2(2): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
+[Section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332276"></a>
 
-#### [Tutae-Ka-Wetoweto Forest Act 2001](../2001/48-tutae-ka-wetoweto-forest-act-2001.md#DLM99419) (2001 No 48)
+#### Tutae-Ka-Wetoweto Forest Act 2001 (2001 No 48)
 
-Section 10: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 10](../2001/48-tutae-ka-wetoweto-forest-act-2001.md#DLM99446): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332277"></a>
 
-#### [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) (1960 No 99)
+#### Unit Trusts Act 1960 (1960 No 99)
 
-Section 2(1), definition of **unit trust**, paragraph (g): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md), definition of **unit trust**, paragraph (g): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(4): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
+[Section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
 
-Section 6A(b): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
+[Section 6A(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
 
-Section 6C(b): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
+[Section 6C(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md): “section OD 1 of the Income Tax Act 2004” is replaced by “section YC 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332279"></a>
 
-#### [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) (1954 No 54)
+#### War Pensions Act 1954 (1954 No 54)
 
-Section 67(1), definition of **employment income**, paragraph (a)(i): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), definition of **employment income**, paragraph (a)(i): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 67(1), definition of **employment income**, paragraph (a)(ii): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), definition of **employment income**, paragraph (a)(ii): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 67(1), definition of **employment income**, paragraph (b): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 67(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), definition of **employment income**, paragraph (b): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 74C(1), definition of **standard tax**: “section NC 8 of the Income Tax Act 2004” is replaced by “section 24B of the Tax Administration Act 1994”.
+[Section 74C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md), definition of **standard tax**: “section NC 8 of the Income Tax Act 2004” is replaced by “section 24B of the Tax Administration Act 1994”.
 
 <a id="DLM4332284"></a>
 
-#### [Wool Industry Restructuring Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md) (2003 No 40)
+#### Wool Industry Restructuring Act 2003 (2003 No 40)
 
-Section 36(1)(b) and (c): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 36(1)(b) and (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 36(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 36(2)(b) and (4)(b): “section OD 5(5)” is replaced by “section YC 10”.
+[Section 36(2)(b) and (4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md): “section OD 5(5)” is replaced by “section YC 10”.
 
-Section 36(3): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 36(4), (5) and (6): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 36(4), (5) and (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 37: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 38(1) and (2): “section OC 3 of the Income Tax Act 2004” is replaced by “section CV 5 of the Income Tax Act 2007” in each place where it appears.
+[Section 38(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md): “section OC 3 of the Income Tax Act 2004” is replaced by “section CV 5 of the Income Tax Act 2007” in each place where it appears.
 
-Section 39(2) and (3): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 39(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
 <details><summary>Amendment history</summary>
 
@@ -112451,65 +112581,65 @@ Section 39(2) and (3): “section OB 1 of the Income Tax Act 2004” is replaced
 
 <a id="DLM4332286"></a>
 
-#### [ANZ Banking Group (New Zealand) Act 1979](../../private/1979/1-anz-banking-group-new-zealand-act-1979.md#DLM109413) (1979 No 1)
+#### ANZ Banking Group (New Zealand) Act 1979 (1979 No 1)
 
-Section 7(4): “section OE 4(1)(m) of the Income Tax Act 2004” is replaced by “section YD 4(11)(a) of the Income Tax Act 2007.”
+[Section 7(4)](../../private/1979/1-anz-banking-group-new-zealand-act-1979.md#DLM109461): “section OE 4(1)(m) of the Income Tax Act 2004” is replaced by “section YD 4(11)(a) of the Income Tax Act 2007.”
 
 <a id="DLM4332287"></a>
 
-#### [Countrywide Banking Corporation Limited Act 1994](../../private/1994/1-countrywide-banking-corporation-limited-act-1994.md#DLM116419) (1994 No 1)
+#### Countrywide Banking Corporation Limited Act 1994 (1994 No 1)
 
-Section 9(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 9(2)](../../private/1994/1-countrywide-banking-corporation-limited-act-1994.md#DLM116466): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332288"></a>
 
-#### [Museum of Transport and Technology Act 2000](../../private/2000/1-museum-of-transport-and-technology-act-2000.md#DLM119384) (2000 No 1)
+#### Museum of Transport and Technology Act 2000 (2000 No 1)
 
-Section 19(4): “sections EE 41 to EE 44 of the Income Tax Act 2004” is replaced by “sections EE 48 to EE 52 of the Income Tax Act 2007”.
+[Section 19(4)](../../private/2000/1-museum-of-transport-and-technology-act-2000.md#DLM119827): “sections EE 41 to EE 44 of the Income Tax Act 2004” is replaced by “sections EE 48 to EE 52 of the Income Tax Act 2007”.
 
 <a id="DLM4332289"></a>
 
-#### [National Bank of New Zealand Limited Act 1994](../../private/1994/3-national-bank-of-new-zealand-limited-act-1994.md#DLM116477) (1994 No 3)
+#### National Bank of New Zealand Limited Act 1994 (1994 No 3)
 
-Section 9(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 9(2)](../../private/1994/3-national-bank-of-new-zealand-limited-act-1994.md#DLM116921): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332290"></a>
 
-#### [Public Service Investment Society Limited Act 1998](../../private/1998/3-public-service-investment-society-limited-act-1998.md#DLM118914) (1998 No 3)
+#### Public Service Investment Society Limited Act 1998 (1998 No 3)
 
-Section 13(3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 13(3)](../../private/1998/3-public-service-investment-society-limited-act-1998.md#DLM118951): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332291"></a>
 
-#### [Southland Flood Relief Committee Empowering Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1992/1-southland-flood-relief-committee-empowering-act-1992.md) (1992 No 1)
+#### Southland Flood Relief Committee Empowering Act 1992 (1992 No 1)
 
-Section 8: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1992/1-southland-flood-relief-committee-empowering-act-1992.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332292"></a>
 
-#### [Sydenham Money Club Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2001/2-sydenham-money-club-act-2001.md) (2001 No 2)
+#### Sydenham Money Club Act 2001 (2001 No 2)
 
-Section 18(2) and (3): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 18(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2001/2-sydenham-money-club-act-2001.md): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4332293"></a>
 
-#### [Te Runanga O Ngai Tahu Act 1996](../../private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117217) (1996 No 1)
+#### Te Runanga O Ngai Tahu Act 1996 (1996 No 1)
 
-Section 30(1)(c): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 30(1)(c)](../../private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117259): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 31(3)(c): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 31(3)(c)](../../private/1996/1-te-runanga-o-ngai-tahu-act-1996.md#DLM117261): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332294"></a>
 
-#### [Tower Corporation Act 1990](../../private/1990/2-tower-corporation-act-1990.md#DLM114132) (1990 No 2)
+#### Tower Corporation Act 1990 (1990 No 2)
 
-Section 26(2)(a): “section IF 1(1)(a) of the Income Tax Act 2004” is replaced by “section IA 5(2) of the Income Tax Act 2007”.
+[Section 26(2)(a)](../../private/1990/2-tower-corporation-act-1990.md#DLM114539): “section IF 1(1)(a) of the Income Tax Act 2004” is replaced by “section IA 5(2) of the Income Tax Act 2007”.
 
-Section 26(2)(b): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007”.
+[Section 26(2)(b)](../../private/1990/2-tower-corporation-act-1990.md#DLM114539): “section IG 1 of the Income Tax Act 2004” is replaced by “section IA 6 of the Income Tax Act 2007”.
 
-In section 26(2)(c), replace “FDP account under table O4” by “FDP account under section OA 6(3) as described in table O4”, and replace “branch equivalent tax account under table O8” by “branch equivalent tax account under section OA 6(5) as described in table O8”.
+In [section 26(2)(c)](../../private/1990/2-tower-corporation-act-1990.md#DLM114539), replace “FDP account under table O4” by “FDP account under section OA 6(3) as described in table O4”, and replace “branch equivalent tax account under table O8” by “branch equivalent tax account under section OA 6(5) as described in table O8”.
 
-Section 26(5): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 26(5)](../../private/1990/2-tower-corporation-act-1990.md#DLM114539): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332295"></a>
 
@@ -112517,59 +112647,59 @@ Section 26(5): “Income Tax Act 2004” is replaced by “Income Tax Act 2007�
 
 <a id="DLM4332296"></a>
 
-#### [Auckland War Memorial Museum Act 1996](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83369) (1996 No 4)
+#### Auckland War Memorial Museum Act 1996 (1996 No 4)
 
-Section 21(4): “sections EE 37 to EE 44 of the Income Tax Act 2004” is replaced by “sections EE 44 to EE 52 of the Income Tax Act 2007”.
+[Section 21(4)](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83620): “sections EE 37 to EE 44 of the Income Tax Act 2004” is replaced by “sections EE 44 to EE 52 of the Income Tax Act 2007”.
 
-Section 21(5): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 21(5)](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83620): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332297"></a>
 
-#### [Hawke’s Bay Crematorium Act 1944](../../local/1944/7-hawkes-bay-crematorium-act-1944.md#DLM51481) (1944 No 7)
+#### Hawke’s Bay Crematorium Act 1944 (1944 No 7)
 
-Section 5(3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 5(3)](../../local/1944/7-hawkes-bay-crematorium-act-1944.md#DLM51803): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332298"></a>
 
-#### [Hawke’s Bay Regional Council (Surplus Funds Distribution) Empowering Act 1999](../../local/1999/4-hawkes-bay-regional-council-surplus-funds-distribution-empowering-act-1999.md#DLM84780) (1999 No 4)
+#### Hawke’s Bay Regional Council (Surplus Funds Distribution) Empowering Act 1999 (1999 No 4)
 
-Section 5(2): “section ME 8 of the Income Tax Act 2004” is replaced by “sections OB 60 and OB 61 of the Income Tax Act 2007”.
+[Section 5(2)](../../local/1999/4-hawkes-bay-regional-council-surplus-funds-distribution-empowering-act-1999.md#DLM84798): “section ME 8 of the Income Tax Act 2004” is replaced by “sections OB 60 and OB 61 of the Income Tax Act 2007”.
 
 <a id="DLM4332299"></a>
 
-#### [Selwyn Plantation Board Empowering Act 1992](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80645) (1992 No 4)
+#### Selwyn Plantation Board Empowering Act 1992 (1992 No 4)
 
-Section 17, heading: “**Income Tax Act 2004**” is replaced by “**Income Tax Act 2007**”.
+[Section 17](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80688), heading: “**Income Tax Act 2004**” is replaced by “**Income Tax Act 2007**”.
 
-Section 17(1): “sections CB 5 to CB 21 of the Income Tax Act 2004” is replaced by “sections CB 6 to CB 23 of the Income Tax Act 2007”.
+[Section 17(1)](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80688): “sections CB 5 to CB 21 of the Income Tax Act 2004” is replaced by “sections CB 6 to CB 23 of the Income Tax Act 2007”.
 
-Section 17(2), (4), and (5): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 17(2), (4), and (5)](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80688): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4332300"></a>
 
-#### [Westpac New Zealand Act 2006](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123117) (2006 No 3)
+#### Westpac New Zealand Act 2006 (2006 No 3)
 
-Section 4, definition of **Inland Revenue Acts**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 4](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123127), definition of **Inland Revenue Acts**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 18(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 18(1)](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123182): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 18(1)(c) and (d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 18(1)(c) and (d)](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123182): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 18(1)(e): “EW 43, and GD 11 of the Income Tax Act 2004” is replaced by “EW 42, and GB 21 of the Income Tax Act 2007”.
+[Section 18(1)(e)](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123182): “EW 43, and GD 11 of the Income Tax Act 2004” is replaced by “EW 42, and GB 21 of the Income Tax Act 2007”.
 
-Section 18(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 18(2)](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123182): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 18(3): “section DB 23 of the Income Tax Act 2004” is replaced by “section DB 31 of the Income Tax Act 2007”.
+[Section 18(3)](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123182): “section DB 23 of the Income Tax Act 2004” is replaced by “section DB 31 of the Income Tax Act 2007”.
 
-Section 19(1), (2), (3), (6)(c), (7), (8), (9), and (10): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 19(1), (2), (3), (6)(c), (7), (8), (9), and (10)](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123187): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 19(1)(a)(ii): “section DB 41” is replaced by “section DB 50”.
+[Section 19(1)(a)(ii)](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123187): “section DB 41” is replaced by “section DB 50”.
 
-Section 19(4): “DB 41 of the Income Tax Act 2004” is replaced by “section DB 50 of the Income Tax Act 2007”.
+[Section 19(4)](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123187): “DB 41 of the Income Tax Act 2004” is replaced by “section DB 50 of the Income Tax Act 2007”.
 
-Section 19(7)(b): “sections EE 37 to EE 44” is replaced by “sections EE 44 to EE 49, and EE 51 and EE 52”.
+[Section 19(7)(b)](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123187): “sections EE 37 to EE 44” is replaced by “sections EE 44 to EE 49, and EE 51 and EE 52”.
 
-Section 19(12): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 19(12)](../../private/2006/3-westpac-new-zealand-act-2006.md#DLM123187): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <details><summary>Amendment history</summary>
 
@@ -112583,155 +112713,155 @@ Section 19(12): “section OB 1 of the Income Tax Act 2004” is replaced by “
 
 <a id="DLM4332303"></a>
 
-#### [Animal Products (Regulated Control Scheme—Bivalve Molluscan Shellfish) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md#DLM369352) (SR 2006/38)
+#### Animal Products (Regulated Control Scheme—Bivalve Molluscan Shellfish) Regulations 2006 (SR 2006/38)
 
-Regulation 38(1)(b): “section OE 1 or section OE 2 of the Income Tax Act 2004” is replaced by “section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007”.
+[Regulation 38(1)(b)](../../../secondary-legislation/pco-drafted/2006/38-animal-products-regulated-control-schemebivalve-molluscan-shellfish-regulations.md#DLM369656): “section OE 1 or section OE 2 of the Income Tax Act 2004” is replaced by “section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007”.
 
 <a id="DLM4332304"></a>
 
-#### [Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM91158) (SR 2001/334)
+#### Animal Products (Regulated Control Scheme—Limited Processing Fishing Vessels) Regulations 2001 (SR 2001/334)
 
-Regulation 34(1)(c): “section OE 1 or section OE 2 of the Income Tax Act 2004” is replaced by “section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007”.
+[Regulation 34(1)(c)](../../../secondary-legislation/pco-drafted/2001/334-animal-products-regulated-control-schemelimited-processing-fishing-vessels.md#DLM91860): “section OE 1 or section OE 2 of the Income Tax Act 2004” is replaced by “section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007”.
 
 <a id="DLM4332305"></a>
 
-#### [Cooperative Dairy Companies Income Tax Regulations 1955](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md) (SR 1955/55)
+#### Cooperative Dairy Companies Income Tax Regulations 1955 (SR 1955/55)
 
-Regulation 2, definition of **available subscribed capital per share**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md), definition of **available subscribed capital per share**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Regulation 2, definition of **gross income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1955/55-co-operative-dairy-companies-income-tax-regulations-1955.md), definition of **gross income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332306"></a>
 
-#### [Cooperative Milk Marketing Companies Income Tax Regulations 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md) (SR 1960/1)
+#### Cooperative Milk Marketing Companies Income Tax Regulations 1960 (SR 1960/1)
 
-Regulation 2, definition of **available subscribed capital per share**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md), definition of **available subscribed capital per share**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Regulation 2, definition of **gross income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/1-cooperative-milk-marketing-companies-income-tax-regulations-1960.md), definition of **gross income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332307"></a>
 
-#### [Cooperative Pig Marketing Companies Income Tax Regulations 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/37-cooperative-pig-marketing-companies-income-tax-regulations-1964.md) (SR 1964/37)
+#### Cooperative Pig Marketing Companies Income Tax Regulations 1964 (SR 1964/37)
 
-Regulation 2, definition of **available subscribed capital per share**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/37-cooperative-pig-marketing-companies-income-tax-regulations-1964.md), definition of **available subscribed capital per share**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Regulation 2, definition of **gross income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/37-cooperative-pig-marketing-companies-income-tax-regulations-1964.md), definition of **gross income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332308"></a>
 
-#### [Financial Reporting Order 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/134-financial-reporting-order-1994.md) (SR 1994/134)
+#### Financial Reporting Order 1994 (SR 1994/134)
 
-Clause 4, item headed *Depreciation*, paragraph (a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/134-financial-reporting-order-1994.md), item headed *Depreciation*, paragraph (a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Clause 4, item headed *Specified leases*: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/134-financial-reporting-order-1994.md), item headed *Specified leases*: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Clause 4, item headed *Specified leases*, paragraph (a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/134-financial-reporting-order-1994.md), item headed *Specified leases*, paragraph (a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332309"></a>
 
-#### [Fishing Industry Board (Dissolution) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/211-fishing-industry-board-dissolution-regulations-2002.md) (SR 2002/211)
+#### Fishing Industry Board (Dissolution) Regulations 2002 (SR 2002/211)
 
-Regulation 5B(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Regulation 5B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/211-fishing-industry-board-dissolution-regulations-2002.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332310"></a>
 
-#### [Forestry Encouragement Grants Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/37-forestry-encouragement-grants-regulations-1983.md) (SR 1983/37)
+#### Forestry Encouragement Grants Regulations 1983 (SR 1983/37)
 
-Regulation 2, definition of **Maori authority**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/37-forestry-encouragement-grants-regulations-1983.md), definition of **Maori authority**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Schedule 1, clause 3: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/37-forestry-encouragement-grants-regulations-1983.md), clause 3: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332311"></a>
 
-#### [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252) (SR 1993/169)
+#### Health Entitlement Cards Regulations 1993 (SR 1993/169)
 
-Regulation 2, definition of **family credit income**, paragraph (a): “section KD 1 of the Income Tax Act 2004” is replaced by “subpart MB of the Income Tax Act 2007”.
+[Regulation 2](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176257), definition of **family credit income**, paragraph (a): “section KD 1 of the Income Tax Act 2004” is replaced by “subpart MB of the Income Tax Act 2007”.
 
-Regulation 2, in the definition of **family credit income**, paragraph (b): ““subpart KD credit” and any “family tax credit” (as those terms are defined in section OB 1 of the Income Tax Act 2004” is replaced by “**family assistance credit** and any **family tax credit** (as that term is defined in section YA 1 of the Income Tax Act 2007”.
+[Regulation 2](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176257), in the definition of **family credit income**, paragraph (b): ““subpart KD credit” and any “family tax credit” (as those terms are defined in section OB 1 of the Income Tax Act 2004” is replaced by “**family assistance credit** and any **family tax credit** (as that term is defined in section YA 1 of the Income Tax Act 2007”.
 
-Regulation 2, definition of **net income**: “net income as defined in section OB 1 of the Income Tax Act 2004” is replaced by “**net income** as defined in section YA 1 of the Income Tax Act 2007”.
+[Regulation 2](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176257), definition of **net income**: “net income as defined in section OB 1 of the Income Tax Act 2004” is replaced by “**net income** as defined in section YA 1 of the Income Tax Act 2007”.
 
-Regulation 2, definition of **net income**, paragraph (d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Regulation 2](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176257), definition of **net income**, paragraph (d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Regulation 2, definition of **net income**, paragraph (e)(i): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 2](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176257), definition of **net income**, paragraph (e)(i): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Regulation 2, definition of **net income**, paragraph (e)(ii): “section OE 1 or section OE 2 of the Income Tax Act 2004” is replaced by “section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007”.
+[Regulation 2](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176257), definition of **net income**, paragraph (e)(ii): “section OE 1 or section OE 2 of the Income Tax Act 2004” is replaced by “section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007”.
 
-Regulation 2, definition of **Part KD credit** is replaced by:
+[Regulation 2](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176257), definition of **Part KD credit** is replaced by:
 
 > **family assistance credit** means a credit of tax identified in Part M of the Income Tax Act 2007, excluding any family tax credit
 
-Regulation 2, definition of **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 2](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176257), definition of **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Regulation 8: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Regulation 8](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Regulation 8: “subpart KD” is replaced by “subparts MA to MF and MZ” in each place where it appears.
+[Regulation 8](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710): “subpart KD” is replaced by “subparts MA to MF and MZ” in each place where it appears.
 
-Regulation 8: “subpart KD credit” is replaced by “**family assistance credit**” in each place where it appears.
+[Regulation 8](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176710): “subpart KD credit” is replaced by “**family assistance credit**” in each place where it appears.
 
 <a id="DLM4332313"></a>
 
-#### [Income Tax Act (Exempt Unit Trusts) Order 1990](../../../secondary-legislation/pco-drafted/1990/254-income-tax-act-exempt-unit-trusts-order-1990.md#DLM141652) (SR 1990/254)
+#### Income Tax Act (Exempt Unit Trusts) Order 1990 (SR 1990/254)
 
-Clause 2: “section HE 1 of the Income Tax Act 2004” is replaced by “section HD 13 of the Income Tax Act 2007”.
+[Clause 2](../../../secondary-legislation/pco-drafted/1990/254-income-tax-act-exempt-unit-trusts-order-1990.md#DLM141657): “section HE 1 of the Income Tax Act 2004” is replaced by “section HD 13 of the Income Tax Act 2007”.
 
 <a id="DLM4332314"></a>
 
-#### [Income Tax (Adverse Event Income Equalisation Scheme Rate of Interest) Regulations 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/57-income-tax-adverse-event-income-equalisation-scheme-rate-of-interest.md) (SR 1995/57)
+#### Income Tax (Adverse Event Income Equalisation Scheme Rate of Interest) Regulations 1995 (SR 1995/57)
 
-Regulation 2: “section EH 41 of the Income Tax Act 2004” is replaced by “section EH 40 of the Income Tax Act 2007”.
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/57-income-tax-adverse-event-income-equalisation-scheme-rate-of-interest.md): “section EH 41 of the Income Tax Act 2004” is replaced by “section EH 40 of the Income Tax Act 2007”.
 
 <a id="DLM4332315"></a>
 
-#### [Income Tax (Calculation of Interest on Fringe Benefit Tax) Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md) (SR 1993/144)
+#### Income Tax (Calculation of Interest on Fringe Benefit Tax) Regulations 1993 (SR 1993/144)
 
-Regulation 2, heading and provisions: “fringe benefit tax” is replaced by “FBT” in each place where it appears.
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md), heading and provisions: “fringe benefit tax” is replaced by “FBT” in each place where it appears.
 
-Regulation 2(a): “section ND 13 of the Income Tax Act 2004” is replaced by “section RD 61 of the Income Tax Act 2007”.
+[Regulation 2(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md): “section ND 13 of the Income Tax Act 2004” is replaced by “section RD 61 of the Income Tax Act 2007”.
 
-Regulation 2(b): “section ND 14 of the Income Tax Act 2004” is replaced by “section RD 60 of the Income Tax Act 2007”.
+[Regulation 2(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md): “section ND 14 of the Income Tax Act 2004” is replaced by “section RD 60 of the Income Tax Act 2007”.
 
-Regulation 4: “fringe benefit tax” is replaced by “FBT”.
+[Regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md): “fringe benefit tax” is replaced by “FBT”.
 
-Regulation 5(1) and (2): “section ND 13 of the Income Tax Act 2004” is replaced by “section RD 61 of the Income Tax Act 2007” in each place where it appears.
+[Regulation 5(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md): “section ND 13 of the Income Tax Act 2004” is replaced by “section RD 61 of the Income Tax Act 2007” in each place where it appears.
 
-Regulation 5(1)(a) and (2)(a): “fringe benefit tax” is replaced by “FBT” in each place where it appears.
+[Regulation 5(1)(a) and (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md): “fringe benefit tax” is replaced by “FBT” in each place where it appears.
 
-Regulation 6(1), item b: “fringe benefit tax” is replaced by “FBT”.
+[Regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md), item b: “fringe benefit tax” is replaced by “FBT”.
 
-Regulation 6: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Regulation 6: “ND 13” is replaced by “RD 61”.
+[Regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md): “ND 13” is replaced by “RD 61”.
 
-Regulation 6: “ND 14” is replaced by “RD 60” in each place where it appears.
+[Regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md): “ND 14” is replaced by “RD 60” in each place where it appears.
 
-Regulation 7: “fringe benefit tax” is replaced by “FBT”.
+[Regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md): “fringe benefit tax” is replaced by “FBT”.
 
 <a id="DLM4332316"></a>
 
-#### [Income Tax (Cook Islands Development Projects) Order 1986](../../../secondary-legislation/pco-drafted/1986/27-income-tax-cook-islands-development-projects-order-1986.md#DLM104414) (SR 1986/27)
+#### Income Tax (Cook Islands Development Projects) Order 1986 (SR 1986/27)
 
-In clause 3: “section CW 47 of the Income Tax Act 2004” is replaced by “section CW 59 of the Income Tax Act 2007”.
+In [clause 3](../../../secondary-legislation/pco-drafted/1986/27-income-tax-cook-islands-development-projects-order-1986.md#DLM104421): “section CW 47 of the Income Tax Act 2004” is replaced by “section CW 59 of the Income Tax Act 2007”.
 
 <a id="DLM4332317"></a>
 
 #### Income Tax (Depreciation Determinations) Regulations 1993 (SR 1993/232)
 
-Regulation 2: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Regulation 2](../../../secondary-legislation/pco-drafted/1993/232-income-tax-depreciation-determinations-regulations-1993.md#DLM179690): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332318"></a>
 
-#### [Income Tax (Refund of Excess Tax) Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/74-income-tax-refund-of-excess-tax-order-2003.md) (SR 2003/74)
+#### Income Tax (Refund of Excess Tax) Order 2003 (SR 2003/74)
 
-Clause 3, heading: “**section MD 1(1A) of the Income Tax Act 2004**” is replaced by “**section RM 5 of the Income Tax Act 2007**”.
+[Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/74-income-tax-refund-of-excess-tax-order-2003.md), heading: “**section MD 1(1A) of the Income Tax Act 2004**” is replaced by “**section RM 5 of the Income Tax Act 2007**”.
 
-Clause 3: “section MD 1(1A) of the Income Tax Act 2004” is replaced by “section RM 5 of the Income Tax Act 2007”.
+[Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/74-income-tax-refund-of-excess-tax-order-2003.md): “section MD 1(1A) of the Income Tax Act 2004” is replaced by “section RM 5 of the Income Tax Act 2007”.
 
 <a id="DLM4332319"></a>
 
 #### Income Tax (Social Assistance Suspensory Loans) Order 1995 (SR 1995/79)
 
-In clause 2: “sections EW 47 and EZ 35 of the Income Tax Act 2004” is replaced by “sections EW 45 and EZ 38 of the Income Tax Act 2007”.
+In [clause 2](../../../secondary-legislation/pco-drafted/1995/79-income-tax-social-assistance-suspensory-loans-order-1995.md#DLM200114): “sections EW 47 and EZ 35 of the Income Tax Act 2004” is replaced by “sections EW 45 and EZ 38 of the Income Tax Act 2007”.
 
 <a id="DLM4332320"></a>
 
@@ -112741,9 +112871,9 @@ In clause 2: “sections EW 47 and EZ 35 of the Income Tax Act 2004” is replac
 
 <a id="DLM4332321"></a>
 
-#### [Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/71-injury-prevention-rehabilitation-and-compensation-earners-levy-regulations-2007.md) (SR 2007/71)
+#### Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2007 (SR 2007/71)
 
-Regulation 3, definition of **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/71-injury-prevention-rehabilitation-and-compensation-earners-levy-regulations-2007.md), definition of **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332322"></a>
 
@@ -112753,15 +112883,15 @@ Regulation 3, definition of **tax year**: “section OB 1 of the Income Tax Act 
 
 <a id="DLM4332323"></a>
 
-#### [Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/70-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) (SR 2007/70)
+#### Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007 (SR 2007/70)
 
-Regulation 3, definition of **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/70-injury-prevention-rehabilitation-and-compensation-work-account-levies.md), definition of **tax year**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332324"></a>
 
-#### [Parental Leave and Employment Protection Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) (SR 2002/98)
+#### Parental Leave and Employment Protection Regulations 2002 (SR 2002/98)
 
-Regulation 8(1)(d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Regulation 8(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332325"></a>
 
@@ -112771,87 +112901,87 @@ Clause 4(1), definition of **control**: “section OD 1(1) of the Income Tax Act
 
 <a id="DLM4332326"></a>
 
-#### [Social Security (Temporary Additional Support) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) (SR 2005/334)
+#### Social Security (Temporary Additional Support) Regulations 2005 (SR 2005/334)
 
-Regulation 13, **example 1**, item 1 and **example 2**, item 1: “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”.
+[Regulation 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), **example 1**, item 1 and **example 2**, item 1: “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”.
 
-Schedule 1, clause 3(b): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”.
+[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), clause 3(b): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”.
 
-Schedule 1, clause 3(b)(i): “section KD 6 or section KD 7 of that Act” is replaced by “section 80KI to 80KU of the Tax Administration Act 1994”.
+[Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), clause 3(b)(i): “section KD 6 or section KD 7 of that Act” is replaced by “section 80KI to 80KU of the Tax Administration Act 1994”.
 
-Schedule 3, part 1, clause 1(b): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”
+[Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md), part 1, clause 1(b): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”
 
 <a id="DLM4332327"></a>
 
-#### [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) (SR 1983/121)
+#### Securities Regulations 1983 (SR 1983/121)
 
-Regulation 2(1), definition of **associated persons** or **persons associated with each other**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Regulation 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md), definition of **associated persons** or **persons associated with each other**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332328"></a>
 
-#### [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) (SR 1998/277)
+#### Student Allowances Regulations 1998 (SR 1998/277)
 
-Regulation 2(1), definition of **foreign-sourced amount**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355), definition of **foreign-sourced amount**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Regulation 2(1), definition of **personal income**, paragraph (d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355), definition of **personal income**, paragraph (d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Regulation 2(1), definition of **taxable income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355), definition of **taxable income**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Regulation 2(1), definition of **tax year**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355), definition of **tax year**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4332329"></a>
 
-#### [Superannuation Schemes (Fees) Regulations 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md) (SR 1992/284)
+#### Superannuation Schemes (Fees) Regulations 1992 (SR 1992/284)
 
-Schedule, part 2, clause 1: “section GD 8 of the Income Tax Act 2004” is replaced by “section EY 11 of the Income Tax Act 2007”.
+[Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md), part 2, clause 1: “section GD 8 of the Income Tax Act 2004” is replaced by “section EY 11 of the Income Tax Act 2007”.
 
 <a id="DLM4332330"></a>
 
-#### [Tax Administration (Binding Rulings) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md#DLM289903) (SR 1999/236)
+#### Tax Administration (Binding Rulings) Regulations 1999 (SR 1999/236)
 
-Regulation 3(1A)(a): “section FB 2 of the Income Tax Act 2004” is replaced by “section YD 5 of the Income Tax Act 2007”.
+[Regulation 3(1A)(a)](../../../secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md#DLM289921): “section FB 2 of the Income Tax Act 2004” is replaced by “section YD 5 of the Income Tax Act 2007”.
 
-Regulation 3(1A)(b): “section GD 13” is replaced by “sections GC 6 to GC 14”.
+[Regulation 3(1A)(b)](../../../secondary-legislation/pco-drafted/1999/236-tax-administration-binding-rulings-regulations-1999.md#DLM289921): “section GD 13” is replaced by “sections GC 6 to GC 14”.
 
 <a id="DLM4332331"></a>
 
-#### [Taxation (Abated Interim Payments of Part KD Credit) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/52-taxation-abated-interim-payments-of-part-kd-credit-regulations-2002.md#DLM114753) (SR 2002/52)
+#### Taxation (Abated Interim Payments of Part KD Credit) Regulations 2002 (SR 2002/52)
 
-Regulation 1: “Subpart KD” is replaced by “subparts MA to MF and MZ”.
+[Regulation 1](../../../secondary-legislation/pco-drafted/2002/52-taxation-abated-interim-payments-of-part-kd-credit-regulations-2002.md#DLM114757): “Subpart KD” is replaced by “subparts MA to MF and MZ”.
 
-Regulation 3, heading and subclause (1): “section KD 6(1)(b) of the Income Tax Act 2004” is replaced by “section 80KN(1)(b) of the Tax Administration Act 1994”.
+[Regulation 3](../../../secondary-legislation/pco-drafted/2002/52-taxation-abated-interim-payments-of-part-kd-credit-regulations-2002.md#DLM114760), heading and subclause (1): “section KD 6(1)(b) of the Income Tax Act 2004” is replaced by “section 80KN(1)(b) of the Tax Administration Act 1994”.
 
 <a id="DLM4332332"></a>
 
-#### [Taxation (Australian Wine Equalisation Tax Rebate) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/105-taxation-australian-wine-equalisation-tax-rebate-regulations-2006.md#DLM379629) (SR 2006/105)
+#### Taxation (Australian Wine Equalisation Tax Rebate) Regulations 2006 (SR 2006/105)
 
-Regulation 4, definition of **Australian financial year**: “section CV 4(3) of the Income Tax Act 2004” is replaced by “section CV 8(3) of the Income Tax Act 2007”.
+[Regulation 4](../../../secondary-legislation/pco-drafted/2006/105-taxation-australian-wine-equalisation-tax-rebate-regulations-2006.md#DLM379638), definition of **Australian financial year**: “section CV 4(3) of the Income Tax Act 2004” is replaced by “section CV 8(3) of the Income Tax Act 2007”.
 
-Regulation 4, definition of **Australian wine producer rebate**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Regulation 4](../../../secondary-legislation/pco-drafted/2006/105-taxation-australian-wine-equalisation-tax-rebate-regulations-2006.md#DLM379638), definition of **Australian wine producer rebate**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4332333"></a>
 
-#### [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md#DLM271855) (SR 1998/460)
+#### Taxation Review Authorities Regulations 1998 (SR 1998/460)
 
-Schedule, form 1: “the Income Tax Act 1994, the Income Tax Act 2004” is replaced by “the Income Tax Act 2004, the Income Tax Act 2007”.
+[Schedule](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md#DLM272241), form 1: “the Income Tax Act 1994, the Income Tax Act 2004” is replaced by “the Income Tax Act 2004, the Income Tax Act 2007”.
 
 <a id="DLM4332334"></a>
 
-#### [Taxation (Use of Money Interest Rates) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/105-taxation-use-of-money-interest-rates-regulations-1998.md) (SR 1998/105)
+#### Taxation (Use of Money Interest Rates) Regulations 1998 (SR 1998/105)
 
-Regulation 1(2)(a): after “2004”, insert “or the Income Tax Act 2007”.
+[Regulation 1(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/105-taxation-use-of-money-interest-rates-regulations-1998.md): after “2004”, insert “or the Income Tax Act 2007”.
 
 <a id="DLM4332335"></a>
 
-#### [Taxation (Use of Money Interest Rates Setting Process) Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/7-taxation-use-of-money-interest-rates-setting-process-regulations-1997.md) (SR 1997/7)
+#### Taxation (Use of Money Interest Rates Setting Process) Regulations 1997 (SR 1997/7)
 
-Regulation 1(2)(a): after “2004”, insert “or the Income Tax Act 2007”.
+[Regulation 1(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/7-taxation-use-of-money-interest-rates-setting-process-regulations-1997.md): after “2004”, insert “or the Income Tax Act 2007”.
 
 <a id="DLM4332336"></a>
 
-#### [Telecommunications (Information Disclosure) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/383-telecommunications-information-disclosure-regulations-1999.md) (SR 1999/383)
+#### Telecommunications (Information Disclosure) Regulations 1999 (SR 1999/383)
 
-Regulation 2, definition of **subvention payment**: “section IG 1 of the Income Tax Act 2004” is replaced by “sections IA 6 and IC 1 to IC 6 of the Income Tax Act 2007”.
+[Regulation 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/383-telecommunications-information-disclosure-regulations-1999.md), definition of **subvention payment**: “section IG 1 of the Income Tax Act 2004” is replaced by “sections IA 6 and IC 1 to IC 6 of the Income Tax Act 2007”.
 
 <details><summary>Amendment history</summary>
 
@@ -112875,102 +113005,102 @@ Regulation 2, definition of **subvention payment**: “section IG 1 of the Incom
 
 <a id="DLM4335305"></a>
 
-##### **[Section 2](../1994/166-tax-administration-act-1994.md#DLM348351)**
+##### **Section 2**
 
-Section 2(4): “the Income Tax Act 2007”, is inserted before “the Income Tax Act 2004”.
+[Section 2(4)](../1994/166-tax-administration-act-1994.md#DLM348351): “the Income Tax Act 2007”, is inserted before “the Income Tax Act 2004”.
 
 <a id="DLM4335306"></a>
 
-#### [Section 3](../1994/166-tax-administration-act-1994.md#DLM348353)
+#### Section 3
 
-Section 3(1), definition of **accounting period**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **accounting period**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **activities undertaken as an airport operator**: “**activities as an airport operator** in section OC 1(6) of the Income Tax Act 2004” is replaced by “**airport operator activities** in section HR 7 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **activities undertaken as an airport operator**: “**activities as an airport operator** in section OC 1(6) of the Income Tax Act 2004” is replaced by “**airport operator activities** in section HR 7 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **assessment**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **assessment**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 3(1), definition of **authorised savings institution**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **authorised savings institution**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **base amount**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **base amount**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **basis of exemption**: “has the meaning given by section NF 9(2) of the Income Tax Act 2004” is replaced by “is the basis of exemption referred to in section 32E(2)”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **basis of exemption**: “has the meaning given by section NF 9(2) of the Income Tax Act 2004” is replaced by “is the basis of exemption referred to in section 32E(2)”.
 
-Section 3(1), definition of **certificate of exemption**: repeal.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **certificate of exemption**: repeal.
 
-Section 3(1), definition of **combined tax and earner premium deduction** or **combined tax and earner levy deduction**: replace by the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **combined tax and earner premium deduction** or **combined tax and earner levy deduction**: replace by the following:
 
 > **combined tax and earner-related payment**—
 >
 > - (a) unless paragraph (b) applies, has the same meaning as in section YA 1 of the Income Tax Act 2007:
 > - (b) is defined in section 167(4) of this Act for the purposes of that section
 
-Section 3(1), definition of **commercial production**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **commercial production**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **consideration**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **consideration**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **contract payment**: “regulation 2(1) of the Income Tax (Withholding Payments) Regulations 1979” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **contract payment**: “regulation 2(1) of the Income Tax (Withholding Payments) Regulations 1979” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **co-operative company**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **co-operative company**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **disposition**: “paragraph (d) of the definition of **dispose** in section OB 1 of the Income Tax Act 2004” is replaced by “paragraph (e) of the definition of **dispose** in section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **disposition**: “paragraph (d) of the definition of **dispose** in section OB 1 of the Income Tax Act 2004” is replaced by “paragraph (e) of the definition of **dispose** in section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), after the definition of **disqualifying penalty**: insert the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), after the definition of **disqualifying penalty**: insert the following:
 
 > **dividend treated as interest**, in sections 25 and 51 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-Section 3(1), definition of **employer**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **employer**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **exploratory well**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **exploratory well**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **exploratory well expenditure**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **exploratory well expenditure**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **family certificate of entitlement**: “certificate” is replaced by “notice” in each place where it appears.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **family certificate of entitlement**: “certificate” is replaced by “notice” in each place where it appears.
 
-Section 3(1), definition of **family certificate of entitlement**: “section KD 5 of the Income Tax Act 2004 in respect of the estimated entitlement of that person to a credit of tax allowable under section KD 2 or, as the case may be, sections KD 2 and KD 3 of that Act” is replaced by “section 80KD for the estimated entitlement of the person to a tax credit under the family scheme in subparts MA to MF and MZ of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **family certificate of entitlement**: “section KD 5 of the Income Tax Act 2004 in respect of the estimated entitlement of that person to a credit of tax allowable under section KD 2 or, as the case may be, sections KD 2 and KD 3 of that Act” is replaced by “section 80KD for the estimated entitlement of the person to a tax credit under the family scheme in subparts MA to MF and MZ of the Income Tax Act 2007”.
 
-Section 3(1), definition of **first PAYE period**: replace by the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **first PAYE period**: replace by the following:
 
 > **first payment period**, in section 47 and 173 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-Section 3(1), definition of **fringe benefit**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **fringe benefit**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 3(1), definition of **gift-exempt body**, paragraph (a): “any of the paragraphs of section KC 5(1) of the Income Tax Act 2004” is replaced by “schedule 32 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **gift-exempt body**, paragraph (a): “any of the paragraphs of section KC 5(1) of the Income Tax Act 2004” is replaced by “schedule 32 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **gift-exempt body**, paragraph (b): “a certificate of exemption in accordance with section NF 9 of that Act as a result of an application made in which application the basis for exemption claimed is that set out in subsection (1)(i) or subsection (1)(j) of that section” is replaced by “an RWT exemption certificate under section 32E as a result of an application made claiming the basis for exemption set out in section 32E(2)(k) or (l)”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **gift-exempt body**, paragraph (b): “a certificate of exemption in accordance with section NF 9 of that Act as a result of an application made in which application the basis for exemption claimed is that set out in subsection (1)(i) or subsection (1)(j) of that section” is replaced by “an RWT exemption certificate under section 32E as a result of an application made claiming the basis for exemption set out in section 32E(2)(k) or (l)”.
 
-Section 3(1), definition of **gift-exempt body**, paragraph (b): “such a certificate of exemption” is replaced by “the certificate”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **gift-exempt body**, paragraph (b): “such a certificate of exemption” is replaced by “the certificate”.
 
-Section 3(1), definition of **government agency**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **government agency**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 3(1), definition of **GST ratio**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **GST ratio**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **instalment date**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **instalment date**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **interest instalment date**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **interest instalment date**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **life insurer**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **life insurer**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), after the definition of **life insurer**: insert the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), after the definition of **life insurer**: insert the following:
 
 > **Maori authority distribution penalty tax** means tax payable under section 140CB
 
-Section 3(1), after the definition of **Minister**: insert the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), after the definition of **Minister**: insert the following:
 
 > **new provisional taxpayer** means a person who has an initial provisional tax liability as described in section YA 1 of the Income Tax Act 2007
 
-Section 3(1), definition of **PAYE period**: “has the same meaning as in section NC 15(8) of the Income Tax Act 2004” is replaced by “means **first payment period** or **second payment period**, as applicable”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **PAYE period**: “has the same meaning as in section NC 15(8) of the Income Tax Act 2004” is replaced by “means **first payment period** or **second payment period**, as applicable”.
 
-Section 3(1), definition of **payment**: “paragraph (g) of the definition of **pay** in section OB 1 of the Income Tax Act 2004” is replaced by “paragraph (a) of the definition of **pay** in section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **payment**: “paragraph (g) of the definition of **pay** in section OB 1 of the Income Tax Act 2004” is replaced by “paragraph (a) of the definition of **pay** in section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **permit area**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **permit area**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **petroleum mining operations**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **petroleum mining operations**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **policyholder net loss**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **policyholder net loss**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **prescribed**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **prescribed**: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 3(1), after the definition of **prescribed**: insert the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), after the definition of **prescribed**: insert the following:
 
 > **primary employment earnings**, for an employee and for a pay period, means a PAYE income payment that is not a schedular payment or an extra pay, when the payment meets 1 of the following requirements:
 >
@@ -112978,33 +113108,33 @@ Section 3(1), after the definition of **prescribed**: insert the following:
 > - (b) the payment is the largest payment derived by the employee in the pay period, if the employee derives payments in the period from 2 or more employers:
 > - (c) the payment is derived in the pay period and is of the same amount as another payment that the employee chooses, if the employee derives payments in the period from 2 or more employers and 2 or more of the payments are of the same amount
 
-Section 3(1), definition of **property**: “paragraph (d) of the definition of that term in section OB 1 of the Income Tax Act 2004” is replaced by “paragraph (b) of the definition of that term in section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **property**: “paragraph (d) of the definition of that term in section OB 1 of the Income Tax Act 2004” is replaced by “paragraph (b) of the definition of that term in section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **provisional taxpayer**: replace by the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **provisional taxpayer**: replace by the following:
 
 > **provisional taxpayer** means a person who is liable to pay provisional tax under section RC 3 of the Income Tax Act 2007
 
-Section 3(1), definition of **qualifying person**: “section 84(6) for the purposes of that section” is replaced by “sections 83(7), 84(6), and 85G(6) for the purposes of those sections”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **qualifying person**: “section 84(6) for the purposes of that section” is replaced by “sections 83(7), 84(6), and 85G(6) for the purposes of those sections”.
 
-Section 3(1), definition of **qualifying resident foreign trustee**, paragraph (b)(i): “section OE 1 of the Income Tax Act 2004” is replaced by “section YD 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **qualifying resident foreign trustee**, paragraph (b)(i): “section OE 1 of the Income Tax Act 2004” is replaced by “section YD 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **ratio instalment date**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **ratio instalment date**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), before the definition of **record**: insert the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), before the definition of **record**: insert the following:
 
 > **reconciliation statement** means a reconciliation statement under section 49
 
-Section 3(1), definition of **relinquishment**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **relinquishment**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **resident foreign trustee**, paragraph (b): “section OE 1 or section OE 2 of the Income Tax Act 2004” is replaced by “section YD 1, YD 2, or YD 3 (excluding section YD 2(2)) of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **resident foreign trustee**, paragraph (b): “section OE 1 or section OE 2 of the Income Tax Act 2004” is replaced by “section YD 1, YD 2, or YD 3 (excluding section YD 2(2)) of the Income Tax Act 2007”.
 
-Section 3(1), definition of **residual income tax**, paragraph (b): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **residual income tax**, paragraph (b): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), after the definition of **return period**: insert the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), after the definition of **return period**: insert the following:
 
 > **RWT exemption certificate** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-Section 3(1), definition of **second PAYE period**: replace by the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **second PAYE period**: replace by the following:
 
 > **second payment period**, in sections 47 and 173(1)(b) of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 >
@@ -113016,155 +113146,155 @@ Section 3(1), definition of **second PAYE period**: replace by the following:
 >   - (ii) a schedular payment; or
 >   - (iii) an extra pay
 
-Section 3(1), definition of **settlement**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **settlement**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **settlor**: “has the same meaning as in paragraphs (a) and (b) of the definition of that term in section OB 1 of the Income Tax Act 2004” is replaced by “is defined in section HC 27 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **settlor**: “has the same meaning as in paragraphs (a) and (b) of the definition of that term in section OB 1 of the Income Tax Act 2004” is replaced by “is defined in section HC 27 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **special account**: repeal.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **special account**: repeal.
 
-Section 3(1), after the definition of **shortfall penalty**: insert the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), after the definition of **shortfall penalty**: insert the following:
 
 > **special tax code certificate** means a special tax code certificate under section 24F
 
-Section 3(1), definition of **specified dividends**: repeal.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **specified dividends**: repeal.
 
-Section 3(1), definition of **tax**, paragraphs (a)(iii)(A) and (d)(iii)(A): “a dividend withholding payment” is replaced by “FDP” in each place where it appears.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **tax**, paragraphs (a)(iii)(A) and (d)(iii)(A): “a dividend withholding payment” is replaced by “FDP” in each place where it appears.
 
-Section 3(1), definition of **tax**, paragraphs (a)(xi) and (ca)(iii): “rebate” is replaced by “tax credit” in each place where it appears.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **tax**, paragraphs (a)(xi) and (ca)(iii): “rebate” is replaced by “tax credit” in each place where it appears.
 
-Section 3(1), definition of **tax**, paragraph (a)(xiii): “section NBB 6 of the Income Tax Act 2004” is replaced by “section RP 4 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **tax**, paragraph (a)(xiii): “section NBB 6 of the Income Tax Act 2004” is replaced by “section RP 4 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **tax**, paragraph (ab): “section CV 4 of the Income Tax Act 2004” is replaced by “section CV 8 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **tax**, paragraph (ab): “section CV 4 of the Income Tax Act 2004” is replaced by “section CV 8 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **tax**, after paragraph (ca): insert the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **tax**, after paragraph (ca): insert the following:
 
 > - (cb) for the purposes of sections 156 to 165, includes a combined tax and earner-related payment:
 
-Section 3(1), after the definition of **tax agent**: insert the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), after the definition of **tax agent**: insert the following:
 
 > **tax code certificate** means a tax code certificate under section 24I(2)
 >
 > **tax code notification** means a tax code notification under section 24I(1)
 
-Section 3(1), definition of **tax deduction**: repeal.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **tax deduction**: repeal.
 
-Section 3(1), definition of **tax position**, paragraph (h): replace by the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **tax position**, paragraph (h): replace by the following:
 
 > - (h) the availability of a tax loss component or loss balance, or the use of a tax loss component or loss balance:
 
-Section 3(1), definition of **tax position**, paragraph (j): replace by the following:
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **tax position**, paragraph (j): replace by the following:
 
 > - (j) the balance of a tax account or memorandum account of any type or description, or a debit or credit to such an account:
 
-Section 3(1), definition of **tax position**, paragraph (n): “rebate” is replaced by “tax credit”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **tax position**, paragraph (n): “rebate” is replaced by “tax credit”.
 
-Section 3(1), definition of **tax position**, paragraph (o): “section NBB 6 of the Income Tax Act 2004” is replaced by “section RP 4 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **tax position**, paragraph (o): “section NBB 6 of the Income Tax Act 2004” is replaced by “section RP 4 of the Income Tax Act 2007”.
 
-Section 3(1), definition of **withdrawal tax**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), definition of **withdrawal tax**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 3(2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 3(2)](../1994/166-tax-administration-act-1994.md#DLM348353): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335503"></a>
 
-#### [Section 4A](../1994/166-tax-administration-act-1994.md#DLM350116)
+#### Section 4A
 
-Section 4A(1)(b)(ii): replace by the following:
+[Section 4A(1)(b)(ii)](../1994/166-tax-administration-act-1994.md#DLM350116): replace by the following:
 
 > - (ii) paying, deducting, or withholding, or not paying, not deducting, or not withholding, an amount of tax; or
 
-Section 4A(2)(a) to (bb): replace by the following:
+[Section 4A(2)(a) to (bb)](../1994/166-tax-administration-act-1994.md#DLM350116): replace by the following:
 
 > - (a) a company is deemed to withhold FDP when a foreign dividend is paid to the company:
 > - (b) an amount of tax is deemed to be withheld when payment is made of the net amount of a PAYE income payment:
 > - (bb) a contribution deduction under the KiwiSaver Act 2006 is deemed to be made when payment is made of the net amount of a PAYE income payment:
 
-Section 4A(2)(c) and (d): “of a deduction” is replaced by “withheld or deducted” in each place where it appears.
+[Section 4A(2)(c) and (d)](../1994/166-tax-administration-act-1994.md#DLM350116): “of a deduction” is replaced by “withheld or deducted” in each place where it appears.
 
 Section 4A(3), words before paragraph (a): replace by the following:
 
 > (3) References in this Act to tax liabilities for withholding or deducting an amount of tax, or making or accounting for amounts deducted or amounts withheld, under the PAYE rules, to the extent necessary, are also to be construed as including references to liabilities for withholding, deducting, making, or accounting for,—
 
-Section 4A(4), words before paragraph (a): “Where a taxpayer required to provide a return under any of sections NC 15, NF 4, NG 11, and NH 3 of the Income Tax Act 2004” is replaced by “When a taxpayer has an obligation under any of sections RA 5, RA 6, RA 10, RA 15 to RA 19, RD 2, RD 4, RD 22, RE 20, RE 21, RF 13, RG 3, or RG 6 of the Income Tax Act 2007”.
+[Section 4A(4)](../1994/166-tax-administration-act-1994.md#DLM350116), words before paragraph (a): “Where a taxpayer required to provide a return under any of sections NC 15, NF 4, NG 11, and NH 3 of the Income Tax Act 2004” is replaced by “When a taxpayer has an obligation under any of sections RA 5, RA 6, RA 10, RA 15 to RA 19, RD 2, RD 4, RD 22, RE 20, RE 21, RF 13, RG 3, or RG 6 of the Income Tax Act 2007”.
 
 <a id="DLM4335504"></a>
 
-#### [Section 4B](../1994/166-tax-administration-act-1994.md#DLM350130)
+#### Section 4B
 
-Section 4B(1): “section CV 4 of the Income Tax Act 2004” is replaced by “section CV 8 of the Income Tax Act 2007”.
+[Section 4B(1)](../1994/166-tax-administration-act-1994.md#DLM350130): “section CV 4 of the Income Tax Act 2004” is replaced by “section CV 8 of the Income Tax Act 2007”.
 
 <a id="DLM4335505"></a>
 
-#### [Section 14C](../1994/166-tax-administration-act-1994.md#DLM350165)
+#### Section 14C
 
-Section 14C(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 14C(1)](../1994/166-tax-administration-act-1994.md#DLM350165): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335506"></a>
 
-#### [Section 17](../1994/166-tax-administration-act-1994.md#DLM350197)
+#### Section 17
 
-Section 17(1C)(a)(ii): “section OD 7, interpreted as if **relative** had the meaning set out in paragraph (b) of the definition in section OB 1, or OD 8(3) of the Income Tax Act 2004” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), interpreted as if **relative** had the meaning set out in paragraph (b) of the definition in section YA 1, or the rules for the 1988 version provisions of that Act”.
+[Section 17(1C)(a)(ii)](../1994/166-tax-administration-act-1994.md#DLM350197): “section OD 7, interpreted as if **relative** had the meaning set out in paragraph (b) of the definition in section OB 1, or OD 8(3) of the Income Tax Act 2004” is replaced by “subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions), interpreted as if **relative** had the meaning set out in paragraph (b) of the definition in section YA 1, or the rules for the 1988 version provisions of that Act”.
 
 <a id="DLM4335508"></a>
 
-#### [Section 22](../1994/166-tax-administration-act-1994.md#DLM350462)
+#### Section 22
 
-Section 22(1)(c)(iii) and (iv): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 22(1)(c)(iii) and (iv)](../1994/166-tax-administration-act-1994.md#DLM350462): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
-Section 22(1)(c)(v): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 22(1)(c)(v)](../1994/166-tax-administration-act-1994.md#DLM350462): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 22(2)(c): “SSCWT rules apply and who makes any specified superannuation contribution” is replaced by “ESCT rules apply and who makes an employer’s superannuation contribution”.
+[Section 22(2)(c)](../1994/166-tax-administration-act-1994.md#DLM350462): “SSCWT rules apply and who makes any specified superannuation contribution” is replaced by “ESCT rules apply and who makes an employer’s superannuation contribution”.
 
-Section 22(2)(f): replace by the following:
+[Section 22(2)(f)](../1994/166-tax-administration-act-1994.md#DLM350462): replace by the following:
 
 > - (f) is a company that is an ICA company, a FDPA company, a BETA company, a BETA person, a PCA company, or a PCA person:
 
-Section 22(2)(j): “foreign withholding payment dividend” is replaced by “foreign dividend”.
+[Section 22(2)(j)](../1994/166-tax-administration-act-1994.md#DLM350462): “foreign withholding payment dividend” is replaced by “foreign dividend”.
 
-Section 22(2)(k) and (kb): replace by the following:
+[Section 22(2)(k) and (kb)](../1994/166-tax-administration-act-1994.md#DLM350462): replace by the following:
 
 > - (k) every credit and debit to the person’s memorandum accounts (other than a CTR account and an ASC account), and the amount of a credit attached to a dividend or distribution paid by the person:
 
-Section 22(2)(l): “specified superannuation contribution” is replaced by “employer’s superannuation contribution” in each place where it appears.
+[Section 22(2)(l)](../1994/166-tax-administration-act-1994.md#DLM350462): “specified superannuation contribution” is replaced by “employer’s superannuation contribution” in each place where it appears.
 
-Section 22(2), words after the paragraphs: “(for paragraphs (k) and (kb)) imputation year” is replaced by “(for paragraph (k)) the tax or income year (as applicable)”.
+[Section 22(2)](../1994/166-tax-administration-act-1994.md#DLM350462), words after the paragraphs: “(for paragraphs (k) and (kb)) imputation year” is replaced by “(for paragraph (k)) the tax or income year (as applicable)”.
 
-Section 22(3) and (6)(b): “deducted” is replaced by “withheld or deducted” in each place where it appears.
+[Section 22(3) and (6)(b)](../1994/166-tax-administration-act-1994.md#DLM350462): “deducted” is replaced by “withheld or deducted” in each place where it appears.
 
-Section 22(7)(c): replace by the following:
+[Section 22(7)(c)](../1994/166-tax-administration-act-1994.md#DLM350462): replace by the following:
 
 > - (c) accounts (whether contained in a manual, mechanical, or electronic format) to be maintained under the imputation rules, the FDP rules, or section OA 3 for accounts under subparts OE and OJ, and sections OP 97 to OP 108 of the Income Tax Act 2007, and any statement to be retained under section 31 or 71 of this Act:
 
 <a id="DLM4335509"></a>
 
-#### [Section 22A](../1994/166-tax-administration-act-1994.md#DLM350707)
+#### Section 22A
 
-Section 22A, heading, and subsections (1) and (2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 22A](../1994/166-tax-administration-act-1994.md#DLM350707), heading, and subsections (1) and (2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335510"></a>
 
-#### [Section 22B](../1994/166-tax-administration-act-1994.md#DLM350712)
+#### Section 22B
 
-Section 22B(1): “section EW 46 or EZ 36” is replaced by “section EW 44 or EZ 39 of the Income Tax Act 2007”.
+[Section 22B(1)](../1994/166-tax-administration-act-1994.md#DLM350712): “section EW 46 or EZ 36” is replaced by “section EW 44 or EZ 39 of the Income Tax Act 2007”.
 
 <a id="DLM4335511"></a>
 
-#### [Section 24](../1994/166-tax-administration-act-1994.md#DLM350722)
+#### Section 24
 
-Section 24(1): replace by the following:
+[Section 24(1)](../1994/166-tax-administration-act-1994.md#DLM350722): replace by the following:
 
 > - (1) An employer who makes a PAYE income payment to an employee must keep a proper record relating to the employee, showing the amount of the PAYE income payment before tax and the amount of the tax withheld from it, and must enter those amounts in the record at the time of making the PAYE income payment.
 
-Section 24(2): “source deduction payments, tax deduction certificates, tax code declarations” is replaced by “PAYE income payments, withholding certificates, tax code notifications”.
+[Section 24(2)](../1994/166-tax-administration-act-1994.md#DLM350722): “source deduction payments, tax deduction certificates, tax code declarations” is replaced by “PAYE income payments, withholding certificates, tax code notifications”.
 
-Section 24(2): “Income Tax Act 2004 to deliver to the Commissioner or to any other person the signed tax deduction certificates, tax code declarations” is replaced by “Income Tax Act 2007 to deliver to the Commissioner or to any other person the signed withholding certificates, tax code notifications”.
+[Section 24(2)](../1994/166-tax-administration-act-1994.md#DLM350722): “Income Tax Act 2004 to deliver to the Commissioner or to any other person the signed tax deduction certificates, tax code declarations” is replaced by “Income Tax Act 2007 to deliver to the Commissioner or to any other person the signed withholding certificates, tax code notifications”.
 
-Section 24(2), proviso: “tax code declarations,” is replaced by “tax code notifications,”.
+[Section 24(2)](../1994/166-tax-administration-act-1994.md#DLM350722), proviso: “tax code declarations,” is replaced by “tax code notifications,”.
 
 <a id="DLM4335512"></a>
 
-#### [New sections 24B to 24P](../1994/166-tax-administration-act-1994.md#DLM1252632)
+#### New sections 24B to 24P
 
-After section 24: insert the following:
+After [section 24](../1994/166-tax-administration-act-1994.md#DLM350722): insert the following:
 
 > ### PAYE tax codes
 >
@@ -113377,9 +113507,9 @@ After section 24: insert the following:
 
 <a id="DLM4335530"></a>
 
-#### [Section 25](../1994/166-tax-administration-act-1994.md#DLM350728)
+#### Section 25
 
-Section 25, heading and subsection (1): replace by the following:
+[Section 25](../1994/166-tax-administration-act-1994.md#DLM350728), heading and subsection (1): replace by the following:
 
 > #### 25 RWT withholding certificates
 >
@@ -113391,31 +113521,31 @@ Section 25, heading and subsection (1): replace by the following:
 >
 > (1B) The person must prepare an RWT withholding certificate that contains the information set out in subsection (6).
 
-Section 25(2), (6)(a), (7), and (9): “resident withholding income” is replaced by “resident passive income” in each place where it appears.
+[Section 25(2), (6)(a), (7), and (9)](../1994/166-tax-administration-act-1994.md#DLM350728): “resident withholding income” is replaced by “resident passive income” in each place where it appears.
 
-Section 25(2)(a) and (b): “that resident withholding tax deduction certificate” is replaced by “the RWT withholding certificate” in each place where it appears.
+[Section 25(2)(a) and (b)](../1994/166-tax-administration-act-1994.md#DLM350728): “that resident withholding tax deduction certificate” is replaced by “the RWT withholding certificate” in each place where it appears.
 
-Section 25(2), (3), and (10): “a resident withholding tax deduction certificate” is replaced by “an RWT withholding certificate” in each place where it appears.
+[Section 25(2), (3), and (10)](../1994/166-tax-administration-act-1994.md#DLM350728): “a resident withholding tax deduction certificate” is replaced by “an RWT withholding certificate” in each place where it appears.
 
-Section 25(8): “Every resident withholding tax deduction certificate shall” is replaced by “An RWT withholding certificate must”.
+[Section 25(8)](../1994/166-tax-administration-act-1994.md#DLM350728): “Every resident withholding tax deduction certificate shall” is replaced by “An RWT withholding certificate must”.
 
-Section 25(9): “resident withholding tax deduction certificate” is replaced by “RWT withholding certificate”.
+[Section 25(9)](../1994/166-tax-administration-act-1994.md#DLM350728): “resident withholding tax deduction certificate” is replaced by “RWT withholding certificate”.
 
-Section 25(2), (2)(a) and (b), and (9): “(in the case of a deduction of resident withholding tax made in accordance with section NF 3 of the Income Tax Act 2004)” is replaced by “(as applicable)” in each place where it appears.
+[Section 25(2), (2)(a) and (b), and (9)](../1994/166-tax-administration-act-1994.md#DLM350728): “(in the case of a deduction of resident withholding tax made in accordance with section NF 3 of the Income Tax Act 2004)” is replaced by “(as applicable)” in each place where it appears.
 
-Section 25(3): “any deduction of resident withholding tax made during that year if the financial arrangement in relation to which the deduction of resident withholding tax was made” is replaced by “RWT withheld during that year for resident passive income that relates to a financial arrangement, if the financial arrangement”.
+[Section 25(3)](../1994/166-tax-administration-act-1994.md#DLM350728): “any deduction of resident withholding tax made during that year if the financial arrangement in relation to which the deduction of resident withholding tax was made” is replaced by “RWT withheld during that year for resident passive income that relates to a financial arrangement, if the financial arrangement”.
 
-Section 25(3): “tax deduction certificate” is replaced by “withholding certificate”.
+[Section 25(3)](../1994/166-tax-administration-act-1994.md#DLM350728): “tax deduction certificate” is replaced by “withholding certificate”.
 
-Section 25(4)(a): “make any resident withholding tax deductions” is replaced by “withhold RWT”.
+[Section 25(4)(a)](../1994/166-tax-administration-act-1994.md#DLM350728): “make any resident withholding tax deductions” is replaced by “withhold RWT”.
 
-Section 25(4) and (5): “a valid certificate of exemption” is replaced by “an RWT exemption certificate” in each place where it appears.
+[Section 25(4) and (5)](../1994/166-tax-administration-act-1994.md#DLM350728): “a valid certificate of exemption” is replaced by “an RWT exemption certificate” in each place where it appears.
 
-Section 25(4) and (5): “any resident withholding tax deduction certificates” is replaced by “an RWT withholding certificate” in each place where it appears.
+[Section 25(4) and (5)](../1994/166-tax-administration-act-1994.md#DLM350728): “any resident withholding tax deduction certificates” is replaced by “an RWT withholding certificate” in each place where it appears.
 
-Section 25(5): “make resident withholding tax deductions” is replaced by “withhold RWT”.
+[Section 25(5)](../1994/166-tax-administration-act-1994.md#DLM350728): “make resident withholding tax deductions” is replaced by “withhold RWT”.
 
-Section 25(6) and (6A): replace by the following:
+[Section 25(6) and (6A)](../1994/166-tax-administration-act-1994.md#DLM350728): replace by the following:
 
 > (6) An RWT withholding certificate must include the following:
 >
@@ -113426,52 +113556,52 @@ Section 25(6) and (6A): replace by the following:
 >
 > (6B) The Commissioner may prescribe a formula for determining the average basic tax rate that is to be applied to resident passive income.
 
-Section 25(7): “a resident withholding tax certificate with respect to any interest from which the person has in any tax year made a deduction of resident withholding tax” is replaced by “an RWT withholding certificate relating to any interest from which the person has in a tax year withheld RWT”.
+[Section 25(7)](../1994/166-tax-administration-act-1994.md#DLM350728): “a resident withholding tax certificate with respect to any interest from which the person has in any tax year made a deduction of resident withholding tax” is replaced by “an RWT withholding certificate relating to any interest from which the person has in a tax year withheld RWT”.
 
-Section 25(7)(b): replace by the following:
+[Section 25(7)(b)](../1994/166-tax-administration-act-1994.md#DLM350728): replace by the following:
 
 > - (b) the RWT withheld was from resident passive income that is interest, and the amount was required to be withheld by the person under section RE 7 or RE 8 of the Income Tax Act 2007, and the total amount of the resident passive income, being interest, paid by the person in that tax year to the recipient of the interest is no more than $50,—
 
-Section 25(11): replace by the following:
+[Section 25(11)](../1994/166-tax-administration-act-1994.md#DLM350728): replace by the following:
 
 > (11) In this section, a dividend that is resident passive income paid by an RWT proxy as described in section RE 3(1)(c) of the Income Tax Act 2007 is treated as being interest.
 
 <a id="DLM4335532"></a>
 
-#### [Section 26](../1994/166-tax-administration-act-1994.md#DLM350752)
+#### Section 26
 
-Section 26, heading: “**purposes of resident withholding tax**” is replaced by “**RWT purposes**”.
+[Section 26](../1994/166-tax-administration-act-1994.md#DLM350752), heading: “**purposes of resident withholding tax**” is replaced by “**RWT purposes**”.
 
-Section 26(1): “to make payments of resident withholding tax in relation to resident withholding income paid to or derived (in the case of a deduction of resident withholding tax made in accordance with section NF 3 of the Income Tax Act 2004)” is replaced by “to pay RWT for resident passive income paid to or derived (as applicable)”.
+[Section 26(1)](../1994/166-tax-administration-act-1994.md#DLM350752): “to make payments of resident withholding tax in relation to resident withholding income paid to or derived (in the case of a deduction of resident withholding tax made in accordance with section NF 3 of the Income Tax Act 2004)” is replaced by “to pay RWT for resident passive income paid to or derived (as applicable)”.
 
-Section 26(1): “each such amount of resident withholding income” is replaced by “each amount of resident passive income”.
+[Section 26(1)](../1994/166-tax-administration-act-1994.md#DLM350752): “each such amount of resident withholding income” is replaced by “each amount of resident passive income”.
 
-Section 26(1)(a) to (d): replace by the following:
+[Section 26(1)(a) to (d)](../1994/166-tax-administration-act-1994.md#DLM350752): replace by the following:
 
 > - (a) the amount of the resident passive income before withholding RWT:
 > - (b) the amount of RWT withheld:
 > - (c) the date on which the RWT was required to be withheld:
 > - (d) the full name and last known address of the recipient of the payment or the person deriving the resident passive income, as applicable:
 
-Section 26(2): “in accordance with the Income Tax Act 2004 to pay resident withholding tax in relation to any amount paid to or derived (in the case of a deduction of resident withholding tax made in accordance with section NF 3 of that Act)” is replaced by “under the Income Tax Act 2007 to pay RWT for an amount of resident passive income paid to or derived (as applicable)”.
+[Section 26(2)](../1994/166-tax-administration-act-1994.md#DLM350752): “in accordance with the Income Tax Act 2004 to pay resident withholding tax in relation to any amount paid to or derived (in the case of a deduction of resident withholding tax made in accordance with section NF 3 of that Act)” is replaced by “under the Income Tax Act 2007 to pay RWT for an amount of resident passive income paid to or derived (as applicable)”.
 
-Section 26(2): “a valid certificate of exemption issued under section NF 9(1)(i) and (j)” is replaced by “an RWT exemption certificate given under section RE 27”.
+[Section 26(2)](../1994/166-tax-administration-act-1994.md#DLM350752): “a valid certificate of exemption issued under section NF 9(1)(i) and (j)” is replaced by “an RWT exemption certificate given under section RE 27”.
 
-Section 26(2)(a): “a resident withholding tax payment” is replaced by “the payment of RWT”.
+[Section 26(2)(a)](../1994/166-tax-administration-act-1994.md#DLM350752): “a resident withholding tax payment” is replaced by “the payment of RWT”.
 
-Section 26(3) and (3)(a): “specified dividends” is replaced by “dividends treated as interest” in each place where it appears.
+[Section 26(3) and (3)(a)](../1994/166-tax-administration-act-1994.md#DLM350752): “specified dividends” is replaced by “dividends treated as interest” in each place where it appears.
 
 <a id="DLM4335533"></a>
 
-#### [Section 27](../1994/166-tax-administration-act-1994.md#DLM350763)
+#### Section 27
 
-Section 27(1): “resident withholding income in respect of which a resident withholding tax payment is required to be made” is replaced by “resident passive income from which RWT must be withheld”.
+[Section 27(1)](../1994/166-tax-administration-act-1994.md#DLM350763): “resident withholding income in respect of which a resident withholding tax payment is required to be made” is replaced by “resident passive income from which RWT must be withheld”.
 
 <a id="DLM4335534"></a>
 
-#### [Section 28](../1994/166-tax-administration-act-1994.md#DLM350767)
+#### Section 28
 
-Section 28: replace by the following:
+[Section 28](../1994/166-tax-administration-act-1994.md#DLM350767): replace by the following:
 
 > #### 28 Recipient of resident passive income to provide tax file number when RWT not withheld
 >
@@ -113482,110 +113612,110 @@ Section 28: replace by the following:
 
 <a id="DLM4335536"></a>
 
-#### [Section 29](../1994/166-tax-administration-act-1994.md#DLM350771)
+#### Section 29
 
-Section 29(1): “(not being a specified dividend) from which resident withholding tax has been deducted, or a dividend with an imputation credit or a dividend withholding payment credit attached or a conduit tax relief credit attached” is replaced by “(not being a dividend treated as interest) from which RWT has been withheld, or a dividend with an imputation credit, an FDP credit, or a CTR credit attached”.
+[Section 29(1)](../1994/166-tax-administration-act-1994.md#DLM350771): “(not being a specified dividend) from which resident withholding tax has been deducted, or a dividend with an imputation credit or a dividend withholding payment credit attached or a conduit tax relief credit attached” is replaced by “(not being a dividend treated as interest) from which RWT has been withheld, or a dividend with an imputation credit, an FDP credit, or a CTR credit attached”.
 
-Section 29(1)(d) and (e): replace by the following:
+[Section 29(1)(d) and (e)](../1994/166-tax-administration-act-1994.md#DLM350771): replace by the following:
 
 > - (d) the amount of RWT withheld, if any:
 > - (e) the amount of NRWT withheld, if any:
 
-Section 29(1)(i): “a dividend withholding payment credit” is replaced by “an FDP credit”.
+[Section 29(1)(i)](../1994/166-tax-administration-act-1994.md#DLM350771): “a dividend withholding payment credit” is replaced by “an FDP credit”.
 
-Section 29(1)(ia): “conduit tax relief credit” is replaced by “CTR credit”.
+[Section 29(1)(ia)](../1994/166-tax-administration-act-1994.md#DLM350771): “conduit tax relief credit” is replaced by “CTR credit”.
 
-Section 29(1B): “Australian imputation credit account company” is replaced by “Australian ICA company”.
+[Section 29(1B)](../1994/166-tax-administration-act-1994.md#DLM350771): “Australian imputation credit account company” is replaced by “Australian ICA company”.
 
-Section 29(1C)(b): “date of the emigration time, if the company is treated under section FCB 2 of the Income Tax Act 2004” is replaced by “time of emigration, if the company is treated under section FL 2 of the Income Tax Act 2007”.
+[Section 29(1C)(b)](../1994/166-tax-administration-act-1994.md#DLM350771): “date of the emigration time, if the company is treated under section FCB 2 of the Income Tax Act 2004” is replaced by “time of emigration, if the company is treated under section FL 2 of the Income Tax Act 2007”.
 
 <a id="DLM4335537"></a>
 
-#### [Section 30](../1994/166-tax-administration-act-1994.md#DLM350780)
+#### Section 30
 
-Section 30, heading and paragraphs (a), (b), and (c): “dividend withholding payment credit” is replaced by “FDP credit” in each place where it appears.
+[Section 30](../1994/166-tax-administration-act-1994.md#DLM350780), heading and paragraphs (a), (b), and (c): “dividend withholding payment credit” is replaced by “FDP credit” in each place where it appears.
 
 Section 30, words before paragraph (a): “a dividend withholding payment account company” is replaced by “an FDPA company”.
 
-Section 30: “a dividend withholding payment credit” is replaced by “an FDP credit”.
+[Section 30](../1994/166-tax-administration-act-1994.md#DLM350780): “a dividend withholding payment credit” is replaced by “an FDP credit”.
 
-Section 30, words before paragraph (a): “section MG 6 of the Income Tax Act 2004” is replaced by “section OC 27 of the Income Tax Act 2007”.
+[Section 30](../1994/166-tax-administration-act-1994.md#DLM350780), words before paragraph (a): “section MG 6 of the Income Tax Act 2004” is replaced by “section OC 27 of the Income Tax Act 2007”.
 
 <a id="DLM4335538"></a>
 
-#### [Section 30A](../1994/166-tax-administration-act-1994.md#DLM350782)
+#### Section 30A
 
-Section 30A, heading and subsection: “conduit tax relief credit” is replaced by “CTR credit” in each place where it appears.
+[Section 30A](../1994/166-tax-administration-act-1994.md#DLM350782), heading and subsection: “conduit tax relief credit” is replaced by “CTR credit” in each place where it appears.
 
-Section 30A, words before paragraph (a): “conduit tax relief company” is replaced by “CTR company”.
+[Section 30A](../1994/166-tax-administration-act-1994.md#DLM350782), words before paragraph (a): “conduit tax relief company” is replaced by “CTR company”.
 
-Section 30A, words before paragraph (a): “section MI 7 of the Income Tax Act 2004” is replaced by “section OD 20 of the Income Tax Act 2007”.
+[Section 30A](../1994/166-tax-administration-act-1994.md#DLM350782), words before paragraph (a): “section MI 7 of the Income Tax Act 2004” is replaced by “section OD 20 of the Income Tax Act 2007”.
 
-Section 30A(b) and (c)(ii): “conduit tax relief additional dividend” is replaced by “CTR additional dividend” in each place where it appears.
+[Section 30A(b) and (c)(ii)](../1994/166-tax-administration-act-1994.md#DLM350782): “conduit tax relief additional dividend” is replaced by “CTR additional dividend” in each place where it appears.
 
-Section 30A(b): “section LG 1 of the Income Tax Act 2004” is replaced by “section LQ 5 of the Income Tax Act 2007”.
+[Section 30A(b)](../1994/166-tax-administration-act-1994.md#DLM350782): “section LG 1 of the Income Tax Act 2004” is replaced by “section LQ 5 of the Income Tax Act 2007”.
 
 <a id="DLM4335539"></a>
 
-#### [Section 30B](../1994/166-tax-administration-act-1994.md#DLM350786)
+#### Section 30B
 
-Section 30B(e): “deduction of resident withholding tax” is replaced by “RWT is withheld”.
+[Section 30B(e)](../1994/166-tax-administration-act-1994.md#DLM350786): “deduction of resident withholding tax” is replaced by “RWT is withheld”.
 
-Section 30B(f): “section ME 6B of the Income Tax Act 2004” is replaced by “section OB 64 of the Income Tax Act 2007”.
+[Section 30B(f)](../1994/166-tax-administration-act-1994.md#DLM350786): “section ME 6B of the Income Tax Act 2004” is replaced by “section OB 64 of the Income Tax Act 2007”.
 
-Section 30B(g): “deduction of resident withholding tax” is replaced by “amount of RWT withheld”.
+[Section 30B(g)](../1994/166-tax-administration-act-1994.md#DLM350786): “deduction of resident withholding tax” is replaced by “amount of RWT withheld”.
 
-Section 30B(g): “section NF 8B of the Income Tax Act 2004” is replaced by “section RE 25 of the Income Tax Act 2007”.
+[Section 30B(g)](../1994/166-tax-administration-act-1994.md#DLM350786): “section NF 8B of the Income Tax Act 2004” is replaced by “section RE 25 of the Income Tax Act 2007”.
 
 <a id="DLM4335540"></a>
 
-#### [Section 30C](../1994/166-tax-administration-act-1994.md#DLM350789)
+#### Section 30C
 
-Section 30C(2)(b) and (c): “dividend withholding payment credit” is replaced by “FDP credit” in each place where it appears.
+[Section 30C(2)(b) and (c)](../1994/166-tax-administration-act-1994.md#DLM350789): “dividend withholding payment credit” is replaced by “FDP credit” in each place where it appears.
 
 <a id="DLM4335541"></a>
 
-#### [Section 31](../1994/166-tax-administration-act-1994.md#DLM350791)
+#### Section 31
 
-Section 31(1)(e): “section NF 8B of the Income Tax Act 2004” is replaced by “section RE 24 of the Income Tax Act 2007”.
+[Section 31(1)(e)](../1994/166-tax-administration-act-1994.md#DLM350791): “section NF 8B of the Income Tax Act 2004” is replaced by “section RE 24 of the Income Tax Act 2007”.
 
 <a id="DLM4335542"></a>
 
-#### [Section 32A](../1994/166-tax-administration-act-1994.md#DLM350798)
+#### Section 32A
 
-Section 32A(1) and (4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 32A(1) and (4)](../1994/166-tax-administration-act-1994.md#DLM350798): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 32A(1): “specified superannuation contributions” is replaced by “employer’s superannuation contributions”.
+[Section 32A(1)](../1994/166-tax-administration-act-1994.md#DLM350798): “specified superannuation contributions” is replaced by “employer’s superannuation contributions”.
 
 <a id="DLM4335543"></a>
 
-#### [Section 32B](../1994/166-tax-administration-act-1994.md#DLM351004)
+#### Section 32B
 
-Section 32B, heading and subsections (1)(m) and (4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 32B](../1994/166-tax-administration-act-1994.md#DLM351004), heading and subsections (1)(m) and (4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 32B(1)(a), (c), (k), and (l): “specified superannuation contributions” is replaced by “employer’s superannuation contributions” in each place where it appears.
+[Section 32B(1)(a), (c), (k), and (l)](../1994/166-tax-administration-act-1994.md#DLM351004): “specified superannuation contributions” is replaced by “employer’s superannuation contributions” in each place where it appears.
 
-Section 32B(1)(b): replace by the following:
+[Section 32B(1)(b)](../1994/166-tax-administration-act-1994.md#DLM351004): replace by the following:
 
 > - (b) the amount of employer’s superannuation contributions for which ESCT has been withheld at the rate specified in schedule 1, part D, clause 1 of the Income Tax Act 2007:
 
-Section 32B(1)(c): “section NE 2A of the Income Tax Act 2004” is replaced by “section RD 68 of the Income Tax Act 2007”.
+[Section 32B(1)(c)](../1994/166-tax-administration-act-1994.md#DLM351004): “section NE 2A of the Income Tax Act 2004” is replaced by “section RD 68 of the Income Tax Act 2007”.
 
 <a id="DLM4335544"></a>
 
-#### [Section 32C](../1994/166-tax-administration-act-1994.md#DLM351016)
+#### Section 32C
 
-Section 32C(1)(a) and (d), and (4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears. Section 32C(1)(b): “employer contributions to superannuation savings” is replaced by “employer-sourced superannuation savings”.
+[Section 32C(1)(a) and (d), and (4)](../1994/166-tax-administration-act-1994.md#DLM351016): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears. Section 32C(1)(b): “employer contributions to superannuation savings” is replaced by “employer-sourced superannuation savings”.
 
 <a id="DLM4335545"></a>
 
-#### [Section 32D](../1994/166-tax-administration-act-1994.md#DLM351023)
+#### Section 32D
 
-Section 32D, heading and subsection (1): “qualifying unit” is replaced by “public unit” in each place where it appears.
+[Section 32D](../1994/166-tax-administration-act-1994.md#DLM351023), heading and subsection (1): “qualifying unit” is replaced by “public unit” in each place where it appears.
 
 <a id="DLM4335546"></a>
 
-#### [New sections 32E to 32N](../1994/166-tax-administration-act-1994.md#DLM1258114)
+#### New sections 32E to 32N
 
 After section 32D: insert the following:
 
@@ -113791,45 +113921,45 @@ After section 32D: insert the following:
 
 <a id="DLM4335561"></a>
 
-#### [Section 33](../1994/166-tax-administration-act-1994.md#DLM351027)
+#### Section 33
 
-Section 33(1B): “section CW 34 or CW 35 of the Income Tax Act 2004” is replaced by “section CW 41 or CW 42 of the Income Tax Act 2007”.
+[Section 33(1B)](../1994/166-tax-administration-act-1994.md#DLM351027): “section CW 34 or CW 35 of the Income Tax Act 2004” is replaced by “section CW 41 or CW 42 of the Income Tax Act 2007”.
 
-Section 33: add the following:
+[Section 33](../1994/166-tax-administration-act-1994.md#DLM351027): add the following:
 
 > (4) The nominated company for a consolidated group is treated as a taxpayer for the purposes of this section. A company that is a member of a consolidated group in a tax year must not provide a separate return for a tax year, but this restriction applies only to a tax year, or a part of a tax year, in which the company is part of the group.
 
 <a id="DLM4335562"></a>
 
-#### [Section 33A](../1994/166-tax-administration-act-1994.md#DLM351039)
+#### Section 33A
 
-Section 33A(1)(b)(iv): replace by the following:
+[Section 33A(1)(b)(iv)](../1994/166-tax-administration-act-1994.md#DLM351039): replace by the following:
 
 > - (iv) interest or a dividend that is resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies (other than interest for which an RWT withholding certificate did not have to be prepared under section 25(7)), from which RWT has been withheld at a rate other than that specified in—
 >   - (A) schedule 1, part D, table 1, row 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $38,000 but not more than $60,000; or
 >   - (B) schedule 1, part D, table 1, row 4 or 5 of the Income Tax Act 2007 if that person’s annual gross income is more than $60,000; and
 
-Section 33A(1)(b)(v)(A): “schedule 19, clause 8(b) of the Income Tax Act 2004” is replaced by “schedule 2, part B, table 1, row 2 of the Income Tax Act 2007”.
+[Section 33A(1)(b)(v)(A)](../1994/166-tax-administration-act-1994.md#DLM351039): “schedule 19, clause 8(b) of the Income Tax Act 2004” is replaced by “schedule 2, part B, table 1, row 2 of the Income Tax Act 2007”.
 
-Section 33A(1)(b)(v)(B): “schedule 19, clause 8(c) of the Income Tax Act 2004” is replaced by “schedule 2, part B, table 1, row 3 of the Income Tax Act 2007”.
+[Section 33A(1)(b)(v)(B)](../1994/166-tax-administration-act-1994.md#DLM351039): “schedule 19, clause 8(c) of the Income Tax Act 2004” is replaced by “schedule 2, part B, table 1, row 3 of the Income Tax Act 2007”.
 
-Section 33A(1)(b)(vi)(A): “schedule 19, clause 5A of the Income Tax Act 2004” is replaced by “schedule 2, part A, clause 5 of the Income Tax Act 2007”.
+[Section 33A(1)(b)(vi)(A)](../1994/166-tax-administration-act-1994.md#DLM351039): “schedule 19, clause 5A of the Income Tax Act 2004” is replaced by “schedule 2, part A, clause 5 of the Income Tax Act 2007”.
 
-Section 33A(1)(b)(vi)(B): “schedule 19, clause 5B of the Income Tax Act 2004” is replaced by “schedule 2, part A, clause 6 of the Income Tax Act 2007”.
+[Section 33A(1)(b)(vi)(B)](../1994/166-tax-administration-act-1994.md#DLM351039): “schedule 19, clause 5B of the Income Tax Act 2004” is replaced by “schedule 2, part A, clause 6 of the Income Tax Act 2007”.
 
-Section 33A(1)(b)(x)(B): replace by the following:
+[Section 33A(1)(b)(x)(B)](../1994/166-tax-administration-act-1994.md#DLM351039): replace by the following:
 
 > - (B) was not resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies; and
 
-Section 33A(1)(c): replace by the following:
+[Section 33A(1)(c)](../1994/166-tax-administration-act-1994.md#DLM351039): replace by the following:
 
 > - (c) does not receive income from employment from which an amount of tax is withheld or deducted and the amount is determined in whole or in part by a special tax code certificate issued under section 24F; and
 
-Section 33A(1)(d) and (e): “family certificate of entitlement” is replaced by “family notice of entitlement” in each place where it appears.
+[Section 33A(1)(d) and (e)](../1994/166-tax-administration-act-1994.md#DLM351039): “family certificate of entitlement” is replaced by “family notice of entitlement” in each place where it appears.
 
-Section 33A(1)(f): “department for the time being responsible for the administration of the Social Security Act 1964 a subpart KD credit under section KD 2 of the Income Tax Act 2004 for which the amount of family credit abatement under that section is greater than nil” is replaced by “administering department a family assistance credit for which the amount of family credit abatement under section MD 13 of the Income Tax Act 2007 is greater than zero”.
+[Section 33A(1)(f)](../1994/166-tax-administration-act-1994.md#DLM351039): “department for the time being responsible for the administration of the Social Security Act 1964 a subpart KD credit under section KD 2 of the Income Tax Act 2004 for which the amount of family credit abatement under that section is greater than nil” is replaced by “administering department a family assistance credit for which the amount of family credit abatement under section MD 13 of the Income Tax Act 2007 is greater than zero”.
 
-Section 33A(2)(cb) to (m): replace by the following:
+[Section 33A(2)(cb) to (m)](../1994/166-tax-administration-act-1994.md#DLM351039): replace by the following:
 
 > - (d) received total income of more than $200 that included—
 >   - (i) a schedular payment, not being an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
@@ -113841,35 +113971,35 @@ Section 33A(2)(cb) to (m): replace by the following:
 
 <a id="DLM4335563"></a>
 
-#### [Section 36](../1994/166-tax-administration-act-1994.md#DLM351127)
+#### Section 36
 
-Section 36(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 36(1)](../1994/166-tax-administration-act-1994.md#DLM351127): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335564"></a>
 
-#### [Section 36A](../1994/166-tax-administration-act-1994.md#DLM351131)
+#### Section 36A
 
-Section 36A, heading and subsection (2): “remittance certificate” is replaced by “PAYE payment form” in each place where it appears.
+[Section 36A](../1994/166-tax-administration-act-1994.md#DLM351131), heading and subsection (2): “remittance certificate” is replaced by “PAYE payment form” in each place where it appears.
 
 <a id="DLM4335565"></a>
 
-#### [Section 36BB](../1994/166-tax-administration-act-1994.md#DLM351145)
+#### Section 36BB
 
-Section 36BB, heading: “under subpart MBA of the Income Tax Act 2004” is replaced by “for tax pooling intermediaries”.
+[Section 36BB](../1994/166-tax-administration-act-1994.md#DLM351145), heading: “under subpart MBA of the Income Tax Act 2004” is replaced by “for tax pooling intermediaries”.
 
-Section 36BB: “subpart MBA of the Income Tax Act 2004” is replaced by “sections RP 17 to RP 21 of the Income Tax Act 2007, and sections 15N to 15S”.
+[Section 36BB](../1994/166-tax-administration-act-1994.md#DLM351145): “subpart MBA of the Income Tax Act 2004” is replaced by “sections RP 17 to RP 21 of the Income Tax Act 2007, and sections 15N to 15S”.
 
 <a id="DLM4335566"></a>
 
-#### [Section 36BC](../1994/166-tax-administration-act-1994.md#DLM351149)
+#### Section 36BC
 
-Section 36BC, heading and subsection: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 36BC](../1994/166-tax-administration-act-1994.md#DLM351149), heading and subsection: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335567"></a>
 
-#### [Section 39](../1994/166-tax-administration-act-1994.md#DLM351177)
+#### Section 39
 
-Section 39: add the following:
+[Section 39](../1994/166-tax-administration-act-1994.md#DLM351177): add the following:
 
 > (5) For the tax year corresponding to the income year or years in which the change of balance date occurs, the basic tax rate for the purposes of the Income Tax Act 2007 and this Act is the rate that would apply if the person’s taxable income for the tax year were calculated using the formula—
 >
@@ -113882,23 +114012,23 @@ Section 39: add the following:
 
 <a id="DLM4335569"></a>
 
-#### [Section 39B](../1994/166-tax-administration-act-1994.md#DLM351183)
+#### Section 39B
 
-Section 39B(2)(b): “sections MB 19 to MB 23, as relevant, and schedule 13, part B of the Income Tax Act 2004” is replaced by “sections RC 20 to RC 25, as relevant, and schedule 3, part B of the Income Tax Act 2007”.
+[Section 39B(2)(b)](../1994/166-tax-administration-act-1994.md#DLM351183): “sections MB 19 to MB 23, as relevant, and schedule 13, part B of the Income Tax Act 2004” is replaced by “sections RC 20 to RC 25, as relevant, and schedule 3, part B of the Income Tax Act 2007”.
 
-Section 39B(4)(b): “sections MB 20 to MB 23, as relevant, and schedule 13, part B of the Income Tax Act 2004” is replaced by “sections RC 21 to RC 25, as relevant, and schedule 3, part B of the Income Tax Act 2007”.
+[Section 39B(4)(b)](../1994/166-tax-administration-act-1994.md#DLM351183): “sections MB 20 to MB 23, as relevant, and schedule 13, part B of the Income Tax Act 2004” is replaced by “sections RC 21 to RC 25, as relevant, and schedule 3, part B of the Income Tax Act 2007”.
 
 <a id="DLM4335570"></a>
 
-#### [Section 41](../1994/166-tax-administration-act-1994.md#DLM351186)
+#### Section 41
 
-Section 41, heading, and subsections (3)(b) and (4)(a): “subpart KD credit” is replaced by “family assistance credit” in each place where it appears.
+[Section 41](../1994/166-tax-administration-act-1994.md#DLM351186), heading, and subsections (3)(b) and (4)(a): “subpart KD credit” is replaced by “family assistance credit” in each place where it appears.
 
-Section 41(1) and (3)(a): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007” in each place where it appears.
+[Section 41(1) and (3)(a)](../1994/166-tax-administration-act-1994.md#DLM351186): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007” in each place where it appears.
 
-Section 41(3)(a): “family certificate of entitlement” is replaced by “family notice of entitlement”.
+[Section 41(3)(a)](../1994/166-tax-administration-act-1994.md#DLM351186): “family certificate of entitlement” is replaced by “family notice of entitlement”.
 
-After section 41(5): insert the following:
+After [section 41(5)](../1994/166-tax-administration-act-1994.md#DLM351186): insert the following:
 
 > (6) A person who is eligible for a tax credit under subparts MA to MF and MZ of the Income Tax Act 2007 in an income year, or would be eligible if their spouse, civil union partner, or de facto partner were not a transitional resident, and who would otherwise be a transitional resident in an income year may apply not to be a transitional resident under section HR 8(4) of that Act.
 >
@@ -113914,9 +114044,9 @@ After section 41(5): insert the following:
 
 <a id="DLM4335571"></a>
 
-#### [Section 41A](../1994/166-tax-administration-act-1994.md#DLM351302)
+#### Section 41A
 
-Section 41A: replace by the following:
+[Section 41A](../1994/166-tax-administration-act-1994.md#DLM351302): replace by the following:
 
 > #### 41A Returns by persons with tax credits for housekeeping payments and charitable or other public benefit gifts
 >
@@ -113958,35 +114088,35 @@ Section 41A: replace by the following:
 
 <a id="DLM4335573"></a>
 
-#### [Section 43A](../1994/166-tax-administration-act-1994.md#DLM351342)
+#### Section 43A
 
-Section 43A(2)(d)(iii) and (6)(b)(i): “dividend withholding payment” is replaced by “FDP” in each place where it appears.
+[Section 43A(2)(d)(iii) and (6)(b)(i)](../1994/166-tax-administration-act-1994.md#DLM351342): “dividend withholding payment” is replaced by “FDP” in each place where it appears.
 
-Section 43A(4) and (5): “imputation year” is replaced by “tax year” in each place where it appears.
+[Section 43A(4) and (5)](../1994/166-tax-administration-act-1994.md#DLM351342): “imputation year” is replaced by “tax year” in each place where it appears.
 
-Section 43A(6)(b)(i): “net loss available” is replaced by “loss balance”.
+[Section 43A(6)(b)(i)](../1994/166-tax-administration-act-1994.md#DLM351342): “net loss available” is replaced by “loss balance”.
 
-Section 43A(6)(b)(iii): “net loss” is replaced by “tax loss or loss balance”.
+[Section 43A(6)(b)(iii)](../1994/166-tax-administration-act-1994.md#DLM351342): “net loss” is replaced by “tax loss or loss balance”.
 
-Section 43A(7): “imputation return” is replaced by “annual ICA return”.
+[Section 43A(7)](../1994/166-tax-administration-act-1994.md#DLM351342): “imputation return” is replaced by “annual ICA return”.
 
 <a id="DLM4335574"></a>
 
-#### [Section 44A](../1994/166-tax-administration-act-1994.md#DLM351375)
+#### Section 44A
 
-Section 44A, heading, and subsections (1)(a) to (d) and (2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 44A](../1994/166-tax-administration-act-1994.md#DLM351375), heading, and subsections (1)(a) to (d) and (2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335575"></a>
 
-#### [Section 44B](../1994/166-tax-administration-act-1994.md#DLM351387)
+#### Section 44B
 
-Section 44B(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 44B(1)](../1994/166-tax-administration-act-1994.md#DLM351387): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335576"></a>
 
-#### [Section 44C](../1994/166-tax-administration-act-1994.md#DLM351394)
+#### Section 44C
 
-Section 44C(1): replace by the following:
+[Section 44C(1)](../1994/166-tax-administration-act-1994.md#DLM351394): replace by the following:
 
 > (1) The question whether trees are ornamental or incidental arises under the following provisions of the Income Tax Act 2007:
 >
@@ -113995,13 +114125,13 @@ Section 44C(1): replace by the following:
 > - (c) sections FB 6 and FB 7:
 > - (d) sections GC 1 and GC 2.
 
-Section 44C(3): “section OB 1 of the Income Tax Act 2004 and under schedule 7, part A, item 8 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007 and under schedule 20, part A, item 8 of that Act”.
+[Section 44C(3)](../1994/166-tax-administration-act-1994.md#DLM351394): “section OB 1 of the Income Tax Act 2004 and under schedule 7, part A, item 8 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007 and under schedule 20, part A, item 8 of that Act”.
 
 <a id="DLM4335577"></a>
 
-#### [New section 44D](../1994/166-tax-administration-act-1994.md#DLM1264497)
+#### New section 44D
 
-After section 44C: insert the following:
+After [section 44C](../1994/166-tax-administration-act-1994.md#DLM351394): insert the following:
 
 > #### 44D Natural product dealer certificate
 >
@@ -114011,25 +114141,25 @@ After section 44C: insert the following:
 
 <a id="DLM4335579"></a>
 
-#### [Section 46](../1994/166-tax-administration-act-1994.md#DLM351398)
+#### Section 46
 
-Section 46(5)(f): “paid under subpart KD of the Income Tax Act 2004” is replaced by “paid under subparts MA to MF and MZ of the Income Tax Act 2007”.
+[Section 46(5)(f)](../1994/166-tax-administration-act-1994.md#DLM351398): “paid under subpart KD of the Income Tax Act 2004” is replaced by “paid under subparts MA to MF and MZ of the Income Tax Act 2007”.
 
-Section 46(7): “section OB 2(2) of the Income Tax Act 2004, be a source deduction payment” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007, be a PAYE income payment”.
+[Section 46(7)](../1994/166-tax-administration-act-1994.md#DLM351398): “section OB 2(2) of the Income Tax Act 2004, be a source deduction payment” is replaced by “section RD 3(2) to (4) of the Income Tax Act 2007, be a PAYE income payment”.
 
 <a id="DLM4335580"></a>
 
-#### [Section 46A](../1994/166-tax-administration-act-1994.md#DLM351507)
+#### Section 46A
 
-Section 46A(5), definition of **child tax credit**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 46A(5)](../1994/166-tax-administration-act-1994.md#DLM351507), definition of **child tax credit**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 46A(5), definition of **weekly compensation**: “paragraph (b)(ix) or (x) of the definition of **salary or wages** in section OB 1 of the Income Tax Act 2004” is replaced by “section RD 5(6)(b) and (7) of the Income Tax Act 2007”.
+[Section 46A(5)](../1994/166-tax-administration-act-1994.md#DLM351507), definition of **weekly compensation**: “paragraph (b)(ix) or (x) of the definition of **salary or wages** in section OB 1 of the Income Tax Act 2004” is replaced by “section RD 5(6)(b) and (7) of the Income Tax Act 2007”.
 
 <a id="DLM4335584"></a>
 
-#### [New sections 46B to 46E](../1994/166-tax-administration-act-1994.md#DLM1258153)
+#### New sections 46B to 46E
 
-After section 46A: insert the following:
+After [section 46A](../1994/166-tax-administration-act-1994.md#DLM351507): insert the following:
 
 > ### Fringe benefits
 >
@@ -114091,9 +114221,9 @@ After section 46A: insert the following:
 
 <a id="DLM4335591"></a>
 
-#### [Section 47](../1994/166-tax-administration-act-1994.md#DLM351529)
+#### Section 47
 
-Section 47: replace by the following:
+[Section 47](../1994/166-tax-administration-act-1994.md#DLM351529): replace by the following:
 
 > #### 47 ESCT statements provided by employers
 >
@@ -114107,15 +114237,15 @@ Section 47: replace by the following:
 
 <a id="DLM4335593"></a>
 
-#### [Section 48](../1994/166-tax-administration-act-1994.md#DLM351538)
+#### Section 48
 
-Section 48(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 48(1)](../1994/166-tax-administration-act-1994.md#DLM351538): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335594"></a>
 
-#### [Section 49](../1994/166-tax-administration-act-1994.md#DLM351544)
+#### Section 49
 
-Section 49, heading and subsection (1): replace by the following:
+[Section 49](../1994/166-tax-administration-act-1994.md#DLM351544), heading and subsection (1): replace by the following:
 
 > #### 49 NRWT withholding certificates and annual reconciliations
 >
@@ -114129,38 +114259,38 @@ Section 49, heading and subsection (1): replace by the following:
 > - (a) an NRWT withholding certificate for all NRWT withheld or paid in relation to each recipient during the year; and
 > - (b) an annual reconciliation statement for all NRWT withheld or paid during the year.
 
-Section 49(2): “non-resident withholding tax deduction certificate” is replaced by “NRWT withholding certificate”.
+[Section 49(2)](../1994/166-tax-administration-act-1994.md#DLM351544): “non-resident withholding tax deduction certificate” is replaced by “NRWT withholding certificate”.
 
-Section 49(2)(a): “making the deduction or payment” is replaced by “withholding or paying the NRWT”.
+[Section 49(2)(a)](../1994/166-tax-administration-act-1994.md#DLM351544): “making the deduction or payment” is replaced by “withholding or paying the NRWT”.
 
-Section 49(2)(d) to (g): replace by the following:
+[Section 49(2)(d) to (g)](../1994/166-tax-administration-act-1994.md#DLM351544): replace by the following:
 
 > - (d) the year in which the NRWT to which the certificate relates was withheld:
 > - (e) the type of non-resident passive income to which the certificate relates:
 > - (f) the amount of NRWT withheld and the amount of non-resident passive income to which it relates:
 > - (g) the amount of NRWT paid:
 
-Section 49(4)(a): “make any deductions on account of non-resident withholding tax” is replaced by “withhold NRWT”.
+[Section 49(4)(a)](../1994/166-tax-administration-act-1994.md#DLM351544): “make any deductions on account of non-resident withholding tax” is replaced by “withhold NRWT”.
 
-Section 49(4), words after the paragraphs, and subsection (4B)(a): “non-resident withholding tax deduction certificates” is replaced by “NRWT withholding certificates” in each place where it appears.
+[Section 49(4)](../1994/166-tax-administration-act-1994.md#DLM351544), words after the paragraphs, and subsection (4B)(a): “non-resident withholding tax deduction certificates” is replaced by “NRWT withholding certificates” in each place where it appears.
 
-Section 49(4B): “section FCB 2 of the Income Tax Act 2004” is replaced by “section FL 2(1) of the Income Tax Act 2007”.
+[Section 49(4B)](../1994/166-tax-administration-act-1994.md#DLM351544): “section FCB 2 of the Income Tax Act 2004” is replaced by “section FL 2(1) of the Income Tax Act 2007”.
 
-Section 49(4B) and (4C)(c): “date of the emigration time” is replaced by “time of emigration” in each place where it appears.
+[Section 49(4B) and (4C)(c)](../1994/166-tax-administration-act-1994.md#DLM351544): “date of the emigration time” is replaced by “time of emigration” in each place where it appears.
 
-Section 49(4C): “tax deduction certificates” is replaced by “withholding certificates”.
+[Section 49(4C)](../1994/166-tax-administration-act-1994.md#DLM351544): “tax deduction certificates” is replaced by “withholding certificates”.
 
 <a id="DLM4335596"></a>
 
-#### [Section 50](../1994/166-tax-administration-act-1994.md#DLM351552)
+#### Section 50
 
-Section 50, heading and subsection: “resident withholding tax” is replaced by “RWT” in each place where it appears.
+[Section 50](../1994/166-tax-administration-act-1994.md#DLM351552), heading and subsection: “resident withholding tax” is replaced by “RWT” in each place where it appears.
 
 <a id="DLM4335597"></a>
 
-#### [Section 51](../1994/166-tax-administration-act-1994.md#DLM351555)
+#### Section 51
 
-Section 51, heading and subsection (1): replace by the following:
+[Section 51](../1994/166-tax-administration-act-1994.md#DLM351555), heading and subsection (1): replace by the following:
 
 > #### 51 RWT withholding reconciliation statements
 >
@@ -114172,41 +114302,41 @@ Section 51, heading and subsection (1): replace by the following:
 >
 > (1B) The person must provide to the Commissioner, in the form prescribed by the Commissioner, the information that the Commissioner may require in relation to the RWT.
 
-Section 51(2), words before paragraph (a): “a deduction of resident withholding tax” is replaced by “RWT withheld”.
+[Section 51(2)](../1994/166-tax-administration-act-1994.md#DLM351555), words before paragraph (a): “a deduction of resident withholding tax” is replaced by “RWT withheld”.
 
-Section 51(2)(d) to (g): replace by the following:
+[Section 51(2)(d) to (g)](../1994/166-tax-administration-act-1994.md#DLM351555): replace by the following:
 
 > - (d) whether the resident passive income is interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies; and
 > - (e) the date on which the RWT was withheld, or if more than 1 amount is withheld, the year in which the amounts were withheld; and
 > - (f) the amount of resident passive income and the amount of RWT withheld; and
 > - (g) the tax rate for RWT that applied to the resident passive income; and
 
-Section 51(2A): “If the person has paid interest or specified dividends to another person (the **recipient**) and has not deducted resident withholding tax because the recipient holds a valid certificate of exemption” is replaced by “If the person has paid interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies to another person (the **recipient**) and has not withheld RWT because the person holds an RWT exemption certificate”.
+[Section 51(2A)](../1994/166-tax-administration-act-1994.md#DLM351555): “If the person has paid interest or specified dividends to another person (the **recipient**) and has not deducted resident withholding tax because the recipient holds a valid certificate of exemption” is replaced by “If the person has paid interest, a dividend treated as interest, or a dividend to which section RE 9(2) of the Income Tax Act 2007 applies to another person (the **recipient**) and has not withheld RWT because the person holds an RWT exemption certificate”.
 
-Section 51(2A)(b) and (c): replace by the following:
+[Section 51(2A)(b) and (c)](../1994/166-tax-administration-act-1994.md#DLM351555): replace by the following:
 
 > - (b) the total interest, dividends treated as interest, or dividends to which section RE 9(2) of the Income Tax Act 2007 applies that are paid to the recipient; and
 > - (c) the recipient’s tax file number, unless the recipient is, at the time of payment, a person to whom any of section 32E(2)(a) to (c) applies; and
 
-Section 51(4)(a) and (5): “a valid certificate of exemption” is replaced by “an RWT exemption certificate” in each place where it appears.
+[Section 51(4)(a) and (5)](../1994/166-tax-administration-act-1994.md#DLM351555): “a valid certificate of exemption” is replaced by “an RWT exemption certificate” in each place where it appears.
 
-Section 51(4)(a): “deduct resident withholding tax” is replaced by “withhold RWT”.
+[Section 51(4)(a)](../1994/166-tax-administration-act-1994.md#DLM351555): “deduct resident withholding tax” is replaced by “withhold RWT”.
 
-Section 51(5): “make resident withholding tax deductions” is replaced by “withhold RWT”.
+[Section 51(5)](../1994/166-tax-administration-act-1994.md#DLM351555): “make resident withholding tax deductions” is replaced by “withhold RWT”.
 
-Section 51(5B): “section FCB 2 of the Income Tax Act 2004” is replaced by “section FL 2(1) of the Income Tax Act 2007”.
+[Section 51(5B)](../1994/166-tax-administration-act-1994.md#DLM351555): “section FCB 2 of the Income Tax Act 2004” is replaced by “section FL 2(1) of the Income Tax Act 2007”.
 
-Section 51(5B): “emigration time” is replaced by “time of emigration”.
+[Section 51(5B)](../1994/166-tax-administration-act-1994.md#DLM351555): “emigration time” is replaced by “time of emigration”.
 
-Section 51(5C)(c): “date of the emigration time” is replaced by “time of emigration”.
+[Section 51(5C)(c)](../1994/166-tax-administration-act-1994.md#DLM351555): “date of the emigration time” is replaced by “time of emigration”.
 
-Section 51(7): “is resident withholding income under section NF 2(1A)(b) of the Income Tax Act 2004” is replaced by “to which section RE 3(c) of the Income Tax Act 2007 applies”.
+[Section 51(7)](../1994/166-tax-administration-act-1994.md#DLM351555): “is resident withholding income under section NF 2(1A)(b) of the Income Tax Act 2004” is replaced by “to which section RE 3(c) of the Income Tax Act 2007 applies”.
 
 <a id="DLM4335801"></a>
 
-#### [Section 52](../1994/166-tax-administration-act-1994.md#DLM351570)
+#### Section 52
 
-Section 52, heading, words before paragraph (a), and paragraphs (a) to (c): replace by the following:
+[Section 52](../1994/166-tax-administration-act-1994.md#DLM351570), heading, words before paragraph (a), and paragraphs (a) to (c): replace by the following:
 
 > #### 52 Disclosure of interest payments when no requirement to withhold RWT
 >
@@ -114218,111 +114348,111 @@ Section 52, heading, words before paragraph (a), and paragraphs (a) to (c): repl
 > - (b) that is allowed as a deduction for the purposes of the Income Tax Act 2007; and
 > - (c) that is paid to a person other than a person who holds an RWT exemption certificate,—
 
-Section 52(e): “resident withholding income” is replaced by “resident passive income”.
+[Section 52(e)](../1994/166-tax-administration-act-1994.md#DLM351570): “resident withholding income” is replaced by “resident passive income”.
 
 <a id="DLM4335803"></a>
 
-#### [Section 53](../1994/166-tax-administration-act-1994.md#DLM351576)
+#### Section 53
 
-Section 53(1)(a) and (c): “a certificate of exemption” is replaced by “an RWT exemption certificate” in each place where it appears.
+[Section 53(1)(a) and (c)](../1994/166-tax-administration-act-1994.md#DLM351576): “a certificate of exemption” is replaced by “an RWT exemption certificate” in each place where it appears.
 
-Section 53(1)(b)(iv): “a valid certificate of exemption” is replaced by “an RWT exemption certificate”.
+[Section 53(1)(b)(iv)](../1994/166-tax-administration-act-1994.md#DLM351576): “a valid certificate of exemption” is replaced by “an RWT exemption certificate”.
 
-Section 53(1)(c): “resident withholding tax” is replaced by “RWT”.
+[Section 53(1)(c)](../1994/166-tax-administration-act-1994.md#DLM351576): “resident withholding tax” is replaced by “RWT”.
 
-Section 53(1)(d): “no deduction of resident withholding tax has been made under section NF 2(8) of the Income Tax Act 2004” is replaced by “RWT has not been withheld under section RE 6 of the Income Tax Act 2007”.
+[Section 53(1)(d)](../1994/166-tax-administration-act-1994.md#DLM351576): “no deduction of resident withholding tax has been made under section NF 2(8) of the Income Tax Act 2004” is replaced by “RWT has not been withheld under section RE 6 of the Income Tax Act 2007”.
 
 <a id="DLM4335804"></a>
 
-#### [Section 54](../1994/166-tax-administration-act-1994.md#DLM351582)
+#### Section 54
 
-Section 54, heading: “**resident withholding income**” is replaced by “**resident passive income**”.
+[Section 54](../1994/166-tax-administration-act-1994.md#DLM351582), heading: “**resident withholding income**” is replaced by “**resident passive income**”.
 
-Section 54(1): “to make a deduction of resident withholding tax in respect of any amount of resident withholding income paid to or derived (in the case of a deduction of resident withholding tax made in accordance with section NF 3 of the Income Tax Act 2004)” is replaced by “to withhold RWT for an amount of resident passive income paid to or derived (as applicable)”.
+[Section 54(1)](../1994/166-tax-administration-act-1994.md#DLM351582): “to make a deduction of resident withholding tax in respect of any amount of resident withholding income paid to or derived (in the case of a deduction of resident withholding tax made in accordance with section NF 3 of the Income Tax Act 2004)” is replaced by “to withhold RWT for an amount of resident passive income paid to or derived (as applicable)”.
 
-Section 54(1)(b): replace by the following:
+[Section 54(1)(b)](../1994/166-tax-administration-act-1994.md#DLM351582): replace by the following:
 
 > - (b) the total resident passive income of the recipient in the tax year for which RWT was required to be withheld by the payer:
 
 <a id="DLM4335805"></a>
 
-#### [Section 56](../1994/166-tax-administration-act-1994.md#DLM351588)
+#### Section 56
 
-Section 56(a) and (b): “special account” is replaced by “special home ownership account operated by a person under Part 2 of the Home Ownership Savings Act 1974” in each place where it appears.
+[Section 56(a) and (b)](../1994/166-tax-administration-act-1994.md#DLM351588): “special account” is replaced by “special home ownership account operated by a person under Part 2 of the Home Ownership Savings Act 1974” in each place where it appears.
 
 <a id="DLM4335806"></a>
 
-#### [Section 59](../1994/166-tax-administration-act-1994.md#DLM351597)
+#### Section 59
 
-Section 59(2): “section HH 1(1) of the Income Tax Act 2004” is replaced by “sections HC 27(4) and YB 21 of the Income Tax Act 2007”.
+[Section 59(2)](../1994/166-tax-administration-act-1994.md#DLM351597): “section HH 1(1) of the Income Tax Act 2004” is replaced by “sections HC 27(4) and YB 21 of the Income Tax Act 2007”.
 
-Section 59(4) and (5): “HH 7 of the Income Tax Act 2004” is replaced by “93B” in each place where it appears.
+[Section 59(4) and (5)](../1994/166-tax-administration-act-1994.md#DLM351597): “HH 7 of the Income Tax Act 2004” is replaced by “93B” in each place where it appears.
 
 <a id="DLM4335807"></a>
 
-#### [Section 61](../1994/166-tax-administration-act-1994.md#DLM351807)
+#### Section 61
 
-Section 61(1)(b) and proviso: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 61(1)(b) and proviso](../1994/166-tax-administration-act-1994.md#DLM351807): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335808"></a>
 
-#### [Section 64](../1994/166-tax-administration-act-1994.md#DLM351818)
+#### Section 64
 
-Section 64: “a determination in respect of a notional distribution under section ME 35(1)(b) of the Income Tax Act 2004” is replaced by “an election in relation to a notional distribution under section OB 79 of the Income Tax Act 2007”.
+[Section 64](../1994/166-tax-administration-act-1994.md#DLM351818): “a determination in respect of a notional distribution under section ME 35(1)(b) of the Income Tax Act 2004” is replaced by “an election in relation to a notional distribution under section OB 79 of the Income Tax Act 2007”.
 
-Section 64(b): “section CD 24(2) of the Income Tax Act 2004” is replaced by “section CD 33(2) of the Income Tax Act 2007”.
+[Section 64(b)](../1994/166-tax-administration-act-1994.md#DLM351818): “section CD 24(2) of the Income Tax Act 2004” is replaced by “section CD 33(2) of the Income Tax Act 2007”.
 
 <a id="DLM4335809"></a>
 
-#### [Section 65](../1994/166-tax-administration-act-1994.md#DLM351823)
+#### Section 65
 
-Section 65: “section CX 36 or DT 13 of the Income Tax Act 2004” is replaced by “section CX 42 or DT 13 of the Income Tax Act 2007”.
+[Section 65](../1994/166-tax-administration-act-1994.md#DLM351823): “section CX 36 or DT 13 of the Income Tax Act 2004” is replaced by “section CX 42 or DT 13 of the Income Tax Act 2007”.
 
 <a id="DLM4335810"></a>
 
-#### [Section 66](../1994/166-tax-administration-act-1994.md#DLM351828)
+#### Section 66
 
-Section 66, heading: “**policyholder credit account persons**” is replaced by “**PCA persons**”.
+[Section 66](../1994/166-tax-administration-act-1994.md#DLM351828), heading: “**policyholder credit account persons**” is replaced by “**PCA persons**”.
 
-Section 66(1), (4), and (5): “policyholder credit account person” is replaced by “PCA person” in each place where it appears.
+[Section 66(1), (4), and (5)](../1994/166-tax-administration-act-1994.md#DLM351828): “policyholder credit account person” is replaced by “PCA person” in each place where it appears.
 
-Section 66(1), (4), and (5): “policyholder credit account return” is replaced by “PCA return” in each place where it appears.
+[Section 66(1), (4), and (5)](../1994/166-tax-administration-act-1994.md#DLM351828): “policyholder credit account return” is replaced by “PCA return” in each place where it appears.
 
-Section 66(2)(b): “section ME 23 of the Income Tax Act 2004” is replaced by “sections OJ 12 to OJ 18 of the Income Tax Act 2007”.
+[Section 66(2)(b)](../1994/166-tax-administration-act-1994.md#DLM351828): “section ME 23 of the Income Tax Act 2004” is replaced by “sections OJ 12 to OJ 18 of the Income Tax Act 2007”.
 
 <a id="DLM4335811"></a>
 
-#### [Section 67](../1994/166-tax-administration-act-1994.md#DLM351841)
+#### Section 67
 
-Section 67, heading and subsection (1): “imputation credit account company” is replaced by “ICA company” in each place where it appears.
+[Section 67](../1994/166-tax-administration-act-1994.md#DLM351841), heading and subsection (1): “imputation credit account company” is replaced by “ICA company” in each place where it appears.
 
-Section 67(1)(c): “section CD 6 or CD 7 of the Income Tax Act 2004” is replaced by “section CD 7 or CD 8 of the Income Tax Act 2007”.
+[Section 67(1)(c)](../1994/166-tax-administration-act-1994.md#DLM351841): “section CD 6 or CD 7 of the Income Tax Act 2004” is replaced by “section CD 7 or CD 8 of the Income Tax Act 2007”.
 
-Section 67(1)(eb): “Australian imputation credit account company” is replaced by “Australian ICA company”.
+[Section 67(1)(eb)](../1994/166-tax-administration-act-1994.md#DLM351841): “Australian imputation credit account company” is replaced by “Australian ICA company”.
 
-Section 67(2): “imputation year corresponding with that income year” is replaced by “tax year”.
+[Section 67(2)](../1994/166-tax-administration-act-1994.md#DLM351841): “imputation year corresponding with that income year” is replaced by “tax year”.
 
 <a id="DLM4335812"></a>
 
-#### [Section 68](../1994/166-tax-administration-act-1994.md#DLM351848)
+#### Section 68
 
-Section 68, heading: “**dividend withholding payment credit**” is replaced by “**FDP credit**”.
+[Section 68](../1994/166-tax-administration-act-1994.md#DLM351848), heading: “**dividend withholding payment credit**” is replaced by “**FDP credit**”.
 
-Section 68, words before paragraph (a): “a dividend withholding payment account company” is replaced by “an FDPA company”.
+[Section 68](../1994/166-tax-administration-act-1994.md#DLM351848), words before paragraph (a): “a dividend withholding payment account company” is replaced by “an FDPA company”.
 
-Section 68, words before paragraph (a): “a dividend withholding payment credit” is replaced by “an FDP credit”.
+[Section 68](../1994/166-tax-administration-act-1994.md#DLM351848), words before paragraph (a): “a dividend withholding payment credit” is replaced by “an FDP credit”.
 
-Section 68(a): “dividend withholding payment credits” is replaced by “FDP credits”.
+[Section 68(a)](../1994/166-tax-administration-act-1994.md#DLM351848): “dividend withholding payment credits” is replaced by “FDP credits”.
 
-Section 68(b): “dividend withholding payment ratio” is replaced by “FDP ratio”.
+[Section 68(b)](../1994/166-tax-administration-act-1994.md#DLM351848): “dividend withholding payment ratio” is replaced by “FDP ratio”.
 
-Section 68(c): “combined imputation and dividend withholding payment ratio” is replaced by “combined imputation and FDP ratio”.
+[Section 68(c)](../1994/166-tax-administration-act-1994.md#DLM351848): “combined imputation and dividend withholding payment ratio” is replaced by “combined imputation and FDP ratio”.
 
 <a id="DLM4335813"></a>
 
-#### [Section 68A](../1994/166-tax-administration-act-1994.md#DLM351849)
+#### Section 68A
 
-Section 68A: replace by the following:
+[Section 68A](../1994/166-tax-administration-act-1994.md#DLM351849): replace by the following:
 
 > #### 68A Statement when CTR credit attached to dividend
 >
@@ -114334,15 +114464,15 @@ Section 68A: replace by the following:
 
 <a id="DLM4335815"></a>
 
-#### [Section 68B](../1994/166-tax-administration-act-1994.md#DLM351852)
+#### Section 68B
 
-Section 68B(1)(d): “base ratio” is replaced by “Maori authority credit ratio”.
+[Section 68B(1)(d)](../1994/166-tax-administration-act-1994.md#DLM351852): “base ratio” is replaced by “Maori authority credit ratio”.
 
 <a id="DLM4335816"></a>
 
-#### [Section 69](../1994/166-tax-administration-act-1994.md#DLM351858)
+#### Section 69
 
-Section 69: replace by the following:
+[Section 69](../1994/166-tax-administration-act-1994.md#DLM351858): replace by the following:
 
 > #### 69 Annual ICA return
 >
@@ -114373,45 +114503,45 @@ Section 69: replace by the following:
 
 <a id="DLM4335818"></a>
 
-#### [Section 69B](../1994/166-tax-administration-act-1994.md#DLM351872)
+#### Section 69B
 
-Section 69B(1): “the imputation year that corresponds with” is omitted.
+[Section 69B(1)](../1994/166-tax-administration-act-1994.md#DLM351872): “the imputation year that corresponds with” is omitted.
 
-Section 69B(2)(a) to (d): “imputation year” is replaced by “tax year” in each place where it appears.
+[Section 69B(2)(a) to (d)](../1994/166-tax-administration-act-1994.md#DLM351872): “imputation year” is replaced by “tax year” in each place where it appears.
 
-Section 69B(2)(b): “sections MK 4 and MK 5 of the Income Tax Act 2004” is replaced by “sections OK 2 to OK 18 of the Income Tax Act 2007”.
+[Section 69B(2)(b)](../1994/166-tax-administration-act-1994.md#DLM351872): “sections MK 4 and MK 5 of the Income Tax Act 2004” is replaced by “sections OK 2 to OK 18 of the Income Tax Act 2007”.
 
-Section 69B(2)(c): “section MK 8 of the Income Tax Act 2004” is replaced by “sections OK 21 and OK 22 of that Act”.
+[Section 69B(2)(c)](../1994/166-tax-administration-act-1994.md#DLM351872): “section MK 8 of the Income Tax Act 2004” is replaced by “sections OK 21 and OK 22 of that Act”.
 
 <a id="DLM4335819"></a>
 
-#### [Section 70](../1994/166-tax-administration-act-1994.md#DLM351877)
+#### Section 70
 
-Section 70, heading and subsections (1), (3), and (4): “imputation return” is replaced by “annual ICA return” in each place where it appears.
+[Section 70](../1994/166-tax-administration-act-1994.md#DLM351877), heading and subsections (1), (3), and (4): “imputation return” is replaced by “annual ICA return” in each place where it appears.
 
-Section 70(1), (2), (2B), and (3): “imputation credit account company” is replaced by “ICA company” in each place where it appears.
+[Section 70(1), (2), (2B), and (3)](../1994/166-tax-administration-act-1994.md#DLM351877): “imputation credit account company” is replaced by “ICA company” in each place where it appears.
 
-Section 70(2B) and (4): “an imputation year” is replaced by “a tax year” in each place where it appears.
+[Section 70(2B) and (4)](../1994/166-tax-administration-act-1994.md#DLM351877): “an imputation year” is replaced by “a tax year” in each place where it appears.
 
-Section 70(2), (2B), and (3): “imputation year” is replaced by “tax year” in each place where it appears.
+[Section 70(2), (2B), and (3)](../1994/166-tax-administration-act-1994.md#DLM351877): “imputation year” is replaced by “tax year” in each place where it appears.
 
-Section 70(2B): “section ME 5(2)(eb) or ME 12(2)(da) of the Income Tax Act 2004” is replaced by “section OB 34, OB 35, OP 32, or OP 33 of the Income Tax Act 2007”.
+[Section 70(2B)](../1994/166-tax-administration-act-1994.md#DLM351877): “section ME 5(2)(eb) or ME 12(2)(da) of the Income Tax Act 2004” is replaced by “section OB 34, OB 35, OP 32, or OP 33 of the Income Tax Act 2007”.
 
-Section 70(2B)(b): “section MD 2 of the Income Tax Act 2004” is replaced by “sections RM 13 to RM 17, RM 32, and RZ 6 of the Income Tax Act 2007”.
+[Section 70(2B)(b)](../1994/166-tax-administration-act-1994.md#DLM351877): “section MD 2 of the Income Tax Act 2004” is replaced by “sections RM 13 to RM 17, RM 32, and RZ 6 of the Income Tax Act 2007”.
 
 <a id="DLM4335820"></a>
 
-#### [Section 70B](../1994/166-tax-administration-act-1994.md#DLM351882)
+#### Section 70B
 
-Section 70B(2), (3) and (4): “an imputation year” is replaced by “a tax year” in each place where it appears.
+[Section 70B(2), (3) and (4)](../1994/166-tax-administration-act-1994.md#DLM351882): “an imputation year” is replaced by “a tax year” in each place where it appears.
 
-Section 70B(2) and (3): “the imputation year” is replaced by “the tax year”.
+[Section 70B(2) and (3)](../1994/166-tax-administration-act-1994.md#DLM351882): “the imputation year” is replaced by “the tax year”.
 
 <a id="DLM4335821"></a>
 
-#### [Section 71](../1994/166-tax-administration-act-1994.md#DLM351884)
+#### Section 71
 
-Section 71: replace by the following:
+[Section 71](../1994/166-tax-administration-act-1994.md#DLM351884): replace by the following:
 
 > #### 71 Annual FDPA return
 >
@@ -114446,63 +114576,63 @@ Section 71: replace by the following:
 
 <a id="DLM4335825"></a>
 
-#### [Section 72](../1994/166-tax-administration-act-1994.md#DLM351890)
+#### Section 72
 
-Section 72, heading: “**Dividend withholding payment account**” is replaced by “**Annual FDPA**”.
+[Section 72](../1994/166-tax-administration-act-1994.md#DLM351890), heading: “**Dividend withholding payment account**” is replaced by “**Annual FDPA**”.
 
-Section 72(1) and (2): “a dividend withholding payment account return” is replaced by “an FDPA return” in each place where it appears.
+[Section 72(1) and (2)](../1994/166-tax-administration-act-1994.md#DLM351890): “a dividend withholding payment account return” is replaced by “an FDPA return” in each place where it appears.
 
-Section 72(1) and (2): “a dividend withholding payment account company” is replaced by “an FDPA company” in each place where it appears.
+[Section 72(1) and (2)](../1994/166-tax-administration-act-1994.md#DLM351890): “a dividend withholding payment account company” is replaced by “an FDPA company” in each place where it appears.
 
-Section 72(2): “imputation year” is replaced by “tax year” in each place where it appears.
+[Section 72(2)](../1994/166-tax-administration-act-1994.md#DLM351890): “imputation year” is replaced by “tax year” in each place where it appears.
 
-Section 72(3): “an imputation year” is replaced by “a tax year”.
+[Section 72(3)](../1994/166-tax-administration-act-1994.md#DLM351890): “an imputation year” is replaced by “a tax year”.
 
 <a id="DLM4335826"></a>
 
-#### [Section 73](../1994/166-tax-administration-act-1994.md#DLM351891)
+#### Section 73
 
-Section 73, heading: “**Dividend withholding payment account**” is replaced by “**Annual FDPA**”.
+[Section 73](../1994/166-tax-administration-act-1994.md#DLM351891), heading: “**Dividend withholding payment account**” is replaced by “**Annual FDPA**”.
 
-Section 73(b): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 73(b)](../1994/166-tax-administration-act-1994.md#DLM351891): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335827"></a>
 
-#### [Section 74](../1994/166-tax-administration-act-1994.md#DLM351893)
+#### Section 74
 
-Section 74, heading and subsection (2): “imputation return” is replaced by “ICA return” in each place where it appears.
+[Section 74](../1994/166-tax-administration-act-1994.md#DLM351893), heading and subsection (2): “imputation return” is replaced by “ICA return” in each place where it appears.
 
-Section 74(1)(b): “imputation credit account company” is replaced by “ICA company”.
+[Section 74(1)(b)](../1994/166-tax-administration-act-1994.md#DLM351893): “imputation credit account company” is replaced by “ICA company”.
 
-Section 74(1)(c): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 74(1)(c)](../1994/166-tax-administration-act-1994.md#DLM351893): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 74(2): “an imputation year if the group has no liability to make a payment under section ME 14(3) of the Income Tax Act 2004 for the imputation year” is replaced by “a tax year if the group has no liability to make a payment under section OP 6 of the Income Tax Act 2007 for the tax year”.
+[Section 74(2)](../1994/166-tax-administration-act-1994.md#DLM351893): “an imputation year if the group has no liability to make a payment under section ME 14(3) of the Income Tax Act 2004 for the imputation year” is replaced by “a tax year if the group has no liability to make a payment under section OP 6 of the Income Tax Act 2007 for the tax year”.
 
 <a id="DLM4335828"></a>
 
-#### [Section 77](../1994/166-tax-administration-act-1994.md#DLM352106)
+#### Section 77
 
-Section 77, heading and subsection: “imputation return” is replaced by “ICA return” in each place where it appears.
+[Section 77](../1994/166-tax-administration-act-1994.md#DLM352106), heading and subsection: “imputation return” is replaced by “ICA return” in each place where it appears.
 
-Section 77: “section MF 1(1) of the Income Tax Act 2004 after the end of the imputation year” is replaced by “section OE 3 of the Income Tax Act 2007 after the end of the tax year”.
+[Section 77](../1994/166-tax-administration-act-1994.md#DLM352106): “section MF 1(1) of the Income Tax Act 2004 after the end of the imputation year” is replaced by “section OE 3 of the Income Tax Act 2007 after the end of the tax year”.
 
-Section 77, words after the paragraphs: “imputation year” are replaced by “tax year”.
+[Section 77](../1994/166-tax-administration-act-1994.md#DLM352106), words after the paragraphs: “imputation year” are replaced by “tax year”.
 
 <a id="DLM4335829"></a>
 
-#### [Section 78](../1994/166-tax-administration-act-1994.md#DLM352108)
+#### Section 78
 
-Section 78, heading: “**branch equivalent tax account persons**” is replaced by “**BETA persons**”.
+[Section 78](../1994/166-tax-administration-act-1994.md#DLM352108), heading: “**branch equivalent tax account persons**” is replaced by “**BETA persons**”.
 
-Section 78(1), (4), and (5): “branch equivalent tax account” is replaced by “BETA” in each place where it appears.
+[Section 78(1), (4), and (5)](../1994/166-tax-administration-act-1994.md#DLM352108): “branch equivalent tax account” is replaced by “BETA” in each place where it appears.
 
-Section 78(2)(b): “in accordance with section MF 13 of the Income Tax Act 2004” is replaced by “as described in sections OA 5(5) and OA 6(5) of the Income Tax Act 2007”.
+[Section 78(2)(b)](../1994/166-tax-administration-act-1994.md#DLM352108): “in accordance with section MF 13 of the Income Tax Act 2004” is replaced by “as described in sections OA 5(5) and OA 6(5) of the Income Tax Act 2007”.
 
 <a id="DLM4335830"></a>
 
-#### [New sections 78B to 78F](../1994/166-tax-administration-act-1994.md#DLM1258167)
+#### New sections 78B to 78F
 
-After section 78: insert the following:
+After [section 78](../1994/166-tax-administration-act-1994.md#DLM352108): insert the following:
 
 > #### 78B Applications for tax credits
 >
@@ -114556,53 +114686,53 @@ After section 78: insert the following:
 
 <a id="DLM4335836"></a>
 
-#### [Section 79](../1994/166-tax-administration-act-1994.md#DLM352122)
+#### Section 79
 
-Section 79: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 79](../1994/166-tax-administration-act-1994.md#DLM352122): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335837"></a>
 
-#### [Section 80](../1994/166-tax-administration-act-1994.md#DLM352124)
+#### Section 80
 
-Section 80: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 80](../1994/166-tax-administration-act-1994.md#DLM352124): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335838"></a>
 
-#### [Section 80C](../1994/166-tax-administration-act-1994.md#DLM352140)
+#### Section 80C
 
-Section 80C(1A): “resident withholding income that had insufficient resident withholding tax deducted” is replaced by “resident passive income from which insufficient RWT was withheld”.
+[Section 80C(1A)](../1994/166-tax-administration-act-1994.md#DLM352140): “resident withholding income that had insufficient resident withholding tax deducted” is replaced by “resident passive income from which insufficient RWT was withheld”.
 
 <a id="DLM4335839"></a>
 
-#### [Section 80D](../1994/166-tax-administration-act-1994.md#DLM352149)
+#### Section 80D
 
-Section 80D(1)(c)(iii): “section NC 16 of the Income Tax Act 2004 to furnish the Commissioner with an employer monthly schedule relating to a source deduction payment” is replaced by “section RD 4(2) of the Income Tax Act 2007 to provide to the Commissioner an employer monthly schedule relating to a PAYE income payment”.
+[Section 80D(1)(c)(iii)](../1994/166-tax-administration-act-1994.md#DLM352149): “section NC 16 of the Income Tax Act 2004 to furnish the Commissioner with an employer monthly schedule relating to a source deduction payment” is replaced by “section RD 4(2) of the Income Tax Act 2007 to provide to the Commissioner an employer monthly schedule relating to a PAYE income payment”.
 
 <a id="DLM4335840"></a>
 
-#### [Section 80E](../1994/166-tax-administration-act-1994.md#DLM352158)
+#### Section 80E
 
-Section 80E(2)(c): “source deductions or withholding deductions” is replaced by “tax withheld for PAYE income payments and other income”.
+[Section 80E(2)(c)](../1994/166-tax-administration-act-1994.md#DLM352158): “source deductions or withholding deductions” is replaced by “tax withheld for PAYE income payments and other income”.
 
-Section 80E(2)(ea): “certificate of entitlement has been issued under section KD 5 of the Income Tax Act 2004” is replaced by “notice of entitlement has been given under section 80KD”.
+[Section 80E(2)(ea)](../1994/166-tax-administration-act-1994.md#DLM352158): “certificate of entitlement has been issued under section KD 5 of the Income Tax Act 2004” is replaced by “notice of entitlement has been given under section 80KD”.
 
 <a id="DLM4335841"></a>
 
-#### [Section 80F](../1994/166-tax-administration-act-1994.md#DLM352167)
+#### Section 80F
 
-Section 80F(5): “RWT deduction certificate” is replaced by “RWT withholding certificate”.
+[Section 80F(5)](../1994/166-tax-administration-act-1994.md#DLM352167): “RWT deduction certificate” is replaced by “RWT withholding certificate”.
 
 <a id="DLM4335842"></a>
 
-#### [Section 80H](../1994/166-tax-administration-act-1994.md#DLM352181)
+#### Section 80H
 
-Section 80H(3)(c) and (d): “section MD 1(1A) of the Income Tax Act 2004” is replaced by “section RM 5 of the Income Tax Act 2007” in each place where it appears.
+[Section 80H(3)(c) and (d)](../1994/166-tax-administration-act-1994.md#DLM352181): “section MD 1(1A) of the Income Tax Act 2004” is replaced by “section RM 5 of the Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335843"></a>
 
-#### [New Part 3B](../1994/166-tax-administration-act-1994.md#DLM1264669)
+#### New Part 3B
 
-After section 80I: insert the following:
+After [section 80I](../1994/166-tax-administration-act-1994.md#DLM352404): insert the following:
 
 > ## Part 3B Credits of Tax
 >
@@ -115006,139 +115136,139 @@ After section 80I: insert the following:
 
 <a id="DLM4335884"></a>
 
-#### [Section 81](../1994/166-tax-administration-act-1994.md#DLM352409)
+#### Section 81
 
-Section 81(4)(lb): “section MBA 5 of the Income Tax Act 2004” is replaced by “section RP 18 of the Income Tax Act 2007”.
+[Section 81(4)(lb)](../1994/166-tax-administration-act-1994.md#DLM352409): “section MBA 5 of the Income Tax Act 2004” is replaced by “section RP 18 of the Income Tax Act 2007”.
 
-Section 81(4)(lb): “associated” is replaced by “connected” in each place where it appears.
+[Section 81(4)(lb)](../1994/166-tax-administration-act-1994.md#DLM352409): “associated” is replaced by “connected” in each place where it appears.
 
 <a id="DLM4335885"></a>
 
-#### [Section 83](../1994/166-tax-administration-act-1994.md#DLM352608)
+#### Section 83
 
-Section 83(2): “subpart KD credit” is replaced by “family assistance credit”.
+[Section 83(2)](../1994/166-tax-administration-act-1994.md#DLM352608): “subpart KD credit” is replaced by “family assistance credit”.
 
-Section 83(7), after the definition of **entitlement card**: add the following:
+[Section 83(7)](../1994/166-tax-administration-act-1994.md#DLM352608), after the definition of **entitlement card**: add the following:
 
 > **qualifying person** means a person qualifying for an entitlement under section MC 2 of the Income Tax Act 2007.
 
 <a id="DLM4335889"></a>
 
-#### [Section 84](../1994/166-tax-administration-act-1994.md#DLM352639)
+#### Section 84
 
-Section 84(1)(a) and (4): “subpart KD credit” is replaced by “family assistance credit” in each place where it appears.
+[Section 84(1)(a) and (4)](../1994/166-tax-administration-act-1994.md#DLM352639): “subpart KD credit” is replaced by “family assistance credit” in each place where it appears.
 
-Section 84(6), before the definition of **qualifying person**: insert the following:
+[Section 84(6)](../1994/166-tax-administration-act-1994.md#DLM352639), before the definition of **qualifying person**: insert the following:
 
 > **family assistance credit** means an interim instalment of a family assistance credit
 
-Section 84(6), definition of **qualifying person**: replace by the following:
+[Section 84(6)](../1994/166-tax-administration-act-1994.md#DLM352639), definition of **qualifying person**: replace by the following:
 
 > **qualifying person** means a person who meets the requirements of sections MC 3 to MC 6(a) of the Income Tax Act 2007, and includes a person entitled to a tax credit under section MD 10 or ME 1 of that Act
 
-Section 84(6), definition of **subpart KD credit**: repeal.
+[Section 84(6)](../1994/166-tax-administration-act-1994.md#DLM352639), definition of **subpart KD credit**: repeal.
 
 <a id="DLM4335897"></a>
 
-#### [Section 85F](../1994/166-tax-administration-act-1994.md#DLM352842)
+#### Section 85F
 
-Section 85F(3), definitions of **company** and **large budget screen production grant**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
+[Section 85F(3)](../1994/166-tax-administration-act-1994.md#DLM352842), definitions of **company** and **large budget screen production grant**: “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335900"></a>
 
-#### [Section 85G](../1994/166-tax-administration-act-1994.md#DLM352853)
+#### Section 85G
 
-Section 85G(1)(a), (4)(a) and (b): “subpart KD credit” is replaced by “family assistance credit” in each place where it appears.
+[Section 85G(1)(a), (4)(a) and (b)](../1994/166-tax-administration-act-1994.md#DLM352853): “subpart KD credit” is replaced by “family assistance credit” in each place where it appears.
 
-Section 85G(1)(a): “a specified benefit, or as the case may be, cease to be entitled to”: omit.
+[Section 85G(1)(a)](../1994/166-tax-administration-act-1994.md#DLM352853): “a specified benefit, or as the case may be, cease to be entitled to”: omit.
 
-Section 85G(1)(a): “section KD 6(1) of the Income Tax Act 2004” is replaced by “section 80KN”.
+[Section 85G(1)(a)](../1994/166-tax-administration-act-1994.md#DLM352853): “section KD 6(1) of the Income Tax Act 2004” is replaced by “section 80KN”.
 
-Section 85G(1)(b): “section KD 2 or sections KD 2 and KD 3” is replaced by “sections MD 1, or MD 1 and ME 1”.
+[Section 85G(1)(b)](../1994/166-tax-administration-act-1994.md#DLM352853): “section KD 2 or sections KD 2 and KD 3” is replaced by “sections MD 1, or MD 1 and ME 1”.
 
-Section 85G(1)(c): “section KD 5(10)” is replaced by “section 80KH”.
+[Section 85G(1)(c)](../1994/166-tax-administration-act-1994.md#DLM352853): “section KD 5(10)” is replaced by “section 80KH”.
 
-Section 85G(4): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”.
+[Section 85G(4)](../1994/166-tax-administration-act-1994.md#DLM352853): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”.
 
-Section 85G(6), before the definition of **qualifying person**: insert the following:
+[Section 85G(6)](../1994/166-tax-administration-act-1994.md#DLM352853), before the definition of **qualifying person**: insert the following:
 
 > **family assistance credit** means an interim instalment of a family assistance credit
 
-Section 85G(6), definition of **qualifying person**: replace by the following:
+[Section 85G(6)](../1994/166-tax-administration-act-1994.md#DLM352853), definition of **qualifying person**: replace by the following:
 
 > **qualifying person** means a person who meets the requirements in sections MC 3 to MC 6(a) of the Income Tax Act 2007, and includes a person entitled to a tax credit under section MD 10 or ME 1 of that Act
 
-Section 85G(6), definitions of **specified benefit** and **subpart KD credit**: repeal.
+[Section 85G(6)](../1994/166-tax-administration-act-1994.md#DLM352853), definitions of **specified benefit** and **subpart KD credit**: repeal.
 
 <a id="DLM4335909"></a>
 
-#### [Section 85I](../1994/166-tax-administration-act-1994.md#DLM352881)
+#### Section 85I
 
-Section 85I(3): “section KD 2AB(1) of the Income Tax Act 2004” is replaced by “section MD 11 of the Income Tax Act 2007”.
+[Section 85I(3)](../1994/166-tax-administration-act-1994.md#DLM352881): “section KD 2AB(1) of the Income Tax Act 2004” is replaced by “section MD 11 of the Income Tax Act 2007”.
 
 <a id="DLM4335910"></a>
 
-#### [Section 89C](../1994/166-tax-administration-act-1994.md#DLM353145)
+#### Section 89C
 
-Section 89C(i): replace by the following:
+[Section 89C(i)](../1994/166-tax-administration-act-1994.md#DLM353145): replace by the following:
 
 > - (i) the assessment is made following the failure by a taxpayer to withhold or deduct an amount required to be withheld or deducted by a tax law or to account for an amount withheld or deducted in the manner required by a tax law; or
 
-Section 89C(m): “rebate of income tax under subpart KD of the Income Tax Act 2004” is replaced by “tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007”.
+[Section 89C(m)](../1994/166-tax-administration-act-1994.md#DLM353145): “rebate of income tax under subpart KD of the Income Tax Act 2004” is replaced by “tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007”.
 
 <a id="DLM4335911"></a>
 
-#### [Section 89N](../1994/166-tax-administration-act-1994.md#DLM353314)
+#### Section 89N
 
-Section 89N(1)(c)(iii) and (v): “section OD 8(3) of the Income Tax Act 2004” is replaced by “the 1988 version provisions in subpart YB of the Income Tax Act 2007” in each place where it appears.
+[Section 89N(1)(c)(iii) and (v)](../1994/166-tax-administration-act-1994.md#DLM353314): “section OD 8(3) of the Income Tax Act 2004” is replaced by “the 1988 version provisions in subpart YB of the Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335912"></a>
 
-#### [Section 90](../1994/166-tax-administration-act-1994.md#DLM353323)
+#### Section 90
 
-Section 90(1)(a): “section EZ 32(2) (except the proviso) of the Income Tax Act 2004” is replaced by “section EZ 35(2) (except the proviso) of the Income Tax Act 2007”.
+[Section 90(1)(a)](../1994/166-tax-administration-act-1994.md#DLM353323): “section EZ 32(2) (except the proviso) of the Income Tax Act 2004” is replaced by “section EZ 35(2) (except the proviso) of the Income Tax Act 2007”.
 
-Section 90(1)(b): “section EZ 32(3) of the Income Tax Act 2004” is replaced by “section EZ 35(3) of that Act”.
+[Section 90(1)(b)](../1994/166-tax-administration-act-1994.md#DLM353323): “section EZ 32(3) of the Income Tax Act 2004” is replaced by “section EZ 35(3) of that Act”.
 
-Section 90(1)(c): “section EZ 32(6) (except the proviso) of the Income Tax Act 2004” is replaced by “section EZ 35(6) (except the proviso) of that Act”.
+[Section 90(1)(c)](../1994/166-tax-administration-act-1994.md#DLM353323): “section EZ 32(6) (except the proviso) of the Income Tax Act 2004” is replaced by “section EZ 35(6) (except the proviso) of that Act”.
 
-Section 90(1)(c): “section EZ 32(2)” is replaced by “section EZ 35(2)”.
+[Section 90(1)(c)](../1994/166-tax-administration-act-1994.md#DLM353323): “section EZ 32(2)” is replaced by “section EZ 35(2)”.
 
-Section 90(1)(d): “section EZ 32 of the Income Tax Act 2004” is replaced by “section EZ 35 of that Act”.
+[Section 90(1)(d)](../1994/166-tax-administration-act-1994.md#DLM353323): “section EZ 32 of the Income Tax Act 2004” is replaced by “section EZ 35 of that Act”.
 
-Section 90(1)(e): “section EZ 32(7) of the Income Tax Act 2004” is replaced by “section EZ 35(7) of that Act”.
+[Section 90(1)(e)](../1994/166-tax-administration-act-1994.md#DLM353323): “section EZ 32(7) of the Income Tax Act 2004” is replaced by “section EZ 35(7) of that Act”.
 
-Section 90(1)(f): “section EZ 32(8) of the Income Tax Act 2004” is replaced by “section EZ 35(8) of that Act”.
+[Section 90(1)(f)](../1994/166-tax-administration-act-1994.md#DLM353323): “section EZ 32(8) of the Income Tax Act 2004” is replaced by “section EZ 35(8) of that Act”.
 
-Section 90(1)(j): “section FD 10(4) of the Income Tax Act 2004” is replaced by “sections FM 18 to FM 20 of that Act”.
+[Section 90(1)(j)](../1994/166-tax-administration-act-1994.md#DLM353323): “section FD 10(4) of the Income Tax Act 2004” is replaced by “sections FM 18 to FM 20 of that Act”.
 
-Section 90(1)(j): “section EZ 35” is replaced by “section EZ 38”.
+[Section 90(1)(j)](../1994/166-tax-administration-act-1994.md#DLM353323): “section EZ 35” is replaced by “section EZ 38”.
 
-Section 90(1), proviso: “section EZ 32(2) or (6) of the Income Tax Act 2004” is replaced by “section EZ 35(2) or (6) of that Act”.
+[Section 90(1)](../1994/166-tax-administration-act-1994.md#DLM353323), proviso: “section EZ 32(2) or (6) of the Income Tax Act 2004” is replaced by “section EZ 35(2) or (6) of that Act”.
 
 <a id="DLM4335913"></a>
 
-#### [Section 90AA](../1994/166-tax-administration-act-1994.md#DLM353357)
+#### Section 90AA
 
-Section 90AA(1) and (2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 90AA(1) and (2)](../1994/166-tax-administration-act-1994.md#DLM353357): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335914"></a>
 
-#### [Section 90AC](../1994/166-tax-administration-act-1994.md#DLM353362)
+#### Section 90AC
 
-Section 90AC, words before paragraph (a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 90AC](../1994/166-tax-administration-act-1994.md#DLM353362), words before paragraph (a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 90AC(1)(a) to (g), (i) and (k): “Income Tax Act 2004” is replaced by “that Act” in each place where it appears.
+[Section 90AC(1)(a) to (g), (i) and (k)](../1994/166-tax-administration-act-1994.md#DLM353362): “Income Tax Act 2004” is replaced by “that Act” in each place where it appears.
 
-Section 90AC(1)(j): “section FD 10(4) of the Income Tax Act 2004” is replaced by “sections FM 18 to FM 20 of that Act”.
+[Section 90AC(1)(j)](../1994/166-tax-administration-act-1994.md#DLM353362): “section FD 10(4) of the Income Tax Act 2004” is replaced by “sections FM 18 to FM 20 of that Act”.
 
-Section 90AC(4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 90AC(4)](../1994/166-tax-administration-act-1994.md#DLM353362): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335915"></a>
 
-#### [New sections 90AF and 90AG](../1994/166-tax-administration-act-1994.md#DLM1264811)
+#### New sections 90AF and 90AG
 
-After section 90AE: insert the following:
+After [section 90AE](../1994/166-tax-administration-act-1994.md#DLM353388): insert the following:
 
 > #### 90AF Imputation arrangement to obtain tax advantage
 >
@@ -115178,97 +115308,97 @@ After section 90AE: insert the following:
 
 <a id="DLM4335918"></a>
 
-#### [Section 90A](../1994/166-tax-administration-act-1994.md#DLM353391)
+#### Section 90A
 
-Section 90A(1) and (2): “subpart FG of the Income Tax Act 2004” is replaced by “subpart FE of the Income Tax Act 2007” in each place where it appears.
+[Section 90A(1) and (2)](../1994/166-tax-administration-act-1994.md#DLM353391): “subpart FG of the Income Tax Act 2004” is replaced by “subpart FE of the Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335919"></a>
 
-#### [Section 91](../1994/166-tax-administration-act-1994.md#DLM353604)
+#### Section 91
 
-Section 91(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 91(1)](../1994/166-tax-administration-act-1994.md#DLM353604): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335920"></a>
 
-#### [Section 91AA](../1994/166-tax-administration-act-1994.md#DLM353614)
+#### Section 91AA
 
-Section 91AA(2)(a): “section CW 49 of the Income Tax Act 2004” is replaced by “section CW 61 of the Income Tax Act 2007”.
+[Section 91AA(2)(a)](../1994/166-tax-administration-act-1994.md#DLM353614): “section CW 49 of the Income Tax Act 2004” is replaced by “section CW 61 of the Income Tax Act 2007”.
 
 <a id="DLM4335921"></a>
 
-#### [Section 91AAB](../1994/166-tax-administration-act-1994.md#DLM353626)
+#### Section 91AAB
 
-Section 91AAB(1): “sections DO 4B to DO 4E of the Income Tax Act 2004” is replaced by “sections DO 5 to DO 9 of the Income Tax Act 2007”.
+[Section 91AAB(1)](../1994/166-tax-administration-act-1994.md#DLM353626): “sections DO 4B to DO 4E of the Income Tax Act 2004” is replaced by “sections DO 5 to DO 9 of the Income Tax Act 2007”.
 
-Section 91AAB(1)(b): “schedule 11, column 1 of the Income Tax Act 2004” is replaced by “schedule 12, column 1 of that Act”.
+[Section 91AAB(1)(b)](../1994/166-tax-administration-act-1994.md#DLM353626): “schedule 11, column 1 of the Income Tax Act 2004” is replaced by “schedule 12, column 1 of that Act”.
 
 <a id="DLM4335922"></a>
 
-#### [Section 91AAC](../1994/166-tax-administration-act-1994.md#DLM353632)
+#### Section 91AAC
 
-Section 91AAC heading and subsection (1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 91AAC](../1994/166-tax-administration-act-1994.md#DLM353632) heading and subsection (1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335923"></a>
 
-#### [Section 91AAD](../1994/166-tax-administration-act-1994.md#DLM353636)
+#### Section 91AAD
 
-Section 91AAD(1), (5) and (6): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 91AAD(1), (5) and (6)](../1994/166-tax-administration-act-1994.md#DLM353636): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335924"></a>
 
-#### [Section 91AAE](../1994/166-tax-administration-act-1994.md#DLM353638)
+#### Section 91AAE
 
-Section 91AAE(1) and (2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 91AAE(1) and (2)](../1994/166-tax-administration-act-1994.md#DLM353638): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335925"></a>
 
-#### [Section 91AAF](../1994/166-tax-administration-act-1994.md#DLM353642)
+#### Section 91AAF
 
-Section 91AAF(1) and (4)(b): “section EE 25B, EE 25C, EE 25E, or EZ 21B of the Income Tax Act 2004” is replaced by “section EE 27, EE 28, EE 30, or EZ 23 of the Income Tax Act 2007” in each place where it appears.
+[Section 91AAF(1) and (4)(b)](../1994/166-tax-administration-act-1994.md#DLM353642): “section EE 25B, EE 25C, EE 25E, or EZ 21B of the Income Tax Act 2004” is replaced by “section EE 27, EE 28, EE 30, or EZ 23 of the Income Tax Act 2007” in each place where it appears.
 
-Section 91AAF(5): “section EE 25B, EE 25C, or EE 25E of the Income Tax Act 2004” is replaced by “section EE 27, EE 28, or EE 30 of the Income Tax Act 2007”.
+[Section 91AAF(5)](../1994/166-tax-administration-act-1994.md#DLM353642): “section EE 25B, EE 25C, or EE 25E of the Income Tax Act 2004” is replaced by “section EE 27, EE 28, or EE 30 of the Income Tax Act 2007”.
 
 <a id="DLM4335926"></a>
 
-#### [Section 91AAG](../1994/166-tax-administration-act-1994.md#DLM353648)
+#### Section 91AAG
 
-Section 91AAG(3)(a): “section EE 25B” is replaced by “section EE 27 of the Income Tax Act 2007”.
+[Section 91AAG(3)(a)](../1994/166-tax-administration-act-1994.md#DLM353648): “section EE 25B” is replaced by “section EE 27 of the Income Tax Act 2007”.
 
-Section 91AAG(3)(b): “section EE 25C” is replaced by “section EE 28 of that Act”.
+[Section 91AAG(3)(b)](../1994/166-tax-administration-act-1994.md#DLM353648): “section EE 25C” is replaced by “section EE 28 of that Act”.
 
-Section 91AAG(3)(c): “section EE 25E” is replaced by “section EE 30 of that Act”.
+[Section 91AAG(3)(c)](../1994/166-tax-administration-act-1994.md#DLM353648): “section EE 25E” is replaced by “section EE 30 of that Act”.
 
-Section 91AAG(4)(b): “schedule 11 or schedule 11B of the Income Tax Act 2004” is replaced by “schedule 11 or 12 of the Income Tax Act 2007”.
+[Section 91AAG(4)(b)](../1994/166-tax-administration-act-1994.md#DLM353648): “schedule 11 or schedule 11B of the Income Tax Act 2004” is replaced by “schedule 11 or 12 of the Income Tax Act 2007”.
 
 <a id="DLM4335927"></a>
 
-#### [Section 91AAH](../1994/166-tax-administration-act-1994.md#DLM353656)
+#### Section 91AAH
 
-Section 91AAH(2)(a): “schedule 11 of the Income Tax Act 2004” is replaced by “schedule 12 of the Income Tax Act 2007”.
+[Section 91AAH(2)(a)](../1994/166-tax-administration-act-1994.md#DLM353656): “schedule 11 of the Income Tax Act 2004” is replaced by “schedule 12 of the Income Tax Act 2007”.
 
 <a id="DLM4335928"></a>
 
-#### [Section 91AAN](../1994/166-tax-administration-act-1994.md#DLM353672)
+#### Section 91AAN
 
-Section 91AAN(1): “section DB 37 of the Income Tax Act 2004” is replaced by “section DB 46 of the Income Tax Act 2007”.
+[Section 91AAN(1)](../1994/166-tax-administration-act-1994.md#DLM353672): “section DB 37 of the Income Tax Act 2004” is replaced by “section DB 46 of the Income Tax Act 2007”.
 
-Section 91AAN(2): “schedule 6B, part A of the Income Tax Act 2004” is replaced by “schedule 19, part A of the Income Tax Act 2007”.
+[Section 91AAN(2)](../1994/166-tax-administration-act-1994.md#DLM353672): “schedule 6B, part A of the Income Tax Act 2004” is replaced by “schedule 19, part A of the Income Tax Act 2007”.
 
-Section 91AAN(2): “section DB 37(4)(c) of that Act” is replaced by “section DB 46(4)(c) of that Act”.
+[Section 91AAN(2)](../1994/166-tax-administration-act-1994.md#DLM353672): “section DB 37(4)(c) of that Act” is replaced by “section DB 46(4)(c) of that Act”.
 
-Section 91AAN(2)(a): “column 1 of schedule 11 of the Income Tax Act 2004” is replaced by “schedule 12, column 1 of that Act”.
+[Section 91AAN(2)(a)](../1994/166-tax-administration-act-1994.md#DLM353672): “column 1 of schedule 11 of the Income Tax Act 2004” is replaced by “schedule 12, column 1 of that Act”.
 
-Section 91AAN(2)(b): “column 2 of schedule 11 of the Income Tax Act 2004” is replaced by “schedule 12, column 2 of that Act”.
+[Section 91AAN(2)(b)](../1994/166-tax-administration-act-1994.md#DLM353672): “column 2 of schedule 11 of the Income Tax Act 2004” is replaced by “schedule 12, column 2 of that Act”.
 
-Section 91AAN(3)(b): “schedule 6B of the Income Tax Act 2004” is replaced by “schedule 19 of the Income Tax Act 2007”.
+[Section 91AAN(3)(b)](../1994/166-tax-administration-act-1994.md#DLM353672): “schedule 6B of the Income Tax Act 2004” is replaced by “schedule 19 of the Income Tax Act 2007”.
 
 <a id="DLM4335929"></a>
 
-#### [Section 91C](../1994/166-tax-administration-act-1994.md#DLM353688)
+#### Section 91C
 
-Section 91C(1)(eb): “except to the extent to which the matter in question is or could be” is replaced by “on an application to which section ZA 4(1)(a)(i) of the Income Tax Act 2007 applies, except to the extent to which the matter in question is or could be”.
+[Section 91C(1)(eb)](../1994/166-tax-administration-act-1994.md#DLM353688): “except to the extent to which the matter in question is or could be” is replaced by “on an application to which section ZA 4(1)(a)(i) of the Income Tax Act 2007 applies, except to the extent to which the matter in question is or could be”.
 
-Section 91C(1)(eb): insert the following:
+[Section 91C(1)(eb)](../1994/166-tax-administration-act-1994.md#DLM353688): insert the following:
 
 > - (ec) the Income Tax Act 2007, except to the extent to which the matter in question is or could be the subject of a determination of the Commissioner under—
 >   - (i) sections 90 or 90AC in relation to a financial arrangement; or
@@ -115278,21 +115408,21 @@ Section 91C(1)(eb): insert the following:
 >   - (v) any of sections 91AAF to 91AAM in relation to depreciation; or
 >   - (vi) section EA 3(8) of the Income Tax Act 2007 in relation to accrual expenditure; or
 
-Section 91C(1)(f)(ii): “regulation 5(1A) of the Income Tax (Withholding Payments) Regulations 1979 (which relates to exemption certificates for non-resident contractors) or any successor to that regulation” is replaced by “section RD 24 of the Income Tax Act 2007”.
+[Section 91C(1)(f)(ii)](../1994/166-tax-administration-act-1994.md#DLM353688): “regulation 5(1A) of the Income Tax (Withholding Payments) Regulations 1979 (which relates to exemption certificates for non-resident contractors) or any successor to that regulation” is replaced by “section RD 24 of the Income Tax Act 2007”.
 
 <a id="DLM4335930"></a>
 
-#### [Section 91E](../1994/166-tax-administration-act-1994.md#DLM353834)
+#### Section 91E
 
-Section 91E(4A): “section FB 2 or GD 13 of the Income Tax Act 2004” is replaced by “sections GC 6 to GC 14 or YD 5 of the Income Tax Act 2007”.
+[Section 91E(4A)](../1994/166-tax-administration-act-1994.md#DLM353834): “section FB 2 or GD 13 of the Income Tax Act 2004” is replaced by “sections GC 6 to GC 14 or YD 5 of the Income Tax Act 2007”.
 
 <a id="DLM4335931"></a>
 
-#### [Section 92](../1994/166-tax-administration-act-1994.md#DLM354189)
+#### Section 92
 
-Section 92(5)(a): “rebate of income tax allowed under subpart KD of the Income Tax Act 2004” is replaced by “tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007”.
+[Section 92(5)(a)](../1994/166-tax-administration-act-1994.md#DLM354189): “rebate of income tax allowed under subpart KD of the Income Tax Act 2004” is replaced by “tax credit identified in subparts MA to MF and MZ of the Income Tax Act 2007”.
 
-Section 92(5)(b): “rebate” is replaced by “tax credit”.
+[Section 92(5)(b)](../1994/166-tax-administration-act-1994.md#DLM354189): “rebate” is replaced by “tax credit”.
 
 Section 92: add the following:
 
@@ -115300,9 +115430,9 @@ Section 92: add the following:
 
 <a id="DLM4335932"></a>
 
-#### [New sections 92AA and 92AB](../1994/166-tax-administration-act-1994.md#DLM354421)
+#### New sections 92AA and 92AB
 
-Section 92AA: replace by the following:
+[Section 92AA](../1994/166-tax-administration-act-1994.md#DLM354421): replace by the following:
 
 > #### 92AA Assessment for tax credits under Part M of Income Tax Act 2007
 >
@@ -115330,17 +115460,17 @@ Section 92AA: replace by the following:
 
 <a id="DLM4335935"></a>
 
-#### [Section 93](../1994/166-tax-administration-act-1994.md#DLM354434)
+#### Section 93
 
-Section 93, heading, subsections (1), and (2)(a) and (b): “fringe benefit tax” is replaced by “FBT” in each place where it appears.
+[Section 93](../1994/166-tax-administration-act-1994.md#DLM354434), heading, subsections (1), and (2)(a) and (b): “fringe benefit tax” is replaced by “FBT” in each place where it appears.
 
-Section 93(3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 93(3)](../1994/166-tax-administration-act-1994.md#DLM354434): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335936"></a>
 
-#### [New sections 93B and 93C](../1994/166-tax-administration-act-1994.md#DLM1264858)
+#### New sections 93B and 93C
 
-After section 93: insert the following:
+After [section 93](../1994/166-tax-administration-act-1994.md#DLM354434): insert the following:
 
 > #### 93B Trustee income: Commissioner’s power to assess
 >
@@ -115367,125 +115497,125 @@ After section 93: insert the following:
 
 <a id="DLM4335939"></a>
 
-#### [Section 94](../1994/166-tax-administration-act-1994.md#DLM354445)
+#### Section 94
 
-Section 94(1): “section HG 12 of the Income Tax Act 2004” is replaced by “section HA 42 of the Income Tax Act 2007”.
+[Section 94(1)](../1994/166-tax-administration-act-1994.md#DLM354445): “section HG 12 of the Income Tax Act 2004” is replaced by “section HA 42 of the Income Tax Act 2007”.
 
-Section 94(3): replace by the following:
+[Section 94(3)](../1994/166-tax-administration-act-1994.md#DLM354445): replace by the following:
 
 > (3) An assessment made under subsection (1) is subject to challenge in the same manner as an assessment of income tax imposed under section BB 1 of the Income Tax Act 2007, and Part 8A of this Act applies accordingly.
 
 <a id="DLM4335940"></a>
 
-#### [Section 95](../1994/166-tax-administration-act-1994.md#DLM354464)
+#### Section 95
 
-Section 95(1): “section IZ 2 of the Income Tax Act 2004” is replaced by “section RZ 9 of the Income Tax Act 2007”.
+[Section 95(1)](../1994/166-tax-administration-act-1994.md#DLM354464): “section IZ 2 of the Income Tax Act 2004” is replaced by “section RZ 9 of the Income Tax Act 2007”.
 
-Section 95(3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 95(3)](../1994/166-tax-administration-act-1994.md#DLM354464): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335941"></a>
 
-#### [Section 97](../1994/166-tax-administration-act-1994.md#DLM354481)
+#### Section 97
 
-Section 97(4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 97(4)](../1994/166-tax-administration-act-1994.md#DLM354481): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335942"></a>
 
-#### [Section 97B](../1994/166-tax-administration-act-1994.md#DLM354490)
+#### Section 97B
 
-Section 97B(4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 97B(4)](../1994/166-tax-administration-act-1994.md#DLM354490): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335943"></a>
 
-#### [Section 98](../1994/166-tax-administration-act-1994.md#DLM354493)
+#### Section 98
 
-Section 98, heading, subsections (1), and (2)(a) and (b): “specified superannuation contribution withholding tax” is replaced by “ESCT” in each place where it appears.
+[Section 98](../1994/166-tax-administration-act-1994.md#DLM354493), heading, subsections (1), and (2)(a) and (b): “specified superannuation contribution withholding tax” is replaced by “ESCT” in each place where it appears.
 
-Section 98(1): “section NE 2 of the Income Tax Act 2004, make an assessment of the amount of the specified superannuation contribution” is replaced by “section RD 67 of the Income Tax Act 2007, make an assessment of the amount of the employer’s superannuation contribution”.
+[Section 98(1)](../1994/166-tax-administration-act-1994.md#DLM354493): “section NE 2 of the Income Tax Act 2004, make an assessment of the amount of the specified superannuation contribution” is replaced by “section RD 67 of the Income Tax Act 2007, make an assessment of the amount of the employer’s superannuation contribution”.
 
-Section 98(3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 98(3)](../1994/166-tax-administration-act-1994.md#DLM354493): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335944"></a>
 
-#### [Section 99](../1994/166-tax-administration-act-1994.md#DLM354603)
+#### Section 99
 
-Section 99, heading: “**resident withholding tax deductions**” is replaced by “**RWT**”.
+[Section 99](../1994/166-tax-administration-act-1994.md#DLM354603), heading: “**resident withholding tax deductions**” is replaced by “**RWT**”.
 
-Section 99(2)(a): “resident withholding income” is replaced by “resident passive income”.
+[Section 99(2)(a)](../1994/166-tax-administration-act-1994.md#DLM354603): “resident withholding income” is replaced by “resident passive income”.
 
-Section 99(3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 99(3)](../1994/166-tax-administration-act-1994.md#DLM354603): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335945"></a>
 
-#### [Section 100](../1994/166-tax-administration-act-1994.md#DLM354615)
+#### Section 100
 
-Section 100, heading, subsections (1), and (3)(a) and (b): “non-resident withholding tax” is replaced by “NRWT” in each place where it appears.
+[Section 100](../1994/166-tax-administration-act-1994.md#DLM354615), heading, subsections (1), and (3)(a) and (b): “non-resident withholding tax” is replaced by “NRWT” in each place where it appears.
 
-Section 100(1): “section NG 2 of the Income Tax Act 2004” is replaced by “section RF 3 of the Income Tax Act 2007”.
+[Section 100(1)](../1994/166-tax-administration-act-1994.md#DLM354615): “section NG 2 of the Income Tax Act 2004” is replaced by “section RF 3 of the Income Tax Act 2007”.
 
-Section 100(1): “non-resident withholding income” is replaced by “non-resident passive income”.
+[Section 100(1)](../1994/166-tax-administration-act-1994.md#DLM354615): “non-resident withholding income” is replaced by “non-resident passive income”.
 
-Section 100(2): “subpart NG of the Income Tax Act 2004” is replaced by “subpart RF of the Income Tax Act 2007”.
+[Section 100(2)](../1994/166-tax-administration-act-1994.md#DLM354615): “subpart NG of the Income Tax Act 2004” is replaced by “subpart RF of the Income Tax Act 2007”.
 
-Section 100(4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 100(4)](../1994/166-tax-administration-act-1994.md#DLM354615): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335946"></a>
 
-#### [Section 101](../1994/166-tax-administration-act-1994.md#DLM354627)
+#### Section 101
 
-Section 101(1) and (3): “section ME 9 of the Income Tax Act 2004” is replaced by “sections OB 65 to OB 67 of the Income Tax Act 2007” in each place where it appears.
+[Section 101(1) and (3)](../1994/166-tax-administration-act-1994.md#DLM354627): “section ME 9 of the Income Tax Act 2004” is replaced by “sections OB 65 to OB 67 of the Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335947"></a>
 
-#### [Section 101B](../1994/166-tax-administration-act-1994.md#DLM354638)
+#### Section 101B
 
-Section 101B heading and subsections (1), (2), and (3): “additional income tax” is replaced by “imputation additional tax” in each place where it appears.
+[Section 101B](../1994/166-tax-administration-act-1994.md#DLM354638) heading and subsections (1), (2), and (3): “additional income tax” is replaced by “imputation additional tax” in each place where it appears.
 
-Section 101B(1) and (3): “section ME 9C of the Income Tax Act 2004” is replaced by “section OB 72 of the Income Tax Act 2007” in each place where it appears.
+[Section 101B(1) and (3)](../1994/166-tax-administration-act-1994.md#DLM354638): “section ME 9C of the Income Tax Act 2004” is replaced by “section OB 72 of the Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4335948"></a>
 
-#### [Section 102](../1994/166-tax-administration-act-1994.md#DLM354640)
+#### Section 102
 
-Section 102, heading and subsections (1), and (2)(a) and (b): “dividend withholding payment” is replaced by “FDP” in each place where it appears.
+[Section 102](../1994/166-tax-administration-act-1994.md#DLM354640), heading and subsections (1), and (2)(a) and (b): “dividend withholding payment” is replaced by “FDP” in each place where it appears.
 
-Section 102(1): “section NH 1 of the Income Tax Act 2004” is replaced by “section RG 3 of the Income Tax Act 2007”.
+[Section 102(1)](../1994/166-tax-administration-act-1994.md#DLM354640): “section NH 1 of the Income Tax Act 2004” is replaced by “section RG 3 of the Income Tax Act 2007”.
 
-Section 102(1)(a): “foreign withholding payment dividend” is replaced by “foreign dividend”.
+[Section 102(1)(a)](../1994/166-tax-administration-act-1994.md#DLM354640): “foreign withholding payment dividend” is replaced by “foreign dividend”.
 
-Section 102(3): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 102(3)](../1994/166-tax-administration-act-1994.md#DLM354640): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335949"></a>
 
-#### [Section 103](../1994/166-tax-administration-act-1994.md#DLM354649)
+#### Section 103
 
-Section 103, heading and subsections (1), and (3)(a) and (b): “further dividend withholding payment” is replaced by “further FDP” in each place where it appears.
+[Section 103](../1994/166-tax-administration-act-1994.md#DLM354649), heading and subsections (1), and (3)(a) and (b): “further dividend withholding payment” is replaced by “further FDP” in each place where it appears.
 
-Section 103(1): “section MG 9 of the Income Tax Act 2004” is replaced by “sections OC 30 to OC 32 of the Income Tax Act 2007”.
+[Section 103(1)](../1994/166-tax-administration-act-1994.md#DLM354649): “section MG 9 of the Income Tax Act 2004” is replaced by “sections OC 30 to OC 32 of the Income Tax Act 2007”.
 
 <a id="DLM4335950"></a>
 
-#### [Section 103A](../1994/166-tax-administration-act-1994.md#DLM354657)
+#### Section 103A
 
-Section 103A, heading and subsections (1), (2), and (4)(b): “dividend withholding payment” is replaced by “FDP” in each place where it appears.
+[Section 103A](../1994/166-tax-administration-act-1994.md#DLM354657), heading and subsections (1), (2), and (4)(b): “dividend withholding payment” is replaced by “FDP” in each place where it appears.
 
-Section 103A(1): “section MI 10 of the Income Tax Act 2004” is replaced by “section OD 23 of the Income Tax Act 2007”.
+[Section 103A(1)](../1994/166-tax-administration-act-1994.md#DLM354657): “section MI 10 of the Income Tax Act 2004” is replaced by “section OD 23 of the Income Tax Act 2007”.
 
-Section 103A(4)(a): “deduct a dividend withholding payment” is replaced by “pay FDP”.
+[Section 103A(4)(a)](../1994/166-tax-administration-act-1994.md#DLM354657): “deduct a dividend withholding payment” is replaced by “pay FDP”.
 
 <a id="DLM4335951"></a>
 
-#### [Section 104](../1994/166-tax-administration-act-1994.md#DLM354662)
+#### Section 104
 
-Section 104, heading and subsections (1), (2), and (3)(a) and (b): “dividend withholding payment” is replaced by “FDP” in each place where it appears.
+[Section 104](../1994/166-tax-administration-act-1994.md#DLM354662), heading and subsections (1), (2), and (3)(a) and (b): “dividend withholding payment” is replaced by “FDP” in each place where it appears.
 
-Section 104(4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 104(4)](../1994/166-tax-administration-act-1994.md#DLM354662): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335952"></a>
 
-#### [New section 104B](../1994/166-tax-administration-act-1994.md#DLM1261623)
+#### New section 104B
 
-After section 104: insert the following:
+After [section 104](../1994/166-tax-administration-act-1994.md#DLM354662): insert the following:
 
 > #### 104B Determination of credits and debits in memorandum accounts
 >
@@ -115518,175 +115648,175 @@ After section 104: insert the following:
 
 <a id="DLM4335960"></a>
 
-#### [Section 108](../1994/166-tax-administration-act-1994.md#DLM354691)
+#### Section 108
 
-Section 108, after subsection (3): insert the following:
+[Section 108](../1994/166-tax-administration-act-1994.md#DLM354691), after subsection (3): insert the following:
 
 > (3B) The Commissioner may amend an assessment or a determination to give effect to section LA 6(3) of the Income Tax Act 2007 despite the time bar.
 
 <a id="DLM4335961"></a>
 
-#### [Section 113B](../1994/166-tax-administration-act-1994.md#DLM354951)
+#### Section 113B
 
-Section 113B(1)(c): “section CD 30(2) of the Income Tax Act 2004” is replaced by “CD 41(2) of the Income Tax Act 2007”.
+[Section 113B(1)(c)](../1994/166-tax-administration-act-1994.md#DLM354951): “section CD 30(2) of the Income Tax Act 2004” is replaced by “CD 41(2) of the Income Tax Act 2007”.
 
-Section 113B(2): “dividend withholding payment credit” is replaced by “FDP credit”.
+[Section 113B(2)](../1994/166-tax-administration-act-1994.md#DLM354951): “dividend withholding payment credit” is replaced by “FDP credit”.
 
 <a id="DLM4335962"></a>
 
-#### [Section 113C](../1994/166-tax-administration-act-1994.md#DLM354953)
+#### Section 113C
 
-Section 113C(1)(a): “section CD 13 of the Income Tax Act 2004” is replaced by “section CD 21 of the Income Tax Act 2007”.
+[Section 113C(1)(a)](../1994/166-tax-administration-act-1994.md#DLM354953): “section CD 13 of the Income Tax Act 2004” is replaced by “section CD 21 of the Income Tax Act 2007”.
 
-Section 113C(1)(d)(i): “section CD 28(13) of the Income Tax Act 2004” is replaced by “section CD 39(13) of that Act”.
+[Section 113C(1)(d)(i)](../1994/166-tax-administration-act-1994.md#DLM354953): “section CD 28(13) of the Income Tax Act 2004” is replaced by “section CD 39(13) of that Act”.
 
-Section 113C(1)(d)(ii): “section CD 39(11) of the Income Tax Act 2004” is replaced by “section CD 50(11) of that Act”.
+[Section 113C(1)(d)(ii)](../1994/166-tax-administration-act-1994.md#DLM354953): “section CD 39(11) of the Income Tax Act 2004” is replaced by “section CD 50(11) of that Act”.
 
-Section 113C(2): “sections CD 28(13) and CD 39(11) of the Income Tax Act 2004” is replaced by “sections CD 39(13) and CD 50(11) of the Income Tax Act 2007”.
+[Section 113C(2)](../1994/166-tax-administration-act-1994.md#DLM354953): “sections CD 28(13) and CD 39(11) of the Income Tax Act 2004” is replaced by “sections CD 39(13) and CD 50(11) of the Income Tax Act 2007”.
 
 <a id="DLM4335963"></a>
 
-#### [Section 119](../1994/166-tax-administration-act-1994.md#DLM354968)
+#### Section 119
 
-Section 119(1)(d): “section MB 6 of the Income Tax Act 2004” is replaced by “section RC 7 of the Income Tax Act 2007”.
+[Section 119(1)(d)](../1994/166-tax-administration-act-1994.md#DLM354968): “section MB 6 of the Income Tax Act 2004” is replaced by “section RC 7 of the Income Tax Act 2007”.
 
-Section 119(1)(e): “sections MB 6(5) and MB 17(5) of the Income Tax Act 2004” is replaced by “sections RC 7 and RC 18(5) of that Act”.
+[Section 119(1)(e)](../1994/166-tax-administration-act-1994.md#DLM354968): “sections MB 6(5) and MB 17(5) of the Income Tax Act 2004” is replaced by “sections RC 7 and RC 18(5) of that Act”.
 
-Section 119(2)(b): “sections HK 26(2), HK 26(3), LC 1, LC 4, and LC 5 of the Income Tax Act 2004” is replaced by “sections HD 29(3), LJ 1, LK 1, and LK 6 of the Income Tax Act 2007”.
+[Section 119(2)(b)](../1994/166-tax-administration-act-1994.md#DLM354968): “sections HK 26(2), HK 26(3), LC 1, LC 4, and LC 5 of the Income Tax Act 2004” is replaced by “sections HD 29(3), LJ 1, LK 1, and LK 6 of the Income Tax Act 2007”.
 
 <a id="DLM4335964"></a>
 
-#### [Section 120A](../1994/166-tax-administration-act-1994.md#DLM354989)
+#### Section 120A
 
-Section 120A(3): “deducts resident withholding tax or non-resident withholding tax” is replaced by “withholds RWT or NRWT”.
+[Section 120A(3)](../1994/166-tax-administration-act-1994.md#DLM354989): “deducts resident withholding tax or non-resident withholding tax” is replaced by “withholds RWT or NRWT”.
 
 <a id="DLM4335965"></a>
 
-#### [Section 120C](../1994/166-tax-administration-act-1994.md#DLM354996)
+#### Section 120C
 
-Section 120C(1), definition of **date interest starts**, paragraphs (b) and (d): “fringe benefit tax” is replaced by “FBT” in each place where it appears.
+[Section 120C(1)](../1994/166-tax-administration-act-1994.md#DLM354996), definition of **date interest starts**, paragraphs (b) and (d): “fringe benefit tax” is replaced by “FBT” in each place where it appears.
 
-Section 120C(1), definition of **date interest starts**, paragraph (b)(v)(A): “section MB 17(2) or MB 17(3), as applicable” is replaced by “section RC 18(3) of the Income Tax Act 2007”.
+[Section 120C(1)](../1994/166-tax-administration-act-1994.md#DLM354996), definition of **date interest starts**, paragraph (b)(v)(A): “section MB 17(2) or MB 17(3), as applicable” is replaced by “section RC 18(3) of the Income Tax Act 2007”.
 
-Section 120C(1), definition of **date interest starts**, paragraph (e): “subpart MBA of the Income Tax Act 2004” is replaced by “sections RP 17 to RP 21 of the Income Tax Act 2007”.
+[Section 120C(1)](../1994/166-tax-administration-act-1994.md#DLM354996), definition of **date interest starts**, paragraph (e): “subpart MBA of the Income Tax Act 2004” is replaced by “sections RP 17 to RP 21 of the Income Tax Act 2007”.
 
-Section 120C(1), definition of **date interest starts**, paragraph (e): “section MBA 5(3)” is replaced by “section RP 18(5) of that Act”.
+[Section 120C(1)](../1994/166-tax-administration-act-1994.md#DLM354996), definition of **date interest starts**, paragraph (e): “section MBA 5(3)” is replaced by “section RP 18(5) of that Act”.
 
-Section 120C(1), definition of **date interest starts**, paragraph (f)(i): “section MB 5” is replaced by “section RC 6”.
+[Section 120C(1)](../1994/166-tax-administration-act-1994.md#DLM354996), definition of **date interest starts**, paragraph (f)(i): “section MB 5” is replaced by “section RC 6”.
 
-Section 120C(1), definition of **date interest starts**, paragraph (f)(ii): “section MC 1” is replaced by “section RA 13”.
+[Section 120C(1)](../1994/166-tax-administration-act-1994.md#DLM354996), definition of **date interest starts**, paragraph (f)(ii): “section MC 1” is replaced by “section RA 13”.
 
-Section 120C(1), definition of **tax paid**, paragraphs (b) and (c): “subpart MBA of the Income Tax Act 2004” is replaced by “sections RP 17 to RP 21 of the Income Tax Act 2007” in each place where it appears.
+[Section 120C(1)](../1994/166-tax-administration-act-1994.md#DLM354996), definition of **tax paid**, paragraphs (b) and (c): “subpart MBA of the Income Tax Act 2004” is replaced by “sections RP 17 to RP 21 of the Income Tax Act 2007” in each place where it appears.
 
-Section 120C(1), definition of **tax payable**: “a deduction of tax that must be made” is replaced by “an amount of tax that must be withheld or deducted”.
+[Section 120C(1)](../1994/166-tax-administration-act-1994.md#DLM354996), definition of **tax payable**: “a deduction of tax that must be made” is replaced by “an amount of tax that must be withheld or deducted”.
 
 <a id="DLM4335974"></a>
 
-#### [Section 120D](../1994/166-tax-administration-act-1994.md#DLM355139)
+#### Section 120D
 
-Section 120D(4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 120D(4)](../1994/166-tax-administration-act-1994.md#DLM355139): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335975"></a>
 
-#### [Section 120EA](../1994/166-tax-administration-act-1994.md#DLM355148)
+#### Section 120EA
 
-Section 120EA: “section EY 42(1) of the Income Tax Act 2004” is replaced by “section EY 43(1) of the Income Tax Act 2007”.
+[Section 120EA](../1994/166-tax-administration-act-1994.md#DLM355148): “section EY 42(1) of the Income Tax Act 2004” is replaced by “section EY 43(1) of the Income Tax Act 2007”.
 
 <a id="DLM4335976"></a>
 
-#### [Section 120KB](../1994/166-tax-administration-act-1994.md#DLM355312)
+#### Section 120KB
 
-Section 120KB(2): “section MB 8 of the Income Tax Act 2004” is replaced by “section RC 9 of the Income Tax Act 2007”.
+[Section 120KB(2)](../1994/166-tax-administration-act-1994.md#DLM355312): “section MB 8 of the Income Tax Act 2004” is replaced by “section RC 9 of the Income Tax Act 2007”.
 
-Section 120KB(3): “section MB 7 of the Income Tax Act 2004” is replaced by “section RC 8 of the Income Tax Act 2007”.
+[Section 120KB(3)](../1994/166-tax-administration-act-1994.md#DLM355312): “section MB 7 of the Income Tax Act 2004” is replaced by “section RC 8 of the Income Tax Act 2007”.
 
-Section 120KB(4): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 120KB(4)](../1994/166-tax-administration-act-1994.md#DLM355312): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
-Section 120KB(4)(a): “section KD 4(2)(c) of the Income Tax Act 2004” is replaced by “section MF 6(2) of that Act”.
+[Section 120KB(4)(a)](../1994/166-tax-administration-act-1994.md#DLM355312): “section KD 4(2)(c) of the Income Tax Act 2004” is replaced by “section MF 6(2) of that Act”.
 
-Section 120KB(4)(b): “section KD 4(2)(d) of the Income Tax Act 2004” is replaced by “section LA 4(1) of that Act”.
+[Section 120KB(4)(b)](../1994/166-tax-administration-act-1994.md#DLM355312): “section KD 4(2)(d) of the Income Tax Act 2004” is replaced by “section LA 4(1) of that Act”.
 
 <a id="DLM4335977"></a>
 
-#### [Section 120KC](../1994/166-tax-administration-act-1994.md#DLM355313)
+#### Section 120KC
 
-Section 120KC(1)(a): “section MB 8(8)(a) of the Income Tax Act 2004” is replaced by “section RC 9(9)(a) of the Income Tax Act 2007”.
+[Section 120KC(1)(a)](../1994/166-tax-administration-act-1994.md#DLM355313): “section MB 8(8)(a) of the Income Tax Act 2004” is replaced by “section RC 9(9)(a) of the Income Tax Act 2007”.
 
-Section 120KC(1)(b): “section MB 8(8)(b)” is replaced by “section RC 9(9)(b) of that Act”.
+[Section 120KC(1)(b)](../1994/166-tax-administration-act-1994.md#DLM355313): “section MB 8(8)(b)” is replaced by “section RC 9(9)(b) of that Act”.
 
-Section 120KC(1)(c): “section MB 8(8)(c)” is replaced by “section RC 9(9)(c) of that Act”.
+[Section 120KC(1)(c)](../1994/166-tax-administration-act-1994.md#DLM355313): “section MB 8(8)(c)” is replaced by “section RC 9(9)(c) of that Act”.
 
-Section 120KC(2): “schedule 13, part A of the Income Tax Act 2004” is replaced by “schedule 3, part A of the Income Tax Act 2007”.
+[Section 120KC(2)](../1994/166-tax-administration-act-1994.md#DLM355313): “schedule 13, part A of the Income Tax Act 2004” is replaced by “schedule 3, part A of the Income Tax Act 2007”.
 
 <a id="DLM4335978"></a>
 
-#### [Section 120KD](../1994/166-tax-administration-act-1994.md#DLM355314)
+#### Section 120KD
 
-Section 120KD(1) and (2): “schedule 13, part B of the Income Tax Act 2004” is replaced by “schedule 3, part B of the Income Tax Act 2007” in each place where it appears.
+[Section 120KD(1) and (2)](../1994/166-tax-administration-act-1994.md#DLM355314): “schedule 13, part B of the Income Tax Act 2004” is replaced by “schedule 3, part B of the Income Tax Act 2007” in each place where it appears.
 
-Section 120KD(1): “sections MB 20 to MB 23 of the Income Tax Act 2004” is replaced by “sections RC 21 to RC 24 of the Income Tax Act 2007”.
+[Section 120KD(1)](../1994/166-tax-administration-act-1994.md#DLM355314): “sections MB 20 to MB 23 of the Income Tax Act 2004” is replaced by “sections RC 21 to RC 24 of the Income Tax Act 2007”.
 
 <a id="DLM4335979"></a>
 
-#### [Section 120KE](../1994/166-tax-administration-act-1994.md#DLM355315)
+#### Section 120KE
 
-Section 120KE(1)(c): “section MB 6 of the Income Tax Act 2004” is replaced by “section RC 7 of the Income Tax Act 2007”.
+[Section 120KE(1)(c)](../1994/166-tax-administration-act-1994.md#DLM355315): “section MB 6 of the Income Tax Act 2004” is replaced by “section RC 7 of the Income Tax Act 2007”.
 
-Section 120KE(1)(d): “section MB 7 of the Income Tax Act 2004” is replaced by “section RC 8 of that Act”.
+[Section 120KE(1)(d)](../1994/166-tax-administration-act-1994.md#DLM355315): “section MB 7 of the Income Tax Act 2004” is replaced by “section RC 8 of that Act”.
 
-Section 120KE(1)(e): “a valid certificate of exemption under section NF 9(12) of the Income Tax Act 2004” is replaced by “an RWT exemption certificate under section 32I”.
+[Section 120KE(1)(e)](../1994/166-tax-administration-act-1994.md#DLM355315): “a valid certificate of exemption under section NF 9(12) of the Income Tax Act 2004” is replaced by “an RWT exemption certificate under section 32I”.
 
-Section 120KE(2): “section MB 8(2) or (4) or MB 20” is replaced by “section RC 9(3) or (5), or RC 21 of the Income Tax Act 2007”.
+[Section 120KE(2)](../1994/166-tax-administration-act-1994.md#DLM355315): “section MB 8(2) or (4) or MB 20” is replaced by “section RC 9(3) or (5), or RC 21 of the Income Tax Act 2007”.
 
-Section 120KE(5): “section MB 17 of the Income Tax Act 2004” is replaced by “section RC 18 of the Income Tax Act 2007”.
+[Section 120KE(5)](../1994/166-tax-administration-act-1994.md#DLM355315): “section MB 17 of the Income Tax Act 2004” is replaced by “section RC 18 of the Income Tax Act 2007”.
 
-Section 120KE(8): “schedule 13, part A of the Income Tax Act 2004” is replaced by “schedule 3, part A of the Income Tax Act 2007”.
+[Section 120KE(8)](../1994/166-tax-administration-act-1994.md#DLM355315): “schedule 13, part A of the Income Tax Act 2004” is replaced by “schedule 3, part A of the Income Tax Act 2007”.
 
 <a id="DLM4335980"></a>
 
-#### [Section 120M](../1994/166-tax-administration-act-1994.md#DLM355320)
+#### Section 120M
 
-Section 120M(a): “section MD 2 of the Income Tax Act 2004” is replaced by “sections RM 13 to RM 17, RM 32, and RZ 6 of the Income Tax Act 2007”.
+[Section 120M(a)](../1994/166-tax-administration-act-1994.md#DLM355320): “section MD 2 of the Income Tax Act 2004” is replaced by “sections RM 13 to RM 17, RM 32, and RZ 6 of the Income Tax Act 2007”.
 
-Section 120M(b): “section MB 37 of the Income Tax Act 2004” is replaced by “section RC 35 of the Income Tax Act 2007”.
+[Section 120M(b)](../1994/166-tax-administration-act-1994.md#DLM355320): “section MB 37 of the Income Tax Act 2004” is replaced by “section RC 35 of the Income Tax Act 2007”.
 
 <a id="DLM4335981"></a>
 
-#### [Section 120O](../1994/166-tax-administration-act-1994.md#DLM355328)
+#### Section 120O
 
-Section 120O(a): “sections NC 15(1)(b) or NC 15(1)(i) of the Income Tax Act 2004” is replaced by “sections RA 5 and RD 4 of the Income Tax Act 2007”.
+[Section 120O(a)](../1994/166-tax-administration-act-1994.md#DLM355328): “sections NC 15(1)(b) or NC 15(1)(i) of the Income Tax Act 2004” is replaced by “sections RA 5 and RD 4 of the Income Tax Act 2007”.
 
-Section 120O(b): “sections NC 15(1)(c) or NC 15(1)(i) of the Income Tax Act 2004” is replaced by “sections RA 5 and RD 23(3) of that Act”.
+[Section 120O(b)](../1994/166-tax-administration-act-1994.md#DLM355328): “sections NC 15(1)(c) or NC 15(1)(i) of the Income Tax Act 2004” is replaced by “sections RA 5 and RD 23(3) of that Act”.
 
-Section 120O(c): “section NF 4 of the Income Tax Act 2004” is replaced by “sections RA 6, RE 20, and RE 21 of that Act”.
+[Section 120O(c)](../1994/166-tax-administration-act-1994.md#DLM355328): “section NF 4 of the Income Tax Act 2004” is replaced by “sections RA 6, RE 20, and RE 21 of that Act”.
 
-Section 120O(d): “section NG 11 of the Income Tax Act 2004” is replaced by “sections RA 6 and RF 13 of that Act”.
+[Section 120O(d)](../1994/166-tax-administration-act-1994.md#DLM355328): “section NG 11 of the Income Tax Act 2004” is replaced by “sections RA 6 and RF 13 of that Act”.
 
-Section 120O(e): “section NH 3 of the Income Tax Act 2004” is replaced by “sections RA 6 and RG 3 of that Act”.
+[Section 120O(e)](../1994/166-tax-administration-act-1994.md#DLM355328): “section NH 3 of the Income Tax Act 2004” is replaced by “sections RA 6 and RG 3 of that Act”.
 
 <a id="DLM4335982"></a>
 
-#### [Section 120OB](../1994/166-tax-administration-act-1994.md#DLM355333)
+#### Section 120OB
 
-Section 120OB(1)(a): “section NBA 4(1) of the Income Tax Act 2004” is replaced by “sections RP 9 to RP 11 of the Income Tax Act 2007”.
+[Section 120OB(1)(a)](../1994/166-tax-administration-act-1994.md#DLM355333): “section NBA 4(1) of the Income Tax Act 2004” is replaced by “sections RP 9 to RP 11 of the Income Tax Act 2007”.
 
-Section 120OB(1)(b): “section NBA 4(1B)(b) of the Income Tax Act 2004” is replaced by “section RP 8(b) of that Act”.
+[Section 120OB(1)(b)](../1994/166-tax-administration-act-1994.md#DLM355333): “section NBA 4(1B)(b) of the Income Tax Act 2004” is replaced by “section RP 8(b) of that Act”.
 
-Section 120OB(2), definition of **tax paid**, paragraph (a): “in respect of a deduction of tax that must be made” is replaced by “for an amount of tax that must be withheld or deducted”.
+[Section 120OB(2)](../1994/166-tax-administration-act-1994.md#DLM355333), definition of **tax paid**, paragraph (a): “in respect of a deduction of tax that must be made” is replaced by “for an amount of tax that must be withheld or deducted”.
 
-Section 120OB(2), definition of **tax payable**: “a deduction of tax that at the time is due to be made” is replaced by “an amount of tax that at the time is due to be withheld or deducted”.
+[Section 120OB(2)](../1994/166-tax-administration-act-1994.md#DLM355333), definition of **tax payable**: “a deduction of tax that at the time is due to be made” is replaced by “an amount of tax that at the time is due to be withheld or deducted”.
 
 <a id="DLM4335985"></a>
 
-#### [Section 120OD](../1994/166-tax-administration-act-1994.md#DLM355357)
+#### Section 120OD
 
-Section 120OD(1): “subpart MBA of the Income Tax Act 2004” is replaced by “sections RP 17 to RP 21 of the Income Tax Act 2007”.
+[Section 120OD(1)](../1994/166-tax-administration-act-1994.md#DLM355357): “subpart MBA of the Income Tax Act 2004” is replaced by “sections RP 17 to RP 21 of the Income Tax Act 2007”.
 
 <a id="DLM4335986"></a>
 
-#### [New section 120OE](../1994/166-tax-administration-act-1994.md#DLM1264972)
+#### New section 120OE
 
-After section 120OD: insert the following:
+After [section 120OD](../1994/166-tax-administration-act-1994.md#DLM355357): insert the following:
 
 > #### 120OE Interest paid on deposits in tax pooling accounts
 >
@@ -115707,145 +115837,145 @@ After section 120OD: insert the following:
 
 <a id="DLM4335988"></a>
 
-#### [Section 120PA](../1994/166-tax-administration-act-1994.md#DLM355374)
+#### Section 120PA
 
-Section 120PA, heading: “**foreign investor tax credit**” is replaced by “**tax credit for supplementary dividend**”.
+[Section 120PA](../1994/166-tax-administration-act-1994.md#DLM355374), heading: “**foreign investor tax credit**” is replaced by “**tax credit for supplementary dividend**”.
 
-Section 120PA: “a foreign investor tax credit” is replaced by “a tax credit for a supplementary dividend”.
+[Section 120PA](../1994/166-tax-administration-act-1994.md#DLM355374): “a foreign investor tax credit” is replaced by “a tax credit for a supplementary dividend”.
 
-Section 120PA: “section LE 2(4)(b) of the Income Tax Act 2004” is replaced by “section LP 3(3) of the Income Tax Act 2007”.
+[Section 120PA](../1994/166-tax-administration-act-1994.md#DLM355374): “section LE 2(4)(b) of the Income Tax Act 2004” is replaced by “section LP 3(3) of the Income Tax Act 2007”.
 
 <a id="DLM4335989"></a>
 
-#### [Section 120Q](../1994/166-tax-administration-act-1994.md#DLM355377)
+#### Section 120Q
 
-Section 120Q: “schedule 13, part A of the Income Tax Act 2004” is replaced by “schedule 3, part A of the Income Tax Act 2007”.
+[Section 120Q](../1994/166-tax-administration-act-1994.md#DLM355377): “schedule 13, part A of the Income Tax Act 2004” is replaced by “schedule 3, part A of the Income Tax Act 2007”.
 
 <a id="DLM4335990"></a>
 
-#### [Section 120R](../1994/166-tax-administration-act-1994.md#DLM355379)
+#### Section 120R
 
-Section 120R, heading: “**dividend withholding payments**” is replaced by “**FDP**”.
+[Section 120R](../1994/166-tax-administration-act-1994.md#DLM355379), heading: “**dividend withholding payments**” is replaced by “**FDP**”.
 
-Section 120R(1), words before paragraph (a): “a dividend withholding payment” is replaced by “FDP”.
+[Section 120R(1)](../1994/166-tax-administration-act-1994.md#DLM355379), words before paragraph (a): “a dividend withholding payment” is replaced by “FDP”.
 
-Section 120R(1)(a): “elects by notice, under subsection (2) or subsection (3) of section NH 3 of the Income Tax Act 2004 to reduce an amount of net loss” is replaced by “chooses by notice, under section RG 6 of the Income Tax Act 2007 to reduce an amount of tax loss”.
+[Section 120R(1)(a)](../1994/166-tax-administration-act-1994.md#DLM355379): “elects by notice, under subsection (2) or subsection (3) of section NH 3 of the Income Tax Act 2004 to reduce an amount of net loss” is replaced by “chooses by notice, under section RG 6 of the Income Tax Act 2007 to reduce an amount of tax loss”.
 
 <a id="DLM4335991"></a>
 
-#### [Section 120U](../1994/166-tax-administration-act-1994.md#DLM355395)
+#### Section 120U
 
-Section 120U, heading: “**in respect of tax deduction obligation**” is replaced by “**for obligation to withhold or deduct amount of tax**”.
+[Section 120U](../1994/166-tax-administration-act-1994.md#DLM355395), heading: “**in respect of tax deduction obligation**” is replaced by “**for obligation to withhold or deduct amount of tax**”.
 
-Section 120U(a): “deduct” is replaced by “withhold or deduct an amount of”.
+[Section 120U(a)](../1994/166-tax-administration-act-1994.md#DLM355395): “deduct” is replaced by “withhold or deduct an amount of”.
 
-Section 120U(b): “a deduction of tax” is replaced by “have an amount of tax withheld or deducted”.
+[Section 120U(b)](../1994/166-tax-administration-act-1994.md#DLM355395): “a deduction of tax” is replaced by “have an amount of tax withheld or deducted”.
 
-Section 120U, the words after the paragraphs: “the deduction of tax” is replaced by “withholding or deducting the amount of tax”.
+[Section 120U](../1994/166-tax-administration-act-1994.md#DLM355395), the words after the paragraphs: “the deduction of tax” is replaced by “withholding or deducting the amount of tax”.
 
-Section 120U, the words after the paragraphs: “deducted” is replaced by “withheld or deducted”.
+[Section 120U](../1994/166-tax-administration-act-1994.md#DLM355395), the words after the paragraphs: “deducted” is replaced by “withheld or deducted”.
 
 <a id="DLM4335992"></a>
 
-#### [Section 120V](../1994/166-tax-administration-act-1994.md#DLM355398)
+#### Section 120V
 
-Section 120V, heading: “**excess deductions of resident withholding tax**” is replaced by “**overpaid RWT**”.
+[Section 120V](../1994/166-tax-administration-act-1994.md#DLM355398), heading: “**excess deductions of resident withholding tax**” is replaced by “**overpaid RWT**”.
 
-Section 120V: “excess resident withholding tax under section NF 7 of the Income Tax Act 2004” is replaced by “overpaid RWT under section RM 8 of the Income Tax Act 2007”.
+[Section 120V](../1994/166-tax-administration-act-1994.md#DLM355398): “excess resident withholding tax under section NF 7 of the Income Tax Act 2004” is replaced by “overpaid RWT under section RM 8 of the Income Tax Act 2007”.
 
 <a id="DLM4335993"></a>
 
-#### [Section 125](../1994/166-tax-administration-act-1994.md#DLM355630)
+#### Section 125
 
-Section 125, words before paragraph (a), and paragraphs (b), (c), (f) and (h): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 125](../1994/166-tax-administration-act-1994.md#DLM355630), words before paragraph (a), and paragraphs (b), (c), (f) and (h): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 125(i): “section GD 8 of the Income Tax Act 2004” is replaced by “section EY 11 of the Income Tax Act 2007”.
+[Section 125(i)](../1994/166-tax-administration-act-1994.md#DLM355630): “section GD 8 of the Income Tax Act 2004” is replaced by “section EY 11 of the Income Tax Act 2007”.
 
-Section 125(i): “subsection (4)” is replaced by “subsections (3) to (9)”.
+[Section 125(i)](../1994/166-tax-administration-act-1994.md#DLM355630): “subsection (4)” is replaced by “subsections (3) to (9)”.
 
-Section 125(j)(iii): “sections CD 9, CD 11, HK 7, HK 11, HK 18, HK 24, HK 26, LC 1 to LC 3, LC 7, LC 13 to LC 15, MD 1, and OB 2 of the Income Tax Act 2004” is replaced by “sections CD 15, CD 19, HD 2, HD 3(2), HD 5(4), HD 15, HD 24, HD 26 to HD 29, LA 6 to LA 8, LJ 1 to LJ 7, RD 3, RM 2 to RM 4, RM 6, RM 8, and RM 10 of the Income Tax Act 2007”.
+[Section 125(j)(iii)](../1994/166-tax-administration-act-1994.md#DLM355630): “sections CD 9, CD 11, HK 7, HK 11, HK 18, HK 24, HK 26, LC 1 to LC 3, LC 7, LC 13 to LC 15, MD 1, and OB 2 of the Income Tax Act 2004” is replaced by “sections CD 15, CD 19, HD 2, HD 3(2), HD 5(4), HD 15, HD 24, HD 26 to HD 29, LA 6 to LA 8, LJ 1 to LJ 7, RD 3, RM 2 to RM 4, RM 6, RM 8, and RM 10 of the Income Tax Act 2007”.
 
 Section 125(j)(iv): “78B, 78C, 166B, 225B” are inserted in their numerical order.
 
 <a id="DLM4335994"></a>
 
-#### [Section 130](../1994/166-tax-administration-act-1994.md#DLM355677)
+#### Section 130
 
-Section 130(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 130(1)](../1994/166-tax-administration-act-1994.md#DLM355677): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4335995"></a>
 
-#### [Section 133](../1994/166-tax-administration-act-1994.md#DLM355695)
+#### Section 133
 
-Section 133, heading: “**deduction**” is replaced by “**withholding**”.
+[Section 133](../1994/166-tax-administration-act-1994.md#DLM355695), heading: “**deduction**” is replaced by “**withholding**”.
 
-Section 133: “in respect of a tax deduction on the basis of a determination made under section NC 1 of the Income Tax Act 2004” is replaced by “in relation to an amount of tax withheld on the basis of a determination under section RD 3(5) of the Income Tax Act 2007”.
+[Section 133](../1994/166-tax-administration-act-1994.md#DLM355695): “in respect of a tax deduction on the basis of a determination made under section NC 1 of the Income Tax Act 2004” is replaced by “in relation to an amount of tax withheld on the basis of a determination under section RD 3(5) of the Income Tax Act 2007”.
 
 <a id="DLM4335996"></a>
 
-#### [Section 138E](../1994/166-tax-administration-act-1994.md#DLM355936)
+#### Section 138E
 
-Section 138E(1)(d): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 138E(1)(d)](../1994/166-tax-administration-act-1994.md#DLM355936): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 138E(1)(e)(iii): “sections CD 9, CD 11, HK 7, HK 11, HK 18, HK 24, HK 26, LC 1 to LC 3, LC 7, LC 13 to LC 15, MD 1, and OB 2 of the Income Tax Act 2004” is replaced by “sections CD 15, CD 19, HD 2, HD 3(2), HD 5(4), HD 15, HD 24, HD 26 to HD 29, LA 6 to LA 8, LJ 1 to LJ 7, RD 3, RM 2 to RM 4, RM 6, RM 8, and RM 10 of the Income Tax Act 2007”.
+[Section 138E(1)(e)(iii)](../1994/166-tax-administration-act-1994.md#DLM355936): “sections CD 9, CD 11, HK 7, HK 11, HK 18, HK 24, HK 26, LC 1 to LC 3, LC 7, LC 13 to LC 15, MD 1, and OB 2 of the Income Tax Act 2004” is replaced by “sections CD 15, CD 19, HD 2, HD 3(2), HD 5(4), HD 15, HD 24, HD 26 to HD 29, LA 6 to LA 8, LJ 1 to LJ 7, RD 3, RM 2 to RM 4, RM 6, RM 8, and RM 10 of the Income Tax Act 2007”.
 
-Section 138E(1)(e)(iv): “78B, 78C, 166B, 225B” are inserted in their numerical order.
+[Section 138E(1)(e)(iv)](../1994/166-tax-administration-act-1994.md#DLM355936): “78B, 78C, 166B, 225B” are inserted in their numerical order.
 
 <a id="DLM4335997"></a>
 
-#### [Section 138M](../1994/166-tax-administration-act-1994.md#DLM355991)
+#### Section 138M
 
-Section 138M, heading: “**deduction**” is replaced by “**withholding**”.
+[Section 138M](../1994/166-tax-administration-act-1994.md#DLM355991), heading: “**deduction**” is replaced by “**withholding**”.
 
-Section 138M, words after the paragraphs: “in respect of a tax deduction on the basis of a determination made under section NC 1 of the Income Tax Act 2004” is replaced by “in relation to an amount of tax withheld on the basis of a determination under section RD 3(5) of the Income Tax Act 2007”.
+[Section 138M](../1994/166-tax-administration-act-1994.md#DLM355991), words after the paragraphs: “in respect of a tax deduction on the basis of a determination made under section NC 1 of the Income Tax Act 2004” is replaced by “in relation to an amount of tax withheld on the basis of a determination under section RD 3(5) of the Income Tax Act 2007”.
 
 <a id="DLM4335998"></a>
 
-#### [Section 139A](../1994/166-tax-administration-act-1994.md#DLM356114)
+#### Section 139A
 
-Section 139A(1): “(1B)(a) by an Australian imputation credit account company” is replaced by “(2)(a) by an Australian ICA company”.
+[Section 139A(1)](../1994/166-tax-administration-act-1994.md#DLM356114): “(1B)(a) by an Australian imputation credit account company” is replaced by “(2)(a) by an Australian ICA company”.
 
-Section 139A(1), (2), and (4): “annual imputation return” is replaced by “annual ICA return” in each place where it appears.
+[Section 139A(1), (2), and (4)](../1994/166-tax-administration-act-1994.md#DLM356114): “annual imputation return” is replaced by “annual ICA return” in each place where it appears.
 
-Section 139A(1): “section NC 15(1)(a) or (b) or (c) or (d) of the Income Tax Act 2004” is replaced by “section RD 22(1) to (5) of the Income Tax Act 2007”.
+[Section 139A(1)](../1994/166-tax-administration-act-1994.md#DLM356114): “section NC 15(1)(a) or (b) or (c) or (d) of the Income Tax Act 2004” is replaced by “section RD 22(1) to (5) of the Income Tax Act 2007”.
 
-Section 139A(2)(a)(ii): “(1B)(a)” is replaced by “(2)(a)”.
+[Section 139A(2)(a)(ii)](../1994/166-tax-administration-act-1994.md#DLM356114): “(1B)(a)” is replaced by “(2)(a)”.
 
 <a id="DLM4335999"></a>
 
-#### [Section 139AA](../1994/166-tax-administration-act-1994.md#DLM356131)
+#### Section 139AA
 
-Section 139AA(1)(a): “section NC 15(1)(a) and NC 15(1)(b) of the Income Tax Act 2004” is replaced by “section RD 23(2) of the Income Tax Act 2007”.
+[Section 139AA(1)(a)](../1994/166-tax-administration-act-1994.md#DLM356131): “section NC 15(1)(a) and NC 15(1)(b) of the Income Tax Act 2004” is replaced by “section RD 23(2) of the Income Tax Act 2007”.
 
 <a id="DLM4336000"></a>
 
-#### [Section 139B](../1994/166-tax-administration-act-1994.md#DLM356138)
+#### Section 139B
 
-Section 139B(3B) and (5A): “deducted” is replaced by “withheld or deducted” in each place where it appears.
+[Section 139B(3B) and (5A)](../1994/166-tax-administration-act-1994.md#DLM356138): “deducted” is replaced by “withheld or deducted” in each place where it appears.
 
-Section 139B(6)(c)(i): “a deduction of tax that must be made” is replaced by “an amount of tax that must be withheld or deducted”.
+[Section 139B(6)(c)(i)](../1994/166-tax-administration-act-1994.md#DLM356138): “a deduction of tax that must be made” is replaced by “an amount of tax that must be withheld or deducted”.
 
 <a id="DLM4336001"></a>
 
-#### [Section 139C](../1994/166-tax-administration-act-1994.md#DLM356158)
+#### Section 139C
 
-Section 139C(1B): “section MB 11 of the Income Tax Act 2004” is replaced by “section RM 11 of the Income Tax Act 2007”.
+[Section 139C(1B)](../1994/166-tax-administration-act-1994.md#DLM356158): “section MB 11 of the Income Tax Act 2004” is replaced by “section RM 11 of the Income Tax Act 2007”.
 
-Section 139C(2), definition of **provisional tax payable**, paragraphs (a) and (aa): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 139C(2)](../1994/166-tax-administration-act-1994.md#DLM356158), definition of **provisional tax payable**, paragraphs (a) and (aa): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 139C(2), definition of **provisional tax payable**, paragraph (a): “section MB 9” is replaced by “section RC 10” in each place where it appears.
+[Section 139C(2)](../1994/166-tax-administration-act-1994.md#DLM356158), definition of **provisional tax payable**, paragraph (a): “section MB 9” is replaced by “section RC 10” in each place where it appears.
 
-Section 139C(2), definition of **provisional tax payable**, paragraph (a)(ii): “section MB 4” is replaced by “section RC 5”.
+[Section 139C(2)](../1994/166-tax-administration-act-1994.md#DLM356158), definition of **provisional tax payable**, paragraph (a)(ii): “section MB 4” is replaced by “section RC 5”.
 
-Section 139C(2), definition of **provisional tax payable**, paragraph (aa): “sections MB 9 and MB 20” is replaced by “sections RC 10 and RC 21” in each place where it appears.
+[Section 139C(2)](../1994/166-tax-administration-act-1994.md#DLM356158), definition of **provisional tax payable**, paragraph (aa): “sections MB 9 and MB 20” is replaced by “sections RC 10 and RC 21” in each place where it appears.
 
-Section 139C(2), definition of **provisional tax payable**, paragraph (a)(ii): “section MB 9(2)” is replaced by “section RC 10(2)”.
+[Section 139C(2)](../1994/166-tax-administration-act-1994.md#DLM356158), definition of **provisional tax payable**, paragraph (a)(ii): “section MB 9(2)” is replaced by “section RC 10(2)”.
 
 <a id="DLM4336007"></a>
 
-#### [Section 140](../1994/166-tax-administration-act-1994.md#DLM356176)
+#### Section 140
 
-Section 140: replace by the following:
+[Section 140](../1994/166-tax-administration-act-1994.md#DLM356176): replace by the following:
 
 > #### 140 Where another person withholds RWT
 >
@@ -115860,29 +115990,29 @@ Section 140: replace by the following:
 
 <a id="DLM4336009"></a>
 
-#### [Section 140B](../1994/166-tax-administration-act-1994.md#DLM356183)
+#### Section 140B
 
-Section 140B(1): “section ME 9(1) of the Income Tax Act 2004” is replaced by “section OB 65 of the Income Tax Act 2007”.
+[Section 140B(1)](../1994/166-tax-administration-act-1994.md#DLM356183): “section ME 9(1) of the Income Tax Act 2004” is replaced by “section OB 65 of the Income Tax Act 2007”.
 
-Section 140B(1) and (2)(b): “additional income tax” is replaced by “imputation additional tax” in each place where it appears.
+[Section 140B(1) and (2)(b)](../1994/166-tax-administration-act-1994.md#DLM356183): “additional income tax” is replaced by “imputation additional tax” in each place where it appears.
 
-Section 140B(1): “section ME 9C” is replaced by “section OB 72”.
+[Section 140B(1)](../1994/166-tax-administration-act-1994.md#DLM356183): “section ME 9C” is replaced by “section OB 72”.
 
 <a id="DLM4336010"></a>
 
-#### [Section 140C](../1994/166-tax-administration-act-1994.md#DLM356188)
+#### Section 140C
 
-Section 140C, heading and subsection: “dividend withholding payment penalty tax” is replaced by “FDP penalty tax” in each place where it appears.
+[Section 140C](../1994/166-tax-administration-act-1994.md#DLM356188), heading and subsection: “dividend withholding payment penalty tax” is replaced by “FDP penalty tax” in each place where it appears.
 
-Section 140C(1) and (2): “further dividend withholding payment” is replaced by “further FDP” in each place where it appears.
+[Section 140C(1) and (2)](../1994/166-tax-administration-act-1994.md#DLM356188): “further dividend withholding payment” is replaced by “further FDP” in each place where it appears.
 
-Section 140C(1): “section MG 9(1) of the Income Tax Act 2004” is replaced by “section OC 30 of the Income Tax Act 2007”.
+[Section 140C(1)](../1994/166-tax-administration-act-1994.md#DLM356188): “section MG 9(1) of the Income Tax Act 2004” is replaced by “section OC 30 of the Income Tax Act 2007”.
 
 <a id="DLM4336011"></a>
 
 #### Section 140CB
 
-Section 140CB(1): “section MK 8 of the Income Tax Act 2004” is replaced by “sections OK 21 and OK 22 of the Income Tax Act 2007”.
+[Section 140CB(1)](../1994/166-tax-administration-act-1994.md#DLM356191): “section MK 8 of the Income Tax Act 2004” is replaced by “sections OK 21 and OK 22 of the Income Tax Act 2007”.
 
 <a id="DLM4336012"></a>
 
@@ -115898,47 +116028,47 @@ Repeal.
 
 <a id="DLM4336014"></a>
 
-#### [Section 141](../1994/166-tax-administration-act-1994.md#DLM356406)
+#### Section 141
 
-Section 141(7)(c): “associated persons within the meaning of section OD 8(1) of the Income Tax Act 2004” is replaced by “associated persons within the meaning of sections YB 2, YB 8 to YB 14, YB 16, YB 17, and YB 19 of the Income Tax Act 2007”.
+[Section 141(7)(c)](../1994/166-tax-administration-act-1994.md#DLM356406): “associated persons within the meaning of section OD 8(1) of the Income Tax Act 2004” is replaced by “associated persons within the meaning of sections YB 2, YB 8 to YB 14, YB 16, YB 17, and YB 19 of the Income Tax Act 2007”.
 
-Section 141(12A): “section EY 42(1) of the Income Tax Act 2004” is replaced by “section EY 43(1) of the Income Tax Act 2007”.
+[Section 141(12A)](../1994/166-tax-administration-act-1994.md#DLM356406): “section EY 42(1) of the Income Tax Act 2004” is replaced by “section EY 43(1) of the Income Tax Act 2007”.
 
 <a id="DLM4336015"></a>
 
-#### [Section 141AA](../1994/166-tax-administration-act-1994.md#DLM356425)
+#### Section 141AA
 
-Section 141AA(1): “withholding payment” is replaced by “schedular payment”.
+[Section 141AA(1)](../1994/166-tax-administration-act-1994.md#DLM356425): “withholding payment” is replaced by “schedular payment”.
 
-Section 141AA(1): “for the purposes of the Income Tax (Withholding Payments) Regulations 1979” is omitted.
+[Section 141AA(1)](../1994/166-tax-administration-act-1994.md#DLM356425): “for the purposes of the Income Tax (Withholding Payments) Regulations 1979” is omitted.
 
-Section 141AA(1)(b): “make a required tax deduction” is replaced by “withhold an amount of tax that is required”.
+[Section 141AA(1)(b)](../1994/166-tax-administration-act-1994.md#DLM356425): “make a required tax deduction” is replaced by “withhold an amount of tax that is required”.
 
-Section 141AA(2): “required tax deduction” is replaced by “amount of tax required to be withheld”.
+[Section 141AA(2)](../1994/166-tax-administration-act-1994.md#DLM356425): “required tax deduction” is replaced by “amount of tax required to be withheld”.
 
 <a id="DLM4336016"></a>
 
-#### [Section 141D](../1994/166-tax-administration-act-1994.md#DLM356459)
+#### Section 141D
 
-Section 141D(3B)(b): “associated under section OD 7 of the Income Tax Act 2004” is replaced by “associated under subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)”.
+[Section 141D(3B)(b)](../1994/166-tax-administration-act-1994.md#DLM356459): “associated under section OD 7 of the Income Tax Act 2004” is replaced by “associated under subpart YB of the Income Tax Act 2007 (to the extent to which those rules apply for the whole of that Act excluding the 1973, 1988, and 1990 version provisions)”.
 
 <a id="DLM4336716"></a>
 
-#### [Section 141E](../1994/166-tax-administration-act-1994.md#DLM356469)
+#### Section 141E
 
-Section 141E(2): “deduction” is replaced by “deduction or withholding”.
+[Section 141E(2)](../1994/166-tax-administration-act-1994.md#DLM356469): “deduction” is replaced by “deduction or withholding”.
 
 <a id="DLM4336717"></a>
 
-#### [Section 141EB](../1994/166-tax-administration-act-1994.md#DLM356477)
+#### Section 141EB
 
-Section 141EB(3): “loss attributing qualifying company” is replaced by “loss-attributing qualifying company” in each place where it appears.
+[Section 141EB(3)](../1994/166-tax-administration-act-1994.md#DLM356477): “loss attributing qualifying company” is replaced by “loss-attributing qualifying company” in each place where it appears.
 
 <a id="DLM4336718"></a>
 
-#### [Section 141FB](../1994/166-tax-administration-act-1994.md#DLM356488)
+#### Section 141FB
 
-Section 141FB(4)(a)(ii) to (iv): is replaced by the following:
+[Section 141FB(4)(a)(ii) to (iv)](../1994/166-tax-administration-act-1994.md#DLM356488): is replaced by the following:
 
 > - (ii) FBT:
 > - (iii) GST:
@@ -115946,61 +116076,61 @@ Section 141FB(4)(a)(ii) to (iv): is replaced by the following:
 
 <a id="DLM4336719"></a>
 
-#### [Section 141FD](../1994/166-tax-administration-act-1994.md#DLM356602)
+#### Section 141FD
 
-Section 141FD, heading: “**loss attributing qualifying companies**” is replaced by “**loss-attributing qualifying companies**”.
+[Section 141FD](../1994/166-tax-administration-act-1994.md#DLM356602), heading: “**loss attributing qualifying companies**” is replaced by “**loss-attributing qualifying companies**”.
 
-Section 141FD(1) and (2): “loss attributing qualifying company” is replaced by “loss-attributing qualifying company” in each place where it appears.
+[Section 141FD(1) and (2)](../1994/166-tax-administration-act-1994.md#DLM356602): “loss attributing qualifying company” is replaced by “loss-attributing qualifying company” in each place where it appears.
 
-Section 141FD(1): “net loss” is replaced by “tax loss” in each place where it appears.
+[Section 141FD(1)](../1994/166-tax-administration-act-1994.md#DLM356602): “net loss” is replaced by “tax loss” in each place where it appears.
 
-Section 141FD(3): “that the shareholder claimed in respect of the attributed net loss” is replaced by “of the shareholder for the amount of the tax loss attributed to them”.
+[Section 141FD(3)](../1994/166-tax-administration-act-1994.md#DLM356602): “that the shareholder claimed in respect of the attributed net loss” is replaced by “of the shareholder for the amount of the tax loss attributed to them”.
 
 <a id="DLM4336720"></a>
 
-#### [Section 141JA](../1994/166-tax-administration-act-1994.md#DLM356619)
+#### Section 141JA
 
-Section 141JA: “section NC 16 of the Income Tax Act 2004” is replaced by “section RD 4(2) of the Income Tax Act 2007”.
+[Section 141JA](../1994/166-tax-administration-act-1994.md#DLM356619): “section NC 16 of the Income Tax Act 2004” is replaced by “section RD 4(2) of the Income Tax Act 2007”.
 
 <a id="DLM4336721"></a>
 
-#### [Section 141JB](../1994/166-tax-administration-act-1994.md#DLM356623)
+#### Section 141JB
 
-Section 141JB(1)(a): “section NBA 4(1) of the Income Tax Act 2004” is replaced by “sections RP 9 to RP 11 of the Income Tax Act 2007”.
+[Section 141JB(1)(a)](../1994/166-tax-administration-act-1994.md#DLM356623): “section NBA 4(1) of the Income Tax Act 2004” is replaced by “sections RP 9 to RP 11 of the Income Tax Act 2007”.
 
-Section 141JB(1)(b): “section NBA 4(1B)(b) of the Income Tax Act 2004” is replaced by “section RP 8(b) of that Act”.
+[Section 141JB(1)(b)](../1994/166-tax-administration-act-1994.md#DLM356623): “section NBA 4(1B)(b) of the Income Tax Act 2004” is replaced by “section RP 8(b) of that Act”.
 
 <a id="DLM4336722"></a>
 
-#### [Section 142](../1994/166-tax-administration-act-1994.md#DLM356638)
+#### Section 142
 
-Section 142(1)(d): “annual imputation return” is replaced by “annual ICA return” in each place where it appears.
+[Section 142(1)(d)](../1994/166-tax-administration-act-1994.md#DLM356638): “annual imputation return” is replaced by “annual ICA return” in each place where it appears.
 
-Section 142(1)(d): “(1B)(a) by an Australian imputation credit account company” is replaced by “(2)(a) by an Australian ICA company”.
+[Section 142(1)(d)](../1994/166-tax-administration-act-1994.md#DLM356638): “(1B)(a) by an Australian imputation credit account company” is replaced by “(2)(a) by an Australian ICA company”.
 
-Section 142(1A)(a): “section NC 15(1)(b) of the Income Tax Act 2004” is replaced by “section RD 22(2)(b) of the Income Tax Act 2007”.
+[Section 142(1A)(a)](../1994/166-tax-administration-act-1994.md#DLM356638): “section NC 15(1)(b) of the Income Tax Act 2004” is replaced by “section RD 22(2)(b) of the Income Tax Act 2007”.
 
-Section 142(1A)(b): “section NC 15(1)(c) or (d) of the Income Tax Act 2004” is replaced by “section RD 22(3) or (4) of that Act”.
+[Section 142(1A)(b)](../1994/166-tax-administration-act-1994.md#DLM356638): “section NC 15(1)(c) or (d) of the Income Tax Act 2004” is replaced by “section RD 22(3) or (4) of that Act”.
 
 <a id="DLM4336723"></a>
 
-#### [Section 142E](../1994/166-tax-administration-act-1994.md#DLM356676)
+#### Section 142E
 
-Section 142E, heading: “**dividend withholding penalty tax**” is replaced by “**FDP penalty tax**”.
+[Section 142E](../1994/166-tax-administration-act-1994.md#DLM356676), heading: “**dividend withholding penalty tax**” is replaced by “**FDP penalty tax**”.
 
-Section 142E(2): “dividend withholding payment penalty tax” is replaced by “FDP penalty tax” in each place where it appears.
+[Section 142E(2)](../1994/166-tax-administration-act-1994.md#DLM356676): “dividend withholding payment penalty tax” is replaced by “FDP penalty tax” in each place where it appears.
 
-Section 142E(1) and (2): “imputation year” is replaced by “tax year” in each place where it appears.
+[Section 142E(1) and (2)](../1994/166-tax-administration-act-1994.md#DLM356676): “imputation year” is replaced by “tax year” in each place where it appears.
 
-Section 142E(2): “further dividend withholding payment” is replaced by “further FDP”.
+[Section 142E(2)](../1994/166-tax-administration-act-1994.md#DLM356676): “further dividend withholding payment” is replaced by “further FDP”.
 
 <a id="DLM4336724"></a>
 
-#### [Section 143A](../1994/166-tax-administration-act-1994.md#DLM356691)
+#### Section 143A
 
-Section 143A(3): “dividend withholding payment deduction” is replaced by “payment of FDP”.
+[Section 143A(3)](../1994/166-tax-administration-act-1994.md#DLM356691): “dividend withholding payment deduction” is replaced by “payment of FDP”.
 
-Section 143A(5)(a) to (f): replace by the following:
+[Section 143A(5)(a) to (f)](../1994/166-tax-administration-act-1994.md#DLM356691): replace by the following:
 
 > - (a) a PAYE income payment:
 > - (b) a combined tax and earner-related payment:
@@ -116010,73 +116140,73 @@ Section 143A(5)(a) to (f): replace by the following:
 >   - (iii) an employer’s superannuation contribution:
 > - (d) a deduction of contribution that was payable under Part 3, subpart 1 of the KiwiSaver Act 2006.
 
-Section 143A(6): “making a deduction of dividend withholding payment in respect of a dividend derived” is replaced by “withholding FDP for a foreign dividend derived”.
+[Section 143A(6)](../1994/166-tax-administration-act-1994.md#DLM356691): “making a deduction of dividend withholding payment in respect of a dividend derived” is replaced by “withholding FDP for a foreign dividend derived”.
 
-Section 143A(6)(a): “deducted an estimate of the amount of dividend withholding payment” is replaced by “withheld or paid an estimate of the FDP”.
+[Section 143A(6)(a)](../1994/166-tax-administration-act-1994.md#DLM356691): “deducted an estimate of the amount of dividend withholding payment” is replaced by “withheld or paid an estimate of the FDP”.
 
-Section 143A(6)(b)(i): “section LF 2 of the Income Tax Act 2004” is replaced by “section LL 2 of the Income Tax Act 2007”.
+[Section 143A(6)(b)(i)](../1994/166-tax-administration-act-1994.md#DLM356691): “section LF 2 of the Income Tax Act 2004” is replaced by “section LL 2 of the Income Tax Act 2007”.
 
 <a id="DLM4336725"></a>
 
-#### [Section 143B](../1994/166-tax-administration-act-1994.md#DLM356698)
+#### Section 143B
 
-Section 143B(3): “making a deduction of a dividend withholding payment in respect of a dividend derived” is replaced by “withholding FDP for a foreign dividend derived”.
+[Section 143B(3)](../1994/166-tax-administration-act-1994.md#DLM356698): “making a deduction of a dividend withholding payment in respect of a dividend derived” is replaced by “withholding FDP for a foreign dividend derived”.
 
-Section 143B(3)(a): “deducted an estimate of the amount of dividend withholding payment” is replaced by “withheld or paid an estimate of the FDP”.
+[Section 143B(3)(a)](../1994/166-tax-administration-act-1994.md#DLM356698): “deducted an estimate of the amount of dividend withholding payment” is replaced by “withheld or paid an estimate of the FDP”.
 
-Section 143B(3)(b)(i): “section LF 2 of the Income Tax Act 2004” is replaced by “section LL 2 of the Income Tax Act 2007”.
+[Section 143B(3)(b)(i)](../1994/166-tax-administration-act-1994.md#DLM356698): “section LF 2 of the Income Tax Act 2004” is replaced by “section LL 2 of the Income Tax Act 2007”.
 
 <a id="DLM4336726"></a>
 
-#### [Section 150A](../1994/166-tax-administration-act-1994.md#DLM356942)
+#### Section 150A
 
-Section 150A(1)(b) and (2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 150A(1)(b) and (2)](../1994/166-tax-administration-act-1994.md#DLM356942): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4336727"></a>
 
-#### [Section 157](../1994/166-tax-administration-act-1994.md#DLM356984)
+#### Section 157
 
-Section 157(1)(d): “a tax deduction” is replaced by “an amount of tax withheld or deducted”.
+[Section 157(1)(d)](../1994/166-tax-administration-act-1994.md#DLM356984): “a tax deduction” is replaced by “an amount of tax withheld or deducted”.
 
-Section 157(1)(d): “that tax deduction” is replaced by “that amount of tax”.
+[Section 157(1)(d)](../1994/166-tax-administration-act-1994.md#DLM356984): “that tax deduction” is replaced by “that amount of tax”.
 
-Section 157(10), definition of **income tax**, paragraph (a): “the Income Tax Act 2007 and” is inserted before “the Income Tax Act 2004”.
+[Section 157(10)](../1994/166-tax-administration-act-1994.md#DLM356984), definition of **income tax**, paragraph (a): “the Income Tax Act 2007 and” is inserted before “the Income Tax Act 2004”.
 
-Section 157(10), definition of **income tax**, paragraph (b): “a tax deduction” is replaced by “an amount of tax withheld, or combined tax and earner-related payment, to which section RD 4(1) of the Income Tax Act 2007 applies, or a tax deduction”.
+[Section 157(10)](../1994/166-tax-administration-act-1994.md#DLM356984), definition of **income tax**, paragraph (b): “a tax deduction” is replaced by “an amount of tax withheld, or combined tax and earner-related payment, to which section RD 4(1) of the Income Tax Act 2007 applies, or a tax deduction”.
 
-Section 157(10), definition of **income tax**, paragraph (bb): insert “sections RP 17 to RP 21 of the Income Tax Act 2007 or” before “subpart MBA of the Income Tax Act 2004”.
+[Section 157(10)](../1994/166-tax-administration-act-1994.md#DLM356984), definition of **income tax**, paragraph (bb): insert “sections RP 17 to RP 21 of the Income Tax Act 2007 or” before “subpart MBA of the Income Tax Act 2004”.
 
-Section 157(10), definition of **income tax**, paragraph (c): “section RD 4(2)(a) of the Income Tax Act 2007 or” is inserted before “section NC 16(b) of the Income Tax Act 2004”.
+[Section 157(10)](../1994/166-tax-administration-act-1994.md#DLM356984), definition of **income tax**, paragraph (c): “section RD 4(2)(a) of the Income Tax Act 2007 or” is inserted before “section NC 16(b) of the Income Tax Act 2004”.
 
-Section 157(10), definition of **income tax**, paragraph (e): “sections RA 10 and RD 70 of the Income Tax Act 2007 or” is inserted before “section NE 5 of the Income Tax Act 2004”.
+[Section 157(10)](../1994/166-tax-administration-act-1994.md#DLM356984), definition of **income tax**, paragraph (e): “sections RA 10 and RD 70 of the Income Tax Act 2007 or” is inserted before “section NE 5 of the Income Tax Act 2004”.
 
 <a id="DLM4336733"></a>
 
-#### [Section 164](../1994/166-tax-administration-act-1994.md#DLM357430)
+#### Section 164
 
-Section 164: “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 164](../1994/166-tax-administration-act-1994.md#DLM357430): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4336734"></a>
 
-#### [Section 165AA](../1994/166-tax-administration-act-1994.md#DLM357433)
+#### Section 165AA
 
-Section 165AA(1), (2) and (4): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 165AA(1), (2) and (4)](../1994/166-tax-administration-act-1994.md#DLM357433): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 165AA(2): “basic rate of income tax stated in schedule 1, part A, clause 4” is replaced by “basic tax rate set out in schedule 1, part A, clause 3”.
+[Section 165AA(2)](../1994/166-tax-administration-act-1994.md#DLM357433): “basic rate of income tax stated in schedule 1, part A, clause 4” is replaced by “basic tax rate set out in schedule 1, part A, clause 3”.
 
 <a id="DLM4336735"></a>
 
-#### [Section 165A](../1994/166-tax-administration-act-1994.md#DLM357441)
+#### Section 165A
 
-Section 165A(1): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 165A(1)](../1994/166-tax-administration-act-1994.md#DLM357441): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 165A(2): “sections LC 3, LC 4(11) and LD 1(6) of the Income Tax Act 2004” is replaced by “sections LA 3 to LA 5, LJ 7, and LK 4 of the Income Tax Act 2007”.
+[Section 165A(2)](../1994/166-tax-administration-act-1994.md#DLM357441): “sections LC 3, LC 4(11) and LD 1(6) of the Income Tax Act 2004” is replaced by “sections LA 3 to LA 5, LJ 7, and LK 4 of the Income Tax Act 2007”.
 
 <a id="DLM4336736"></a>
 
-#### [New section 165B](../1994/166-tax-administration-act-1994.md#DLM1265115)
+#### New section 165B
 
-After section 165A: insert the following:
+After [section 165A](../1994/166-tax-administration-act-1994.md#DLM357441): insert the following:
 
 > #### 165B Recovery of overpaid refunds: NRWT
 >
@@ -116090,15 +116220,15 @@ After section 165A: insert the following:
 
 <a id="DLM4336738"></a>
 
-#### [Section 166](../1994/166-tax-administration-act-1994.md#DLM357448)
+#### Section 166
 
-Section 166(1): “sections MD 2, ME 20 and NH 4 of the Income Tax Act 2004” is replaced by “sections IA 3(2)(c), OA 2(5), RA 19, RA 20, RM 3, RM 13 to RM 21, RM 32, and RZ 6 of the Income Tax Act 2007 and sections 71B and 104B”.
+[Section 166(1)](../1994/166-tax-administration-act-1994.md#DLM357448): “sections MD 2, ME 20 and NH 4 of the Income Tax Act 2004” is replaced by “sections IA 3(2)(c), OA 2(5), RA 19, RA 20, RM 3, RM 13 to RM 21, RM 32, and RZ 6 of the Income Tax Act 2007 and sections 71B and 104B”.
 
 <a id="DLM4336739"></a>
 
-#### [New section 166B](../1994/166-tax-administration-act-1994.md#DLM1265118)
+#### New section 166B
 
-After section 166: insert the following:
+[After section 166](../1994/166-tax-administration-act-1994.md#DLM357448): insert the following:
 
 > #### 166B Shipping business of absentee taxpayer
 >
@@ -116115,165 +116245,165 @@ After section 166: insert the following:
 
 <a id="DLM4336741"></a>
 
-#### [Section 167](../1994/166-tax-administration-act-1994.md#DLM357456)
+#### Section 167
 
-Section 167, heading: “**tax deductions**” is replaced by “**tax and payments**”.
+[Section 167](../1994/166-tax-administration-act-1994.md#DLM357456), heading: “**tax deductions**” is replaced by “**tax and payments**”.
 
-Section 167(1): “The amount of every tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction made” is replaced by “Every amount of tax or combined tax and earner-related payment withheld or deducted”.
+[Section 167(1)](../1994/166-tax-administration-act-1994.md#DLM357456): “The amount of every tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction made” is replaced by “Every amount of tax or combined tax and earner-related payment withheld or deducted”.
 
-Section 167(2): “Where a tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction has been made” is replaced by “When an amount of tax or combined tax and earner-related payment has been withheld or deducted”.
+[Section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456): “Where a tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction has been made” is replaced by “When an amount of tax or combined tax and earner-related payment has been withheld or deducted”.
 
-Section 167(2): “deduction or any part of the deduction in the manner required by subsection (1) or the PAYE rules, the amount of the deduction” is replaced by “tax or payment withheld or deducted (or any part of it) in the manner required by subsection (1) or the PAYE rules, the amount of the tax or payment”.
+[Section 167(2)](../1994/166-tax-administration-act-1994.md#DLM357456): “deduction or any part of the deduction in the manner required by subsection (1) or the PAYE rules, the amount of the deduction” is replaced by “tax or payment withheld or deducted (or any part of it) in the manner required by subsection (1) or the PAYE rules, the amount of the tax or payment”.
 
-Section 167(2)(a): “deduction” is replaced by “tax or payment”.
+[Section 167(2)(a)](../1994/166-tax-administration-act-1994.md#DLM357456): “deduction” is replaced by “tax or payment”.
 
-Section 167(2)(b) and (c): “tax deduction” is replaced by “tax or payment” in each place where it appears.
+[Section 167(2)(b) and (c)](../1994/166-tax-administration-act-1994.md#DLM357456): “tax deduction” is replaced by “tax or payment” in each place where it appears.
 
-Section 167(2B)(b)(i): “section NBA 4(1) of the Income Tax Act 2004” is replaced by “sections RP 9 to RP 11 of the Income Tax Act 2007”.
+[Section 167(2B)(b)(i)](../1994/166-tax-administration-act-1994.md#DLM357456): “section NBA 4(1) of the Income Tax Act 2004” is replaced by “sections RP 9 to RP 11 of the Income Tax Act 2007”.
 
-Section 167(2B)(b)(ii): “section NBA 4(1B)(b) of the Income Tax Act 2004” is replaced by “section RP 8(b) of that Act”.
+[Section 167(2B)(b)(ii)](../1994/166-tax-administration-act-1994.md#DLM357456): “section NBA 4(1B)(b) of the Income Tax Act 2004” is replaced by “section RP 8(b) of that Act”.
 
-Section 167(4): “**combined tax and earner premium deduction** or **combined tax and earner levy deduction**” is replaced by “**combined tax and earner-related payment**”.
+[Section 167(4)](../1994/166-tax-administration-act-1994.md#DLM357456): “**combined tax and earner premium deduction** or **combined tax and earner levy deduction**” is replaced by “**combined tax and earner-related payment**”.
 
 <a id="DLM4336742"></a>
 
-#### [Section 168](../1994/166-tax-administration-act-1994.md#DLM357479)
+#### Section 168
 
-Section 168, heading: “**make tax deductions**” is replaced by “**withhold or deduct tax or payments**”.
+[Section 168](../1994/166-tax-administration-act-1994.md#DLM357479), heading: “**make tax deductions**” is replaced by “**withhold or deduct tax or payments**”.
 
-Section 168(1): “make any tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction” is replaced by “withhold or deduct an amount of tax or combined tax and earner-related payment”.
+[Section 168(1)](../1994/166-tax-administration-act-1994.md#DLM357479): “make any tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction” is replaced by “withhold or deduct an amount of tax or combined tax and earner-related payment”.
 
-Section 168(1): “paragraphs (a), (b), (c), and (d) of section NC 15(1) of the Income Tax Act 2004” is replaced by “section RD 4 of the Income Tax Act 2007”.
+[Section 168(1)](../1994/166-tax-administration-act-1994.md#DLM357479): “paragraphs (a), (b), (c), and (d) of section NC 15(1) of the Income Tax Act 2004” is replaced by “section RD 4 of the Income Tax Act 2007”.
 
-Section 168(1): “tax deductions” is replaced by “tax or combined tax and earner-related payment”.
+[Section 168(1)](../1994/166-tax-administration-act-1994.md#DLM357479): “tax deductions” is replaced by “tax or combined tax and earner-related payment”.
 
-Section 168(4)(a): “section NBA 4(1) of the Income Tax Act 2004” is replaced by “sections RP 9 to RP 11 of the Income Tax Act 2007”.
+[Section 168(4)(a)](../1994/166-tax-administration-act-1994.md#DLM357479): “section NBA 4(1) of the Income Tax Act 2004” is replaced by “sections RP 9 to RP 11 of the Income Tax Act 2007”.
 
-Section 168(4)(b): “section NBA 4(1B)(b) of the Income Tax Act 2004” is replaced by “section RP 8 of that Act”.
+[Section 168(4)(b)](../1994/166-tax-administration-act-1994.md#DLM357479): “section NBA 4(1B)(b) of the Income Tax Act 2004” is replaced by “section RP 8 of that Act”.
 
 <a id="DLM4336743"></a>
 
-#### [Section 169](../1994/166-tax-administration-act-1994.md#DLM357493)
+#### Section 169
 
-Section 169, heading: “**tax deductions**” is replaced by “**tax payments**”.
+[Section 169](../1994/166-tax-administration-act-1994.md#DLM357493), heading: “**tax deductions**” is replaced by “**tax payments**”.
 
-Section 169(1): “make any tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction” is replaced by “withhold or deduct an amount of tax or combined tax and earner-related payment”.
+[Section 169(1)](../1994/166-tax-administration-act-1994.md#DLM357493): “make any tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction” is replaced by “withhold or deduct an amount of tax or combined tax and earner-related payment”.
 
-Section 169(1): “that deduction or sum” is replaced by “that tax, payment, or sum,” in each place where it appears.
+[Section 169(1)](../1994/166-tax-administration-act-1994.md#DLM357493): “that deduction or sum” is replaced by “that tax, payment, or sum,” in each place where it appears.
 
-Section 169(1B)(a): “section NBA 4(1) of the Income Tax Act 2004” is replaced by “sections RP 9 to RP 11 of the Income Tax Act 2007”.
+[Section 169(1B)(a)](../1994/166-tax-administration-act-1994.md#DLM357493): “section NBA 4(1) of the Income Tax Act 2004” is replaced by “sections RP 9 to RP 11 of the Income Tax Act 2007”.
 
-Section 169(1B)(b): “section NBA 4(1B)(b) of the Income Tax Act 2004” is replaced by “section RP 8(b) of that Act”.
+[Section 169(1B)(b)](../1994/166-tax-administration-act-1994.md#DLM357493): “section NBA 4(1B)(b) of the Income Tax Act 2004” is replaced by “section RP 8(b) of that Act”.
 
 <a id="DLM4336744"></a>
 
-#### [Section 170](../1994/166-tax-administration-act-1994.md#DLM357913)
+#### Section 170
 
-Section 170, heading: “**resident withholding tax deductions**” is replaced by “**RWT**”.
+[Section 170](../1994/166-tax-administration-act-1994.md#DLM357913), heading: “**resident withholding tax deductions**” is replaced by “**RWT**”.
 
-Section 170(1): “The amount of every resident withholding tax deduction made in accordance with” is replaced by “The amount of RWT withheld under”.
+[Section 170(1)](../1994/166-tax-administration-act-1994.md#DLM357913): “The amount of every resident withholding tax deduction made in accordance with” is replaced by “The amount of RWT withheld under”.
 
-Section 170(2): “resident withholding tax deduction” is replaced by “RWT”.
+[Section 170(2)](../1994/166-tax-administration-act-1994.md#DLM357913): “resident withholding tax deduction” is replaced by “RWT”.
 
-Section 170(2): “a tax deduction” is replaced by “tax”.
+[Section 170(2)](../1994/166-tax-administration-act-1994.md#DLM357913): “a tax deduction” is replaced by “tax”.
 
 <a id="DLM4336745"></a>
 
-#### [Section 171](../1994/166-tax-administration-act-1994.md#DLM357914)
+#### Section 171
 
-Section 171, heading: “**make resident withholding tax deductions**” is replaced by “**withhold RWT**”.
+[Section 171](../1994/166-tax-administration-act-1994.md#DLM357914), heading: “**make resident withholding tax deductions**” is replaced by “**withhold RWT**”.
 
-Section 171(1): “make any resident withholding tax deduction” is replaced by “withhold RWT”.
+[Section 171(1)](../1994/166-tax-administration-act-1994.md#DLM357914): “make any resident withholding tax deduction” is replaced by “withhold RWT”.
 
-Section 171(1): “the deduction correctly been made” is replaced by “the tax been correctly withheld”.
+[Section 171(1)](../1994/166-tax-administration-act-1994.md#DLM357914): “the deduction correctly been made” is replaced by “the tax been correctly withheld”.
 
-Section 171(2): “resident withholding income” is replaced by “resident passive income”.
+[Section 171(2)](../1994/166-tax-administration-act-1994.md#DLM357914): “resident withholding income” is replaced by “resident passive income”.
 
-Section 171(3): “made a deduction of resident withholding tax from the resident withholding income in relation to which the first person failed to make such a deduction” is replaced by “withheld RWT from the resident passive income which the first person failed to withhold”.
+[Section 171(3)](../1994/166-tax-administration-act-1994.md#DLM357914): “made a deduction of resident withholding tax from the resident withholding income in relation to which the first person failed to make such a deduction” is replaced by “withheld RWT from the resident passive income which the first person failed to withhold”.
 
-Section 171(3): “that deduction” is replaced by “that tax”.
+[Section 171(3)](../1994/166-tax-administration-act-1994.md#DLM357914): “that deduction” is replaced by “that tax”.
 
 <a id="DLM4336746"></a>
 
-#### [Section 172](../1994/166-tax-administration-act-1994.md#DLM357918)
+#### Section 172
 
-Section 172, heading: “**resident withholding tax deductions constitute**” is replaced by “**RWT constitutes**”.
+[Section 172](../1994/166-tax-administration-act-1994.md#DLM357918), heading: “**resident withholding tax deductions constitute**” is replaced by “**RWT constitutes**”.
 
-Section 172(1): “to make any tax deduction” is replaced by “withhold RWT”.
+[Section 172(1)](../1994/166-tax-administration-act-1994.md#DLM357918): “to make any tax deduction” is replaced by “withhold RWT”.
 
-Section 172(1): “that tax deduction” is replaced by “that tax”.
+[Section 172(1)](../1994/166-tax-administration-act-1994.md#DLM357918): “that tax deduction” is replaced by “that tax”.
 
 <a id="DLM4336747"></a>
 
-#### [Section 173L](../1994/166-tax-administration-act-1994.md#DLM357958)
+#### Section 173L
 
-Section 173L(2)(b) and (3): “tax deducted” is replaced by “tax withheld or deducted” in each place where it appears.
+[Section 173L(2)(b) and (3)](../1994/166-tax-administration-act-1994.md#DLM357958): “tax deducted” is replaced by “tax withheld or deducted” in each place where it appears.
 
-Section 173L(2)(b): “the deduction” is replaced by “the amount was withheld or deducted”.
+[Section 173L(2)(b)](../1994/166-tax-administration-act-1994.md#DLM357958): “the deduction” is replaced by “the amount was withheld or deducted”.
 
-Section 173L(3): “the deduction occurred” is replaced by “the amount was withheld or deducted”.
+[Section 173L(3)](../1994/166-tax-administration-act-1994.md#DLM357958): “the deduction occurred” is replaced by “the amount was withheld or deducted”.
 
 <a id="DLM4336748"></a>
 
-#### [Section 173M](../1994/166-tax-administration-act-1994.md#DLM357961)
+#### Section 173M
 
-Section 173M(5)(b): “section CW 34 or CW 35 of the Income Tax Act 2004” is replaced by “section CW 41 or CW 42 of the Income Tax Act 2007”.
+[Section 173M(5)(b)](../1994/166-tax-administration-act-1994.md#DLM357961): “section CW 34 or CW 35 of the Income Tax Act 2004” is replaced by “section CW 41 or CW 42 of the Income Tax Act 2007”.
 
 <a id="DLM4336749"></a>
 
-#### [Section 173MB](../1994/166-tax-administration-act-1994.md#DLM357972)
+#### Section 173MB
 
-Section 173MB: “section NBA 6(4) of the Income Tax Act 2004” is replaced by “section RP 6(4) of the Income Tax Act 2007”.
+[Section 173MB](../1994/166-tax-administration-act-1994.md#DLM357972): “section NBA 6(4) of the Income Tax Act 2004” is replaced by “section RP 6(4) of the Income Tax Act 2007”.
 
 <a id="DLM4336750"></a>
 
-#### [Section 173N](../1994/166-tax-administration-act-1994.md#DLM357975)
+#### Section 173N
 
-Section 173N, heading: “**rebates**” is replaced by “**tax credits**”.
+[Section 173N](../1994/166-tax-administration-act-1994.md#DLM357975), heading: “**rebates**” is replaced by “**tax credits**”.
 
-Section 173N, words before paragraph (a): “rebate” is replaced by “tax credit”.
+[Section 173N](../1994/166-tax-administration-act-1994.md#DLM357975), words before paragraph (a): “rebate” is replaced by “tax credit”.
 
 <a id="DLM4336751"></a>
 
-#### [Section 173P](../1994/166-tax-administration-act-1994.md#DLM357980)
+#### Section 173P
 
-Section 173P(2)(a): “section MB 12 of the Income Tax Act 2004” is replaced by “section RC 12 of the Income Tax Act 2007”.
+[Section 173P(2)(a)](../1994/166-tax-administration-act-1994.md#DLM357980): “section MB 12 of the Income Tax Act 2004” is replaced by “section RC 12 of the Income Tax Act 2007”.
 
 <a id="DLM4336752"></a>
 
-#### [Section 173Q](../1994/166-tax-administration-act-1994.md#DLM357988)
+#### Section 173Q
 
-Section 173Q(1)(b)(ii): “section MB 4(3) of the Income Tax Act 2004” is replaced by “section RC 5(2) and (3) of the Income Tax Act 2007”.
+[Section 173Q(1)(b)(ii)](../1994/166-tax-administration-act-1994.md#DLM357988): “section MB 4(3) of the Income Tax Act 2004” is replaced by “section RC 5(2) and (3) of the Income Tax Act 2007”.
 
-Section 173Q(2)(a): “section MB 12 of the Income Tax Act 2004” is replaced by “section RC 12 of the Income Tax Act 2007”.
+[Section 173Q(2)(a)](../1994/166-tax-administration-act-1994.md#DLM357988): “section MB 12 of the Income Tax Act 2004” is replaced by “section RC 12 of the Income Tax Act 2007”.
 
 <a id="DLM4336753"></a>
 
-#### [Section 173R](../1994/166-tax-administration-act-1994.md#DLM358300)
+#### Section 173R
 
-Section 173R(2)(a): “section MB 12 of the Income Tax Act 2004” is replaced by “section RC 12 of the Income Tax Act 2007”.
+[Section 173R(2)(a)](../1994/166-tax-administration-act-1994.md#DLM358300): “section MB 12 of the Income Tax Act 2004” is replaced by “section RC 12 of the Income Tax Act 2007”.
 
 <a id="DLM4336754"></a>
 
-#### [Section 174AA](../1994/166-tax-administration-act-1994.md#DLM358323)
+#### Section 174AA
 
-Section 174AA: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 174AA](../1994/166-tax-administration-act-1994.md#DLM358323): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 174AA(b): “tax paid or deducted” is replaced by “tax paid, withheld, or deducted”.
+[Section 174AA(b)](../1994/166-tax-administration-act-1994.md#DLM358323): “tax paid or deducted” is replaced by “tax paid, withheld, or deducted”.
 
 <a id="DLM4336755"></a>
 
-#### [Section 177A](../1994/166-tax-administration-act-1994.md#DLM358350)
+#### Section 177A
 
-Section 177A(3): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 177A(3)](../1994/166-tax-administration-act-1994.md#DLM358350): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4336756"></a>
 
-#### [Section 177C](../1994/166-tax-administration-act-1994.md#DLM358357)
+#### Section 177C
 
-Section 177C(5) and (6): “net loss” is replaced by “tax loss” in each place where it appears.
+[Section 177C(5) and (6)](../1994/166-tax-administration-act-1994.md#DLM358357): “net loss” is replaced by “tax loss” in each place where it appears.
 
-Section 177C(5B) and (5C): is replaced by the following:
+[Section 177C(5B) and (5C)](../1994/166-tax-administration-act-1994.md#DLM358357): is replaced by the following:
 
 > (5B) If the Commissioner writes off outstanding tax for a taxpayer who has a tax credit carried forward under section LE 3 of the Income Tax Act 2007, the Commissioner must extinguish an amount of the tax credit on a one-for-one basis.
 >
@@ -116281,135 +116411,135 @@ Section 177C(5B) and (5C): is replaced by the following:
 
 <a id="DLM4336757"></a>
 
-#### [Section 177D](../1994/166-tax-administration-act-1994.md#DLM358363)
+#### Section 177D
 
-Section 177D(2)(a): “section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004” is replaced by “section CX 48(4) and (5) or EW 46(4) and (5) of the Income Tax Act 2007”.
+[Section 177D(2)(a)](../1994/166-tax-administration-act-1994.md#DLM358363): “section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004” is replaced by “section CX 48(4) and (5) or EW 46(4) and (5) of the Income Tax Act 2007”.
 
-Section 177D(3)(b) is replaced by the following:
+[Section 177D(3)(b)](../1994/166-tax-administration-act-1994.md#DLM358363) is replaced by the following:
 
 > - (b) from the payment of unpaid tax or amounts owing to the Commissioner under the PAYE rules, if the unpaid tax or amounts owing relate to PAYE income payments made for the farming business for which the new start grant was paid.
 
 <a id="DLM4336758"></a>
 
-#### [Section 180](../1994/166-tax-administration-act-1994.md#DLM358382)
+#### Section 180
 
-Section 180(1)(a): “section ME 5(1)(j) of the Income Tax Act 2004” is replaced by “section OB 54 of the Income Tax Act 2007”.
+[Section 180(1)(a)](../1994/166-tax-administration-act-1994.md#DLM358382): “section ME 5(1)(j) of the Income Tax Act 2004” is replaced by “section OB 54 of the Income Tax Act 2007”.
 
-Section 180(1)(a): “section ME 4(1)(h)” is replaced by “section OB 25”.
+[Section 180(1)(a)](../1994/166-tax-administration-act-1994.md#DLM358382): “section ME 4(1)(h)” is replaced by “section OB 25”.
 
-Section 180(1)(b): “imputation year” is replaced by “tax year”.
+[Section 180(1)(b)](../1994/166-tax-administration-act-1994.md#DLM358382): “imputation year” is replaced by “tax year”.
 
-Section 180(1)(c): “sections ME 5(1)(l) to (n) and ME 12(1)(l) and (m) of the Income Tax Act 2004” is replaced by “sections OB 33, OB 38, OP 31, OP 36, and OZ 3 of the Income Tax Act 2007”.
+[Section 180(1)(c)](../1994/166-tax-administration-act-1994.md#DLM358382): “sections ME 5(1)(l) to (n) and ME 12(1)(l) and (m) of the Income Tax Act 2004” is replaced by “sections OB 33, OB 38, OP 31, OP 36, and OZ 3 of the Income Tax Act 2007”.
 
 <a id="DLM4336759"></a>
 
-#### [Section 181](../1994/166-tax-administration-act-1994.md#DLM358388)
+#### Section 181
 
-Section 181, heading and provisions: “dividend withholding payment” is replaced by “FDP” in each place where it appears.
+[Section 181](../1994/166-tax-administration-act-1994.md#DLM358388), heading and provisions: “dividend withholding payment” is replaced by “FDP” in each place where it appears.
 
-Section 181(1)(a): “section MG 5(1)(h) of the Income Tax Act 2004” is replaced by “section OC 25 of the Income Tax Act 2007”.
+[Section 181(1)(a)](../1994/166-tax-administration-act-1994.md#DLM358388): “section MG 5(1)(h) of the Income Tax Act 2004” is replaced by “section OC 25 of the Income Tax Act 2007”.
 
-Section 181(1)(a): “section MG 4(1)(d) of the Income Tax Act 2004” is replaced by “section OC 12 of that Act”.
+[Section 181(1)(a)](../1994/166-tax-administration-act-1994.md#DLM358388): “section MG 4(1)(d) of the Income Tax Act 2004” is replaced by “section OC 12 of that Act”.
 
-Section 181(1)(b): “imputation year” is replaced by “tax year”.
+[Section 181(1)(b)](../1994/166-tax-administration-act-1994.md#DLM358388): “imputation year” is replaced by “tax year”.
 
-Section 181(1)(c): “sections MG 5(1)(k) and MG 15(1)(l) of the Income Tax Act 2004” is replaced by “sections OC 15 and OP 67 of the Income Tax Act 2007”.
+[Section 181(1)(c)](../1994/166-tax-administration-act-1994.md#DLM358388): “sections MG 5(1)(k) and MG 15(1)(l) of the Income Tax Act 2004” is replaced by “sections OC 15 and OP 67 of the Income Tax Act 2007”.
 
 <a id="DLM4336760"></a>
 
-#### [Section 181B](../1994/166-tax-administration-act-1994.md#DLM358397)
+#### Section 181B
 
-Section 181B(1)(a): “section MK 5(1)(h) of the Income Tax Act 2004” is replaced by “section OK 17 of the Income Tax Act 2007”.
+[Section 181B(1)(a)](../1994/166-tax-administration-act-1994.md#DLM358397): “section MK 5(1)(h) of the Income Tax Act 2004” is replaced by “section OK 17 of the Income Tax Act 2007”.
 
-Section 181B(1)(a): “section MK 4(1)(g) of the Income Tax Act 2004” is replaced by “section OK 9 of that Act”.
+[Section 181B(1)(a)](../1994/166-tax-administration-act-1994.md#DLM358397): “section MK 4(1)(g) of the Income Tax Act 2004” is replaced by “section OK 9 of that Act”.
 
 Section 180B(1)(b): “imputation year” is replaced by “tax year”.
 
-Section 181B(1)(c): “section MK 5(1)(j) of the Income Tax Act 2004” is replaced by “section OK 13 of the Income Tax Act 2007”.
+[Section 181B(1)(c)](../1994/166-tax-administration-act-1994.md#DLM358397): “section MK 5(1)(j) of the Income Tax Act 2004” is replaced by “section OK 13 of the Income Tax Act 2007”.
 
 <a id="DLM4336761"></a>
 
-#### [Section 181C](../1994/166-tax-administration-act-1994.md#DLM358700)
+#### Section 181C
 
-Section 181C(1)(a): “section ME 9(1) of the Income Tax Act 2004” is replaced by “section OB 65 of the Income Tax Act 2007”.
+[Section 181C(1)(a)](../1994/166-tax-administration-act-1994.md#DLM358700): “section ME 9(1) of the Income Tax Act 2004” is replaced by “section OB 65 of the Income Tax Act 2007”.
 
-Section 181C(1)(a) and (b): “imputation year” is replaced by “tax year” in each place where it appears.
+[Section 181C(1)(a) and (b)](../1994/166-tax-administration-act-1994.md#DLM358700): “imputation year” is replaced by “tax year” in each place where it appears.
 
 <a id="DLM4336762"></a>
 
-#### [Section 181D](../1994/166-tax-administration-act-1994.md#DLM358703)
+#### Section 181D
 
-Section 181D: “section MK 8(5) or (5B) of the Income Tax Act 2004” is replaced by “sections OK 23 and 24 of the Income Tax Act 2007”.
+[Section 181D](../1994/166-tax-administration-act-1994.md#DLM358703): “section MK 8(5) or (5B) of the Income Tax Act 2004” is replaced by “sections OK 23 and 24 of the Income Tax Act 2007”.
 
 Section 180D: “imputation year” is replaced by “tax year”.
 
 <a id="DLM4336763"></a>
 
-#### [Section 183](../1994/166-tax-administration-act-1994.md#DLM358708)
+#### Section 183
 
-Section 183(1)(e)(i): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 183(1)(e)(i)](../1994/166-tax-administration-act-1994.md#DLM358708): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 <a id="DLM4336764"></a>
 
-#### [Section 183A](../1994/166-tax-administration-act-1994.md#DLM358729)
+#### Section 183A
 
-Section 183A(1)(e): “dividend withholding payment” is replaced by “FDP”.
+[Section 183A(1)(e)](../1994/166-tax-administration-act-1994.md#DLM358729): “dividend withholding payment” is replaced by “FDP”.
 
 <a id="DLM4336765"></a>
 
-#### [Section 183ABA](../1994/166-tax-administration-act-1994.md#DLM358737)
+#### Section 183ABA
 
-Section 183ABA(1): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 183ABA(1)](../1994/166-tax-administration-act-1994.md#DLM358737): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 <a id="DLM4336766"></a>
 
-#### [Section 183H](../1994/166-tax-administration-act-1994.md#DLM358776)
+#### Section 183H
 
-Section 183H(a)(ii): “dividend withholding payment” is replaced by “FDP”.
+[Section 183H(a)(ii)](../1994/166-tax-administration-act-1994.md#DLM358776): “dividend withholding payment” is replaced by “FDP”.
 
 <a id="DLM4336767"></a>
 
-#### [Section 184](../1994/166-tax-administration-act-1994.md#DLM358785)
+#### Section 184
 
-Section 184: “section MD 1 of the Income Tax Act 2004” is replaced by “sections LA 6 to LA 8, RM 2, RM 4 to RM 6, RM 8, and RM 10 of the Income Tax Act 2007”.
+[Section 184](../1994/166-tax-administration-act-1994.md#DLM358785): “section MD 1 of the Income Tax Act 2004” is replaced by “sections LA 6 to LA 8, RM 2, RM 4 to RM 6, RM 8, and RM 10 of the Income Tax Act 2007”.
 
 <a id="DLM4336768"></a>
 
-#### [Section 185](../1994/166-tax-administration-act-1994.md#DLM358798)
+#### Section 185
 
-Section 185(1)(a): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
+[Section 185(1)(a)](../1994/166-tax-administration-act-1994.md#DLM358798): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
-Section 185(1)(b): “sections LD 8 and LD 9 of the Income Tax Act 2004 by way of a refund of dividend withholding payment” is replaced by “sections LA 6 and LF 8 of the Income Tax Act 2007 by way of a refund of FDP”.
+[Section 185(1)(b)](../1994/166-tax-administration-act-1994.md#DLM358798): “sections LD 8 and LD 9 of the Income Tax Act 2004 by way of a refund of dividend withholding payment” is replaced by “sections LA 6 and LF 8 of the Income Tax Act 2007 by way of a refund of FDP”.
 
-Section 185(1)(e): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”.
+[Section 185(1)(e)](../1994/166-tax-administration-act-1994.md#DLM358798): “subpart KD of the Income Tax Act 2004” is replaced by “subparts MA to MF and MZ of the Income Tax Act 2007”.
 
-Section 185(1)(f): “section NF 7 or section NG 16 of the Income Tax Act 2004” is replaced by “section RM 8 of that Act”.
+[Section 185(1)(f)](../1994/166-tax-administration-act-1994.md#DLM358798): “section NF 7 or section NG 16 of the Income Tax Act 2004” is replaced by “section RM 8 of that Act”.
 
-Section 185(1)(g): “section NBB 6 of the Income Tax Act 2004” is replaced by “section RP 4 of that Act”.
+[Section 185(1)(g)](../1994/166-tax-administration-act-1994.md#DLM358798): “section NBB 6 of the Income Tax Act 2004” is replaced by “section RP 4 of that Act”.
 
 <a id="DLM4336769"></a>
 
-#### [Section 185D](../1994/166-tax-administration-act-1994.md#DLM359012)
+#### Section 185D
 
-Section 185D(1): “subpart NBB of the Income Tax Act 2004” is replaced by “sections RP 2 to RP 5 of the Income Tax Act 2007 and sections 15C, 15G to 15I, and 15M”.
+[Section 185D(1)](../1994/166-tax-administration-act-1994.md#DLM359012): “subpart NBB of the Income Tax Act 2004” is replaced by “sections RP 2 to RP 5 of the Income Tax Act 2007 and sections 15C, 15G to 15I, and 15M”.
 
-Section 185D(2): “section NBB 6 of the Income Tax Act 2004” is replaced by “section RP 4 of the Income Tax Act 2007”.
+[Section 185D(2)](../1994/166-tax-administration-act-1994.md#DLM359012): “section NBB 6 of the Income Tax Act 2004” is replaced by “section RP 4 of the Income Tax Act 2007”.
 
-Section 185D(3): “section NBB 6 of this Act” is replaced by “section RP 4 of the Income Tax Act 2007”.
+[Section 185D(3)](../1994/166-tax-administration-act-1994.md#DLM359012): “section NBB 6 of this Act” is replaced by “section RP 4 of the Income Tax Act 2007”.
 
 <a id="DLM4336770"></a>
 
-#### [Section 225](../1994/166-tax-administration-act-1994.md#DLM359308)
+#### Section 225
 
-Section 225(1), and (1)(a), (e) and (f): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 225(1), and (1)(a), (e) and (f)](../1994/166-tax-administration-act-1994.md#DLM359308): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
-Section 225(1)(d): “section OC 4 of the Income Tax Act 2004” is replaced by “section 225AA”.
+[Section 225(1)(d)](../1994/166-tax-administration-act-1994.md#DLM359308): “section OC 4 of the Income Tax Act 2004” is replaced by “section 225AA”.
 
 <a id="DLM4336771"></a>
 
-#### [New section 225AA](../1994/166-tax-administration-act-1994.md#DLM1265203)
+#### New section 225AA
 
-After section 225: insert the following:
+After [section 225](../1994/166-tax-administration-act-1994.md#DLM359308): insert the following:
 
 > #### 225AA Regulations: co-operative dairy and marketing companies
 >
@@ -116437,21 +116567,21 @@ After section 225: insert the following:
 
 <a id="DLM4336773"></a>
 
-#### [Section 225A](../1994/166-tax-administration-act-1994.md#DLM359315)
+#### Section 225A
 
-Section 225A, heading: “**Part KD credit**” is replaced by “**family assistance credit**”.
+[Section 225A](../1994/166-tax-administration-act-1994.md#DLM359315), heading: “**Part KD credit**” is replaced by “**family assistance credit**”.
 
-Section 225A(1)(a): “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964” is replaced by “chief executive of the administering department”.
+[Section 225A(1)(a)](../1994/166-tax-administration-act-1994.md#DLM359315): “chief executive of the department for the time being responsible for the administration of the Social Security Act 1964” is replaced by “chief executive of the administering department”.
 
-Section 225A(1)(a) and (b), and (2)(a) and (b): “section KD 6(1)(b) of the Income Tax Act 2004” is replaced by “section 80KP” in each place where it appears.
+[Section 225A(1)(a) and (b), and (2)(a) and (b)](../1994/166-tax-administration-act-1994.md#DLM359315): “section KD 6(1)(b) of the Income Tax Act 2004” is replaced by “section 80KP” in each place where it appears.
 
-Section 225A(2)(b)(iii) and (iv): “subpart KD credit” is replaced by “family assistance credit” in each place where it appears.
+[Section 225A(2)(b)(iii) and (iv)](../1994/166-tax-administration-act-1994.md#DLM359315): “subpart KD credit” is replaced by “family assistance credit” in each place where it appears.
 
 <a id="DLM4336774"></a>
 
-#### [New section 225B](../1994/166-tax-administration-act-1994.md#DLM1265215)
+#### New section 225B
 
-After section 225A: insert the following:
+After [section 225A](../1994/166-tax-administration-act-1994.md#DLM359315): insert the following:
 
 > #### 225B Order in Council amending schedule 27
 >
@@ -116468,15 +116598,15 @@ After section 225A: insert the following:
 
 <a id="DLM4336776"></a>
 
-#### [Section 226](../1994/166-tax-administration-act-1994.md#DLM359321)
+#### Section 226
 
-Section 226(1) and (2): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
+[Section 226(1) and (2)](../1994/166-tax-administration-act-1994.md#DLM359321): “Income Tax Act 2004” is replaced by “Income Tax Act 2007” in each place where it appears.
 
 <a id="DLM4336777"></a>
 
-#### [Schedule](../1994/166-tax-administration-act-1994.md#DLM359333)
+#### Schedule
 
-Schedule: add “Income Tax Act 2007”.
+[Schedule](../1994/166-tax-administration-act-1994.md#DLM359333): add “Income Tax Act 2007”.
 
 <details><summary>Amendment history</summary>
 
@@ -127694,6 +127824,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16): [Part 1](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505811)
 
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100): [clause 2](../../../secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS48990)
 
