@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 27 June 2018
 
 **Assent:** 10 October 1975
 
@@ -1457,6 +1457,8 @@ Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, [section 13(3) and (
 
 Central North Island Forests Land Collective Settlement Act 2008, [section 7](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378482)
 
+Heretaunga Tamatea Claims Settlement Act 2018, [sections 15(4) and (5)](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317729), [90](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317919), and [93](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317926)
+
 Hineuru Claims Settlement Act 2016, [section 15(4) and (5)](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491731)
 
 Maraeroa A and B Blocks Claims Settlement Act 2012, [section 14(4) and (5)](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329058)
@@ -1565,6 +1567,7 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 27 June 2018, by [section 16(2)](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317731) of the Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14).
 - Schedule 3: amended, on 22 August 2017, by [section 16(2)](../2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md#DLM6774916) of the Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41).
 - Schedule 3: amended, on 15 August 2017, by [section 16(2)](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745715) of the Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39).
 - Schedule 3: amended, on 15 August 2017, by [section 16(2)](../2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md#DLM6929828) of the Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017 (2017 No 38).
@@ -1626,6 +1629,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14): [section 16](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317731)
 
 Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41): [section 16](../2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md#DLM6774916)
 
@@ -1745,7 +1750,7 @@ Treaty of Waitangi (Fisheries Claims) Settlement Act 1992 (1992 No 121): [sectio
 
 State-Owned Enterprises Amendment Act 1992 (1992 No 27): [section 12](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261076)
 
-New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105): [sections 42, 43](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223148)
+New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105): [sections 42](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223150), [43](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223151)
 
 Education Amendment Act 1990 (1990 No 60): [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md)
 
@@ -1753,7 +1758,7 @@ Crown Forest Assets Act 1989 (1989 No 99): [sections 39–41](../1989/99-crown-f
 
 Treaty of Waitangi Amendment Act 1988 (1988 No 233)
 
-Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105): [sections 3–7](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132568)
+Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105): [sections 3–7](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132570)
 
 State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
