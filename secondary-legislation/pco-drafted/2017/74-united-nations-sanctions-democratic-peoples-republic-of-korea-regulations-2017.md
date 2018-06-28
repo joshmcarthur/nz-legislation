@@ -10,9 +10,9 @@ gazetted: "2017-04-20"
 
 # United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/74/en/2018-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/74/en/2018-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 January 2018
+**Version as at:** 28 June 2018
 
 Patsy Reddy, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
-These regulations are made under [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946—
+These regulations are made under [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501)—
 
 - (a) on the advice and with the consent of the Executive Council:
 - (b) for the purpose of giving effect to the following resolutions of the Security Council of the United Nations adopted under the United Nations Charter:
@@ -40,13 +40,15 @@ These regulations are made under [section 2](../../../act/public/1946/7-united-n
   - (vi) resolution 2321 (2016) adopted on 30 November 2016:
   - (vii) resolution 2356 (2017) adopted on 2 June 2017:
   - (viii) resolution 2371 (2017) adopted on 5 August 2017:
-  - (ix) resolution 2375 (2017) adopted on 11 September 2017.
+  - (ix) resolution 2375 (2017) adopted on 11 September 2017:
+  - (x) resolution 2397 (2017) adopted on 22 December 2017.
 
 <details><summary>Amendment history</summary>
 
 - Enacting statement, paragraph (b)(vii): inserted, on 4 January 2018, by [regulation 4](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492530) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Enacting statement, paragraph (b)(viii): inserted, on 4 January 2018, by [regulation 4](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492530) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Enacting statement, paragraph (b)(ix): inserted, on 4 January 2018, by [regulation 4](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492530) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Enacting statement, paragraph (b)(x): inserted, on 28 June 2018, by [regulation 4](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS38603) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -88,11 +90,11 @@ These regulations come into force on 18 May 2017.
 - (f) vanadium ore:
 - (g) zinc
 
-**bunkering service**, in relation to a vessel, includes—
+**bunkering service**, in relation to a ship, includes—
 
-- (a) the provision of fuel to the vessel; and
-- (b) the provision of supplies to the vessel; and
-- (c) other servicing of the vessel
+- (a) the provision of fuel to the ship; and
+- (b) the provision of supplies to the ship; and
+- (c) other servicing of the ship
 
 **charterer**, in relation to a craft, includes a person acting as the agent of the charterer of the craft
 
@@ -115,6 +117,7 @@ These regulations come into force on 18 May 2017.
   - (vi) Annex I of resolution 2356 (2017):
   - (vii) Annex I of resolution 2371 (2017):
   - (viii) Annex I of resolution 2375 (2017):
+  - (ix) Annex I of resolution 2397 (2017):
 - (b) an entity designated by or under—
   - (i) paragraph 8(d) of resolution 1718 (2006):
   - (ii) Annex II of resolution 2087 (2013):
@@ -124,10 +127,14 @@ These regulations come into force on 18 May 2017.
   - (vi) Annex II of resolution 2356 (2017):
   - (vii) Annex II of resolution 2371 (2017):
   - (viii) Annex II of resolution 2375 (2017):
+  - (ix) Annex II of resolution 2397 (2017):
 - (c) an individual or entity that the Secretary determines is—
   - (i) acting on behalf, or at the direction, of another designated person:
   - (ii) assisting the evasion of measures contained in the resolutions:
-  - (iii) violating the provisions of the resolutions
+  - (iii) violating the provisions of the resolutions:
+- (d) an individual that the Secretary determines—
+  - (i) meets the description in paragraph 8 of resolution 2397 (2017); but
+  - (ii) is not the subject of an exception specified in paragraph 8 of resolution 2397 (2017)
 
 **designated ship** means a ship that has been designated by the Committee under paragraph 6 of resolution 2371 (2017)
 
@@ -135,20 +142,39 @@ These regulations come into force on 18 May 2017.
 
 **DPRK ship** means a ship registered in DPRK or owned or controlled by DPRK
 
+**earth and stone**—
+
+- (a) means items falling within HS chapter 25; and
+- (b) includes magnesite and magnesia
+
+**electrical equipment** means items falling within HS chapter 85
+
 **financial service** has the meaning given in [section 5(1)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
 **financial service provider** has the meaning given in [section 4](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
+**fishing right** includes a fishing licence, permit, authority, or other right to fish
+
+**food and agricultural products** means items falling within HS chapters 07, 08, and 12
+
+**Harmonised System** has the same meaning as in [regulation 2(1)](../1996/232-customs-and-excise-regulations-1996.md#DLM220035) of the Customs and Excise Regulations 1996
+
+**HS chapter** means the chapter identified by 2 digits in the Harmonised System
+
 **immigration officer** has the meaning given in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009
 
-**iron** includes iron ore
+**industrial machinery** means items falling within HS chapters 84 and 85
+
+**iron, steel, and other metals** means items falling within HS chapters 72 to 83
 
 **luxury goods** means an item listed in any of the following:
 
-- (a) the [Schedule](#DLM7215455):
+- (a) [Part 1](#LMS58111) of Schedule 1:
 - (b) Annex IV of resolution 2094 (2013):
 - (c) Annex IV of resolution 2270 (2016):
 - (d) Annex IV of resolution 2321 (2016)
+
+**machinery** means items falling within HS chapter 84
 
 **Minister** means the Minister of Foreign Affairs
 
@@ -193,7 +219,16 @@ These regulations come into force on 18 May 2017.
 
 **resolution 2375 (2017)** means resolution 2375 of the Security Council, adopted on 11 September 2017
 
-**resolutions** means resolution 1718 (2006), resolution 1874 (2009), resolution 2087 (2013), resolution 2094 (2013), resolution 2270 (2016), resolution 2321 (2016), resolution 2356 (2017), resolution 2371 (2017), and resolution 2375 (2017)
+**resolution 2397 (2017)** means resolution 2397 (2017) of the Security Council, adopted on 22 December 2017
+
+**resolutions** means resolution 1718 (2006), resolution 1874 (2009), resolution 2087 (2013), resolution 2094 (2013), resolution 2270 (2016), resolution 2321 (2016), resolution 2356 (2017), resolution 2371 (2017), resolution 2375 (2017), and resolution 2397 (2017)
+
+**restricted export goods** means—
+
+- (a) any item that is listed in [Part 1](#LMS58111) or [2](#LMS58112) of Schedule 1; and
+- (b) luxury goods
+
+**restricted import goods** means any item that is listed in [Schedule 2](#LMS58095)
 
 **seafood** means any of the following in all forms: fish and crustaceans, molluscs, and other aquatic invertebrates
 
@@ -217,7 +252,11 @@ These regulations come into force on 18 May 2017.
 - (a) any thread, yarn, or material from which a cloth or fabric can be made; and
 - (b) any partially or fully completed product made from a cloth or fabric
 
+**transportation vehicles** means items falling within HS chapters 86 to 89
+
 **United Nations Register of Conventional Arms** means the United Nations Register of Conventional Arms established on 1 January 1992 under United Nations General Assembly resolution A/RES/46/36 L of 6 December 1991
+
+**vessels** means items falling within HS chapter 89
 
 **WMD** means weapons of mass destruction
 
@@ -231,14 +270,16 @@ These regulations come into force on 18 May 2017.
   - (v) Security Council document S/2012/947:
   - (vi) Annex III of resolution 2094 (2013):
   - (vii) Security Council document S/2017/728; or
-- (b) determined by the Secretary as being capable of contributing to DPRK’s nuclear or ballistic missile programmes or other WMD programmes.
+- (b) determined by the Secretary as being capable of contributing to DPRK’s nuclear or ballistic missile programmes or other WMD programmes
+
+**wood** means items falling within HS chapter 44.
 
 (2) The Secretary must publish a notice, in the *Gazette* and on the Internet site of the Ministry of Foreign Affairs and Trade, of any determination made under—
 
-- (a) paragraph (c) of the definition of designated person in subclause (1):
+- (a) paragraph (c) or (d) of the definition of designated person in subclause (1):
 - (b) paragraph (c) or (d) of the definition of specified military equipment in subclause (1):
 - (c) paragraph (b) of the definition of WMD-related and ballistic missile-related goods in subclause (1):
-- (d) the definition of training in [regulation 10(2)](#DLM7215388):
+- (d) the definition of training in [regulation 10(3)](#DLM7215388):
 - (e) [regulation 41(1)(d)](#DLM7215430):
 - (f) [regulation 44(1)(a)(iii)](#DLM7215435):
 - (g) [regulation 47(1)(c)](#DLM7215439).
@@ -246,24 +287,50 @@ These regulations come into force on 18 May 2017.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **base metal**: inserted, on 4 January 2018, by [regulation 5(4)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 3(1) **bunkering service**: amended, on 28 June 2018, by [regulation 5(1)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **bunkering service** paragraph (a): amended, on 28 June 2018, by [regulation 5(1)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **bunkering service** paragraph (b): amended, on 28 June 2018, by [regulation 5(1)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **bunkering service** paragraph (c): amended, on 28 June 2018, by [regulation 5(1)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 - Regulation 3(1) **designated person** paragraph (a)(i): amended, on 4 January 2018, by [regulation 5(1)(a)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **designated person** paragraph (a)(vi): inserted, on 4 January 2018, by [regulation 5(1)(b)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **designated person** paragraph (a)(vii): inserted, on 4 January 2018, by [regulation 5(1)(b)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **designated person** paragraph (a)(viii): inserted, on 4 January 2018, by [regulation 5(1)(b)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 3(1) **designated person** paragraph (a)(ix): inserted, on 28 June 2018, by [regulation 5(2)(a)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 - Regulation 3(1) **designated person** paragraph (b)(vi): inserted, on 4 January 2018, by [regulation 5(1)(c)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **designated person** paragraph (b)(vii): inserted, on 4 January 2018, by [regulation 5(1)(c)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **designated person** paragraph (b)(viii): inserted, on 4 January 2018, by [regulation 5(1)(c)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 3(1) **designated person** paragraph (b)(ix): inserted, on 28 June 2018, by [regulation 5(2)(b)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **designated person** paragraph (d): inserted, on 28 June 2018, by [regulation 5(2)(c)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 - Regulation 3(1) **designated ship**: inserted, on 4 January 2018, by [regulation 5(4)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 3(1) **earth and stone**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **electrical equipment**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **fishing right**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **food and agricultural products**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **Harmonised System**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **HS chapter**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **industrial machinery**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **iron**: revoked, on 28 June 2018, by [regulation 5(4)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **iron, steel, and other metals**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **luxury goods** paragraph (a): replaced, on 28 June 2018, by [regulation 5(5)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **machinery**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 - Regulation 3(1) **precious metals**: revoked, on 4 January 2018, by [regulation 5(5)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **resolution 2356 (2017)**: inserted, on 4 January 2018, by [regulation 5(4)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **resolution 2371 (2017)**: inserted, on 4 January 2018, by [regulation 5(4)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **resolution 2375 (2017)**: inserted, on 4 January 2018, by [regulation 5(4)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
-- Regulation 3(1) **resolutions**: amended, on 4 January 2018, by [regulation 5(2)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 3(1) **resolution 2397 (2017)**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **resolutions**: replaced, on 28 June 2018, by [regulation 5(6)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **restricted export goods**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **restricted import goods**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 - Regulation 3(1) **seafood**: inserted, on 4 January 2018, by [regulation 5(4)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **textile**: inserted, on 4 January 2018, by [regulation 5(4)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 3(1) **transportation vehicles**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **vessels**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 - Regulation 3(1) **WMD-related and ballistic missile-related goods** paragraph (a)(v): amended, on 4 January 2018, by [regulation 5(3)(a)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **WMD-related and ballistic missile-related goods** paragraph (a)(vi): amended, on 4 January 2018, by [regulation 5(3)(b)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **WMD-related and ballistic missile-related goods** paragraph (a)(vii): inserted, on 4 January 2018, by [regulation 5(3)(c)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 3(1) **wood**: inserted, on 28 June 2018, by [regulation 5(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(2)(a): amended, on 28 June 2018, by [regulation 5(7)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(2)(d): amended, on 28 June 2018, by [regulation 5(8)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -313,7 +380,13 @@ The master or pilot of a craft must not allow arms to be loaded or taken onto th
 
 #### 7 Arms: Customs may refuse certificate of clearance
 
-The Customs may refuse to grant a certificate of clearance for a craft that a Customs officer has reasonable cause to suspect is loaded with arms that are intended to be exported to DPRK, or are intended for use in, or for the benefit of, DPRK.
+Customs may refuse to grant a certificate of clearance for a craft that a Customs officer has reasonable cause to suspect is loaded with arms that are intended to be exported to DPRK, or are intended for use in, or for the benefit of, DPRK.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: amended, on 28 June 2018, by [regulation 6](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS38500) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
 
 <a id="DLM7215386"></a>
 
@@ -351,29 +424,63 @@ The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcart
 
 (4) Subclause (1) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
 
-### Luxury goods
+### Restricted export goods
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
 
 <a id="DLM7215394"></a>
 
-#### 11 Luxury goods: exportation prohibited
+#### 11 Restricted export goods: exportation prohibited
 
-(1) A person must not export, directly or indirectly, luxury goods from New Zealand knowing that the goods are intended to be exported to DPRK, or are intended for use in, or for the benefit of, DPRK.
+(1) A person must not export, directly or indirectly, restricted export goods from New Zealand knowing that the goods are intended—
 
-(2) However, subclause (1) and [regulations 12 to 16](#DLM7215395) do not apply in relation to the exportation of a new helicopter or a new ship if the exportation has been approved in advance by the Committee.
+- (a) to be exported to DPRK; or
+- (b) for use in DPRK; or
+- (c) for the benefit of DPRK.
+
+(2) However, subclause (1) and [regulations 12 to 16](#DLM7215395) do not apply in relation to the exportation of—
+
+- (a) a new helicopter or a new or used ship, if the exportation has been approved in advance by the Committee; or
+- (b) spare parts needed to maintain the safe operation of any DPRK commercial civilian passenger aircraft as set out in paragraph 7 of resolution 2397 (2017); or
+- (c) luxury goods, if—
+  - (i) the goods are for personal use; and
+  - (ii) the goods are intended to be returned to New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
 
 <a id="DLM7215395"></a>
 
-#### 12 Luxury goods: loading onto craft prohibited
+#### 12 Restricted export goods: loading onto craft prohibited
 
-The master or pilot of a craft must not allow luxury goods to be loaded or taken onto the craft knowing that the goods are luxury goods and knowing that the goods are intended to be exported to DPRK, or are intended for use in, or for the benefit of, DPRK.
+The master or pilot of a craft must not allow restricted export goods to be loaded or taken onto the craft knowing—
+
+- (a) that the goods are restricted export goods; and
+- (b) that the goods are intended—
+  - (i) to be exported to DPRK; or
+  - (ii) for use in DPRK; or
+  - (iii) for the benefit of DPRK.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
 
 <a id="DLM7215396"></a>
 
-#### 13 Luxury goods: carrying on New Zealand craft prohibited
+#### 13 Restricted export goods: carrying on New Zealand craft prohibited
 
-(1) A person must not use a New Zealand craft to carry luxury goods knowing that—
+(1) A person must not use a New Zealand craft to carry restricted export goods knowing that—
 
-- (a) the craft is carrying luxury goods; and
+- (a) the craft is carrying restricted export goods; and
 - (b) the carriage is, or forms part of, the carriage of those goods from any place to DPRK.
 
 (2) Subclause (1) applies to,—
@@ -385,84 +492,102 @@ The master or pilot of a craft must not allow luxury goods to be loaded or taken
   - (i) the charterer of the craft; and
   - (ii) the master or pilot in command of the craft, if the master or pilot is a New Zealand citizen.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
 <a id="DLM7215397"></a>
 
-#### 14 Luxury goods: Customs may refuse certificate of clearance
+#### 14 Restricted export goods: Customs may refuse certificate of clearance
 
-The Customs may refuse to grant a certificate of clearance for a craft that a Customs officer has reasonable cause to suspect is loaded with luxury goods that are intended to be exported to DPRK, or are intended for use in, or for the benefit of, DPRK.
+Customs may refuse to grant a certificate of clearance for a craft that a Customs officer has reasonable cause to suspect is loaded with restricted export goods that are intended—
 
-<a id="DLM7215398"></a>
-
-#### 15 Luxury goods: application of Customs and Excise Act 1996
-
-The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to luxury goods that are to be intended to be exported to DPRK, or are intended for use in, or for the benefit of, DPRK, as if the goods were goods the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
-
-<a id="DLM7215399"></a>
-
-#### 16 Luxury goods: dealing prohibited
-
-(1) A person must not sell, transfer, or otherwise deal with, any luxury goods knowing that the goods are intended to be supplied, sold, or transferred, directly or indirectly, to DPRK, or are for use in, or for the benefit of, DPRK.
-
-(2) Subclause (1) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
-
-### Restricted items
+- (a) to be exported to DPRK; or
+- (b) for use in DPRK; or
+- (c) for the benefit of DPRK.
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 4 January 2018, by [regulation 6](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492550) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 14: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+<a id="DLM7215398"></a>
+
+#### 15 Restricted export goods: application of Customs and Excise Act 1996
+
+The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to restricted export goods as if the goods were goods the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act, if the goods are intended—
+
+- (a) to be exported to DPRK; or
+- (b) for use in DPRK; or
+- (c) for the benefit of DPRK.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+<a id="DLM7215399"></a>
+
+#### 16 Restricted export goods: dealing prohibited
+
+(1) A person must not sell, transfer, or otherwise deal with any restricted export goods knowing that the goods are intended—
+
+- (a) to be supplied, sold, or transferred, directly or indirectly, to DPRK; or
+- (b) for use in DPRK; or
+- (c) for the benefit of DPRK.
+
+(2) Subclause (1) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+### Restricted import goods
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
 <a id="DLM7215401"></a>
 
-#### 17 Definition of restricted item
+#### 17 Restricted import goods: importation prohibited
 
-In [regulations 18 to 21](#DLM7215402), **restricted item** means—
+(1) A person must not import, directly or indirectly, restricted import goods into New Zealand knowing that the goods are from DPRK (whether or not the goods originated in DPRK).
 
-- (a) gold:
-- (b) silver:
-- (c) a rare metal:
-- (d) a base metal:
-- (e) coal:
-- (f) seafood:
-- (g) a statue:
-- (h) a textile.
-
-<details><summary>Amendment history</summary>
-
-- Regulation 17: replaced, on 4 January 2018, by [regulation 6](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492550) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
-
-</details>
-
-<a id="DLM7215402"></a>
-
-#### 18 Restricted item: importation prohibited
-
-(1) A person must not import, directly or indirectly, a restricted item into New Zealand knowing that the restricted item is from DPRK (whether or not the restricted item originated in DPRK).
-
-(2) However, subclause (1) and [regulations 19 to 21](#DLM7215403) do not apply to—
+(2) However, subclause (1) and [regulations 18 to 20](#DLM7215402) do not apply to—
 
 - (a) an importation or any other activity that—
   - (i) relates to coal that is described in paragraph 26 of resolution 2321 (2016), as replaced by paragraph 8 of resolution 2371 (2017); and
   - (ii) is approved in advance by the Minister; or
 - (b) a transaction that—
   - (i) is described in paragraph 26 of resolution 2321 (2016), as replaced by paragraph 8 of resolution 2371 (2017); and
-  - (ii) is approved in advance by the Minister.
+  - (ii) is approved in advance by the Minister; or
+- (c) an importation of gold, silver, a rare metal, a base metal, or a textile that—
+  - (i) is for personal use; and
+  - (ii) had originated in any place outside DPRK.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18: replaced, on 4 January 2018, by [regulation 6](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492550) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 17: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
-<a id="DLM7215403"></a>
+<a id="DLM7215402"></a>
 
-#### 19 Restricted item: carrying on New Zealand craft prohibited
+#### 18 Restricted import goods: carrying on New Zealand craft prohibited
 
-(1) A person must not use a New Zealand craft to carry a restricted item knowing that—
+(1) A person must not use a New Zealand craft to carry restricted import goods knowing that—
 
-- (a) the craft is carrying a restricted item; and
-- (b) the carriage is, or forms part of, the carriage of that restricted item to any place from DPRK.
+- (a) the craft is carrying restricted import goods; and
+- (b) the carriage is, or forms part of, the carriage of those restricted import goods to any place from DPRK.
 
 (2) Subclause (1) applies,—
 
@@ -475,21 +600,41 @@ In [regulations 18 to 21](#DLM7215402), **restricted item** means—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 19: replaced, on 4 January 2018, by [regulation 6](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492550) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 18: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
-<a id="DLM7215404"></a>
+<a id="DLM7215403"></a>
 
-#### 20 Restricted item: dealing prohibited
+#### 19 Restricted import goods: dealing prohibited
 
-(1) A person must not sell, transfer, or otherwise deal with a restricted item knowing that the restricted item is intended to be supplied, sold, or transferred, directly or indirectly, to any place from DPRK.
+(1) A person must not sell, transfer, or otherwise deal with restricted import goods knowing that the goods are intended to be supplied, sold, or transferred, directly or indirectly, to any place from DPRK.
 
 (2) Subclause (1) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20: replaced, on 4 January 2018, by [regulation 6](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492550) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 19: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+<a id="DLM7215404"></a>
+
+#### 20 Restricted import goods: application of Customs and Excise Act 1996
+
+The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to restricted import goods imported to New Zealand from DPRK as if the restricted import goods were goods the importation of which is prohibited under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+### Fishing rights
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -503,13 +648,15 @@ In [regulations 18 to 21](#DLM7215402), **restricted item** means—
 
 <a id="DLM7215406"></a>
 
-#### 21 Restricted item: application of Customs and Excise Act 1996
+#### 21 Fishing rights: dealing prohibited
 
-The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to a restricted item as if the restricted item were goods the importation of which is prohibited under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+(1) A person must not knowingly procure or transfer, directly or indirectly, fishing rights from DPRK.
+
+(2) Subclause (1) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 21: replaced, on 4 January 2018, by [regulation 6](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492550) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 21: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -548,6 +695,121 @@ The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcart
 </details>
 
 *\[Revoked\]*
+
+### Crude oil
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+<a id="LMS59199"></a>
+
+#### 22 Crude oil: exportation prohibited
+
+(1) A person must not export, directly or indirectly, crude oil from New Zealand (whether or not the crude oil originated in New Zealand) knowing that the crude oil is intended—
+
+- (a) to be exported to DPRK; or
+- (b) for use in DPRK; or
+- (c) for the benefit of DPRK.
+
+(2) However, subclause (1) and [regulations 23 to 27](#LMS59202) do not apply to an exportation that is—
+
+- (a) undertaken for the purposes described in paragraph 4 of resolution 2397 (2017) and approved in advance by the Committee; or
+- (b) approved in advance by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22: inserted, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+<a id="LMS59202"></a>
+
+#### 23 Crude oil: loading onto craft prohibited
+
+The master or pilot in command of a craft must not allow crude oil to be loaded onto the craft knowing that the crude oil is intended—
+
+- (a) to be exported to DPRK; or
+- (b) for use in DPRK; or
+- (c) for the benefit of DPRK.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23: inserted, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+<a id="LMS59204"></a>
+
+#### 24 Crude oil: carrying on New Zealand craft prohibited
+
+(1) A person must not use a New Zealand craft to carry crude oil knowing that—
+
+- (a) the craft is carrying crude oil; and
+- (b) the carriage is, or forms part of, the carriage of the crude oil for use in or by DPRK.
+
+(2) Subclause (1) applies,—
+
+- (a) in the case of a New Zealand registered craft,—
+  - (i) to the owner of the craft; and
+  - (ii) to the master or pilot in command of the craft:
+- (b) in the case of a New Zealand chartered craft,—
+  - (i) to the charterer of the craft; and
+  - (ii) to the master or pilot in command of the craft, if the master or pilot is a New Zealand citizen.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: inserted, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+<a id="LMS59206"></a>
+
+#### 25 Crude oil: Customs may refuse certificate of clearance
+
+Customs may refuse to grant a certificate of clearance for a craft that a Customs officer has reasonable cause to suspect is loaded with crude oil that is intended—
+
+- (a) to be exported to DPRK; or
+- (b) for use in DPRK; or
+- (c) for the benefit of DPRK.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: inserted, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+<a id="LMS59208"></a>
+
+#### 26 Crude oil: application of Customs and Excise Act 1996
+
+The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to crude oil as if crude oil were goods the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act if the crude oil is intended—
+
+- (a) to be exported to DPRK; or
+- (b) for use in DPRK; or
+- (c) for the benefit of DPRK.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26: inserted, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+<a id="LMS59210"></a>
+
+#### 27 Crude oil: dealing prohibited
+
+(1) A person must not knowingly supply, sell, or transfer crude oil to DPRK.
+
+(2) Subclause (1) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27: inserted, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
 
 ### Coal and iron
 
@@ -605,11 +867,11 @@ The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcart
 
 *\[Revoked\]*
 
-### Petroleum products
+### Specified petroleum products
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 4 January 2018, by [regulation 7](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492558) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Heading: replaced, on 28 June 2018, by [regulation 8](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25492) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -629,7 +891,7 @@ In [regulations 30 to 34A](#DLM7215417), **specified petroleum product** means a
 
 #### 30 Specified petroleum product: exportation prohibited
 
-(1) A person must not export, directly or indirectly, a specified petroleum product from New Zealand knowing that the specified petroleum product is intended—
+(1) A person must not export, directly or indirectly, a specified petroleum product from New Zealand (whether or not the specified petroleum product originated in New Zealand) knowing that the specified petroleum product is intended—
 
 - (a) to be exported to DPRK; or
 - (b) for use in DPRK; or
@@ -640,11 +902,15 @@ In [regulations 30 to 34A](#DLM7215417), **specified petroleum product** means a
 - (a) in the case of aviation fuel,—
   - (i) if its exportation has been approved in advance by the Committee; or
   - (ii) if it is sold or supplied outside DPRK for use by a civilian passenger aircraft during the aircraft’s flight to or from DPRK; or
-- (b) in the case of any other refined petroleum product, if it is the subject of an exception set out in paragraph 14 of resolution 2375 (2017).
+- (b) in the case of any other refined petroleum product, if it is the subject of an exception set out in—
+  - (i) paragraph 14 of resolution 2375 (2017); or
+  - (ii) paragraph 5 of resolution 2397 (2017).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 30: replaced, on 4 January 2018, by [regulation 7](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492558) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 30(1): amended, on 28 June 2018, by [regulation 9(1)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS24740) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 30(2)(b): replaced, on 28 June 2018, by [regulation 9(2)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS24740) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -690,9 +956,9 @@ The master or pilot of a craft must not allow a specified petroleum product to b
 
 <a id="DLM7215420"></a>
 
-#### 33 Crude oil or specified petroleum product: Customs may refuse certificate of clearance
+#### 33 Specified petroleum product: Customs may refuse certificate of clearance
 
-The Customs may refuse to grant a certificate of clearance for a craft that a Customs officer has reasonable cause to suspect is loaded with crude oil, or a specified petroleum product, that is intended—
+Customs may refuse to grant a certificate of clearance for a craft that a Customs officer has reasonable cause to suspect is loaded with a specified petroleum product, that is intended—
 
 - (a) to be exported to DPRK; or
 - (b) for use in DPRK; or
@@ -701,6 +967,9 @@ The Customs may refuse to grant a certificate of clearance for a craft that a Cu
 <details><summary>Amendment history</summary>
 
 - Regulation 33: replaced, on 4 January 2018, by [regulation 7](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492558) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 33 heading: replaced, on 28 June 2018, by [regulation 10(1)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS21866) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 33: amended, on 28 June 2018, by [regulation 10(2)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS21866) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 33: amended, on 28 June 2018, by [regulation 10(3)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS21866) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -738,17 +1007,13 @@ The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcart
 
 #### 34B Crude oil: dealing prohibited
 
-(1) A person must not knowingly supply, sell, or transfer crude oil to DPRK.
-
-(2) However, subclause (1) does not apply if the supply, sale or transfer of crude oil has been approved in advance by the Committee.
-
-(3) Subclause (1) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 34B: inserted, on 4 January 2018, by [regulation 7](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492558) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 34B: revoked, on 28 June 2018, by [regulation 11](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13829) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
+
+*\[Revoked\]*
 
 ### Inspection of goods
 
@@ -756,7 +1021,7 @@ The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcart
 
 #### 35 Certain goods must be inspected
 
-(1) A person must not knowingly, directly or indirectly, import goods of the type specified in subclause (2) to New Zealand, or export goods of that type from New Zealand, unless the person presents the goods to the Customs for inspection.
+(1) A person must not knowingly, directly or indirectly, import goods of the type specified in subclause (2) to New Zealand, or export goods of that type from New Zealand, unless the person presents the goods to Customs for inspection.
 
 (2) This regulation applies to the importation and exportation of goods—
 
@@ -766,6 +1031,12 @@ The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcart
 - (d) that have been carried on or are to be carried on—
   - (i) a ship that is registered in DPRK or that uses the DPRK flag; or
   - (ii) an aircraft registered in DPRK.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(1): amended, on 28 June 2018, by [regulation 12](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS38501) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
 
 ### Joint ventures
 
@@ -883,9 +1154,38 @@ A person must not knowingly procure crewing services (whether for a ship or for 
 
 #### 40 Certain ships not to be registered in New Zealand
 
-(1) A person must not apply to register a ship under the Ship Registration Act 1992 knowing that the ship is owned or controlled by DPRK.
+(1) A person must not apply to register a ship under the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026) knowing that—
 
-(2) The registration of any ship registered under the Ship Registration Act 1992 that is owned or controlled by DPRK must be treated, from the commencement of these regulations, as if it has been closed in accordance with [section 32](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275990) of the Ship Registration Act 1992.
+- (a) the ship is owned or controlled by DPRK; or
+- (b) the ship was deregistered by another State in accordance with paragraph 12 of resolution 2397 (2017).
+
+(2) However, subclause (1) does not apply to a ship the registration of which has been approved in advance by the Committee.
+
+(3) This subclause and subclause (4)—
+
+- (a) apply to any ship that—
+  - (i) is registered under the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026); and
+  - (ii) is a ship—
+    - (A) that is owned or controlled by DPRK; or
+    - (B) that the Registrar of Ships has reasonable grounds to believe was involved in activities, or the transport of items, prohibited by the resolutions; but
+- (b) do not apply to a ship the registration of which has been approved in advance by the Committee.
+
+(4) If subclause (3)(a) applies to a ship,—
+
+- (a) the ship is treated as a ship that has ceased to be entitled to be registered under the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026); and
+- (b) [section 32](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275990) of the Ship Registration Act 1992 applies to the ship.
+
+(5) Nothing in this regulation prevents a person from applying to reregister, or prevents the reregistration of, any ship under the [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md#DLM275026)—
+
+- (a) that is no longer owned or controlled by DPRK; or
+- (b) that the Registrar of Ships has reasonable grounds to believe is no longer involved in activities, or the transport of items, prohibited by the resolutions; or
+- (c) that has its registration approved in advance by the Committee, and to which paragraph (a) or (b) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40: replaced, on 28 June 2018, by [regulation 13](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS28148) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
 
 <a id="DLM7215430"></a>
 
@@ -913,7 +1213,7 @@ A person must not knowingly procure crewing services (whether for a ship or for 
 - (a) the person’s activity in relation to the ship has been notified to the Committee in accordance with paragraph 20 of resolution 2270 (2016); or
 - (b) in the case of the chartering of a ship, it has been approved in advance by the Committee.
 
-(4) A person must not provide insurance (including reinsurance) in relation to a ship knowing that the ship is owned, controlled, or operated, directly or indirectly, by DPRK.
+(4) A person must not provide insurance (including reinsurance) in relation to a ship if the person knows that after 22 December 2017 the ship was involved in activities, or the transport of items, prohibited by the resolutions.
 
 (5) Subclause (4) does not apply if the provision of the insurance has been approved in advance by the Committee.
 
@@ -921,6 +1221,7 @@ A person must not knowingly procure crewing services (whether for a ship or for 
 
 - Regulation 42(2): amended, on 4 January 2018, by [regulation 10(1)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492578) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 42(3): replaced, on 4 January 2018, by [regulation 10(2)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492578) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 42(4): replaced, on 28 June 2018, by [regulation 14](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS28142) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -954,11 +1255,11 @@ A person must not knowingly procure crewing services (whether for a ship or for 
 
 #### 43 Prohibitions in relation to financial services
 
-(1) A person must not establish a place of business or subsidiary in New Zealand knowing that the place of business or subsidiary is a branch or subsidiary of a financial service provider that is incorporated or established in DPRK.
+(1) A person must not establish a place of business or subsidiary in New Zealand knowing that the place of business or subsidiary is a branch or subsidiary of a financial service provider that is incorporated or established in DPRK or that is incorporated or established by a beneficial owner in DPRK.
 
 (2) A person must not establish a place of business or subsidiary in DPRK knowing that the place of business or subsidiary is a branch or subsidiary of a financial service provider incorporated or established in New Zealand.
 
-(3) A person must not obtain any financial service from, or provide any financial service to, a financial service provider knowing that the provider is incorporated or established in DPRK.
+(3) A person must not obtain any financial service from, or provide any financial service to, a financial service provider knowing that the provider is incorporated or established in DPRK or incorporated or established by a beneficial owner in DPRK.
 
 (4) A person that provides any financial service to any person or entity in DPRK must stop providing the financial service if the person has reasonable grounds to believe that the financial service could contribute to—
 
@@ -966,6 +1267,13 @@ A person must not knowingly procure crewing services (whether for a ship or for 
 - (b) other activities prohibited by these regulations.
 
 (5) A person must not provide financial services to any other person knowing that the financial services are intended to be used for trade with DPRK unless the provision of financial services has been approved in advance by the Committee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 43(1): amended, on 28 June 2018, by [regulation 15(1)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS42364) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 43(3): amended, on 28 June 2018, by [regulation 15(2)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS42364) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
 
 ### Property of designated persons, DPRK, and others
 
@@ -1025,14 +1333,12 @@ A person must not knowingly procure crewing services (whether for a ship or for 
 
 (1) A person who is a national of DPRK is not eligible to obtain a visa, or any other authorisation, that would entitle the person to work in New Zealand.
 
-(2) Subclause (1) does not apply with regard to—
-
-- (a) a visa or other authorisation that implements a written contract made before the adoption of resolution 2375 (2017); or
-- (b) a visa or other authorisation approved in advance by the Committee.
+(2) However, subclause (1) does not apply with regard to a visa or any other authorisation approved in advance by the Committee.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 46A: inserted, on 4 January 2018, by [regulation 12](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492582) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 46A(2): replaced, on 28 June 2018, by [regulation 16](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25841) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -1070,12 +1376,17 @@ A person must not knowingly procure crewing services (whether for a ship or for 
 
 (1) A person is a **specified person** if—
 
-- (a) the person is in New Zealand; and
-- (b) the person is a national of any State that is not New Zealand; and
-- (c) the person is a designated person or there are reasonable grounds to believe that the person—
-  - (i) is acting on behalf, or at the direction, of a designated person; or
-  - (ii) is assisting in the evasion or violation of the measures set out in the resolutions; or
-  - (iii) is working for, on behalf of, or at the direction of a financial service provider that is incorporated or established in DPRK.
+- (a) the person—
+  - (i) is in New Zealand; and
+  - (ii) is a national of any State that is not New Zealand; and
+  - (iii) is a designated person or there are reasonable grounds to believe that the person—
+    - (A) is acting on behalf, or at the direction, of a designated person; or
+    - (B) is assisting in the evasion or violation of the measures set out in the resolutions; or
+    - (C) is working for, on behalf of, or at the direction of a financial service provider that is incorporated or established in DPRK or that is incorporated or established by a beneficial owner in DPRK; or
+- (b) the person—
+  - (i) is in New Zealand; and
+  - (ii) is a national of DPRK; and
+  - (iii) is a designated person who has been designated by the Secretary having regard to paragraph 8 of resolution 2397 (2017).
 
 (2) However, a person is **not a specified person** if—
 
@@ -1084,6 +1395,12 @@ A person must not knowingly procure crewing services (whether for a ship or for 
 - (c) the person’s presence in New Zealand is necessary to give effect to a judicial process; or
 - (d) the person is a representative of the Government of DPRK and the person’s presence in New Zealand is necessary for the person’s travel to a United Nations facility to conduct United Nations business; or
 - (e) the Committee has determined that expelling the person from New Zealand would be contrary to the objectives of the resolutions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(1): replaced, on 28 June 2018, by [regulation 17](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS27394) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
 
 <a id="DLM7215444"></a>
 
@@ -1202,9 +1519,19 @@ The [United Nations Sanctions (Democratic People's Republic of Korea) Regulation
 
 <a id="DLM7215455"></a>
 
-## Schedule Luxury goods
+## Schedule 1 Restricted export goods
 
 [r 3(1)](#DLM7215306)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 28 June 2018, by [regulation 18](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25466) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+
+</details>
+
+<a id="LMS58111"></a>
+
+### Part 1 Specified luxury goods
 
 Alcoholic beverages
 
@@ -1220,7 +1547,7 @@ Caviar and its substitutes
 
 Chocolate
 
-Computers, audiovisual equipment, data or software (for example, films, music, or both, recorded or stored digitally), and things on which data or software is or may be recorded or stored
+Computers, audiovisual equipment, data or software (for example, films or music, or both, recorded or stored digitally), and things on which data or software is or may be recorded or stored
 
 Cosmetics
 
@@ -1266,11 +1593,55 @@ Works of art, collector’s pieces, and antiques
 
 Wristwatches
 
+<a id="LMS58112"></a>
+
+### Part 2 Other goods
+
+Industrial machinery
+
+Iron, steel, and other metals
+
+Transportation vehicles
+
+<a id="LMS58095"></a>
+
+## Schedule 2 Restricted import goods
+
+[r 3(1)](#DLM7215306)
+
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 4 January 2018, by [regulation 14](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492588) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Schedule 2: inserted, on 28 June 2018, by [regulation 19](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25467) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
+
+Base metals
+
+Coal
+
+Earth and stone
+
+Electrical equipment
+
+Food and agricultural products
+
+Gold
+
+Machinery
+
+Rare metals
+
+Seafood
+
+Silver
+
+Statues
+
+Textiles
+
+Vessels
+
+Wood
 
 Michael Webster,<br>Clerk of the Executive Council.
 
@@ -1293,5 +1664,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13813) (LI 2018/86)
 
 [United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492522) (LI 2017/290)
