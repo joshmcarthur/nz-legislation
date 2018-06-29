@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2018-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 29 June 2018
 
 Jerry Mateparae, Governor-General
 
@@ -1534,7 +1534,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 | **Condition** | **Number**<br>**Reasonable hypothesis** | **Balance of probabilities** |
 | --- | --- | --- |
-| accidental hypothermia | 17/2010 | 18/2010 |
+| accidental hypothermia | 21/2018 | 22/2018 |
 | accommodation disorder | 38/2017 | 39/2017 |
 | Achilles tendinopathy and bursitis | 96/2015 | 97/2015 |
 | acoustic neuroma | 29/2011 | 30/2011 |
@@ -1551,7 +1551,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | adhesive capsulitis of the shoulder | 7/2012 | 8/2012 |
 | adjustment disorder | 23/2016 | 24/2016 |
 | adrenal insufficiency | 74/2009 | 75/2009 |
-| albinism | 20/2015 | 21/2015 |
+| albinism | 19/2015 | 20/2015 |
 | alcohol use disorder | 48/2017 | 49/2017 |
 | allergic contact dermatitis | 112/2011 | 113/2011 |
 | allergic rhinitis | 22/2014 | 23/2014 |
@@ -1588,12 +1588,12 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | cardiomyopathy | 85/2015 | 86/2015 |
 | carotid arterial disease | 37/2012 | 38/2012 |
 | carpal tunnel syndrome | 7/2013 | 8/2013 |
-| cerebral meningioma | 19/2009 | 20/2009 |
+| cerebral meningioma | 1/2018 | 2/2018 |
 | cerebrovascular accident | 65/2015 | 66/2015 |
 | cervical spondylosis | 66/2014 | 67/2014 |
 | Charcot-Marie-Tooth disease | 21/2015 | 22/2015 |
 | chicken pox | 87/2015 | 88/2015 |
-| chilblains | 9/2009 | 10/2009 |
+| chilblains | 29/2018 | 30/2018 |
 | chloracne | 17/2012 | 18/2012 |
 | cholelithiasis | 51/2016 | 52/2016 |
 | chondromalacia patella | 79/2010 | 80/2010 |
@@ -1652,7 +1652,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | fibromyalgia | 13/2014 | 14/2014 |
 | fibrosing interstitial lung disease | 53/2013 | 54/2013 |
 | fracture | 94/2015 | 95/2015 |
-| frostbite | 23/2009 | 24/2009 |
+| frostbite | 11/2018 | 12/2018 |
 | ganglion | 71/2016 | 72/2016 |
 | gastric ulcer and duodenal ulcer | 61/2015 | 62/2015 |
 | gastro-oesophageal reflux disease | 65/2013 | 66/2013 |
@@ -1662,7 +1662,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | goitre | 23/2013 | 24/2013 |
 | gout | 30/2010 | 31/2010 |
 | Graves' disease | 33/2013 | 34/2013 |
-| Guillain-Barre syndrome | 59/2013 | 60/2013 |
+| Guillain-Barre syndrome | 23/2018 | 24/2018 |
 | haemochromatosis | 21/2012 | 22/2012 |
 | haemophilia | 23/2015 | 24/2015 |
 | haemorrhoids | 3/2017 | 4/2017 |
@@ -1672,7 +1672,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | heel bursitis | 77/2010 | 78/2010 |
 | hepatitis A | 63/2015 | 64/2015 |
 | hepatitis B | 13/2017 | 14/2017 |
-| hepatitis C | 54/2008 | 55/2008 |
+| hepatitis C | 13/2018 | 14/2018 |
 | hepatitis D | 11/2017 | 12/2017 |
 | hepatitis E | 112/2015 | 113/2015 |
 | hereditary spherocytosis | 67/2015 | 68/2015 |
@@ -1690,9 +1690,8 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | hypopituitarism | 76/2009 | 77/2009 |
 | hypothyroidism | 29/2013 | 30/2013 |
 | iliotibial band syndrome | 34/2010 | 35/2010 |
-| immersion foot | 25/2009 | 26/2009 |
 | immersion pulmonary oedema | 34/2017 | 35/2017 |
-| immune thrombocytopaenic purpura | 72/2008 | 73/2008 |
+| immune thrombocytopaenia | 63/2017 | 64/2017 |
 | incisional hernia | 73/2016 | 74/2016 |
 | inflammatory bowel disease | 19/2012 | 20/2012 |
 | influenza | 44/2017 | 45/2017 |
@@ -1721,11 +1720,11 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the bladder | 96/2011 | 97/2011 |
 | malignant neoplasm of the brain | 85/2016 | 86/2016 |
 | malignant neoplasm of the breast | 96/2014 | 97/2014 |
-| malignant neoplasm of the cerebral meninges | 21/2009 | 22/2009 |
+| malignant neoplasm of the cerebral meninges | 3/2018 | 4/2018 |
 | malignant neoplasm of the cervix | 39/2012 | 40/2012 |
 | malignant neoplasm of the colorectum | 37/2013 | 38/2013 |
 | malignant neoplasm of the endometrium | 11/2016 | 12/2016 |
-| malignant neoplasm of the eye | 15/2010 | 16/2010 |
+| malignant neoplasm of the eye | 27/2018 | 28/2018 |
 | malignant neoplasm of the gallbladder | 89/2015 | 90/2015 |
 | malignant neoplasm of the larynx | 61/2013 | 62/2013 |
 | malignant neoplasm of the liver | 21/2011 | 22/2011 |
@@ -1733,7 +1732,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | malignant neoplasm of the nasopharynx | 25/2011 | 26/2011 |
 | malignant neoplasm of the oesophagus | 120/2015 | 121/2015 |
 | malignant neoplasm of the oral cavity, oropharynx and hypopharynx | 1/2013 | 2/2013 |
-| malignant neoplasm of the ovary | 70/2009 | 71/2009 |
+| malignant neoplasm of the ovary | 9/2018 | 10/2018 |
 | malignant neoplasm of the pancreas | 73/2013 | 74/2013 |
 | malignant neoplasm of the prostate | 53/2014 | 54/2014 |
 | malignant neoplasm of the renal pelvis and ureter | 98/2011 | 99/2011 |
@@ -1751,7 +1750,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | mesothelioma | 104/2015 | 105/2015 |
 | methaemoglobinaemia | 47/2010 | 48/2010 |
 | microscopic polyangiitis | 13/2011 | 14/2011 |
-| migraine | 56/2009 | 57/2009 |
+| migraine | 7/2018 | 8/2018 |
 | mitral valve prolapse | 43/2014 | 44/2014 |
 | moderate to severe traumatic brain injury | 62/2012 | 63/2012 |
 | morbid obesity | 5/2014 | 6/2014 |
@@ -1766,13 +1765,14 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | narcolepsy | 7/2014 | 8/2014 |
 | neoplasm of the pituitary gland | 53/2015 | 54/2015 |
 | non-aneurysmal aortic atherosclerotic disease | 15/2012 | 16/2012 |
+| non-freezing cold injury | 5/2018 | 6/2018 |
 | non-Hodgkin's lymphoma | 28/2010 | 29/2010 |
 | non-melanotic malignant neoplasm of the skin | 7/2016 | 8/2016 |
 | obstructive and reflux neophropathy | 31/2011 | 32/2011 |
 | open-angle glaucoma | 27/2012 | 28/2012 |
 | opisthorchiasis | 45/2016 | 46/2016 |
 | optochiasmatic arachnoiditis | 57/2016 | 58/2016 |
-| osteoarthritis | 13/2010 | 14/2010 |
+| osteoarthritis | 61/2017 | 62/2017 |
 | osteogenesis imperfecta | 35/2015 | 36/2015 |
 | osteomyelitis | 90/2014 | 91/2014 |
 | osteoporosis | 98/2014 | 99/2014 |
@@ -1789,7 +1789,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | periodontitis | 47/2013 | 48/2013 |
 | peripheral neuropathy | 74/2014 | 75/2014 |
 | peritoneal adhesions | 3/2016 | 4/2016 |
-| personality disorder | 70/2008 | 71/2008 |
+| personality disorder | 17/2018 | 18/2018 |
 | pes planus | 45/2012 | 46/2012 |
 | photocontact dermatitis | 108/2011 | 109/2011 |
 | physical injury due to munitions discharge | 48/2012 | 49/2012 |
@@ -1801,6 +1801,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | polyarteritis nodosa | 11/2011 | 12/2011 |
 | polycythaemia vera | 11/2013 | 12/2013 |
 | polymyalgia rheumatica | 19/2016 | 20/2016 |
+| popliteal cyst | 31/2018 | 32/2018 |
 | popliteal entrapment syndrome | 54/2017 | 55/2017 |
 | porphyria cutanea tarda | 43/2012 | 44/2012 |
 | posttraumatic stress disorder | 82/2014 | 83/2014 |
@@ -1848,22 +1849,23 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | strongyloidiasis | 88/2010 | 89/2010 |
 | subarachnoid haemorrhage | 67/2010 | 68/2010 |
 | subdural haematoma | 33/2011 | 34/2011 |
-| substance use disorder | 3/2009 | 4/2009 |
+| substance use disorder | 59/2017 | 60/2017 |
 | sudden unexplained death | 57/2013 | 58/2013 |
 | suicide and attempted suicide | 65/2016 | 66/2016 |
 | systemic lupus erythematosus | 21/2016 | 22/2016 |
-| systemic sclerosis | 64/2009 | 65/2009 |
+| systemic sclerosis | 25/2018 | 26/2018 |
 | tension-type headache | 1/2010 | 2/2010 |
 | thoracic spondylosis | 64/2014 | 65/2014 |
 | thromboangiitis obliterans | 28/2017 | 29/2017 |
 | tinea | 11/2015 | 12/2015 |
 | tinnitus | 33/2012 | 34/2012 |
 | tooth wear | 52/2017 | 53/2017 |
-| toxic maculopathy | 39/2009 | 40/2009 |
+| toxic retinopathy | 19/2018 | 20/2018 |
 | trigeminal neuralgia | 77/2015 | 78/2015 |
 | trigeminal neuropathy | 79/2015 | 80/2015 |
 | trochanteric bursitis and gluteal tendinopathy | 45/2015 | 46/2015 |
 | tuberculosis | 81/2015 | 82/2015 |
+| ulnar neuropathy at the elbow | 65/2017 | 66/2017 |
 | umbilical hernia | 93/2016 | 94/2016 |
 | varicocele | 3/2011 | 4/2011 |
 | varicose veins of the lower limb | 120/2011 | 121/2011 |
@@ -1871,9 +1873,13 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | von Willebrand's disease | 41/2015 | 42/2015 |
 | warts | 70/2014 | 71/2014 |
 | Wilson's disease | 33/2015 | 34/2015 |
+| Zika virus infection | 15/2018 | 16/2018 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 29 June 2018, by [regulation 4(1)](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45684) of the Veterans' Support Amendment Regulations (No 2) 2018 (LI 2018/95).
+- Schedule 1: amended, on 29 June 2018, by [regulation 4(2)](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45684) of the Veterans' Support Amendment Regulations (No 2) 2018 (LI 2018/95).
+- Schedule 1: amended, on 29 June 2018, by [regulation 4(3)](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45684) of the Veterans' Support Amendment Regulations (No 2) 2018 (LI 2018/95).
 - Schedule 1: amended, on 19 January 2018, by [regulation 4(1)](../2017/310-veterans-support-amendment-regulations-no-4-2017.md#DLM7510008) of the Veterans' Support Amendment Regulations (No 4) 2017 (LI 2017/310).
 - Schedule 1: amended, on 19 January 2018, by [regulation 4(2)](../2017/310-veterans-support-amendment-regulations-no-4-2017.md#DLM7510008) of the Veterans' Support Amendment Regulations (No 4) 2017 (LI 2017/310).
 - Schedule 1: amended, on 1 September 2017, by [regulation 4(1)](../2017/179-veterans-support-amendment-regulations-no-3-2017.md#DLM7359396) of the Veterans’ Support Amendment Regulations (No 3) 2017 (LI 2017/179).
@@ -2342,6 +2348,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Veterans' Support Amendment Regulations (No 2) 2018](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45675) (LI 2018/95)
 
 [Veterans' Support Amendment Regulations 2018](../2018/28-veterans-support-amendment-regulations-2018.md#LMS11637) (LI 2018/28)
 
