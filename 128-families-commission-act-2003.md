@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Families Commission Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/128-families-commission-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/128-families-commission-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/128/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/128-families-commission-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/128-families-commission-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/128/en/2018-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 30 June 2018
 
 **Assent:** 17 December 2003
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Social Development.
+
+<details><summary>Amendment history</summary>
+
+- Families Commission Act 2003: repealed, on 30 June 2018, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/10-families-commission-act-repeal-act-2018.md) of the Families Commission Act Repeal Act 2018 (2018 No 10).
+
+</details>
 
 <a id="DLM236107"></a>
 
@@ -1134,6 +1140,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Families Commission Act Repeal Act 2018 (2018 No 10): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/10-families-commission-act-repeal-act-2018.md)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
