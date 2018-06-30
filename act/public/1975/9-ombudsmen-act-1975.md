@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2018-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2018
+**Version as at:** 30 June 2018
 
 **Assent:** 26 June 1975
 
@@ -1130,8 +1130,6 @@ Environmental Protection Authority
 
 External Reporting Board
 
-Families Commission
-
 Financial Markets Authority
 
 Fire and Emergency New Zealand
@@ -1419,7 +1417,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Environmental Protection Authority: inserted, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Schedule 1 Part 2 Environmental Risk Management Authority: repealed, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Schedule 1 Part 2 External Reporting Board: inserted, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
-- Schedule 1 Part 2 Families Commission: inserted, on 1 July 2004, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md) of the Families Commission Act 2003 (2003 No 128).
+- Schedule 1 Part 2 Families Commission: repealed, on 30 June 2018, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/10-families-commission-act-repeal-act-2018.md) of the Families Commission Act Repeal Act 2018 (2018 No 10).
 - Schedule 1 Part 2 Financial Markets Authority: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 1 Part 2 Fire and Emergency New Zealand: inserted, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule 1 Part 2 Fire Service Commission: repealed, on 1 April 1987, by [section 24(3)(c)](../1987/8-official-information-amendment-act-1987.md#DLM101352) of the Official Information Amendment Act 1987 (1987 No 8).
@@ -1944,6 +1942,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Families Commission Act Repeal Act 2018 (2018 No 10): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/10-families-commission-act-repeal-act-2018.md)
+
 [Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017](../../../secondary-legislation/pco-drafted/2017/301-ombudsmen-act-schedule-1oranga-tamarikiministry-for-children-order-2017.md#DLM7518310) (LI 2017/301)
 
 [Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017](../../../secondary-legislation/pco-drafted/2017/293-ombudsmen-act-schedule-1te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery.md#DLM7495506) (LI 2017/293)
@@ -2125,8 +2125,6 @@ New Zealand Symphony Orchestra Act 2004 (2004 No 20): [section 36](../2004/20-ne
 Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14): [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md)
 
 State-Owned Enterprises (AgriQuality Limited) Order 2004 (SR 2004/87): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md)
-
-Families Commission Act 2003 (2003 No 128): [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/128-families-commission-act-2003.md)
 
 Children's Commissioner Act 2003 (2003 No 121): [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md)
 
