@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2018-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 30 June 2018
 
 **Assent:** 21 December 2004
 
@@ -4085,7 +4085,6 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Accreditation Council |  |  |  |  |  |
 | Arts Council of New Zealand Toi Aotearoa |  |  |  |  | ✓ |
 | Broadcasting Commission |  |  |  |  |  |
-| Families Commission |  |  |  |  |  |
 | Government Superannuation Fund Authority | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Guardians of New Zealand Superannuation |  |  |  |  |  |
 | Heritage New Zealand Pouhere Taonga |  |  |  |  | ✓ |
@@ -4106,6 +4105,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 2 Alcohol Advisory Council of New Zealand: repealed, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Schedule 1 Part 2 Environmental Risk Management Authority: repealed, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Schedule 1 Part 2 Families Commission: repealed, on 30 June 2018, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/10-families-commission-act-repeal-act-2018.md) of the Families Commission Act Repeal Act 2018 (2018 No 10).
 - Schedule 1 Part 2 Heritage New Zealand Pouhere Taonga: inserted, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
@@ -4926,6 +4926,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Families Commission Act Repeal Act 2018 (2018 No 10): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/10-families-commission-act-repeal-act-2018.md)
 
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
