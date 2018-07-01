@@ -10,9 +10,9 @@ gazetted: "2012-08-09"
 
 # Social Security (Criteria for Incentive Payments and Money Management) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/207/en/2016-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/207/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2016
+**Version as at:** 1 July 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Social Development.
 
-Pursuant to [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -66,13 +66,20 @@ These regulations come into force on 20 August 2012.
   - (i) the amount of any accommodation supplement, temporary additional support, or childcare assistance to which the young person is entitled (other than a payment for childcare assistance made to a provider under the [Social Security (Childcare Assistance) Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)):
   - (ii) the amount of any special assistance of an ongoing kind under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act to which the young person is entitled (other than a payment for childcare made to a provider under any such welfare programme):
   - (iii) the amount of any incentive payment payable to the young person:
-  - (iv) in relation to a young person to whom [section 171(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act applies, the portion of the specified benefit payable to the young person under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act
+  - (iv) in relation to a young person to whom [section 171(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act applies, the portion of the specified benefit payable to the young person under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
+  - (v) the amount of any winter energy payment payable to the young person
 
 **young person** means a person aged at least 16 years but under the age of 20 years
 
 **youth support payment** has the same meaning as in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
 
 (2) A term that is used in these regulations and not defined, but defined in the Act, has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **specified payment** paragraph (c)(v): inserted, on 1 July 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/18-social-security-criteria-for-incentive-payments-and-money-management-amendment.md) of the Social Security (Criteria for Incentive Payments and Money Management) Amendment Regulations 2018 (LI 2018/18).
+
+</details>
 
 <a id="DLM4630122"></a>
 
@@ -260,6 +267,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Criteria for Incentive Payments and Money Management) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/18-social-security-criteria-for-incentive-payments-and-money-management-amendment.md): (LI 2018/18)
 
 Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36): [sections 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md)
 
