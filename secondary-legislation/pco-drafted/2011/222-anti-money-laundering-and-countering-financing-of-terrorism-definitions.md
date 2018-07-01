@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2018
+**Version as at:** 1 July 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [sections 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727), [153](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141061), and [154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, His Excellency the Governor-General makes the following regulations, acting—
+Pursuant to [sections 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727), [153](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141061), and [154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) in relation to regulations made under [section 154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of that Act, on the recommendation of the Minister (as defined by [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of that Act) made in accordance with section 154(2) and (3) of that Act.
@@ -401,19 +401,13 @@ The only prescribed conditions of membership of a designated business group are 
 
 #### 17 Inclusion: trust and company service providers
 
-(1) Subject to [regulation 20](#DLM3845824), a person to whom this regulation applies is declared to be a reporting entity for the purposes of the Act.
-
-(2) This regulation applies to a person who carries out, as the only or principal part of their business, 1 or more of the following activities:
-
-- (a) acting as a formation agent of legal persons or arrangements:
-- (b) arranging for a person to act as a nominee director or nominee shareholder or trustee in relation to legal persons or arrangements:
-- (c) providing a registered office, a business address, a correspondence address, or an administrative address for a company, a partnership, or any other legal person or arrangement.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 17: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+- Regulation 17: revoked, on 1 July 2018, by [regulation 12](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7501863) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3845873"></a>
 
@@ -468,7 +462,7 @@ The only prescribed conditions of membership of a designated business group are 
 
 (1) It is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that the person carries out a relevant service in the ordinary course of the person’s business as one of the following:
 
-- (a) a lawyer, an incorporated law firm, a conveyancing practitioner, an incorporated conveyancing firm, an accountant, or a real estate agent:
+- (a) an accountant or a real estate agent:
 - (b) an executor, an administrator, or a trustee in respect of services provided in the administration of an estate or, in the case of a trustee, in respect of services provided to beneficiaries of a family trust.
 
 (2) If subclause (1) applies to a person (**A**), it applies equally to any director, employee, agent, or other person while acting in the course of, and for the purposes of, A's business to the same extent as it applies to A.
@@ -476,6 +470,7 @@ The only prescribed conditions of membership of a designated business group are 
 <details><summary>Amendment history</summary>
 
 - Regulation 20: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+- Regulation 20(1)(a): amended, on 1 July 2018, by [regulation 13(1)](../2017/305-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM7501865) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2017 (LI 2017/305).
 
 </details>
 
