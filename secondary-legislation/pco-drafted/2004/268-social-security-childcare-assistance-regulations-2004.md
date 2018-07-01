@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Social Security (Childcare Assistance) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/268/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 1 July 2018
 
 Silvia Cartwright, Governor-General
 
@@ -111,7 +111,7 @@ These regulations come into force on 4 October 2004.
 **total income**, in relation to a child's caregiver, means the sum of—
 
 - (a) the caregiver's income; and
-- (b) the amount of any benefit (other than childcare assistance, a child disability allowance, an orphan's benefit, or an unsupported child's benefit) received by the caregiver; and
+- (b) the amount of any benefit (other than childcare assistance, a child disability allowance, an orphan's benefit, a winter energy payment, or an unsupported child's benefit) received by the caregiver; and
 - (c) the amount of any child support received under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) by the caregiver
 
 **week** means a period of 7 days commencing at midnight on a Sunday.
@@ -131,6 +131,7 @@ These regulations come into force on 4 October 2004.
 - Regulation 3(1) **approved early-childhood programme**: revoked, on 20 August 2012, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/206-social-security-childcare-assistance-amendment-regulations-no-2-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2012 (SR 2012/206).
 - Regulation 3(1) **cohort entry policy**: inserted, on 9 October 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/256-social-security-childcare-assistance-amendment-regulations-no-2-2017.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2017 (LI 2017/256).
 - Regulation 3(1) **job seeker agreement**: revoked, on 15 July 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/246-social-security-childcare-assistance-amendment-regulations-no-2-2013.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2013 (SR 2013/246).
+- Regulation 3(1) **total income** paragraph (b): amended, on 1 July 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/20-social-security-childcare-assistance-amendment-regulations-2018.md) of the Social Security (Childcare Assistance) Amendment Regulations 2018 (LI 2018/20).
 - Regulation 3(2): replaced, on 20 August 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/206-social-security-childcare-assistance-amendment-regulations-no-2-2012.md) of the Social Security (Childcare Assistance) Amendment Regulations (No 2) 2012 (SR 2012/206).
 
 </details>
