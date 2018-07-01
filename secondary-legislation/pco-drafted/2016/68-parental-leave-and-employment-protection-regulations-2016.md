@@ -10,9 +10,9 @@ gazetted: "2016-03-24"
 
 # Parental Leave and Employment Protection Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/68/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/68/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 1 July 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-These regulations are made under [section 73](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121784) of the Parental Leave and Employment Protection Act 1987 and [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the Employment Relations Act 2000—
+These regulations are made under [section 73](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121784) of the [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) and [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Workplace Relations and Safety (made after consultation with the persons or organisations that the Minister considered appropriate).
@@ -157,7 +157,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
   - (ii) her tax code; and
   - (iii) the birth date of the child or the expected date of delivery of the child; and
   - (iv) the start date of her parental leave payment period; and
-  - (v) the end date of her parental leave payment period, if she intends to take less than 18 weeks of the parental leave payment; and
+  - (v) the end date of her parental leave payment period, if she intends to take less than 22 weeks of the parental leave payment; and
   - (vi) the particulars of a bank account into which the payment may be made; and
 - (b) provide—
   - (i) a statement that the information given under paragraph (a) is correct; and
@@ -177,6 +177,12 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 - (a) [regulation 11](#DLM6781026), if she is applying as an employee; or
 - (b) [regulation 12](#DLM6781027), if she is applying as a self-employed person.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2)(a)(v): amended, on 1 July 2018, by [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+
+</details>
+
 <a id="DLM6781025"></a>
 
 #### 10 Information and documentation that primary carer other than biological mother must provide
@@ -191,7 +197,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
   - (i) his or her name, IRD number, and postal address; and
   - (ii) his or her tax code; and
   - (iii) the start date of the person’s parental leave payment period (being the date on which the person first became the primary carer in respect of the child); and
-  - (iv) the end date of the person’s parental leave payment period, if the person intends to take less than 18 weeks of the parental leave payment; and
+  - (iv) the end date of the person’s parental leave payment period, if the person intends to take less than 22 weeks of the parental leave payment; and
   - (v) the particulars of a bank account into which the payment may be made; and
 - (b) provide—
   - (i) a statement that the information given under paragraph (a) is correct; and
@@ -214,6 +220,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(2)(a)(iv): amended, on 1 July 2018, by [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
 - Regulation 10(3)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -338,7 +345,7 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 - (b) the name, IRD number, and postal address of the transferee; and
 - (c) the transferee’s tax code; and
 - (d) the start date of the transferee’s parental leave payment period; and
-- (e) the end date of the transferee’s parental leave payment period, if the combined total parental leave payment period will be less than 18 weeks; and
+- (e) the end date of the transferee’s parental leave payment period, if the combined total parental leave payment period will be less than 22 weeks; and
 - (f) the particulars of a bank account into which the payment may be made.
 
 (4) The following persons must make a statement that the information given in subclause (3) is correct:
@@ -349,6 +356,12 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 (5) If the transferee is an employee, the information specified in [regulation 11](#DLM6781026) must also be provided.
 
 (6) If the transferee is a self-employed person, the information specified in [regulation 12](#DLM6781027) must also be provided.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(3)(e): amended, on 1 July 2018, by [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+
+</details>
 
 ### Application for preterm baby payment
 
@@ -558,7 +571,7 @@ Signature of employer:
   - (a) a biological mother may start her primary carer leave early if directed to do so by her lead maternity carer or by her employer:
   - (b) the biological mother’s spouse or partner may take up to 2 weeks of partner’s leave.
 
-  Primary carer leave must be taken in 1 continuous period not exceeding 18 weeks.
+  Primary carer leave must be taken in 1 continuous period not exceeding 22 weeks.
 
 ###### Entitlements for employees with 6 months’ service
 
@@ -566,7 +579,7 @@ Signature of employer:
   - (a) a biological mother may start her primary carer leave early if directed to do so by her lead maternity carer or by her employer:
   - (b) the biological mother’s spouse or partner may take up to 1 week of partner’s leave.
 
-  Primary carer leave must be taken in 1 continuous period not exceeding 18 weeks.
+  Primary carer leave must be taken in 1 continuous period not exceeding 22 weeks.
 
 ###### Commencement of primary carer leave
 
@@ -586,6 +599,13 @@ Signature of employer:
   A woman who is pregnant is entitled, before taking primary carer leave, to take a total of up to 10 days’ special leave without pay for reasons connected with her pregnancy.
 
   If, by reason of pregnancy, a woman is unable to perform her work safely, or is incapable of performing her work adequately, her employer may temporarily transfer her to another job.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2 note 3: amended, on 1 July 2018, by [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Schedule 2 form 2 note 4: amended, on 1 July 2018, by [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+
+</details>
 
 <a id="DLM6781047"></a>
 
@@ -798,6 +818,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45): [section 15](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480826)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
