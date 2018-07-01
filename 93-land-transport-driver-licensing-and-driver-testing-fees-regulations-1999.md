@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 July 2018
 
 Michael Hardie Boys, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Transport.
 
-Pursuant to [sections 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) and [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the Land Transport Act 1998, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 167](../../../act/public/1998/110-land-transport-act-1998.md#DLM435407) and [168](../../../act/public/1998/110-land-transport-act-1998.md#DLM435411) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -166,15 +166,17 @@ An application for the issue of an endorsement of a driver licence must be accom
 
 #### 7 Fees for alcohol interlock licence, zero alcohol licence, and limited licence
 
-(1) If an order is made that authorises a person to apply for an alcohol interlock licence under section 65A(2) of the Act, the person to whom the licence is issued must pay to the Agency the appropriate fee specified in Part 7 of the Schedule.
+(1) If an order is made that authorises a person to apply for an alcohol interlock licence under [section 65AC](../../../act/public/1998/110-land-transport-act-1998.md#LMS61395) of the Act, the person to whom the licence is issued must pay to the Agency the appropriate fee specified in Part 7 of the Schedule.
 
-(2) If an order is made that authorises a person to apply for a zero alcohol licence under section 65B(2) of the Act, the person to whom the licence is issued must pay to the Agency the appropriate fee specified in Part 7 of the Schedule.
+(2) If an order is made that authorises a person to apply for a zero alcohol licence under [section 65AC(2)(d)](../../../act/public/1998/110-land-transport-act-1998.md#LMS61395), [65AI(c)](../../../act/public/1998/110-land-transport-act-1998.md#LMS61412), or [100B(2)(b)](../../../act/public/1998/110-land-transport-act-1998.md#LMS61822) of the Act, the person to whom the licence is issued must pay to the Agency the appropriate fee specified in Part 7 of the Schedule.
 
 (3) If an order is made for the issue of a limited licence under section 105 of the Act, the person to whom the licence is issued must pay to the Agency the appropriate fee specified in Part 7 of the Schedule.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 7: replaced, on 10 September 2012, by [section 100(2)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Regulation 7(1): amended, on 1 July 2018, by [section 110(4)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Regulation 7(2): amended, on 1 July 2018, by [section 110(4)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -730,7 +732,7 @@ Date of notification in *Gazette*: 13 October 2011.
 
 ### 1 General
 
-This is a reprint of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999 that incorporates all the amendments to these regulations as at the date of the last amendment to them.
+This is a reprint of the Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -741,6 +743,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport Amendment Act 2017 (2017 No 34): [section 110(4)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 [Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/92-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) (LI 2017/92)
 
