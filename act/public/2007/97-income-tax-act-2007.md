@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 June 2018
+**Version as at:** 1 July 2018
 
 **Assent:** 1 November 2007
 
@@ -657,7 +657,7 @@ Commissioner, income tax, tax avoidance arrangement
 
 **Overriding effect**
 
-(4) Despite anything in this Act, except subsection (5), or [section RF 11C](#LMS58049) (Interest paid by non-resident companies to non-residents) or (5B) or [section BG 1](#DLM1512382) (Tax avoidance), or in any other Inland Revenue Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), a double tax agreement has effect in relation to—
+(4) Despite anything in this Act, except subsection (5), or [section RF 11C](#LMS58049) (Interest paid by non-resident companies to non-residents) or (5B) or [section BG 1](#DLM1512382) or [GB 54](#LMS66439) (which relate to tax avoidance) or, or in any other Inland Revenue Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), a double tax agreement has effect in relation to—
 
 - (a) income tax:
 - (b) any other tax imposed by this Act:
@@ -687,6 +687,7 @@ associated, business, double tax agreement, income, income tax, Inland Revenue A
 
 - Section BH 1(1)(b)(i): amended (with effect on 21 October 2013), on 21 February 2017, by [section 4](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912423) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section BH 1(3): replaced, on 30 March 2017, by [section 6(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832321) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section BH 1(4): amended, on 1 July 2018, by [section 4(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) (and see [section 4(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section BH 1(4): amended (with effect on 1 April 2008), on 27 June 2018, by [section 4(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) (and see [section 4(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section BH 1(4): amended, on 30 March 2017, by [section 6(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832321) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section BH 1(5B) heading: inserted, on 1 July 2014, by [section 6(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735815) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -6478,6 +6479,26 @@ amount, income, income year, interest, measurement period, reporting bank
 
 2004 No 35 s [FG 8B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="LMS65038"></a>
+
+#### CH 10B Interest apportionment: public project debt
+
+**When this section applies**
+
+(1) This section applies when an excess debt entity is required under [section FE 7B](#LMS65745) (Interest on public project debt for certain excess debt entities) to apportion its interest expenditure arising from public project debt.
+
+**Income**
+
+(2) The amount calculated under [section FE 7B(3)](#LMS65745) is income of the excess debt entity for the income year.
+
+amount, excess debt entity, income, income year, interest, public project debt
+
+<details><summary>Amendment history</summary>
+
+- Section CH 10B: inserted, on 1 July 2018, by [section 5(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505814) (and see [section 5(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505814) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
 ### Expenditure other than for entities’ purposes
 
 <details><summary>Amendment history</summary>
@@ -6507,6 +6528,28 @@ amount, income, income year
 - Section CH 11 list of defined terms **amount**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 23(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12282) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CH 11 list of defined terms **income**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 23(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12282) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CH 11 list of defined terms **income year**: inserted, on 29 March 2018 (with effect on 21 March 2017), by [section 23(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12282) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+### Financial instruments and hybrid mismatches
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2018, by [section 6(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505817) (and see [section 6(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505817) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS66443"></a>
+
+#### CH 12 Income from hybrid mismatch arrangement
+
+An amount is assessable income if it is treated as assessable income under [subpart FH](#LMS65879) (Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements).
+
+amount, assessable income
+
+<details><summary>Amendment history</summary>
+
+- Section CH 12: inserted, on 1 July 2018, by [section 6(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505817) (and see [section 6(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505817) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -11196,15 +11239,17 @@ amount, distribution, exempt income, income, Niue International Trust Fund, Toke
 
 <a id="DLM3110702"></a>
 
-#### CW 59C Life reinsurance outside New Zealand
+#### CW 59C Life reinsurance claims from reinsurer outside New Zealand
 
-An amount of life reinsurance claim derived by a life insurer is exempt income to the extent to which, for the relevant life reinsurance policy, deductions for premiums are denied under [section DR 3](#DLM1514017) (Life reinsurance outside New Zealand).
+An amount of life reinsurance claim derived by a life insurer is exempt income to the extent to which, for the relevant life reinsurance policy, deductions for premiums are denied under [section DR 3](#DLM1514017) (Life reinsurance premiums to reinsurer outside New Zealand).
 
 amount, claim, deduction, exempt income, income, life insurer, life reinsurance, life reinsurance policy, New Zealand, premium
 
 <details><summary>Amendment history</summary>
 
 - Section CW 59C: inserted, on 1 July 2010, by [section 49(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178435) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 59C heading: replaced, on 1 July 2018, by [section 7(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41991) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section CW 59C: amended, on 1 July 2018, by [section 7(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41991) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -13097,6 +13142,28 @@ amount, company, dispose, dividend, excluded income, imputation credit, income t
 
 </details>
 
+### Financial instruments and hybrid mismatches
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2018, by [section 8(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505821) (and see [section 8(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505821) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS66454"></a>
+
+#### CX 64 Income from financial instrument
+
+An amount is excluded income if it is treated as excluded income under [subpart FH](#LMS65879) (Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements).
+
+amount, excluded income
+
+<details><summary>Amendment history</summary>
+
+- Section CX 64: inserted, on 1 July 2018, by [section 8(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505821) (and see [section 8(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505821) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
 <a id="DLM1513492"></a>
 
 ### Subpart CZ Terminating provisions
@@ -14525,7 +14592,7 @@ capital limitation, deduction, general limitation, general permission, interest
 
 - (a) dividends:
 - (b) income exempted under [section CW 58](#DLM1513312) (Disposal of companies’ own shares):
-- (bb) income exempted under [section CW 59C](#DLM3110702) (Life reinsurance outside New Zealand):
+- (bb) income exempted under [section CW 59C](#DLM3110702) (Life reinsurance claims from reinsurer outside New Zealand):
 - (c) income exempted under [section CW 60](#DLM1513316) (Stake money) and ancillary to the company’s business of breeding.
 
 **Exclusion: non-resident company**
@@ -14565,6 +14632,7 @@ business, capital limitation, close company, company, consolidated group, deduct
 - Section DB 7(3)(a): amended (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by [section 45(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832367) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 7(3)(b): amended (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by [section 45(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832367) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section DB 7(3)(bb): inserted (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by [section 45(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832367) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section DB 7(3)(bb): amended, on 1 July 2018, by [section 9](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41992) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section DB 7(6BA) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 69(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912556) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section DB 7(6BA): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 69(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912556) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section DB 7(6B) heading: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 25(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165833) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -16763,6 +16831,38 @@ amount, arrangement, deduction, depreciation loss, exempt income limitation, gen
 assessable income, Commissioner, deduction, general permission, pay
 
 2004 No 35 s [GD 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+### Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2018, by [section 10(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505825) (and see [section 10(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505825) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS66456"></a>
+
+#### DB 57B Matching of deductions and income from multi-jurisdictional arrangements
+
+**Deduction denied**
+
+(1) An amount is not a deduction of a person if the deduction is denied under [subpart FH](#LMS65879) (Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements).
+
+**Deduction**
+
+(2) An amount treated as a deduction of a person under [subpart FH](#LMS65879) is a deduction of the person.
+
+**Link with subpart DA**
+
+(3) Subsection (1) overrides, and subsection (2) supplements, the general permission. The general limitations still apply.
+
+amount, deduction, general limitation, general permission
+
+<details><summary>Amendment history</summary>
+
+- Section DB 57B: inserted, on 1 July 2018, by [section 10(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505825) (and see [section 10(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505825) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
 
 ### Avoidance and non-market transactions
 
@@ -21177,21 +21277,34 @@ amount, deduction, general permission, income year, life insurer, policyholder b
 
 <a id="DLM1514017"></a>
 
-#### DR 3 Life reinsurance outside New Zealand
+#### DR 3 Life reinsurance premiums to reinsurer outside New Zealand
 
-**No deduction**
+**No deduction for premiums under certain policies**
 
-A life insurer is denied a deduction for life reinsurance premiums they incur if the relevant life reinsurance policy,—
+(1) A life insurer is denied a deduction for life reinsurance premiums they incur if the relevant life reinsurance policy,—
 
 - (a) was not offered in New Zealand; and
 - (b) was not entered into in New Zealand.
 
-amount, deduction, general permission, income year, life insurer, life reinsurance, life reinsurance policy, New Zealand
+**No deduction for premiums to certain life reinsurers**
+
+(2) A life insurer is denied a deduction for a life reinsurance premium incurred under a life reinsurance policy with a life reinsurer who is resident in a country or territory outside New Zealand if the life reinsurance premium is excluded from taxation by New Zealand under a double tax agreement between New Zealand and the country or territory.
+
+deduction, double tax agreement, life insurer, life reinsurance, life reinsurance policy, life reinsurer, New Zealand
 
 <details><summary>Amendment history</summary>
 
 - Section DR 3: substituted, on 1 July 2010, by [section 94(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400259) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DR 3(a): amended, on 27 February 2014, by [section 38](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198199) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DR 3 heading: replaced, on 1 July 2018, by [section 11(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505829) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section DR 3(1) heading: replaced, on 1 July 2018, by [section 11(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505829) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section DR 3(1)(a): amended, on 27 February 2014, by [section 38](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198199) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section DR 3(2) heading: inserted, on 1 July 2018, by [section 11(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505829) (and see [section 11(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505829) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section DR 3(2): inserted, on 1 July 2018, by [section 11(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505829) (and see [section 11(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505829) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section DR 3 list of defined terms **amount**: repealed, on 1 July 2018, by [section 11(4)(a)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505829) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section DR 3 list of defined terms **double tax agreement**: inserted, on 1 July 2018, by [section 11(4)(b)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505829) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section DR 3 list of defined terms **general permission**: repealed, on 1 July 2018, by [section 11(4)(a)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505829) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section DR 3 list of defined terms **income year**: repealed, on 1 July 2018, by [section 11(4)(a)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505829) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section DR 3 list of defined terms **life reinsurer**: inserted, on 1 July 2018, by [section 11(4)(b)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505829) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -39652,11 +39765,11 @@ accounting period, attributable CFC amount, CFC, deductible foreign equity distr
 
 (4) The formula for the CFC's debt-asset ratio referred to in subsection (2)(a) is—
 
-(total CFC’s debts − group funding) ÷ (total CFC’s assets − group funding).
+(total CFC’s debts − group funding) ÷ (total CFC’s assets − total CFC’s non-debt liabilities − group funding).
 
 **Definition of items in formula**
 
-(5) The items in the formula in subsection (4) are defined in subsections (6) to (8).
+(5) The items in the formula in subsection (4) are defined in subsections (6) to (8B).
 
 **Total CFC's debts**
 
@@ -39680,6 +39793,10 @@ accounting period, attributable CFC amount, CFC, deductible foreign equity distr
 **Total CFC's assets**
 
 (8) **Total CFC's assets** is the total value of the CFC's assets determined under generally accepted accounting practice.
+
+**Total CFC’s non-debt liabilities**
+
+(8B) **Total CFC’s non-debt liabilities** is the total value of the CFC’s non-debt liabilities determined under generally accepted accounting practice.
 
 **Cost fraction for excessively debt funded CFC**
 
@@ -39709,16 +39826,20 @@ attributable foreign company assets ÷ total foreign company assets.
 
 (13) **Total foreign company assets** is the total value of assets, consolidated under generally accepted accounting practice for the accounting period, of all the interest holder's CFCs and of all the FIFs for which the interest holder uses the attributable FIF income method.
 
-accounting period, attributable FIF income method, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, loss, net attributable FIF income, New Zealand resident
+accounting period, attributable FIF income method, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, generally accepted accounting practice, loss, net attributable FIF income, New Zealand resident
 
 <details><summary>Amendment history</summary>
 
 - Section EX 20D: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 156(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1916800) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20D heading: amended (with effect on 30 June 2009), on 2 November 2012, by [section 43(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691323) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(1): amended (with effect on 30 June 2009), on 2 November 2012, by [section 43(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691323) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20D(4) formula: amended, on 1 July 2018, by [section 12(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505830) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 20D(5): amended, on 1 July 2018, by [section 12(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505830) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 20D(6)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 21(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708505) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(6)(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 21(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708505) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(7)(b): replaced (with effect on 30 June 2009 and applying for income years beginning on or after 1 July 2009), on 30 June 2014, by [section 88(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047349) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EX 20D(8B) heading: inserted, on 1 July 2018, by [section 12(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505830) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 20D(8B): inserted, on 1 July 2018, by [section 12(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505830) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 20D(9) heading: amended (with effect on 30 June 2009), on 2 November 2012, by [section 43(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691323) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(9): amended (with effect on 30 June 2009), on 2 November 2012, by [section 43(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691323) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20D(10) heading: amended (with effect on 30 June 2009), on 2 November 2012, by [section 43(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691323) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -39729,6 +39850,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 - Section EX 20D(13) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 21(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708505) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(13): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 21(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708505) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 21(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708505) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D list of defined terms **generally accepted accounting practice**: inserted, on 1 July 2018, by [section 12(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505830) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 20D list of defined terms **loss**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 21(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708505) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D list of defined terms **net attributable FIF income**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 21(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708505) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
@@ -39757,11 +39879,11 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 
 (3) The formula for the CFC's group debt-asset ratio is—
 
-total group debts ÷ total group assets.
+total group debts ÷ (total group assets − total group non-debt liabilities).
 
 **Definition of items in formula**
 
-(4) The items in the formula in subsection (3) are defined in subsections (5) and (6).
+(4) The items in the formula in subsection (3) are defined in subsections (5), (6), and (6B).
 
 **Total group debts**
 
@@ -39777,6 +39899,10 @@ total group debts ÷ total group assets.
 
 (6) **Total group assets** is the total value, consolidated under generally accepted accounting practice for the accounting period, of the assets of the CFC's group.
 
+**Total group non-debt liabilities**
+
+(6B) **Total group non-debt liabilities** is the total value of the group’s non-debt liabilities determined under generally accepted accounting practice.
+
 **Formula for CFC's relative debt-asset ratio**
 
 (7) The formula for the CFC's relative debt-asset ratio is—
@@ -39790,14 +39916,19 @@ CFC’s debt-asset ratio ÷ group debt-asset ratio.
 - (a) **CFC's debt-asset ratio** is the CFC's debt-asset ratio under [section EX 20D(4)](#DLM2547223):
 - (b) **group debt-asset ratio** is the CFC's group debt-asset ratio under subsection (3).
 
-accounting period, attributable FIF income method, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, New Zealand resident
+accounting period, attributable FIF income method, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, generally accepted accounting practice, New Zealand resident
 
 <details><summary>Amendment history</summary>
 
 - Section EX 20E: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 156(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1916800) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20E(3) formula: amended, on 1 July 2018, by [section 13(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505831) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 20E(4): amended, on 1 July 2018, by [section 13(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505831) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 20E(5)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 22(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708507) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20E(5)(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 22(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708507) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20E(6B) heading: inserted, on 1 July 2018, by [section 13(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505831) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 20E(6B): inserted, on 1 July 2018, by [section 13(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505831) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 20E list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 22(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3708507) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20E list of defined terms **generally accepted accounting practice**: inserted, on 1 July 2018, by [section 13(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505831) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -41388,7 +41519,7 @@ attributing interest, FIF, foreign investment fund, income year, New Zealand res
 
 **Choosing method**
 
-(2) The person must choose which calculation method applies by completing their return of income accordingly, but the choice is limited by [sections EX 46](#DLM1515559), [EX 47](#DLM1515561), [EX 48](#DLM1515563), and [EX 62](#DLM1515703).
+(2) The person must choose which calculation method applies by completing their return of income accordingly, but the choice is limited by [sections EX 46](#DLM1515559), [EX 47](#DLM1515561), [EX 47B](#LMS65342), [EX 48](#DLM1515563), and [EX 62](#DLM1515703).
 
 amount, attributable FIF income method, attributing interest, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF income, loss, return of income
 
@@ -41400,6 +41531,7 @@ amount, attributable FIF income method, attributing interest, calculation method
 - Section EX 44(1): amended, on 24 February 2016, by [section 147(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391723) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 44(1)(a): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 31(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324036) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 44(1)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 31(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324036) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 44(2): amended, on 1 July 2018, by [section 14(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505832) (and see [section 14(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505832) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 44 list of defined terms **accounting profits method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 31(4)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324036) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 44 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 31(4)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324036) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 44 list of defined terms **attributing interest**: inserted, on 24 February 2016, by [section 147(2)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391723) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -41486,7 +41618,8 @@ amount, FIF income, life insurance policy, New Zealand resident, year
   - (iii) is, at all times in the income year, mainly for the benefit of a natural person for whom the gifting settlors of the trust have natural love and affection (or had natural love and affection when alive) or is mainly for the benefit of an organisation or trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271) (which relate to the income of charities); and
   - (iv) is not a superannuation scheme:
 - (c) *\[Repealed\]*
-- (d) the share is a non-ordinary share described in subsection (10).
+- (d) the share is a non-ordinary share described in subsection (10):
+- (e) the person is the share user of the share under a returning share transfer to which [section EX 47B](#LMS65342) applies.
 
 **Fair dividend rate method: shares in foreign companies**
 
@@ -41522,6 +41655,10 @@ amount, FIF income, life insurance policy, New Zealand resident, year
 - (d) a share that involves an obligation—
   - (i) of another person to provide to the investor, directly or indirectly through an arrangement, an amount that is more than the issue price of the share; and
   - (ii) that is non-contingent or subject to a contingency that is sufficiently remote to be immaterial:
+- (db) an interest in a non-resident if—
+  - (i) the non-resident is related to the person holding the interest, or the interest is or is part of a structured arrangement; and
+  - (ii) the non-resident is not a foreign PIE equivalent; and
+  - (iii) the non-resident is allowed a deduction against income or an equivalent tax relief, under the taxation law of a country or territory outside New Zealand, for the payment of a dividend arising from the interest:
 - (e) a share of a kind that the Commissioner determines under [section 91AAO](../1994/166-tax-administration-act-1994.md#DLM353676) of the Tax Administration Act 1994 to be an interest for which the fair dividend rate method is not available.
 
 **Commissioner’s determination overriding subsection (10)(a) to (d)**
@@ -41537,7 +41674,7 @@ amount, FIF income, life insurance policy, New Zealand resident, year
   - (ii) a trust with a trustee who settles property on the relevant trust, directly or through the trustees of other trusts; and
 - (b) is not the trustee of a trust.
 
-accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, fixed-rate share, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, income, income year, loss, market value, PIE, portfolio investment entity, recognised exchange, request, share, shareholder, superannuation scheme, tax, trustee
+accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, dividend, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, fixed-rate share, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, income, income year, loss, market value, non-resident, pay, PIE, portfolio investment entity, recognised exchange, related, request, returning share transfer, share, share supplier, share user, shareholder, structured arrangement, superannuation scheme, tax, trustee
 
 2004 No 35 s [EX 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -41557,6 +41694,7 @@ accounting period, accounting profits method, amount, attributable FIF income me
 - Section EX 46(6)(b)(iv): added (with effect on 1 April 2008), on 6 October 2009, by [section 173(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(6)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 32(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324037) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(6)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 173(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(6)(e): inserted, on 1 July 2018, by [section 15(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) (and see [section 15(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 46(7) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to [section 32(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324037) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(7): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 32(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324037) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(8): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 32(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324037) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -41571,6 +41709,7 @@ accounting period, accounting profits method, amount, attributable FIF income me
 - Section EX 46(10)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 173(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)(cb)(i): amended (with effect on 1 April 2009), on 7 December 2009, by [section 30](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516232) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(10)(cb)(ii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 173(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(10)(db): inserted, on 1 July 2018, by [section 15(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) (and see [section 15(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 46(11) heading: amended, on 1 April 2008, by [section 392(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(11): amended (with effect on 1 April 2008), on 30 June 2014, by [section 94](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736087) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EX 46(11): amended, on 1 April 2008, by [section 392(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -41578,14 +41717,23 @@ accounting period, accounting profits method, amount, attributable FIF income me
 - Section EX 46(12): added, on 1 April 2008, by [section 392(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172527) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 32(9)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324037) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46 list of defined terms **branch equivalent method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 32(9)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324037) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46 list of defined terms **dividend**: inserted, on 1 July 2018, by [section 15(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 46 list of defined terms **fixed-rate foreign equity**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 173(13)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms **fixed-rate share**: inserted, on 29 March 2018 (with effect on 30 June 2009), by [section 88(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12305) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section EX 46 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 173(12)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms **foreign PIE**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 173(11)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 173(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms **gifting settlor**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 46 list of defined terms **non-resident**: inserted, on 1 July 2018, by [section 15(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 46 list of defined terms **pay**: inserted, on 1 July 2018, by [section 15(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 46 list of defined terms **PIE**: inserted, on 1 April 2010, by [section 173(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46 list of defined terms **related**: inserted, on 1 July 2018, by [section 15(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+-
 - Section EX 46 list of defined terms **request**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EX 46 list of defined terms **returning share transfer**: inserted, on 1 July 2018, by [section 15(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 46 list of defined terms **share supplier**: inserted, on 1 July 2018, by [section 15(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 46 list of defined terms **share user**: inserted, on 1 July 2018, by [section 15(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 46 list of defined terms **structured arrangement**: inserted, on 1 July 2018, by [section 15(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505833) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -41603,6 +41751,25 @@ attributing interest, comparative value method, deemed rate of return method, fa
 <details><summary>Amendment history</summary>
 
 - Section EX 47: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 174](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400387) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+</details>
+
+<a id="LMS65342"></a>
+
+#### EX 47B Method required for shares subject to certain returning share transfers
+
+A person must use the comparative value method to calculate FIF income or FIF loss for an income year from an attributing interest that is a share subject to a returning share transfer if—
+
+- (a) the person is the share user; and
+- (b) the share supplier is resident in a country or territory outside New Zealand (the **foreign jurisdiction**); and
+- (c) the person is related to the share supplier or the returning share transfer is or is part of a structured arrangement; and
+- (d) the taxation law of the foreign jurisdiction treats the share supplier as owning the shares subject to the returning share transfer.
+
+attributing interest, comparative value method, FIF income, FIF loss, income year, New Zealand, related, returning share transfer, share, share supplier, share user, structured arrangement
+
+<details><summary>Amendment history</summary>
+
+- Section EX 47B: inserted, on 1 July 2018, by [section 16(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505834) (and see [section 16(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505834) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -42047,13 +42214,16 @@ gain − (interest × average cost).
 
 **Treatment of attributing interests subject to returning share transfer**
 
-(14C) If an attributing interest in a FIF is an original share subject to a returning share transfer, for the purposes of a person using the fair dividend rate annual method to calculate FIF income, the attributing interest is treated as held by the share supplier.
+(14C) For a person using the fair dividend rate annual method to calculate FIF income for an attributing interest in a FIF that is an original share subject to a returning share transfer, the attributing interest is treated as being held by the share supplier, except if—
+
+- (a) the share user is related to the share supplier:
+- (b) the returning share transfer is or is part of a structured arrangement.
 
 **Meaning of shareholding**
 
 (15) In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-amount, attributing interest, direct income interest, fair dividend rate annual method, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, original share, portfolio investment entity, returning share transfer, share, shareholding, share reorganisation, share supplier
+amount, attributing interest, direct income interest, fair dividend rate annual method, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, original share, portfolio investment entity, related, returning share transfer, share, share reorganisation, share supplier, share user, shareholding, structured arrangement
 
 2004 No 35 ss [EX 44B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [EX 44C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42087,8 +42257,7 @@ amount, attributing interest, direct income interest, fair dividend rate annual 
 - Section EX 52(14B) heading: inserted, on 1 April 2008, by [section 394(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172531) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(14B): inserted, on 1 April 2008, by [section 394(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172531) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(14C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 52(14C): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 52(14C): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 150(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 52(14C): replaced, on 1 July 2018, by [section 17(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505837) (and see [section 17(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505837) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 52 list of defined terms **direct income interest**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 37(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324042) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 52 list of defined terms **fair dividend rate annual method**: inserted, on 1 April 2016, by [section 150(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 52 list of defined terms **fair dividend rate periodic method**: inserted, on 1 April 2016, by [section 150(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -42097,9 +42266,12 @@ amount, attributing interest, direct income interest, fair dividend rate annual 
 - Section EX 52 list of defined terms **life insurance**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms **original share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms **portfolio investment entity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms **related**: inserted, on 1 July 2018, by [section 17(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505837) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 52 list of defined terms **returning share transfer**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms **share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms **share supplier**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms **share user**: inserted, on 1 July 2018, by [section 17(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505837) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section EX 52 list of defined terms **structured arrangement**: inserted, on 1 July 2018, by [section 17(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505837) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -42222,13 +42394,16 @@ gain − (interest × average cost).
 
 **Treatment of attributing interests subject to returning share transfer**
 
-(16C) If an attributing interest in a FIF is an original share subject to a returning share transfer, for the purposes of a person using the fair dividend rate method to calculate FIF income, the attributing interest is treated as held by the share supplier.
+(16C) For a person using the fair dividend rate annual method to calculate FIF income for an attributing interest in a FIF that is an original share subject to a returning share transfer, the attributing interest is treated as being held by the share supplier, except if—
+
+- (a) the share user is related to the share supplier:
+- (b) the returning share transfer is or is part of a structured arrangement.
 
 **Meaning of shareholding**
 
 (17) In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-amount, attributing interest, direct income interest, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, New Zealand, original share, portfolio investment entity, returning share transfer, share, share reorganisation, share supplier, shareholding
+amount, attributing interest, direct income interest, fair dividend rate annual method, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, New Zealand, original share, portfolio investment entity, related, returning share transfer, share, share reorganisation, share supplier, share user, shareholding, structured arrangement
 
 2004 No 35 ss [EX 44B(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [EX 44D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42259,18 +42434,22 @@ amount, attributing interest, direct income interest, fair dividend rate method,
 - Section EX 53(16B) heading: inserted, on 1 April 2008, by [section 395(10)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172534) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(16B): inserted, on 1 April 2008, by [section 395(10)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172534) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(16C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 53(16C): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53(16C): replaced, on 1 July 2018, by [section 18(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505838) (and see [section 18(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505838) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 53 list of defined terms **direct income interest**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 38(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324043) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 53 list of defined terms **fair dividend rate annual method**: inserted, on 1 July 2018, by [section 18(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505838) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 53 list of defined terms **fair dividend rate periodic method**: inserted, on 1 April 2016, by [section 151(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391729) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 53 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 178(12)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 178(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **life insurance**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **original share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **portfolio investment entity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53 list of defined terms **related**: inserted, on 1 July 2018, by [section 18(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505838) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 53 list of defined terms **returning share transfer**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **share supplier**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53 list of defined terms **share user**: inserted, on 1 July 2018, by [section 18(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505838) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 53 list of defined terms **shareholding**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 53 list of defined terms **structured arrangement**: inserted, on 1 July 2018, by [section 18(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505838) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section EX 53 list of defined terms **unit valuation period**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -51367,6 +51546,55 @@ excess debt entity, income year, New Zealand banking group, reporting bank, trus
 
 </details>
 
+<a id="LMS65370"></a>
+
+#### FE 4B Meaning of public project asset, public project debt, and public project participant debt
+
+**Meaning of public project asset**
+
+(1) **Public project asset** means an interest in an asset in New Zealand—
+
+- (a) arising from a project performed under a contract—
+  - (i) with the Sovereign in right of New Zealand or a public authority; and
+  - (ii) for which borrowing by the Crown or public authority is approved by the Minister of Finance under the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); and
+  - (iii) for a period of 10 years or more; and
+  - (iv) requiring the persons performing the project to provide, upgrade, or create assets in New Zealand and to operate or maintain the assets in New Zealand; and
+  - (v) requiring that, after completion of the contract, the assets be owned by the Sovereign in right of New Zealand or the public authority; and
+- (b) that each person performing the contract is not permitted under the terms of the contract to dispose of within 10 years from the beginning of the project, except to the Sovereign in right of New Zealand or a public authority, as provided by the contract, or to another person performing the project; and
+- (c) the income from which has a source in New Zealand for each person performing the contract.
+
+**Meaning of public project debt**
+
+(2) **Public project debt**, for an excess debt entity and a project, means a total amount of debt, each part of which is for a loan to the excess debt entity, that—
+
+- (a) is applied by the excess debt entity to—
+  - (i) the project to give rise to public project assets or income derived from public project assets:
+  - (ii) refinance a loan that has been applied in a way satisfying this paragraph; and
+- (b) does not provide funds, exceeding a minor or incidental amount, that the excess debt entity lends—
+  - (i) to a person who is not an associated person performing the project; and
+  - (ii) for a period that is not a delay in the application of the funds to the project; and
+- (c) gives rise to interest expenditure that the excess debt entity incurs in New Zealand.
+
+**Meaning of public project participant debt**
+
+(3) **Public project participant debt**, for an excess debt entity and a project, means an amount of a loan that is—
+
+- (a) public project debt for the project; and
+- (b) if the excess debt entity is the sole person performing the contract, is made or refinanced—
+  - (i) by 1 of the persons (the **owners**) who holds ownership interests in the excess debt entity; and
+  - (ii) under an arrangement between the owners with a purpose or effect that each owner provide funding in proportion to the ownership interest in the excess debt entity held by the owner; and
+- (c) if the excess debt entity is 1 of the persons performing the contract (the **project participants**), made or refinanced—
+  - (i) by 1 of the project participants, or by a person associated with a project participant; and
+  - (ii) under an arrangement between the project participants with a purpose or effect that each project participant, or a person associated with the project participant, provide funding in proportion to the interest in the project held by the project participant.
+
+amount, associated person, company, dispose, excess debt entity, income, interest, loan, New Zealand, non-resident, non-resident owning body, ownership interest, public authority, public project asset, public project debt, public project participant debt, source in New Zealand
+
+<details><summary>Amendment history</summary>
+
+- Section FE 4B: inserted, on 1 July 2018, by [section 19(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505839) (and see [section 19(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505839) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
 ### Interest apportionment rules
 
 <a id="DLM1516413"></a>
@@ -51375,11 +51603,14 @@ excess debt entity, income year, New Zealand banking group, reporting bank, trus
 
 **Threshold for excess debt entity**
 
-(1) An excess debt entity must apportion its interest expenditure for an income year under section FE 6 if,—
+(1) An excess debt entity must apportion its interest expenditure for an income year under [section FE 6](#DLM1516415) if,—
 
-- (a) the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in [section FE 2(1)(g)](#DLM1516400), and—
+- (a) the excess debt entity is none of an excess debt outbound company, an excess debt entity with a worldwide group given by [section FE 31D](#DLM6441801), and a trustee who is described in [section FE 2(1)(g)](#DLM1516400), and—
   - (i) the debt percentage of its New Zealand group for the income year is more than 60%; and
   - (ii) for a company or a trustee, the debt percentage of its New Zealand group for the income year is more than 110% of the debt percentage of the worldwide group; or
+- (ab) the excess debt entity has a worldwide group given by [section FE 31D](#DLM6441801), and—
+  - (i) the debt percentage of its New Zealand group for the income year is more than 60%; and
+  - (ii) the debt percentage of its New Zealand group for the income year is more than 100% of the debt percentage of the worldwide group; or
 - (b) the excess debt entity is an excess debt outbound company, or is a trustee who is described in [section FE 2(1)(g)](#DLM1516400), and—
   - (i) the debt percentage of its New Zealand group for the income year is more than 75%; and
   - (ii) for a company or a trustee, the debt percentage of its New Zealand group for the income year is more than 110% of the debt percentage of the worldwide group.
@@ -51388,18 +51619,18 @@ excess debt entity, income year, New Zealand banking group, reporting bank, trus
 
 (1B) Despite subsection (1), an excess debt outbound company and a natural person or trustee who is described in [section FE 2(1)(g)](#DLM1516400) do not have to apportion interest expenditure for an income year under [section FE 6](#DLM1516415) if, for the income year,—
 
-- (a) the ratio of the total group assets measured under [section FE 16](#DLM1516455) for its New Zealand group to the total group assets measured under [section FE 18](#DLM1516461) for its worldwide group is 90% or greater:
+- (a) a ratio of 90% or greater is obtained by dividing the amount for its New Zealand group of the total group assets measured under [section FE 16](#DLM1516455) and reduced by the total group non-debt liabilities, measured under [section FE 16B](#LMS65792), by the amount for its worldwide group of the total group assets measured under [section FE 18](#DLM1516461) and reduced by the total group non-debt liabilities, measured under section FE 18:
 - (ab) the company or person is eligible to choose, and chooses, under subsection (1BB) to use the threshold test in subsection (1D):
 - (b) *\[Repealed\]*
 
 **Eligibility for optional threshold, apportionment method**
 
-(1BB) A company or person referred to in subsection (1B) that would otherwise be required to make an apportionment under [section FE 6](#DLM1516415) may choose instead to be subject to the threshold in subsection (1D) and to the apportionment method in section FE 6B only if—
+(1BB) A company or person referred to in subsection (1B) that would otherwise be required to make an apportionment under [section FE 6](#DLM1516415) may choose instead to be subject to the threshold in subsection (1D) and to the apportionment method in [section FE 6B](#DLM4469875) only if—
 
 - (a) for each of the New Zealand group and the worldwide group, the amount (the **adjusted net profit**) given by subsection (1BC) is greater than zero; and
 - (b) for the New Zealand group, the deductions for interest allowed to the group under [sections DB 6 to DB 9](#DLM1513584) (which relate to deductions for interest) exceed the income of the group that is interest; and
 - (c) for the worldwide group, treating the members as residents for the purposes of this paragraph, the deductions for interest allowed to the group under [sections DB 6 to DB 9](#DLM1513584) exceed the income of the group that is interest; and
-- (d) for the worldwide group, the amount of the total group debt, calculated for the income year as if for the purposes of determining the group's debt percentage under [section FE 12](#DLM1516444), is equal to or more than 75% of the amount of total group assets, not including goodwill; and
+- (d) for the worldwide group, the amount of the total group debt, calculated for the income year as if for the purposes of determining the group's debt percentage under [section FE 12](#DLM1516444), is equal to or more than 75% of the amount of total group assets, not including goodwill and reduced by total group non-debt liabilities; and
 - (e) for the worldwide group, the proportion of the total group debt, calculated as for paragraph (d), for which the lender is not associated with the group under [subpart YB](#DLM1522997) (Associated persons) is equal to or more than 80%.
 
 **Formula for adjusted net profit**
@@ -51422,7 +51653,7 @@ net − attributed + net interest + depreciation + amortisation.
 
 **Natural persons' worldwide group total assets**
 
-(1C) For the purposes of subsection (1B)(a), the total group assets of a natural person's worldwide group under [section FE 18](#DLM1516461) are measured on the basis that the natural person is an excess debt entity that has a worldwide group made up of—
+(1C) For the purposes of subsection (1B)(a), the total group assets and total group non-debt liabilities of a natural person's worldwide group under [section FE 18](#DLM1516461) are measured on the basis that the natural person is an excess debt entity that has a worldwide group made up of—
 
 - (a) the natural person; and
 - (b) the natural person's New Zealand group; and
@@ -51476,25 +51707,34 @@ net interest ÷ adjusted net profit.
 - (b) for the banking group’s New Zealand net equity, *see* [section FE 21](#DLM1516473):
 - (c) for the banking group’s funding debt, *see* [section FE 23](#DLM1516497).
 
-attributable FIF income method, CFC, company, excess debt entity, excess debt outbound company, group funding debt, income interest, income year, interest, natural person, New Zealand, New Zealand banking group, New Zealand net equity, non-resident passive income, reporting bank, tax year, total group assets, trustee
+**Group acting in concert**
+
+(6) A group of persons meets the requirements of this subsection if the members of the group act in concert and each is described in [section FE 2(1)(a) to (db)](#DLM1516400).
+
+attributable FIF income method, CFC, company, excess debt entity, excess debt outbound company, group funding debt, income interest, income year, interest, natural person, New Zealand, New Zealand banking group, New Zealand net equity, non-resident passive income, reporting bank, tax year, total group assets, total group non-debt liabilities, trustee
 
 2004 No 35 s [FG 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section FE 5(1): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 87(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981167) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section FE 5(1)(a): amended, on 1 July 2018, by [section 20(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) (and see [section 20(8)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 5(1)(ab): inserted, on 1 July 2018, by [section 20(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) (and see [section 20(8)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 5(1B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 210(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400541) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5(1B): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 210(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400541) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 5(1B)(a): replaced, on 1 July 2018, by [section 20(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 5(1B)(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1B)(b): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BB) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BB): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 5(1BB)(d): amended, on 1 July 2018, by [section 20(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 5(1BC) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BC): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BD) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1BD): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1C) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 210(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400541) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5(1C): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 210(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400541) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 5(1C): amended, on 1 July 2018, by [section 20(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 5(1C)(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1C)(d): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1C)(e): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -51505,12 +51745,15 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
 - Section FE 5(1F) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(1F): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 53(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5(3): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 87(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981167) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section FE 5(6) heading: inserted, on 1 July 2018, by [section 20(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) (and see [section 20(8)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 5(6): inserted, on 1 July 2018, by [section 20(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) (and see [section 20(8)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 5 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 53(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5 list of defined terms **CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 210(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400541) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5 list of defined terms **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 210(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400541) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5 list of defined terms **income interest**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 210(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400541) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 5 list of defined terms **non-resident passive income**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 53(6)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324060) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 5 list of defined terms **total group assets**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 210(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400541) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 5 list of defined terms **total group non-debt liabilities**: inserted, on 1 July 2018, by [section 20(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -51526,20 +51769,21 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
 
 (2) The excess debt entity is treated under [section CH 9](#DLM1512867) (Interest apportionment: excess debt entity) as deriving in the income year an amount of income calculated for the income year using the formula—
 
-(total deduction + FRD − adjust) × (total debt − concession) ÷ total debt<br>× (group debt percentage − threshold amount) ÷ group debt percentage.
+(total deduction − mismatch + FRD − adjust) × (total debt − concession) ÷ total debt<br>× (group debt percentage − threshold amount) ÷ group debt percentage.
 
 **Items in formula**
 
 (3) In the formula,—
 
-- (a) **total deduction** is the whole amount of the excess debt entity’s deduction for interest allowed under any of [sections DB 6 to DB 8](#DLM1513584) (which relate to deductions for interest expenditure) less—
+- (a) **total deduction** is the whole amount of the excess debt entity’s deduction for interest that would be allowed, in the absence of [subpart FH](#LMS65879) (Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements), under any of [sections DB 6 to DB 8](#DLM1513584) (which relate to deductions for interest expenditure) less—
   - (i) the total amount allowed in relation to interest payable to a company that is a member of the entity’s New Zealand group under [sections FE 3](#DLM1516402) and [FE 28](#DLM1516517), but this does not include an amount referred to in subparagraph (ii); and
   - (ii) the total amount allowed in relation to interest payable under a financial arrangement excluded from the total group debt of its New Zealand group under [section FE 15](#DLM1516452):
+- (aba) **mismatch** is the total of amounts denied as deductions in the income year under [section FH 3](#LMS65823) (Payments under financial instruments producing deduction without income) as unrecognised amounts under section FH 3(2) and as interest under [sections FH 7](#LMS65831) and [FH 11](#LMS65839) (which provide for the matching of deductions and income from multi-jurisdictional arrangements):
 - (ab) **FRD** is the total amount of dividends paid by the excess debt entity in relation to fixed-rate foreign equity or fixed-rate shares—
   - (i) issued by the entity; and
   - (ii) held by a person resident in New Zealand who is not a company that is a member of the entity's New Zealand group:
 - (ac) **adjust** is—
-  - (i) zero, if the excess debt entity is not an excess debt outbound company or a natural person or trustee described in [section FE 2(1)(g)](#DLM1516400); or
+  - (i) zero, if the excess debt entity is not an excess debt outbound company or a natural person or trustee described in [section FE 2(1)(g)](#DLM1516400) and is a party to a financial arrangement that is removed under [section FE 18(3B)](#DLM1516461) from the measurement of total group debt for the excess debt entity; or
   - (ii) the amount (the **group finance cost**) that is the total amount for the New Zealand group found by calculating for each member of the New Zealand group the total amount (the **member finance cost**) of the items total deduction and FRD for the member, if the group finance cost is $1,000,000 or less and subparagraph (i) does not apply; or
   - (iii) the amount found by multiplying the amount by which $2,000,000 exceeds the group finance cost by the ratio obtained by dividing the member finance cost for the excess debt entity by the group finance cost, if the group finance cost is more than $1,000,000 and less than $2,000,000 and subparagraph (i) does not apply; or
   - (iv) zero, if the group finance cost is $2,000,000 or more and subparagraph (i) does not apply:
@@ -51547,9 +51791,10 @@ attributable FIF income method, CFC, company, excess debt entity, excess debt ou
 - (c) **concession** is any reduction allowed under [section FE 13](#DLM1516446) in the total group debt of the excess debt entity’s New Zealand group for the income year, averaged when [section FE 8(1)(a) or (b)](#DLM1516435) applies:
 - (d) **group debt percentage** is the debt percentage of the excess debt entity’s New Zealand group for the income year:
 - (e) **threshold amount** is, as applicable,—
-  - (i) if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in [section FE 2(1)(g)](#DLM1516400), the greater of 60% and 110% of the debt percentage of their worldwide group:
+  - (i) if the excess debt entity is none of an excess debt outbound company, an excess debt entity with a worldwide group given by [section FE 31D](#DLM6441801), and a trustee who is described in [section FE 2(1)(g)](#DLM1516400), the greater of 60% and 110% of the debt percentage of their worldwide group:
   - (ii) if the person is a natural person who is not described in [section FE 2(1)(g)](#DLM1516400), 60%:
   - (iii) if the excess debt entity is an excess debt outbound company, or is a trustee who is described in [section FE 2(1)(g)](#DLM1516400), the greater of 75% and 110% of the debt percentage of their worldwide group:
+  - (iiib) if the excess debt entity has a worldwide group given by [section FE 31D](#DLM6441801), the greater of 60% and 100% of the debt percentage of their worldwide group:
   - (iv) if the person is a natural person who is described in [section FE 2(1)(g)](#DLM1516400), 75%.
 
 **Alternative calculation**
@@ -51568,15 +51813,21 @@ amount, company, deduction, excess debt entity, excess debt outbound company, fi
 
 - Section FE 6(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 211(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(1): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 211(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(2) formula: amended, on 1 July 2018, by [section 21(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) (and see [section 21(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(2) formula: amended (with effect on 30 June 2009), on 6 October 2009, by [section 211(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(3)(a): amended, on 1 July 2018, by [section 21(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) (and see [section 21(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(3)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 211(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(3)(a)(i): amended (with effect on 1 April 2008), on 29 August 2011, by [section 45(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section FE 6(3)(aba): inserted, on 1 July 2018, by [section 21(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) (and see [section 21(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(3)(ab): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 211(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(3)(ac): inserted (with effect on 30 June 2009), on 6 October 2009, by [section 211(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400542) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(3)(ac)(i): replaced, on 1 July 2018, by [section 21(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) (and see [section 21(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(3)(ac)(ii): substituted (with effect on 23 November 2010), on 29 August 2011, by [section 45(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)(ac)(iii): substituted (with effect on 23 November 2010), on 29 August 2011, by [section 45(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)(ac)(iv): substituted (with effect on 23 November 2010), on 29 August 2011, by [section 45(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(3)(e): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 88(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981168) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section FE 6(3)(e)(i): replaced, on 1 July 2018, by [section 21(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) (and see [section 21(8)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 6(3)(e)(iiib): inserted, on 1 July 2018, by [section 21(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) (and see [section 21(8)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 6(4) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 45(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(4): added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 45(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 6(5) heading: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 45(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388826) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -51643,9 +51894,10 @@ amount below threshold × (interest expenditure ÷ group funding debt)<br>× (da
 (3) In the formula,—
 
 - (a) **amount below threshold** is the amount by which the New Zealand net equity for the New Zealand banking group is less than the equity threshold under [section FE 19](#DLM1516464):
-- (b) **interest expenditure** is the financial value for the New Zealand banking group of interest expenditure measured under generally accepted accounting practice that is incurred—
-  - (i) by a member of the New Zealand banking group in the income year; and
-  - (ii) other than in relation to a share that contributes to the item **total interest** in the formula in [section FE 23](#DLM1516497), or is a deduction referred to in the definition of the item **interest deductions** in that section:
+- (b) **interest expenditure** is the financial value for the New Zealand banking group of interest expenditure measured under generally accepted accounting practice that is—
+  - (i) incurred by a member of the New Zealand banking group in the income year; and
+  - (ii) incurred other than in relation to a share that contributes to the item **total interest** in the formula in [section FE 23](#DLM1516497), or is a deduction referred to in the definition of the item **interest deductions** in that section; and
+  - (iii) not denied as a deduction under [section FH 3](#LMS65823) (Payments under financial instruments producing deduction without income) as an unrecognised amount under section FH 3(2) or under [section FH 7](#LMS65831) or [FH 11](#LMS65839) (which provide for the matching of deductions and income from multi-jurisdictional arrangements):
 - (c) **days in period** is the number of days in the relevant measurement period:
 - (d) **group funding debt** is the group funding debt for the New Zealand banking group for the corresponding tax year:
 - (e) **days in year** is the number of days in the income year.
@@ -51658,13 +51910,81 @@ amount, deduction, financial value, generally accepted accounting practice, grou
 
 2004 No 35 s [FG 8B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section FE 7(3)(b): amended, on 1 July 2018, by [section 22(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41994) (and see [section 22(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41994) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 7(3)(b)(i): amended, on 1 July 2018, by [section 22(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41994) (and see [section 22(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41994) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 7(3)(b)(ii): amended, on 1 July 2018, by [section 22(3)(a)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41994) (and see [section 22(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41994) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 7(3)(b)(ii): amended, on 1 July 2018, by [section 22(3)(b)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41994) (and see [section 22(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41994) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 7(3)(b)(iii): inserted, on 1 July 2018, by [section 22(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41994) (and see [section 22(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41994) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65745"></a>
+
+#### FE 7B Interest on public project debt for certain excess debt entities
+
+**Who this section applies to**
+
+(1) This section applies for a project to an excess debt entity that—
+
+- (a) is a person meeting the requirements of [section FE 2(1)(b), (c), (e), or (f)](#DLM1516400); and
+- (b) has an amount of public project debt for the project; and
+- (c) elects to apply the section to the first calculation for the excess debt entity under this subpart that includes the public project debt for the project and to which the section may apply.
+
+**Debt percentages for public project debt**
+
+(2) Debt percentages relating to the excess debt entity and the public project debt are determined under this subpart as if—
+
+- (a) the excess debt entity has no debt other than the public project debt for the project, no assets other than the public project assets for the project and assets used in performing the project, and no non-debt liabilities other than non-debt liabilities that relate to the project; and
+- (b) the New Zealand group of the excess debt entity is the excess debt entity.
+
+**Income**
+
+(3) If the debt percentage of the excess debt entity’s New Zealand group exceeds the threshold debt percentage given by [section FE 5(1)](#DLM1516413), the excess debt entity is treated as deriving an amount of income under [section CH 10B](#LMS65038) (Interest apportionment: public project debt) that is calculated, treating the value of a fraction with a zero denominator as being zero, using the formula—
+
+(unrestricted interest × unrestricted excess ÷ unrestricted debt) + (member interest × member excess ÷ member debt).
+
+**Definition of items in formula**
+
+(4) In the formula,—
+
+- (a) **unrestricted interest** is the amount of interest expenditure incurred by the excess debt entity from the amount of public project debt referred to in the item unrestricted debt:
+- (b) **unrestricted excess** is—
+  - (i) zero, if the amount of public project debt that is not public project participant debt does not exceed the amount (the **threshold debt amount**) obtained by multiplying the value of the public project assets and assets used in performing the project by the threshold debt percentage given by [section FE 5(1)](#DLM1516413) for the excess debt entity’s New Zealand group:
+  - (ii) the amount of the item unrestricted debt, if the amount of public project debt that is not public project participant debt and not included in the item unrestricted debt equals or exceeds the threshold debt amount:
+  - (iii) the amount by which the amount of public project debt that is not public project participant debt exceeds the threshold debt amount, if subparagraphs (i) and (ii) do not apply:
+- (c) **unrestricted debt** is the amount of public project debt that is not public project participant debt and for which the creditor has security for repayment that is not restricted to the project:
+- (d) **member interest** is the amount of interest expenditure incurred by the excess debt entity from public project participant debt:
+- (e) **member excess** is—
+  - (i) zero, if the amount of public project debt does not exceed the threshold debt amount:
+  - (ii) the amount of public project participant debt, if the amount of public project debt that is not public project participant debt equals or exceeds the threshold debt amount:
+  - (iii) the amount by which the amount of public project debt exceeds the threshold debt amount, if subparagraphs (i) and (ii) do not apply:
+- (f) **member debt** is the amount of public project participant debt.
+
+**Public projects treated separately**
+
+(5) This section applies separately to each project of an excess debt entity for which the excess debt entity has public project debt.
+
+**Public project debt, interest, assets, and non-debt liabilities, excluded for other applications**
+
+(6) Public project debt, interest on public project debt, public project assets and other assets, and non-debt liabilities, taken into account in the application of this section to an excess debt entity for a project are excluded from the debt, interest, assets, and non-debt liabilities, of the excess debt entity taken into account in the apportionment of interest expenditure for another project or under another section of this subpart.
+
+amount, company, excess debt entity, excess debt outbound company, income, income year, interest, public project asset, public project debt, public project participant debt
+
+<details><summary>Amendment history</summary>
+
+- Section FE 7B: inserted, on 1 July 2018, by [section 23(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505847) (and see [section 23(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505847) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
 <a id="DLM1516435"></a>
 
 #### FE 8 Measurement dates
 
 **Daily, 3-monthly, or annual basis for excess debt entity**
 
-(1) An excess debt entity must measure the amount of total group debt and total group assets of its New Zealand group for an income year using 1 of the following methods:
+(1) An excess debt entity must measure the amount of total group debt, total group assets, and total group non-debt liabilities of its New Zealand group for an income year using 1 of the following methods:
 
 - (a) the average amount at the end of each day of the income year; or
 - (b) the average amount at the end of each 3-month period in the income year; or
@@ -51686,13 +52006,15 @@ amount, deduction, financial value, generally accepted accounting practice, grou
 
 (4) If the identity of the reporting bank changes, the first measurement period for the new reporting bank begins on the day after the last measurement date of the former reporting bank.
 
-amount, excess debt entity, income year, New Zealand, New Zealand banking group, quarter, reporting bank, total group assets, total group debt
+amount, excess debt entity, income year, New Zealand, New Zealand banking group, quarter, reporting bank, total group assets, total group debt, total group non-debt liabilities
 
 2004 No 35 ss [FG 4(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FG 8E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section FE 8(1): amended, on 1 July 2018, by [section 24(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505851) (and see [section 24(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505851) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 8(4): amended (with effect on 1 April 2008), on 2 November 2012 (applying for the 2008–09 and later income years) by [section 69(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985857) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section FE 8 list of defined terms **total group non-debt liabilities**: inserted, on 1 July 2018, by [section 24(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505851) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -51732,7 +52054,7 @@ assessment, Commissioner, company, income year, New Zealand, notice, return of i
 
 (1) In this subpart, the following values must be calculated in New Zealand currency:
 
-- (a) an amount of total group debt and an amount of total group assets of a New Zealand group or of a worldwide group:
+- (a) an amount of total group debt, an amount of total group assets, and an amount of total group non-debt liabilities of a New Zealand group or of a worldwide group:
 - (b) a financial arrangement or risk-weighted exposure.
 
 **Currency conversions for excess debt entity**
@@ -51746,22 +52068,36 @@ assessment, Commissioner, company, income year, New Zealand, notice, return of i
 
 (3) If the value referred to in subsection (1) is denominated in a foreign currency, a reporting bank must convert the value to New Zealand currency at the close of trading spot exchange rate for the foreign currency on the relevant measurement date under [section FE 8](#DLM1516435).
 
-amount, close of trading spot exchange rate, excess debt entity, financial arrangement, income year, New Zealand, reporting bank, total group assets, total group debt
+amount, close of trading spot exchange rate, excess debt entity, financial arrangement, income year, New Zealand, reporting bank, total group assets, total group debt, total group non-debt liabilities
 
 2004 No 35 ss [FG 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FG 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FG 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FG 8I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section FE 10(1)(a): amended, on 1 July 2018, by [section 25(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505852) (and see [section 25(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505852) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 10 list of defined terms **total group non-debt liabilities**: amended, on 1 July 2018, by [section 25(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505852) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
 <a id="DLM1516441"></a>
 
-#### FE 11 Temporary increases or decreases in value
+#### FE 11 Disregarded increases or decreases in value
 
-A temporary increase or decrease in a value applying in this subpart must be excluded from a calculation made under this subpart if—
+**When this section applies**
 
-- (a) the increase or decrease has, or would have, a purpose or effect of defeating the intent and application of this subpart; or
-- (b) the change is produced by an arrangement that has an effect of defeating the intent and application of this subpart.
+(1) This section applies when the effect of an increase or decrease in a value on a calculation under this subpart (the **affected calculation**) is disregarded under [section GB 51B](#LMS66100) (Increases or decreases in value).
 
-arrangement
+**Increase or decrease excluded from calculation**
 
-2004 No 35 ss [FG 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FG 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FG 8J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+(2) The affected calculation is made excluding the effect of the increase or decrease.
+
+income year
+
+<details><summary>Amendment history</summary>
+
+- Section FE 11: replaced, on 1 July 2018, by [section 26(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505853) (and see [section 26(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505853) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
 
 ### Calculations
 
@@ -51779,10 +52115,17 @@ arrangement
 
 **Debt percentage of group**
 
-(3) A debt percentage of a group is found by dividing the amount of total group debt by the amount of total group assets of the group for an income year or accounting year, as applicable. The amounts are calculated on a consolidated basis. Total group debt and total group assets for an income year or accounting year are defined in—
+(3) A debt percentage of a group is the amount calculated, on a consolidated basis and for an income year or accounting year as applicable, using the formula—
 
-- (a) [sections FE 15](#DLM1516452) and [FE 16](#DLM1516455) for a New Zealand group; and
-- (b) [section FE 18](#DLM1516461) for a worldwide group.
+group debt ÷ (group assets − non-debt liabilities).
+
+**Definition of items in formula**
+
+(3B) In the formula,—
+
+- (a) **group debt** is the amount of the total group debt defined in [section FE 15](#DLM1516452) for a New Zealand group and [section FE 18](#DLM1516461) for a worldwide group:
+- (b) **group assets** is the amount of the total group assets defined in [section FE 16](#DLM1516455) for a New Zealand group and [section FE 18](#DLM1516461) for a worldwide group:
+- (c) **non-debt liabilities** is the amount of the total group non-debt liabilities defined in [section FE 16B](#LMS65792) for a New Zealand group and [section FE 18](#DLM1516461) for a worldwide group.
 
 **Membership of company’s New Zealand group**
 
@@ -51803,7 +52146,7 @@ arrangement
 
 (7) For a trustee, the memberships of the New Zealand group and the worldwide group are determined as described in [section FE 3(1) and (2)](#DLM1516402), as applicable.
 
-accounting year, amount, company, excess debt entity, excess debt outbound company, income year, natural person, New Zealand, non-resident, total group assets, total group debt, trustee, ultimate parent
+accounting year, amount, company, excess debt entity, excess debt outbound company, income year, natural person, New Zealand, non-resident, total group assets, total group debt, total group non-debt liabilities, trustee, ultimate parent
 
 2004 No 35 ss [FG 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FG 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FG 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -51813,6 +52156,10 @@ accounting year, amount, company, excess debt entity, excess debt outbound compa
 - Section FE 12(1): amended (with effect on 30 June 2009), on 6 October 2009, by [section 212(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 89(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981170) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 12(2): amended (with effect on 30 June 2009), on 6 October 2009, by [section 212(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12(3) heading: replaced, on 1 July 2018, by [section 27(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) (and see [section 27(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 12(3): replaced, on 1 July 2018, by [section 27(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) (and see [section 27(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 12(3B) heading: inserted, on 1 July 2018, by [section 27(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) (and see [section 27(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 12(3B): inserted, on 1 July 2018, by [section 27(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) (and see [section 27(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 12(5) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 212(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(5): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 212(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(5)(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 173(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391759) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -51823,6 +52170,7 @@ accounting year, amount, company, excess debt entity, excess debt outbound compa
 - Section FE 12(7): added (with effect on 30 June 2009), on 6 October 2009, by [section 212(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12 list of defined terms **control**: repealed, on 1 April 2010, by [section 594](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12 list of defined terms **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 212(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400543) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12 list of defined terms **total group non-debt liabilities**: inserted, on 1 July 2018, by [section 27(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505856) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -51934,7 +52282,7 @@ amount, associated person, business, double tax agreement, excess debt entity, f
 
 **When entity is part of more than 1 group**
 
-(3B) If an entity (the **common member**) is, under [sections FE 3](#DLM1516402) and [FE 26 to FE 29](#DLM1516511), a member or part of a member of different New Zealand groups, the debts and assets of the common member are included under this subpart in the total group debt and total group assets of not more than 1 New Zealand group and in no worldwide group other than the worldwide group determined using that New Zealand group.
+(3B) If an entity (the **common member**) is, under [sections FE 3](#DLM1516402) and [FE 26 to FE 29](#DLM1516511), a member or part of a member of different New Zealand groups, the liabilities and assets of the common member are included under this subpart in the total group debt, total group assets, and total group non-debt liabilities of not more than 1 New Zealand group and in no worldwide group other than the worldwide group determined using that New Zealand group.
 
 **Determining New Zealand group for common member's debts and assets**
 
@@ -51949,15 +52297,15 @@ amount, associated person, business, double tax agreement, excess debt entity, f
 
 **Treatment of specified leases and particular interest expenditure**
 
-(4) In this subpart, in the determination of total group debt and total group assets and the calculation of an amount for which a deduction is denied,—
+(4) In this subpart, in the determination of total group debt, total group assets, and total group non-debt liabilities and in the calculation of an amount for which a deduction is denied,—
 
 - (a) a specified lease under [section FZ 2](#DLM1516841) (Effect of specified lease on lessor and lessee) is treated as a financial arrangement that provides funds to the issuer; and
-- (b) expenditure incurred by the lessee under a specified lease for which a deduction is allowed under [section BD 2](#DLM1512368) (Deductions) is treated as an amount of interest to which any of sections [DB 6](#DLM1513584) to DB 8 (which relate to deductions for interest expenditure) applies; and
+- (b) expenditure incurred by the lessee under a specified lease for which a deduction is allowed under [section BD 2](#DLM1512368) (Deductions) is treated as an amount of interest to which any of [sections DB 6 to DB 8](#DLM1513584) (which relate to deductions for interest expenditure) applies; and
 - (c) interest that is allowed as a deduction under either of the following sections is treated as an amount of interest to which any of [sections DB 6 to DB 8](#DLM1513584) applies, if not already allowed under those sections:
   - (i) [section DP 1(1)(b)](#DLM1513976) (Expenditure of forestry business):
   - (ii) [section DV 10(1)(a) or (b)](#DLM1514161) (Building societies).
 
-amount, associated person, business, company, deduction, double tax agreement, excess debt entity, financial arrangement, fixed establishment, generally accepted accounting practice, interest, issuer, lessee, New Zealand, non-resident passive income, resident in New Zealand, source in New Zealand, specified lease, tax, total group assets, total group debt, trustee
+amount, associated person, business, company, deduction, double tax agreement, excess debt entity, financial arrangement, fixed establishment, generally accepted accounting practice, interest, issuer, lessee, New Zealand, non-resident passive income, resident in New Zealand, source in New Zealand, specified lease, tax, total group assets, total group debt, total group non-debt liabilities, trustee
 
 2004 No 35 ss [FG 4(9), (15), (17)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FG 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -51970,14 +52318,18 @@ amount, associated person, business, company, deduction, double tax agreement, e
 - Section FE 14(3)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 57(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324070) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 14(3B) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 110(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736110) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 14(3B): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 110(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736110) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 14(3B): amended, on 1 July 2018, by [section 28(1)(a)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505858) (and see [section 28(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505858) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 14(3B): amended, on 1 July 2018, by [section 28(1)(b)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505858) (and see [section 28(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505858) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 14(3C) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 110(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736110) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 14(3C): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 110(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736110) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 14(3D) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 110(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736110) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 14(3D): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 110(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736110) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 14(4): amended, on 1 July 2018, by [section 28(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505858) (and see [section 28(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505858) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 14 list of defined terms **double tax agreement**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 214(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 14 list of defined terms **non-resident passive income**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 57(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324070) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 14 list of defined terms **source in New Zealand**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 214(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 14 list of defined terms **tax**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 57(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324070) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 14 list of defined terms **total group non-debt liabilities**: inserted, on 1 July 2018, by [section 28(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505858) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -51991,7 +52343,8 @@ amount, associated person, business, company, deduction, double tax agreement, e
 
 - (a) financial arrangements entered into by a natural person, or an excess debt entity, or another member of the New Zealand group, if the financial arrangement—
   - (i) provides funds to the natural person, the entity, or another member of the group; and
-  - (ii) gives rise to an amount for which the natural person, the entity, or another member of the group, would have a deduction:
+  - (ii) gives rise to an amount for which the natural person, the entity, or another member of the group, would have a deduction; and:
+  - (iii) the deduction is not denied under [section FH 3](#LMS65823) (Payments under financial instruments producing deduction without income) as an unrecognised amount under section FH 3(2) or under [section FH 7](#LMS65831) or [FH 11](#LMS65839) (which provide for the matching of deductions and income from multi-jurisdictional arrangements):
 - (b) fixed-rate foreign equity or fixed-rate shares that are—
   - (i) issued by the entity or another member of the New Zealand group; and
   - (ii) held by a person resident in New Zealand:
@@ -52016,6 +52369,8 @@ amount, deduction, excess debt entity, financial arrangement, fixed-rate foreign
 
 - Section FE 15(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 215(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1826803) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 15(1): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 215(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1826803) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 15(1)(a)(ii): amended, on 1 July 2018, by [section 29(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505859) (and see [section 29(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505859) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 15(1)(a)(iii): inserted, on 1 July 2018, by [section 29(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505859) (and see [section 29(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505859) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 15(2) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 215(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1826803) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 15(2): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 215(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1826803) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 15 list of defined terms **fixed-rate foreign equity**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 215(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1826803) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -52039,6 +52394,13 @@ amount, deduction, excess debt entity, financial arrangement, fixed-rate foreign
 - (c) market value, for trading stock that is valued at market value in calculating the person or entity’s income tax liability for the income year, or that of a member of the group; or
 - (d) adjusted tax value of a personal property lease asset at the start of the income year, in the case of a specified lease or a finance lease that is not recognised as an asset under generally accepted accounting practice; or
 - (e) if allowed under generally accepted accounting practice, a combination of the financial statement values and net current values.
+
+**Determining net current value of asset**
+
+(1BAA) For the purpose of subsection (1)(b) and (e), a net current value of an asset must be determined by a valuation of the asset by—
+
+- (a) an independent person who is an expert in the valuation of such assets:
+- (b) an employee, or other person associated with the excess debt entity, with experience in the valuation of assets and using a methodology, assumptions, and data, approved by a person qualified to give a valuation of the asset under paragraph (a).
 
 **Investments to which subsection (1B) applies**
 
@@ -52092,6 +52454,8 @@ adjusted tax value, amount, associated person, attributable FIF income method, C
 
 <details><summary>Amendment history</summary>
 
+- Section FE 16(1BAA) heading: inserted, on 1 July 2018, by [section 30(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505860) (and see [section 30(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505860) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 16(1BAA): inserted, on 1 July 2018, by [section 30(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505860) (and see [section 30(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505860) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 16(1BA) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 111(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736111) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 16(1BA): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 111(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736111) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 16(1B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 216(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400547) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -52123,6 +52487,39 @@ adjusted tax value, amount, associated person, attributable FIF income method, C
 
 </details>
 
+<a id="LMS65792"></a>
+
+#### FE 16B Total group non-debt liabilities
+
+**Meaning for New Zealand group**
+
+(1) In this subpart, for a New Zealand group, **total group non-debt liabilities** for an income year means the total of the outstanding balances of liabilities shown in the financial statements of a natural person, or an excess debt entity, or another member of the New Zealand group, reduced by the total of liabilities shown in the financial statements, each of which is—
+
+- (a) included in the calculation of total group debt under [section FE 15](#DLM1516452):
+- (b) under a financial arrangement, other than an agreement for the sale and purchase of property or services, entered into by a company that is a member of the group with a shareholder that is a member of the group, if the financial arrangement provides funds to the company and—
+  - (i) the funding is provided under an arrangement between shareholders and the amount of the funds provided by each shareholder is proportional to the shareholding of each shareholder at the time:
+  - (ii) the shareholder and associated persons hold 10% or more of the voting interests in the company:
+- (c) a share in a company that is a member of the group held by a shareholder, if—
+  - (i) the share was issued as part of a share issue to shareholders and the number of shares issued to each shareholder was proportional to the shareholding of each shareholder at the time:
+  - (ii) the shareholder and associated persons hold 10% or more of the voting interests in the company:
+- (d) a provision for dividends:
+- (e) a deferred liability of a person for tax if—
+  - (i) the deferred liability arises from a difference between the value shown in the financial statements of the person for an asset and the amount of depreciation loss remaining available to the person for the asset; and
+  - (ii) the deferred liability is for an amount of tax that would not arise if the asset were sold for the value shown in the financial statements; and
+  - (iii) the value shown in the financial statements for the asset is calculated by reference to the amount that the person is allowed as a deduction or depreciation loss for the asset, or on the basis that the asset is non-depreciable or depreciable at a rate of zero.
+
+**Meaning for worldwide group**
+
+(2) In this subpart, for a worldwide group, **total group non-debt liabilities** for an income year means the total of the outstanding balances of liabilities shown in the financial statements of the worldwide group, reduced by the total of liabilities that are included in the total group debt and the total of liabilities under financial arrangements that are removed under [section FE 18(3B)](#DLM1516461) from the measurement of total group debt.
+
+adjusted tax value, agreement for the sale and purchase of property or services, associated person, company, deduction, depreciation loss, dividend, excess debt entity, financial arrangement, financial statements, income year, share, shareholder, tax, total group debt, total group non-debt liabilities, voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section FE 16B: inserted, on 1 July 2018, by [section 31(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505861) (and see [section 31(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505861) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
 ### Debt percentage of worldwide group
 
 <a id="DLM1516459"></a>
@@ -52144,14 +52541,14 @@ company, excess debt entity, generally accepted accounting practice, non-residen
 
 **Standards applying**
 
-(1) The amount of total group debt and the amount of total group assets of the worldwide group of an excess debt entity is calculated—
+(1) The amount of total group debt, the amount of total group assets, and the amount of total group non-debt liabilities of the worldwide group of an excess debt entity are calculated—
 
 - (a) using a standard that is equivalent to generally accepted accounting practice for consistent and non-distorting financial reporting; and
 - (b) in accordance with the financial reporting standards of the country where the worldwide group’s consolidated financial accounts are prepared.
 
 **Date of measurement**
 
-(2) The amount of total group debt and the amount of total group assets of the worldwide group of an excess debt entity for an income year are measured using—
+(2) The amount of total group debt, the amount of total group assets, and the amount of total group non-debt liabilities of the worldwide group of an excess debt entity for an income year are measured using—
 
 - (a) the average amount at the end of each day of the income year; or
 - (b) the average amount at the end of each 3-month period in the income year; or
@@ -52175,8 +52572,14 @@ company, excess debt entity, generally accepted accounting practice, non-residen
   - (i) is a party to the financial arrangement:
   - (ii) guarantees, or provides security for, the performance of obligations under the financial arrangement, if the worldwide group is given by [section FE 3(1)(d)](#DLM1516402) or [FE 31D](#DLM6441801):
   - (iii) provides, or undertakes to provide, funds for the use of a person who agrees to provide funds under the financial arrangement; and
-- (c) the owner has direct ownership interests in a member of the group of 5% or more; and
+- (c) the owner—
+  - (i) has direct ownership interests in a member of the group of 5% or more:
+  - (ii) has made a settlement on a trust, having a trustee who is a member of the group, of 5% or more of the value of total settlements on the trust; and
 - (d) the financial arrangement is not traded on an exchange that would be a recognised exchange if paragraphs (c) to (e) of the definition of **recognised exchange** referred to financial arrangements as well as to shares and options over shares.
+
+**Apportioning residual debt and assets after reduction under section FE 13**
+
+(3C) If the amounts of the total group debt and total group assets are reduced under [section FE 13](#DLM1516446) for the New Zealand group and worldwide group of an excess debt entity, the parts of the reduced amounts that relate to financial arrangements with members of the excess debt entity’s groups and the parts that relate to financial arrangements with persons outside the excess debt entity’s groups are treated as being in the same proportion as the parts of the total group debt and total group assets would be in without the reduction.
 
 **Commissioner’s estimate**
 
@@ -52195,20 +52598,26 @@ company, excess debt entity, generally accepted accounting practice, non-residen
   - (ii) the Commissioner cannot reasonably estimate the debt percentage under subsection (4):
   - (iii) no member of the entity's worldwide group, other than the entity, is not resident in New Zealand.
 
-amount, apply, associated person, Commissioner, deduction, excess debt entity, excess debt outbound company, financial arrangement, generally accepted accounting practice, income year, ownership interest, recognised exchange, resident in New Zealand, settlor, total group assets, total group debt, trustee
+amount, apply, associated person, Commissioner, deduction, excess debt entity, excess debt outbound company, financial arrangement, generally accepted accounting practice, income year, ownership interest, recognised exchange, resident in New Zealand, settlor, total group assets, total group debt, total group non-debt liabilities, trustee
 
 2004 No 35 s [FG 5(2)–(5), (12), (13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section FE 18(1): amended, on 1 July 2018, by [section 32(1)(a)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505866) (and see [section 32(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505866) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 18(1): amended, on 1 July 2018, by [section 32(1)(b)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505866) (and see [section 32(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505866) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 18(1): amended (with effect on 30 June 2009), on 6 October 2009, by [section 217(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400548) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(2) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 217(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400548) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(2): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 217(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400548) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 18(2): amended, on 1 July 2018, by [section 32(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505866) (and see [section 32(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505866) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 18(3) heading: replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 112(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 112(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 112(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 112(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B)(b)(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 174(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391760) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FE 18(3B)(c): replaced, on 1 July 2018, by [section 32(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505866) (and see [section 32(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505866) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 18(3C) heading: inserted, on 1 July 2018, by [section 32(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505866) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 18(3C): inserted, on 1 July 2018, by [section 32(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505866) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 18(4): amended, on 2 June 2016, by [section 45(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516054) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section FE 18(4): amended (with effect on 30 June 2009), on 6 October 2009, by [section 217(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400548) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(5): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 90(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981171) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -52221,6 +52630,7 @@ amount, apply, associated person, Commissioner, deduction, excess debt entity, e
 - Section FE 18 list of defined terms **ownership interest**: inserted, on 1 April 2015, by [section 112(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18 list of defined terms **recognised exchange**: inserted, on 1 April 2015, by [section 112(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18 list of defined terms **settlor**: inserted, on 1 April 2015, by [section 112(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 18 list of defined terms **total group non-debt liabilities**: inserted, on 1 July 2018, by [section 32(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505866) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 18 list of defined terms **trustee**: inserted, on 1 April 2015, by [section 112(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
@@ -52309,7 +52719,8 @@ equity value − adjustments 1 to 11.
   - (iv) that does not give rise to interest expenditure other than as a result of a fluctuation in the value of a currency of a country relative to the value of a currency of another country; and
   - (v) whose value is not included under paragraph (a) or (b); and
   - (vi) that does not relate to a supply of goods or services; and
-- (e) an instrument specified by the Governor-General by Order in Council under [section FE 24](#DLM1516505) as included in equity value, but excluding an instrument specified under that section as not being an item of equity value.
+- (e) an instrument specified by the Governor-General by Order in Council under [section FE 24](#DLM1516505) as included in equity value, but excluding an instrument specified under that section as not being an item of equity value; and
+- (f) the same proportion of the financial value of any arrangement not included in paragraphs (a) to (e) as the proportion of the total interest expenditure under the arrangement in the income year that is denied as a deduction in the income year under [section FH 3](#LMS65823) (Payments under financial instruments producing deduction without income) as an unrecognised amount under section FH 3(2) or under [section FH 7](#LMS65831) or [FH 11](#LMS65839) (which provide for the matching of deductions and income from multi-jurisdictional arrangements).
 
 **Fixed-rate shares**
 
@@ -52408,6 +52819,8 @@ amount, associated person, business, company, comparative value method, cost met
 <details><summary>Amendment history</summary>
 
 - Section FE 21(3)(d)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 218(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(3)(e): amended, on 1 July 2018, by [section 33(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41995) (and see [section 33(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41995) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 21(3)(f): inserted, on 1 July 2018, by [section 33(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41995) (and see [section 33(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41995) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section FE 21(4): amended (with effect on 30 June 2009), on 6 October 2009, by [section 218(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(4B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 218(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(4B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 218(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400549) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -52474,7 +52887,7 @@ amount, attributed CFC income, corresponding income year, FIF income, income, in
 
 (1) A reporting bank must calculate the funding debt of its New Zealand banking group for a tax year using the formula—
 
-(total interest + interest deductions − shares) ÷ days in quarter.
+(total interest + interest deductions − shares − mismatch) ÷ days in quarter.
 
 **Definition of items in formula**
 
@@ -52483,11 +52896,19 @@ amount, attributed CFC income, corresponding income year, FIF income, income, in
 - (a) **total interest** is the financial value of the total interest-bearing debt for the group, measured on the last day of a quarter in the reporting bank’s corresponding income year:
 - (b) **interest deductions** is the financial value not included in paragraph (a) of a financial arrangement in relation to which the group has a deduction for interest to which any of [sections DB 6 to DB 8](#DLM1513584) (which relate to interest expenditure) applies, other than as a consequence of a fluctuation in the value of a currency of a country relative to the value of a currency of another country:
 - (c) **shares** is the financial value of shares included in paragraph (a), measured on the last day of a quarter in the reporting bank’s corresponding income year:
+- (cb) **mismatch** is the same proportion of the financial value of a debt or financial arrangement included in paragraph (a) or (b) as the proportion of the total interest expenditure under the debt or financial arrangement in the income year that is denied as a deduction in the income year under [section FH 3](#LMS65823) (Payments under financial instruments producing deduction without income) as an unrecognised amount under section FH 3(2) or under [section FH 7](#LMS65831) or [FH 11](#LMS65839) (which provide for the matching of deductions and income from multi-jurisdictional arrangements):
 - (d) **days in quarter** is the number of days in a quarter in the reporting bank’s corresponding income year.
 
 corresponding income year, deduction, financial arrangement, financial value, interest, New Zealand banking group, quarter, reporting bank, share, tax year
 
 2004 No 35 s [FG 8B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FE 23(1) formula: amended, on 1 July 2018, by [section 34(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41996) (and see [section 34(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41996) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section FE 23(2)(cb): inserted, on 1 July 2018, by [section 34(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41996) (and see [section 34(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS41996) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
 
 <a id="DLM1516505"></a>
 
@@ -53624,6 +54045,804 @@ amount, balance date, deduction, income year, interest, non-resident passive inc
 <details><summary>Amendment history</summary>
 
 - Section FG 3: inserted, on 30 March 2017, by [section 105(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832447)(and see [section 105(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832447)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="LMS65879"></a>
+
+### Subpart FH Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements
+
+<details><summary>Amendment history</summary>
+
+- Subpart FH: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65818"></a>
+
+#### FH 1 Subpart implements OECD recommendations for domestic law
+
+**Background, scheme, and effect of subpart**
+
+(1) This section and [section FH 2](#LMS65820) are intended to be a guide to the background and general scheme and effect of this subpart.
+
+**OECD recommendations**
+
+(2) This subpart implements recommendations, for the domestic law of countries and territories, that are made by the OECD in the hybrid mismatch report and the branch mismatch report (the **reports**) and are intended to be implemented as rules neutralising certain mismatches—
+
+- (a) arising from arrangements called hybrid mismatch arrangements and branch mismatch arrangements in the reports; and
+- (b) between income assessed and deductions against income or equivalent tax relief allowed for parties to international transactions; and
+- (c) resulting from differences, between the taxation laws of different countries and territories having rights to tax the parties, in the classification of financial arrangements or the tax treatment of entities or branches.
+
+**Recommendations for primary and defensive rules**
+
+(3) If 2 rules are recommended by a report for a situation, the recommended rules are called primary and defensive by the report, which states that the defensive rule should not apply to the situation except if the country or territory in the position to apply the recommended primary rule has not implemented the recommendation.
+
+**Implementation of individual recommendations**
+
+(4) In this subpart,—
+
+- (a) [section FH 3](#LMS65823) implements the primary version of the rule for recommendation 1 of the hybrid mismatch report, called the hybrid financial instrument rule in the report:
+- (b) [section FH 4](#LMS65825) implements the defensive version of the rule for recommendation 1 of the hybrid mismatch report:
+- (c) [section FH 5](#LMS65827) implements the primary version of the rule for recommendation 3 of the hybrid mismatch report, called the disregarded hybrid payments rule in the report, and the rule for recommendation 3 of the branch mismatch report:
+- (d) [section FH 6](#LMS65829) implements the defensive version of the rule for recommendation 3 of the hybrid mismatch report, and a defensive version of the rule for recommendation 3 of the branch mismatch report:
+- (e) [section FH 7](#LMS65831) implements recommendation 4 of the hybrid mismatch report, called the reverse hybrid rule in the report, and recommendation 2 of the branch mismatch report:
+- (f) [section FH 8](#LMS65833) implements the primary version of the rule for recommendation 6 of the hybrid mismatch report, called the deductible hybrid payments rule in the report, and the rule for recommendation 4 of the branch mismatch report:
+- (g) [section FH 9](#LMS65835) implements the defensive version of the rule for recommendation 6 of the hybrid mismatch report, and a defensive version of the rule for recommendation 4 of the branch mismatch report:
+- (h) [section FH 10](#LMS65837) implements recommendation 7 of the hybrid mismatch report, called the dual-resident payer rule in the report:
+- (i) [section FH 11](#LMS65839) implements recommendation 8 of the hybrid mismatch report, called the imported mismatch rule in the report, and recommendation 5 of the branch mismatch report.
+
+**Additional rules**
+
+(5) In addition to the recommended rules,—
+
+- (a) [section FH 12](#LMS65842) provides for the setting off, against amounts called surplus assessable income, of amounts called mismatch amounts that arise under several of the sections and, until set off, represent deductions denied or assessable income derived:
+- (b) [section FH 13](#LMS65844) provides for an election, by a borrower under a financial arrangement to which the section applies, that the financial arrangement be treated as a share issued by the borrower to the lender:
+- (c) [section FH 14](#LMS65846) provides for an irrevocable election, by an owner of a hybrid entity, that the hybrid entity be treated as a company.
+
+**Definitions**
+
+(6) [Section FH 15](#LMS65878) contains definitions for the purpose of the Act of some terms used in the reports and of terms used in the Act that differ from terms used in the reports, including—
+
+- (a) “deducting branch”, which refers to the activities to which the recommendations of the branch mismatch report are intended to apply:
+- (b) “mismatch amount”, which is the amount of a hybrid mismatch or branch mismatch:
+- (c) “mismatch situation”, which is the situation giving rise to a hybrid mismatch or branch mismatch:
+- (d) “surplus assessable income”, which performs the same function as “dual inclusion income” but is defined in a different way.
+
+**Variations of recommendations**
+
+(7) Variations of the implementing provisions from details of the recommendations in the report are intended to assist in the implementation and application of the recommendations.
+
+arrangement, assessable income, deducting branch, deduction, financial arrangement, hybrid entity, hybrid mismatch report, income, mismatch amount, mismatch situation, share, surplus assessable income
+
+<details><summary>Amendment history</summary>
+
+- Section FH 1: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65820"></a>
+
+#### FH 2 Order of application of provisions
+
+**Order of application for sections disallowing deductions**
+
+(1) If more than 1 provision in this subpart may deny an amount of expenditure or loss as a deduction or identify the amount as a mismatch amount in a situation, the provisions are applied in the order given by the sections, which is—
+
+- (a) [section FH 3](#LMS65823):
+- (b) [section FH 5](#LMS65827):
+- (c) [section FH 7](#LMS65831):
+- (d) [section FH 11](#LMS65839):
+- (e) [section FH 8](#LMS65833):
+- (f) [section FH 9](#LMS65835):
+- (g) [section FH 10](#LMS65837).
+
+**Order of application for sections treating receipts as assessable income**
+
+(2) If more than 1 provision in this subpart may identify an amount received as a mismatch amount in a situation, the provisions are applied in the order given by the sections, which is—
+
+- (a) [section FH 4](#LMS65825):
+- (b) [section FH 6](#LMS65829).
+
+amount, loss
+
+<details><summary>Amendment history</summary>
+
+- Section FH 2: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65823"></a>
+
+#### FH 3 Payments under financial instruments producing deduction without income
+
+**When this section applies**
+
+(1) This section applies when a person (the **payer**) is a party to a financial instrument (the **payment instrument**) under which the person makes a payment and—
+
+- (a) the person incurs in an income year an amount that relates to the payment instrument and does not arise from a fluctuation in the value of a currency; and
+- (b) the amount of expenditure incurred in the income year (the **incurred amount**) relating to the payment instrument is allowed as a deduction for the payer in the absence of this section and [sections FH 5](#LMS65827) and [FH 7 to FH 11](#LMS65831); and
+- (c) the taxation law of a country or territory outside New Zealand (the **payee jurisdiction**) treats the payment, when made, as being received by a person or other entity (the **payee**) in the payee jurisdiction; and
+- (d) the payment instrument is or is part of a structured arrangement or the payer is related to the payee when the expenditure is incurred; and
+- (e) the tax treatment by the payee jurisdiction of the payment meets the requirements of subsection (2) or (3).
+
+**Amount not recognised**
+
+(2) The tax treatment of a payment under the payment instrument meets the requirements of this subsection if—
+
+- (a) no country or territory outside New Zealand recognises an amount of the payment (the **unrecognised amount**) as giving rise to ordinary income of the payee under subsection (9); and
+- (b) the unrecognised amount would be recognised by the tax law of the payee jurisdiction as giving rise to ordinary income of the payee under subsection (9) if the classification of the payment or payment instrument were varied and the payee had the usual tax status for a person or entity of the payee’s class.
+
+**Delayed recognition of amount**
+
+(3) The tax treatment of a payment under the payment instrument meets the requirements of this subsection if—
+
+- (a) an amount of the payment is recognised as giving rise to ordinary income of the payee under subsection (9); and
+- (b) the amount is recognised with a timing that does not meet the requirements of subsection (6); and
+- (c) the duration of the financial instrument, including extensions contemplated by the financial instrument, may be more than 3 years.
+
+**Amount of deduction denied**
+
+(4) The payer is denied a deduction for expenditure incurred under the financial instrument equal to the greater of zero and the amount calculated using the formula—
+
+incurred amount × (1 − payee tax ÷ ordinary tax).
+
+**Definition of items in formula**
+
+(5) In the formula in subsection (4),—
+
+- (a) **incurred amount** is the amount of the expenditure incurred by the payer relating to the payment instrument and the payee:
+- (b) **payee tax** is the total of amounts—
+  - (i) calculated by multiplying the amount of the payment that is recognised by the payee jurisdiction as income arising from the payment received by the payee with a timing that meets the requirements of subsection (6) by the rate of tax imposed by the taxation law of the payee jurisdiction on the class of income that the payee is recognised as receiving:
+  - (ii) of income tax imposed by a country or territory outside New Zealand on a person (the **CFC payee**) other than the payee, on an amount of income corresponding to attributed CFC income relating to the payment and attributed to the CFC payee with a timing that meets the requirements of subsection (6) plus the amount of any credit for withholding tax on the payment taken into account in determining the amount of income tax imposed:
+- (c) **ordinary tax** is the amount calculated by multiplying the amount of the income arising from the payment received by the payee by the rate of tax imposed by the taxation law of the payee jurisdiction on ordinary income under subsection (9) received by the payee.
+
+**Timing of recognised income**
+
+(6) The timing of the recognition by a tax jurisdiction of an amount meets the requirements of this subsection if the amount is, or is reasonably expected to be, recognised as being derived—
+
+- (a) over a period of time during which the amount can reasonably be treated as accruing:
+- (b) in an accounting period beginning within 24 months of the end of the income year to which a deduction of the payer for the incurred expenditure would be attributed.
+
+**Effect of delayed recognition**
+
+(7) If an amount of the payment for which a deduction has been denied under subsection (4) is recognised as income of the payee derived at a time not meeting the requirements of subsection (6), the payer is allowed a deduction, when the amount is recognised, equal to the denied deduction.
+
+**Payer deriving income from financial instrument: excluded income**
+
+(8) If a payer that derives income (the **affected income**) in an income year from a financial instrument would, as a consequence of unrecognised amounts under subsection (2) of payments, be denied by subsection (4) a deduction for a fraction (the **affected fraction**) of expenditure incurred by the payer in the income year under the financial instrument, an amount of the payer’s affected income, calculated by multiplying the affected income by the affected fraction, is excluded income of the payer.
+
+**Ordinary income**
+
+(9) An amount of income is ordinary income under this subsection for a country or territory and a person or entity if the income is—
+
+- (a) taxed by the country or territory at the full marginal rate of the person or other entity for the income from financial instruments; and
+- (b) not eligible for an exemption, exclusion, credit, or tax relief, under the laws of the country or territory, other than a credit or tax relief for a withholding tax or similar tax imposed on the amount of the income by the laws of another country or territory.
+
+accounting period, amount, CFC, deduction, excluded income, financial instrument, income, income tax, income year, New Zealand, pay, related, structured arrangement, tax
+
+<details><summary>Amendment history</summary>
+
+- Section FH 3: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2) and (3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65825"></a>
+
+#### FH 4 Receipts under financial instruments producing deduction without income
+
+**When this section applies**
+
+(1) This section applies when a person (the **payee**) receives a payment under a financial instrument (the **payment instrument**) of an amount and—
+
+- (a) the payment would not give rise to assessable income of the payee in the absence of this section and [section FH 6](#LMS65829) or gives rise to assessable income of the payee that would not be allocated to a period meeting the requirements of subsection (7); and
+- (b) the taxation law of a country or territory outside New Zealand (the **payer jurisdiction**) treats the payment as being made under the payment instrument by a person or other entity (the **payer**); and
+- (c) the payer jurisdiction allows the payer or other person or entity to deduct the amount from income or allows an equivalent tax relief for the payment; and
+- (d) the payer jurisdiction does not have hybrid mismatch legislation corresponding to [section FH 3](#LMS65823) and applying to the payment; and
+- (e) the payment instrument is or is part of a structured arrangement or the payer is related to the payee when the expenditure is incurred; and
+- (f) the payment meets the requirements of subsection (2) or (3).
+
+**Amount not recognised**
+
+(2) A payment received by the payee meets the requirements of this subsection if—
+
+- (a) an amount of the payment does not give rise to assessable income of the payee; and
+- (b) the amount would give rise to assessable income of the payee if the classification of the payment or payment instrument were varied.
+
+**Delayed recognition of amount**
+
+(3) A payment received by the payee under a financial instrument meets the requirements of this subsection if—
+
+- (a) the payment gives rise to assessable income of the payee that, in the absence of this section, would be allocated to a period that does not meet the requirements of subsection (7); and
+- (b) the duration of the financial instrument, including extensions contemplated by the financial instrument, may be more than 3 years.
+
+**Assessable income**
+
+(4) The payee derives assessable income from the payment—
+
+- (a) equal to the amount that would be assessable income of the payee if the classification of the payment or payment instrument were varied, for a payment meeting the requirements of subsection (2):
+- (b) allocated under subsection (6).
+
+**Imputation credit not included and not available**
+
+(5) If the payment received by the payee is a replacement payment under a returning share transfer, the amount of an imputation credit attached to the replacement payment is not included in the assessable income under subsection (4) and is not available as a tax credit under [section LE 1](#DLM1518026) (Tax credits for imputation credits).
+
+**Timing of derivation under subsection (4)**
+
+(6) The assessable income under subsection (4) is allocated to the income year in which—
+
+- (a) income from the payment would be derived if the classification of the payment or payment instrument were varied, for a payment meeting the requirements of subsection (2):
+- (b) the payment is received, for a payment meeting the requirements of subsection (3).
+
+**Timing of recognised income**
+
+(7) The period to which an amount of income is allocated meets the requirements of this subsection if the income is, or is reasonably expected to be, derived in an accounting period beginning within 24 months of the end of the accounting period to which a deduction or tax credit of the payer for the incurred expenditure is attributed.
+
+accounting period, amount, assessable income, financial instrument, hybrid mismatch legislation, imputation credit, income, income year, pay, related, replacement payment, returning share transfer, structured arrangement, tax credit
+
+<details><summary>Amendment history</summary>
+
+- Section FH 4: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2) and (3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65827"></a>
+
+#### FH 5 Payments by New Zealand resident or New Zealand deducting branch producing deduction without income
+
+**When this section applies**
+
+(1) This section applies when a person or entity (the **payer**) incurs an amount of expenditure in an income year relating to a payment to another person and meeting the requirements of subsection (2), or incurs in an income year a charge meeting the requirements of subsection (3), and—
+
+- (a) the payment or charge is not assessable income of the person who receives the payment or benefits from the charge; and
+- (b) the amount or charge would be allowed as a deduction in the income year for the payer in the absence of this section and [sections FH 7 to FH 11](#LMS65831); and
+- (c) the taxation law of a country or territory outside New Zealand (the **payee jurisdiction**)—
+  - (i) treats the payment or charge as not being received by a person or entity in the payee jurisdiction, because of the tax status of the payer; and
+  - (ii) would treat the payment or charge as being received by a person or other entity (the **payee**) in the payee jurisdiction, if the tax status of the payer were different; and
+- (d) no country or territory outside New Zealand and the payee jurisdiction imposes tax on the payment or charge under taxation law that includes rules corresponding to the CFC rules and recognises the payment as the equivalent of attributed CFC income of a person in the same control group as the payee.
+
+**Expenditure relating to payment made under structured arrangement or to member of payer’s control group**
+
+(2) Expenditure relating to a payment by a payer that is a New Zealand resident, or a New Zealand deducting branch of a non-resident, to a payee meets the requirement of this subsection if—
+
+- (a) the payee is a non-resident; and
+- (b) the payment is made under a structured arrangement or, when the expenditure is incurred, the payer is in a control group with the payee or is the same person as the payee.
+
+**Charge by non-resident to New Zealand deducting branch**
+
+(3) A charge of an amount meets the requirements of this subsection if the amount—
+
+- (a) is charged by a non-resident to a New Zealand deducting branch of the non-resident; and
+- (b) represents amounts, relating to the activities outside New Zealand of the non-resident, allocated to the deducting branch; and
+- (c) is not determined by reference to the amount of a payment by the non-resident, or a member of the same control group as the non-resident, to a person other than the non-resident and the members of the control group; and
+- (d) exceeds expenditure or loss, incurred by the non-resident or a member of the same control group as the non-resident, that—
+  - (i) belongs to a category of expenditure or loss equivalent to the category to which the charge belongs; and
+  - (ii) is the reference by which the amount of the charge is determined.
+
+**Mismatch amount**
+
+(4) The payer is denied a deduction for the expenditure or for the amount of the charge that exceeds the expenditure or loss referred to in subsection (3)(d).
+
+**Deductions denied for mismatch amounts until offset**
+
+(5) The expenditure or loss for which a deduction is denied under subsection (4) is a mismatch amount from a mismatch situation until the mismatch amount is set off under [section FH 12](#LMS65842) against surplus assessable income under that section from the mismatch situation.
+
+amount, attributed CFC income, CFC, control group, deducting branch, deduction, financial instrument, loss, mismatch amount, New Zealand, New Zealand resident, non-resident, pay, structured arrangement
+
+<details><summary>Amendment history</summary>
+
+- Section FH 5: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65829"></a>
+
+#### FH 6 Receipts from non-resident or foreign deducting branch producing deduction without income
+
+**When this section applies**
+
+(1) This section applies when a non-resident, or foreign deducting branch of a New Zealand resident, (the **payer**) is treated by the taxation law of a country or territory outside New Zealand (the **payer jurisdiction**) as making a payment in an income year to a person or other entity (the **payee**) in New Zealand and meeting the requirements of subsection (2), or incurring a charge in the income year meeting the requirements of subsection (3), and—
+
+- (a) the payment or charge would not give rise to assessable income of the payee in the income year in the absence of this section; and
+- (b) the payer jurisdiction allows the payer or other person or entity to deduct an amount of the payment or charge against income or allows an equivalent tax relief for the payment; and
+- (c) the payer jurisdiction does not have hybrid mismatch legislation corresponding to [section FH 5](#LMS65827) that applies to the payment or charge and to the payer at any time in the income year; and
+- (d) the payment or charge would give rise to assessable income of the payee in the income year if the payer and payee were persons and separate or if the tax status of the payer were different.
+
+**Expenditure relating to payment made under structured arrangement or to member of payer’s control group**
+
+(2) Expenditure relating to a payment by a payer that is not a New Zealand resident, or is a foreign deducting branch of a New Zealand resident, to a payee meets the requirement of this subsection if—
+
+- (a) the payee is a New Zealand resident; and
+- (b) the payment is made under a structured arrangement or, when the expenditure is incurred, the payer is in a control group with the payee or is the same person as the payee.
+
+**Charge by New Zealand resident to a foreign deducting branch**
+
+(3) For the purposes of subsection (1), the amount of a charge treated by the payer jurisdiction as being required by a New Zealand resident from a foreign deducting branch of the New Zealand resident is equal to the amount that—
+
+- (a) represents amounts, relating to the activities of the New Zealand resident in New Zealand, allocated to the deducting branch; and
+- (b) is not determined by reference to the amount of a payment by the New Zealand resident, or a member of the same control group as the New Zealand resident, to a person other than the New Zealand resident and the members of the control group; and
+- (c) exceeds expenditure or loss incurred by the New Zealand resident, or a member of the same control group as the New Zealand resident, that—
+  - (i) belongs to a category of expenditure or loss equivalent to the category to which the charge belongs; and
+  - (ii) is the reference by which the amount of the charge is determined.
+
+**Assessable income**
+
+(4) The payee derives assessable income from the payment or charge equal to the greater of zero and the amount that would be assessable income of the payee, if the payer and payee were persons and separate or if the tax status of the payer were different.
+
+**Timing of derivation under subsection (4)**
+
+(5) The assessable income under subsection (4) is allocated to the income year in which the payment would be derived if the payer and payee were persons and separate or if the tax status of the payer were different.
+
+**Mismatch amounts**
+
+(6) An amount that is treated as assessable income under subsection (4) for a payee and a tax year is a mismatch amount of the payee for the tax year and the mismatch situation until the mismatch amount is set off under [section FH 12](#LMS65842) against surplus assessable income under that section from the mismatch situation.
+
+**New Zealand resident becoming affected**
+
+(7) A mismatch amount under subsection (6) is not available to be carried forward beyond a time (the **transition time**) if the payer jurisdiction introduces from the transition time hybrid mismatch legislation corresponding to [section FH 5](#LMS65827) and applying to expenditure of the hybrid entity or foreign resident to which this section applies.
+
+amount, arrangement, assessable income, company, control group, deducting branch, deduction, hybrid mismatch legislation, income, mismatch amount, New Zealand, New Zealand resident, non-resident, structured arrangement
+
+<details><summary>Amendment history</summary>
+
+- Section FH 6: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65831"></a>
+
+#### FH 7 Payments to person outside New Zealand producing deduction without income
+
+**When this section applies**
+
+(1) This section applies when a person (the **payer**) incurs an amount of expenditure (the **incurred amount**) in an income year relating to an amount of a payment to a person (the **payee**) that exists under the law of a country or territory outside New Zealand (the **payee jurisdiction**) and—
+
+- (a) the incurred amount would be allowed as a deduction for the payer in the absence of this section and [sections FH 8 to FH 11](#LMS65833); and
+- (b) under the taxation law of the payee jurisdiction, the amount is treated as being—
+  - (i) received in a country or territory outside the payee jurisdiction:
+  - (ii) income of a person who is in the same control group as the payer; and
+- (c) the payment is made under a structured arrangement or the payer is in the same control group as the payee when the expenditure is incurred; and
+- (d) under the taxation law of the countries and territories outside New Zealand, the amount received by the payee is not subject to taxation as income and is not recognised as CFC attributed income, or the equivalent of attributed CFC income, of a person in the same control group as the payee; and
+- (e) an equivalent payment by the payer would have been subject to taxation—
+  - (i) as income of the payee, under the taxation law of the payee jurisdiction if the equivalent payment were treated as being received by the payee in the payee jurisdiction:
+  - (ii) as income of a person who is in the same control group as the payer, under the taxation law of a country or territory, outside New Zealand and the payee jurisdiction, if the equivalent payment were treated as being received by the person in that country or territory.
+
+**Amount of deduction denied**
+
+(2) The payer is denied a deduction for the incurred amount and, if the payment is made under a financial instrument denominated in the currency of a country or territory other than New Zealand, for amounts arising from a fluctuation in the value of the currency in relation to New Zealand currency.
+
+amount, CFC, control group, deduction, financial instrument, income, New Zealand, pay, structured arrangement
+
+<details><summary>Amendment history</summary>
+
+- Section FH 7: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65833"></a>
+
+#### FH 8 Expenditure or loss through hybrid entity or foreign deducting branch producing double deduction without double income
+
+**When this section applies**
+
+(1) This section applies for a New Zealand resident and an income year when the New Zealand resident is related to a hybrid entity existing under the law of a country or territory outside New Zealand, or has a deducting branch in such a country or territory, and—
+
+- (a) the taxation law of the country or territory allows expenditure or loss of the hybrid entity, or of the New Zealand resident attributed to the deducting branch, in the income year to be set off against income of another person or entity; and
+- (b) the income of the other person or entity, other than from a source in New Zealand, is not assessable income.
+
+**Deduction denied for expenditure or loss**
+
+(2) The New Zealand resident is denied a deduction for the amount of expenditure or loss incurred for the income year that—
+
+- (a) is attributed to the hybrid entity or deducting branch; and
+- (b) would, in the absence of this section and [sections FH 9](#LMS65835) and [FH 10](#LMS65837), be allowed as a deduction in the income year corresponding to the tax year.
+
+**Mismatch amounts**
+
+(3) A deduction denied under subsection (2) is a mismatch amount from a mismatch situation until the mismatch amount is set off under [section FH 12](#LMS65842) against surplus assessable income under that section from the mismatch situation.
+
+**New Zealand resident becoming affected**
+
+(4) Subsection (5) applies to a person who is a New Zealand resident and becomes liable to be denied deductions under subsection (1) at a time (the **transition time**) when—
+
+- (a) in a period ending with the transition time (the **unaffected period**), the person is related to a hybrid entity, or has a deducting branch, that exists under the law of a country or territory outside New Zealand but the person is not liable to be denied deductions under subsections (1) and (2); and
+- (b) the taxation law of the country or territory allows expenditure or loss of the hybrid entity, or of the New Zealand resident attributed to the deducting branch, during the unaffected period to be set off against income that is not assessable income and arises at or after the transition time.
+
+**Assessable income**
+
+(5) The person derives, at the transition time, assessable income equal to the amount of net loss, calculated for the person and the hybrid entity or deducting branch and the unaffected period as if the person’s income from the hybrid entity or deducting branch were schedular income.
+
+**Mismatch amounts**
+
+(6) An amount that is treated as assessable income under subsection (5) for a person and a tax year is a mismatch amount of the person for the tax year and the mismatch situation until the mismatch amount is set off under [section FH 12](#LMS65842) against surplus assessable income under that section from the mismatch situation.
+
+amount, assessable income, deducting branch, deduction, hybrid entity, income, income year, loss, mismatch amount, mismatch situation, New Zealand, New Zealand resident, ring-fenced tax loss, source in New Zealand, surplus assessable income, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section FH 8: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65835"></a>
+
+#### FH 9 Expenditure or loss of hybrid entity, or non-resident through deducting branch, producing double deduction without double income
+
+**When this section applies**
+
+(1) This section applies when a resident (the **foreign resident**) in a country or territory outside New Zealand (the **foreign jurisdiction**) is in the same control group as a hybrid entity resident in New Zealand, or has a deducting branch in New Zealand, if—
+
+- (a) expenditure or loss of the hybrid entity, or of the foreign resident attributed to the deducting branch, would be allowed as a deduction in an income year in the absence of this section and [section FH 10](#LMS65837); and
+- (b) the taxation law of a country or territory outside New Zealand allows expenditure of the hybrid entity or attributed to the deducting branch to be deducted in the income year against income of the foreign resident; and
+- (c) the foreign jurisdiction does not have hybrid mismatch legislation corresponding to [section FH 8](#LMS65833) and applying at any time in the income year to expenditure of the hybrid entity or foreign resident referred to in paragraph (b).
+
+**Deductions denied**
+
+(2) The hybrid entity or foreign resident is denied a deduction for the amount of expenditure or loss that—
+
+- (a) is incurred by the hybrid entity or attributed to the deducting branch in the income year corresponding to the tax year; and
+- (b) would, in the absence of this section, be allowed as a deduction.
+
+**Mismatch amounts**
+
+(3) The amount of a deduction denied under subsection (2) is a mismatch amount for the hybrid entity or foreign resident until the mismatch amount is set off under [section FH 12](#LMS65842) against surplus assessable income under that section for the hybrid entity or foreign resident.
+
+**New Zealand resident becoming affected**
+
+(4) A mismatch amount under subsection (3) is not available to be carried forward beyond a time (the **transition time**) if the foreign jurisdiction introduces from the transition time hybrid mismatch legislation corresponding to [section FH 8](#LMS65833) and applying to expenditure of the hybrid entity or foreign resident to which this section applies.
+
+amount, control group, deducting branch, deduction, hybrid entity, income, income year, hybrid mismatch legislation, loss, mismatch amount, New Zealand, resident in New Zealand, surplus assessable income, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section FH 9: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65837"></a>
+
+#### FH 10 Expenditure or loss of dual resident company producing double deduction without double income
+
+**When this section applies**
+
+(1) This section applies for a company that is a New Zealand resident (the **dual resident**) and under the taxation law of another country or territory outside New Zealand (the **dual tax jurisdiction**) is liable to income tax in the dual tax jurisdiction through domicile, residence, or place of incorporation.
+
+**Deduction denied for expenditure**
+
+(2) The dual resident is denied a deduction for the amount of expenditure that would, in the absence of this section, be allowed as a deduction in the income year.
+
+**Mismatch amount**
+
+(3) A deduction that is denied under subsection (2) is a mismatch amount from a mismatch situation until the mismatch amount is set off under [section FH 12](#LMS65842) against surplus assessable income under that section from the mismatch situation.
+
+amount, assessable income, company, deduction, hybrid entity, income, income tax, income year, New Zealand, New Zealand resident, ring-fenced tax loss, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section FH 10: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65839"></a>
+
+#### FH 11 Residents, or non-residents with deducting branches, having expenditure funding overseas hybrid mismatches
+
+**When this section applies**
+
+(1) This section applies for a New Zealand resident, or a non-resident with a deducting branch in New Zealand (the **funder**), and an income year when the funder makes a payment to a person in a country or territory outside New Zealand that does not have hybrid mismatch legislation corresponding to this subpart and—
+
+- (a) the payment provides funds, directly or indirectly, for a payment (the **funded payment**) from a person or other entity (the **payer**) in a country or territory outside New Zealand (the **payer jurisdiction**) to a person or other entity (the **payee**), in the same or another country or territory outside New Zealand (the **payee jurisdiction**); and
+- (b) the expenditure on the payment would be allowed as a deduction for the funder in the absence of this section and [sections FH 8 to FH 10](#LMS65833); and
+- (c) the payment is made under a structured arrangement giving rise to the hybrid mismatch referred to in paragraph (d) or the funder and the payer, when the expenditure is incurred, are members of a control group; and
+- (d) the funded payment gives rise to a hybrid mismatch; and
+- (e) the payer jurisdiction and the payee jurisdiction do not have hybrid mismatch legislation that counteracts the hybrid mismatch.
+
+**Deduction denied for expenditure funding hybrid mismatch**
+
+(2) The funder is denied a deduction in a tax year for an amount that is given by—
+
+- (a) subsection (3), if the payment is made under a structured arrangement giving rise to the hybrid mismatch; or
+- (b) subsection (4), if paragraph (a) does not apply.
+
+**Amount denied for payment under structured arrangement**
+
+(3) Under this subsection, the amount of the denial is the lesser of—
+
+- (a) the amount of the deduction that would be allowed for the payment in the absence of this section and [sections FH 8 to FH 10](#LMS65833):
+- (b) the amount of the funded payment that, if hybrid mismatch legislation were applied by the payer jurisdiction, would be disallowed as a deduction against income or equivalent tax relief.
+
+**Amount denied for other payment**
+
+(4) Under this subsection, the amount of the denial is the amount of the payment that can fairly and reasonably be treated as providing funds for the funded payment.
+
+**Identifying resulting payment**
+
+(5) The amount described in subsection (4) is determined consistently with the approach described in chapter 8 of the hybrid mismatch report.
+
+amount, control group, deducting branch, deduction, hybrid mismatch, hybrid mismatch legislation, hybrid mismatch report, New Zealand, New Zealand resident, non-resident, pay, structured arrangement, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section FH 11: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2) and (4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65842"></a>
+
+#### FH 12 Offset of mismatch amounts against surplus assessable income
+
+**When this section applies**
+
+(1) This section applies when a person has a mismatch amount under [sections FH 5](#LMS65827), [FH 6](#LMS65829), and [FH 8 to FH 10](#LMS65833) from a mismatch situation for an income year.
+
+**Offset against surplus assessable income**
+
+(2) The total of mismatch amounts from the mismatch situation for the income year are set off against the person’s total surplus assessable income from the mismatch situation under subsection (3).
+
+**Surplus assessable income**
+
+(3) The person has an amount of surplus assessable income, for the mismatch situation and the income year, equal to the greater of zero and the amount calculated using the formula—
+
+earlier + assessable + exempt − unrecognised − protected − deductions + status.
+
+**Definition of items in formula**
+
+(4) In the formula,—
+
+- (a) **earlier** is the amount of surplus assessable income for the person from the mismatch situation carried forward to the tax year corresponding to the income year from earlier tax years:
+- (b) **assessable** is the amount of assessable income derived from the mismatch situation by the person in the income year:
+- (c) **exempt** is zero, except for a person that is a hybrid entity resident in New Zealand and owned by a non-resident, for which it is the amount of income of the hybrid entity that—
+  - (i) is exempt income under [section CW 10](#DLM1513148) (Dividend within New Zealand wholly-owned group); and
+  - (ii) for an owner of the hybrid entity, is income subject to tax under the taxation law of another country or territory without a credit for tax, other than a withholding tax on the dividend, paid by the person paying the dividend:
+- (d) **unrecognised** is the amount of the assessable income of the person from the mismatch situation for the income year that is not subject to tax under the taxation law of the foreign jurisdiction because of the residence of another person, who is not another owner, or because of the source of the income:
+- (e) **protected** is the amount of taxable income for which the income tax liability of the person would equal foreign tax credits under [subpart LJ](#DLM1518099) (Tax credits for foreign income tax) allowed for the assessable income from the mismatch situation for the income year:
+- (f) **deductions** is the amount of deductions allowed for expenditure incurred by the person in the income year in deriving assessable income from the mismatch situation, not including expenditure giving rise to mismatch amounts:
+- (g) **status** is the amount of expenditure on a payment by the person to a payee in New Zealand that is a mismatch amount under [section FH 9](#LMS65835) and that is not allowed to be deducted against income by the tax law of a country or territory outside New Zealand because of the tax status of the person and the payee.
+
+**Mismatch receipt set off against surplus assessable income from later tax year**
+
+(5) If a mismatch amount from a mismatch situation for a person is set off under subsection (2) or (10) in the tax year corresponding to an income year against an amount of surplus assessable income of the person from the mismatch situation, the person has a deduction for the income year equal to the amount of the offset.
+
+**Mismatch amounts carried forward**
+
+(6) If a mismatch amount from a mismatch situation is not an offset in the tax year corresponding to an income year, the remaining amount is carried forward to the next tax year if it meets the requirements of subsection (8) for that tax year.
+
+**Surplus assessable income carried forward**
+
+(7) If an amount of surplus assessable income from a mismatch situation is not an offset under subsection (2) or (10) in an income year,—
+
+- (a) the amount is reduced by the amount of corresponding income, that is recognised and taxed as income arising from the mismatch situation by the taxation law of a foreign country or territory, for which the income tax liability of the person would equal credits, equivalent to foreign tax credits under [subpart LJ](#DLM1518099), allowed by the foreign country or territory for the income from the mismatch situation for the income year; and
+- (b) the amount remaining is carried forward to the next income year if it meets the requirements of subsection (8) for that income year.
+
+**Continuity requirement for carrying forward amounts**
+
+(8) A mismatch amount, or surplus assessable income, from a mismatch situation may be carried forward to a tax year corresponding to an income year (the **carry year**) if, for the tax year in which the amount arises (the **initial year**) and the carry year, a tax loss of the person could be carried forward under [Part I](#DLM1517683) (Treatment of tax losses) from the initial year to the carry year in the absence of offsets.
+
+**Mismatch amounts under section FH 8(3)**
+
+(9) A mismatch amount under [section FH 8(3)](#LMS65833) that is available to be carried forward from a tax year corresponding to an income year is included as a tax loss component of the New Zealand resident for the next tax year (the **release year**) if—
+
+- (a) the hybrid entity, or the New Zealand resident with the deducting branch to which the mismatch amount is attributed, ceases to exist before the end of the income year corresponding to the release year; and
+- (b) expenditure or loss of the hybrid entity, or of the New Zealand resident attributed to the deducting branch, has not been set off under the taxation law of a country or territory outside New Zealand against income, for the income year in which the mismatch amount arose or for a later income year, that is not assessable income of a person or entity.
+
+**Offset of mismatch amount against surplus assessable income of group company**
+
+(10) A company (the **offset company**) resident in New Zealand may set off in an income year a mismatch amount from a mismatch situation against surplus assessable income of another company (the **group company**) resident in New Zealand from another mismatch situation (the **income situation**) if—
+
+- (a) the companies are in the same wholly-owned group when the mismatch amount and the surplus assessable income arise; and
+- (b) the mismatch amount and the surplus assessable income are available after each of the companies has all offsets permitted for the income year of amounts arising from the mismatch situation in which the company is involved; and
+- (c) the offset would be permitted if the offset company were substituted for the group company in the income situation.
+
+amount, assessable income, deducting branch, deductions, exempt income, foreign tax, hybrid entity, income year, loss, mismatch amount, mismatch situation, New Zealand resident, non-resident, resident in New Zealand, surplus assessable income, tax, tax loss, tax loss component, tax year, taxable income
+
+<details><summary>Amendment history</summary>
+
+- Section FH 12: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65844"></a>
+
+#### FH 13 Election by borrower under financial arrangement
+
+**Who may make election**
+
+(1) A person who is a borrower under a financial arrangement may make an election under this section if a payment by the person to the lender under the financial arrangement would be an unrecognised amount under [section FH 3(2)](#LMS65823) and denied as a deduction under section FH 3.
+
+**Treatment of financial arrangement after election**
+
+(2) The result of an election by the person is that, while the person is eligible to make an election, the financial arrangement is, for all purposes of the Act, a share held by the lender in the person.
+
+**Notification of election**
+
+(3) The person must notify the Commissioner of the election, specifying the date on which the election is effective, which must be on or after the date of the notice.
+
+**Transitional treatment of financial arrangement**
+
+(4) On the date on which the election is effective, the person is treated as—
+
+- (a) paying the lender under the financial arrangement the amount owing under the loan (the **repayment amount**); and
+- (b) receiving the repayment amount, reduced by any withholding tax, from the lender as the subscription for a non-participating redeemable share.
+
+**Expiry of election**
+
+(5) When the person ceases to be eligible to make an election for the financial arrangement because a deduction would not be denied under [section FH 3](#LMS65823) for a payment of interest under the financial arrangement, the person is treated as—
+
+- (a) paying to the lender the amount owing under the loan as a payment for cancellation of a non-participating redeemable share; and
+- (b) receiving, as a loan under the financial arrangement, from the lender the amount referred to in paragraph (a), reduced by any withholding tax.
+
+**NRWT rules**
+
+(6) The NRWT rules apply to the amount of the payment under subsections (4)(a) and (5)(a).
+
+amount, deduction, financial arrangement, loan, non-participating redeemable share, notify, NRWT rules, pay, share
+
+<details><summary>Amendment history</summary>
+
+- Section FH 13: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65846"></a>
+
+#### FH 14 Irrevocable election by owner of hybrid entity
+
+**Who may make election**
+
+(1) A New Zealand resident (the **owner**) who has, or is a member of a wholly-owned group that has, all the ownership interests in a hybrid entity may make an election under this section if the hybrid entity—
+
+- (a) is treated by the taxation law of a country or territory outside New Zealand (the **foreign jurisdiction**) as being resident in the foreign jurisdiction; and
+- (b) is wholly owned by the owner or the owner’s wholly-owned group on the date on which the Taxation (Neutralising Base Erosion and Profit Shifting) Bill is introduced.
+
+**Treatment of hybrid entity after election**
+
+(2) The result of an election by the owner is that the hybrid entity is, for all purposes of the Act for the owner, a company immediately after the sale referred to in subsection (5)(a)(i).
+
+**Notification of election**
+
+(3) The owner must notify the Commissioner of the election before the due date for the return of income for the first income year in which the hybrid mismatch legislation applies to the owner.
+
+**When election effective**
+
+(4) The election is effective for the period consisting of the first income year in which the hybrid mismatch legislation applies to an owner and later income years.
+
+**Transitional treatment of hybrid entity**
+
+(5) For the period for which the election is effective, the hybrid entity is treated as—
+
+- (a) at the beginning of the period,—
+  - (i) selling the undertaking of the hybrid entity at market value; and
+  - (ii) buying the undertaking as a company (the **new subsidiary**), in which the owner has ownership interests, that is resident in the foreign jurisdiction; and
+- (b) during the period, making as a company each distribution to the owner.
+
+**Total available subscribed capital**
+
+(6) The total available subscribed capital of the new subsidiary is the amount by which the market value of the assets acquired by the new subsidiary exceeds the market value of the liabilities assumed by the new subsidiary.
+
+**Election irrevocable**
+
+(7) An election under this section for a hybrid entity is irrevocable.
+
+available subscribed capital, company, hybrid entity, hybrid mismatch legislation, income year, market value, New Zealand, New Zealand resident, notify, return of income, wholly-owned group
+
+<details><summary>Amendment history</summary>
+
+- Section FH 14: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS65878"></a>
+
+#### FH 15 Definitions
+
+**Definitions**
+
+(1) In this Act,—
+
+**act together**, for 2 persons (the **holders**) that each have rights or interests (the **rights and interests**) in a person or other entity and for the ownership or control of the rights and interests, means—
+
+- (a) the holders are associated under [section YB 4](#DLM1523005) (Two relatives):
+- (b) a holder typically acts in the way preferred by the other holder, because of the other holder’s preference:
+- (c) the holders have entered into an arrangement that has an effect on the value or control of the rights or interests that is more than incidental and does not arise from a restriction on the sale of the rights or interests:
+- (d) the actions of the holders relating to the interests are legally controlled, are typically controlled, or are expected to be controlled, by a third person or group of persons (the **co-ordinator**) that does not meet the requirements of subsection (2):
+- (e) the holders and a co-ordinator that does not meet the requirements of subsection (2) enter an arrangement affecting the ownership or control of the rights and interests and having an effect on the value or control of the rights and interests that is more than incidental:
+- (f) the holders agree with a co-ordinator that does not meet the requirements of subsection (2) that the co-ordinator can act on behalf of the holders in relation to the rights and interests
+
+**branch mismatch report** means the report OECD (2017), *Neutralising the Effects of Branch Mismatch Arrangements, Action 2: Inclusive Framework on BEPS*, OECD/G20 Base Erosion and Profit Shifting Project, OECD Publishing, Paris
+
+**control group** means a group of persons in which, for each member and each other member,—
+
+- (a) the members are—
+  - (i) consolidated, or required to be consolidated, for accounting purposes:
+  - (ii) members of a group of companies for which an applicable financial reporting standard requires the preparation of group financial statements for an accounting period:
+- (b) the members are companies that are associated under [section YB 2](#DLM1523001) (Two companies):
+- (c) 1 of the members is a company and the other person has, or is a member of a group of persons acting together that has,—
+  - (i) a voting interest in the company of 50% or more, applying the general aggregation rule in [section YB 3(3)](#DLM1523003):
+  - (ii) if a market value circumstance exists for the company, a market value interest in the company of 50% or more, applying the general aggregation rule in [section YB 3(3)](#DLM1523003):
+- (d) the members are associated under [section YB 4](#DLM1523005) (Two relatives):
+- (e) the members are associated under [sections YB 5 to YB 11](#DLM1523008) (which relate to a trustee or settlor of a trust):
+- (f) 1 of the members is a partnership, or is a limited partnership, and the other member,—
+  - (i) if the partnership is a limited partnership, is a general partner or is a limited partner that has a partnership share of more than 50% in a right, obligation, or other property, status, or thing of the limited partnership, applying the general aggregation rule in [section YB 12(3)](#DLM1523022) (Partnership and partner):
+  - (ii) if the partnership is not a limited partnership, is a partner that has a partnership share of more than 50% in a right, obligation, or other property, status, or thing of the partnership, applying the general aggregation rule in [section YB 12(3)](#DLM1523022):
+- (g) 1 of the members, or a group consisting of 1 of the members and persons that are related to or act together with that member, effectively controls the other member:
+- (h) a person or group of persons, together with persons who are related to or act together with the person or a person in the group, effectively controls each of the 2 members
+
+**deducting branch**, for a person, means a branch, permanent establishment, or other activity, of the person in a country or territory, such that expenditure or loss attributed by the person to the branch, permanent establishment, or activity is recognised by the tax law of the country or territory as giving rise to a deduction against income of the person or other tax relief
+
+**entity** means a person, or a relationship that is treated as a person by the tax law of a country or territory outside New Zealand
+
+**financial instrument** means—
+
+- (a) a financial arrangement:
+- (b) a share:
+- (c) an annuity:
+- (d) a farm-out arrangement:
+- (e) a share-lending arrangement:
+- (f) a loan in New Zealand currency described in [section EW 5(10)](#DLM1515242) (What is an excepted financial arrangement?)
+
+**hybrid entity**, for 2 countries or territories, means a person or other entity that is—
+
+- (a) recognised in 1 of the countries or territories (the **resident jurisdiction**) as being a resident of the resident jurisdiction and subject to taxation under the taxation law of the resident jurisdiction; and
+- (b) not recognised in the other country or territory (the **overseas jurisdiction**) as being a person, or other entity, subject to taxation under the taxation law of the overseas jurisdiction in relation to income with a source in the overseas jurisdiction
+
+**hybrid mismatch**, for a payment by a payer in a country or territory (the **payer jurisdiction**) to a payee in another country or territory (the **payee jurisdiction**), means a deduction for an amount of the payment if, in the absence of hybrid mismatch legislation,—
+
+- (a) under the taxation law of—
+  - (i) the payer jurisdiction, the amount is taken into account as a deduction against income or equivalent tax relief in calculating the income of the payer subject to tax; and
+  - (ii) the payee jurisdiction, the amount is not recognised as ordinary income of a person or other entity within a reasonable period of time:
+- (b) under the taxation law of—
+  - (i) the payer jurisdiction, the amount is taken into account as a deduction against income or equivalent tax relief in calculating the income of the payer subject to tax; and
+  - (ii) a jurisdiction other than the payer jurisdiction, the amount is taken into account as a deduction against income or equivalent tax relief in calculating the income of the payer subject to tax
+
+**hybrid mismatch legislation** means—
+
+- (a) this subpart:
+- (b) legislation of a country or territory outside New Zealand having an intended effect corresponding to the effect of a provision in this subpart
+
+**hybrid mismatch report** means the publication OECD (2015), *Neutralising the Effects of Hybrid Mismatch Arrangements, Action 2 – 2015 Final Report*, OECD/G20 Base Erosion and Profit Shifting Project, OECD Publishing, Paris
+
+**mismatch amount** means an amount, arising from a mismatch situation under a provision of this subpart, for which a deduction is allowed under [section FH 12](#LMS65842) when the amount is set off in a tax year against an amount of surplus assessable income
+
+**mismatch situation** means a situation in which differences between the taxation law of New Zealand and the taxation law of another country or territory in the tax treatment of entities or deducting branches give rise to adjustments to deductions or income under [sections FH 5](#LMS65827), [FH 6](#LMS65829), [FH 8](#LMS65833), [FH 9](#LMS65835), or [FH 10](#LMS65837)
+
+**related**, for 2 persons, means a relationship under which—
+
+- (a) the 2 persons are companies—
+  - (i) that are associated under [section YB 2](#DLM1523001) (Two companies):
+  - (ii) for which a group of persons exists whose total voting interests in each company, determined under [section YB 2](#DLM1523001), are 25% or more:
+  - (iii) if a market value circumstance exists for either company, for which a group of persons exists whose total market value interests in each company, determined under [section YB 2](#DLM1523001), are 25% or more:
+- (b) 1 of the persons is a company and the other person is not a company and the 2 persons are associated under [section YB 3](#DLM1523003) (Company and person other than company):
+- (c) the 2 persons are associated under [section YB 4](#DLM1523005) (Two relatives):
+- (d) the 2 persons are associated under [sections YB 5 to YB 11](#DLM1523008) (which relate to a trustee or settlor of a trust):
+- (e) 1 of the persons is a limited partnership and the other person is a general partner, or is a limited partner and the 2 persons are associated under [section YB 12](#DLM1523022) (Partnership and partner):
+- (f) 1 of the persons is a partnership and the other person is a partner and the 2 persons would be associated under [section YB 12(2)](#DLM1523022) if the partnership were a limited partnership and the partner were a limited partner:
+- (g) 1 of the persons, or a group consisting of the person and persons who act together with the person, controls the other person:
+- (h) a person or group of persons, together with persons who are related to or act together with the person or a person in the group, controls each of the persons
+
+**structured arrangement**, for a person, means an arrangement to which the person or a member of the person’s control group is a party—
+
+- (a) for which—
+  - (i) a transaction under or involving the arrangement has a price that assumes the existence of a hybrid mismatch:
+  - (ii) the facts or circumstances indicate that the arrangement is intended to rely on or produce a hybrid mismatch; and
+- (b) under which the person, or a member of the person’s control group, can reasonably be expected to be aware of—
+  - (i) a tax benefit for the person that arises from the hybrid mismatch:
+  - (ii) the existence of the hybrid mismatch
+
+**surplus assessable income** means an amount, arising from a mismatch situation and determined under [section FH 12](#LMS65842), against which a mismatch amount from the mismatch situation may be set off under section FH 12.
+
+**Exception to test for acting together**
+
+(2) A co-ordinator meets the requirements of this subsection for rights or interests in a person or entity held separately by 2 holders if—
+
+- (a) the co-ordinator manages an investment fund through which 1 of the holders has the holder’s rights or interests in the person or entity; and
+- (b) the co-ordinator manages another investment fund through which the other holder has the holder’s rights or interests in the person or entity; and
+- (c) the 2 funds do not act together in relation to the rights and interests of the holders.
+
+accounting period, act together, arrangement, associated, branch mismatch report, company, control group, deducting branch, financial instrument, general partner, group of companies, hybrid entity, hybrid mismatch, hybrid mismatch legislation, hybrid mismatch report, limited partner, limited partnership, market value circumstance, market value interest, mismatch amount, mismatch situation, partner, partnership, related, relative, structured arrangement, surplus assessable income, voting interest
+
+<details><summary>Amendment history</summary>
+
+- Section FH 15: inserted, on 1 July 2018, by [section 35(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) (and see [section 35(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505867) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -56103,6 +57322,57 @@ Commissioner, generally accepted accounting practice, income year, notice, retur
 
 </details>
 
+### Interest apportionment rules
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2018, by [section 36](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505928) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS66459"></a>
+
+#### FZ 8 Transition period for amendments to interest apportionment rules
+
+**What this section does**
+
+(1) This section gives the effect, for an excess debt entity meeting the requirements of subsection (2), of the amendments (the **affected amendments**) to [section FE 5](#DLM1516413) (Thresholds for application of interest apportionment rules) made by [section 20(1), (2), and (6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505845) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 and to [section FE 6](#DLM1516415) (Apportionment of interest by excess debt entity) made by [section 21(5) and (6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505846) of that Act.
+
+**Requirements for section to apply**
+
+(2) An excess debt entity meets the requirements of this subsection if, using the method of calculating debt percentages as amended by the provisions referred to in subsection (1),—
+
+- (a) the excess debt entity is a company described in [section FE 2(1)(cb)](#DLM1516400) (When this subpart applies) or is controlled by a group of persons that act in concert and are each described in section FE 2(a) to (db); and
+- (b) the debt percentage of the excess debt entity’s New Zealand group is greater than 60% on the date given by subsection (5) (the **transition date**); and
+- (c) the debt percentage of the excess debt entity’s New Zealand group on the transition date is greater than 100% of the debt percentage of the excess debt entity’s worldwide group on the transition date.
+
+**Transition period**
+
+(3) For an excess debt entity meeting the requirements of subsection (2), the affected amendments apply as varied by subsection (4) for a period of 5 income years (the **transition period**) consisting of the first income year beginning on or after 1 July 2018 and the 4 following income years.
+
+**Method and threshold values for calculations**
+
+(4) For the period from the transition date to the end of the transition period, in determining whether the excess debt entity is required to apportion its interest expenditure under [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation) and in determining the apportionment of the excess debt entity’s interest expenditure under [section FE 6](#DLM1516415),—
+
+- (a) the method of calculating debt percentages is applied as amended; and
+- (b) the threshold value for the debt percentage of the excess debt entity’s New Zealand group for the income year is 60%; and
+- (c) the threshold value for the ratio of the debt percentage of the excess debt entity’s New Zealand group for the income year to the debt percentage of the excess debt entity’s worldwide group is the lesser of 110% and the corresponding ratio calculated for the transition date.
+
+**Transition date**
+
+(5) For the purposes of this section, the transition date is whichever the excess debt entity elects, in a return of income for the first income year beginning on or after 1 July 2018, of—
+
+- (a) the date (the **introduction date**) on which the Taxation (Neutralising Base Erosion and Profit Shifting) Bill is introduced:
+- (b) the date that is the last measurement date under [section FE 8](#DLM1516435) (Measurement dates) preceding the introduction date.
+
+company, excess debt entity, income year, return of income
+
+<details><summary>Amendment history</summary>
+
+- Section FZ 8: inserted, on 1 July 2018, by [section 36](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505928) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
 <a id="DLM1516862"></a>
 
 ## Part G Avoidance and non-market transactions
@@ -56261,11 +57531,17 @@ arrangement, company, dispose, dividend, income year, tax avoidance arrangement
 
 **Application of sections GC 7 to GC 10**
 
-(3) [Section GC 7](#DLM1517093), [GC 8](#DLM1517096), [GC 9](#DLM1517099), or [GC 10](#DLM1517103), as applicable, applies to require the substitution of an arm’s length amount of consideration, despite [section GC 6(2) and (3)](#DLM1517090) (Purpose of rules and nature of arrangements).
+(3) [Section GC 7](#DLM1517093), [GC 8](#DLM1517096), [GC 9](#DLM1517099), or [GC 10](#DLM1517103), as applicable, applies to require the substitution of an arm’s length amount of consideration, despite [section GC 6(2) and (3)](#DLM1517090) (Purpose and application of rules and nature of arrangements).
 
 arrangement, associated person, non-resident
 
 2004 No 35 s [GC 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 2(3): amended, on 1 July 2018, by [section 37](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505932) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
 
 ### Arrangements involving tax losses
 
@@ -57797,11 +59073,11 @@ account advantage, arrangement, Commissioner, Maori authority, Maori authority c
 (1) This section applies if both of the following paragraphs are met:
 
 - (a) a person enters into an arrangement:
-- (b) a purpose of the arrangement is that [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families) has a more favourable effect than would otherwise have occurred.
+- (b) a purpose of the arrangement is that [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families) has a more favourable effect than would otherwise have occurred.
 
 **Credit reduced**
 
-(2) A tax credit under [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) is reduced to the amount that the Commissioner considers would have arisen had the arrangement not occurred.
+(2) A tax credit under [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) is reduced to the amount that the Commissioner considers would have arisen had the arrangement not occurred.
 
 arrangement, Commissioner
 
@@ -57811,7 +59087,9 @@ arrangement, Commissioner
 
 - Section GB 44 heading: amended, on 1 April 2008, by [section 408(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172594) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section GB 44(1)(a): replaced, on 27 February 2014, by [section 80(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198280) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section GB 44(1)(b): amended, on 1 July 2018, by [section 4(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512323) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section GB 44(1)(b): amended, on 27 February 2014, by [section 80(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198280) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section GB 44(2): amended, on 1 July 2018, by [section 4(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512323) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section GB 44(2): amended, on 27 February 2014, by [section 80(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198280) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
@@ -58113,6 +59391,29 @@ company, ownership interest
 
 </details>
 
+<a id="LMS66100"></a>
+
+#### GB 51B Increases or decreases in value
+
+**When this section applies**
+
+(1) This section applies when there is an increase or decrease in a value that affects, or would affect, the result of a calculation (the **affected calculation**) under [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation) and the increase or decrease is—
+
+- (a) caused by an action or omission that has, or would have, a purpose or effect of defeating the intent and application of [subpart FE](#DLM1516396):
+- (b) produced by an arrangement that has an effect of defeating the intent and application of [subpart FE](#DLM1516396).
+
+**Increase or decrease excluded from calculation**
+
+(2) The effect on the affected calculation of the increase or decrease in the value is disregarded for the purposes of [subpart FE](#DLM1516396).
+
+arrangement, income year
+
+<details><summary>Amendment history</summary>
+
+- Section GB 51B: inserted, on 1 July 2018, by [section 38(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505933) (and see [section 38(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505933) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
 ### **Arrangements involving residential land**
 
 <details><summary>Amendment history</summary>
@@ -58172,6 +59473,57 @@ amount, arrangement, dispose, land, residential land, trustee
 
 - Section GB 53: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 18](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567240) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section GB 53(1)(c): amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 111(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21151) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+### Arrangements involving establishments and non-resident businesses
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2018, by [section 39(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505936) (and see [section 39(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505936) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS66439"></a>
+
+#### GB 54 Arrangements involving establishments
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) a non-resident makes, under an arrangement, a supply, as defined in [section 5](../1985/141-goods-and-services-tax-act-1985.md#DLM81877) of the Goods and Services Tax Act 1985, (the **facilitated supply**) that is of goods or services to—
+  - (i) a person in New Zealand (the **recipient**); or
+  - (ii) a person in New Zealand (the **intermediary**), who makes under the arrangement a supply of the goods or services to another person in New Zealand (the **recipient**) whose existence is known to the facilitator referred to in paragraph (b), at the time of the facilitated supply; and
+- (b) a person (the **facilitator**), who is not an intermediary for the facilitated supply, carries out in New Zealand under the arrangement an activity for the purpose of bringing about the facilitated supply to the recipient; and
+- (c) the facilitator—
+  - (i) is associated with the non-resident or is an employee of the non-resident:
+  - (ii) derives 80% or more of the facilitator’s assessable income in the income year of the activity, and in the previous income year, from services provided to the non-resident or to persons associated with the non-resident; and
+- (d) the activity is more than preparatory for or auxiliary to the facilitated supply; and
+- (e) income of the non-resident from the facilitated supply is not within the scope of a double tax agreement that—
+  - (i) incorporates article 12(1) of the Multilateral Convention to Implement Tax Treaty Related Measures to Prevent Base Erosion and Profit Shifting:
+  - (ii) includes a provision having a scope equal to or greater than the scope of the article referred to in subparagraph (i) and enters into force after 7 June 2017; and
+- (f) [section YD 4B(3)](#LMS65015) (Meaning of permanent establishment) does not determine whether the non-resident has a permanent establishment in New Zealand; and
+- (g) income of the non-resident from the supply is not attributable, other than under this section, to a permanent establishment in New Zealand of the non-resident; and
+- (h) the arrangement has a purpose or effect of affecting the imposition on the non-resident of income tax, or of income tax and the income tax of a country or territory other than New Zealand, by directly or indirectly—
+  - (i) altering the incidence of income tax:
+  - (ii) relieving a person from liability to pay income tax or from a potential or prospective liability to future income tax:
+  - (iii) avoiding, postponing, or reducing a liability to income tax or a potential or prospective liability to future income tax; and
+- (i) the purpose is more than merely incidental; and
+- (j) the non-resident, or a group of persons that include the non-resident, is a large multinational group.
+
+**Activities attributed to permanent establishment**
+
+(2) The non-resident is treated as having a permanent establishment in New Zealand—
+
+- (a) through which the non-resident makes the facilitated supply in the course of a business carried on in New Zealand; and
+- (b) to which activities of the facilitator referred to in subsection (1)(b) are attributed.
+
+arrangement, assessable income, associated, business, double tax agreement, goods, income, income tax, large multinational group, New Zealand, non-resident, permanent establishment, services
+
+<details><summary>Amendment history</summary>
+
+- Section GB 54: inserted, on 1 July 2018, by [section 39(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505936) (and see [section 39(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505936) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -58411,18 +59763,27 @@ asset, Commissioner, company, income, lease, related company, relative, rent
 
 <a id="DLM1517090"></a>
 
-#### GC 6 Purpose of rules and nature of arrangements
+#### GC 6 Purpose and application of rules and nature of arrangements
 
 **Purpose of rules**
 
-(1) The purpose of this section and [sections GC 7 to GC 14](#DLM1517093) is to substitute an arm’s length consideration in the calculation of a person’s net income if the person’s net income is reduced by the terms of a cross-border arrangement with an associated person for the acquisition or supply of goods, services, or anything else.
+(1) The purpose of this section and [sections GC 7 to GC 14](#DLM1517093) is to substitute an arm’s length consideration in the calculation of a person’s net income if the person’s net income is reduced by the conditions of a cross-border arrangement—
+
+- (a) with an associated person or with a party to a financial arrangement that is a cross-border related borrowing of the person under subsection (3B); and
+- (b) for the acquisition or supply of goods, services, or anything else, or that includes a financial arrangement that is a cross-border related borrowing.
+
+**Rules apply consistently with OECD transfer pricing guidelines**
+
+(1B) This section and [sections GC 7 to GC 14](#DLM1517093) apply consistently with the OECD transfer pricing guidelines.
 
 **What is a transfer pricing arrangement?**
 
 (2) An arrangement is a **transfer pricing arrangement** if—
 
 - (a) the arrangement involves the supply and acquisition of goods, services, money, other intangible property, or anything else; and
-- (b) the supplier and acquirer are associated persons; and
+- (b) the arrangement—
+  - (i) is between a supplier and acquirer who are associated persons or are a company and a person who is a member of a non-resident owning body that has an ownership interest in the company of 50% or more:
+  - (ii) includes a financial arrangement that is a cross-border related borrowing; and
 - (c) the arrangement is a cross-border arrangement under subsection (3).
 
 **When arrangement is cross-border arrangement**
@@ -58435,13 +59796,68 @@ asset, Commissioner, company, income, lease, related company, relative, rent
 - (b) the supplier and acquirer are 2 New Zealand residents and either or both enter into the arrangement for the purposes of a business carried on by the person outside New Zealand:
 - (c) the supplier and acquirer are 2 non-residents, unless each enters into the arrangement for the purposes of a business carried on by the person in New Zealand through a fixed establishment in New Zealand.
 
+**When financial arrangement is cross-border related borrowing**
+
+(3B) A financial arrangement is a **cross-border related borrowing** under this subsection if, under the financial arrangement,—
+
+- (a) a non-resident person (the **lender**) provides funds to another person (the **borrower**) when—
+  - (i) the lender and borrower are associated persons:
+  - (ii) a person or group of persons has a total ownership interest, determined under [sections FE 38 to FE 41](#DLM1516544) (which give the measurement of ownership interests in companies), of 50% or more in each of the lender and borrower:
+  - (iii) the funding is provided through an indirect associated funding arrangement described in subsection (3C):
+  - (iv) the lender is a member of a non-resident owning body, or of a group of non-residents who act in concert and are each described in [section FE 2(1)(a) to (db)](#DLM1516400) (When this subpart applies), and the members of the non-resident owning body or of the group have a total ownership interest, determined under [sections FE 38 to FE 41](#DLM1516544), of 50% or more in the borrower; and
+- (b) expenditure arises for the borrower for which the borrower is allowed a deduction.
+
+**When indirect associated funding arrangement exists**
+
+(3C) An indirect associated funding arrangement exists under this subsection when,—
+
+- (a) under an arrangement, a non-resident person (the **indirect lender**) provides funds or pays money, directly or indirectly, to another person (the **direct lender**) who provides funds to a third person (the **borrower**)—
+  - (i) in order for the funds to be provided to the borrower, or to reimburse the direct lender or compensate them, for providing the funds to the borrower; and
+  - (ii) with the purpose or effect that this section and [sections GC 6 to GC 14](#DLM1517090) and [GC 16 to GC 19](#LMS66326) do not apply to the arrangement; and
+- (b) the indirect lender is associated with the borrower, or a person or group of persons has a total ownership interest, determined under [sections FE 38 to FE 41](#DLM1516544), of 50% or more in each of the indirect lender and borrower; and
+- (c) the direct lender is not associated with the borrower and is not described in subsection (3B)(a)(iv).
+
+**Application of sections to cross-border related borrowing**
+
+(3D) If a transfer pricing arrangement includes a financial arrangement that is a cross-border related borrowing, [sections GC 7 to GC 14](#DLM1517093) are applied to the transfer pricing arrangement as if the adjustments required by [sections GC 15 to GC 19](#LMS66324) had been made to the credit rating of the borrower and the conditions of the financial arrangement.
+
+**Certain preference shares excluded from calculation of ownership interest**
+
+(3E) In calculating the ownership interests in a lender or borrower (the **issuer**) for the purposes of subsection (3B), a preference share is not included in the calculation if the preference share—
+
+- (a) is held by a person (the **creditor**) who is not associated with the issuer; and
+- (b) was issued to the creditor with the intention of satisfying or replacing debt provided by the creditor to the issuer in the ordinary course of business.
+
 **Application of sections**
 
 (4) [Section GC 7](#DLM1517093), [GC 8](#DLM1517096), [GC 9](#DLM1517099), or [GC 10](#DLM1517103) can apply to an arrangement under [section GB 2](#DLM1516874) (Arrangements involving transfer pricing).
 
-acquisition, arrangement, associated person, fixed establishment, net income, New Zealand, New Zealand resident, non-resident, supply, transfer pricing arrangement
+acquisition, arrangement, associated person, cross-border related borrowing, fixed establishment, financial arrangement, net income, New Zealand, New Zealand resident, non-resident, non-resident owning body , OECD transfer pricing guidelines, ownership interest, supply, transfer pricing arrangement
 
 2004 No 35 s [GD 13(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GC 6 heading: amended, on 1 July 2018, by [section 40(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(1): replaced, on 1 July 2018, by [section 40(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) (and see [section 40(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(1B) heading: inserted, on 1 July 2018, by [section 40(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) (and see [section 40(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(1B): inserted, on 1 July 2018, by [section 40(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) (and see [section 40(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(2)(b): replaced, on 1 July 2018, by [section 40(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) (and see [section 40(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(3B) heading: inserted, on 1 July 2018, by [section 40(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(3B): inserted, on 1 July 2018, by [section 40(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(3C) heading: inserted, on 1 July 2018, by [section 40(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(3C): inserted, on 1 July 2018, by [section 40(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(3D) heading: inserted, on 1 July 2018, by [section 40(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(3D): inserted, on 1 July 2018, by [section 40(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(3E) heading: inserted, on 1 July 2018, by [section 40(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6(3E): inserted, on 1 July 2018, by [section 40(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6 list of defined terms **cross-border related borrowing**: inserted, on 1 July 2018, by [section 40(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6 list of defined terms **financial arrangement**: inserted, on 1 July 2018, by [section 40(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6 list of defined terms **non-resident owning body**: inserted, on 1 July 2018, by [section 40(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6 list of defined terms **OECD transfer pricing guidelines**: inserted, on 1 July 2018, by [section 40(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 6 list of defined terms **ownership interest**: inserted, on 1 July 2018, by [section 40(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505940) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
 
 <a id="DLM1517093"></a>
 
@@ -58606,43 +60022,90 @@ amount
 
 #### GC 13 Calculation of arm’s length amounts
 
-**Use of most reliable measure**
+**Determining arm’s length amounts**
 
-(1) An arm’s length amount of consideration must be determined by applying whichever 1 or a combination of the methods listed in subsection (2) produces the most reliable measure of the amount that completely independent parties would have agreed upon after real and fully adequate bargaining.
+(1) An arm's length amount of consideration for a supply and acquisition under a transfer pricing arrangement must be determined by—
 
-**Five available methods**
+- (a) identifying, as required by subsections (1B) and (1C), a transaction reproducing the supply and acquisition (the **identified transaction**) or the absence of such a transaction; and
+- (b) identifying the conditions (the **arm’s length conditions**) that independent parties after real and independent bargaining might be expected to agree upon for the identified transaction; and
+- (c) applying whichever 1 or a combination of the methods listed in subsection (2) produces the most reliable measure of the arm’s length amount of consideration (the **arm’s length amount**) that independent parties after real and independent bargaining would have agreed upon as the price for the identified transaction as part of the arm’s length conditions.
 
-(2) The arm’s length amount of consideration must be calculated under any 1 or a combination of—
+**Determination of identified transaction**
+
+(1B) A transaction reproducing a supply and acquisition under a transfer pricing arrangement is determined by—
+
+- (a) accurately delineating the transfer pricing arrangement using the approach given in the OECD transfer pricing guidelines, chapter I, section D.1; and
+- (b) identifying a transaction of supply and acquisition under the transfer pricing arrangement as delineated under paragraph (a).
+
+**No transaction or differing transaction**
+
+(1C) If the requirements of the OECD transfer pricing guidelines, paragraph 1.122, are met, the approach described in the OECD transfer pricing guidelines, chapter I, section D.2 must be used to treat a transfer pricing arrangement involving a supply and acquisition as instead involving—
+
+- (a) no supply and acquisition; or
+- (b) an identified transaction that differs from the supply and acquisition under the accurately delineated transfer pricing arrangement.
+
+**Available methods for calculating arm’s length amount**
+
+(2) The arm’s length amount of consideration for a supply and acquisition under a transfer pricing arrangement is zero, if there is no supply and acquisition under subsection (1C)(a), or is the amount calculated for the identified transaction under arm’s length conditions by performing a comparability analysis as required by the OECD transfer pricing guidelines, chapter III, using any 1 or a combination of—
 
 - (a) the comparable uncontrolled price method:
 - (b) the resale price method:
 - (c) the cost plus method:
-- (d) the profit split method:
-- (e) the comparable profits methods.
+- (d) the transactional profit split method:
+- (e) the transactional net margin method.
 
 **Criteria for choice and application of method**
 
 (3) The choice and application of a method or methods must be made having regard to each of the following factors:
 
-- (a) the degree of comparability between the uncontrolled transactions used for comparison and the controlled transactions of the taxpayer:
+- (a) the degree of comparability between the transactions used for comparison and the transactions of the taxpayer under the transfer pricing arrangement:
 - (b) the completeness and accuracy of the data relied on:
 - (c) the reliability of all assumptions:
 - (d) the sensitivity of a result to possible deficiencies in the data and assumptions.
 
 **Initial determination by the taxpayer**
 
-(4) The arm’s length amount of consideration is determined by the taxpayer under subsections (1) to (3), and the amount determined is the arm’s length amount for the purposes of [sections GC 7 to GC 11](#DLM1517093), unless either—
-
-- (a) the Commissioner can demonstrate that another amount is a more reliable measure of the arm’s length amount; or
-- (b) the taxpayer has not co-operated with the Commissioner in the Commissioner’s administration of [sections GC 6 to GC 14](#DLM1517090) in relation to the taxpayer, and the non-co-operation has materially affected the Commissioner in that administration.
+(4) *\[Repealed\]*
 
 **Commissioner’s determination**
 
-(5) If subsection (4)(a) or (b) applies, the Commissioner determines the amount under subsections (1) to (3) for the purposes of [sections GC 7 to GC 11](#DLM1517093).
+(5) *\[Repealed\]*
 
-amount, Commissioner
+**Amendment of assessment**
+
+(6) Despite the time bar, the Commissioner may amend an assessment for a tax year (the **assessed year**) in order to give effect to this section and to [sections GC 6 to GC 12](#DLM1517090) and [GC 14 to GC 19](#DLM1517114) at any time in the period of 7 tax years after the tax year (the **return year**) in which a return of income is made for the assessed year if, at any time in the period of 4 tax years after the return year, the Commissioner notifies the taxpayer that a tax audit or investigation has commenced and this subsection applies.
+
+amount, arm's length amount, assessment, associated person, Commissioner, OECD transfer pricing guidelines, return of income, tax year, time bar, transfer pricing arrangement
 
 2004 No 35 s GD 13(6)–(9)
+
+<details><summary>Amendment history</summary>
+
+- Section GC 13(1) heading: replaced, on 1 July 2018, by [section 41(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(1): replaced, on 1 July 2018, by [section 41(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(1B) heading: inserted, on 1 July 2018, by [section 41(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(1B): inserted, on 1 July 2018, by [section 41(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(1C) heading: inserted, on 1 July 2018, by [section 41(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(1C): inserted, on 1 July 2018, by [section 41(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(2) heading: replaced, on 1 July 2018, by [section 41(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(2): replaced, on 1 July 2018, by [section 41(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(3)(a): replaced, on 1 July 2018, by [section 41(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(4) heading: repealed, on 1 July 2018, pursuant to [section 41(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(4): repealed, on 1 July 2018, by [section 41(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(5) heading: repealed, on 1 July 2018, pursuant to [section 41(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(5): repealed, on 1 July 2018, by [section 41(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(6) heading: inserted, on 1 July 2018, by [section 41(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13(6): inserted, on 1 July 2018, by [section 41(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) (and see [section 41(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13 list of defined terms **arm's length amount**: inserted, on 1 July 2018, by [section 41(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13 list of defined terms **assessment**: inserted, on 1 July 2018, by [section 41(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13 list of defined terms **associated person**: inserted, on 1 July 2018, by [section 41(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13 list of defined terms **OECD transfer pricing guidelines**: inserted, on 1 July 2018, by [section 41(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13 list of defined terms **return of income**: inserted, on 1 July 2018, by [section 41(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13 list of defined terms **tax year**: inserted, on 1 July 2018, by [section 41(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13 list of defined terms **time bar**: inserted, on 1 July 2018, by [section 41(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section GC 13 list of defined terms **transfer pricing arrangement**: inserted, on 1 July 2018, by [section 41(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505941) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
 
 <a id="DLM1517114"></a>
 
@@ -58665,6 +60128,279 @@ In [sections GC 6 to GC 13](#DLM1517090),—
 acquisition, amount, company, fixed-rate share, share, supply
 
 2004 No 35 s [GD 13(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+### Cross-border related borrowing
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2018, by [section 42(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) (and see [section 42(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS66324"></a>
+
+#### GC 15 Aspects of loan adjusted for application of sections
+
+**Adjustment of aspects of loan**
+
+(1) If a transfer pricing arrangement includes a financial arrangement that is a cross-border related borrowing under which a non-resident (the **lender**) provides funds to a person (the **borrower**), [sections GC 7 to GC 14](#DLM1517093) are applied to the transfer pricing arrangement as if—
+
+- (a) the borrower had the credit rating required by—
+  - (i) [section GC 16](#LMS66326), if the borrower is not an insuring or lending person under subsection (2):
+  - (ii) [section GC 17](#LMS66328), if the borrower is an insuring or lending person under subsection (2); and
+- (b) conditions of the cross-border related borrowing were disregarded, as required by [section GC 18](#LMS66331).
+
+**Insuring or lending person**
+
+(2) A borrower is an insuring or lending person under this subsection if the borrower is—
+
+- (a) a member of the New Zealand banking group of a registered bank for the purposes of [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation):
+- (b) a licensed insurer under the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) or an associated person under that Act of a licensed insurer:
+- (c) a non-bank deposit taker under the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or an associated person or related person under that Act of a non-bank deposit taker:
+- (d) a member of a group of persons that has a main business activity of providing funds to persons who are not associated persons of the members of the group:
+- (e) a person that—
+  - (i) is a member of a group of persons (the **business group**) that has a main business activity other than the main business activity of a group of persons referred to in paragraphs (a) to (d); and
+  - (ii) has a main business activity of providing funds to persons who are not associated persons of the members of the business group.
+
+associated person, cross-border related borrowing, financial arrangement, non-resident, transfer pricing arrangement
+
+<details><summary>Amendment history</summary>
+
+- Section GC 15: inserted, on 1 July 2018, by [section 42(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) (and see [section 42(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS66326"></a>
+
+#### GC 16 Credit rating of borrower: other than insuring or lending person
+
+**Adjustment of long-term issuer credit rating**
+
+(1) For the purposes of [sections GC 7 to GC 14](#DLM1517093), a borrower that is not referred to as an insuring or lending person in [section GC 15(2)](#LMS66324) has a long-term issuer credit rating for a loan given by this section.
+
+**Borrowers with default credit rating**
+
+(2) A borrower has for a loan the default credit rating given by subsection (8) if, on the most recent calculation date given for the loan by subsection (6), the borrower—
+
+- (a) does not elect to use a credit rating given by 1 of subsections (9) to (11) for the loan, in the first return of income that includes the loan; and
+- (b) is not required to use a credit rating given by subsection (9) or (10).
+
+**Borrowers with restricted credit rating**
+
+(3) A borrower has the restricted credit rating given by subsection (9) if the borrower, or a non-resident that controls the borrower and has no other business activity, is controlled by a group of persons (a **co-ordinated group**) that is a non-resident owning body or is a group of persons that act in concert and are each described in [section FE 2(1)(a) to (db)](#DLM1516400) (When this subpart applies) and—
+
+- (a) on the most recent calculation date given for the loan by subsection (6) (the **latest calculation date**), the co-ordinated group does not include a person who has an ownership interest in the borrower, determined under [sections FE 38 to FE 41](#DLM1516544) (which give the measurement of ownership interests in companies), of 50% or more; and
+- (b) the borrower has debt under cross-border related borrowings including the loan, of $10 million or more; and
+- (c) the borrower’s New Zealand group under [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation) has a debt percentage under [section FE 12(3)](#DLM1516444) (Calculation of debt percentages) of 40% or more, or, for each lender on the latest calculation date,—
+  - (i) there is no ultimate owner having an ownership interest in the lender, determined under [sections FE 38 to FE 41](#DLM1516544), of 50% or more that is resident in the same country or territory as the lender; and
+  - (ii) under the tax law of the country or territory in which the lender is resident, income from the borrower’s cross-border related borrowings is, and would be for a company having the usual tax status of a company, subject to taxation at a rate of less than 15%; and
+- (d) the borrower does not elect to use the optional credit rating given by subsection (11) for the loan, in the first return of income that includes the loan.
+
+**Borrowers with group credit rating**
+
+(4) A borrower has the group credit rating given by subsection (10) if the borrower is not controlled by a co-ordinated group referred to in subsection (3) or, on the most recent calculation date given for the loan by subsection (6) (the **latest calculation date**), is controlled by a co-ordinated group that includes a person who has an ownership interest in the borrower, determined under [sections FE 38 to FE 41](#DLM1516544), of 50% or more, and—
+
+- (a) the borrower has debt under cross-border related borrowings including the loan, of $10 million or more; and
+- (b) the borrower’s New Zealand group under [subpart FE](#DLM1516396) has a debt percentage under [section FE 12(3)](#DLM1516444) that is 40% or more and the borrower does not show that the debt percentage is less than 110% of the debt percentage of the borrower’s worldwide group under [subpart FE](#DLM1516396), or, for each lender on the latest calculation date,—
+  - (i) there is no ultimate owner having an ownership interest in the lender, determined under [sections FE 38 to FE 41](#DLM1516544), of 50% or more that is resident in the same country or territory as the lender; and
+  - (ii) under the tax law of the country or territory in which the lender is resident, income from the borrower’s cross-border related borrowings is, and would be for a company having the usual tax status of a company, subject to taxation at a rate of less than 15%; and
+- (c) the borrower does not elect to use the optional credit rating given by subsection (11), for the loan, in the first return of income that includes the loan.
+
+**Borrowers with optional credit rating for some loans**
+
+(5) A borrower has for a loan the optional credit rating given by subsection (11) if the borrower chooses to use the rate given by that subsection in the first return of income that includes the loan and uses the rate for an amount of related-party debt that is less than or equal to 4 times the total value of the long-term senior unsecured debt, that is not related-party debt, for which the borrower or a member of the borrower’s New Zealand group has the credit rating.
+
+**Calculation dates for loan**
+
+(6) A calculation date under subsections (2) to (4) for a borrower for a loan is a date—
+
+- (a) that is the day before the first income year of the borrower beginning on or after 1 July 2018, if the borrower enters the loan before that income year and does not use an earlier date under paragraph (d):
+- (b) that is the day on which the borrower enters the loan, if that day is on or after the beginning of the first income year of the borrower beginning on or after 1 July 2018:
+- (c) on or after the beginning of the first income year of the borrower beginning on or after 1 July 2018, on which the loan is renewed, extended, or renegotiated:
+- (d) that is the last day before 1 July 2018 on which the loan is entered, renewed, extended, or renegotiated, if the borrower treats the date as a calculation date in the return of income provided for the first income year beginning on or after 1 July 2018.
+
+**Approximate calculation if calculation date not balance date**
+
+(7) If a calculation date under subsection (6) is not a measurement date under [section FE 8](#DLM1516435) (Measurement dates) for which the borrower measures the amounts of total group debt and total group assets, and follows a measurement date for which the borrower has made such measurements, the debt percentage may be calculated by making appropriate adjustments to the debt percentage calculated for the most recent measurement date.
+
+**Default credit rating**
+
+(8) The credit rating of a borrower under this subsection is the credit rating that the borrower has for long-term senior unsecured debt or, if the borrower does not have such a credit rating, the credit rating for long-term senior unsecured debt that the borrower would have under [section GC 13](#DLM1517112) in the absence of this section and [section GC 15](#LMS66324).
+
+**Restricted credit rating**
+
+(9) The credit rating of a borrower under this subsection is the higher of—
+
+- (a) BBB−, or an equivalent rating, given for the borrower by a rating agency approved by the Reserve Bank of New Zealand under [section 86](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919115) of the Non-bank Deposit Takers Act 2013:
+- (b) the credit rating that the borrower would have if the borrower’s New Zealand group under [subpart FE](#DLM1516396) had a debt percentage equal to the lesser of 40% and the debt percentage of the New Zealand group.
+
+**Group credit rating**
+
+(10) The credit rating of a borrower under this subsection is the higher of—
+
+- (a) the credit rating for long-term senior unsecured debt of the member, of the borrower’s worldwide group under [subpart FE](#DLM1516396), that has the most such debt, reduced by,—
+  - (i) if the member has a credit rating lower than BBB+, the division (the **notch**) that is the smallest division within the credit rating category or is the division between credit rating categories:
+  - (ii) if the member has a credit rating of BBB+ or higher, 2 notches:
+- (b) the credit rating for long-term senior unsecured debt that the borrower would have under [section GC 13](#DLM1517112) in the absence of this section and [section GC 15](#LMS66324).
+
+**Optional credit rating**
+
+(11) The credit rating of a borrower under this subsection is—
+
+- (a) the credit rating of the borrower, or a member of the borrower’s New Zealand group, for existing long-term senior unsecured debt that is not related-party debt, if the borrower or member has such a credit rating; or
+- (b) the credit rating corresponding to the rate of interest incurred by the borrower, or a member of the borrower’s New Zealand group, for existing long-term senior unsecured debt that is not related-party debt.
+
+cross-border related borrowing, financial arrangement, generally accepted accounting practice, loan, net loss, non-resident owning body, ownership interest, quarter, related-party debt, return of income, ultimate owner
+
+<details><summary>Amendment history</summary>
+
+- Section GC 16: inserted, on 1 July 2018, by [section 42(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) (and see [section 42(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS66328"></a>
+
+#### GC 17 Credit rating of borrower: insuring or lending person
+
+For the purposes of [sections GC 7 to GC 14](#DLM1517093), a borrower that is referred to as an insuring or lending person in [section GC 15(2)](#LMS66324) has a credit rating for a cross-border related borrowing that is equal to—
+
+- (a) the credit rating for long-term senior unsecured debt of the member of the borrower’s worldwide group, under [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation), having the greatest long-term senior unsecured debt, if the borrower has debt under cross-border related borrowings including the loan of $10 million or more on the most recent calculation date given for the loan by [section GC 16(4)](#LMS66326); or
+- (b) the credit rating for long-term senior unsecured debt that the borrower would have under [section GC 13](#DLM1517112) in the absence of this section and [section GC 15](#LMS66324), if the borrower has debt under cross-border related borrowings including the loan of less than $10 million on the most recent calculation date; or
+- (c) the optional credit rating given for the borrower by [section GC 16(11)](#LMS66326), if the borrower chooses to use the rate given by that subsection and uses the rate for an amount of related-party debt that is less than or equal to 4 times the total value of the long-term senior unsecured debt, that is not related-party debt, for which the borrower or a member of the borrower’s New Zealand group has the credit rating.
+
+cross-border related borrowing, loan
+
+<details><summary>Amendment history</summary>
+
+- Section GC 17: inserted, on 1 July 2018, by [section 42(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) (and see [section 42(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS66331"></a>
+
+#### GC 18 Loan features disregarded by rules for transfer pricing arrangements
+
+**When this section applies**
+
+(1) This section applies when [sections GC 7 to GC 14](#DLM1517093) are applied to a borrower and a transfer pricing arrangement including a financial arrangement (the **loan**) that is a cross-border related borrowing, as referred to in [section GC 15(1)](#LMS66324).
+
+**General rule**
+
+(2) A feature of the loan is disregarded, or adjusted as required by this section, for the purposes of applying [sections GC 7 to GC 14](#DLM1517093) if—
+
+- (a) the borrower has debt under cross-border related borrowings, including the loan, of $10 million or more on the most recent calculation date given for the loan by [section GC 16(4)](#LMS66326); and
+- (b) the feature may increase the rate of interest payable by the borrower under the loan and—
+  - (i) is referred to in subsection (3); and
+  - (ii) is not included in an exception under subsections (9) and (10).
+
+**Loan features disregarded or adjusted if no exception**
+
+(3) A feature of a financial arrangement that is a cross-border related borrowing may be disregarded or adjusted under this section if the feature—
+
+- (a) allows the reduction of a liability for interest or principal by a provision of value other than payment of an amount of money:
+- (b) allows a liability to pay interest to be deferred for a period of more than 12 months:
+- (c) provides for a change in the rate of interest payable that is contingent on an event within the control of the borrower or the lender:
+- (d) excludes the exercise of a lender’s usual rights to enforce the payment of interest or repayment of principal:
+- (e) provides that a liability to pay interest or repay principal is contingent on an event within the control of the borrower or the lender:
+- (f) provides that the term of the loan from when the financial arrangement is entered is more than 5 years:
+- (g) provides that the borrower’s obligations under the loan are subordinate to other financial arrangements of the borrower.
+
+**Term of loan**
+
+(4) A term of more than 5 years for a cross-border related borrowing may be adjusted under subsection (8) if the exception in subsection (10) does not apply.
+
+**Quantities affecting adjustment to term**
+
+(5) Whether an adjustment is required under subsection (8), and the amount of a required adjustment, is found for the date (the **calculation date**) on which the loan is entered or renewed or extended using—
+
+- (a) the figure (the **threshold term**) calculated using the formula in subsection (6) for financial arrangements having a term of more than 5 years—
+  - (i) included in the total group debt of the borrower’s worldwide group under [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation); or
+  - (ii) between members of the borrower’s New Zealand group under [subpart FE](#DLM1516396) and persons other than associated persons:
+- (b) the value of the financial arrangements used in calculating the threshold term, expressed as a fraction (the **threshold fraction**) of—
+  - (i) the total group debt of the borrower’s worldwide group, if the threshold term is calculated under paragraph (a)(i); or
+  - (ii) the total value of loans to members of the borrower’s New Zealand group by persons other than associated persons, if the threshold term is calculated under paragraph (a)(ii).
+
+**Threshold term**
+
+(6) The threshold term for the purposes of subsection (5)(a) is the total of amounts, each of which is calculated using the formula—
+
+term × term debt ÷ long-term debt.
+
+**Definition of items in formula**
+
+(7) In the formula,—
+
+- (a) **term** is the period of the loan term, calculated from the most recent date on which each loan is entered or renewed or extended:
+- (b) **term debt** is the total value on the calculation date of the principal amounts of loans with the loan term:
+- (c) **long-term debt** is—
+  - (i) the total group debt having a term of more than 5 years of the borrower’s worldwide group, if the threshold term is calculated for financial arrangements described in subsection (5)(a)(i); or
+  - (ii) the total value of loans having a term of more than 5 years to members of the borrower’s New Zealand group by persons other than associated persons, if the threshold term is calculated for financial arrangements described in subsection (5)(a)(ii).
+
+**Term of loan: adjustment**
+
+(8) The term of a loan is adjusted to equal—
+
+- (a) the threshold term under subsection (5)(a), if—
+  - (i) the term of the loan exceeds the threshold term; and
+  - (ii) the total value of loans to members of the borrower’s New Zealand group by associated persons and having a term of more than 5 years, expressed as a proportion of the total value of loans to members of the borrower’s New Zealand group by associated persons, does not exceed the threshold fraction under subsection (5)(b); or
+- (b) 5 years, if when the loan is included, the total value of loans to members of the borrower’s New Zealand group by associated persons and having a term of more than 5 years,—
+  - (i) expressed as a proportion of the total value of loans to members of the borrower’s New Zealand group by associated persons, exceeds the threshold fraction under subsection (5)(b):
+  - (ii) is more than 4 times the total value of financial arrangements with the feature that are included in total group debt of the borrower’s worldwide group, when the threshold fraction is determined under subsection (5)(b)(i):
+  - (iii) is more than 4 times the total value of financial arrangements with the feature that are included in the debt that is financial arrangements between members of the borrower’s New Zealand group and persons other than associated persons, when the threshold fraction is determined under subsection (5)(b)(ii).
+
+**Exceptions for features reflecting other borrowing**
+
+(9) For a borrower that is not referred to as an insuring or lending person in [section GC 15(2)(a), (b), or (c)](#LMS66324) and a feature of a financial arrangement other than the term of a loan, the feature is not disregarded or adjusted if—
+
+- (a) the feature corresponds to a feature of financial arrangements with a total value that is a fraction (the **feature fraction**) of the total value of financial arrangements—
+  - (i) included in the total group debt of the borrower’s worldwide group under [subpart FE](#DLM1516396); or
+  - (ii) between members of the borrower’s New Zealand group under [subpart FE](#DLM1516396) and persons other than associated persons; and
+- (b) the feature is included in financial arrangements, between members of the borrower’s New Zealand group under [subpart FE](#DLM1516396) and associated persons, having a total value when the loan is included that,—
+  - (i) as a fraction of the total value of financial arrangements between the members of the borrower’s New Zealand group and associated persons, is less than or equal to the feature fraction; and
+  - (ii) if the feature fraction is determined under paragraph (a)(i), is less than or equal to 4 times the total value of financial arrangements with the feature that are included in total group debt of the borrower’s worldwide group; and
+  - (iii) if the feature fraction is determined under paragraph (a)(ii), is less than or equal to 4 times the total value of financial arrangements with the feature that are included in the debt that is financial arrangements between members of the borrower’s New Zealand group and persons other than associated persons.
+
+**Exceptions for borrowing required for some insuring or lending persons**
+
+(10) For a borrower that is referred to as an insuring or lending person in [section GC 15(2)(a), (b), or (c)](#LMS66324) or is associated with such a person, a feature of a financial arrangement is not disregarded or adjusted if,—
+
+- (a) for a borrower referred to in [section GC 15(2)(a)](#LMS66324), the feature reflects a requirement, applicable when the financial arrangement is entered, for an arrangement to be recognised by the Reserve Bank of New Zealand as regulatory capital for a member of the New Zealand banking group of a registered bank:
+- (b) for a borrower who is associated with a person (the **banking associate**) referred to in [section GC 15(2)(a)](#LMS66324),—
+  - (i) the financial arrangement (the **funding arrangement**) is entered for the purpose of providing funds for a financial arrangement or excepted financial arrangement (the **funded arrangement**), to be entered by the banking associate to satisfy regulatory capital requirements; and
+  - (ii) the features of the funding arrangement reflect the features of the funded arrangement; and
+  - (iii) the feature reflects a feature of the funded arrangement that meets the requirements of paragraph (a):
+- (c) for a borrower referred to in [section GC 15(2)(b)](#LMS66324), the feature reflects solvency capital requirements that relate to features of loans and are imposed, when the financial arrangement is entered, on a licensed insurer as a condition of licence under the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100):
+- (d) for a borrower who is associated with a person (the **insuring associate**) referred to in [section GC 15(2)(b)](#LMS66324),—
+  - (i) the financial arrangement (the **funding arrangement**) is entered for the purpose of providing funds for a financial arrangement (the **funded arrangement**), to be entered by the insuring associate to satisfy solvency capital requirements; and
+  - (ii) the features of the funding arrangement reflect the features of the funded arrangement; and
+  - (iii) the feature reflects a feature of the funded arrangement that meets the requirements of paragraph (c):
+- (e) for a borrower referred to in [section GC 15(2)(c)](#LMS66324), the feature reflects minimum capital ratio requirements that relate to features of loans and are imposed, when the financial arrangement is entered, on a non-bank deposit taker by the non-bank deposit taker’s trust deed and [regulations 8](../../../secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md#DLM3031951) and [10](../../../secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md#DLM3031953) of the Deposit Takers (Credit Ratings, Capital Ratios, and Related Party Exposures) Regulations 2010:
+- (f) for a borrower who is associated with a person (the **deposit taker associate**) referred to in [section GC 15(2)(c)](#LMS66324),—
+  - (i) the financial arrangement (the **funding arrangement**) is entered for the purpose of providing funds for a financial arrangement (the **funded arrangement**), to be entered by the deposit taker associate to satisfy minimum capital ratio requirements; and
+  - (ii) the features of the funding arrangement reflect the features of the funded arrangement; and
+  - (iii) the feature reflects a feature of the funded arrangement that meets the requirements of paragraph (e).
+
+associated, associated person, cross-border related borrowing, financial arrangement, interest, loan, New Zealand banking group, payment, transfer pricing arrangement
+
+<details><summary>Amendment history</summary>
+
+- Section GC 18: inserted, on 1 July 2018, by [section 42(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) (and see [section 42(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
+<a id="LMS66333"></a>
+
+#### GC 19 Sections GC 15 to GC 18 and financial arrangements entered before application period
+
+If a person enters a financial arrangement before the first income year of the person beginning on or after 1 July 2018, this subpart applies to the person and the financial arrangement for the income years beginning on or after 1 July 2018 as if the aspects of the financial arrangement were adjusted by [sections GC 15 to GC 18](#LMS66324) as at the date that is the last day before 1 July 2018 on which the loan is entered, renewed, extended, or renegotiated.
+
+financial arrangement, income year, loan, return of income
+
+<details><summary>Amendment history</summary>
+
+- Section GC 19: inserted, on 1 July 2018, by [section 42(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) (and see [section 42(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505942) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
 
 <a id="DLM1517122"></a>
 
@@ -62726,7 +64462,7 @@ A member of a wholly-owned large multinational group who is a New Zealand reside
 - (a) the principal member fails to pay the unpaid tax; and
 - (b) the Commissioner notifies the member that the member has the obligations of an agent for the principal member and the unpaid tax.
 
-agent, large multinational group, New Zealand resident, permanent establishmenttax
+agent, large multinational group, New Zealand resident, permanent establishment, tax
 
 <details><summary>Amendment history</summary>
 
@@ -68021,7 +69757,7 @@ airport, airport operator, airport operator’s activities
 
 **Applying for tax credits**
 
-(5) An application under [section 41](../1994/166-tax-administration-act-1994.md#DLM351186) of the Tax Administration Act 1994 by a person who is eligible to be a transitional resident for a tax credit under [subparts MA to MF and MZ](#DLM1518406) (which relate to tax credits for families) for an income year is treated for the period of the application as—
+(5) An application under [section 41](../1994/166-tax-administration-act-1994.md#DLM351186) of the Tax Administration Act 1994 by a person who is eligible to be a transitional resident for a tax credit under [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families) for an income year is treated for the period of the application as—
 
 - (a) a notice of election under subsection (4) by the person if they have not made one; and
 - (b) a notice of election under subsection (4) by a spouse, civil union partner, or de facto partner of the person.
@@ -68052,6 +69788,7 @@ apply, foreign-sourced amount, New Zealand resident, non-resident, notice, resid
 - Section HR 8(3): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 194(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391784) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HR 8(4) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 194(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391784) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HR 8(4): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 194(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391784) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HR 8(5): amended, on 1 July 2018, by [section 5](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512324) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section HR 8(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 293(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(7): added (with effect on 1 April 2008), on 6 October 2009, by [section 293(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -68814,7 +70551,8 @@ amount, tax loss
 - (d) a company (**company A**) if an Australian ICA company has chosen under [section OB 69(5)](#DLM1518881) (Further income tax paid satisfying liability for income tax) to have a payment converted into a tax loss component of company A: the amount calculated under [section OB 69(7)](#DLM1518881) for the tax year:
 - (e) a person who has an unused attributed controlled foreign company (CFC) net loss for the tax year: the amount referred to in [section IQ 2(3)](#DLM1517803) (Ring-fencing cap on attributed CFC net losses) for the tax year:
 - (f) a person who has an unused foreign investment fund (FIF) net loss for the tax year: the amount referred to in [section IQ 3(3)](#DLM1517805) (Ring-fencing cap on FIF net losses) for the tax year:
-- (g) a person with an unused specified activity net loss: the amount of the unused specified activity net loss to the extent to which the amount has not been subtracted under [section IA 4(1)(a)](#DLM1517693) from net income for a tax year.
+- (g) a person with an unused specified activity net loss: the amount of the unused specified activity net loss to the extent to which the amount has not been subtracted under [section IA 4(1)(a)](#DLM1517693) from net income for a tax year:
+- (h) a person who has a mismatch amount under [section FH 8](#LMS65833) (Expenditure or loss through hybrid entity or foreign deducting branch producing double deduction without double income) that is not set off under [section FH 12](#LMS65842) (Offset of mismatch amounts against surplus assessable income), the amount given by section FH 12(8) for the tax year.
 
 **Ring-fenced amounts**
 
@@ -68848,6 +70586,7 @@ amount, annual gross income, attributed CFC net loss, Australian ICA company, co
 - Section IA 2(4)(f): amended (with effect on 1 April 2008), on 7 December 2009, by [section 54(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(4)(f): amended (with effect on 1 April 2008), on 7 December 2009, by [section 54(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(4)(g): replaced, on 1 April 2018, by [section 140(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175391) (and see [section 140(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175391) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section IA 2(4)(h): inserted, on 1 July 2018, by [section 44(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505957) (and see [section 44(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505957) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section IA 2(6) heading: repealed (with effect on 1 April 2008), on 7 December 2009, pursuant to [section 54(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(6): repealed (with effect on 1 April 2008), on 7 December 2009, by [section 54(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 2(7): substituted (with effect on 1 April 2008), on 7 December 2009, by [section 54(9)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226547) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -71595,7 +73334,7 @@ agent, amount, pay, provisional tax, tax credit, tax year
 
 (8) A **detached tax credit**, for a beneficiary and an income year, means an amount equal to the amount of an RWT substitution payment referred to in subsection (4)(c) that meets the requirements of subsection (4)(a) and (b).
 
-amount, amount of tax, Commissioner, detached tax creditincome tax liability, income year, investor, multi-rate PIE, notify, replacement payment, resident passive income, RWT substitution payment, tax credit, tax withheld, tax year, trustee, trustee income
+amount, amount of tax, Commissioner, detached tax credit, income tax liability, income year, investor, multi-rate PIE, notify, replacement payment, resident passive income, RWT substitution payment, tax credit, tax withheld, tax year, trustee, trustee income
 
 2004 No 35 ss [LD 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 1(2)(b)(ix), (x)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 8B(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -71635,7 +73374,7 @@ amount, amount of tax, Commissioner, detached tax creditincome tax liability, in
 
 **Tax credits under subparts MD and ME**
 
-(1) A person has a tax credit for a tax year equal to the total amount of their tax credit under [subpart MD](#DLM1518502) (Abating WFF tax credits) and their minimum family tax credit under [subpart ME](#DLM1518563) (Minimum family tax credit) for the tax year.
+(1) A person has a tax credit for a tax year equal to the total amount of their tax credit under [subpart MD](#DLM1518502) (Abating WFF tax credits), their minimum family tax credit under [subpart ME](#DLM1518563) (Minimum family tax credit), and their Best Start tax credit under [subpart MG](#LMS63791) (Best Start tax credit) for the tax year.
 
 **Adjustments for credits used**
 
@@ -71648,11 +73387,10 @@ amount, amount of tax, corresponding income year, family scheme income, minimum 
 <details><summary>Amendment history</summary>
 
 - Section LB 4 heading: substituted, on 1 April 2008, by [section 437(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172635) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 4: amended, on 1 April 2008, by [section 437(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172635) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 4: amended, on 1 April 2008, by [section 437(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172635) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 4: amended, on 1 April 2008, by [section 437(2)(c)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172635) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section LB 4: amended, on 1 April 2008, by [section 437(2)(d)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172635) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LB 4(1) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 314(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178621) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LB 4(1): amended, on 1 July 2018, by [section 156](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21160) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section LB 4(1): amended, on 1 April 2008, by [section 437(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172635) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 4(1): amended, on 1 April 2008, by [section 437(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172635) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LB 4(2) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 314(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178621) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LB 4(2): added (with effect on 1 April 2008), on 6 October 2009, by [section 314(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178621) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LB 4 list of defined terms **amount of tax**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 314(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178621) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -72402,7 +74140,7 @@ amount, ask, donee organisation, pay, pay period, PAYE income payment, payroll d
 
 **Exclusion**
 
-(2) For a returning share transfer, a share user does not have a tax credit for an imputation credit attached to a dividend derived in a period in which they hold a share acquired under the transfer. However, a person providing a share under a returning share transfer is allowed a tax credit for the amount of an imputation credit recorded in the credit transfer notice, *see* [section LE 7](#DLM1518054).
+(2) For a returning share transfer, a share user does not have a tax credit for an imputation credit attached to a dividend derived in a period in which they hold a share acquired under the transfer. However, a person providing a share under a returning share transfer is allowed a tax credit for the amount of an imputation credit recorded in the credit transfer notice, *see* [section LE 7](#DLM1518054) except if the person is related to the share user or the returning share transfer is a structured arrangement, *see* [section FH 4(5)](#LMS65825) (Receipts under financial instruments producing deduction without income).
 
 **When amount altered**
 
@@ -72424,7 +74162,7 @@ amount, ask, donee organisation, pay, pay period, PAYE income payment, payroll d
 - (b) [section GB 37](#DLM1517006) (Arrangements for payment of dividend by other companies):
 - (c) [section GB 38](#DLM1517010) (When [sections GB 35 to GB 37](#DLM1516997) apply to consolidated groups).
 
-amount, assessable income, attributing interest, credit transfer notice, dividend, FIF, imputation credit, income, income year, investor, multi-rate PIE, returning share transfer, share, share user, tax credit, tax year
+amount, assessable income, attributing interest, credit transfer notice, dividend, FIF, imputation credit, income, income year, investor, multi-rate PIE, related, returning share transfer, share, share user, structured arrangement, tax credit, tax year
 
 2004 No 35 ss [LB 1(1)(j), (k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LB 2(1), (1B), (1C), (2C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -72434,6 +74172,7 @@ amount, assessable income, attributing interest, credit transfer notice, dividen
 - Section LE 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 324(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 324(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 324(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1(2): amended, on 1 July 2018, by [section 45(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505958) (and see [section 45(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505958) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section LE 1(4) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to [section 324(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 324(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4B) heading: inserted, on 1 April 2008, by [section 441(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172656) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -72443,6 +74182,8 @@ amount, assessable income, attributing interest, credit transfer notice, dividen
 - Section LE 1 list of defined terms **income**: inserted, on 1 April 2008, by [section 441(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172656) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LE 1 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 324(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 324(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400861) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LE 1 list of defined terms **related**: inserted, on 1 July 2018, by [section 45(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505958) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section LE 1 list of defined terms **structured arrangement**: inserted, on 1 July 2018, by [section 45(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505958) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -75231,7 +76972,7 @@ Commissioner, home vendor mortgage, loan, notice
 
 This Part identifies the tax credits to which a natural person is entitled—
 
-- (a) under the family scheme for a tax year, *see* [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to working for families tax credits):
+- (a) under the family scheme for a tax year, *see* [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to working for families tax credits):
 - (b) under the superannuation savings scheme for a year beginning on 1 July and ending on 30 June, *see* [subpart MK](#DLM1518599) (Tax credits for KiwiSaver schemes and complying superannuation funds):
 - (bb) for R&D tax losses for an income year beginning on or after 1 April 2015, *see* [subpart MX](#DLM6767131) (Tax credits for R&D tax losses).
 - (c) *\[Repealed\]*
@@ -75240,6 +76981,7 @@ This Part identifies the tax credits to which a natural person is entitled—
 
 - Section MA 1: substituted, on 1 April 2008, by [section 453](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172749) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 1: amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section MA 1(a): amended, on 1 July 2018, by [section 6](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512325) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 1(bb): inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 205(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391798) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MA 1(c): repealed, on 1 April 2013, by [section 6](../2011/24-taxation-canterbury-earthquake-measures-act-2011.md#DLM3691721) of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 
@@ -75277,7 +77019,7 @@ amount, tax credit
 
 #### MA 5 Advice from outside agencies
 
-In determining a person’s entitlement to a tax credit under [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621), the Commissioner may obtain the advice of the chief executive or, as applicable, the General Manager of Veterans’ Affairs New Zealand appointed under [section 200(1)](../2014/56-veterans-support-act-2014.md#DLM5538064) of the Veterans' Support Act 2014.
+In determining a person’s entitlement to a tax credit under [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621), the Commissioner may obtain the advice of the chief executive or, as applicable, the General Manager of Veterans’ Affairs New Zealand appointed under [section 200(1)](../2014/56-veterans-support-act-2014.md#DLM5538064) of the Veterans' Support Act 2014.
 
 chief executive, Commissioner, tax credit
 
@@ -75285,6 +77027,7 @@ chief executive, Commissioner, tax credit
 
 <details><summary>Amendment history</summary>
 
+- Section MA 5: amended, on 1 July 2018, by [section 7](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512326) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 5: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 
 </details>
@@ -75293,12 +77036,13 @@ chief executive, Commissioner, tax credit
 
 #### MA 6 Avoidance arrangements
 
-[Section GB 44](#DLM1517030) (Arrangements involving tax credits for families) may apply to reduce a tax credit under [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621).
+[Section GB 44](#DLM1517030) (Arrangements involving tax credits for families) may apply to reduce a tax credit under [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621).
 
 tax credit
 
 <details><summary>Amendment history</summary>
 
+- Section MA 6: amended, on 1 July 2018, by [section 8](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512327) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 6: amended, on 1 April 2008, by [section 454](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172750) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -75309,7 +77053,7 @@ tax credit
 
 **Weekly employment**
 
-(1) In [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621), a **full-time earner** means a person who, for a week,—
+(1) In [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621), a **full-time earner** means a person who, for a week,—
 
 - (a) is employed for 20 hours or more and does not have a spouse, civil union partner, or de facto partner during the week; or
 - (b) has a spouse, civil union partner, or de facto partner (the **partner**) during the week, and either the person or the partner or both of them in total are employed for 30 hours or more.
@@ -75340,6 +77084,7 @@ accident compensation earnings-related payment, civil union partner, de facto pa
 
 <details><summary>Amendment history</summary>
 
+- Section MA 7(1): amended, on 1 July 2018, by [section 9](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512328) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 7(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 349(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MA 7(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 349(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MA 7(2)(bb): inserted, on 5 December 2017, by [section 30](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM6965074) of the Compensation for Live Organ Donors Act 2016 (2016 No 96).
@@ -75355,9 +77100,13 @@ accident compensation earnings-related payment, civil union partner, de facto pa
 
 #### MA 8 Some definitions for family scheme
 
-In [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621),—
+In [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621),—
 
 **abating WFF tax credit** means a tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit)
+
+**Best Start credit abatement** means the component of the Best Start tax credit that is calculated using the formula in [section MG 3](#LMS63788) (Best Start credit abatement)
+
+**Best Start tax credit** means a tax credit under [section MG 1](#LMS63782) (Best Start tax credit entitlement)
 
 **chief executive** means the chief executive of the department currently responsible for administering the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -75369,7 +77118,7 @@ In [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621),—
 
 **family plus**
 
-**family scheme** means all the entitlements and tax credits arising under [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621)
+**family scheme**
 
 **family scheme income** means the amount, described in [section MB 1](#DLM1518454) (Adjustments for calculation of family scheme income), based on a person's net income and adjusted as provided by [subpart MB](#DLM1518453) (Adjustment of net income for family scheme), on which an entitlement and a tax credit under the family scheme is based
 
@@ -75403,7 +77152,11 @@ In [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621),—
   - (i) the day with the same date as the first day of the continuous period of eligibility for compensation and occurring in the third calendar month after that first day; and
   - (ii) the last day of the third calendar month after the first day of the continuous period of eligibility for compensation
 
-**WFF tax credit** means a tax credit under either [section MD 1](#DLM1518504) (Abating WFF tax credit) or [ME 1](#DLM1518564) (Minimum family tax credit).
+**WFF tax credit** means a tax credit under—
+
+- (a) [section MD 1](#DLM1518504) (Abating WFF tax credit):
+- (b) [section ME 1](#DLM1518564) (Minimum family tax credit):
+- (c) [section MG 1](#LMS63782) (Best Start tax credit entitlement)
 
 abating WFF tax credit, accident compensation earnings-related payment, amount, child tax credit, Commissioner, family tax credit, income-tested benefit, in-work payment, minimum family tax credit, net income, New Zealand, New Zealand superannuation, parental tax credit, relationship period, resident in New Zealand, tax credit, tax year, veteran's pension, WFF tax credit
 
@@ -75411,11 +77164,15 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 
 <details><summary>Amendment history</summary>
 
+- Section MA 8: amended, on 1 July 2018, by [section 10(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512329) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 8 **abating WFF tax credit**: inserted, on 1 April 2008, by [section 455(1)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 **Best Start credit abatement**: inserted, on 1 July 2018, by [section 10(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512329) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MA 8 **Best Start tax credit**: inserted, on 1 July 2018, by [section 10(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512329) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 8 **child tax credit**: amended, on 1 April 2008, by [section 455(1)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **family assistance credit**: repealed, on 1 April 2008, by [section 455(1)(c)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **family credit abatement**: amended, on 1 April 2008, by [section 455(1)(d)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **family plus**: repealed, on 1 April 2008, by [section 455(1)(e)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 **family scheme**: repealed, on 1 July 2018, by [section 10(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512329) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 8 **family scheme income**: amended, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 107(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198318) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section MA 8 **family support**: repealed, on 1 April 2008, by [section 455(1)(f)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **family tax credit**: substituted, on 1 April 2008, by [section 455(1)(g)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -75425,7 +77182,7 @@ I've gone for family support credit repealed by 455(1)(f), and family tax credit
 - Section MA 8 **net family scheme income**: repealed, on 1 April 2008, by [section 455(1)(j)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 **New Zealand resident**: substituted, on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section MA 8 **parental tax credit**: amended, on 1 April 2008, by [section 455(1)(k)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MA 8 **WFF tax credit**: added, on 1 April 2008, by [section 455(1)(l)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 **WFF tax credit**: replaced, on 1 July 2018, by [section 10(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512329) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MA 8 list of defined terms **abating WFF tax credit**: inserted, on 1 April 2008, by [section 455(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172751) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms **entitlement period**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MA 8 list of defined terms **full-time earner**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 350](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178653) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -75563,12 +77320,18 @@ person's family scheme income × 365 ÷ days.
 
 (2) In the formula,—
 
-- (a) **person’s family scheme income** is the person’s income calculated under [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621):
+- (a) **person’s family scheme income** is the person’s income calculated under [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621):
 - (b) **days** is the total number of days in the period for which the income has been derived.
 
 amount, family scheme income, income, year
 
 2004 No 35 [s KD 1(4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section MB 2(2)(a): amended, on 1 July 2018, by [section 11](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512336) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
 
 <a id="DLM1518463"></a>
 
@@ -76032,7 +77795,7 @@ civil union partner, de facto partner, family scheme income, income year, non-re
 - (k) lump sum compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (kb) a payment of a foster care allowance under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
 - (l) a monetary benefit under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that is exempt income:
-- (m) a pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) that is exempt income:
+- (m) a pension or allowance under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) that is exempt income:
 - (n) a payment that is exempt income under [section CW 33(1)(c), (e), or (f)](#DLM1513240) (Allowances and benefits):
 - (o) an amount that is declared not to be income for the purposes of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) by a regulation under [section 132](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act:
 - (p) included in the family scheme income of the person under another section:
@@ -76098,20 +77861,22 @@ assessable income, dispose, exempt income, family scheme income, income, income 
 - (a) the family tax credit calculated under [section MD 3](#DLM1518515) (Calculation of family tax credit):
 - (b) the in-work tax credit, *see* [sections MD 4 to MD 10](#DLM1518522) (which relate to the entitlement to and calculation of the in-work tax credit), or the child tax credit continued under [section MZ 1](#DLM1518622) (Entitlement to child tax credit):
 - (c) the parental tax credit, *see* [sections MD 11](#DLM1518543) and [MD 12](#DLM1518546) (which relate to the entitlement to and calculation of the parental tax credit):
-- (d) the minimum family tax credit, *see* [section ME 1](#DLM1518564) (Minimum family tax credit).
+- (d) the minimum family tax credit, *see* [section ME 1](#DLM1518564) (Minimum family tax credit):
+- (e) the Best Start tax credit, *see* [section MG 1](#LMS63782) (Best Start tax credit entitlement).
 
 **Classification of credits**
 
 (3) For the purposes of the calculation of an amount of a WFF tax credit, entitlements and tax credits under the family scheme are divided into—
 
 - (a) abating WFF tax credits, made up of the family tax credit, in-work tax credit or child tax credit, and the parental tax credit:
-- (b) the minimum family tax credit.
+- (b) the minimum family tax credit:
+- (c) the Best Start tax credit.
 
 **Classification of credits**
 
 (4) *\[Repealed\]*
 
-abating WFF tax credit, amount, child tax credit, civil union partner, Commissioner, de facto partner, family scheme, family tax credit, in-work tax credit, minimum family tax credit, parental tax credit, spouse, tax credit, WFF tax credit
+abating WFF tax credit, amount, Best Start tax credit, child tax credit, civil union partner, Commissioner, de facto partner, family scheme, family tax credit, in-work tax credit, minimum family tax credit, parental tax credit, spouse, tax credit, WFF tax credit
 
 2004 No 35 [s KD 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -76120,11 +77885,16 @@ abating WFF tax credit, amount, child tax credit, civil union partner, Commissio
 - Section MC 1(1): amended, on 1 April 2008, by [section 458(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172768) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1(2) heading: substituted, on 1 April 2008, by [section 458(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172768) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1(2): substituted, on 1 April 2008, by [section 458(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172768) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1(2)(d): amended, on 1 July 2018, by [section 12(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512337) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MC 1(2)(e): inserted, on 1 July 2018, by [section 12(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512337) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 1(3) heading: substituted, on 1 April 2008, by [section 458(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172768) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1(3): substituted, on 1 April 2008, by [section 458(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172768) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1(3)(b): amended, on 1 July 2018, by [section 12(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512337) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MC 1(3)(c): inserted, on 1 July 2018, by [section 12(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512337) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 1(4) heading: repealed, on 1 April 2008, by [section 458(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172768) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1(4): repealed, on 1 April 2008, by [section 458(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172768) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1 list of defined terms **abating WFF tax credit**: inserted, on 1 April 2008, by [section 458(3)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172768) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1 list of defined terms **Best Start tax credit**: inserted, on 1 July 2018, by [section 12(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512337) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 1 list of defined terms **family assistance credit**: repealed, on 1 April 2008, by [section 458(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172768) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1 list of defined terms **family plus**: repealed, on 1 April 2008, by [section 458(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172768) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1 list of defined terms **family support**: repealed, on 1 April 2008, by [section 458(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172768) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -76179,7 +77949,7 @@ dependent child, principal caregiver
 
 - (a) has been—
   - (i) both a New Zealand resident and present in New Zealand for a continuous period of 12 months at any time; and
-  - (ii) resident in New Zealand under [section YD 1](#DLM1523134) (Residence of natural persons) on the days for which a tax credit arises under [section MD 1](#DLM1518504) (Abating WFF tax credit) or [ME 1](#DLM1518564) (Minimum family tax credit); and
+  - (ii) resident in New Zealand under [section YD 1](#DLM1523134) (Residence of natural persons) on the days for which a tax credit arises under [section MD 1](#DLM1518504) (Abating WFF tax credit), [ME 1](#DLM1518564) (Minimum family tax credit entitlement), or [MG 1](#LMS63782) (Best Start tax credit entitlement); and
 - (b) is not a transitional resident and is not the spouse, civil union partner, or de facto partner of a transitional resident.
 
 **When child meets residence requirements**
@@ -76194,6 +77964,7 @@ child, civil union partner, de facto partner, entitlement period, New Zealand, N
 
 - Section MC 5(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 354(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178656) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MC 5(2)(a): replaced (with effect on 1 April 2008), on 2 November 2012, by [section 124](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985895) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MC 5(2)(a)(ii): amended, on 1 July 2018, by [section 13](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512338) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 5(2)(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 211(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391801) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MC 5(3): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 108(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388849) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section MC 5 list of defined terms **resident**: repealed (with effect on 1 April 2008), on 29 August 2011, by [section 108(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388849) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -76206,24 +77977,31 @@ child, civil union partner, de facto partner, entitlement period, New Zealand, N
 
 Despite [sections MC 3 to MC 5](#DLM1518479), a person does not qualify for—
 
-- (a) an abating WFF tax credit if, during the relationship period, they receive a parent's allowance continued by [clause 3](../2014/56-veterans-support-act-2014.md#DLM5659515) of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under [section 72](../2014/56-veterans-support-act-2014.md#DLM5537979) or [75](../2014/56-veterans-support-act-2014.md#DLM5998604) of that Act:
+- (a) an abating WFF tax credit or a Best Start tax credit if, during the relationship period, they receive a parent's allowance continued by [clause 3](../2014/56-veterans-support-act-2014.md#DLM5659515) of Schedule 1 of the Veterans' Support Act 2014 or a children's pension under [section 72](../2014/56-veterans-support-act-2014.md#DLM5537979) or [75](../2014/56-veterans-support-act-2014.md#DLM5998604) of that Act:
 - (b) an in-work tax credit, parental tax credit, or minimum family tax credit if, during the relationship period, they receive—
   - (i) an income-tested benefit; or
   - (ii) *\[Repealed\]*
-  - (iii) a parent’s allowance or a children's pension.
+  - (iii) a parent’s allowance or a children's pension:
+- (c) a Best Start tax credit, if they receive, in relation to a relevant dependent child,—
+  - (i) a parental tax credit:
+  - (ii) a parent’s allowance or a children’s pension:
+  - (iii) a parental leave payment or preterm baby payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987.
 
-abating WFF tax credit, income-tested benefit, in-work tax credit, minimum family tax credit, parental tax credit, relationship period
+abating WFF tax credit, Best Start tax credit, income-tested benefit, in-work tax credit, minimum family tax credit, parental tax credit, relationship period
 
 2004 No 35 [s KD 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), “qualifying person”
 
 <details><summary>Amendment history</summary>
 
+- Section MC 6(a): amended, on 1 July 2018, by [section 14(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512339) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 6(a): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
-- Section MC 6(a): amended, on 1 April 2008, by [section 460(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6(b): amended, on 1 April 2008, by [section 460(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6(b)(ii): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 355(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178657) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MC 6(b)(iii): amended, on 1 July 2018, by [section 14(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512339) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 6(b)(iii): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
+- Section MC 6(c): inserted, on 1 July 2018, by [section 14(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512339) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 6 list of defined terms **abating WFF tax credit**: inserted, on 1 April 2008, by [section 460(3)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 6 list of defined terms **Best Start tax credit**: inserted, on 1 July 2018, by [section 14(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512339) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 6 list of defined terms **family assistance credit**: repealed, on 1 April 2008, by [section 460(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 460(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 6 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 460(3)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172770) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -76350,9 +78128,9 @@ abating WFF tax credit, Commissioner, family tax credit, financially independent
   - (ii) the spouse, civil union partner, or de facto partner of a person eligible to be a transitional resident who has not made an election under [section HR 8(4)](#DLM1517674) (Transitional residents):
   - (iii) a person who is the proprietor of, or employed in, a residence established under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), or a residential disability care institution as defined in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001, or another institution in which a child is cared for.
 
-**Meaning for abating WFF tax credit, family tax credit, child tax credit**
+**Meaning for abating WFF tax credit, family tax credit, Best Start tax credit, child tax credit**
 
-(2) For the purposes of [sections MD 3](#DLM1518515) and [MZ 1](#DLM1518622) (which relate to family tax credit and the child tax credit), a person is a **principal caregiver** of a dependent child if the person—
+(2) For the purposes of [sections MD 3](#DLM1518515), [MG 1](#LMS63782), and [MZ 1](#DLM1518622) (which relate to certain tax credits for families), a person is a **principal caregiver** of a dependent child if the person—
 
 - (a) lives apart from another person who qualifies under [section MC 2](#DLM1518477) in relation to the dependent child; and
 - (b) has the dependent child in their exclusive care for periods totalling at least one-third of—
@@ -76389,8 +78167,9 @@ abating WFF tax credit, child tax credit, civil union partner, Commissioner, de 
 <details><summary>Amendment history</summary>
 
 - Section MC 10(1)(b)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section MC 10(2) heading: amended, on 1 July 2018, by [section 15(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512340) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 10(2) heading: amended, on 1 April 2008, by [section 464(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172774) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 10(2): amended, on 1 April 2008, by [section 464(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172774) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10(2): amended, on 1 July 2018, by [section 15(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512340) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MC 10(3) heading: amended, on 1 April 2008, by [section 464(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172774) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 10(4) heading: amended, on 1 April 2008, by [section 464(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172774) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 10(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 357(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178659) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -76410,7 +78189,7 @@ abating WFF tax credit, child tax credit, civil union partner, Commissioner, de 
 
 **Meaning**
 
-(1) In [subparts MB to MF](#DLM1518453) and [MZ](#DLM1518621),—
+(1) In [subparts MB to MG](#DLM1518453) and [MZ](#DLM1518621),—
 
 - (a) a **relationship period** means an unbroken period in a tax year, whether the period consists of some or all of the days in the tax year:
 - (b) an **entitlement period**, for a person, means a period that forms all or part of a relationship period during which the person meets the continuing requirements set out in [section MC 8](#DLM1518488).
@@ -76422,6 +78201,12 @@ abating WFF tax credit, child tax credit, civil union partner, Commissioner, de 
 Commissioner, entitlement period, relationship period, tax year
 
 2004 No 35 ss [KD 2AA(1), (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “eligible period”, “specified period”
+
+<details><summary>Amendment history</summary>
+
+- Section MC 11(1): amended, on 1 July 2018, by [section 16](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512341) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
 
 <a id="DLM1518502"></a>
 
@@ -76894,6 +78679,7 @@ amount, child, civil union partner, de facto partner, entitlement period, in-wor
 (1) This section applies when—
 
 - (a) a person qualifies under [section MC 2](#DLM1518477) (Who qualifies for entitlements under family scheme?) in relation to a dependent child; and
+- (ab) the dependent child is born before 1 July 2018, and, if the expected due date for the dependent child is on or after 1 July 2018, the person has elected in writing to apply this section; and
 - (b) neither the person nor their spouse, civil union partner, or de facto partner receives—
   - (i) a social assistance payment or has a suspended entitlement to an income-tested benefit at any time during the first 70 days after the date of the dependent child’s birth (the **parental entitlement period**); or
   - (ii) a parental leave payment or preterm baby payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 at any time for the child.
@@ -76935,6 +78721,7 @@ apply, assessment, civil union partner, de facto partner, dependent child, incom
 
 <details><summary>Amendment history</summary>
 
+- Section MD 11(1)(ab): inserted, on 1 July 2018, by [section 17](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512342) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MD 11(1)(b)(i): amended, on 1 April 2015 (applying for dependent children born on or after that date), by [section 6(1)](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111212) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 11(1)(b)(ii): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 11(5)(b): replaced, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
@@ -77389,7 +79176,7 @@ amount, deduction, family scheme income, full-time earner, income tax liability,
 
 (1) This section applies when—
 
-- (a) a person who is a principal caregiver expects to be entitled, throughout a selected period, to a tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit) or, as applicable, [sections MD 1](#DLM1518504) and [ME 1](#DLM1518564) (Minimum family tax credit); and
+- (a) a person who is a principal caregiver expects to be entitled, throughout a selected period, to a WFF tax credit; and
 - (b) [section MF 2](#DLM1518580) does not apply to the person; and
 - (c) the person wants the tax credit to be paid by instalment before the end of the tax year that contains the selected period.
 
@@ -77407,7 +79194,7 @@ ask, Commissioner, pay, principal caregiver, relationship period, selected perio
 
 <details><summary>Amendment history</summary>
 
-- Section MF 1(1)(a): amended, on 1 April 2008, by [section 483](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172812) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 1(1)(a): replaced, on 1 July 2018, by [section 18](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512343) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 1 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
@@ -77423,24 +79210,27 @@ ask, Commissioner, pay, principal caregiver, relationship period, selected perio
 - (a) a person—
   - (i) expects that in a relationship period they will be entitled to receive an income-tested benefit; or
   - (ii) applies under [section 80KP](../1994/166-tax-administration-act-1994.md#DLM1259624) of the Tax Administration Act 1994 to the chief executive for payment of a tax credit for a period after an income-tested benefit has ended; and
-- (b) the chief executive—
-  - (i) is authorised by [section 80KN](../1994/166-tax-administration-act-1994.md#DLM1258192) of that Act to pay an abating WFF tax credit to the person; and
-  - (ii) does not ask the Commissioner under [section 80KQ](../1994/166-tax-administration-act-1994.md#DLM1259620) of that Act to accept from the person an application for a notice of entitlement.
+- (b) the chief executive is authorised by [section 80KN](../1994/166-tax-administration-act-1994.md#DLM1258192) of that Act to pay to the person—
+  - (i) an abating WFF tax credit:
+  - (ii) a Best Start tax credit; and
+- (c) the chief executive does not ask the Commissioner under [section 80KQ](../1994/166-tax-administration-act-1994.md#DLM1259620) of that Act to accept from the person an application for a notice of entitlement.
 
 **No entitlement**
 
 (2) The person is not entitled to apply under [section MF 1](#DLM1518577) for the payment of the tax credit by instalment for the relationship period, and [section 80KN](../1994/166-tax-administration-act-1994.md#DLM1258192) applies.
 
-abating WFF tax credit, apply, ask, chief executive, Commissioner, income-tested benefit, notice of entitlement, pay, relationship period, tax credit
+abating WFF tax credit, apply, ask, Best Start tax credit, chief executive, Commissioner, income-tested benefit, notice of entitlement, pay, relationship period, tax credit
 
 2004 No 35 s [KD 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section MF 2(1)(b)(i): amended, on 1 April 2008, by [section 484(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172813) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 2(1)(b): replaced, on 1 July 2018, by [section 19(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512344) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 2(1)(c): inserted, on 1 July 2018, by [section 19(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512344) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 2 list of defined terms **abating WFF tax credit**: inserted, on 1 April 2008, by [section 484(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172813) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 2 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section MF 2 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section MF 2 list of defined terms **Best Start tax credit**: inserted, on 1 July 2018, by [section 19(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512344) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 2 list of defined terms **family assistance credit**: repealed, on 1 April 2008, by [section 484(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172813) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -77492,31 +79282,34 @@ amount, apply, Commissioner, family scheme income, tax credit, tax year, WFF tax
 
 #### MF 4 Requirements for calculating instalment of tax credit
 
-**How to calculate instalment**
+**When this section applies**
 
-(1) The Commissioner must calculate the amount of an instalment by way of tax credit under [section MD 1](#DLM1518504) (Abating WFF tax credit) or, as applicable, [sections MD 1](#DLM1518504) and [ME 1](#DLM1518564) (Minimum family tax credit)—
+(1) This section applies for an instalment by way of tax credit under—
 
-- (a) as if the calculation period referred to in [section MF 3](#DLM1518582) were a relationship period; and
-- (b) using—
-  - (i) a value for family scheme income as directed by [section MF 3(2)(c)](#DLM1518582); and
-  - (ii) the amounts of family tax credit, in-work tax credit, child tax credit, parental tax credit, family credit abatement, and minimum family tax credit set out in sections [MD 3](#DLM1518515), [MD 4](#DLM1518522), [MD 11](#DLM1518543), [MD 12](#DLM1518546), and [ME 1](#DLM1518564) (which relate to credits).
+- (a) [section MD 1](#DLM1518504) (Abating WFF tax credit):
+- (b) [section ME 1](#DLM1518564) (Minimum family tax credit):
+- (c) [section MG 1](#LMS63782) (Best Start tax credit entitlement).
+
+**How to calculate instalment: period**
+
+(2) The Commissioner must calculate the amount of the instalment as if the calculation period referred to in [section MF 3](#DLM1518582) were a relationship period.
+
+**How to calculate instalment: amount**
+
+(3) The Commissioner must calculate the amount of the instalment using—
+
+- (a) a value for family scheme income as directed by [section MF 3(2)(c)](#DLM1518582); and
+- (b) the amounts of family tax credit, in-work tax credit, child tax credit, parental tax credit, family credit abatement, minimum family tax credit, Best Start tax credit, and Best Start credit abatement set out in [sections MD 3](#DLM1518515), [MD 4](#DLM1518522), [MD 11](#DLM1518543), [MD 12](#DLM1518546), [MD 13](#DLM1518553), [ME 1](#DLM1518564), [MG 2](#LMS63785), and [MG 3](#LMS63788).
 
 **Instalment shown in complete dollars**
 
-(2) An instalment of a tax credit under [section MD 1](#DLM1518504) or, as applicable, [sections MD 1](#DLM1518504) and [ME 1](#DLM1518564), is to be shown in a notice of entitlement in complete dollars.
+(4) The instalment is to be shown in a notice of entitlement in complete dollars.
 
-amount, child tax credit, Commissioner, family credit abatement, family scheme income, family tax credit, in-work tax credit, minimum family tax credit, notice of entitlement, parental tax credit, relationship period, tax credit
-
-2004 No 35 s [KD 5(6A), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+amount, Best Start credit abatement, Best Start tax credit, child tax credit, Commissioner, family credit abatement, family scheme income, family tax credit, in-work tax credit, minimum family tax credit, notice of entitlement, parental tax credit, relationship period, tax credit
 
 <details><summary>Amendment history</summary>
 
-- Section MF 4(1): amended, on 1 April 2008, by [section 486(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172815) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 4(1)(b)(ii): amended, on 1 April 2008, by [section 486(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172815) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 4 list of defined terms **family support**: repealed, on 1 April 2008, by [section 486(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172815) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 4 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 486(3)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172815) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 4 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 486(3)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172815) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 4 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 486(3)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172815) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 4: replaced, on 1 July 2018, by [section 20](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512345) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -77802,6 +79595,10 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 - (c) increase the amount appearing as an item in the formula for the parental tax credit set out in [section MD 12(3)](#DLM1518546) (Calculation of parental tax credit):
 - (cb) increase the amounts appearing as the amount of the threshold set out in [section MD 13(3)](#DLM1518553):
 - (d) increase the amount appearing as an item in the formula for the minimum family tax credit in [section ME 1(3)](#DLM1518564) (Minimum family tax credit):
+- (db) change the amounts in [section MG 2(2)(a)](#LMS63785) (Best Start tax credit) by an amount that—
+  - (i) corresponds to the movement in the New Zealand Consumers Price Index that has not yet been taken into account by an increase:
+  - (ii) is rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
+- (dc) change the amounts in [section MG 3(2)(a)](#LMS63788) (Best Start tax credit abatement):
 - (e) replace [schedule 31](#DLM1523391) (Annualised equivalent amount for [Part M](#DLM1518405)).
 
 **Order in Council under subsection (1)(a): requirements**
@@ -77812,9 +79609,16 @@ amount, apply, Commissioner, family scheme, income tax liability, notice of enti
 - (b) in the case of the second Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 July 2018 is 5% or more:
 - (c) in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
 
+**Order in Council under subsection (1)(db): requirements**
+
+(2BA) An Order in Council under subsection (1)(db),—
+
+- (a) in the case of the first Order in Council made under subsection (1)(db), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 July 2018 is 5% or more:
+- (b) in the case of a subsequent Order in Council under subsection (1)(db), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
+
 **How movement in CPI determined**
 
-(2B) For the purposes of subsections (1)(a)(i) and (2)(a), (b), and (c), a movement in the New Zealand Consumers Price Index over a period is determined by comparing the following numbers:
+(2B) For the purposes of subsections (1)(a)(i) and (db)(i), (2), and (2BA), a movement in the New Zealand Consumers Price Index over a period is determined by comparing the following numbers:
 
 - (a) the number that, when the period started, was the most recent quarterly index number of the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products:
 - (b) the number that, when the period ended, was the most recent quarterly index number of the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products.
@@ -77855,11 +79659,16 @@ amount, family tax credit, in-work tax credit, minimum family tax credit, parent
 - Section MF 7(1)(b): amended, on 1 April 2008, by [section 489(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 94(3)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981180) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(d): amended, on 1 April 2008, by [section 489(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(1)(db): inserted, on 1 July 2018, by [section 21(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(1)(dc): inserted, on 1 July 2018, by [section 21(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2)(a): replaced, on 1 April 2018, by [section 56(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2)(b): replaced, on 1 April 2018, by [section 56(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2)(c): inserted, on 1 April 2018, by [section 56(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2BA) heading: inserted, on 1 July 2018, by [section 21(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2BA): inserted, on 1 July 2018, by [section 21(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2B) heading: replaced, on 1 April 2018, by [section 56(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2B): replaced, on 1 April 2018, by [section 56(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) (and see [section 56(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512418) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section MF 7(2B): amended, on 1 July 2018, by [section 21(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512348) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section MF 7(2C) heading: inserted, on 24 May 2011, by [section 6(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(2C): inserted, on 24 May 2011, by [section 6(3)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741012) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(4) heading: amended, on 1 April 2008, by [section 489(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -77868,6 +79677,149 @@ amount, family tax credit, in-work tax credit, minimum family tax credit, parent
 - Section MF 7 list of defined terms **in-work payment**: repealed, on 1 April 2008, by [section 489(6)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **in-work tax credit**: inserted, on 1 April 2008, by [section 489(6)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 489(6)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172818) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="LMS63791"></a>
+
+### Subpart MG Best Start tax credit
+
+<details><summary>Amendment history</summary>
+
+- Subpart MG: inserted, on 1 July 2018, by [section 22](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512349) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS63782"></a>
+
+#### MG 1 Best Start tax credit entitlement
+
+**Best Start tax credit for dependent child**
+
+(1) A person is entitled to a tax credit, the **Best Start tax credit**, for an entitlement period for a dependent child equal to an amount calculated using the formula in subsection (2), if—
+
+- (a) the person qualifies under [section MC 2](#DLM1518477) (Who qualifies for entitlements under family scheme?); and
+- (b) the person is a principal caregiver for the dependent child during the entitlement period; and
+- (c) the dependent child is aged less than 3 years old; and
+- (d) the dependent child is born—
+  - (i) on or after 1 July 2018; or
+  - (ii) before 1 July 2018, but the expected due date for the child is on or after 1 July 2018.
+
+**Best Start tax credit formula**
+
+(2) The formula is—
+
+Best Start tax credit − credit abatement.
+
+**Definition of items in formula**
+
+(3) In the formula,—
+
+- (a) **Best Start tax credit** is the person’s Best Start tax credit for the entitlement period for the dependent child, calculated using the formula in [section MG 2](#LMS63785):
+- (b) **credit abatement** is the person’s Best Start credit abatement, calculated using the formula in [section MG 3](#LMS63788).
+
+**Extra instalment**
+
+(4) This section is overridden by [section 80KW](../1994/166-tax-administration-act-1994.md#DLM1264739) of the Tax Administration Act 1994.
+
+Best Start credit abatement, Best Start tax credit, dependent child, entitlement period, principal caregiver
+
+<details><summary>Amendment history</summary>
+
+- Section MG 1: inserted, on 1 July 2018, by [section 22](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512349) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS63785"></a>
+
+#### MG 2 Best Start tax credit
+
+**Best Start tax credit for dependent child**
+
+(1) For the purposes of [section MG 1(3)(a)](#LMS63782), the person’s Best Start tax credit for the entitlement period for the dependent child is calculated using the formula—
+
+prescribed amount × days ÷ 365.
+
+**Definition of items in formula**
+
+(2) In the formula,—
+
+- (a) **prescribed amount** is, for the dependent child, $3,120:
+- (b) **days** is the number of days in the entitlement period.
+
+**If dependent child dies during entitlement period**
+
+(3) The person continues to be entitled to the Best Start tax credit for 4 weeks after the dependent child dies, if the person otherwise meets the requirements of [section MG 1(1)](#LMS63782).
+
+**Order in Council increasing amount**
+
+(4) The amount in subsection (2)(a) may be changed as prescribed by the Governor-General by Order in Council under [section MF 7](#DLM1518597) (Orders in Council).
+
+**When another person cares for dependent child**
+
+(5) A Best Start tax credit must be reduced in proportion to the time in the entitlement period that the dependent child spends in the exclusive care of another person who qualifies under [section MC 2](#DLM1518477) (Who qualifies for entitlements under family scheme?).
+
+amount, Best Start tax credit, dependent child, entitlement period
+
+<details><summary>Amendment history</summary>
+
+- Section MG 2: inserted, on 1 July 2018, by [section 22](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512349) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS63788"></a>
+
+#### MG 3 Best Start credit abatement
+
+**When this section applies**
+
+(1) For the purposes of [section MG 1(3)(b)](#LMS63782) the person’s Best Start credit abatement for the entitlement period is calculated using the formula—
+
+full-year abatement × days ÷ 365.
+
+**Definition of items in formula**
+
+(2) In the formula,—
+
+- (a) **full-year abatement** is,—
+  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $79,000, 21 cents for each complete dollar of the excess; or
+  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $79,000, 21 cents for each complete dollar of the excess:
+- (b) **days** is the number of days in the entitlement period excluding—
+  - (i) the days on which the dependent child is less than 1 year old:
+  - (ii) the days of any calendar months in which the person receives protected Best Start tax credit as described in [section MG 4](#LMS63790).
+
+**Order in Council increasing amount**
+
+(3) The amounts in subsection (2)(a) may be changed as prescribed by the Governor-General by Order in Council under [section MF 7](#DLM1518597) (Orders in Council).
+
+amount, Best Start credit abatement, Best Start tax credit, civil union partner, de facto partner, dependent child, entitlement period, family scheme income, income-tested benefit, protected Best Start tax credit, relationship period, spouse
+
+<details><summary>Amendment history</summary>
+
+- Section MG 3: inserted, on 1 July 2018, by [section 22](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512349) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS63790"></a>
+
+#### MG 4 Person receiving protected Best Start tax credit
+
+**Requirements**
+
+(1) For the purposes of [section MG 3(2)(b)(ii)](#LMS63788), a person who receives protected Best Start tax credit for a calendar month in an entitlement period, is a person who, in the calendar month,—
+
+- (a) has no spouse, civil union partner, or de facto partner, receives an income-tested benefit, and derives family scheme income that is less than the amount set out in [section MG 3(2)(a)(i)](#LMS63788):
+- (b) has a spouse, civil union partner, or de facto partner, receives an income-tested benefit, and derives family scheme income that together with the family scheme income of their spouse, civil union partner, or de facto partner is less than the amount set out in [section MG 3(2)(a)(ii)](#LMS63788).
+
+**Annualised equivalent**
+
+(2) [Section MB 2](#DLM1518457) (Adjustment for period that is less or more than 1 year) applies to adjust the amount of family scheme income to provide an annualised equivalent.
+
+amount, Best Start tax credit, civil union partner, de facto partner, entitlement period, family scheme income, income-tested benefit, protected Best Start tax credit, spouse
+
+<details><summary>Amendment history</summary>
+
+- Section MG 4: inserted, on 1 July 2018, by [section 22](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512349) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -95419,7 +97371,7 @@ amount, approved issuer, associated person, deduction, financial arrangement, fi
 
 (4) Subject to subsection (6), the deferral calculation referred to in subsection (2)(b)(ii) is the percentage calculated using the formula—
 
-accumulated payments ÷ accumulated accruals.
+accumulated payments ÷ (accumulated accruals − hybrid deductions).
 
 **Definition of items in formula**
 
@@ -95430,7 +97382,8 @@ accumulated payments ÷ accumulated accruals.
   - (ii) ends on the NRFAI due date for the borrower’s income year:
 - (b) **accumulated accruals** is an amount equal to the total expenditure that the borrower incurs under the arrangement when the arrangement is a related-party debt for the period that—
   - (i) starts on the day on which the financial arrangement first meets the requirements for a related-party debt; and
-  - (ii) ends on the last day of the income year before the income year referred to in paragraph (a)(ii).
+  - (ii) ends on the last day of the income year before the income year referred to in paragraph (a)(ii):
+- (c) **hybrid deductions** is an amount equal to the part of the expenditure that the borrower incurs under the arrangement in the period given by paragraph (b) that has been denied as a deduction under [subpart FH](#LMS65879) (Hybrid and branch mismatches of deductions and income from multi-jurisdictional arrangements) when the expenditure is incurred and is not allowed as a deduction under the subpart in that period, on the date referred to in paragraph (b)(ii).
 
 **When calculation treated as more than 90%**
 
@@ -95457,11 +97410,15 @@ accumulated payments ÷ accumulated accruals.
 
 Three years ago, NZ Sub A Ltd (A) borrowed NZ$1m from a non-resident associate (Foreign Lender Ltd). A’s financial arrangement expenditure on this arrangement for each year has been $42,000, $50,000 and $53,000. For the same 3-year period, A has paid interest of $19,000, $20,000 and $21,000. At the end of the second year, the deferral calculation is ($19,000 + $20,000) ÷ $42,000 = 92.9%, so no NRFAI arises. However, at the end of the third year the deferral calculation is ($19,000 + $20,000 + $21,000) ÷ ($42,000 + $50,000) = 65.2%. As this is below 90%, NRFAI arises for the first time in the third year. The NRFAI will be treated as paid under [section RF 12E](#DLM7227943) on the last day of the second month after A’s balance date.
 
-amount, amount of tax, approved issuer, associated person, company, financial arrangement, financial arrangements rules, fixed establishment, income year, interest, money lent, non-resident, non-resident financial arrangement income, non-resident passive income, New Zealand, New Zealand banking group, NRFAI due date, NRWT, NRWT rules, pay, related-party debt, resident in New Zealand, source in New Zealand
+amount, amount of tax, approved issuer, arrangement, associated person, company, financial arrangement, financial arrangements rules, fixed establishment, income year, interest, money lent, non-resident, non-resident financial arrangement income, non-resident passive income, New Zealand, New Zealand banking group, NRFAI due date, NRWT, NRWT rules, pay, related-party debt, resident in New Zealand, ring-fenced tax loss, source in New Zealand
 
 <details><summary>Amendment history</summary>
 
 - Section RF 2C: inserted, on 30 March 2017, by [section 274](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832663) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section RF 2C(4) formula: amended, on 1 July 2018, by [section 46(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) (and see [section 46(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section RF 2C(5)(c): inserted, on 1 July 2018, by [section 46(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) (and see [section 46(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section RF 2C list of defined terms **arrangement**: inserted, on 1 July 2018, by [section 46(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section RF 2C list of defined terms **ring-fenced tax loss**: inserted, on 1 July 2018, by [section 46(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505959) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -96912,7 +98869,8 @@ amount, company, foreign dividend, group investment fund, ICA company, Maori aut
 
 - (a) the amount is more than the tax required to be paid by the person under this Part; and
 - (b) the Commissioner is satisfied, or receives notice, that the person is entitled to the refund before the end of—
-  - (i) the 4-year period under [section 108](../1994/166-tax-administration-act-1994.md#DLM354691) of the Tax Administration Act 1994 for amendment of an assessment, if subparagraph (ii) does not apply; or
+  - (i) the 4-year period under [section 108](../1994/166-tax-administration-act-1994.md#DLM354691) of the Tax Administration Act 1994 for amendment of an assessment, if subparagraphs (ib) and (ii) do not apply; or
+  - (ib) the 7-year period under [section GC 13(6)](#DLM1517112) (Calculation of arm’s length amounts) for amendment of assessments, if that subsection applies; or
   - (ii) the extended period allowed by the Commissioner under [section 78B](../1994/166-tax-administration-act-1994.md#DLM1258167) of that Act, if the Commissioner exercises the discretion under that section.
 
 **Refundable credits**
@@ -96930,6 +98888,8 @@ amount of tax, assessment, Commissioner, notice, pay, refundable tax credit, tax
 <details><summary>Amendment history</summary>
 
 - Section RM 2(1)(b): replaced (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by [section 87(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 2(1)(b)(i): amended, on 1 July 2018, by [section 48(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS42010) (and see [section 48(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS42010) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section RM 2(1)(b)(ib): inserted, on 1 July 2018, by [section 48(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS42010) (and see [section 48(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS42010) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section RM 2(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 541(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401105) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 2(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 541(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401105) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 2(2) heading: repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, pursuant to [section 87(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -98963,7 +100923,7 @@ In this Act, unless the context requires otherwise,—
 
 **1990 version provisions**
 
-**abating WFF tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**abating WFF tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **absentee**—
 
@@ -99040,6 +101000,8 @@ In this Act, unless the context requires otherwise,—
 **acquisition price** is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
 
 **active service area** is defined in [section CW 24(2)](#DLM1513215) (Deferred military pay for active service) for the purposes of that section
+
+**act together** is defined in [section FH 15(1)](#LMS65878) (Definitions)
 
 **actuarial reserves** is defined in [section EZ 59](#DLM3112424) (Meaning of actuarial reserves)
 
@@ -99217,7 +101179,7 @@ In this Act, unless the context requires otherwise,—
 
 **approved issuer** means a person for whom an approval under [section 32M](../1994/166-tax-administration-act-1994.md#DLM1264423) of the Tax Administration Act 1994 is in force
 
-**arm's length amount**, for an arrangement that is a cross-border arrangement under [section GC 6](#DLM1517090) (Purpose of rules and nature of arrangements) means an arm's length amount of consideration under [section GC 13](#DLM1517112) (Calculation of arm's length amounts)
+**arm's length amount**, for an arrangement that is a cross-border arrangement under [section GC 6](#DLM1517090) (Purpose and application of rules and nature of arrangements) means an arm's length amount of consideration under [section GC 13](#DLM1517112) (Calculation of arm's length amounts)
 
 **arrangement** means an agreement, contract, plan, or understanding, whether enforceable or unenforceable, including all steps and transactions by which it is carried into effect
 
@@ -99368,6 +101330,10 @@ In this Act, unless the context requires otherwise,—
 - (b) are made using professional judgement, training and experience; and
 - (c) are not deliberately overstated or understated
 
+**Best Start credit abatement** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+
+**Best Start tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+
 **BETA** has the same meaning as **branch equivalent tax account**
 
 **BETA company**
@@ -99412,6 +101378,8 @@ In this Act, unless the context requires otherwise,—
 **branch equivalent tax credit** means a credit referred to in [section OA 5(5)](#DLM1518642) (Credits)
 
 **branch equivalent tax debit** means a debit referred to in [section OA 6(5)](#DLM1518651) (Debits)
+
+**branch mismatch report** is defined in [section FH 15(1)](#LMS65878) (Definitions)
 
 **bribe** is defined in [section DB 45(4)](#DLM1513696) (Bribes) for the purposes of that section
 
@@ -99526,22 +101494,22 @@ In this Act, unless the context requires otherwise,—
 
 **charitable trust** is defined in [section HC 13](#DLM1517283) (Charitable trusts) for the purposes of the trust rules
 
-**chief executive** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**chief executive** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **chief executive of the administering department**—
 
 - (a) means the chief executive, appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), of the department responsible for administering the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and
 - (b) includes any person authorised to perform any of the functions of the chief executive
 
-**child** in [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definition of **dependent child**, means a person who is not in a marriage, civil union, or de facto relationship, and who—
+**child** in [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definition of **dependent child**, means a person who is not in a marriage, civil union, or de facto relationship, and who—
 
 - (a) is aged 15 years or less; or
 - (b) is aged 16 or 17 years and is not financially independent; or
 - (c) is aged 18 years and is a person for whom a tax credit is allowed under [section MD 1](#DLM1518504) (Abating WFF tax credit) or both [sections MD 1](#DLM1518504) and [ME 1](#DLM1518564) (Minimum family tax credit)
 
-**child tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**child tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
-**civil union partner**, in [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families) and in [section LC 13](#DLM1949201) (Tax credits for independent earners) and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
+**civil union partner**, in [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families) and in [section LC 13](#DLM1949201) (Tax credits for independent earners) and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
 
 **claim**, in the life insurance rules, is defined in [section EY 7](#DLM1515780) (Meaning of claim)
 
@@ -99781,6 +101749,8 @@ In this Act, unless the context requires otherwise,—
 
 **control**
 
+**control group** is defined in [section FH 15(1)](#LMS65878) (Definitions)
+
 **control interest**, for a foreign company, is defined in [sections EX 2](#DLM1515411) (Four categories for calculating control interests) and [EX 7](#DLM1515424) (Indirect control interests)
 
 **control interest category** means 1 of the categories of control interest listed in [section EX 2(2)](#DLM1515411) (Four categories for calculating control interests)
@@ -99899,6 +101869,8 @@ In this Act, unless the context requires otherwise,—
 
 **counted associate** is defined in [section CD 22(9)](#DLM1512596) (Returns of capital: off-market share cancellations) for the purposes of that section
 
+**country-by-country report** is the report that must be provided to the Commissioner under [section 78G](../1994/166-tax-administration-act-1994.md#LMS57673) of the Tax Administration Act 1994
+
 **cover review period** is defined in [section EY 30](#DLM1515885) (Transitional adjustments: life risk)
 
 **credit account continuity provisions** means [section OB 41](#DLM1518791) (ICA debit for loss of shareholder continuity)
@@ -99922,6 +101894,8 @@ In this Act, unless the context requires otherwise,—
 
 - (a) a compromise, as that term is defined in [section 227](../1993/105-companies-act-1993.md#DLM321161) of the Companies Act 1993, in writing that, for the parties to the financial arrangement, is binding under [Part 14](../1993/105-companies-act-1993.md#DLM321160), [15](../1993/105-companies-act-1993.md#DLM321178), or [15A](../1993/105-companies-act-1993.md#DLM321191) of that Act, or is otherwise legally binding, to the extent to which the compromise does not cancel all of a debt:
 - (b) a suspension in part of the repayment of any deposit, the payment of any debt, or the discharge of any obligation, under [section 44](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144954) of the Corporations (Investigation and Management) Act 1989
+
+**cross-border related borrowing** is defined in [section GC 6(3B)](#DLM1517090) (Purpose and application of rules and nature of arrangements)
 
 **Crown Research Institute** is defined in [section 2](../1992/47-crown-research-institutes-act-1992.md#DLM264297) of the Crown Research Institutes Act 1992
 
@@ -99991,10 +101965,10 @@ In this Act, unless the context requires otherwise,—
 
 **deductible foreign equity distribution** means a distribution by a foreign company to a company, in relation to a share in the foreign company,—
 
-- (a) for which a deduction is allowed in the calculation of the income tax imposed by a country or territory other than New Zealand on the income of the foreign company or on the income of a company in the same group as the foreign company:
+- (a) for which a deduction against income or equivalent tax relief or tax benefit is allowed, or would be allowed in the absence of hybrid mismatch legislation, in the calculation of the income tax imposed by a country or territory other than New Zealand on the income of the foreign company or on the income of a company in the same group as the foreign company:
 - (b) sourced directly or indirectly out of an amount paid to the foreign company in relation to a financial arrangement or share by another company if—
   - (i) the foreign company is not liable for income tax imposed by a country or territory other than New Zealand on the amount paid to the foreign company; and
-  - (ii) the other company is allowed a deduction, in the calculation of the income tax imposed by a country or territory other than New Zealand on the income of the other company, for the amount paid to the foreign company
+  - (ii) the other company is allowed, or would be allowed in the absence of hybrid mismatch legislation, a deduction against income or equivalent tax relief or tax benefit, in the calculation of the income tax imposed by a country or territory other than New Zealand on the income of the other company, for the amount paid to the foreign company
 
 **deductible output tax**, in [sections DB 2](#DLM1513574) (Goods and services tax) and [EE 54](#DLM1514695) (Cost: GST) the sum of the following amounts, as applicable:
 
@@ -100006,6 +101980,8 @@ In this Act, unless the context requires otherwise,—
 - (b) an amount that is the result of an apportionment of input tax made in relation to the supply under [section 20(3C) to (3I)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of that Act to the extent to which the person does not have a deduction from output tax for the full amount of input tax:
 - (c) an amount of output tax accounted for in relation to the supply under [section 20(3J)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479) of that Act:
 - (d) an amount of output tax that is the result of adjustment made in relation to the supply under [sections 21 to 21H](../1985/141-goods-and-services-tax-act-1985.md#DLM83898) of that Act
+
+**deducting branch** is defined in [section FH 15(1)](#LMS65878) (Definitions)
 
 **deduction**, for a person, means a deduction of the person under [section BD 2](#DLM1512368) (Deductions)
 
@@ -100021,13 +101997,16 @@ In this Act, unless the context requires otherwise,—
   - (i) whose care is primarily the responsibility of the person; and
   - (ii) who is maintained as a member of that person's family; and
   - (iii) who is financially dependent on that person:
-- (b) does not include a child in relation to whom—
+- (b) for the purposes of the child tax credit and WFF tax credits other than the Best Start tax credit, does not include a child in relation to whom—
   - (i) a payment is made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
   - (ii) a benefit is being paid under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
-- (c) despite paragraph (b)(i), includes a child or a young person, as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989,—
+- (c) despite paragraph (b)(i), for the purposes of the child tax credit and WFF tax credits other than the Best Start tax credit, includes a child or a young person, as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989,—
   - (i) of whom the person is a parent within the meaning of that Act; and
   - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
-  - (iii) who, under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act, is placed in the charge of the person
+  - (iii) who, under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act, is placed in the charge of the person:
+- (d) for the purposes of the Best Start tax credit, includes a child for whom a person receives—
+  - (i) payments under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
+  - (ii) a benefit paid under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
 
 **deposit**—
 
@@ -100364,7 +102343,9 @@ In this Act, unless the context requires otherwise,—
 - (a) means a person who acquires a partner’s interests in a partnership:
 - (b) includes a person who is already a partner in the partnership when they acquire another partner’s interests
 
-**entitlement period** is defined in [section MC 11(1)](#DLM1518498) (Relationship periods and entitlement periods) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**entitlement period** is defined in [section MC 11(1)](#DLM1518498) (Relationship periods and entitlement periods) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+
+**entity** is defined in [section FH 15(1)](#LMS65878) (Definitions)
 
 **environmental restoration account** is defined in [section EK 23(3)](#DLM1515222) (Other definitions) for the purposes of [subpart EK](#DLM1515159) (Environmental restoration accounts)
 
@@ -100548,19 +102529,19 @@ In this Act, unless the context requires otherwise,—
 
 **family assistance credit**
 
-**family credit abatement** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**family credit abatement** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **family member** means a family member as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013
 
 **family plus**
 
-**family scheme** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**family scheme** means all the entitlements and tax credits for families arising under [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621)
 
-**family scheme income** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**family scheme income** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **family support**
 
-**family tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**family tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **farmer** is defined in [section EH 3(1)(a)](#DLM1514819) (Persons to whom main income equalisation scheme applies) for the purposes of the main income equalisation scheme
 
@@ -100721,6 +102702,8 @@ In this Act, unless the context requires otherwise,—
   - (ii) operates in relation to the company's or trustees' issue of residential mortgage backed securities; and
 - (e) has interests in financial arrangements only for the sole purpose of carrying out the company's or trustees' operations described in paragraph (d)(i) or (ii); and
 - (f) has financial statements that are prepared using IFRSs and are audited
+
+**financial instrument** is defined in [section FH 15(1)](#LMS65878) (Definitions)
 
 **financial liability** has the same meaning as in NZIAS 32
 
@@ -100982,7 +102965,7 @@ In this Act, unless the context requires otherwise,—
 
 **full reinsurance** is defined in [section EY 12(2)](#DLM1515800) (Meaning of life reinsurance)
 
-**full-time earner** is defined in [section MA 7](#DLM1518419) (Meaning of full-time earner for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**full-time earner** is defined in [section MA 7](#DLM1518419) (Meaning of full-time earner for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **fully credited** is defined in [section CD 43(26)](#DLM1512674) (Available subscribed capital (ASC) amount) for the purposes of that section
 
@@ -101050,7 +103033,7 @@ In this Act, unless the context requires otherwise,—
 
 **gifting settlor** is defined in [section EX 46(12)](#DLM1515559) (Limits on choice of calculation methods)
 
-**goods**, in [subpart MX](#DLM6767131) (Tax credits for R&D tax losses), in sections [CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), and [EA 3](#DLM1514272) (Prepayments), and in the definitions of **R&D expenditure**, **R&D material**, and **services**, is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
+**goods**, in [subpart MX](#DLM6767131) (Tax credits for R&D tax losses), in sections [CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), [EA 3](#DLM1514272) (Prepayments), [GB 54](#LMS66439) (Arrangements involving establishments), and [YD 4B](#LMS65015) (Meaning of permanent establishment), and in the definitions of **R&D expenditure**, **R&D material**, and **services**, is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)
 
 **government screen production payment**
 
@@ -101229,6 +103212,10 @@ In this Act, unless the context requires otherwise,—
 **housekeeper**
 
 **housekeeping payments**
+
+**hybrid mismatch legislation** is defined in [section FH 15(1)](#LMS65878) (Definitions)
+
+**hybrid mismatch report** is defined in [section FH 15(1)](#LMS65878) (Definitions)
 
 **ICA** means imputation credit account
 
@@ -101505,7 +103492,7 @@ In this Act, unless the context requires otherwise,—
 
 **in-work payment**
 
-**in-work tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**in-work tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **issue**,—
 
@@ -101695,7 +103682,7 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [sections EY 13](#DLM1515807) (Meaning of life reinsurance policy) and [EY 14](#DLM1515810) (Life insurance and life reinsurance: how sections relate); and
 - (b) when referred to in relation to a life reinsurer, means a life reinsurance policy under which the life reinsurer is the reinsurer
 
-**life reinsurer** is defined in [sections EY 12(4)](#DLM1515800) (Meaning of life reinsurance) and [EY 14](#DLM1515810) (Life insurance and life reinsurance: how sections relate)
+**life reinsurer** is defined in [sections EY 12(5)](#DLM1515800) (Meaning of life reinsurance) and [EY 14](#DLM1515810) (Life insurance and life reinsurance: how sections relate)
 
 **life risk** means an actuarially determined risk contingent on human life
 
@@ -102061,7 +104048,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) permanently affixed to the motor vehicle; and
   - (iii) neither collapsible nor capable of being folded down
 
-**minimum family tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**minimum family tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **minimum market value interest**—
 
@@ -102113,6 +104100,10 @@ In this Act, unless the context requires otherwise,—
 - (b) [section CZ 33(8)](#DLM6764656) (Transitional exception for accommodation provided to ministers of religion) for the purposes of that section
 
 **minor** is defined in [section HC 35(3)](#DLM1517360) (Beneficiary income of minors) for the purposes of that section and [sections HC 36](#DLM1517363), [HC 37](#DLM1517375), [LE 4](#DLM1518036), and [LF 2](#DLM1518068) (which relate to beneficiary minors)
+
+**mismatch amount** is defined in [section FH 15(1)](#LMS65878) (Definitions)
+
+**mismatch situation** is defined in [section FH 15(1)](#LMS65878) (Definitions)
 
 **mixed-ownership enterprise** means an entity specified in schedule 36, [part B](#DLM4581500) (Government enterprises)
 
@@ -102197,7 +104188,7 @@ In this Act, unless the context requires otherwise,—
 
 **net attributable FIF loss**, for a FIF and for an accounting period, means an amount of less than zero calculated for the accounting period under [section EX 50(3)](#DLM1515572) (Attributable FIF income method)
 
-**net family scheme income** is defined in [section ME 3](#DLM1686886) (Meaning of net family scheme income) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**net family scheme income** is defined in [section ME 3](#DLM1686886) (Meaning of net family scheme income) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **net gambling proceeds** means net proceeds as defined in [section 4](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003
 
@@ -102255,7 +104246,7 @@ In this Act, unless the context requires otherwise,—
 - (a) means a person resident in New Zealand under—
   - (i) [section EY 49](#DLM1515970) (Non-resident life insurer becoming resident):
   - (ii) [sections YD 1 to YD 3](#DLM1523134) (which relate to residence):
-- (b) is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+- (b) is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **New Zealand superannuation**—
 
@@ -102473,6 +104464,8 @@ In this Act, unless the context requires otherwise,—
 
 **NZIAS 41** is defined in [section EB 6(3)](#DLM1514298) (Cost) for the purposes of that section
 
+**OECD transfer pricing guidelines** means guidelines published by the Organisation for Economic Co-operation and Development as *OECD 2017, OECD Transfer Pricing Guidelines for Multinational Enterprises and Tax Administrations* 2017, OECD Publishing, Paris
+
 **offered or entered into in New Zealand**, for an insurance contract, a reinsurance contract, and a life insurance policy, means a contract or policy offered or entered into in New Zealand, whether or not—
 
 - (a) the contract or policy is executed in New Zealand; or
@@ -102592,7 +104585,7 @@ In this Act, unless the context requires otherwise,—
 
 **parental entitlement period** means the period of time described in [section MD 11(1)(b)(i)](#DLM1518543) (Entitlement to parental tax credit)
 
-**parental tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**parental tax credit** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **Part F activity** is defined in [schedule 4](#DLM1523257), part F, clause 7 (Standard rates of tax for schedular payments)
 
@@ -102689,6 +104682,8 @@ In this Act, unless the context requires otherwise,—
 - (b) is given an extended meaning in [section CW 16D(4)](#DLM6439793) (Accommodation expenditure: conferences and overnight stays) for the purposes of that section
 
 **period of restriction**
+
+**permanent establishment** is defined in [section YD 4B](#LMS65015) (Meaning of permanent establishment)
 
 **permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
@@ -103113,6 +105108,8 @@ In this Act, unless the context requires otherwise,—
 
 **prospecting permit** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
+**protected Best Start tax credit**, for a person, means an amount of family scheme income derived in the way set out in [section MG 4](#LMS63790) (Person receiving protected Best Start tax credit)
+
 **protected family support**
 
 **protected family tax credit**, for a person, means an amount of family scheme income derived in the way set out in [section MD 14](#DLM1518559) (Person receiving protected family tax credit)
@@ -103138,6 +105135,12 @@ In this Act, unless the context requires otherwise,—
 **public entertainer** is defined in [section CW 19(3)](#DLM1513188) (Amounts derived during short-term visits) for the purposes of that section
 
 **public official**
+
+**public project asset** is defined in [section FE 4B](#LMS65370) (Meaning of public project asset, public project debt, and public project participant debt)
+
+**public project debt** is defined in [section FE 4B](#LMS65370) (Meaning of public project asset, public project debt, and public project participant debt)
+
+**public project participant debt** is defined in [section FE 4B](#LMS65370) (Meaning of public project asset, public project debt, and public project participant debt)
 
 **public unit trust** means—
 
@@ -103294,6 +105297,8 @@ In this Act, unless the context requires otherwise,—
 
 **reinvestment profit**
 
+**related** is defined in [section FH 15(1)](#LMS65878) (Definitions)
+
 **related activity**
 
 **related by employment** is defined in [section EY 11(14)](#DLM1515797) (Superannuation schemes providing life insurance) for the purposes of that section
@@ -103302,7 +105307,10 @@ In this Act, unless the context requires otherwise,—
 
 **related employer** is defined in [section RD 51(6)](#DLM1520091) (Calculation of all-inclusive pay) for the purposes of that section
 
-**related-party debt** is defined in [section RF 12H](#DLM7227950) (Meaning of related-party debt) for the purposes of the NRWT rules
+**related-party debt** is defined in—
+
+- (a) [section RF 12H](#DLM7227950) (Meaning of related-party debt) for the purposes of the NRWT rules:
+- (b) [section RF 12H(1)](#DLM7227950), otherwise
 
 **related person** is defined in [section CZ 9B](#DLM2892900) (Available capital distribution amount: 1988 to 2010) for the purposes of that section
 
@@ -103311,7 +105319,7 @@ In this Act, unless the context requires otherwise,—
 - (a) an agreement for the purpose of [Part 6](../1976/166-matrimonial-property-act-1976.md#DLM441361) of the Property (Relationships) Act 1976 that is made on or after 28 July 1983 by the person with another person:
 - (b) an order under [section 25](../1976/166-matrimonial-property-act-1976.md#DLM441455) of the Property (Relationships) Act 1976 that is made by a court on or after 28 July 1983 in relation to the person and another person
 
-**relationship period** is defined in [section MC 11(1)](#DLM1518498) (Relationship periods and entitlement periods) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**relationship period** is defined in [section MC 11(1)](#DLM1518498) (Relationship periods and entitlement periods) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **relative**,—
 
@@ -103472,7 +105480,7 @@ In this Act, unless the context requires otherwise,—
 **returning share transfer** means an arrangement—
 
 - (a) under which—
-  - (i) a share (the **original share**) listed on an official list of a recognised exchange is transferred from a share supplier to a share user; and
+  - (i) a share (the **original share**) is transferred from a share supplier to a share user; and
   - (ii) it is conditionally or unconditionally agreed that the share user or an associated person pays a replacement payment to the share supplier or an associated person, if a dividend is payable on the original share; and
   - (iii) it is conditionally or unconditionally agreed that the original share or an identical share may be transferred from the share user to the share supplier or an associated person; and
 - (b) that is not a warrant or instalment receipt
@@ -103623,12 +105631,12 @@ In this Act, unless the context requires otherwise,—
 - (a) for the purposes of [section EW 31(11)](#DLM1515304) (Base price adjustment formula), a remission amount for a financial arrangement under which, and to the extent to which, because of the operation of [section HB 1](#DLM3676672) or [HG 2](#DLM1185059) (which relate to LTCs and partnerships), the person is also liable as debtor in their capacity of owner or partner
 - (b) *\[Repealed\]*
 
-**separated person**, in [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definitions of **spouse** and **civil union partner**, means a person who is separated and living apart from their spouse or civil union partner, whether under an agreement for separation, or under a court order, or otherwise
+**separated person**, in [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definitions of **spouse** and **civil union partner**, means a person who is separated and living apart from their spouse or civil union partner, whether under an agreement for separation, or under a court order, or otherwise
 
 **services**,—
 
 - (a) in [sections CD 5](#DLM1512550) (What is a transfer of value?) and [EA 3](#DLM1514272) (Prepayments), and [subpart MX](#DLM6767131) (Tax credits for R&D tax losses), means anything that is not goods, money, or a chose in action:
-- (b) in [sections CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), [subpart MX](#DLM6767131), and in the definitions of **R&D expenditure** and **R&D material**, means anything that is not goods or money, as each of those terms is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
+- (b) in [sections CX 1](#DLM1513328) (Goods and services tax), [DB 2](#DLM1513574) (Goods and services tax), and [GB 54](#LMS66439) (Arrangements involving establishments), in [subpart MX](#DLM6767131), in [section YD 4B](#LMS65015) (Meaning of permanent establishment), and in the definitions of **R&D expenditure** and **R&D material**, means anything that is not goods or money, as each of those terms is defined in [section 2](../1985/141-goods-and-services-tax-act-1985.md#DLM81045) of the Goods and Services Tax Act 1985
 
 **settlement**—
 
@@ -103819,7 +105827,7 @@ In this Act, unless the context requires otherwise,—
 
 **small passenger service vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
-**social assistance payment** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
+**social assistance payment** is defined in [section MA 8](#DLM1518423) (Some definitions for family scheme) for the purposes of [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families)
 
 **social assistance suspensory loan** is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
 
@@ -103907,7 +105915,7 @@ In this Act, unless the context requires otherwise,—
 - (b) is defined in [section EH 62](#DLM1514984) (Other definitions) for the purposes of the adverse event income equalisation scheme:
 - (c) is defined in [section EH 79](#DLM1515040) (Other definitions) for the purposes of the thinning operations income equalisation scheme
 
-**spouse**, in [subparts MA to MF](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
+**spouse**, in [subparts MA to MG](#DLM1518406) and [MZ](#DLM1518621) (which relate to tax credits for families), and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
 
 **spreading method** means a method listed in [section EW 14(2)](#DLM1515263) (What spreading methods do)
 
@@ -103952,6 +105960,8 @@ In this Act, unless the context requires otherwise,—
 
 **straight-line rate** is defined in [section EE 67](#DLM1514741) (Other definitions)
 
+**structured arrangement** is defined in [section FH 15(1)](#LMS65878) (Definitions)
+
 **subsidised transport** means the provision of transport or an entitlement to transport to an employee by the employer, or by a company (the **group company**) in the same group of companies as the employer, in a quarter, or an income year if [section RD 60](#DLM1520129) (Close company option) applies, if—
 
 - (a) the employer or group company carries on a business consisting of, or including, transporting the public for hire or reward; and
@@ -103985,7 +105995,7 @@ In this Act, unless the context requires otherwise,—
 
 **superannuation fund** means—
 
-- (a) a retirement scheme (within the meaning of section 6(1) of the Financial Markets Conduct Act 2013); and
+- (a) a retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013); and
 - (b) for a retirement scheme that is a trust, the trustees of the retirement scheme
 
 **superannuation policy** is defined in [section DZ 2(3)](#DLM1514206) (Life insurers acquiring property before 1 April 1988) for the purposes of that section and [section EZ 1](#DLM1515974) (Life insurers acquiring property before 1 April 1988)
@@ -104016,6 +106026,8 @@ In this Act, unless the context requires otherwise,—
 **supply** is defined in [section GC 14](#DLM1517114) (Definitions for [sections GC 6 to GC 13](#DLM1517090)) for the purposes of [sections GC 6](#DLM1517090), [GC 9](#DLM1517099) and [GC 10](#DLM1517103) (which relate to transfer pricing arrangements)
 
 **supporting asset base** is defined in [section EY 17](#DLM1515820) (Policyholder base income: profit participation policies)
+
+**surplus assessable income** is defined in [section FH 15(1)](#LMS65878) (Definitions)
 
 **surrender**, for an emissions unit, means surrender as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
 
@@ -104243,6 +106255,8 @@ In this Act, unless the context requires otherwise,—
 
 **total group debt**, for a New Zealand group, is defined in [section FE 15](#DLM1516452) (Total group debt) for the purposes of [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation)
 
+**total group non-debt liabilities** is defined in [section FE 16B](#LMS65792) (Total group non-debt liabilities) for the purposes of [subpart FE](#DLM1516396) (Interest apportionment on thin capitalisation)
+
 **total tax credit**, for a person, means the total amount of their tax credits under [Part L](#DLM1517891) (Tax credits and other credits)
 
 **total taxable supplies** is defined in [section RC 8(8)](#DLM1519816) (GST ratio method) for the purposes of that section and [sections RC 11](#DLM1519833), [RC 16](#DLM1519846), [RC 19](#DLM1519852), and [RC 31](#DLM1519902) (which relate to the calculation and payment of provisional tax using the GST ratio method)
@@ -104287,7 +106301,7 @@ In this Act, unless the context requires otherwise,—
 - (c) includes the release of an obligation that person B has to pay money to person A, either by agreement or operation of law; and
 - (d) **transfers value** has a corresponding meaning
 
-**transfer pricing arrangement** is defined in [section GC 6(2)](#DLM1517090) (Purpose of rules and nature of arrangements)
+**transfer pricing arrangement** is defined in [section GC 6(2)](#DLM1517090) (Purpose and application of rules and nature of arrangements)
 
 **transferee**—
 
@@ -104416,6 +106430,8 @@ In this Act, unless the context requires otherwise,—
 
 **wholly-owned group of companies** is defined in [section IC 4(1)](#DLM1517726) (Common ownership: wholly-owned groups of companies)
 
+**wholly-owned large multinational group** means a large multinational group for which a group of persons holds all the ownership interests in each member
+
 **widely-held company** means, at any time, a company that, at the time,—
 
 - (a) has no less than 25 shareholders (treating all associated shareholders as 1 person); and
@@ -104498,6 +106514,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **1988 version provisions**: repealed, on 1 April 2010, by [section 557(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **1990 version provisions**: repealed, on 1 April 2010, by [section 557(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **abating WFF tax credit**: inserted, on 1 April 2008, by [section 550(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **abating WFF tax credit**: amended, on 1 July 2018, by [section 23(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **ACC**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **accident compensation earnings-related payment** paragraph (d): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **accident compensation payment for attendant care**: repealed, on 17 July 2013, by [section 98(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -104506,6 +106523,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **acquire** paragraph (b): replaced (with effect on 1 April 2015), on 24 February 2016, by [section 235(2)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **acquire** paragraph (bb): inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(2)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **acquire** paragraph (c): amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(2)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **act together**: inserted, on 1 July 2018, by [section 49(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **actuarial reserves**: amended, on 1 July 2010, by [section 557(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **actuarially determined**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **after-income tax earnings**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(8)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -104533,6 +106551,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **apply**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **approved AIM provider**: inserted, on 1 April 2018, by [section 46(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912509) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **arm’s length amount**: amended, on 1 July 2018, by [section 49(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **ask**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **asset**: replaced, on 1 April 2014, by [section 127(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **asset** paragraph (c): inserted, on 29 March 2018 (with effect on 14 April 2014), by [section 243(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -104563,6 +106582,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **benefit**: repealed, on 7 November 2015, by [section 5(1)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **benefit fund PIE**: inserted, on 1 April 2010, by [section 557(19)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **best estimate assumptions**: inserted, on 1 July 2010, by [section 557(20)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **Best Start credit abatement**: inserted, on 1 July 2018, by [section 23(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **Best Start tax credit**: inserted, on 1 July 2018, by [section 23(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **BETA company**: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **bonus issue**: replaced (with effect on 1 October 2012), on 17 July 2013, by [section 98(7)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **boutique investor class**: inserted, on 1 April 2010, by [section 557(21)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -104572,6 +106593,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **branch equivalent loss**: amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(23)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **branch equivalent method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **branch equivalent tax account**: replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **branch mismatch report**: inserted, on 1 July 2018, by [section 49(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **bribe**: amended, on 7 November 2015, by [section 5(2)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **bright-line date**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(2)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **bright-line date**: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -104595,8 +106617,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **charitable organisation** paragraph (ab): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years, and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that section 144(6) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 applies for the relevant income year), on 30 June 2014, by [section 144(6)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **charitable purpose** paragraph (b)(i): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **charitable purpose** paragraph (b)(ii): amended, on 29 March 2018 (with effect on 1 April 2008), by [section 243(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **chief executive**: amended, on 1 July 2018, by [section 23(5)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **child**: amended, on 1 July 2018, by [section 23(6)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **child**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(5)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **child** paragraph (c): amended, on 1 April 2008, by [section 550(8)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **child tax credit**: amended, on 1 July 2018, by [section 23(7)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **civil union partner**: amended, on 1 July 2018, by [section 23(8)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **civil union partner**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(2)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **civil union partner**: amended, on 1 April 2009, by [section 36(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764982) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **class closing animal balance**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(11)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -104641,6 +106667,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **contract payment** paragraph (c): amended, on 1 April 2017, by [section 98(3)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **contractor R&D consideration**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **control**: repealed, on 1 April 2010, by [section 557(31)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **control group**: inserted, on 1 July 2018, by [section 49(5)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **controlled petroleum mining holding company** paragraph (b)(i): replaced, on 1 April 2018, by [section 243(10)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **convert**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(32)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **convertible credit**: repealed, on 1 April 2017, by [section 288(17)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -104651,6 +106678,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **cost of timber**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **council-controlled organisation** paragraph (b): amended, on 2 December 2011, by [section 14(1)](../2011/77-local-government-borrowing-act-2011.md#DLM3620730) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 **council-controlled organisation** paragraph (b): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section YA 1 **country-by-country report**: inserted, on 1 July 2018, by [section 49(6)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **cover review period**: inserted, on 1 July 2010, by [section 557(33)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **credit account continuity provisions**: replaced, on 1 April 2017, by [section 288(18)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **credit card repayment insurance**: inserted, on 1 July 2010, by [section 557(35)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -104658,6 +106686,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **creditable membership** paragraph (b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(36)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **creditable membership** paragraph (b)(ib): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(36)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **creditor workout**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **cross-border related borrowing**: inserted, on 1 July 2018, by [section 49(7)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **CTR**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **CTR account**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **CTR additional dividend**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -104678,13 +106707,19 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **decommissioning**: inserted, on 1 April 2018, by [section 243(12)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **deductible foreign equity distribution**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(40)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **deductible foreign equity distribution** paragraph (a): replaced (with effect on 27 October 2010), on 2 November 2012, by [section 154(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **deductible foreign equity distribution** paragraph (a): amended, on 1 July 2018, by [section 49(8)(a)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YA 1 **deductible foreign equity distribution** paragraph (b)(ii): amended, on 1 July 2018, by [section 49(8)(b)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **deductible output tax**: inserted, on 1 April 2011, by [section 132(9)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **deductible output tax** paragraph (a)(iii): amended (with effect on 1 April 2011), on 2 November 2012, by [section 154(6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **deductible output tax** paragraph (a)(iv): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **deducting branch**: inserted, on 1 July 2018, by [section 49(9)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **defined benefit fund**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **dependent child**: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by [section 7(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170220) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
+- Section YA 1 **dependent child** paragraph (b): amended, on 1 July 2018, by [section 23(9)(a)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **dependent child** paragraph (b)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Section YA 1 **dependent child** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section YA 1 **dependent child** paragraph (c): amended, on 1 July 2018, by [section 23(9)(b)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **dependent child** paragraph (c)(iii): amended, on 1 July 2018, by [section 23(9)(c)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **dependent child** paragraph (d): inserted, on 1 July 2018, by [section 23(9)(c)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **derivative instrument**: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(41)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **derived from New Zealand**: repealed, on 21 December 2010, by [section 132(10)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **descendant**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 98(13)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -104779,6 +106814,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **engaged in full-time work**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(4)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **entering owner**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(16)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **entering partner**: inserted, on 1 April 2008, by [section 23(5)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **entitlement period**: amended, on 1 July 2018, by [section 23(10)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **entity**: inserted, on 1 July 2018, by [section 49(10)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **equity instrument**: inserted, on 1 April 2008, by [section 550(14)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ESCT**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(58)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **ESCT rate threshold amount**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(59)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -104809,9 +106846,13 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **fair dividend rate periodic method**: inserted, on 24 February 2016, by [section 235(20)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **fair value method**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(69)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **family assistance credit**: repealed, on 1 April 2008, by [section 550(16)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **family credit abatement**: amended, on 1 July 2018, by [section 23(11)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **family member**: inserted, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section YA 1 **family plus**: repealed, on 1 April 2008, by [section 550(17)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **family scheme**: replaced, on 1 July 2018, by [section 23(12)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **family scheme income**: amended, on 1 July 2018, by [section 23(13)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **family support**: repealed, on 1 April 2008, by [section 550(18)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **family tax credit**: amended, on 1 July 2018, by [section 23(14)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **farm-in party**: inserted, on 1 April 2018, by [section 243(32)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **farm-out arrangement**: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(8)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **farmland**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(7)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
@@ -104835,6 +106876,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **financial institution special purpose vehicle**: inserted (with effect on 1 June 2010), on 7 September 2010, by [section 117(6)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **financial institution special purpose vehicle** paragraph (c): substituted, on 21 December 2010, by [section 132(17)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **financial institution special purpose vehicle** paragraph (d)(ii): amended, on 21 December 2010, by [section 132(17)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **financial instrument**: inserted, on 1 July 2018, by [section 49(11)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **financial liability**: inserted, on 30 June 2014, by [section 144(14)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **financial risk**: inserted, on 1 July 2010, by [section 557(72)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **financial statements**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -104889,6 +106931,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **former Financial Reporting Standard 35**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **former financial reporting standards without IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **former generally accepted accounting practice without IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section YA 1 **full-time earner**: amended, on 1 July 2018, by [section 23(15)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **fully credited for conduit tax relief**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(21)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(84)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **fully imputed** paragraph (a): amended, on 29 March 2018, by [section 243(34)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -104903,6 +106946,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **generally accepted accounting practice with IFRS**: inserted, on 1 April 2014, by [section 97](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740500) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **gifting settlor**: inserted, on 1 April 2008, by [section 550(21)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **goods**: amended, on 1 July 2018, by [section 49(12)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **goods**: amended, on 29 March 2018 (with effect on 1 April 2015), by [section 243(35)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **goods**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(22)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **goods**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(22)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -104936,6 +106980,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **household member**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(6)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **housekeeper**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(7)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **housekeeping payments**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(8)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **hybrid mismatch legislation**: inserted, on 1 July 2018, by [section 49(13)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YA 1 **hybrid mismatch report**: inserted, on 1 July 2018, by [section 49(14)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **ICA company**: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 127(13)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **IFRS**: inserted, on 1 April 2008, by [section 550(23)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **IFRS**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -104998,6 +107044,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **investor interest**: replaced, on 17 July 2013, by [section 98(21)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **in-work payment**: repealed, on 1 April 2008, by [section 550(27)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **in-work tax credit**: inserted, on 1 April 2008, by [section 550(27)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **in-work tax credit**: amended, on 1 July 2018, by [section 23(16)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **jurisdictional attributed income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(104)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **jurisdictional attributed income**: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **jurisdictional BE income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(104)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -105039,6 +107086,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **life financial reinsurance**: inserted, on 1 January 2010, by [section 557(110)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **life fund PIE**: inserted, on 1 April 2010, by [section 557(111)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **life insurance rules**: repealed, on 2 November 2012, by [section 154(21)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **life reinsurer**: amended, on 1 July 2018, by [section 49(16)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **life risk**: inserted, on 1 July 2010, by [section 557(112)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **life risk component**: inserted, on 1 July 2010, by [section 557(113)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **limited non-transaction shares**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(15)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -105094,7 +107142,6 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **maximum deficit debit**: repealed, on 1 April 2017, by [section 288(65)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **maximum permitted ratio**: amended, on 1 April 2017, by [section 288(66)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **maximum permitted ratio**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(25)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section YA 1 **minimum QC interest**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(67)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **member** paragraph (b): repealed, on 1 April 2011, by [section 117(16)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **member credit contribution**: inserted, on 1 April 2008, by [section 135(6)](110-taxation-kiwisaver-act-2007.md#DLM1107430) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 **member credit contribution** paragraph (a)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(119)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -105104,6 +107151,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **mineral miner**: inserted (with effect on 1 April 2014), on 24 February 2016, by [section 235(31)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **mineral mining asset**: inserted, on 1 April 2014, by [section 127(20)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **minimum family tax credit**: inserted, on 1 April 2008, by [section 550(29)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **minimum family tax credit**: amended, on 1 July 2018, by [section 23(17)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section YA 1 **minimum QC interest**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(67)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **mining company**: repealed, on 1 April 2014, by [section 127(21)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **mining development expenditure**: amended, on 1 April 2014, by [section 127(22)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **mining exploration expenditure**: amended, on 1 April 2014, by [section 127(23)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -105121,6 +107170,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **mining venture**: repealed, on 1 April 2014, by [section 127(35)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **minister of religion**: replaced (with effect on 1 April 2015), on 24 February 2016, by [section 235(33)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **minister of religion**: replaced (with effect on 1 July 2013), on 24 February 2016, by [section 235(32)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **mismatch amount**: inserted, on 1 July 2018, by [section 49(17)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YA 1 **mismatch situation**: inserted, on 1 July 2018, by [section 49(18)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **money lent** paragraph (e): inserted, on 30 March 2017, by [section 288(68)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **monthly instalment plan**: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -105137,6 +107188,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **net attributable CFC loss**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(123)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **net attributable FIF income**: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(26)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **net attributable FIF loss**: inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(26)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **net family scheme income**: amended, on 1 July 2018, by [section 23(18)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **net family scheme income**: amended, on 1 April 2008, by [section 550(30)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **net loss**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(34)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **net mining loss**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 118(14)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -105151,6 +107203,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **New Zealand emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(127)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **New Zealand partnership**: inserted, on 1 April 2008, by [section 23(10)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **New Zealand repatriation amount**: repealed, on 24 February 2016, by [section 235(36)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **New Zealand resident** paragraph (b): amended, on 1 July 2018, by [section 23(19)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(i): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(ii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **New Zealand superannuation** paragraph (b)(iii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -105209,6 +107262,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **NZIAS 39**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **NZIAS 39**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 41**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **OECD transfer pricing guidelines**: inserted, on 1 July 2018, by [section 49(19)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **offered or was offered or entered into**: amended, on 29 March 2018 (with effect on 1 April 2017 and applying for a life insurance premium that is derived on or after that date by Lloyd’s of London), by [section 243(50)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **offshore development**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(138)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **offshore RLWT person**: inserted, on 1 July 2016, by [section 50(8)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
@@ -105238,6 +107292,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **owner's associate**: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 154(27)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **owner's interests**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(33)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **paid work**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(11)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **parental tax credit**: amended, on 1 July 2018, by [section 23(20)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **Part F activity**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(144)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **Part F activity**: amended, on 1 April 2017, by [section 98(8)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **partner**: substituted, on 1 April 2008, by [section 23(11)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -105263,6 +107318,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **period of continuous work**: inserted (with effect on 4 September 2010), on 30 March 2017, by [section 288(83)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **period of continuous work**: repealed (with effect on 1 April 2015), on 30 March 2017, by [section 288(84)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **period of restriction**: repealed, on 29 March 2018, by [section 243(56)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **permanent establishment**: inserted, on 1 July 2018, by [section 49(20)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **permit area**: replaced, on 1 April 2014, by [section 127(42)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **permit area** paragraph (b): amended (with effect on 1 April 2014), on 24 February 2016, by [section 235(43)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **personal injury by accident**: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(12)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -105373,6 +107429,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **proportional debt ratio**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 288(90)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **proportional ownership ratio**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 288(91)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **proportional-stapling company**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(171)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **protected Best Start tax credit**: inserted, on 1 July 2018, by [section 23(21)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **protected family support**: repealed, on 1 April 2008, by [section 550(50)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **protected family tax credit**: inserted, on 1 April 2008, by [section 550(50)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **PSR period**: inserted, on 1 July 2010, by [section 557(172)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -105380,6 +107437,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **public authority** paragraph (d): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **public authority** paragraph (e): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **public official**: repealed, on 7 November 2015, by [section 5(1)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
+- Section YA 1 **public project asset**: inserted, on 1 July 2018, by [section 49(21)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YA 1 **public project debt**: inserted, on 1 July 2018, by [section 49(21)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YA 1 **public project participant debt**: inserted, on 1 July 2018, by [section 49(21)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **public unit trust** paragraph (a): amended, on 24 February 2016, by [section 235(49)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **public unit trust** paragraph (b)(vi): replaced, on 24 February 2016, by [section 235(49)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **public unit trust** paragraph (b)(vii): replaced, on 24 February 2016, by [section 235(49)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -105412,9 +107472,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **registered as a charitable entity**: repealed, on 1 July 2008, by [section 48(4)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 **reinsurance grandparenting start day**: inserted, on 1 July 2010, by [section 557(178)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **reinvestment profit**: repealed, on 1 April 2014, by [section 127(46)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section YA 1 **related-party debt**: inserted, on 30 March 2017, by [section 288(96)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **related**: inserted, on 1 July 2018, by [section 49(22)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **related activity**: repealed, on 1 April 2018, by [section 243(62)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **related-party debt**: replaced, on 1 July 2018, by [section 49(23)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **related person**: substituted, on 1 April 2010, by [section 557(179)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **relationship period**: amended, on 1 July 2018, by [section 23(22)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **relative**: substituted, on 1 April 2010, by [section 557(180)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **relative** paragraph (a): amended, on 2 November 2012 (applying for income years beginning on or after the date on which the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802) receives the Royal assent), by [section 154(34)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **relative** paragraph (a): amended, on 1 April 2010, by [section 118(23)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -105453,6 +107515,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **retirement scheme contribution**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **retirement scheme contributor**: inserted, on 1 April 2008, by [section 550(57)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **retirement scheme prescribed rate**: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 118(25)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **returning share transfer** paragraph (a)(i): amended, on 1 July 2018, by [section 49(24)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **revenue account property**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(186)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **revenue account property** paragraph (b): amended (with effect on 1 January 2009), on 7 September 2010, by [section 117(24)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **revenue account property** paragraph (c): amended (with effect on 1 January 2009), on 29 August 2011, by [section 130(14)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -105486,8 +107549,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **secured amounts**: substituted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(40)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **self-remission**: inserted (with effect on 1 April 2011), on 30 March 2017, by [section 288(103)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **self-remission** paragraph (b): repealed, on 29 March 2018 (with effect on 1 April 2011), by [section 243(70)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **separated person**: amended, on 1 July 2018, by [section 23(23)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **separated person**: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(13)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **services** paragraph (a): amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(57)(a)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **services** paragraph (b): amended, on 1 July 2018, by [section 49(25)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **services** paragraph (b): amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(57)(b)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **settlement**: amended (with effect on 4 September 2010), on 27 February 2014, by [section 127(50)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **settlement** paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(12)(a)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
@@ -105526,6 +107591,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **significant financial hardship**: repealed, on 1 April 2011, by [section 117(27)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **small partnership**: inserted, on 1 April 2008, by [section 23(13)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **small passenger service vehicle**: inserted, on 1 October 2017, by [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section YA 1 **social assistance payment**: amended, on 1 July 2018, by [section 23(24)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **sound commercial reason**: inserted, on 1 April 2008, by [section 550(61)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **source in New Zealand**: amended, on 21 December 2010, by [section 132(43)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **special account**: repealed, on 2 June 2016, by [section 71(11)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -105535,12 +107601,14 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **specified activity net income**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **specified activity net loss**: repealed, on 1 April 2018, by [section 243(80)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **specified mineral**: repealed, on 1 April 2014, by [section 127(52)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **spouse**: amended, on 1 July 2018, by [section 23(25)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512362) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section YA 1 **spouse**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(14)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **stapled**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **stapled debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **starting date**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(203)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **State enterprise**: amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **statutory trustee company**: amended, on 29 March 2018, by [section 243(81)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **structured arrangement**: inserted, on 1 July 2018, by [section 49(26)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **subsidy claim form** paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **subsidy claim form** paragraph (f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **substituting debenture**: repealed, on 1 April 2015 (not applying, for an income year, to a debenture that a person is party to, if the debenture is issued under an arrangement entered into before 22 November 2013; and a binding ruling on the application of section FA 2(5) was issued to the person in relation to the arrangement; and the binding ruling would continue to apply but for the repeal of the substituting debenture rule by the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (the **Act**); and for the whole of the income year, the total amount and the term of all debentures issued under the arrangement are not more than those disclosed in the application for the binding ruling; and the person makes an irrevocable election in writing, received by the Commissioner on or before 31 July 2014, that the repeal of the substituting debenture rule in the Act does not apply to their debenture), by [section 144(43)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -105550,6 +107618,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **superannuation scheme** paragraph (a)(v): amended, on 1 April 2014, by [section 127(53)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **supplementary dividend holding company**: repealed, on 1 April 2013 (applying for the 2013–14 and later income years), by [section 118(30)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **supporting asset base**: inserted, on 1 July 2010, by [section 557(205)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **surplus assessable income**: inserted, on 1 July 2018, by [section 49(27)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **surrender**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(206)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **surrender value**: inserted, on 1 July 2010, by [section 557(207)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **systematic, investigative, and experimental activities**: repealed (with effect on 1 April 2009), on 30 March 2017, by [section 288(108)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -105584,6 +107653,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **time of the disposal**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(64)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **time of the sale**: repealed (with effect on 1 April 2015), on 24 February 2016, by [section 235(65)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **Tokelau International Trust Fund**: inserted, on 1 April 2008, by [section 550(65)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **total group non-debt liabilities**: inserted, on 1 July 2018, by [section 49(28)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **tracking account**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(212)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **tracking associate**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(213)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **trading stock** paragraph (a): amended (with effect on 1 April 2008), on 30 March 2017, by [section 288(113)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) (and see [section 288(123)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -105598,6 +107668,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **transaction shares**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(29)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **transfer**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(45)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **transfer of value** paragraph (b)(ii): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 132(46)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **transfer pricing arrangement**: amended, on 1 July 2018, by [section 49(29)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **transitional period**: inserted, on 1 April 2008, by [section 550(66)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **trust rules** paragraph (a): repealed, on 1 April 2011, by [section 117(30)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **trust rules** paragraph (gb): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 288(116)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -105619,6 +107690,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **voting interest** paragraph (a): amended, on 2 November 2012, by [section 154(41)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **voting interest** paragraph (b): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **WFF tax credit**: inserted, on 1 April 2008, by [section 550(68)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **wholly-owned large multinational group**: inserted, on 1 July 2018, by [section 49(30)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **widely-held GIF**: substituted, on 1 April 2010, by [section 557(220)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **widely-held superannuation fund**: substituted, on 1 April 2010, by [section 557(221)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **withdrawal**: repealed, on 1 April 2011, by [section 117(32)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -107578,11 +109650,22 @@ New Zealand, resident in New Zealand
 
 (17B) Income has a source in New Zealand if, treating all of the partners of a New Zealand partnership as resident in New Zealand, the income is treated as having a source in New Zealand under another provision of this section. The application of the other provisions of this section is unaffected if this subsection does not apply.
 
+**Income through permanent establishment**
+
+(17C) Income attributable to a permanent establishment in New Zealand of a non-resident has a source in New Zealand, except if—
+
+- (a) subsections (15) to (17) provide otherwise:
+- (b) the income is a dividend from a share in a foreign company that is not revenue account property.
+
+**Income taxable under double tax agreement**
+
+(17D) Income of a non-resident that may be taxed in New Zealand under a double tax agreement has a source in New Zealand, except if the income is a dividend from a share in a foreign company that is not revenue account property.
+
 **Any other source in New Zealand**
 
 (18) Income derived directly or indirectly from any other source in New Zealand has a source in New Zealand.
 
-accident compensation payment, amount, business, company, debenture, deduction, dispose, employer, fixed establishment, general insurance, income, interest, life insurer, local authority, money lent, New Zealand, New Zealand partnership, New Zealand resident, non-resident, partner, pay, pension, public authority, redemption payment, royalty, share, source in New Zealand, superannuation scheme
+accident compensation payment, amount, business, company, debenture, deduction, dispose, dividend, double tax agreement, employer, fixed establishment, foreign company, general insurance, income, interest, life insurer, local authority, money lent, New Zealand, New Zealand partnership, New Zealand resident, non-resident, partner, pay, pension, permanent establishment, public authority, redemption payment, revenue account property, royalty, share, source in New Zealand, superannuation scheme
 
 2004 No 35 [s FB 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -107591,9 +109674,49 @@ accident compensation payment, amount, business, company, debenture, deduction, 
 - Section YD 4(11)(b)(i): replaced, on 30 March 2017, by [section 294](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832853) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YD 4(17B) heading: inserted, on 1 April 2008, by [section 26(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185178) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YD 4(17B): inserted, on 1 April 2008, by [section 26(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185178) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YD 4(17C) header: inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YD 4(17C): inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YD 4(17D) header: inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YD 4(17D): inserted, on 1 July 2018, by [section 50(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) (and see [section 50(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- List of defined terms **dividend**: inserted, on 1 July 2018, by [section 50(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- List of defined terms **double tax agreement**: inserted, on 1 July 2018, by [section 50(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- List of defined terms **foreign company**: inserted, on 1 July 2018, by [section 50(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 4 list of defined terms **New Zealand partnership**: inserted, on 1 April 2008, by [section 26(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185178) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YD 4 list of defined terms **partner**: inserted, on 1 April 2008, by [section 26(2)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185178) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- List of defined terms **permanent establishment**: inserted, on 1 July 2018, by [section 50(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- List of defined terms **revenue account property**: inserted, on 1 July 2018, by [section 50(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506014) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 4 compare note: amended, on 29 March 2018 (with effect on 1 April 2008), by section 248 of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS65015"></a>
+
+#### YD 4B Meaning of permanent establishment
+
+**What this section does**
+
+(1) This section gives the meaning of **permanent establishment** for a person or other enterprise (the **enterprise**) that makes in New Zealand a supply of goods or services.
+
+**Double tax agreement with applicable definition**
+
+(2) **Permanent establishment**, for an enterprise that is resident in a country or territory with which New Zealand has a double tax agreement that includes a definition of permanent establishment, has the meaning given by—
+
+- (a) the double tax agreement:
+- (b) [section GB 54](#LMS66439) (Arrangements involving establishments), if the enterprise meets the requirements of the section.
+
+**No double tax agreement with applicable definition**
+
+(3) **Permanent establishment**, for an enterprise that is resident in New Zealand or in a country or territory with which New Zealand does not have a double tax agreement that includes a definition of permanent establishment, has the meaning given by [schedule 23](#LMS58227) (Meaning of permanent establishment).
+
+**Interpretation of schedule 23**
+
+(4) [Schedule 23](#LMS58227) is treated as applying consistently with the guidance relevant to the schedule that is provided by the Commentary on Article 5 of the Model Tax Convention on Income and on Capital, in *Model Tax Convention on Income and on Capital* published by the Organisation for Economic Co-operation and Development, as amended at the beginning of the income year in which the enterprise makes the supply.
+
+business, double tax agreement, goods, New Zealand, non-resident, permanent establishment, resident in New Zealand, services
+
+<details><summary>Amendment history</summary>
+
+- Section YD 4B: inserted, on 1 July 2018, by [section 51(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506015) (and see [section 51(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506015) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -107609,6 +109732,10 @@ accident compensation payment, amount, business, company, debenture, deduction, 
 - (b) a contract is made in New Zealand and is performed, in whole or in part, by a person outside New Zealand; or
 - (c) a contract is made outside New Zealand and is performed, in whole or in part, by a person in New Zealand; or
 - (d) interest or a redemption payment is derived from money lent outside New Zealand to a New Zealand resident (the **borrower**) for the purposes of a business they carry on outside New Zealand through a fixed establishment outside New Zealand and through which the borrower lends money to another New Zealand resident.
+
+**Exception when permanent establishment**
+
+(1BA) This section does not apply to business activities that a person carries on through a permanent establishment in New Zealand.
 
 **Relationship with source rules**
 
@@ -107677,6 +109804,8 @@ amount, business, gross, financial arrangement, fixed establishment, income, inc
 
 - Section YD 5(1)(c): amended, on 30 March 2017, by [section 295(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832854) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YD 5(1)(d): inserted, on 30 March 2017, by [section 295(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832854) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YD 5(1BA) heading: inserted, on 1 July 2018, by [section 52(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506021) (and see [section 52(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506021) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section YD 5(1BA): inserted, on 1 July 2018, by [section 52(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506021) (and see [section 52(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506021) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YD 5(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 574(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401547) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 5(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 574(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401547) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YD 5(1B)(a): amended, on 30 March 2017, by [section 295(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832854) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -107706,6 +109835,26 @@ amount, business, gross, financial arrangement, fixed establishment, income, inc
 - Section YD 5 list of defined terms **pay**: inserted, on 30 March 2017, by [section 295(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832854) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YD 5 list of defined terms **redemption payment**: inserted, on 30 March 2017, by [section 295(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832854) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YD 5 list of defined terms **source in New Zealand**: inserted, on 30 March 2017, by [section 295(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832854) (and see [section 5](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832314)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+
+</details>
+
+<a id="LMS65028"></a>
+
+#### YD 5B Attribution of income and expenditure to permanent establishment in New Zealand
+
+**When this section applies**
+
+(1) This section applies when a person carries on business activities through a permanent establishment in New Zealand.
+
+**Apportionment**
+
+(2) The amounts of income and expenditure of the person that must be attributed to the permanent establishment are the amounts of income and expenditure that the permanent establishment might be expected to derive and incur if it were a distinct and separate enterprise engaged in the same or similar activities under the same or similar conditions and dealing wholly independently with the person.
+
+amount, income, New Zealand, permanent establishment
+
+<details><summary>Amendment history</summary>
+
+- Section YD 5B: inserted, on 1 July 2018, by [section 53(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506022) (and see [section 53(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506022) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 
 </details>
 
@@ -110337,7 +112486,7 @@ expenditure related to the acquisition of land
 
 ## Schedule 23 Meaning of permanent establishment
 
-s YD 4B(3)
+[s YD 4B(3)](#LMS65015)
 
 <details><summary>Amendment history</summary>
 
@@ -110669,12 +112818,8 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 
 | *Column 1*<br>**Annual amount, calculated in accordance with** <br>**[section MF 3(2)(a)](#DLM1518582)** | *Column 2*<br>**Annualised equivalent amount for section MF 3(2)(b)**<br>$ |
 | --- | --- |
-| Amount does not exceed $36,350 | $36,350 |
-| Amount exceeds $36,350 but does not exceed $38,000 | 38,000 |
-| Amount exceeds $38,000 but does not exceed $39,500 | 39,500 |
-| Amount exceeds $39,500 but does not exceed $41,000 | 41,000 |
-| Amount exceeds $41,000 but does not exceed $42,500 | 42,500 |
-| Amount exceeds $42,500 but does not exceed $44,000 | 44,000 |
+| Amount does not exceed $42,700 | $42,700 |
+| Amount exceeds $42,700 but does not exceed $44,000 | 44,000 |
 | Amount exceeds $44,000 but does not exceed $45,500 | 45,500 |
 | Amount exceeds $45,500 but does not exceed $47,000 | 47,000 |
 | Amount exceeds $47,000 but does not exceed $48,500 | 48,500 |
@@ -110730,7 +112875,8 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 31: amended (with effect on 1 April 2012), on 7 May 2012, by [section 138](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM4289304) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Schedule 31: amended, on 1 July 2018, by [section 255(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21163) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 31: amended, on 1 July 2018, by [section 255(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21163) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 31: amended, on 1 October 2008, by [section 52(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328104) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Schedule 31: amended, on 1 October 2008, by [section 52(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328104) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Schedule 31: amended, on 1 October 2008, by [section 52(c)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328104) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -112298,7 +114444,7 @@ Section 37: “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
 [Section 80B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of **income**, paragraph (b): “tax deduction on any of those benefits under the fourth proviso to section NC 6(1) of the Income Tax Act 2004” is replaced by “tax withheld or deducted for any of those benefits under section RD 11(3) of the Income Tax Act 2007”.
 
-Section 82A(5): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
+[Section 82A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
 [Section 83(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): “Income Tax Act 2004” is replaced by “Income Tax Act 2007”.
 
@@ -116632,7 +118778,7 @@ After [section 225A](../1994/166-tax-administration-act-1994.md#DLM359315): inse
 | Business-related provisions, listed in the appendix to this schedule | The tax year basis for these provisions is omitted, or changed to an income year basis. |
 | [CD 39(9)(b), (c)](#DLM1512666) | A dividend payable to a shareholder by a company when the amount is applied under [section CD 39(9)(a)](#DLM1512666) by the shareholder against a loan from the company to the shareholder includes a dividend that is paid without any withholding of an amount of resident withholding tax or non-resident withholding tax. |
 | [FA 3(2)](#DLM1516263) | An ambiguity is removed, which ensures that an amount of the dividend is treated as being derived on the sale of the shares to the extent to which it matches any trading loss of the share dealer. |
-| [FA 5(6)](#DLM1516263) | The time of association is clarified as being the time at which the associated person acquires the asset. |
+| [FA 5(6)](#DLM1516274) | The time of association is clarified as being the time at which the associated person acquires the asset. |
 | [FA 9(2) and (3)](#DLM1516284) | The time of association is clarified as being the time at which the associated person acquires the asset. |
 | [FC 2 to FC 6](#DLM1516380) | The transfer on death to the executor/administrator and the subsequent transfer from the executor/administrator to the estate is treated as one transfer. |
 | [GB 1](#DLM1516871) | [Section GB 1(3)](#DLM1516871) is clarified to confirm that the amount of the dividend derived is part of the consideration for the shares. |
@@ -127686,7 +129832,7 @@ This Act is the [Taxation (Annual Rates, Foreign Superannuation, and Remedial Ma
 
 #### 4 Income Tax Act 2007
 
-This Part amends the [Income Tax Act 2007](#DLM1512300).
+This Part amends the Income Tax Act 2007.
 
 <a id="LMS2323"></a>
 
@@ -127831,7 +129977,7 @@ Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [Part 2](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175213)
 
-Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [sections 48](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512402), [50](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512404), [52–56](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512406)
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [subpart 1](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512320) of Part 1, [sections 48](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512402), [50](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512404), [52–56](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512406)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
