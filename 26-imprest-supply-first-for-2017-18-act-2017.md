@@ -9,9 +9,9 @@ assent: "2017-06-28"
 
 # Imprest Supply (First for 2017/18) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/26-imprest-supply-first-for-2017-18-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/26-imprest-supply-first-for-2017-18-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/26-imprest-supply-first-for-2017-18-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/26/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/26-imprest-supply-first-for-2017-18-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/26-imprest-supply-first-for-2017-18-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/26-imprest-supply-first-for-2017-18-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/26/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 August 2017
+**Version as at:** 1 July 2018
 
 **Assent:** 28 June 2017
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Imprest Supply (First for 2017/18) Act 2017: repealed, on the close of 30 June 2018, by [section 3(2)](#DLM7291510).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -151,4 +157,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Imprest Supply (First for 2017/18) Act 2017 (2017 No 26): [section 3(1)](#DLM7291510)
+Imprest Supply (First for 2017/18) Act 2017 (2017 No 26): [section 3](#DLM7291510)
