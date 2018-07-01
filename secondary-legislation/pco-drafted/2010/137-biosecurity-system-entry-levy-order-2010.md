@@ -10,9 +10,9 @@ gazetted: "2010-06-03"
 
 # Biosecurity (System Entry Levy) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/137/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/137/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 July 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 137](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316373) of the Biosecurity Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Biosecurity, makes the following order.
+Pursuant to [section 137](../../../act/public/1993/95-biosecurity-act-1993.md#DLM316373) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Biosecurity, makes the following order.
 
 **Order**
 
@@ -64,7 +64,7 @@ This order comes into force on 1 July 2010.
 
 **importer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-**Joint Border Management System** has the meaning given in section 131A of the Customs and Excise Act 1996
+**Joint Border Management System** has the meaning given in [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **leviable importation** means an importation on which a levy is payable in accordance with this order
 
@@ -122,7 +122,7 @@ The chief executive must—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 June 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+- Heading: revoked, on 1 July 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) of the Biosecurity (System Entry Levy) Amendment Order 2018 (LI 2018/91).
 
 </details>
 
@@ -130,29 +130,19 @@ The chief executive must—
 
 #### 6A Levy rate for year beginning with 1 July 2013
 
-(1) The rate of the levy for the year beginning with 1 July 2013 is as follows:
-
-- (a) $12.77 per leviable importation in the period beginning with 1 July 2013 and ending on the close of 31 July 2013; and
-- (b) for each leviable importation in the period beginning with 1 August 2013 and ending with the close of 30 June 2014,—
-  - (i) $12.77 per importation for which an inward cargo transaction fee is payable under [regulation 13A(2)(a)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of the Customs and Excise Regulations 1996 in respect of cargo or goods carried on a ship or boat:
-  - (ii) $12.77 per importation for which an inward cargo transaction fee is payable under [regulation 13A(2)(b)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of those regulations in respect of goods or cargo carried on an aircraft:
-  - (iii) $17.63 per importation for which an import entry transaction fee is payable under [regulation 24A](../1996/232-customs-and-excise-regulations-1996.md#DLM220500) of those regulations.
-
-(2) The levy is inclusive of goods and services tax.
-
-(3) [Clauses 7 to 11](#DLM3000061) and [14](#DLM3000069) do not apply to the levy for which the rate is fixed in this clause.
-
 <details><summary>Amendment history</summary>
 
-- Clause 6A: inserted, on 21 June 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
+- Clause 6A: revoked, on 1 July 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) of the Biosecurity (System Entry Levy) Amendment Order 2018 (LI 2018/91).
 
 </details>
+
+*\[Revoked\]*
 
 ### Provisions relating to levy year beginning with 1 July 2015
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+- Heading: revoked, on 1 July 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) of the Biosecurity (System Entry Levy) Amendment Order 2018 (LI 2018/91).
 
 </details>
 
@@ -160,26 +150,19 @@ The chief executive must—
 
 #### 6B Levy rate for year beginning with 1 July 2015
 
-(1) The rate of the levy for the levy year beginning with 1 July 2015 for each leviable importation in that year is as follows:
-
-- (a) $13.15 per importation for which an inward cargo transaction fee is payable under [regulation 13A(2)(a)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of the Customs and Excise Regulations 1996 in respect of cargo or goods carried on a ship or boat:
-- (b) $13.15 per importation for which an inward cargo transaction fee is payable under [regulation 13A(2)(b)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of those regulations in respect of goods or cargo carried on an aircraft:
-- (c) $17.37 per importation for which an import entry transaction fee is payable under [regulation 24A](../1996/232-customs-and-excise-regulations-1996.md#DLM220500) of those regulations.
-
-(2) The levy is exclusive of goods and services tax.
-
 <details><summary>Amendment history</summary>
 
-- Clause 6B: inserted, on 1 July 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+- Clause 6B: revoked, on 1 July 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) of the Biosecurity (System Entry Levy) Amendment Order 2018 (LI 2018/91).
 
 </details>
 
-### Provisions relating to levy for levy year beginning with 1 July 2016 and subsequent years
+*\[Revoked\]*
+
+### Calculating and setting levy rate
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 June 2013, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
-- Heading: amended, on 1 July 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+- Heading: replaced, on 1 July 2018, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) of the Biosecurity (System Entry Levy) Amendment Order 2018 (LI 2018/91).
 
 </details>
 
@@ -220,26 +203,46 @@ The chief executive must—
 
 #### 8 Maximum rate of levy
 
-The maximum rate of the levy is $18.00 (exclusive of goods and services tax) per leviable importation.
+The maximum rate of the levy is $23 (exclusive of goods and services tax) per leviable importation.
 
 <details><summary>Amendment history</summary>
 
+- Clause 8: amended, on 1 July 2018, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) of the Biosecurity (System Entry Levy) Amendment Order 2018 (LI 2018/91).
 - Clause 8: amended, on 1 July 2015, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+
+</details>
+
+<a id="LMS60741"></a>
+
+#### 8A Levy rate for year beginning 1 July 2018
+
+(1) The levy rate for the levy year beginning on 1 July 2018 is—
+
+- (a) $15.24 per leviable importation for which an inward cargo transaction fee is payable under [regulation 13A(2)(a)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of the Customs and Excise Regulations 1996 in respect of cargo or goods carried on a ship or boat:
+- (b) $15.24 per leviable importation for which an inward cargo transaction fee is payable under [regulation 13A(2)(b)](../1996/232-customs-and-excise-regulations-1996.md#DLM220076) of those regulations in respect of goods or cargo carried on an aircraft:
+- (c) $20.36 per leviable importation for which an import entry transaction fee is payable under [regulation 24A](../1996/232-customs-and-excise-regulations-1996.md#DLM220500) of those regulations.
+
+(2) The levy rates in subclause (1) are exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8A: inserted, on 1 July 2018, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) of the Biosecurity (System Entry Levy) Amendment Order 2018 (LI 2018/91).
 
 </details>
 
 <a id="DLM3000018"></a>
 
-#### 9 Director-General must fix actual rate
+#### 9 Director-General must fix levy rate for subsequent years
 
-(1) The Director-General must fix the actual rate of levy for each levy year beginning on or after 1 July 2016 after consulting, if he or she proposes to increase the rate of levy, those persons whom he or she considers to be representatives of importers likely to be substantially affected by the levy.
+(1) The Director-General must fix the actual rate of levy for each levy year beginning on or after 1 July 2019 after consulting, if he or she proposes to increase the rate of levy, those persons whom he or she considers to be representatives of importers likely to be substantially affected by the levy.
 
 (2) The levy is exclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Clause 9: replaced, on 21 June 2013, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) of the Biosecurity (System Entry Levy) Amendment Order 2013 (SR 2013/273).
-- Clause 9(1): amended, on 1 July 2015, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+- Clause 9 heading: replaced, on 1 July 2018, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) of the Biosecurity (System Entry Levy) Amendment Order 2018 (LI 2018/91).
+- Clause 9(1): amended, on 1 July 2018, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) of the Biosecurity (System Entry Levy) Amendment Order 2018 (LI 2018/91).
 - Clause 9(2): amended, on 1 July 2015, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
 
 </details>
@@ -254,13 +257,13 @@ If the Director-General does not fix the actual rate of levy before the beginnin
 
 #### 11 Notification of rate of levy
 
-(1) No notification of the rate of levy is required for the levy year ending on 30 June 2016.
+(1) No notification of the rate of levy is required for the levy year beginning on 1 July 2018.
 
 (2) For each subsequent year, the Director-General must, before the beginning of a levy year, notify the rate of levy by notice in the *Gazette*.
 
 <details><summary>Amendment history</summary>
 
-- Clause 11(1): amended, on 1 July 2015, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
+- Clause 11(1): amended, on 1 July 2018, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) of the Biosecurity (System Entry Levy) Amendment Order 2018 (LI 2018/91).
 
 </details>
 
@@ -444,6 +447,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Biosecurity (System Entry Levy) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) (LI 2018/91)
 
 [Biosecurity (System Entry Levy) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) (LI 2015/91)
 
