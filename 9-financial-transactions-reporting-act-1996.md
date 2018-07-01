@@ -9,9 +9,9 @@ assent: "1996-04-01"
 
 # Financial Transactions Reporting Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2017-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 August 2017
+**Version as at:** 1 July 2018
 
 **Assent:** 1 April 1996
 
@@ -50,7 +50,7 @@ and to provide for matters incidental thereto
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Financial Transactions Reporting Act 1996 brought into force, on 1 August 1996, by the [Financial Transactions Reporting Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/184-financial-transactions-reporting-act-commencement-order-1996.md#DLM216626) (SR 1996/184).
+- Section 1(2): Financial Transactions Reporting Act 1996 brought into force, on 1 August 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/184-financial-transactions-reporting-act-commencement-order-1996.md#DLM216631) of the Financial Transactions Reporting Act Commencement Order 1996 (SR 1996/184).
 
 </details>
 
@@ -206,12 +206,8 @@ and to provide for matters incidental thereto
 - (i) *\[Repealed\]*
 - (j) the New Zealand Racing Board established by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003:
 - (k) *\[Repealed\]*
-- (l) a lawyer or an incorporated law firm, but only to the extent that the lawyer or incorporated law firm receives funds in the course of his, her, or its business—
-  - (i) for the purposes of deposit or investment; or
-  - (ii) for the purpose of settling real estate transactions:
-- (la) a conveyancing practitioner or incorporated conveyancing firm, but only to the extent that the conveyancing practitioner or incorporated conveyancing firm receives funds in the course of his, her, or its business—
-  - (i) for the purposes of deposit or investment; or
-  - (ii) for the purpose of settling real estate transactions:
+- (l) *\[Repealed\]*
+- (la) *\[Repealed\]*
 - (m) an accountant, but only to the extent that the accountant receives funds in the course of that person's business for the purposes of deposit or investment.
 
 (2) A person shall not be regarded as a financial institution for the purposes of this Act merely because that person carries on business as a security technician, security consultant, confidential document destruction agent, or property guard within the meaning of the [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400).
@@ -229,8 +225,8 @@ and to provide for matters incidental thereto
 - Section 3(1)(i): repealed, on 30 June 2013, by [section 162](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353138) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 3(1)(j): substituted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 3(1)(k): repealed, on 30 June 2013, by [section 162](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353138) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
-- Section 3(1)(l): substituted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 3(1)(la): inserted, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(1)(l): repealed, on 1 July 2018, by [section 72(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161358) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 3(1)(la): repealed, on 1 July 2018, by [section 72(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161358) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 3(2): amended, on 1 April 2011, by [section 121(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594656) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 
 </details>
@@ -1462,6 +1458,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35): [section 72](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161358)
 
 [Financial Transactions Reporting Amendment Act 2015](../2015/103-financial-transactions-reporting-amendment-act-2015.md#DLM6603302) (2015 No 103)
 
