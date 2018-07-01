@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 June 2018
+**Version as at:** 1 July 2018
 
 **Assent:** 20 December 1994
 
@@ -329,7 +329,9 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **exploratory well expenditure**, in [section 91(1)](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**family notice of entitlement**, in relation to any person, means a notice issued by the Commissioner under [section 80KD](#DLM1258189) for the estimated entitlement of the person to a tax credit under the family scheme in [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007
+**family notice of entitlement**, in relation to any person, means a notice issued by the Commissioner under [section 80KD](#DLM1258189) for the estimated entitlement of the person to a tax credit under the family scheme
+
+**family scheme** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **family trust** is defined in [section 173M(5)](#DLM357961) for the purpose of that section
 
@@ -969,6 +971,8 @@ under the tax law
 - Section 3(1) **exploratory well expenditure**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **family certificate of entitlement**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **family notice of entitlement**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **family notice of entitlement**: amended, on 1 July 2018, by [section 25(a)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512373) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 3(1) **family scheme**: inserted, on 1 July 2018, by [section 25(b)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512373) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) **family support certificate of entitlement**: repealed, on 1 July 1996, by section 2 of the Tax Administration Amendment Act 1996 (1996 No 19).
 - Section 3(1) **family support credit of tax**: repealed, on 1 July 1996, by section 2 of the Tax Administration Amendment Act 1996 (1996 No 19).
 - Section 3(1) **family tax credit**: repealed, on 24 May 1999 (applying on and after 1 October 1999), by [section 15](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30017) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
@@ -3695,7 +3699,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 - (a) the employee’s duties under [sections RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), and [RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007; and
 - (b) subsection (6) and [sections 24G](#DLM1253919) and [24H](#DLM1252607).
 
-(5) An employee’s entitlement under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 is not taken into account in setting a special tax code.
+(5) An employee’s entitlement under the family scheme is not taken into account in setting a special tax code.
 
 (5B) This section does not apply to an employee who is a non-resident seasonal worker.
 
@@ -3724,6 +3728,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 - Section 24F(2)(a): amended, on 2 June 2016, by [section 89(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(3): amended, on 2 June 2016, by [section 89(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(4): replaced, on 2 June 2016, by [section 89(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(5): amended, on 1 July 2018, by [section 26](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512376) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 24F(5): amended, on 2 June 2016, by [section 89(9)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(5B): inserted (with effect on 1 April 2009), on 6 October 2009 (applying for 2009–10 and later income years), by [section 608(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401605) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 24F(6): replaced, on 2 June 2016, by [section 89(10)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -5779,16 +5784,16 @@ unadjusted business net × year days ÷ income year days.
 
 <a id="DLM351186"></a>
 
-#### 41 Annual returns by persons who receive family assistance credit
+#### 41 Annual returns by persons who receive credit under family scheme
 
-(1) If a person is eligible to receive a credit of tax under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007, the person must apply to the Commissioner for the credit of tax in the manner specified by the Commissioner.
+(1) If a person is eligible to receive a credit of tax under the family scheme, the person must apply to the Commissioner for the credit of tax in the manner specified by the Commissioner.
 
 (2) A person's application must be signed and provide the information the Commissioner requires.
 
 (3) Subsection (4) applies if, apart from this section, a person is not required to furnish a return of income for a tax year and—
 
-- (a) for the whole or part of the tax year the person is issued with a family notice of entitlement under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
-- (b) after the end of the income year, the person applies to the Commissioner for a family assistance credit or a minimum family tax credit for that tax year.
+- (a) for the whole or part of the tax year the person is issued with a family notice of entitlement under the family scheme; or
+- (b) after the end of the income year, the person applies to the Commissioner for a tax credit under the family scheme for that tax year.
 
 (4) Whether or not the person derived income in the tax year, the person must furnish to the Commissioner a return for the tax year, in the form prescribed by the Commissioner, providing—
 
@@ -5798,7 +5803,7 @@ unadjusted business net × year days ÷ income year days.
 
 (5) *\[Repealed\]*
 
-(6) A person who is eligible for a tax credit under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 in an income year, or would be eligible if their spouse, civil union partner, or de facto partner were not a transitional resident, and who would otherwise be a transitional resident in an income year may apply not to be a transitional resident under [section HR 8(4)](../2007/97-income-tax-act-2007.md#DLM1517674) of that Act.
+(6) A person who is eligible for a tax credit under the family scheme in an income year, or would be eligible if their spouse, civil union partner, or de facto partner were not a transitional resident, and who would otherwise be a transitional resident in an income year may apply not to be a transitional resident under [section HR 8(4)](../2007/97-income-tax-act-2007.md#DLM1517674) of that Act.
 
 (7) A notice of election under [section HR 8(4)](../2007/97-income-tax-act-2007.md#DLM1517674) must be—
 
@@ -5813,17 +5818,18 @@ unadjusted business net × year days ÷ income year days.
 <details><summary>Amendment history</summary>
 
 - Section 41: replaced, on 24 May 1999 (applying on and after 1 October 1999), by [section 17](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30019) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
-- Section 41 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 41(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 41 heading: amended, on 1 July 2018, by [section 27(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512377) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 41(1): amended, on 1 July 2018, by [section 27(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512377) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 41(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 41(3)(a): amended, on 1 July 2018, by [section 27(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512377) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 41(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 41(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 41(3)(b): amended (with effect on 1 April 2007), on 19 December 2007 (applying for 2007–08 and later income years), by [section 202(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172165) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 41(3)(b): amended, on 1 July 2018, by [section 27(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512377) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 41(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 41(4): replaced, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 184(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985986) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 41(5): repealed, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 184(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985986) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 41(6): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 41(6): amended, on 1 July 2018, by [section 27(5)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512377) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 41(7): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41(8): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -8494,14 +8500,15 @@ is conclusive of whether an event referred to in this Part has occurred.
 
 - (a) be in a form prescribed by the Commissioner; and
 - (b) be signed by the person and any other person who, at the time at which the application is made, expects to be, in the selected period, their spouse, civil union partner, or de facto partner; and
-- (c) give, for each person who signed the application (the **signatory**), a complete statement of—
+- (c) unless the only tax credit the person expects to be entitled to for the relevant tax year is the Best Start tax credit and all dependent children will be less than 1 year old on the last day of the tax year, give for each person who signed the application (the signatory) a complete statement of—
   - (i) the family scheme income that is expected to be attributable to the tax year; and
   - (ii) the family scheme income that is expected to be attributable to the selected period; and
 - (d) choose whether the instalments should be paid weekly or fortnightly; and
 - (e) contain any other information required by the Commissioner; and
-- (f) be accompanied by the information described in subsection (2).
+- (f) be accompanied by the information described in subsection (2), unless the only tax credit the person expects to be entitled to for the relevant tax year is the Best Start tax credit and all dependent children will be less than 1 year old on the last day of the tax year; and
+- (g) be accompanied by the information described in subsection (2)(c) and (d), if the only tax credit the person expects to be entitled to for the relevant tax year is the Best Start tax credit and all dependent children will be less than 1 year old on the last day of the tax year.
 
-(2) The application under subsection (1) must be accompanied by,—
+(2) The information for the purposes of subsection (1)(f) and (g) is—
 
 - (a) for a signatory who expects to derive income from employment, evidence of the amount of income from employment derived by them in the period of 1 month immediately before the date on which the application is made:
 - (b) for a signatory who expects to derive income from a business,—
@@ -8521,6 +8528,10 @@ is conclusive of whether an event referred to in this Part has occurred.
 <details><summary>Amendment history</summary>
 
 - Section 80KB: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KB(1)(c): amended, on 1 July 2018, by [section 28(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512378) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KB(1)(f): replaced, on 1 July 2018, by [section 28(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512378) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KB(1)(g): inserted, on 1 July 2018, by [section 28(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512378) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KB(2): amended, on 1 July 2018, by [section 28(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512378) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -8536,7 +8547,7 @@ is conclusive of whether an event referred to in this Part has occurred.
 (2) The Commissioner must—
 
 - (a) provide the person with a notice of entitlement; and
-- (b) pay to the person instalments of a tax credit under [section MA 1](../2007/97-income-tax-act-2007.md#DLM1518407) or, as applicable, [sections MB 1](../2007/97-income-tax-act-2007.md#DLM1518454) and [ME 1](../2007/97-income-tax-act-2007.md#DLM1518564) of the Income Tax Act 2007 for a period of 56 days.
+- (b) pay to the person instalments of a tax credit under the family scheme for a period of 56 days.
 
 (3) Subsection (4) applies when the person or their spouse, civil union partner, or de facto partner does not provide the tax file number of a child for whom an entitlement to a tax credit arises within the 56-day period.
 
@@ -8547,6 +8558,7 @@ is conclusive of whether an event referred to in this Part has occurred.
 <details><summary>Amendment history</summary>
 
 - Section 80KC: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KC(2)(b): amended, on 1 July 2018, by [section 29](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512379) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -8558,7 +8570,7 @@ is conclusive of whether an event referred to in this Part has occurred.
 
 (2) The Commissioner must do the following:
 
-- (a) determine under [sections MD 1](../2007/97-income-tax-act-2007.md#DLM1518504), or MD 1 and [ME 1](../2007/97-income-tax-act-2007.md#DLM1518564) of the Income Tax Act 2007, as applicable, the estimated amount of tax credit to which the person would be entitled for the selected period; and
+- (a) determine under the family scheme, the estimated amount of tax credit to which the person would be entitled for the selected period; and
 - (b) calculate under [section MF 3](../2007/97-income-tax-act-2007.md#DLM1518582) of that Act the amount that, if the Commissioner gave a person a notice of entitlement for the whole selected period, would be the interim instalment of the tax credit that would be set out in the notice; and
 - (c) for all or some of the selected period, give the person a notice (the **notice of entitlement**) setting out—
   - (i) the amount of the instalment of the tax credit to which the person is entitled; and
@@ -8575,6 +8587,7 @@ is conclusive of whether an event referred to in this Part has occurred.
 <details><summary>Amendment history</summary>
 
 - Section 80KD: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KD(2)(a): amended, on 1 July 2018, by [section 30](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512380) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KD(2)(c)(ii): amended, on 1 April 2008, by [section 211(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172179) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KD(2)(c)(iii): amended, on 1 April 2008, by [section 211(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172179) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KD(2)(c)(vi): amended, on 1 April 2008, by [section 211(c)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172179) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -8736,11 +8749,17 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 <a id="DLM1264694"></a>
 
-#### 80KK Payment by instalment of family tax credit (without abatement)
+#### 80KK Payment by instalment of family tax credit and Best Start tax credit (without abatement)
 
-(1) This section applies when the Commissioner considers, on the basis of information provided under an information sharing agreement referred to in [section 81A](#DLM5047800) by the chief executive, that a person is entitled to family tax credit.
+(1) This section applies when the Commissioner considers, on the basis of information provided under an information sharing agreement referred to in [section 81A](#DLM5047800) by the chief executive, that a person is entitled to—
 
-(2) In the period described in subsection (3), the Commissioner must pay to the person the family tax credit by instalment and without abatement.
+- (a) the family tax credit:
+- (b) the Best Start tax credit.
+
+(2) In the period described in subsection (3), the Commissioner must pay to the person the following tax credits by instalment and without abatement:
+
+- (a) the family tax credit:
+- (b) the Best Start tax credit.
 
 (3) The period—
 
@@ -8751,22 +8770,31 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
   - (i) the day before the first day stated in a notice of entitlement that is provided later:
   - (ii) a period of not more than 56 days, starting on the first day referred to in paragraph (a).
 
-(4) Subsection (5) applies when the chief executive pays the family tax credit for part of the 56-day period referred to in subsection (3)(b)(ii).
+(4) Subsection (5) applies when the chief executive pays the following tax credits for part of the 56-day period referred to in subsection (3)(b)(ii):
 
-(5) The period referred to in subsection (3)(b)(ii) is reduced by the period for which the chief executive paid the family tax credit.
+- (a) the family tax credit:
+- (b) the Best Start tax credit.
+
+(5) The period referred to in subsection (3)(b)(ii) is reduced by the period for which the chief executive paid the family tax credit or the Best Start tax credit, as applicable.
 
 2004 No 35 [s KD 7(2B), (2C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 80KK: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 80KK heading: amended, on 1 April 2008, by [section 212(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KK heading: amended, on 1 July 2018, by [section 31(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KK(1): amended, on 1 July 2018, by [section 31(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(1): amended, on 31 August 2017, by [section 324](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030614) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 80KK(1): amended, on 1 April 2008, by [section 212(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KK(2): amended, on 1 April 2008, by [section 212(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KK(1)(a): inserted, on 1 July 2018, by [section 31(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KK(1)(b): inserted, on 1 July 2018, by [section 31(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KK(2): amended, on 1 July 2018, by [section 31(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KK(2)(a): inserted, on 1 July 2018, by [section 31(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KK(2)(b): inserted, on 1 July 2018, by [section 31(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(3)(a)(ii): amended, on 1 April 2008, by [section 212(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KK(4): amended, on 1 April 2008, by [section 212(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KK(5): amended, on 1 April 2008, by [section 212(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KK(4): amended, on 1 July 2018, by [section 31(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KK(4)(a): inserted, on 1 July 2018, by [section 31(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KK(4)(b): inserted, on 1 July 2018, by [section 31(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KK(5): amended, on 1 July 2018, by [section 31(5)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -8855,8 +8883,8 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 - (a) in a tax year, the chief executive of the administering department pays to a person an income-tested benefit; and
 - (b) the chief executive is satisfied that—
-  - (i) the person is entitled to receive a WFF tax credit for which the amount of the family credit abatement is zero; or
-  - (ii) the chief executive is authorised by an Order in Council made under [section 225A](#DLM359315) to pay the person a WFF tax credit for which the family credit abatement is more than zero.
+  - (i) the person is entitled to receive a WFF tax credit for which the amount of the family credit abatement or the Best Start credit abatement, as applicable, is zero; or
+  - (ii) the chief executive is authorised by an Order in Council made under [section 225A](#DLM359315) to pay the person a WFF tax credit for which the family credit abatement or the Best Start credit abatement, as applicable, is more than zero.
 
 (2) When paying the income-tested benefit, the chief executive must pay to the person the WFF tax credit that the chief executive considers that the person is entitled to at the time of the payment.
 
@@ -8865,7 +8893,9 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 <details><summary>Amendment history</summary>
 
 - Section 80KN: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KN(1)(b)(i): amended, on 1 July 2018, by [section 32(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512382) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KN(1)(b)(i): amended, on 1 April 2008, by [section 213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KN(1)(b)(ii): amended, on 1 July 2018, by [section 32(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512382) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KN(1)(b)(ii): amended, on 1 April 2008, by [section 213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KN(2): amended, on 1 April 2008, by [section 213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -8877,8 +8907,9 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 In determining the amount of WFF tax credit that is payable under [section 80KN](#DLM1258192), the chief executive must—
 
-- (a) use the method set out in [section MF 3](../2007/97-income-tax-act-2007.md#DLM1518582) of the Income Tax Act 2007, if required to calculate the amount of the family credit abatement; and
-- (b) take into account the rate of family tax credit and the family credit abatement given by [sections MD 3](../2007/97-income-tax-act-2007.md#DLM1518515) and [MD 13](../2007/97-income-tax-act-2007.md#DLM1518553) of that Act.
+- (a) use the method set out in [section MF 3](../2007/97-income-tax-act-2007.md#DLM1518582) of the Income Tax Act 2007, if required to calculate the amount of the family credit abatement or Best Start credit abatement; and
+- (b) take into account the rate of family tax credit and the family credit abatement given by [sections MD 3](../2007/97-income-tax-act-2007.md#DLM1518515) and [MD 13](../2007/97-income-tax-act-2007.md#DLM1518553) of that Act; and
+- (c) take into account the rate of Best Start tax credit and the Best Start credit abatement given by [sections MG 2](../2007/97-income-tax-act-2007.md#LMS63785) and [MG 3](../2007/97-income-tax-act-2007.md#LMS63788) of that Act.
 
 2004 No 35 [s KD 6(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -8887,7 +8918,10 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 - Section 80KO: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80KO heading: amended, on 1 April 2008, by [section 214(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172182) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KO: amended, on 1 April 2008, by [section 214(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172182) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KO(a): amended, on 1 July 2018, by [section 33(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512383) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KO(b): amended, on 1 July 2018, by [section 33(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512383) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KO(b): amended, on 1 April 2008, by [section 214(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172182) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KO(c): inserted, on 1 July 2018, by [section 33(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512383) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -8898,17 +8932,21 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 (1) This section applies for the purposes of [section 80KN](#DLM1258192) when—
 
 - (a) a person’s entitlement to an income-tested benefit ends; and
-- (b) they apply to the chief executive to have the payment of their family tax credit continued.
+- (b) they apply to the chief executive to have the payment of their following tax credits continued:
+  - (i) the family tax credit:
+  - (ii) the Best Start tax credit.
 
-(2) The chief executive must continue to pay the family tax credit to the person for a period determined by the chief executive in consultation with the Commissioner. The amount is determined as if the person were still being paid an income-tested benefit during this period.
+(2) The chief executive must continue to pay the family tax credit or the Best Start tax credit, as applicable, to the person for a period determined by the chief executive in consultation with the Commissioner. The amount is determined as if the person were still being paid an income-tested benefit during this period.
 
 2004 No 35 [s KD 6(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 80KP: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 80KP(1)(b): amended, on 1 April 2008, by [section 215](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172183) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KP(2): amended, on 1 April 2008, by [section 215](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172183) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KP(1)(b): amended, on 1 July 2018, by [section 34(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512384) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KP(1)(b)(i): inserted, on 1 July 2018, by [section 34(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512384) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KP(1)(b)(ii): inserted, on 1 July 2018, by [section 34(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512384) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KP(2): amended, on 1 July 2018, by [section 34(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512384) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -9015,8 +9053,10 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 (1) This section applies when—
 
 - (a) in a tax year, the chief executive stops paying a person an amount of tax credit with an income-tested benefit; and
-- (b) the person applies to the Commissioner for payment of WFF tax credit, family tax credit, or minimum family tax credit; and
-- (c) the Commissioner determines that the person is entitled to the tax credit under [section MD 1](../2007/97-income-tax-act-2007.md#DLM1518504) of the Income Tax Act 2007 for the period described in subsection (3).
+- (b) the person applies to the Commissioner for payment of WFF tax credit, family tax credit, minimum family tax credit, or Best Start tax credit; and
+- (c) the Commissioner determines that the person is entitled to the following tax credits for the period described in subsection (3):
+  - (i) the tax credit under [section MD 1](../2007/97-income-tax-act-2007.md#DLM1518504) of the Income Tax Act 2007:
+  - (ii) the tax credit under [section MG 1](../2007/97-income-tax-act-2007.md#LMS63782) of that Act.
 
 (2) For the period described in subsection (3), the Commissioner may pay to the person the arrears of the tax credits, other than the in-work tax credit and the parental tax credit.
 
@@ -9032,7 +9072,11 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 <details><summary>Amendment history</summary>
 
 - Section 80KU: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KU(1)(b): amended, on 1 July 2018, by [section 35(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512385) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KU(1)(b): amended, on 1 April 2008, by [section 218(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172186) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KU(1)(c): amended, on 1 July 2018, by [section 35(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512385) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KU(1)(c)(i): inserted, on 1 July 2018, by [section 35(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512385) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KU(1)(c)(ii): inserted, on 1 July 2018, by [section 35(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512385) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KU(2): amended, on 1 April 2008, by [section 218(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172186) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -9041,7 +9085,7 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 
 #### 80KV Statement of family scheme income
 
-(1) This section applies for a notice of entitlement that the Commissioner has given to a person for a tax year.
+(1) This section applies for a notice of entitlement that the Commissioner has given to a person for a tax year, unless the only tax credit the person expects to be entitled to for the tax year is the Best Start tax credit and all dependent children will be less than 1 year old on the last day of the tax year.
 
 (2) The person must, in the time within which the person is required to file the person’s return of income for the tax year, give the Commissioner a complete statement of the person’s family scheme income for the tax year.
 
@@ -9052,6 +9096,7 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 <details><summary>Amendment history</summary>
 
 - Section 80KV: replaced, on 24 February 2016, by [section 254](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391983) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 80KV(1): amended, on 1 July 2018, by [section 36](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512386) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -9081,6 +9126,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (a) **tax credit** is the amount of the tax credit for the tax year calculated for the person under—
   - (i) [section MD 1](../2007/97-income-tax-act-2007.md#DLM1518504) of the Income Tax Act 2007, if the person is entitled to a WFF tax credit:
   - (ii) [section ME 1](../2007/97-income-tax-act-2007.md#DLM1518564) of that Act, if the person is entitled to the minimum family tax credit:
+  - (iii) [section MG 1](../2007/97-income-tax-act-2007.md#LMS63782) of that Act, if the person is entitled to the Best Start tax credit:
 - (b) **final instalment** is the amount of the final instalment received by the person in the tax year:
 - (c) **parental tax credit** is the amount of any parental tax credit that is included in the final instalment received by the person in the tax year.
 
@@ -9098,6 +9144,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (a) **tax credit** is the amount of the tax credit for the tax year calculated for the person under—
   - (i) [section MD 1](../2007/97-income-tax-act-2007.md#DLM1518504) of the Income Tax Act 2007, if the person is entitled to a WFF tax credit:
   - (ii) [section ME 1](../2007/97-income-tax-act-2007.md#DLM1518564) of that Act, if the person is entitled to the minimum family tax credit:
+  - (iii) [section MG 1](../2007/97-income-tax-act-2007.md#LMS63782) of that Act, if the person is entitled to the Best Start tax credit:
 - (b) **parental tax credit** is the total amount of parental tax credit to which the person is entitled for the tax year calculated under [section MD 12](../2007/97-income-tax-act-2007.md#DLM1518546) of the Income Tax Act 2007.
 
 2004 No 35 [s KD 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
@@ -9111,11 +9158,13 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 80KW(2)(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 80KW(4)(a)(i): amended, on 1 April 2008, by [section 219(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KW(4)(a)(ii): amended, on 1 April 2008, by [section 219(4)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(4)(a)(iii): inserted, on 1 July 2018, by [section 37(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512387) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KW(5)(b): replaced, on 1 April 2008, by [section 219(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KW(5)(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 80KW(6) formula: replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 80KW(7)(a)(i): amended, on 1 April 2008, by [section 219(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KW(7)(a)(ii): amended, on 1 April 2008, by [section 219(7)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172187) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(7)(a)(iii): inserted, on 1 July 2018, by [section 37(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512387) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KW(7)(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 637(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178947) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -9908,7 +9957,7 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 <a id="DLM352881"></a>
 
-#### 85I Use of Parental Leave and Employment Protection Act 1987 and parental tax credit information to determine entitlement
+#### 85I Use of Parental Leave and Employment Protection Act 1987, Best Start tax credit, and parental tax credit information to determine entitlement
 
 (1) For the purpose of [section 71G(1)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121572) of the Parental Leave and Employment Protection Act 1987, if the Commissioner as a delegate under [section 71ZA](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121762) of that Act receives an application for parental leave payments or preterm baby payments in relation to a child, the Commissioner may—
 
@@ -9917,15 +9966,16 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 (2) The Commissioner may treat information obtained while acting as a delegate of the responsible department under [section 71ZA](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121762) of the Parental Leave and Employment Protection Act 1987 as information obtained for the purposes of administering the Inland Revenue Acts.
 
-(3) The Commissioner may refuse or recover a parental tax credit under [section MD 11](../2007/97-income-tax-act-2007.md#DLM1518543) of the Income Tax Act 2007 in respect of a child if a parental leave payment or preterm baby payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 is to be paid or has been paid to the applicant in respect of the child.
+(3) The Commissioner may refuse or recover a parental tax credit under [section MD 11](../2007/97-income-tax-act-2007.md#DLM1518543) of the Income Tax Act 2007 or a Best Start tax credit under [section MG 1](../2007/97-income-tax-act-2007.md#LMS63782) of that Act, as applicable, in respect of a child if a parental leave payment or preterm baby payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 is to be paid or has been paid to the applicant in respect of the child.
 
 <details><summary>Amendment history</summary>
 
 - Section 85I: inserted, on 21 June 2005, by [section 135](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356057) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 85I heading: amended, on 1 July 2018, by [section 38(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512388) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 85I(1): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 85I(1)(b): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 85I(3): amended, on 1 July 2018, by [section 38(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512388) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 85I(3): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
-- Section 85I(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
 
@@ -10409,7 +10459,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - (l) the assessment results from an income statement under [Part 3A](#DLM352126); or
 - (lba) the assessment is of a penalty under [section 142H](#DLM7328820) or [142I](#DLM7328821); or
 - (lb) the assessment extinguishes all or part of a taxpayer's tax loss in accordance with [section 177C(5)](#DLM358357); or
-- (m) the assessment includes a calculation by the Commissioner of a tax credit identified in [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007.
+- (m) the assessment includes a calculation by the Commissioner of a tax credit under the family scheme.
 
 <details><summary>Amendment history</summary>
 
@@ -10430,6 +10480,7 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - Section 89C(lba): inserted, on 1 July 2017, by [section 13](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034410) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 89C(lb): inserted, on 29 August 2011, by [section 166](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389017) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 89C(m): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 202(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116788) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 89C(m): amended, on 1 July 2018, by [section 39](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512389) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 89C(m): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -18400,6 +18451,18 @@ Deferrable tax is due and payable on the day which is the 30th day after the las
 
 </details>
 
+<a id="LMS63400"></a>
+
+#### 142GB Due date for payment of penalty by member of large multinational group
+
+The due date for payment, by a member of a large multinational group, of a penalty under [section 139AB](#LMS57676) is the date that the Commissioner specifies in the notice of assessment for the penalty, which must be 30 days or more after the date on which the notice of assessment is issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 142GB: inserted, on 1 July 2018, by [section 60](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#LMS42018) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+
+</details>
+
 <a id="DLM7328820"></a>
 
 #### 142H Failures of financial institutions to meet requirements under Part 11B and CRS applied standard
@@ -21373,7 +21436,7 @@ The Governor-General may, by Order in Council, specify the date from which a typ
 - (b) *\[Repealed\]*
 - (c) by way of interest under this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); or
 - (d) *\[Repealed\]*
-- (e) by way of credits of tax under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
+- (e) by way of credits of tax under the family scheme; or
 - (f) in accordance with [section RM 8](../2007/97-income-tax-act-2007.md#DLM1520428) of that Act; or
 - (g) in accordance with [section RP 4](../2007/97-income-tax-act-2007.md#DLM1520507) of that Act—
 
@@ -21392,7 +21455,7 @@ shall be paid out of a Crown Bank Account without further appropriation than thi
 - Section 185(1)(c): replaced, on 26 July 1996, by [section 63](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393216) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 185(1)(c): amended (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 24 February 2016, by [section 270(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392001) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 185(1)(d): repealed, on 26 July 1996, by [section 63](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393216) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 185(1)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 185(1)(e): amended, on 1 July 2018, by [section 40](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512390) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 185(1)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 185(1)(g): inserted, on 3 April 2006, by [section 263](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370454) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 185(1)(g): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -23877,6 +23940,8 @@ Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16): 
 [Taxation (New Due Date for New and Increased Assessments) Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/73-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2018.md#LMS40502) (LI 2018/73)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [Part 3](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175609)
+
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [sections 25–40](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512373)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
