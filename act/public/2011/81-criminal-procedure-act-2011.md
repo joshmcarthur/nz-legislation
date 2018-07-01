@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2018-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 May 2018
+**Version as at:** 1 July 2018
 
 **Assent:** 17 October 2011
 
@@ -6413,11 +6413,9 @@ SR 2004/199 [r 46](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 - (e) must, if that offence is an offence to which [section 57](../1998/110-land-transport-act-1998.md#DLM434696) or [57AA(3)](../1998/110-land-transport-act-1998.md#DLM4738719) of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to [sections 81](../1998/110-land-transport-act-1998.md#DLM434887) and [94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under section 57 or 57AA(3) of that Act disqualifying the person from holding or obtaining a driver licence for 3 months or more, unless the court, for special reasons relating to the offence, thinks fit to order otherwise:
 - (f) may, if that offence is an offence to which [section 59](../1998/110-land-transport-act-1998.md#DLM434801) of the Land Transport Act 1998 applies, make an order under that section disqualifying the person from holding or obtaining a driver licence for any period that the court thinks fit, whether or not the court imposes any other penalty for the offence:
 - (g) must, if the offence is one to which [section 65](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 applies, make, subject to subsection (3) of that section, an order under that section requiring the person to attend an Assessment Centre and disqualifying the person from holding or obtaining a driver licence until the New Zealand Transport Agency makes an order under [section 100](../1998/110-land-transport-act-1998.md#DLM435064) of that Act removing that disqualification:
-- (ga) may, if that offence is an offence to which [section 65A(1)](../1998/110-land-transport-act-1998.md#DLM4738730) of the Land Transport Act 1998 applies, impose an alcohol interlock licence disqualification:
-- (gb) must, if an alcohol interlock licence disqualification is imposed under [section 65A](../1998/110-land-transport-act-1998.md#DLM4738730) of the Land Transport Act 1998,—
-  - (i) make, in addition to any other penalties it may impose, an order under [section 65A(2)(a)](../1998/110-land-transport-act-1998.md#DLM4738730) disqualifying the person from holding any driver licence for a period of 3 months; and
-  - (ii) make an order under [section 65A(2)(b)](../1998/110-land-transport-act-1998.md#DLM4738730) of the Land Transport Act 1998:
-- (gc) must, if that offence is an offence to which [section 65B(1)](../1998/110-land-transport-act-1998.md#DLM4738731) of the Land Transport Act 1998 applies, make an order authorising the person to apply for a zero alcohol licence that has effect for a period of 3 years from the date on which the licence is issued:
+- (ga) must, if the offence is a qualifying offence as described in [section 65AB(1)](../1998/110-land-transport-act-1998.md#LMS63089) of the Land Transport Act 1998, impose an alcohol interlock sentence:
+- (gb) *\[Repealed\]*
+- (gc) must, if [section 65AI](../1998/110-land-transport-act-1998.md#LMS61412) of the Land Transport Act 1998 applies, make an order authorising the person to apply for a zero alcohol licence that has effect for a period of 3 years from the date on which the licence is issued:
 - (h) must, if the offence is one to which [section 63](../1998/110-land-transport-act-1998.md#DLM434812) of the Land Transport Act 1998 applies, make, in addition to any other penalty the court may impose, and despite [section 94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under section 63 of that Act disqualifying the person from driving any vehicle being used in a transport service (other than a rental service) for any period exceeding 1 year but not exceeding 10 years that the court thinks fit:
 - (i) must, if that offence is an offence to which [section 79D](../1998/110-land-transport-act-1998.md#DLM434861) of the Land Transport Act 1998 applies, make, in addition to any other penalties it may impose but subject to [sections 81](../1998/110-land-transport-act-1998.md#DLM434887) and [94](../1998/110-land-transport-act-1998.md#DLM435018) of that Act, an order under section 79D of that Act disqualifying the person from holding or obtaining a transport service licence for 6 months or more, unless the court, for special reasons relating to the offence, thinks fit to order otherwise.
 
@@ -6435,9 +6433,10 @@ SR 2004/199 [r 46](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 - Section 358(1)(d): amended, on 1 July 2013, by [section 15(2)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 - Section 358(1)(e): amended, on 1 July 2013, by [section 15(3)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 - Section 358(1)(g): amended, on 1 July 2013, by [section 15(4)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
-- Section 358(1)(ga): inserted, on 1 July 2013, by [section 15(5)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
-- Section 358(1)(gb): inserted, on 1 July 2013, by [section 15(5)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
+- Section 358(1)(ga): replaced, on 1 July 2018, by [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 358(1)(gb): repealed, on 1 July 2018, by [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 358(1)(gc): inserted, on 1 July 2013, by [section 15(5)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
+- Section 358(1)(gc): amended, on 1 July 2018, by [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 358(1)(i): inserted, on 1 July 2013, by [section 15(6)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM5115904) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 - Section 358(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -7668,7 +7667,7 @@ OIC SR 2013/162 2013-07-01
 
 <a id="DLM3794400"></a>
 
-#### [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) (1971 No 53)
+#### Armed Forces Discipline Act 1971 (1971 No 53)
 
 [Heading to section 145](../1971/53-armed-forces-discipline-act-1971.md#DLM403637): omit “**sections 139 to 141 of Criminal Justice Act 1985**” and substitute “**subpart 3 of Part 5 of the Criminal Procedure Act 2011**”.
 
@@ -7676,19 +7675,19 @@ OIC SR 2013/162 2013-07-01
 
 <a id="DLM3794401"></a>
 
-#### [Court Martial Act 2007](../2007/101-court-martial-act-2007.md#DLM1001889) (2007 No 101)
+#### Court Martial Act 2007 (2007 No 101)
 
 [Section 44(4)(j)](../2007/101-court-martial-act-2007.md#DLM1001986): omit “any of sections 139 to 141 of the Criminal Justice Act 1985” and substitute “subpart 3 of Part 5 of the Criminal Procedure Act 2011”.
 
 <a id="DLM3794402"></a>
 
-#### [Court Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966) (1953 No 100)
+#### Court Martial Appeals Act 1953 (1953 No 100)
 
 [Section 7(5)(j)](../1953/100-courts-martial-appeals-act-1953.md#DLM283240): omit “any of sections 139 to 141 of the Criminal Justice Act 1985” and substitute “subpart 3 of Part 5 of the Criminal Procedure Act 2011”.
 
 <a id="DLM3865856"></a>
 
-#### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43)
+#### Crimes Act 1961 (1961 No 43)
 
 [Section 375A](../1961/43-crimes-act-1961.md#DLM331778): repeal.
 
@@ -7700,43 +7699,43 @@ OIC SR 2013/162 2013-07-01
 
 <a id="DLM3794403"></a>
 
-#### [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) (1985 No 120)
+#### Criminal Justice Act 1985 (1985 No 120)
 
 [Sections 138 to 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md): repeal.
 
 <a id="DLM3865857"></a>
 
-#### [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (1947 No 16)
+#### District Courts Act 1947 (1947 No 16)
 
-[Section 28E(2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md): omit “paragraph (a) or paragraph (b) of section 138(2) or section 140 of the Criminal Justice Act 1985” and substitute “section 200, 202, or 205 of the Criminal Procedure Act 2011”.
+Section 28E(2B): omit “paragraph (a) or paragraph (b) of section 138(2) or section 140 of the Criminal Justice Act 1985” and substitute “section 200, 202, or 205 of the Criminal Procedure Act 2011”.
 
 <a id="DLM3794404"></a>
 
-#### [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) (2006 No 69)
+#### Evidence Act 2006 (2006 No 69)
 
 [Section 116(3)(b)](../2006/69-evidence-act-2006.md#DLM393953): omit “section 138 of the Criminal Justice Act 1985” and substitute “section 197 of the Criminal Procedure Act 2011”.
 
 <a id="DLM3865858"></a>
 
-#### [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (1998 No 110)
+#### Land Transport Act 1998 (1998 No 110)
 
 [Section 66](../1998/110-land-transport-act-1998.md#DLM434823): repeal.
 
 <a id="DLM3794405"></a>
 
-#### [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) (2002 No 10)
+#### Parole Act 2002 (2002 No 10)
 
 [Section 107G(10)](../2002/10-parole-act-2002.md#DLM139624): omit “Sections 138 to 141 of the Criminal Justice Act 1985 (which relate generally to name suppression) apply” and substitute “Subpart 3 of Part 5 of the Criminal Procedure Act 2011 (which relates generally to name suppression) applies”.
 
 <a id="DLM3794406"></a>
 
-#### [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9)
+#### Sentencing Act 2002 (2002 No 9)
 
 [Section 112(6)](../2002/9-sentencing-act-2002.md#DLM136818): omit “Section 140 of the Criminal Justice Act 1985” and substitute “Section 202 of the Criminal Procedure Act 2011”.
 
 <a id="DLM3865859"></a>
 
-#### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
 [Heading to section 9E](../1957/87-summary-proceedings-act-1957.md#DLM311173): add “**, and Criminal Procedure Act 2011**”.
 
@@ -7770,7 +7769,7 @@ OIC SR 2013/162 2013-07-01
 
 <a id="DLM3794407"></a>
 
-#### [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812) (2002 No 39)
+#### Victims' Rights Act 2002 (2002 No 39)
 
 [Section 28(1)](../2002/39-victims-rights-act-2002.md#DLM157890): omit “section 140 of the Criminal Justice Act 1985” and substitute “section 200 of the Criminal Procedure Act 2011”.
 
@@ -7786,7 +7785,7 @@ OIC SR 2013/162 2013-07-01
 
 <a id="DLM3360937"></a>
 
-#### [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+#### Accident Compensation Act 2001 (2001 No 49)
 
 [Section 242(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103103): insert “on conviction” after “liable”.
 
@@ -7808,7 +7807,7 @@ OIC SR 2013/162 2013-07-01
 
 <a id="DLM3360939"></a>
 
-#### [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) (1955 No 93)
+#### Adoption Act 1955 (1955 No 93)
 
 [Heading to section 27](../1955/93-adoption-act-1955.md#DLM293334): omit “**Summary offences**” and substitute “**Offences**”.
 
@@ -7818,7 +7817,7 @@ OIC SR 2013/162 2013-07-01
 
 <a id="DLM3360940"></a>
 
-#### [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) (1997 No 87)
+#### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
 
 [Section 54](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415127): repeal and substitute:
 
@@ -7840,7 +7839,7 @@ OIC SR 2013/162 2013-07-01
 
 <a id="DLM3360942"></a>
 
-#### [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) (1966 No 51)
+#### Airport Authorities Act 1966 (1966 No 51)
 
 [Section 9(8)](../1966/51-airport-authorities-act-1966.md#DLM380054): omit “summary”.
 
@@ -7850,7 +7849,7 @@ OIC SR 2013/162 2013-07-01
 
 <a id="DLM3360943"></a>
 
-#### [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) (1966 No 97)
+#### Alcoholism and Drug Addiction Act 1966 (1966 No 97)
 
 [Section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md): omit “the Summary Proceedings Act 1957 in respect of appeals from convictions or orders” and substitute “Part 6 of the Criminal Procedure Act 2011 in respect of appeals against sentence”.
 
@@ -7864,7 +7863,7 @@ OIC SR 2013/162 2013-07-01
 
 <a id="DLM3360944"></a>
 
-#### [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) (1999 No 93)
+#### Animal Products Act 1999 (1999 No 93)
 
 [Section 126(3)](../1999/93-animal-products-act-1999.md#DLM35734): repeal.
 
@@ -7906,7 +7905,7 @@ OIC SR 2013/162 2013-07-01
 
 <a id="DLM3360946"></a>
 
-#### [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) (1999 No 142)
+#### Animal Welfare Act 1999 (1999 No 142)
 
 [Section 7(2)](../1999/142-animal-welfare-act-1999.md#DLM50293): omit “accused” and substitute “defendant”.
 
@@ -7974,7 +7973,7 @@ New section 168A: insert after [section 168](../1999/142-animal-welfare-act-1999
 
 <a id="DLM3360950"></a>
 
-#### [Antarctic Marine Living Resources Act 1981](../1981/53-antarctic-marine-living-resources-act-1981.md#DLM52828) (1981 No 53)
+#### Antarctic Marine Living Resources Act 1981 (1981 No 53)
 
 [Section 7(1)](../1981/53-antarctic-marine-living-resources-act-1981.md#DLM52887): omit “summary”.
 
@@ -7982,7 +7981,7 @@ New section 168A: insert after [section 168](../1999/142-animal-welfare-act-1999
 
 <a id="DLM3360951"></a>
 
-#### [Antarctica Act 1960](../1960/47-antarctica-act-1960.md#DLM325093) (1960 No 47)
+#### Antarctica Act 1960 (1960 No 47)
 
 [Heading to section 3](../1960/47-antarctica-act-1960.md#DLM325216): omit “**Crimes**” and substitute “**Offences**”.
 
@@ -7996,7 +7995,7 @@ New section 168A: insert after [section 168](../1999/142-animal-welfare-act-1999
 
 <a id="DLM3360952"></a>
 
-#### [Antarctica (Environmental Protection) Act 1994](../1994/119-antarctica-environmental-protection-act-1994.md#DLM342782) (1994 No 119)
+#### Antarctica (Environmental Protection) Act 1994 (1994 No 119)
 
 [Section 10(3)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343241): omit “summary”.
 
@@ -8030,7 +8029,7 @@ New section 168A: insert after [section 168](../1999/142-animal-welfare-act-1999
 
 <a id="DLM3360953"></a>
 
-#### [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (2009 No 35)
+#### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
 
 [Section 99](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140980): repeal and substitute:
 
@@ -8050,7 +8049,7 @@ New section 168A: insert after [section 168](../1999/142-animal-welfare-act-1999
 
 <a id="DLM3360956"></a>
 
-#### [Anti-Personnel Mines Prohibition Act 1998](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17800) (1998 No 111)
+#### Anti-Personnel Mines Prohibition Act 1998 (1998 No 111)
 
 [Section 7(3)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17844): omit “on indictment”.
 
@@ -8068,7 +8067,7 @@ New section 168A: insert after [section 168](../1999/142-animal-welfare-act-1999
 
 <a id="DLM3360957"></a>
 
-#### [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) (1971 No 53)
+#### Armed Forces Discipline Act 1971 (1971 No 53)
 
 Definition of **civil court** in [section 2(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM401069): omit “; and includes a court of summary jurisdiction”.
 
@@ -8084,7 +8083,7 @@ Definition of **civil court** in [section 2(1)](../1971/53-armed-forces-discipli
 
 <a id="DLM3360959"></a>
 
-#### [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (1983 No 44)
+#### Arms Act 1983 (1983 No 44)
 
 [Section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md): omit “summary”.
 
@@ -8174,7 +8173,7 @@ Definition of **civil court** in [section 2(1)](../1971/53-armed-forces-discipli
 
 <a id="DLM3360960"></a>
 
-#### [Atomic Energy Act 1945](../1945/41-atomic-energy-act-1945.md#DLM239212) (1945 No 41)
+#### Atomic Energy Act 1945 (1945 No 41)
 
 [Section 15(2)](../1945/41-atomic-energy-act-1945.md#DLM239289): omit “summary”.
 
@@ -8182,13 +8181,13 @@ Definition of **civil court** in [section 2(1)](../1971/53-armed-forces-discipli
 
 <a id="DLM3360961"></a>
 
-#### [Auckland Harbour Bridge Authority Dissolution Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md) (1983 No 153)
+#### Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153)
 
 [Section 7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/153-auckland-harbour-bridge-authority-dissolution-act-1983.md): omit “summary”.
 
 <a id="DLM3360962"></a>
 
-#### [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) (1928 No 29)
+#### Auctioneers Act 1928 (1928 No 29)
 
 [Section 25(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md): omit “, whether summarily or on indictment,”.
 
@@ -8196,7 +8195,7 @@ Definition of **civil court** in [section 2(1)](../1971/53-armed-forces-discipli
 
 <a id="DLM3866073"></a>
 
-#### [Auditor Regulation Act 2011](21-auditor-regulation-act-2011.md#DLM3230554) (2011 No 21)
+#### Auditor Regulation Act 2011 (2011 No 21)
 
 [Section 8(2)](21-auditor-regulation-act-2011.md#DLM3231435): omit “summary”.
 
@@ -8224,7 +8223,7 @@ Definition of **civil court** in [section 2(1)](../1971/53-armed-forces-discipli
 
 <a id="DLM3360963"></a>
 
-#### [Aviation Crimes Act 1972](../1972/137-aviation-crimes-act-1972.md#DLM409116) (1972 No 137)
+#### Aviation Crimes Act 1972 (1972 No 137)
 
 Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviation-crimes-act-1972.md#DLM409123): repeal.
 
@@ -8242,7 +8241,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360965"></a>
 
-#### [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (1993 No 95)
+#### Biosecurity Act 1993 (1993 No 95)
 
 [Section 157(1)](../1993/95-biosecurity-act-1993.md#DLM316723): omit “on indictment”.
 
@@ -8273,7 +8272,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360967"></a>
 
-#### [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (1995 No 16)
+#### Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16)
 
 [Section 89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md): omit “on indictment”.
 
@@ -8281,13 +8280,13 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360968"></a>
 
-#### [Boxing and Wrestling Act 1981](../1981/28-boxing-and-wrestling-act-1981.md#DLM44851) (1981 No 28)
+#### Boxing and Wrestling Act 1981 (1981 No 28)
 
 [Section 8](../1981/28-boxing-and-wrestling-act-1981.md#DLM44872): omit “summary”.
 
 <a id="DLM3360969"></a>
 
-#### [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) (1989 No 25)
+#### Broadcasting Act 1989 (1989 No 25)
 
 [Section 14](../1989/25-broadcasting-act-1989.md#DLM157435): omit “summary”.
 
@@ -8301,7 +8300,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360970"></a>
 
-#### [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) (2004 No 72)
+#### Building Act 2004 (2004 No 72)
 
 [Section 27(3)](../2004/72-building-act-2004.md#DLM306355): insert “on conviction” after “liable”.
 
@@ -8410,7 +8409,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360972"></a>
 
-#### [Building Research Levy Act 1969](../1969/23-building-research-levy-act-1969.md#DLM391230) (1969 No 23)
+#### Building Research Levy Act 1969 (1969 No 23)
 
 [Section 7(5) and (6)](../1969/23-building-research-levy-act-1969.md#DLM391284): omit “summary”.
 
@@ -8420,7 +8419,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360973"></a>
 
-#### [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) (1965 No 22)
+#### Building Societies Act 1965 (1965 No 22)
 
 [Section 2(3)](../1965/22-building-societies-act-1965.md#DLM367774): insert “on conviction” after “liable”.
 
@@ -8473,7 +8472,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360975"></a>
 
-#### [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) (1964 No 75)
+#### Burial and Cremation Act 1964 (1964 No 75)
 
 [Section 54AA](../1964/75-burial-and-cremation-act-1964.md#DLM1806660): omit “summary”.
 
@@ -8497,7 +8496,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360976"></a>
 
-#### [Bylaws Act 1910](../1910/28-by-laws-act-1910.md#DLM176981) (1910 No 28)
+#### Bylaws Act 1910 (1910 No 28)
 
 [Heading to section 19](../1910/28-by-laws-act-1910.md#DLM177631): omit and substitute “**Procedure for recovery of fines**”.
 
@@ -8505,7 +8504,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360977"></a>
 
-#### [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) (2002 No 12)
+#### Cadastral Survey Act 2002 (2002 No 12)
 
 [Section 31](../2002/12-cadastral-survey-act-2002.md#DLM142479): omit “summary”.
 
@@ -8531,13 +8530,13 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360978"></a>
 
-#### [Cancer Registry Act 1993](../1993/102-cancer-registry-act-1993.md#DLM318887) (1993 No 102)
+#### Cancer Registry Act 1993 (1993 No 102)
 
 [Section 8](../1993/102-cancer-registry-act-1993.md#DLM319507): omit “summary”.
 
 <a id="DLM3866074"></a>
 
-#### [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) (2011 No 12)
+#### Canterbury Earthquake Recovery Act 2011 (2011 No 12)
 
 [Section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md): omit “summary”.
 
@@ -8547,7 +8546,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360979"></a>
 
-#### [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) (2004 No 90)
+#### Care of Children Act 2004 (2004 No 90)
 
 [Section 69(2)](../2004/90-care-of-children-act-2004.md#DLM317652): omit “Section 20(1) to (3) and (5) of the Summary Proceedings Act 1957 applies” and substitute “Section 159 of the Criminal Procedure Act 2011 applies”.
 
@@ -8561,7 +8560,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360980"></a>
 
-#### [Care of Children Amendment Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md) (2008 No 74)
+#### Care of Children Amendment Act 2008 (2008 No 74)
 
 [Section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/74-care-of-children-amendment-act-2008.md): new section 46ZE(3): omit “Section 20(1) to (3) and (5) of the Summary Proceedings Act 1957” and substitute “Section 159 of the Criminal Procedure Act 2011”.
 
@@ -8569,7 +8568,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360981"></a>
 
-#### [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795) (1957 No 18)
+#### Charitable Trusts Act 1957 (1957 No 18)
 
 [Section 23(3)](../1957/18-charitable-trusts-act-1957.md#DLM309941): omit “summary”.
 
@@ -8577,7 +8576,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360982"></a>
 
-#### [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) (2005 No 39)
+#### Charities Act 2005 (2005 No 39)
 
 [Section 38(1)](../2005/39-charities-act-2005.md#DLM345058): omit “summary”.
 
@@ -8599,7 +8598,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360983"></a>
 
-#### [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) (2002 No 17)
+#### Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17)
 
 [Section 7(3)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144828): omit “summary”.
 
@@ -8617,7 +8616,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360984"></a>
 
-#### [Chateau Companies Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/4-chateau-companies-act-1977.md) (1977 No 4)
+#### Chateau Companies Act 1977 (1977 No 4)
 
 [Section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/4-chateau-companies-act-1977.md): omit “summary”.
 
@@ -8629,7 +8628,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360985"></a>
 
-#### [Chatham Islands Council Act 1995](../1995/41-chatham-islands-council-act-1995.md#DLM367665) (1995 No 41)
+#### Chatham Islands Council Act 1995 (1995 No 41)
 
 [Section 16(7)](../1995/41-chatham-islands-council-act-1995.md#DLM368024): omit “summary”.
 
@@ -8641,7 +8640,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360986"></a>
 
-#### [Chemical Weapons (Prohibition) Act 1996](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386863) (1996 No 37)
+#### Chemical Weapons (Prohibition) Act 1996 (1996 No 37)
 
 [Section 6(1)](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386883): omit “on indictment”.
 
@@ -8667,7 +8666,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360987"></a>
 
-#### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+#### Child Support Act 1991 (1991 No 142)
 
 [Section 89X(3)](../1991/142-child-support-act-1991.md#DLM254796): omit “summary”.
 
@@ -8719,25 +8718,25 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360992"></a>
 
-#### [Children's Commissioner Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) (2003 No 121)
+#### Children's Commissioner Act 2003 (2003 No 121)
 
 [Section 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md): omit “summary”.
 
 <a id="DLM3360993"></a>
 
-#### [Children's Health Camps Board Dissolution Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md) (1999 No 141)
+#### Children's Health Camps Board Dissolution Act 1999 (1999 No 141)
 
 [Section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md): omit “summary”.
 
 <a id="DLM3360994"></a>
 
-#### [Christchurch-Lyttelton Road Tunnel Authority Dissolution Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/51-christchurchlyttelton-road-tunnel-authority-dissolution-act-1978.md) (1978 No 51)
+#### Christchurch-Lyttelton Road Tunnel Authority Dissolution Act 1978 (1978 No 51)
 
 [Section 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/51-christchurchlyttelton-road-tunnel-authority-dissolution-act-1978.md): omit “summary”.
 
 <a id="DLM3360995"></a>
 
-#### [Citizens Initiated Referenda Act 1993](../1993/101-citizens-initiated-referenda-act-1993.md#DLM317192) (1993 No 101)
+#### Citizens Initiated Referenda Act 1993 (1993 No 101)
 
 [Section 42](../1993/101-citizens-initiated-referenda-act-1993.md#DLM318678): omit “summary”.
 
@@ -8751,13 +8750,13 @@ Definition of **conviction on indictment** in [section 2(1)](../1972/137-aviatio
 
 <a id="DLM3360996"></a>
 
-#### [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) (1977 No 61)
+#### Citizenship Act 1977 (1977 No 61)
 
 [Section 27](../1977/61-citizenship-act-1977.md#DLM444025): omit “on indictment” in each place where it appears.
 
 <a id="DLM3360997"></a>
 
-#### [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (1990 No 98)
+#### Civil Aviation Act 1990 (1990 No 98)
 
 [Section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md): insert “on conviction” after “liable”.
 
@@ -8917,13 +8916,13 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361002"></a>
 
-#### [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) (2002 No 33)
+#### Civil Defence Emergency Management Act 2002 (2002 No 33)
 
 [Section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md): omit “summary”.
 
 <a id="DLM3361003"></a>
 
-#### [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) (2004 No 102)
+#### Civil Union Act 2004 (2004 No 102)
 
 [Section 30](../2004/102-civil-union-act-2004.md#DLM323448): omit “on indictment” in each place where it appears.
 
@@ -8933,7 +8932,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361004"></a>
 
-#### [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) (2002 No 40)
+#### Climate Change Response Act 2002 (2002 No 40)
 
 [Section 129(2)](../2002/40-climate-change-response-act-2002.md#DLM1662698): omit “summary”.
 
@@ -8958,7 +8957,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361006"></a>
 
-#### [Cluster Munitions Prohibition Act 2009](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171607) (2009 No 68)
+#### Cluster Munitions Prohibition Act 2009 (2009 No 68)
 
 [Section 10(4)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171671): omit “on indictment”.
 
@@ -8968,7 +8967,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361007"></a>
 
-#### [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) (1986 No 5)
+#### Commerce Act 1986 (1986 No 5)
 
 [Section 80E(3)](../1986/5-commerce-act-1986.md#DLM89464): repeal.
 
@@ -8988,7 +8987,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361008"></a>
 
-#### [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) (1908 No 25)
+#### Commissions of Inquiry Act 1908 (1908 No 25)
 
 [Section 7(1)](../1908/25-commissions-of-inquiry-act-1908.md#DLM139163): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -9000,19 +8999,19 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361009"></a>
 
-#### [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) (1990 No 127)
+#### Commodity Levies Act 1990 (1990 No 127)
 
 [Section 24(1)](../1990/127-commodity-levies-act-1990.md#DLM227354): omit “summary”.
 
 <a id="DLM3361010"></a>
 
-#### [Commonwealth Games Symbol Protection Act 1974](../1974/23-commonwealth-games-symbol-protection-act-1974.md#DLM412734) (1974 No 23)
+#### Commonwealth Games Symbol Protection Act 1974 (1974 No 23)
 
 [Section 3(4)](../1974/23-commonwealth-games-symbol-protection-act-1974.md#DLM412747): omit “summary”.
 
 <a id="DLM3361011"></a>
 
-#### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
+#### Companies Act 1993 (1993 No 105)
 
 [Section 77(4)](../1993/105-companies-act-1993.md#DLM320423): insert “on conviction” after “liable”.
 
@@ -9033,7 +9032,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361012"></a>
 
-#### [Companies (Bondholders Incorporation) Act 1934–35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md) (1934–35 No 39)
+#### Companies (Bondholders Incorporation) Act 1934–35 (1934–35 No 39)
 
 [Section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1934/39-companies-bondholders-incorporation-act-1934-35.md): omit “summary”.
 
@@ -9043,13 +9042,13 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361013"></a>
 
-#### [Companies Reregistration Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md) (1993 No 121)
+#### Companies Reregistration Act 1993 (1993 No 121)
 
 [Section 17(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/121-companies-reregistration-act-1993.md): omit “summary”.
 
 <a id="DLM3361014"></a>
 
-#### [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (1987 No 65)
+#### Conservation Act 1987 (1987 No 65)
 
 [Section 26ZZP](../1987/65-conservation-act-1987.md#DLM106092): omit “summary”.
 
@@ -9067,7 +9066,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361015"></a>
 
-#### [Conservation Law Reform Act 1990](../1990/31-conservation-law-reform-act-1990.md#DLM207911) (1990 No 31)
+#### Conservation Law Reform Act 1990 (1990 No 31)
 
 [Section 62(4)](../1990/31-conservation-law-reform-act-1990.md#DLM208796): omit “summary”.
 
@@ -9075,13 +9074,13 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361016"></a>
 
-#### [Continental Shelf Act 1964](../1964/28-continental-shelf-act-1964.md#DLM351638) (1964 No 28)
+#### Continental Shelf Act 1964 (1964 No 28)
 
 [Section 5(7)](../1964/28-continental-shelf-act-1964.md#DLM351671): omit “summary”.
 
 <a id="DLM3361017"></a>
 
-#### [Contraception, Sterilisation, and Abortion Act 1977](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM17679) (1977 No 112)
+#### Contraception, Sterilisation, and Abortion Act 1977 (1977 No 112)
 
 [Section 6(2)](../1977/112-contraception-sterilisation-and-abortion-act-1977.md#DLM18159): omit “summary”.
 
@@ -9093,7 +9092,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361018"></a>
 
-#### [Cook Islands Act 1915](../1915/40-cook-islands-act-1915.md#DLM181593) (1915 No 40)
+#### Cook Islands Act 1915 (1915 No 40)
 
 [Section 155(1)](../1915/40-cook-islands-act-1915.md#DLM182864): omit “indictable”.
 
@@ -9105,7 +9104,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361019"></a>
 
-#### [Co-operative Companies Act 1996](../1996/24-co-operative-companies-act-1996.md#DLM376809) (1996 No 24)
+#### Co-operative Companies Act 1996 (1996 No 24)
 
 [Section 10(8) and (9)](../1996/24-co-operative-companies-act-1996.md#DLM376837): omit “summary”.
 
@@ -9115,7 +9114,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361020"></a>
 
-#### [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) (1994 No 143)
+#### Copyright Act 1994 (1994 No 143)
 
 [Section 131A](../1994/143-copyright-act-1994.md#DLM346608): repeal.
 
@@ -9141,7 +9140,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361021"></a>
 
-#### [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) (2006 No 38)
+#### Coroners Act 2006 (2006 No 38)
 
 [Section 117(1) and (5)](../2006/38-coroners-act-2006.md#DLM377871): omit “Summary Proceedings Act 1957” and substitute in each case “Criminal Procedure Act 2011”.
 
@@ -9159,7 +9158,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361022"></a>
 
-#### [Corporations (Investigation and Management) Act 1989](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144263) (1989 No 11)
+#### Corporations (Investigation and Management) Act 1989 (1989 No 11)
 
 [Section 43(2)](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144953): omit “on indictment”.
 
@@ -9171,7 +9170,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361024"></a>
 
-#### [Costs in Criminal Cases Act 1967](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385031) (1967 No 129)
+#### Costs in Criminal Cases Act 1967 (1967 No 129)
 
 [Section 4(3)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385048): omit “informant or”.
 
@@ -9205,13 +9204,13 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361025"></a>
 
-#### [Courts Security Act 1999](../1999/115-courts-security-act-1999.md#DLM43063) (1999 No 115)
+#### Courts Security Act 1999 (1999 No 115)
 
 [Section 30(2)](../1999/115-courts-security-act-1999.md#DLM43443): omit “summary”.
 
 <a id="DLM3361026"></a>
 
-#### [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) (2003 No 52)
+#### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
 
 [Section 103(1) and (3)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213185): omit “summary”.
 
@@ -9232,7 +9231,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361028"></a>
 
-#### [Credit (Repossession) Act 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md) (1997 No 85)
+#### Credit (Repossession) Act 1997 (1997 No 85)
 
 [Section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md): omit “summary”.
 
@@ -9246,7 +9245,7 @@ New section 100A: insert after section 100:
 
 <a id="DLM3361040"></a>
 
-#### [Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980](../1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md#DLM36281) (1980 No 44)
+#### Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980 (1980 No 44)
 
 Definition of **conviction on indictment** in [section 2(1)](../1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md#DLM36291): repeal.
 
@@ -9262,7 +9261,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1980/44-crimes-i
 
 <a id="DLM3361042"></a>
 
-#### [Crimes of Torture Act 1989](../1989/106-crimes-of-torture-act-1989.md#DLM192817) (1989 No 106)
+#### Crimes of Torture Act 1989 (1989 No 106)
 
 Definition of **conviction on indictment** in [section 2(1)](../1989/106-crimes-of-torture-act-1989.md#DLM192824): repeal.
 
@@ -9272,7 +9271,7 @@ Definition of **conviction on indictment** in [section 2(1)](../1989/106-crimes-
 
 <a id="DLM3361058"></a>
 
-#### [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) (1995 No 55)
+#### Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55)
 
 Definition of **charged** in [section 2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913): repeal and substitute:
 
@@ -9321,7 +9320,7 @@ Definition of **indictable offence** in [section 2(1)](../1995/55-criminal-inves
 
 <a id="DLM3361062"></a>
 
-#### [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) (2009 No 8)
+#### Criminal Proceeds (Recovery) Act 2009 (2009 No 8)
 
 Paragraph (b)(ii) of the definition of **prosecutor** in [section 5](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012): omit “laid the information in the proceedings” and substitute “commenced the proceedings”.
 
@@ -9359,7 +9358,7 @@ Paragraph (b)(iii) of the definition of **prosecutor** in [section 5](../2009/8-
 
 <a id="DLM3361065"></a>
 
-#### [Criminal Records (Clean Slate) Act 2004](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280839) (2004 No 36)
+#### Criminal Records (Clean Slate) Act 2004 (2004 No 36)
 
 Definition of **offence** in [section 4](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280848): repeal.
 
@@ -9373,13 +9372,13 @@ Definition of **offence** in [section 4](../2004/36-criminal-records-clean-slate
 
 <a id="DLM3361067"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 [Section 172(1) and (2)](../2004/115-crown-entities-act-2004.md#DLM330579): omit “summary”.
 
 <a id="DLM3361068"></a>
 
-#### [Crown Grants Act 1908](../1908/33-crown-grants-act-1908.md#DLM139195) (1908 No 33)
+#### Crown Grants Act 1908 (1908 No 33)
 
 [Section 45(4) and (5)](../1908/33-crown-grants-act-1908.md#DLM139598): repeal.
 
@@ -9387,7 +9386,7 @@ Definition of **offence** in [section 4](../2004/36-criminal-records-clean-slate
 
 <a id="DLM3361069"></a>
 
-#### [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) (1991 No 70)
+#### Crown Minerals Act 1991 (1991 No 70)
 
 [Section 100(4)](../1991/70-crown-minerals-act-1991.md#DLM246795): repeal and substitute:
 
@@ -9397,7 +9396,7 @@ Definition of **offence** in [section 4](../2004/36-criminal-records-clean-slate
 
 <a id="DLM3361070"></a>
 
-#### [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440) (2002 No 37)
+#### Crown Organisations (Criminal Liability) Act 2002 (2002 No 37)
 
 [Section 6(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156462): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -9405,13 +9404,13 @@ Definition of **offence** in [section 4](../2004/36-criminal-records-clean-slate
 
 <a id="DLM3361071"></a>
 
-#### [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) (1950 No 54)
+#### Crown Proceedings Act 1950 (1950 No 54)
 
 [Section 15(1I)](../1950/54-crown-proceedings-act-1950.md#DLM261945): omit “summary”.
 
 <a id="DLM3361072"></a>
 
-#### [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (1996 No 27)
+#### Customs and Excise Act 1996 (1996 No 27)
 
 [Section 130(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md): omit “an information for an offence against this Act has been laid” and substitute “a charging document for an offence against this Act has been filed”.
 
@@ -9457,7 +9456,7 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 <a id="DLM3361075"></a>
 
-#### [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) (2001 No 51)
+#### Dairy Industry Restructuring Act 2001 (2001 No 51)
 
 [Section 31(1) and (2)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM108997): omit “summary”.
 
@@ -9473,7 +9472,7 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 <a id="DLM3361076"></a>
 
-#### [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) (1990 No 28)
+#### Defence Act 1990 (1990 No 28)
 
 [Section 82](../1990/28-defence-act-1990.md#DLM206497): omit “summary”.
 
@@ -9497,7 +9496,7 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 <a id="DLM3361077"></a>
 
-#### [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070) (1953 No 65)
+#### Designs Act 1953 (1953 No 65)
 
 [Section 42(1)](../1953/65-designs-act-1953.md#DLM281781): omit “on indictment”.
 
@@ -9515,7 +9514,7 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 <a id="DLM3361078"></a>
 
-#### [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) (1988 No 110)
+#### Disputes Tribunals Act 1988 (1988 No 110)
 
 [Section 56(1)](../1988/110-disputes-tribunals-act-1988.md#DLM134109): omit “summary”.
 
@@ -9523,7 +9522,7 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 <a id="DLM3361080"></a>
 
-#### [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) (1996 No 13)
+#### Dog Control Act 1996 (1996 No 13)
 
 [Section 18](../1996/13-dog-control-act-1996.md#DLM374823): omit “summary”.
 
@@ -9611,7 +9610,7 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 <a id="DLM3361081"></a>
 
-#### [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (1995 No 86)
+#### Domestic Violence Act 1995 (1995 No 86)
 
 [Section 49(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md): omit “on indictment”.
 
@@ -9623,7 +9622,7 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 <a id="DLM3361082"></a>
 
-#### [Door to Door Sales Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md) (1967 No 126)
+#### Door to Door Sales Act 1967 (1967 No 126)
 
 [Section 14(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/126-door-to-door-sales-act-1967.md): omit “summary”.
 
@@ -9635,7 +9634,7 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 <a id="DLM3361084"></a>
 
-#### [Driftnet Prohibition Act 1991](../1991/18-driftnet-prohibition-act-1991.md#DLM228931) (1991 No 18)
+#### Driftnet Prohibition Act 1991 (1991 No 18)
 
 [Section 14(2)(b)](../1991/18-driftnet-prohibition-act-1991.md#DLM228982): repeal and substitute:
 
@@ -9651,19 +9650,19 @@ Paragraph (d) of the definition of **fine** in [section 280C](https://github.com
 
 <a id="DLM3361085"></a>
 
-#### [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) (1993 No 84)
+#### Earthquake Commission Act 1993 (1993 No 84)
 
 [Section 35(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md): omit “summary”.
 
 <a id="DLM3361086"></a>
 
-#### [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) (1964 No 135)
+#### Education Act 1964 (1964 No 135)
 
 [Section 162(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md): omit “summary”.
 
 <a id="DLM3361087"></a>
 
-#### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+#### Education Act 1989 (1989 No 80)
 
 [Section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): omit “summary”.
 
@@ -9719,7 +9718,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361088"></a>
 
-#### [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) (1993 No 87)
+#### Electoral Act 1993 (1993 No 87)
 
 [Section 30](../1993/87-electoral-act-1993.md#DLM308187): omit “any indictable offence” and substitute “an offence punishable by imprisonment for life or by 2 or more years' imprisonment”.
 
@@ -9815,7 +9814,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3866076"></a>
 
-#### [Electoral Referendum Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md) (2010 No 139)
+#### Electoral Referendum Act 2010 (2010 No 139)
 
 [Section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md): omit “A” and substitute “Despite anything to the contrary in section 25 of the Criminal Procedure Act 2011, a”.
 
@@ -9833,7 +9832,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361089"></a>
 
-#### [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) (1992 No 122)
+#### Electricity Act 1992 (1992 No 122)
 
 [Section 12(1)](../1992/122-electricity-act-1992.md#DLM282430): omit “by way of case stated for the opinion of that Court”.
 
@@ -9926,7 +9925,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361092"></a>
 
-#### [Electricity Industry Act 2010](../2010/116-electricity-industry-act-2010.md#DLM2634200) (2010 No 116)
+#### Electricity Industry Act 2010 (2010 No 116)
 
 [Section 31(1) and (2)](../2010/116-electricity-industry-act-2010.md#DLM2634361): omit “summary”.
 
@@ -9958,7 +9957,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM5135101"></a>
 
-#### [Electronic Identity Verification Act 2012](../2012/123-electronic-identity-verification-act-2012.md#DLM1777800) (2012 No 123)
+#### Electronic Identity Verification Act 2012 (2012 No 123)
 
 [Section 7](../2012/123-electronic-identity-verification-act-2012.md#DLM1777812): omit the definition of **conviction on indictment**.
 
@@ -9972,7 +9971,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361094"></a>
 
-#### [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) (2000 No 24)
+#### Employment Relations Act 2000 (2000 No 24)
 
 [Section 176(1)](../2000/24-employment-relations-act-2000.md#DLM60962): omit “Part 7 of the Summary Proceedings Act 1957” and substitute “Sections 4B to 4F of the Justices of the Peace Act 1957”.
 
@@ -9988,25 +9987,25 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361095"></a>
 
-#### [Energy Companies Act 1992](../1992/56-energy-companies-act-1992.md#DLM267121) (1992 No 56)
+#### Energy Companies Act 1992 (1992 No 56)
 
 [Section 6(4)](../1992/56-energy-companies-act-1992.md#DLM267715): omit “summary”.
 
 <a id="DLM3361096"></a>
 
-#### [Energy Efficiency and Conservation Act 2000](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM54947) (2000 No 14)
+#### Energy Efficiency and Conservation Act 2000 (2000 No 14)
 
 [Section 39](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55731): omit “summary”.
 
 <a id="DLM3361097"></a>
 
-#### [Energy (Fuels, Levies, and References) Act 1989](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753) (1989 No 140)
+#### Energy (Fuels, Levies, and References) Act 1989 (1989 No 140)
 
 [Section 37(2)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195056): omit “summary”.
 
 <a id="DLM3361098"></a>
 
-#### [Energy Resources Levy Act 1976](../1976/71-energy-resources-levy-act-1976.md#DLM439694) (1976 No 71)
+#### Energy Resources Levy Act 1976 (1976 No 71)
 
 [Section 21(2)](../1976/71-energy-resources-levy-act-1976.md#DLM439895): omit “summary”.
 
@@ -10022,7 +10021,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361100"></a>
 
-#### [Engineering Associates Act 1961](../1961/70-engineering-associates-act-1961.md#DLM336843) (1961 No 70)
+#### Engineering Associates Act 1961 (1961 No 70)
 
 [Section 17(5)](../1961/70-engineering-associates-act-1961.md#DLM336892): omit “summary”.
 
@@ -10030,7 +10029,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361101"></a>
 
-#### [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974) (1986 No 127)
+#### Environment Act 1986 (1986 No 127)
 
 [Section 19(7)](../1986/127-environment-act-1986.md#DLM99751): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -10038,7 +10037,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361102"></a>
 
-#### [Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) (2010 No 12)
+#### Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010 (2010 No 12)
 
 [Section 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md): repeal and substitute:
 
@@ -10048,13 +10047,13 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361104"></a>
 
-#### [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769) (1972 No 118)
+#### Equal Pay Act 1972 (1972 No 118)
 
 [Section 18(2)](../1972/118-equal-pay-act-1972.md#DLM408312): omit “summary”.
 
 <a id="DLM3361106"></a>
 
-#### [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) (1999 No 55)
+#### Extradition Act 1999 (1999 No 55)
 
 [Section 22](../1999/55-extradition-act-1999.md#DLM26219): add:
 
@@ -10149,7 +10148,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361112"></a>
 
-#### [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) (1986 No 121)
+#### Fair Trading Act 1986 (1986 No 121)
 
 [Section 40(1) and (1A)](../1986/121-fair-trading-act-1986.md#DLM96990): omit “summary”.
 
@@ -10165,13 +10164,13 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361113"></a>
 
-#### [Family Benefits (Home Ownership) Act 1964](../1964/32-family-benefits-home-ownership-act-1964.md#DLM351688) (1964 No 32)
+#### Family Benefits (Home Ownership) Act 1964 (1964 No 32)
 
 [Section 26(2) and (3)](../1964/32-family-benefits-home-ownership-act-1964.md#DLM352218): omit “summary”.
 
 <a id="DLM3361114"></a>
 
-#### [Family Courts Act 1980](../1980/161-family-courts-act-1980.md#DLM42253) (1980 No 161)
+#### Family Courts Act 1980 (1980 No 161)
 
 [Section 11B(6)](../1980/161-family-courts-act-1980.md#DLM2061203): omit “summary”.
 
@@ -10179,7 +10178,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361115"></a>
 
-#### [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (1980 No 94)
+#### Family Proceedings Act 1980 (1980 No 94)
 
 [Section 17(2)](../1980/94-family-proceedings-act-1980.md#DLM40223): omit “Subsections (1) to (3) and (5) of section 20 of the Summary Proceedings Act 1957 shall apply” and substitute “Section 159 of the Criminal Procedure Act 2011 applies”.
 
@@ -10193,7 +10192,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361116"></a>
 
-#### [Farm Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md) (1974 No 45)
+#### Farm Ownership Savings Act 1974 (1974 No 45)
 
 [Section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md): omit “summary”.
 
@@ -10201,13 +10200,13 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361117"></a>
 
-#### [Fencing of Swimming Pools Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) (1987 No 178)
+#### Fencing of Swimming Pools Act 1987 (1987 No 178)
 
 [Section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md): omit “summary”.
 
 <a id="DLM3361118"></a>
 
-#### [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) (1993 No 94)
+#### Films, Videos, and Publications Classification Act 1993 (1993 No 94)
 
 [Section 117(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314115): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -10257,13 +10256,13 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361120"></a>
 
-#### [Finance Act (No 2) 1948](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/78-finance-act-no-2-1948.md) (1948 No 78)
+#### Finance Act (No 2) 1948 (1948 No 78)
 
 [Section 57(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/78-finance-act-no-2-1948.md): omit “Offences punishable on summary conviction under that Act” and substitute “Offences under that Act, other than offences against sections 7, 10, and 15,”.
 
 <a id="DLM3361121"></a>
 
-#### [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (2008 No 91)
+#### Financial Advisers Act 2008 (2008 No 91)
 
 [Section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -10348,7 +10347,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3866082"></a>
 
-#### [Financial Markets Authority Act 2011](5-financial-markets-authority-act-2011.md#DLM3231004) (2011 No 5)
+#### Financial Markets Authority Act 2011 (2011 No 5)
 
 [Section 51(3)](5-financial-markets-authority-act-2011.md#DLM3565221): omit “summary”.
 
@@ -10368,7 +10367,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361123"></a>
 
-#### [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (1993 No 106)
+#### Financial Reporting Act 1993 (1993 No 106)
 
 [Section 36(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md): omit “summary”.
 
@@ -10402,7 +10401,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361125"></a>
 
-#### [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (2008 No 97)
+#### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
 
 [Section 11(2)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109507): omit “summary”.
 
@@ -10420,7 +10419,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361126"></a>
 
-#### [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) (1996 No 9)
+#### Financial Transactions Reporting Act 1996 (1996 No 9)
 
 [Section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): insert “on conviction” after “liable”.
 
@@ -10432,7 +10431,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361127"></a>
 
-#### [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) (1975 No 42)
+#### Fire Service Act 1975 (1975 No 42)
 
 [Section 89(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md): omit “summary”.
 
@@ -10440,13 +10439,13 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361128"></a>
 
-#### [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) (1983 No 14)
+#### Fisheries Act 1983 (1983 No 14)
 
 [Section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md): omit “summary”.
 
 <a id="DLM3361129"></a>
 
-#### [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) (1996 No 88)
+#### Fisheries Act 1996 (1996 No 88)
 
 [Section 88(1)(b)](../1996/88-fisheries-act-1996.md#DLM396906): omit “information or charge has been laid” and substitute “charge has been filed”.
 
@@ -10567,7 +10566,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361130"></a>
 
-#### [Fishing Vessel Ownership Savings Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/62-fishing-vessel-ownership-savings-act-1977.md) (1977 No 62)
+#### Fishing Vessel Ownership Savings Act 1977 (1977 No 62)
 
 [Section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/62-fishing-vessel-ownership-savings-act-1977.md): omit “summary”.
 
@@ -10575,7 +10574,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361131"></a>
 
-#### [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51357) (1981 No 47)
+#### Flags, Emblems, and Names Protection Act 1981 (1981 No 47)
 
 [Section 24](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52248): omit “summary”.
 
@@ -10585,7 +10584,7 @@ Section 238C(1): omit “summary”.
 
 <a id="DLM3361132"></a>
 
-#### [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) (1981 No 45)
+#### Food Act 1981 (1981 No 45)
 
 [Section 8ZQ(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md): insert “on conviction” after “liable”.
 
@@ -10617,7 +10616,7 @@ Section 27: repeal and substitute:
 
 <a id="DLM3361134"></a>
 
-#### [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) (1977 No 52)
+#### Forest and Rural Fires Act 1977 (1977 No 52)
 
 [Section 61(2), (3), and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md): omit “summary”.
 
@@ -10631,7 +10630,7 @@ Section 62: Repeal and substitute:
 
 <a id="DLM3361136"></a>
 
-#### [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) (1949 No 19)
+#### Forests Act 1949 (1949 No 19)
 
 [Section 54](../1949/19-forests-act-1949.md#DLM256429): omit “summary”.
 
@@ -10643,7 +10642,7 @@ Section 62: Repeal and substitute:
 
 <a id="DLM4059614"></a>
 
-#### [Freedom Camping Act 2011](61-freedom-camping-act-2011.md#DLM3742803) (2011 No 61)
+#### Freedom Camping Act 2011 (2011 No 61)
 
 [Section 25(1)](61-freedom-camping-act-2011.md#DLM3742884): omit “laying an information under the Summary Proceedings Act 1957” and substitute “filing a charging document under section 14 of the Criminal Procedure Act 2011”.
 
@@ -10651,7 +10650,7 @@ Section 62: Repeal and substitute:
 
 <a id="DLM3361137"></a>
 
-#### [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) (1982 No 118)
+#### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
 
 [Section 8(4), (5), and (6)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59821): omit “summary”.
 
@@ -10669,7 +10668,7 @@ Section 62: Repeal and substitute:
 
 <a id="DLM3361138"></a>
 
-#### [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) (2003 No 51)
+#### Gambling Act 2003 (2003 No 51)
 
 [Section 15(2)](../2003/51-gambling-act-2003.md#DLM208239): omit “summary”.
 
@@ -10782,7 +10781,7 @@ Section 62: Repeal and substitute:
 
 <a id="DLM3361141"></a>
 
-#### [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) (1992 No 124)
+#### Gas Act 1992 (1992 No 124)
 
 [Section 13(1)](../1992/124-gas-act-1992.md#DLM285755): omit “by way of case stated for the opinion of that Court”.
 
@@ -10847,7 +10846,7 @@ Section 62: Repeal and substitute:
 
 <a id="DLM3361144"></a>
 
-#### [Geneva Conventions Act 1958](../1958/19-geneva-conventions-act-1958.md#DLM318001) (1958 No 19)
+#### Geneva Conventions Act 1958 (1958 No 19)
 
 [Section 3(1)](../1958/19-geneva-conventions-act-1958.md#DLM318045): omit “indictable”.
 
@@ -10857,7 +10856,7 @@ Section 62: Repeal and substitute:
 
 <a id="DLM3361145"></a>
 
-#### [Government Communications Security Bureau Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) (2003 No 9)
+#### Government Communications Security Bureau Act 2003 (2003 No 9)
 
 Paragraph (a) of the definition of **serious crime** in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md): omit “indictable offence” and substitute “offence punishable by 2 or more years' imprisonment”.
 
@@ -10869,7 +10868,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 
 <a id="DLM3361148"></a>
 
-#### [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) (1989 No 75)
+#### Government Roading Powers Act 1989 (1989 No 75)
 
 [Section 50(6)](../1989/75-transit-new-zealand-act-1989.md#DLM175280): omit “summary”.
 
@@ -10887,13 +10886,13 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 
 <a id="DLM3361149"></a>
 
-#### [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) (1956 No 47)
+#### Government Superannuation Fund Act 1956 (1956 No 47)
 
 [Section 96](../1956/47-superannuation-act-1956.md#DLM448023): omit “summary”.
 
 <a id="DLM3361150"></a>
 
-#### [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) (1997 No 92)
+#### Harassment Act 1997 (1997 No 92)
 
 [Section 8(2)](../1997/92-harassment-act-1997.md#DLM417733): omit “summary”.
 
@@ -10905,7 +10904,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 
 <a id="DLM3361151"></a>
 
-#### [Hawke's Bay Earthquake Relief Funds Act 1931](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/29-hawkes-bay-earthquake-relief-funds-act-1931.md) (1931 No 29)
+#### Hawke's Bay Earthquake Relief Funds Act 1931 (1931 No 29)
 
 [Section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/29-hawkes-bay-earthquake-relief-funds-act-1931.md): omit “summary”.
 
@@ -10913,7 +10912,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 
 <a id="DLM3361152"></a>
 
-#### [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (1996 No 30)
+#### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
 [Section 109A](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM2914535): repeal and substitute:
 
@@ -10956,7 +10955,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 
 <a id="DLM3361155"></a>
 
-#### [Hazardous Substances and New Organisms Amendment Act 2010](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852876) (2010 No 18)
+#### Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18)
 
 [Heading to section 38](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853438): omit “**laying information**” and substitute “**filing charging document**”.
 
@@ -10972,7 +10971,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 
 <a id="DLM3361156"></a>
 
-#### [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) (1956 No 65)
+#### Health Act 1956 (1956 No 65)
 
 [Section 39(2)](../1956/65-health-act-1956.md#DLM306962): insert “on conviction” after “liable”.
 
@@ -11024,7 +11023,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 
 <a id="DLM3361158"></a>
 
-#### [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) (1994 No 88)
+#### Health and Disability Commissioner Act 1994 (1994 No 88)
 
 [Section 61(4)(c)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334135): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -11034,13 +11033,13 @@ Paragraph (b) of the definition of **serious crime** in [section 4](https://gith
 
 <a id="DLM3361159"></a>
 
-#### [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) (2001 No 93)
+#### Health and Disability Services (Safety) Act 2001 (2001 No 93)
 
 [Section 54(1) and (2)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120598): omit “summary”.
 
 <a id="DLM3361160"></a>
 
-#### [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) (1992 No 96)
+#### Health and Safety in Employment Act 1992 (1992 No 96)
 
 Definition of **enforcement action** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) paragraphs (a)(i) and (b)(i): repeal and substitute in each case:
 
@@ -11105,7 +11104,7 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 
 <a id="DLM3361163"></a>
 
-#### [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) (2003 No 48)
+#### Health Practitioners Competence Assurance Act 2003 (2003 No 48)
 
 [Section 7(5)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203380): omit “summary”.
 
@@ -11141,7 +11140,7 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 
 <a id="DLM3361165"></a>
 
-#### [Heavy Engineering Research Levy Act 1978](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25390) (1978 No 81)
+#### Heavy Engineering Research Levy Act 1978 (1978 No 81)
 
 [Section 18(1) and (2)](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25969): omit “summary”.
 
@@ -11149,7 +11148,7 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 
 <a id="DLM3361166"></a>
 
-#### [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) (1993 No 38)
+#### Historic Places Act 1993 (1993 No 38)
 
 [Section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md): omit “summary”.
 
@@ -11179,7 +11178,7 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 
 <a id="DLM3361168"></a>
 
-#### [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md) (1974 No 51)
+#### Home Ownership Savings Act 1974 (1974 No 51)
 
 [Section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md): omit “summary”.
 
@@ -11187,25 +11186,25 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 
 <a id="DLM3361169"></a>
 
-#### [Hotel Association of New Zealand Act 1969](../1969/139-hotel-association-of-new-zealand-act-1969.md#DLM394327) (1969 No 139)
+#### Hotel Association of New Zealand Act 1969 (1969 No 139)
 
 [Section 14(3)](../1969/139-hotel-association-of-new-zealand-act-1969.md#DLM394382): omit “summary”.
 
 <a id="DLM3361170"></a>
 
-#### [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039) (1955 No 51)
+#### Housing Act 1955 (1955 No 51)
 
 [Section 29(7)](../1955/51-housing-act-1955.md#DLM291322): omit “summary”.
 
 <a id="DLM3361171"></a>
 
-#### [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) (1974 No 19)
+#### Housing Corporation Act 1974 (1974 No 19)
 
 [Section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md): omit “summary”.
 
 <a id="DLM3361172"></a>
 
-#### [Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240) (2004 No 92)
+#### Human Assisted Reproductive Technology Act 2004 (2004 No 92)
 
 [Section 8(4)](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319310): omit “on indictment”.
 
@@ -11231,7 +11230,7 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 
 <a id="DLM3361173"></a>
 
-#### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
+#### Human Rights Act 1993 (1993 No 82)
 
 [Section 107(4)](../1993/82-human-rights-act-1993.md#DLM305413): omit “summary”.
 
@@ -11251,7 +11250,7 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 
 <a id="DLM3361174"></a>
 
-#### [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935) (2008 No 28)
+#### Human Tissue Act 2008 (2008 No 28)
 
 [Section 22(1)](../2008/28-human-tissue-act-2008.md#DLM1154177): omit “summary”.
 
@@ -11287,7 +11286,7 @@ Definition of **enforcement action** in [section 2(1)](https://github.com/joshmc
 
 <a id="DLM3361175"></a>
 
-#### [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) (2009 No 51)
+#### Immigration Act 2009 (2009 No 51)
 
 Paragraph (d) of the definition of **fine** in [section 295(4)](../2009/51-immigration-act-2009.md#DLM1441050): repeal.
 
@@ -11331,7 +11330,7 @@ Paragraph (d) of the definition of **fine** in [section 295(4)](../2009/51-immig
 
 <a id="DLM3361179"></a>
 
-#### [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944) (2007 No 15)
+#### Immigration Advisers Licensing Act 2007 (2007 No 15)
 
 [Section 75](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407384): repeal and substitute:
 
@@ -11354,7 +11353,7 @@ Schedule, clause 7: omit “Summary Proceedings Act 1957” and substitute “Cr
 
 <a id="DLM3361181"></a>
 
-#### [Imports and Exports (Restrictions) Act 1988](../1988/157-import-control-act-1988.md#DLM137587) (1988 No 157)
+#### Imports and Exports (Restrictions) Act 1988 (1988 No 157)
 
 [Section 4(7)](../1988/157-import-control-act-1988.md#DLM137934): repeal.
 
@@ -11368,7 +11367,7 @@ Schedule, clause 7: omit “Summary Proceedings Act 1957” and substitute “Cr
 
 <a id="DLM3361182"></a>
 
-#### [Impounding Act 1955](../1955/108-impounding-act-1955.md#DLM293863) (1955 No 108)
+#### Impounding Act 1955 (1955 No 108)
 
 [Section 31(3) and (4)](../1955/108-impounding-act-1955.md#DLM294182): insert “on conviction” after “liable”.
 
@@ -11384,13 +11383,13 @@ Schedule, clause 7: omit “Summary Proceedings Act 1957” and substitute “Cr
 
 <a id="DLM3361183"></a>
 
-#### [Imprisonment for Debt Limitation Act 1908](../1908/80-imprisonment-for-debt-limitation-act-1908.md#DLM143557) (1908 No 80)
+#### Imprisonment for Debt Limitation Act 1908 (1908 No 80)
 
 [Section 3(2)(b)](../1908/80-imprisonment-for-debt-limitation-act-1908.md#DLM143567): omit “summarily before a District Court Judge or Justice or Justices” and substitute “before a District Court”.
 
 <a id="DLM3361184"></a>
 
-#### [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) (1908 No 212)
+#### Incorporated Societies Act 1908 (1908 No 212)
 
 [Section 11A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md): omit “summary”.
 
@@ -11400,13 +11399,13 @@ Schedule, clause 7: omit “Summary Proceedings Act 1957” and substitute “Cr
 
 <a id="DLM3361185"></a>
 
-#### [Incorporated Societies Amendment Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/80-incorporated-societies-amendment-act-1953.md) (1953 No 80)
+#### Incorporated Societies Amendment Act 1953 (1953 No 80)
 
 [Section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/80-incorporated-societies-amendment-act-1953.md): omit “summary”.
 
 <a id="DLM3361186"></a>
 
-#### [Independent Police Conduct Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221) (1988 No 2)
+#### Independent Police Conduct Authority Act 1988 (1988 No 2)
 
 [Section 25(5)(a)](../1988/2-police-complaints-authority-act-1988.md#DLM126299): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -11414,7 +11413,7 @@ Schedule, clause 7: omit “Summary Proceedings Act 1957” and substitute “Cr
 
 <a id="DLM3361187"></a>
 
-#### [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) (1908 No 81)
+#### Industrial and Provident Societies Act 1908 (1908 No 81)
 
 [Section 5A(2)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144457): omit “summary”.
 
@@ -11458,7 +11457,7 @@ Insert after [section 10](../1908/81-industrial-and-provident-societies-act-1908
 
 <a id="DLM3361189"></a>
 
-#### [Inferior Courts Procedure Act 1909](../1909/13-inferior-courts-procedure-act-1909.md#DLM176584) (1909 No 13)
+#### Inferior Courts Procedure Act 1909 (1909 No 13)
 
 [Section 10](../1909/13-inferior-courts-procedure-act-1909.md#DLM176904): omit “an information” and substitute “a charging document”.
 
@@ -11466,7 +11465,7 @@ Insert after [section 10](../1908/81-industrial-and-provident-societies-act-1908
 
 <a id="DLM3361190"></a>
 
-#### [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) (2006 No 55)
+#### Insolvency Act 2006 (2006 No 55)
 
 [Section 169(3)](../2006/55-insolvency-act-2006.md#DLM386911): omit “summary”.
 
@@ -11557,7 +11556,7 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 <a id="DLM3361197"></a>
 
-#### [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) (1996 No 47)
+#### Inspector-General of Intelligence and Security Act 1996 (1996 No 47)
 
 [Section 23(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -11569,7 +11568,7 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 <a id="DLM3361198"></a>
 
-#### [Insurance Companies (Ratings and Inspections) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md) (1994 No 117)
+#### Insurance Companies (Ratings and Inspections) Act 1994 (1994 No 117)
 
 [Section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md): omit “summary”.
 
@@ -11587,7 +11586,7 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 <a id="DLM3361199"></a>
 
-#### [Insurance Companies' Deposits Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md) (1953 No 50)
+#### Insurance Companies' Deposits Act 1953 (1953 No 50)
 
 [Section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/50-insurance-companies-deposits-act-1953.md): omit “summary”.
 
@@ -11601,7 +11600,7 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 <a id="DLM3361200"></a>
 
-#### [Insurance Intermediaries Act 1994](../1994/41-insurance-intermediaries-act-1994.md#DLM331828) (1994 No 41)
+#### Insurance Intermediaries Act 1994 (1994 No 41)
 
 [Section 8(4)](../1994/41-insurance-intermediaries-act-1994.md#DLM331862): omit “summary”.
 
@@ -11613,13 +11612,13 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 <a id="DLM3866083"></a>
 
-#### [Insurance Law Reform Act 1977](../1977/14-insurance-law-reform-act-1977.md#DLM442535) (1977 No 14)
+#### Insurance Law Reform Act 1977 (1977 No 14)
 
 [Section 12A(3)(a) and (b)](../1977/14-insurance-law-reform-act-1977.md#DLM3524106): omit “summary”.
 
 <a id="DLM3361201"></a>
 
-#### [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) (2010 No 111)
+#### Insurance (Prudential Supervision) Act 2010 (2010 No 111)
 
 [Section 15(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478278): omit “summary”.
 
@@ -11715,7 +11714,7 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 <a id="DLM3361202"></a>
 
-#### [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577) (2003 No 116)
+#### Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 (2003 No 116)
 
 [Section 71(3)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225493): omit “section 142A of the Criminal Justice Act 1985” and substitute “section 34A of the Corrections Act 2004”.
 
@@ -11728,13 +11727,13 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 <a id="DLM3361203"></a>
 
-#### [Intelligence and Security Committee Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) (1996 No 46)
+#### Intelligence and Security Committee Act 1996 (1996 No 46)
 
 [Section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md): omit “on indictment”.
 
 <a id="DLM3361204"></a>
 
-#### [International Crimes and International Criminal Court Act 2000](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63090) (2000 No 26)
+#### International Crimes and International Criminal Court Act 2000 (2000 No 26)
 
 [Section 4(2)(a)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63098): repeal.
 
@@ -11794,7 +11793,7 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 <a id="DLM3361207"></a>
 
-#### [International Energy Agreement Act 1976](../1976/155-international-energy-agreement-act-1976.md#DLM440509) (1976 No 155)
+#### International Energy Agreement Act 1976 (1976 No 155)
 
 [Section 6(6)](../1976/155-international-energy-agreement-act-1976.md#DLM440537): omit “summary”.
 
@@ -11802,13 +11801,13 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 <a id="DLM3361208"></a>
 
-#### [International Terrorism (Emergency Powers) Act 1987](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124822) (1987 No 179)
+#### International Terrorism (Emergency Powers) Act 1987 (1987 No 179)
 
 [Section 21(2) and (3)](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124867): omit “summary”.
 
 <a id="DLM3361209"></a>
 
-#### [International War Crimes Tribunals Act 1995](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) (1995 No 27)
+#### International War Crimes Tribunals Act 1995 (1995 No 27)
 
 [Section 9(3)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365060): omit “sections 45, 45A, 46, and 47 of the Summary Proceedings Act 1957, and sections 28 to 38” and substitute “sections 167 to 169 of the Criminal Procedure Act 2011 and sections 28, 30 to 32, 34 and 35, and 37 to 39”.
 
@@ -11816,7 +11815,7 @@ Insert after [section 434](../2006/55-insolvency-act-2006.md#DLM387833):
 
 <a id="DLM3361210"></a>
 
-#### [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) (1999 No 85)
+#### Interpretation Act 1999 (1999 No 85)
 
 Definition of **committed for trial** in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md): repeal.
 
@@ -11824,7 +11823,7 @@ Definition of **summary conviction** in [section 29](https://github.com/joshmcar
 
 <a id="DLM3361213"></a>
 
-#### [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254) (1964 No 45)
+#### Joint Family Homes Act 1964 (1964 No 45)
 
 [Section 8(4)(a) and (b)](../1964/45-joint-family-homes-act-1964.md#DLM353029): omit “summary”.
 
@@ -11832,7 +11831,7 @@ Definition of **summary conviction** in [section 29](https://github.com/joshmcar
 
 <a id="DLM3361214"></a>
 
-#### [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (1908 No 89)
+#### Judicature Act 1908 (1908 No 89)
 
 [Section 51B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md): insert after “District Courts Act 1947” “and the Criminal Procedure Act 2011”.
 
@@ -11848,13 +11847,13 @@ Definition of **summary conviction** in [section 29](https://github.com/joshmcar
 
 <a id="DLM3361216"></a>
 
-#### [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552) (2004 No 38)
+#### Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38)
 
 [Section 30(6)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293713): omit “summary”.
 
 <a id="DLM3361220"></a>
 
-#### [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (2006 No 40)
+#### KiwiSaver Act 2006 (2006 No 40)
 
 [Section 197(1)](../2006/40-kiwisaver-act-2006.md#DLM379434): omit “summary”.
 
@@ -11862,7 +11861,7 @@ Definition of **summary conviction** in [section 29](https://github.com/joshmcar
 
 <a id="DLM3361221"></a>
 
-#### [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) (1948 No 64)
+#### Land Act 1948 (1948 No 64)
 
 [Section 24(3)](../1948/64-land-act-1948.md#DLM251185): omit “informant” and substitute “prosecutor”.
 
@@ -11878,7 +11877,7 @@ Definition of **summary conviction** in [section 29](https://github.com/joshmcar
 
 <a id="DLM3361222"></a>
 
-#### [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) (1908 No 96)
+#### Land Drainage Act 1908 (1908 No 96)
 
 [Section 26](../1908/96-land-drainage-act-1908.md#DLM166882): omit “before any Justice or Community Magistrate in a summary way” and substitute “in accordance with Part 3 of the Summary Proceedings Act 1957”.
 
@@ -11899,7 +11898,7 @@ Definition of **summary conviction** in [section 29](https://github.com/joshmcar
 
 <a id="DLM3361223"></a>
 
-#### [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) (1952 No 52)
+#### Land Transfer Act 1952 (1952 No 52)
 
 [Section 121B(2)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md): omit “summary”.
 
@@ -11919,7 +11918,7 @@ Definition of **summary conviction** in [section 29](https://github.com/joshmcar
 
 <a id="DLM3361224"></a>
 
-#### [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (1998 No 110)
+#### Land Transport Act 1998 (1998 No 110)
 
 Definition of **proceedings** in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619): insert “the Criminal Procedure Act 2011 or” after “proceedings under”.
 
@@ -12050,7 +12049,7 @@ Definition of **proceedings** in [section 2(1)](../1998/110-land-transport-act-1
 
 <a id="DLM3866085"></a>
 
-#### [Land Transport (Road Safety and Other Matters) Amendment Act 2011](13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231100) (2011 No 13)
+#### Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13)
 
 New [section 57AA(1) and (2)](13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231189) in [section 26](13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231188): omit “a summary” and substitute “an”.
 
@@ -12058,7 +12057,7 @@ New [section 57AA(4) and (5)](13-land-transport-road-safety-and-other-matters-am
 
 <a id="DLM3361227"></a>
 
-#### [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (2003 No 118)
+#### Land Transport Management Act 2003 (2003 No 118)
 
 [Section 43(2](../2003/118-land-transport-management-act-2003.md#DLM227545)): omit “summary”.
 
@@ -12076,7 +12075,7 @@ New [section 57AA(4) and (5)](13-land-transport-road-safety-and-other-matters-am
 
 <a id="DLM3361229"></a>
 
-#### [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) (2006 No 1)
+#### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
 [Section 28(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365737): repeal and substitute:
 
@@ -12129,13 +12128,13 @@ New [section 57AA(4) and (5)](13-land-transport-road-safety-and-other-matters-am
 
 <a id="DLM3361231"></a>
 
-#### [Layby Sales Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) (1971 No 80)
+#### Layby Sales Act 1971 (1971 No 80)
 
 [Section 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md): omit “summary”.
 
 <a id="DLM3742400"></a>
 
-#### [Legal Services Act 2011](4-legal-services-act-2011.md#DLM3142702) (2011 No 4)
+#### Legal Services Act 2011 (2011 No 4)
 
 [Section 60](4-legal-services-act-2011.md#DLM3142888): repeal and substitute:
 
@@ -12155,13 +12154,13 @@ New [section 57AA(4) and (5)](13-land-transport-road-safety-and-other-matters-am
 
 <a id="DLM3361235"></a>
 
-#### [Legislature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/101-legislature-act-1908.md) (1908 No 101)
+#### Legislature Act 1908 (1908 No 101)
 
 [Section 253(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/101-legislature-act-1908.md): omit “indictment for” and substitute “a charge of”.
 
 <a id="DLM3361236"></a>
 
-#### [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) (1908 No 105)
+#### Life Insurance Act 1908 (1908 No 105)
 
 [Section 29](../1908/105-life-insurance-act-1908.md#DLM169793): omit “on indictment”.
 
@@ -12173,13 +12172,13 @@ New [section 57AA(4) and (5)](13-land-transport-road-safety-and-other-matters-am
 
 <a id="DLM3361237"></a>
 
-#### [Life Insurance Amendment Act 1920](../1920/84-life-insurance-amendment-act-1920.md#DLM193405) (1920 No 84)
+#### Life Insurance Amendment Act 1920 (1920 No 84)
 
 [Section 16](../1920/84-life-insurance-amendment-act-1920.md#DLM193446): repeal.
 
 <a id="DLM3361238"></a>
 
-#### [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100) (2008 No 1)
+#### Limited Partnerships Act 2008 (2008 No 1)
 
 [Section 32(6)(a) and (b) and (7)](../2008/1-limited-partnerships-act-2008.md#DLM1139179): omit “summary”.
 
@@ -12213,7 +12212,7 @@ New [section 57AA(4) and (5)](13-land-transport-road-safety-and-other-matters-am
 
 <a id="DLM3361239"></a>
 
-#### [Litter Act 1979](../1979/41-litter-act-1979.md#DLM33081) (1979 No 41)
+#### Litter Act 1979 (1979 No 41)
 
 [Section 10(11)](../1979/41-litter-act-1979.md#DLM33442): insert “on conviction” after “liable”.
 
@@ -12233,7 +12232,7 @@ Section 16: insert “on conviction” after “liable”.
 
 <a id="DLM3361240"></a>
 
-#### [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002) (1968 No 147)
+#### Local Authorities (Members' Interests) Act 1968 (1968 No 147)
 
 [Section 5](../1968/147-local-authorities-members-interests-act-1968.md#DLM390046): omit “summary”.
 
@@ -12241,7 +12240,7 @@ Section 16: insert “on conviction” after “liable”.
 
 <a id="DLM3361241"></a>
 
-#### [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) (2001 No 35)
+#### Local Electoral Act 2001 (2001 No 35)
 
 [Section 121](../2001/35-local-electoral-act-2001.md#DLM94785): omit “summary”.
 
@@ -12281,7 +12280,7 @@ Section 16: insert “on conviction” after “liable”.
 
 <a id="DLM3361242"></a>
 
-#### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
+#### Local Government Act 1974 (1974 No 66)
 
 [Section 350](../1974/66-local-government-act-1974.md#DLM420685): insert “on conviction” after “liable”.
 
@@ -12313,7 +12312,7 @@ Section 16: insert “on conviction” after “liable”.
 
 <a id="DLM3361244"></a>
 
-#### [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (2002 No 84)
+#### Local Government Act 2002 (2002 No 84)
 
 [Section 176(2)](../2002/84-local-government-act-2002.md#DLM173452): omit “summarily”.
 
@@ -12377,7 +12376,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361248"></a>
 
-#### [Local Government (Auckland Council) Act 2009](../2009/32-local-government-auckland-council-act-2009.md#DLM2044900) (2009 No 32)
+#### Local Government (Auckland Council) Act 2009 (2009 No 32)
 
 [Section 74(2)](../2009/32-local-government-auckland-council-act-2009.md#DLM3338653): omit “summary”.
 
@@ -12389,7 +12388,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361249"></a>
 
-#### [Local Government (Auckland Transitional Provisions) Act 2010](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016606) (2010 No 37)
+#### Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37)
 
 [Section 26(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016670): omit “summary”.
 
@@ -12399,7 +12398,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361250"></a>
 
-#### [Local Restoration Polls Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/4-local-restoration-polls-act-1990.md) (1990 No 4)
+#### Local Restoration Polls Act 1990 (1990 No 4)
 
 [Section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/4-local-restoration-polls-act-1990.md): omit “summary”.
 
@@ -12407,7 +12406,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361251"></a>
 
-#### [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) (1950 No 52)
+#### Machinery Act 1950 (1950 No 52)
 
 [Section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -12433,7 +12432,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361252"></a>
 
-#### [Major Events Management Act 2007](../2007/35-major-events-management-act-2007.md#DLM411986) (2007 No 35)
+#### Major Events Management Act 2007 (2007 No 35)
 
 [Section 13(3)](../2007/35-major-events-management-act-2007.md#DLM413050): omit “summary”.
 
@@ -12459,13 +12458,13 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361254"></a>
 
-#### [Maori Affairs Restructuring Act 1989](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979) (1989 No 68)
+#### Maori Affairs Restructuring Act 1989 (1989 No 68)
 
 [Section 84(1)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170913): omit “summary”.
 
 <a id="DLM3361255"></a>
 
-#### [Maori Community Development Act 1962](../1962/133-maori-welfare-act-1962.md#DLM341044) (1962 No 133)
+#### Maori Community Development Act 1962 (1962 No 133)
 
 [Section 30(2)](../1962/133-maori-welfare-act-1962.md#DLM341144): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -12483,13 +12482,13 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361256"></a>
 
-#### [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) (2004 No 78)
+#### Maori Fisheries Act 2004 (2004 No 78)
 
 [Section 212(3)](../2004/78-maori-fisheries-act-2004.md#DLM313619): omit “summary”.
 
 <a id="DLM3361257"></a>
 
-#### [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) (1935 No 34)
+#### Maori Housing Act 1935 (1935 No 34)
 
 [Section 14B(1)](../1935/34-native-housing-act-1935.md#DLM219503): omit “summary”.
 
@@ -12499,37 +12498,37 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361258"></a>
 
-#### [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202921) (1926 No 64)
+#### Maori Land Amendment and Maori Land Claims Adjustment Act 1926 (1926 No 64)
 
 [Section 14(2)](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702): omit “summary”.
 
 <a id="DLM3361259"></a>
 
-#### [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) (1987 No 176)
+#### Maori Language Act 1987 (1987 No 176)
 
 [Section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md): omit “summary”.
 
 <a id="DLM3361260"></a>
 
-#### [Maori Purposes Act 1931](../1931/32-native-purposes-act-1931.md#DLM210308) (1931 No 32)
+#### Maori Purposes Act 1931 (1931 No 32)
 
 [Section 66(7)](../1931/32-native-purposes-act-1931.md#DLM210650): omit “a summary manner” and substitute “accordance with Part 3 of the Summary Proceedings Act 1957”.
 
 <a id="DLM3361261"></a>
 
-#### [Maori Purposes Act 1959](../1959/90-maori-purposes-act-1959.md#DLM323845) (1959 No 90)
+#### Maori Purposes Act 1959 (1959 No 90)
 
 [Section 11](../1959/90-maori-purposes-act-1959.md#DLM323871): omit “summary”.
 
 <a id="DLM3361262"></a>
 
-#### [Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM193695) (2003 No 21)
+#### Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21)
 
 [Section 11(3)](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM194348): omit “summary”.
 
 <a id="DLM3866086"></a>
 
-#### [Marine and Coastal Area (Takutai Moana) Act 2011](3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) (2011 No 3)
+#### Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3)
 
 [Section 69(2)](3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213387): omit “summary”.
 
@@ -12543,13 +12542,13 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361263"></a>
 
-#### [Marine Insurance Act 1908](../1908/112-marine-insurance-act-1908.md#DLM170781) (1908 No 112)
+#### Marine Insurance Act 1908 (1908 No 112)
 
 [Section 26(1)](../1908/112-marine-insurance-act-1908.md#DLM171228): omit “summary”.
 
 <a id="DLM3361264"></a>
 
-#### [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) (1978 No 80)
+#### Marine Mammals Protection Act 1978 (1978 No 80)
 
 [Section 23(3)](../1978/80-marine-mammals-protection-act-1978.md#DLM25373): omit “summary”.
 
@@ -12557,7 +12556,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361265"></a>
 
-#### [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837) (1971 No 15)
+#### Marine Reserves Act 1971 (1971 No 15)
 
 [Section 18A(4)](../1971/15-marine-reserves-act-1971.md#DLM398171): omit “lay an information or charge” and substitute “file a charging document”.
 
@@ -12571,7 +12570,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361267"></a>
 
-#### [Maritime Crimes Act 1999](../1999/56-maritime-crimes-act-1999.md#DLM28200) (1999 No 56)
+#### Maritime Crimes Act 1999 (1999 No 56)
 
 [Section 7](../1999/56-maritime-crimes-act-1999.md#DLM28236): omit “on indictment” in each place where it appears.
 
@@ -12579,7 +12578,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361268"></a>
 
-#### [Maritime Security Act 2004](../2004/16-maritime-security-act-2004.md#DLM241098) (2004 No 16)
+#### Maritime Security Act 2004 (2004 No 16)
 
 [Section 50(1)](../2004/16-maritime-security-act-2004.md#DLM241846): omit “on indictment”.
 
@@ -12587,7 +12586,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361269"></a>
 
-#### [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) (1994 No 104)
+#### Maritime Transport Act 1994 (1994 No 104)
 
 [Section 19(4)](../1994/104-maritime-transport-act-1994.md#DLM335658): insert “on conviction” after “liable”.
 
@@ -12697,7 +12696,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361271"></a>
 
-#### [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) (1955 No 92)
+#### Marriage Act 1955 (1955 No 92)
 
 [Section 35(2)](../1955/92-marriage-act-1955.md#DLM292359): omit “summary”.
 
@@ -12713,7 +12712,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361272"></a>
 
-#### [Meat Board Act 2004](../2004/58-meat-board-act-2004.md#DLM301706) (2004 No 58)
+#### Meat Board Act 2004 (2004 No 58)
 
 [Section 67(1) and (2)](../2004/58-meat-board-act-2004.md#DLM302063): omit “summary”.
 
@@ -12735,7 +12734,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361274"></a>
 
-#### [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) (1981 No 118)
+#### Medicines Act 1981 (1981 No 118)
 
 [Section 17(2)](../1981/118-medicines-act-1981.md#DLM55034): omit “summary”.
 
@@ -12765,7 +12764,7 @@ Section 239A(2) (as inserted by [section 6](../2012/121-local-government-alcohol
 
 <a id="DLM3361275"></a>
 
-#### [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) (1992 No 46)
+#### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
 
 Paragraph (a)(ii) of the definition of **special patient** in [section 2](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181): repeal and substitute:
 
@@ -12804,7 +12803,7 @@ Paragraph (a)(ii) of the definition of **special patient** in [section 2](../199
 
 <a id="DLM3361278"></a>
 
-#### [Mercenary Activities (Prohibition) Act 2004](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304824) (2004 No 69)
+#### Mercenary Activities (Prohibition) Act 2004 (2004 No 69)
 
 [Section 7](../2004/69-mercenary-activities-prohibition-act-2004.md#DLM304845): omit “on indictment” in each place where it appears.
 
@@ -12820,7 +12819,7 @@ Paragraph (a)(ii) of the definition of **special patient** in [section 2](../199
 
 <a id="DLM3361279"></a>
 
-#### [Military Decorations and Distinctive Badges Act 1918](../1918/3-military-decorations-and-distinctive-badges-act-1918.md#DLM190099) (1918 No 3)
+#### Military Decorations and Distinctive Badges Act 1918 (1918 No 3)
 
 [Section 4A(2)](../1918/3-military-decorations-and-distinctive-badges-act-1918.md#DLM190411): omit “summary”.
 
@@ -12828,7 +12827,7 @@ Paragraph (a)(ii) of the definition of **special patient** in [section 2](../199
 
 <a id="DLM3361280"></a>
 
-#### [Military Manoeuvres Act 1915](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/42-military-manoeuvres-act-1915.md) (1915 No 42)
+#### Military Manoeuvres Act 1915 (1915 No 42)
 
 [Section 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1915/42-military-manoeuvres-act-1915.md): omit “complaint under the Summary Proceedings Act 1957” and substitute “proceeding commenced by filing a charge under section 14 of the Criminal Procedure Act 2011 (with all necessary modifications)”.
 
@@ -12836,19 +12835,19 @@ Paragraph (a)(ii) of the definition of **special patient** in [section 2](../199
 
 <a id="DLM3361281"></a>
 
-#### [Mines Rescue Trust Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/97-mines-rescue-trust-act-1992.md) (1992 No 97)
+#### Mines Rescue Trust Act 1992 (1992 No 97)
 
 [Section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/97-mines-rescue-trust-act-1992.md): omit “summary”.
 
 <a id="DLM3361282"></a>
 
-#### [Mining Tenures Registration Act 1962](../1962/48-mining-tenures-registration-act-1962.md#DLM339688) (1962 No 48)
+#### Mining Tenures Registration Act 1962 (1962 No 48)
 
 [Section 6(4)](../1962/48-mining-tenures-registration-act-1962.md#DLM340319): omit “summary”.
 
 <a id="DLM3361283"></a>
 
-#### [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) (1975 No 116)
+#### Misuse of Drugs Act 1975 (1975 No 116)
 
 [Section 6(2)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222): omit “on indictment”.
 
@@ -12933,13 +12932,13 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 
 <a id="DLM3361287"></a>
 
-#### [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069) (1978 No 65)
+#### Misuse of Drugs Amendment Act 1978 (1978 No 65)
 
 [Section 43(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24025): omit “section 28I of the District Courts Act 1947” and substitute “Part 3 of the Summary Proceedings Act 1957”.
 
 <a id="DLM3361288"></a>
 
-#### [Misuse of Drugs Amendment Act 2005](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356223) (2005 No 81)
+#### Misuse of Drugs Amendment Act 2005 (2005 No 81)
 
 [Section 36(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356811): omit “summary”.
 
@@ -12987,7 +12986,7 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 
 <a id="DLM3361290"></a>
 
-#### [Mortgagors and Lessees Rehabilitation Act 1936](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md) (1936 No 33)
+#### Mortgagors and Lessees Rehabilitation Act 1936 (1936 No 33)
 
 [Section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md): omit “summary”.
 
@@ -12995,7 +12994,7 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 
 <a id="DLM3361291"></a>
 
-#### [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) (2003 No 12)
+#### Motor Vehicle Sales Act 2003 (2003 No 12)
 
 [Section 111](../2003/12-motor-vehicle-sales-act-2003.md#DLM188899): repeal.
 
@@ -13007,19 +13006,19 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 
 <a id="DLM3361292"></a>
 
-#### [Museum of New Zealand Te Papa Tongarewa Act 1992](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260203) (1992 No 19)
+#### Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19)
 
 [Section 23(3)](../1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md#DLM260265): omit “summary”.
 
 <a id="DLM3361293"></a>
 
-#### [Music Teachers Act 1981](../1981/3-music-teachers-act-1981.md#DLM43512) (1981 No 3)
+#### Music Teachers Act 1981 (1981 No 3)
 
 [Section 31](../1981/3-music-teachers-act-1981.md#DLM43570): omit “summary”.
 
 <a id="DLM3361294"></a>
 
-#### [Mutual Insurance Act 1955](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md) (1955 No 23)
+#### Mutual Insurance Act 1955 (1955 No 23)
 
 [Section 29B(5) and (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/23-mutual-insurance-act-1955.md): omit “summary”.
 
@@ -13029,13 +13028,13 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 
 <a id="DLM3361295"></a>
 
-#### [National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM191961) (2003 No 19)
+#### National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19)
 
 [Section 40](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192266): omit “summary”.
 
 <a id="DLM3361296"></a>
 
-#### [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) (1980 No 66)
+#### National Parks Act 1980 (1980 No 66)
 
 [Section 56I(1)](../1980/66-national-parks-act-1980.md#DLM38266): omit “summary”.
 
@@ -13067,31 +13066,31 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 
 <a id="DLM3361299"></a>
 
-#### [Native Plants Protection Act 1934](../1934/15-native-plants-protection-act-1934.md#DLM216730) (1934 No 15)
+#### Native Plants Protection Act 1934 (1934 No 15)
 
 [Section 8](../1934/15-native-plants-protection-act-1934.md#DLM216763): omit “summary”.
 
 <a id="DLM3361300"></a>
 
-#### [National War Memorial Act 1992](../1992/20-national-war-memorial-act-1992.md#DLM260626) (1992 No 20)
+#### National War Memorial Act 1992 (1992 No 20)
 
 [Section 15(3)](../1992/20-national-war-memorial-act-1992.md#DLM260656): omit “summary”.
 
 <a id="DLM3361301"></a>
 
-#### [New Zealand Antarctic Institute Act 1996](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM390267) (1996 No 38)
+#### New Zealand Antarctic Institute Act 1996 (1996 No 38)
 
 [Section 11(3)](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM390299): omit “summary”.
 
 <a id="DLM3361302"></a>
 
-#### [New Zealand Film Commission Act 1978](../1978/61-new-zealand-film-commission-act-1978.md#DLM22639) (1978 No 61)
+#### New Zealand Film Commission Act 1978 (1978 No 61)
 
 [Section 34(3)](../1978/61-new-zealand-film-commission-act-1978.md#DLM23059): omit “summary”.
 
 <a id="DLM3361303"></a>
 
-#### [New Zealand Horticulture Export Authority Act 1987](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117371) (1987 No 93)
+#### New Zealand Horticulture Export Authority Act 1987 (1987 No 93)
 
 [Section 22(2)](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117752): omit “summary”.
 
@@ -13101,7 +13100,7 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 
 <a id="DLM3361304"></a>
 
-#### [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) (1996 No 39)
+#### New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39)
 
 [Section 11(9)](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391411): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -13113,7 +13112,7 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 
 <a id="DLM3361305"></a>
 
-#### [New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987](../1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md#DLM115115) (1987 No 86)
+#### New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987 (1987 No 86)
 
 [Section 14(2)](../1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md#DLM115152): omit “on indictment”.
 
@@ -13123,13 +13122,13 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 
 <a id="DLM3361306"></a>
 
-#### [New Zealand Planning Council Dissolution Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md) (1991 No 97)
+#### New Zealand Planning Council Dissolution Act 1991 (1991 No 97)
 
 [Section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md): omit “summary”.
 
 <a id="DLM3361307"></a>
 
-#### [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) (2000 No 91)
+#### New Zealand Public Health and Disability Act 2000 (2000 No 91)
 
 [Section 59E(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md): insert “on conviction” after “liable”.
 
@@ -13141,7 +13140,7 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 
 <a id="DLM3361308"></a>
 
-#### [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) (1981 No 119)
+#### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
 [Section 18(8)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57635): omit “summary”.
 
@@ -13153,7 +13152,7 @@ Definition of **served** in [section 31(5)](../1975/116-misuse-of-drugs-act-1975
 
 <a id="DLM3361309"></a>
 
-#### [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) (1969 No 24)
+#### New Zealand Security Intelligence Service Act 1969 (1969 No 24)
 
 [Section 4G(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md): omit “summary”.
 
@@ -13169,13 +13168,13 @@ Paragraph (b) of the definition of **serious crime** in [section 4H(2)](https://
 
 <a id="DLM3361312"></a>
 
-#### [New Zealand Symphony Orchestra Act 2004](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM242831) (2004 No 20)
+#### New Zealand Symphony Orchestra Act 2004 (2004 No 20)
 
 [Section 28(3)](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243435): omit “summary”.
 
 <a id="DLM3361313"></a>
 
-#### [Nuclear-Test-Ban Act 1999](../1999/10-nuclear-test-ban-act-1999.md#DLM19381) (1999 No 10)
+#### Nuclear-Test-Ban Act 1999 (1999 No 10)
 
 [Section 5(3)](../1999/10-nuclear-test-ban-act-1999.md#DLM20105): omit “on indictment”.
 
@@ -13195,13 +13194,13 @@ Paragraph (b) of the definition of **serious crime** in [section 4H(2)](https://
 
 <a id="DLM3361314"></a>
 
-#### [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) (1957 No 88)
+#### Oaths and Declarations Act 1957 (1957 No 88)
 
 [Section 6(2)](../1957/88-oaths-and-declarations-act-1957.md#DLM314578): omit “summary”.
 
 <a id="DLM3361315"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 [Section 19(8)](../1975/9-ombudsmen-act-1975.md#DLM431148): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -13211,7 +13210,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4H(2)](https://
 
 <a id="DLM3361316"></a>
 
-#### [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) (2005 No 82)
+#### Overseas Investment Act 2005 (2005 No 82)
 
 [Section 42(2)](../2005/82-overseas-investment-act-2005.md#DLM358058): omit “on indictment”.
 
@@ -13229,7 +13228,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4H(2)](https://
 
 <a id="DLM3361317"></a>
 
-#### [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468) (1996 No 40)
+#### Ozone Layer Protection Act 1996 (1996 No 40)
 
 [Section 10(3)](../1996/40-ozone-layer-protection-act-1996.md#DLM391905): omit “summary”.
 
@@ -13245,7 +13244,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4H(2)](https://
 
 <a id="DLM3361318"></a>
 
-#### [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) (1987 No 129)
+#### Parental Leave and Employment Protection Act 1987 (1987 No 129)
 
 [Section 71Z(3)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121758): omit “summary”.
 
@@ -13253,7 +13252,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4H(2)](https://
 
 <a id="DLM3361319"></a>
 
-#### [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) (2002 No 10)
+#### Parole Act 2002 (2002 No 10)
 
 [Section 11](../2002/10-parole-act-2002.md#DLM138453): omit “section 142A of the Criminal Justice Act 1985” and substitute “section 34A of the Corrections Act 2004”.
 
@@ -13314,7 +13313,7 @@ Paragraph (b) of the definition of **serious crime** in [section 4H(2)](https://
 
 <a id="DLM3361320"></a>
 
-#### [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432) (1992 No 92)
+#### Passports Act 1992 (1992 No 92)
 
 Definition of **conviction on indictment** in [section 2](../1992/92-passports-act-1992.md#DLM277439): repeal.
 
@@ -13342,7 +13341,7 @@ Definition of **conviction on indictment** in [section 2](../1992/92-passports-a
 
 <a id="DLM3361323"></a>
 
-#### [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (1953 No 64)
+#### Patents Act 1953 (1953 No 64)
 
 [Section 6(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md): omit “summary”.
 
@@ -13370,13 +13369,13 @@ Definition of **conviction on indictment** in [section 2](../1992/92-passports-a
 
 <a id="DLM3361324"></a>
 
-#### [Patriotic and Canteen Funds Act 1947](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM246644) (1947 No 63)
+#### Patriotic and Canteen Funds Act 1947 (1947 No 63)
 
 [Section 49(4)](../1947/63-patriotic-and-canteen-funds-act-1947.md#DLM247512): omit “summary”.
 
 <a id="DLM3361325"></a>
 
-#### [Petroleum Demand Restraint Act 1981](../1981/12-petroleum-demand-restraint-act-1981.md#DLM43598) (1981 No 12)
+#### Petroleum Demand Restraint Act 1981 (1981 No 12)
 
 [Section 12](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44047): omit “accused” and substitute “defendant”.
 
@@ -13398,13 +13397,13 @@ Definition of **proceedings** in [section 22(1)](../1981/12-petroleum-demand-res
 
 <a id="DLM3361327"></a>
 
-#### [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) (1987 No 5)
+#### Plant Variety Rights Act 1987 (1987 No 5)
 
 [Section 37(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md): omit “summary”.
 
 <a id="DLM3361328"></a>
 
-#### [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) (2006 No 74)
+#### Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74)
 
 [Section 76(3)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397169): omit “summary”.
 
@@ -13456,7 +13455,7 @@ Definition of **proceedings** in [section 22(1)](../1981/12-petroleum-demand-res
 
 <a id="DLM3361330"></a>
 
-#### [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100) (2008 No 72)
+#### Policing Act 2008 (2008 No 72)
 
 [Section 32(4)(b)](../2008/72-policing-act-2008.md#DLM1351201): insert “on conviction” after “liable”.
 
@@ -13492,7 +13491,7 @@ Definition of **proceedings** in [section 22(1)](../1981/12-petroleum-demand-res
 
 <a id="DLM3361331"></a>
 
-#### [Pork Industry Board Act 1997](../1997/106-pork-industry-board-act-1997.md#DLM421797) (1997 No 106)
+#### Pork Industry Board Act 1997 (1997 No 106)
 
 [Section 49(1), (2), and (3)](../1997/106-pork-industry-board-act-1997.md#DLM422437): omit “summary”.
 
@@ -13500,7 +13499,7 @@ Definition of **proceedings** in [section 22(1)](../1981/12-petroleum-demand-res
 
 <a id="DLM3361332"></a>
 
-#### [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257) (1998 No 2)
+#### Postal Services Act 1998 (1998 No 2)
 
 [Section 4(3)](../1998/2-postal-services-act-1998.md#DLM423702): insert “on conviction” after “liable”.
 
@@ -13538,13 +13537,13 @@ Definition of **proceedings** in [section 22(1)](../1981/12-petroleum-demand-res
 
 <a id="DLM3361333"></a>
 
-#### [Primary Products Marketing Act 1953](../1953/10-primary-products-marketing-act-1953.md#DLM276319) (1953 No 10)
+#### Primary Products Marketing Act 1953 (1953 No 10)
 
 [Section 14(1)](../1953/10-primary-products-marketing-act-1953.md#DLM276377): omit “summary”.
 
 <a id="DLM3361334"></a>
 
-#### [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820) (2005 No 74)
+#### Prisoners' and Victims' Claims Act 2005 (2005 No 74)
 
 [Section 35(2)(a)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351465): omit “section 71 of the Summary Proceedings Act 1957” and substitute “section 184 of the Criminal Procedure Act 2011”.
 
@@ -13556,7 +13555,7 @@ Definition of **proceedings** in [section 22(1)](../1981/12-petroleum-demand-res
 
 <a id="DLM3361335"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 [Section 76(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): omit “Subsections (1), (2), (3), and (5) of section 20 of the Summary Proceedings Act 1957 shall apply” and substitute “Section 159 of the Criminal Procedure Act 2011 applies”.
 
@@ -13578,7 +13577,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361337"></a>
 
-#### [Private Investigators and Security Guards Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md) (1974 No 48)
+#### Private Investigators and Security Guards Act 1974 (1974 No 48)
 
 [Section 51(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/48-private-investigators-and-security-guards-act-1974.md): omit “summary”.
 
@@ -13586,7 +13585,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361338"></a>
 
-#### [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400) (2010 No 115)
+#### Private Security Personnel and Private Investigators Act 2010 (2010 No 115)
 
 [Section 23(2)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594525): omit “summary”.
 
@@ -13616,7 +13615,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361339"></a>
 
-#### [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) (2007 No 91)
+#### Property Law Act 2007 (2007 No 91)
 
 [Section 20(4)](../2007/91-property-law-act-2007.md#DLM969677): omit “summary”.
 
@@ -13638,13 +13637,13 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361340"></a>
 
-#### [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) (1976 No 166)
+#### Property (Relationships) Act 1976 (1976 No 166)
 
 [Section 45(2)](../1976/166-matrimonial-property-act-1976.md#DLM441785): omit “summary”.
 
 <a id="DLM3361341"></a>
 
-#### [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) (2003 No 28)
+#### Prostitution Reform Act 2003 (2003 No 28)
 
 [Section 8(2)](../2003/28-prostitution-reform-act-2003.md#DLM197854): omit “summary”.
 
@@ -13668,7 +13667,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361342"></a>
 
-#### [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) (1975 No 41)
+#### Protected Objects Act 1975 (1975 No 41)
 
 [Section 5(2)](../1975/41-antiquities-act-1975.md#DLM432249): omit “summary”.
 
@@ -13692,7 +13691,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361343"></a>
 
-#### [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (1988 No 4)
+#### Protection of Personal and Property Rights Act 1988 (1988 No 4)
 
 [Section 45(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127046): omit “on indictment”.
 
@@ -13708,7 +13707,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361344"></a>
 
-#### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+#### Public Audit Act 2001 (2001 No 10)
 
 [Section 39(2)](../2001/10-public-audit-act-2001.md#DLM88933): omit “summary”.
 
@@ -13720,13 +13719,13 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361345"></a>
 
-#### [Public Bodies Leases Act 1969](../1969/141-public-bodies-leases-act-1969.md#DLM394841) (1969 No 141)
+#### Public Bodies Leases Act 1969 (1969 No 141)
 
 [Section 16(2)](../1969/141-public-bodies-leases-act-1969.md#DLM394895): omit “summary”.
 
 <a id="DLM3361346"></a>
 
-#### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
+#### Public Finance Act 1989 (1989 No 44)
 
 [Section 77(1) and (2)](../1989/44-public-finance-act-1989.md#DLM163147): omit “summary”.
 
@@ -13738,7 +13737,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361348"></a>
 
-#### [Public Service Investment Society Management Act (No 2) 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) (1979 No 9)
+#### Public Service Investment Society Management Act (No 2) 1979 (1979 No 9)
 
 [Section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md): omit “summary”.
 
@@ -13746,7 +13745,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361350"></a>
 
-#### [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (1981 No 35)
+#### Public Works Act 1981 (1981 No 35)
 
 [Section 133(7)](../1981/35-public-works-act-1981.md#DLM47366): omit “summary”.
 
@@ -13766,13 +13765,13 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361351"></a>
 
-#### [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800) (1977 No 102)
+#### Queen Elizabeth the Second National Trust Act 1977 (1977 No 102)
 
 [Section 34(5)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM9041): omit “summary”.
 
 <a id="DLM3361352"></a>
 
-#### [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) (2003 No 3)
+#### Racing Act 2003 (2003 No 3)
 
 [Section 35(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md): omit “summary”.
 
@@ -13786,19 +13785,19 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361353"></a>
 
-#### [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) (1965 No 23)
+#### Radiation Protection Act 1965 (1965 No 23)
 
 [Section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md): omit “summary”.
 
 <a id="DLM3361354"></a>
 
-#### [Radio New Zealand Act 1995](../1995/52-radio-new-zealand-act-1995.md#DLM368574) (1995 No 52)
+#### Radio New Zealand Act 1995 (1995 No 52)
 
 [Section 18(3)](../1995/52-radio-new-zealand-act-1995.md#DLM368652): omit “summary”.
 
 <a id="DLM3361355"></a>
 
-#### [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) (1989 No 148)
+#### Radiocommunications Act 1989 (1989 No 148)
 
 [Section 66(4)](../1989/148-radiocommunications-act-1989.md#DLM197108): omit “summary”.
 
@@ -13812,7 +13811,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361356"></a>
 
-#### [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) (2005 No 37)
+#### Railways Act 2005 (2005 No 37)
 
 [Section 61(1) and (2)](../2005/37-railways-act-2005.md#DLM342642): omit “summary”.
 
@@ -13851,13 +13850,13 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361359"></a>
 
-#### [Rangitaiki Land Drainage Act 1956](../1956/34-rangitaiki-land-drainage-act-1956.md#DLM294701) (1956 No 34)
+#### Rangitaiki Land Drainage Act 1956 (1956 No 34)
 
 [Section 10(4)](../1956/34-rangitaiki-land-drainage-act-1956.md#DLM294724): omit “summary”.
 
 <a id="DLM3361360"></a>
 
-#### [Rates Rebate Act 1973](../1973/5-rates-rebate-act-1973.md#DLM409295) (1973 No 5)
+#### Rates Rebate Act 1973 (1973 No 5)
 
 [Section 14(2)](../1973/5-rates-rebate-act-1973.md#DLM409739): omit “summary”.
 
@@ -13867,13 +13866,13 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361361"></a>
 
-#### [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) (1998 No 69)
+#### Rating Valuations Act 1998 (1998 No 69)
 
 [Section 45(8)](../1998/69-rating-valuations-act-1998.md#DLM427702): omit “summary”.
 
 <a id="DLM3361362"></a>
 
-#### [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) (2008 No 66)
+#### Real Estate Agents Act 2008 (2008 No 66)
 
 [Section 138](../2008/66-real-estate-agents-act-2008.md#DLM1152148): insert “on conviction” after “liable”.
 
@@ -13891,7 +13890,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361363"></a>
 
-#### [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640) (1993 No 122)
+#### Receiverships Act 1993 (1993 No 122)
 
 [Section 5(3)](../1993/122-receiverships-act-1993.md#DLM327707): omit “summary”.
 
@@ -13913,7 +13912,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361364"></a>
 
-#### [Referenda (Postal Voting) Act 2000](../2000/48-referenda-postal-voting-act-2000.md#DLM73880) (2000 No 48)
+#### Referenda (Postal Voting) Act 2000 (2000 No 48)
 
 [Section 64(1), (2), and (3)](../2000/48-referenda-postal-voting-act-2000.md#DLM74657): omit “summary”.
 
@@ -13931,7 +13930,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361365"></a>
 
-#### [Registered Architects Act 2005](../2005/38-registered-architects-act-2005.md#DLM343165) (2005 No 38)
+#### Registered Architects Act 2005 (2005 No 38)
 
 [Section 7(4)](../2005/38-registered-architects-act-2005.md#DLM344001): omit “summary”.
 
@@ -13943,13 +13942,13 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361366"></a>
 
-#### [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) (1977 No 110)
+#### Remuneration Authority Act 1977 (1977 No 110)
 
 [Section 9(2)](../1977/110-higher-salaries-commission-act-1977.md#DLM15690): omit “summary”.
 
 <a id="DLM3361367"></a>
 
-#### [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (1989 No 157)
+#### Reserve Bank of New Zealand Act 1989 (1989 No 157)
 
 [Section 28(3)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200016): omit “summary”.
 
@@ -13988,7 +13987,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361369"></a>
 
-#### [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) (1977 No 66)
+#### Reserves Act 1977 (1977 No 66)
 
 [Section 94(5) and (6)](../1977/66-reserves-act-1977.md#DLM444971): omit “summarily”.
 
@@ -14016,19 +14015,19 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361370"></a>
 
-#### [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915](../1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md#DLM186136) (1915 No 68)
+#### Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915 (1915 No 68)
 
 [Section 5(3)](../1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md#DLM186146): omit “summary”.
 
 <a id="DLM3361371"></a>
 
-#### [Reserves and other Lands Disposal and Public Bodies Empowering Act 1921-22](../1921/59-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-192122.md#DLM193964) (1921-22 No 59)
+#### Reserves and other Lands Disposal and Public Bodies Empowering Act 1921-22 (1921-22 No 59)
 
 [Section 126(2)](../1921/59-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-192122.md#DLM194889): omit “summary”.
 
 <a id="DLM3361372"></a>
 
-#### [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) (1986 No 120)
+#### Residential Tenancies Act 1986 (1986 No 120)
 
 [Section 48(6)](../1986/120-residential-tenancies-act-1986.md#DLM95504): insert “on conviction” after “liable”.
 
@@ -14058,7 +14057,7 @@ Second column of the item relating to Non-performance of bail conditions under t
 
 <a id="DLM3361374"></a>
 
-#### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
+#### Resource Management Act 1991 (1991 No 69)
 
 [Section 308(1)](../1991/69-resource-management-act-1991.md#DLM238503): repeal and substitute:
 
@@ -14088,7 +14087,7 @@ Definition of **Registrar** in [section 352A(4)](../1991/69-resource-management-
 
 <a id="DLM3361375"></a>
 
-#### [Resource Management (Simplifying and Streamlining) Amendment Act 2009](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218400) (2009 No 31)
+#### Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31)
 
 [Section 158(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218809): omit “an information” and substitute “a charging document”.
 
@@ -14100,13 +14099,13 @@ Definition of **Registrar** in [section 352A(4)](../1991/69-resource-management-
 
 <a id="DLM3361376"></a>
 
-#### [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) (2003 No 112)
+#### Retirement Villages Act 2003 (2003 No 112)
 
 [Section 79](../2003/112-retirement-villages-act-2003.md#DLM220940): omit “summary” in each place where it appears.
 
 <a id="DLM3361377"></a>
 
-#### [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771) (1908 No 165)
+#### River Boards Act 1908 (1908 No 165)
 
 [Section 4(d)](../1908/165-river-boards-act-1908.md#DLM173215): omit “exercising summary jurisdiction”.
 
@@ -14116,13 +14115,13 @@ Definition of **Registrar** in [section 352A(4)](../1991/69-resource-management-
 
 <a id="DLM3361378"></a>
 
-#### [River Boards Amendment Act 1952](../1952/48-river-boards-amendment-act-1952.md#DLM267003) (1952 No 48)
+#### River Boards Amendment Act 1952 (1952 No 48)
 
 [Section 5(2)](../1952/48-river-boards-amendment-act-1952.md#DLM267012): omit “summary”.
 
 <a id="DLM3361379"></a>
 
-#### [Road User Charges Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md) (1977 No 124)
+#### Road User Charges Act 1977 (1977 No 124)
 
 [Section 18B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/124-road-user-charges-act-1977.md): omit “section 20(4) of the Summary Proceedings Act 1957” and substitute “section 161 of the Criminal Procedure Act 2011”.
 
@@ -14134,7 +14133,7 @@ Definition of **Registrar** in [section 352A(4)](../1991/69-resource-management-
 
 <a id="DLM3866089"></a>
 
-#### [Rugby World Cup 2011 (Empowering) Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) (2010 No 123)
+#### Rugby World Cup 2011 (Empowering) Act 2010 (2010 No 123)
 
 [Section 47(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md): omit “summary”.
 
@@ -14144,13 +14143,13 @@ Definition of **Registrar** in [section 352A(4)](../1991/69-resource-management-
 
 <a id="DLM3361380"></a>
 
-#### [Rural Intermediate Credit Act 1927](../1927/45-rural-intermediate-credit-act-1927.md#DLM203214) (1927 No 45)
+#### Rural Intermediate Credit Act 1927 (1927 No 45)
 
 [Section 74(2)](../1927/45-rural-intermediate-credit-act-1927.md#DLM203493): omit “summary”.
 
 <a id="DLM3361381"></a>
 
-#### [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) (1989 No 63)
+#### Sale of Liquor Act 1989 (1989 No 63)
 
 [Section 94(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md): insert “on conviction” after “liable”.
 
@@ -14226,13 +14225,13 @@ Definition of **Registrar** in [section 352A(4)](../1991/69-resource-management-
 
 <a id="DLM3361382"></a>
 
-#### [Seamen's Union Funds Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md) (1971 No 71)
+#### Seamen's Union Funds Act 1971 (1971 No 71)
 
 [Section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/71-seamens-union-funds-act-1971.md): omit “summary”.
 
 <a id="DLM3361383"></a>
 
-#### [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) (2004 No 70)
+#### Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70)
 
 [Section 6(6)](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305169): omit “summary”.
 
@@ -14284,7 +14283,7 @@ Definition of **Registrar** in [section 352A(4)](../1991/69-resource-management-
 
 <a id="DLM3361384"></a>
 
-#### [Secret Commissions Act 1910](../1910/40-secret-commissions-act-1910.md#DLM177642) (1910 No 40)
+#### Secret Commissions Act 1910 (1910 No 40)
 
 [Section 12](../1910/40-secret-commissions-act-1910.md#DLM177666): repeal and substitute:
 
@@ -14309,7 +14308,7 @@ Definition of **Registrar** in [section 352A(4)](../1991/69-resource-management-
 
 <a id="DLM3361387"></a>
 
-#### [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (1978 No 103)
+#### Securities Act 1978 (1978 No 103)
 
 [Section 38B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md): omit “summary”.
 
@@ -14351,7 +14350,7 @@ Definition of **Registrar** in [section 352A(4)](../1991/69-resource-management-
 
 <a id="DLM3866090"></a>
 
-#### [Securities Amendment Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md) (2011 No 6)
+#### Securities Amendment Act 2011 (2011 No 6)
 
 New section 43Q(3) in [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/6-securities-amendment-act-2011.md): omit “summary”.
 
@@ -14359,7 +14358,7 @@ New section 43Q(3) in [section 22](https://github.com/joshmcarthur/nz-legislatio
 
 <a id="DLM3361389"></a>
 
-#### [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (1988 No 234)
+#### Securities Markets Act 1988 (1988 No 234)
 
 [Section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md): omit “on indictment”.
 
@@ -14390,7 +14389,7 @@ New section 43Q(3) in [section 22](https://github.com/joshmcarthur/nz-legislatio
 
 <a id="DLM3866091"></a>
 
-#### [Securities Trustees and Statutory Supervisors Act 2011](10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) (2011 No 10)
+#### Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10)
 
 [Section 8(5)](10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651170): omit “summary”.
 
@@ -14408,7 +14407,7 @@ New section 43Q(3) in [section 22](https://github.com/joshmcarthur/nz-legislatio
 
 <a id="DLM3361398"></a>
 
-#### [Serious Fraud Office Act 1990](../1990/51-serious-fraud-office-act-1990.md#DLM210989) (1990 No 51)
+#### Serious Fraud Office Act 1990 (1990 No 51)
 
 [Section 36(4)](../1990/51-serious-fraud-office-act-1990.md#DLM211472): omit “summary”.
 
@@ -14428,7 +14427,7 @@ New section 43Q(3) in [section 22](https://github.com/joshmcarthur/nz-legislatio
 
 <a id="DLM3361399"></a>
 
-#### [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026) (1992 No 89)
+#### Ship Registration Act 1992 (1992 No 89)
 
 [Section 7(7)](../1992/89-ship-registration-act-1992.md#DLM275945): insert “on conviction” after “liable”.
 
@@ -14472,13 +14471,13 @@ New section 43Q(3) in [section 22](https://github.com/joshmcarthur/nz-legislatio
 
 <a id="DLM3361400"></a>
 
-#### [Shipping Act 1987](../1987/183-shipping-act-1987.md#DLM124896) (1987 No 183)
+#### Shipping Act 1987 (1987 No 183)
 
 [Section 11(1)](../1987/183-shipping-act-1987.md#DLM125332): omit “summary”.
 
 <a id="DLM3361401"></a>
 
-#### [Shop Trading Hours Act Repeal Act 1990](../1990/57-shop-trading-hours-act-repeal-act-1990.md#DLM212350) (1990 No 57)
+#### Shop Trading Hours Act Repeal Act 1990 (1990 No 57)
 
 [Section 5(1)](../1990/57-shop-trading-hours-act-repeal-act-1990.md#DLM212368): omit “summary”.
 
@@ -14488,7 +14487,7 @@ New section 43Q(3) in [section 22](https://github.com/joshmcarthur/nz-legislatio
 
 <a id="DLM3361402"></a>
 
-#### [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190) (1990 No 108)
+#### Smoke-free Environments Act 1990 (1990 No 108)
 
 [Section 16(6)](../1990/108-smoke-free-environments-act-1990.md#DLM223964): omit “a complaint may be laid under the Summary Proceedings Act 1957” and substitute “a charging document may be filed under section 14 of the Criminal Procedure Act 2011”.
 
@@ -14520,7 +14519,7 @@ New section 43Q(3) in [section 22](https://github.com/joshmcarthur/nz-legislatio
 
 <a id="DLM3361404"></a>
 
-#### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
 [Section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): omit “summary”.
 
@@ -14550,7 +14549,7 @@ Paragraph (d) of the definition of **fine** in [section 126A(1)](https://github.
 
 <a id="DLM3361408"></a>
 
-#### [Social Workers Registration Act 2003](../2003/17-social-workers-registration-act-2003.md#DLM189914) (2003 No 17)
+#### Social Workers Registration Act 2003 (2003 No 17)
 
 [Section 96(3)](../2003/17-social-workers-registration-act-2003.md#DLM190280): omit “Part 4 of the Summary Proceedings Act 1957 (together with the other provisions of that Act that are applied in that Part)” and substitute “Part 6 of the Criminal Procedure Act 2011”.
 
@@ -14564,7 +14563,7 @@ Paragraph (d) of the definition of **fine** in [section 126A(1)](https://github.
 
 <a id="DLM3361409"></a>
 
-#### [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) (1941 No 12)
+#### Soil Conservation and Rivers Control Act 1941 (1941 No 12)
 
 [Section 33J](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM231075): repeal and substitute:
 
@@ -14582,13 +14581,13 @@ Paragraph (d) of the definition of **fine** in [section 126A(1)](https://github.
 
 <a id="DLM3361411"></a>
 
-#### [Sport and Recreation New Zealand Act 2002](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157116) (2002 No 38)
+#### Sport and Recreation New Zealand Act 2002 (2002 No 38)
 
 [Section 12(3)](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157176): omit “summary”.
 
 <a id="DLM3361413"></a>
 
-#### [Sports Anti-Doping Act 2006](../2006/58-sports-anti-doping-act-2006.md#DLM390106) (2006 No 58)
+#### Sports Anti-Doping Act 2006 (2006 No 58)
 
 [Section 43(1)](../2006/58-sports-anti-doping-act-2006.md#DLM390178): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -14598,7 +14597,7 @@ Paragraph (d) of the definition of **fine** in [section 126A(1)](https://github.
 
 <a id="DLM3361414"></a>
 
-#### [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) (1988 No 20)
+#### State Sector Act 1988 (1988 No 20)
 
 [Section 76(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md): omit “summary”.
 
@@ -14606,7 +14605,7 @@ Paragraph (d) of the definition of **fine** in [section 126A(1)](https://github.
 
 <a id="DLM3361415"></a>
 
-#### [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) (1975 No 1)
+#### Statistics Act 1975 (1975 No 1)
 
 [Section 43(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md): omit “summary”.
 
@@ -14620,13 +14619,13 @@ Paragraph (d) of the definition of **fine** in [section 126A(1)](https://github.
 
 <a id="DLM3361417"></a>
 
-#### [Statutes Amendment Act 1938](../1938/20-statutes-amendment-act-1938.md#DLM225791) (1938 No 20)
+#### Statutes Amendment Act 1938 (1938 No 20)
 
 [Section 46(2) and (3)](../1938/20-statutes-amendment-act-1938.md#DLM226701): omit “summary”.
 
 <a id="DLM4059619"></a>
 
-#### [Student Loan Scheme Act 2011](62-student-loan-scheme-act-2011.md#DLM3179903) (2011 No 62)
+#### Student Loan Scheme Act 2011 (2011 No 62)
 
 [Section 164](62-student-loan-scheme-act-2011.md#DLM3180351): repeal and substitute:
 
@@ -14650,7 +14649,7 @@ Paragraph (d) of the definition of **fine** in [section 126A(1)](https://github.
 
 <a id="DLM3361421"></a>
 
-#### [Submarine Cables and Pipelines Protection Act 1996](../1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375802) (1996 No 22)
+#### Submarine Cables and Pipelines Protection Act 1996 (1996 No 22)
 
 [Section 9(2)](../1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375859): omit “summary”.
 
@@ -14676,13 +14675,13 @@ Paragraph (d) of the definition of **fine** in [section 126A(1)](https://github.
 
 <a id="DLM3361422"></a>
 
-#### [Sugar Loaf Islands Marine Protected Area Act 1991](../1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md#DLM228384) (1991 No 8)
+#### Sugar Loaf Islands Marine Protected Area Act 1991 (1991 No 8)
 
 [Section 10(2)](../1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md#DLM228915): omit “summary”.
 
 <a id="DLM3361423"></a>
 
-#### [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347) (1981 No 113)
+#### Summary Offences Act 1981 (1981 No 113)
 
 Definition of **crime** in [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353): repeal.
 
@@ -14742,13 +14741,13 @@ Definition of **is liable** in [section 2(1)](../1981/113-summary-offences-act-1
 
 <a id="DLM3361433"></a>
 
-#### [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) (1989 No 10)
+#### Superannuation Schemes Act 1989 (1989 No 10)
 
 [Section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md): omit “summary”.
 
 <a id="DLM3361434"></a>
 
-#### [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) (2003 No 53)
+#### Supreme Court Act 2003 (2003 No 53)
 
 [Section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md): repeal and substitute:
 
@@ -14761,7 +14760,7 @@ Definition of **is liable** in [section 2(1)](../1981/113-summary-offences-act-1
 
 <a id="DLM3361436"></a>
 
-#### [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508) (1993 No 107)
+#### Takeovers Act 1993 (1993 No 107)
 
 [Section 31F(2)](../1993/107-takeovers-act-1993.md#DLM326118): omit “summary”.
 
@@ -14789,7 +14788,7 @@ Insert after the [subpart 5](../1993/107-takeovers-act-1993.md#DLM326734) headin
 
 <a id="DLM3361438"></a>
 
-#### [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (1994 No 166)
+#### Tax Administration Act 1994 (1994 No 166)
 
 [Section 81(4)(a)](../1994/166-tax-administration-act-1994.md#DLM352409): omit “indictable or summary”.
 
@@ -14831,7 +14830,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361441"></a>
 
-#### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 [Section 89(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290987): omit “summary”.
 
@@ -14843,7 +14842,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361442"></a>
 
-#### [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960) (2001 No 103)
+#### Telecommunications Act 2001 (2001 No 103)
 
 [Section 112(3)](../2001/103-telecommunications-act-2001.md#DLM127408): omit “summary”.
 
@@ -14859,7 +14858,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361444"></a>
 
-#### [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) (2002 No 34)
+#### Terrorism Suppression Act 2002 (2002 No 34)
 
 [Section 6A(2)](../2002/34-terrorism-suppression-act-2002.md#DLM1106564): omit “on indictment”.
 
@@ -14893,19 +14892,19 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361445"></a>
 
-#### [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) (1972 No 36)
+#### Testing Laboratory Registration Act 1972 (1972 No 36)
 
 [Section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md): omit “summary”.
 
 <a id="DLM3361447"></a>
 
-#### [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060) (1908 No 194)
+#### Tourist and Health Resorts Control Act 1908 (1908 No 194)
 
 [Section 10](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175092): omit “may be recovered in a summary manner, and”.
 
 <a id="DLM3361448"></a>
 
-#### [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965) (1989 No 18)
+#### Trade in Endangered Species Act 1989 (1989 No 18)
 
 [Section 39C(2)](../1989/18-trade-in-endangered-species-act-1989.md#DLM147003): omit “discharged or”.
 
@@ -14931,7 +14930,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361449"></a>
 
-#### [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) (2002 No 49)
+#### Trade Marks Act 2002 (2002 No 49)
 
 [Section 117(2)](../2002/49-trade-marks-act-2002.md#DLM165020): repeal.
 
@@ -14939,7 +14938,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361450"></a>
 
-#### [Trade Unions Act 1908](../1908/196-trade-unions-act-1908.md#DLM175701) (1908 No 196)
+#### Trade Unions Act 1908 (1908 No 196)
 
 [Section 10(3)](../1908/196-trade-unions-act-1908.md#DLM175728): omit “actions, or indictments, or summary proceedings before any Court of summary jurisdiction” and substitute “proceedings before a court”.
 
@@ -14967,7 +14966,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361451"></a>
 
-#### [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710) (1990 No 99)
+#### Transport Accident Investigation Commission Act 1990 (1990 No 99)
 
 [Section 14L(3)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221882): omit “summary”.
 
@@ -14975,7 +14974,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361455"></a>
 
-#### [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) (1997 No 60)
+#### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
 [Section 61(7)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411350): omit “summary”.
 
@@ -14987,13 +14986,13 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361456"></a>
 
-#### [Trans-Tasman Proceedings Act 2010](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200) (2010 No 108)
+#### Trans-Tasman Proceedings Act 2010 (2010 No 108)
 
 [Section 50(5)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576381): omit “summary”.
 
 <a id="DLM3361457"></a>
 
-#### [Trespass Act 1980](../1980/65-trespass-act-1980.md#DLM36926) (1980 No 65)
+#### Trespass Act 1980 (1980 No 65)
 
 [Section 10](../1980/65-trespass-act-1980.md#DLM36951): repeal and substitute:
 
@@ -15005,7 +15004,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361459"></a>
 
-#### [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) (1956 No 61)
+#### Trustee Act 1956 (1956 No 61)
 
 [Section 31(7C)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md): omit “summary”.
 
@@ -15019,13 +15018,13 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361460"></a>
 
-#### [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) (1967 No 35)
+#### Trustee Companies Act 1967 (1967 No 35)
 
 [Section 46(4)](../1967/35-trustee-companies-act-1967.md#DLM381742): omit “summary”.
 
 <a id="DLM3361461"></a>
 
-#### [Trustee Companies Management Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) (1975 No 25)
+#### Trustee Companies Management Act 1975 (1975 No 25)
 
 [Section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md): omit “summary”.
 
@@ -15037,13 +15036,13 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361462"></a>
 
-#### [Tuberculosis Act 1948](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/36-tuberculosis-act-1948.md) (1948 No 36)
+#### Tuberculosis Act 1948 (1948 No 36)
 
 [Section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/36-tuberculosis-act-1948.md): repeal.
 
 <a id="DLM3361463"></a>
 
-#### [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) (1971 No 28)
+#### Unclaimed Money Act 1971 (1971 No 28)
 
 [Section 12(2)](../1971/28-unclaimed-money-act-1971.md#DLM398468): omit “summary”.
 
@@ -15051,7 +15050,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361465"></a>
 
-#### [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) (1960 No 99)
+#### Unit Trusts Act 1960 (1960 No 99)
 
 [Section 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md): omit “summary”.
 
@@ -15059,7 +15058,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361466"></a>
 
-#### [United Nations Act 1946](../1946/7-united-nations-act-1946.md#DLM240501) (1946 No 7)
+#### United Nations Act 1946 (1946 No 7)
 
 [Section 3(1)](../1946/7-united-nations-act-1946.md#DLM240511): omit “summary”.
 
@@ -15067,7 +15066,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361467"></a>
 
-#### [United Nations Convention on the Law of the Sea Act 1996](../1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md#DLM393752) (1996 No 69)
+#### United Nations Convention on the Law of the Sea Act 1996 (1996 No 69)
 
 [Section 8(2)](../1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md#DLM393788): omit “summary”.
 
@@ -15085,13 +15084,13 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361469"></a>
 
-#### [Unsolicited Electronic Messages Act 2007](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM405133) (2007 No 7)
+#### Unsolicited Electronic Messages Act 2007 (2007 No 7)
 
 [Section 22(5)](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM405226): omit “summary”.
 
 <a id="DLM3361470"></a>
 
-#### [Unsolicited Goods and Services Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/46-unsolicited-goods-and-services-act-1975.md) (1975 No 46)
+#### Unsolicited Goods and Services Act 1975 (1975 No 46)
 
 [Section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/46-unsolicited-goods-and-services-act-1975.md): omit “summary”.
 
@@ -15101,13 +15100,13 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361471"></a>
 
-#### [Utilities Access Act 2010](../2010/98-utilities-access-act-2010.md#DLM2248900) (2010 No 98)
+#### Utilities Access Act 2010 (2010 No 98)
 
 [Section 8](../2010/98-utilities-access-act-2010.md#DLM2248952): omit “summary”.
 
 <a id="DLM3361472"></a>
 
-#### [Valuers Act 1948](../1948/63-valuers-act-1948.md#DLM249941) (1948 No 63)
+#### Valuers Act 1948 (1948 No 63)
 
 [Heading to section 31](../1948/63-valuers-act-1948.md#DLM250528): omit “**indictable**”.
 
@@ -15117,7 +15116,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361473"></a>
 
-#### [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858) (2005 No 126)
+#### Veterinarians Act 2005 (2005 No 126)
 
 [Section 21(1), (2), and (3)](../2005/126-veterinarians-act-2005.md#DLM364255): omit “summary”.
 
@@ -15137,13 +15136,13 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361475"></a>
 
-#### [Waitangi National Trust Board Act 1932](../1932/28-waitangi-national-trust-board-act-1932.md#DLM213209) (1932 No 28)
+#### Waitangi National Trust Board Act 1932 (1932 No 28)
 
 [Section 6(1)](../1932/28-waitangi-national-trust-board-act-1932.md#DLM213227): omit “summary”.
 
 <a id="DLM3361476"></a>
 
-#### [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) (2008 No 101)
+#### Walking Access Act 2008 (2008 No 101)
 
 [Section 53](../2008/101-walking-access-act-2008.md#DLM1244171): Repeal subsection (1) and substitute the following subsections:
 
@@ -15161,13 +15160,13 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361477"></a>
 
-#### [Wanganui Harbour and River Conservators Board Act 1876](../1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md#DLM131540) (1876 No 86)
+#### Wanganui Harbour and River Conservators Board Act 1876 (1876 No 86)
 
 [Section 53](../1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md#DLM131970): omit “before any one or more Justices in a summary way” and substitute “in accordance with Part 3 of the Summary Proceedings Act 1957”.
 
 <a id="DLM3361478"></a>
 
-#### [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) (1954 No 54)
+#### War Pensions Act 1954 (1954 No 54)
 
 [Section 89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md): omit “summary”.
 
@@ -15181,7 +15180,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361480"></a>
 
-#### [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800) (2008 No 89)
+#### Waste Minimisation Act 2008 (2008 No 89)
 
 [Section 65(1), (2), and (3)](../2008/89-waste-minimisation-act-2008.md#DLM1154645): omit “summary”.
 
@@ -15206,7 +15205,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361483"></a>
 
-#### [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529) (2006 No 84)
+#### Weathertight Homes Resolution Services Act 2006 (2006 No 84)
 
 [Section 115](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404168): omit “summary”.
 
@@ -15216,7 +15215,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361484"></a>
 
-#### [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241) (1987 No 15)
+#### Weights and Measures Act 1987 (1987 No 15)
 
 [Section 16A(6)](../1987/15-weights-and-measures-act-1987.md#DLM102564): repeal.
 
@@ -15241,13 +15240,13 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361485"></a>
 
-#### [Wheat Industry Research Levies Act 1989](../1989/64-wheat-industry-research-levies-act-1989.md#DLM167916) (1989 No 64)
+#### Wheat Industry Research Levies Act 1989 (1989 No 64)
 
 [Section 35(1) and (2)](../1989/64-wheat-industry-research-levies-act-1989.md#DLM169304): omit “summary”.
 
 <a id="DLM3361486"></a>
 
-#### [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) (1977 No 111)
+#### Wild Animal Control Act 1977 (1977 No 111)
 
 [Heading to section 37](../1977/111-wild-animal-control-act-1977.md#DLM17641): omit and substitute “**Proceedings for offences**”.
 
@@ -15263,7 +15262,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361487"></a>
 
-#### [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) (1953 No 31)
+#### Wildlife Act 1953 (1953 No 31)
 
 [Heading to section 68](../1953/31-wildlife-act-1953.md#DLM278196): omit and substitute “**Conduct of proceedings and recovery of fines**”.
 
@@ -15277,7 +15276,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361488"></a>
 
-#### [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) (2003 No 114)
+#### Wine Act 2003 (2003 No 114)
 
 [Section 97(2)](../2003/114-wine-act-2003.md#DLM223251): repeal.
 
@@ -15309,7 +15308,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361490"></a>
 
-#### [Wool Industry Restructuring Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md) (2003 No 40)
+#### Wool Industry Restructuring Act 2003 (2003 No 40)
 
 [Section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/40-wool-industry-restructuring-act-2003.md): omit “summary”.
 
@@ -15329,25 +15328,25 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361492"></a>
 
-#### [Akaroa High School Act 1881](../../local/1881/16-akaroa-high-school-act-1881.md#DLM15385) (1881 No 16)
+#### Akaroa High School Act 1881 (1881 No 16)
 
 [Section 5](../../local/1881/16-akaroa-high-school-act-1881.md#DLM15398): omit “indictable offence” and substitute “offence punishable by 2 or more years' imprisonment”.
 
 <a id="DLM3361493"></a>
 
-#### [Ashburton High School Act 1878](../../local/1878/49-ashburton-high-school-act-1878.md#DLM14512) (1878 No 49)
+#### Ashburton High School Act 1878 (1878 No 49)
 
 [Section 4](../../local/1878/49-ashburton-high-school-act-1878.md#DLM14523): omit “indictable offence” and substitute “offence punishable by 2 or more years' imprisonment”.
 
 <a id="DLM3361494"></a>
 
-#### [Auckland Domain Act 1987](../../local/1987/7-auckland-domain-act-1987.md#DLM78160) (1987 No 7)
+#### Auckland Domain Act 1987 (1987 No 7)
 
 [Section 12](../../local/1987/7-auckland-domain-act-1987.md#DLM78185): omit “summary”.
 
 <a id="DLM3361495"></a>
 
-#### [Christchurch District Drainage Act 1951](../../local/1951/21-christchurch-district-drainage-act-1951.md#DLM54088) (1951 No 21)
+#### Christchurch District Drainage Act 1951 (1951 No 21)
 
 [Section 12(3)](../../local/1951/21-christchurch-district-drainage-act-1951.md#DLM54454): omit “summary”.
 
@@ -15357,25 +15356,25 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361497"></a>
 
-#### [Greytown District Trust Lands Act 1979](../../local/1979/4-greytown-trust-lands-act-1979.md#DLM73524) (1979 No 4)
+#### Greytown District Trust Lands Act 1979 (1979 No 4)
 
 [Section 9(3)](../../local/1979/4-greytown-trust-lands-act-1979.md#DLM73579): omit “summary”.
 
 <a id="DLM3361498"></a>
 
-#### [Hawera Borough Drainage Empowering Act 1900](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md) (1900 No 21)
+#### Hawera Borough Drainage Empowering Act 1900 (1900 No 21)
 
 [Section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1900/21-hawera-borough-drainage-empowering-act-1900.md): omit “in a summary manner under” and substitute “on conviction in accordance with Part 3 of”.
 
 <a id="DLM3361499"></a>
 
-#### [Hawke's Bay Crematorium Act 1944](../../local/1944/7-hawkes-bay-crematorium-act-1944.md#DLM51481) (1944 No 7)
+#### Hawke's Bay Crematorium Act 1944 (1944 No 7)
 
 [Section 39(1)](../../local/1944/7-hawkes-bay-crematorium-act-1944.md#DLM51862): omit “summary”.
 
 <a id="DLM3361500"></a>
 
-#### [Hutt Valley Drainage Act 1967](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM64669) (1967 No 3)
+#### Hutt Valley Drainage Act 1967 (1967 No 3)
 
 [Section 10(2)](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM65048): omit “summary”.
 
@@ -15395,19 +15394,19 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361501"></a>
 
-#### [Mahinapua Creek and Lake Reserves Act 1893](../../local/1893/18-mahinapua-creek-and-lake-reserves-act-1893.md#DLM24317) (1893 No 18)
+#### Mahinapua Creek and Lake Reserves Act 1893 (1893 No 18)
 
 [Section 3](../../local/1893/18-mahinapua-creek-and-lake-reserves-act-1893.md#DLM24327): omit “in a summary way” and substitute “in accordance with Part 3 of the Summary Proceedings Act 1957”.
 
 <a id="DLM3361502"></a>
 
-#### [Masterton Borough Council Staff Retiring Fund Act 1962](../../local/1962/9-masterton-borough-council-staff-retiring-fund-act-1962.md#DLM59474) (1962 No 9)
+#### Masterton Borough Council Staff Retiring Fund Act 1962 (1962 No 9)
 
 [Section 14(1)](../../local/1962/9-masterton-borough-council-staff-retiring-fund-act-1962.md#DLM60102): omit “summary”.
 
 <a id="DLM3361503"></a>
 
-#### [Masterton Trust Lands Act 2003](../../local/2003/1-masterton-trust-lands-act-2003.md#DLM86633) (2003 No 1)
+#### Masterton Trust Lands Act 2003 (2003 No 1)
 
 [Section 26(3)](../../local/2003/1-masterton-trust-lands-act-2003.md#DLM86692): omit “summary”.
 
@@ -15415,13 +15414,13 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361504"></a>
 
-#### [Nelson Waterworks Act 1863](../../provincial/1863/1-nelson-waterworks-act-1863.md#DLM124357) (1863 No 1)
+#### Nelson Waterworks Act 1863 (1863 No 1)
 
 [Section 29](../../provincial/1863/1-nelson-waterworks-act-1863.md#DLM124712): omit “in a summary manner before any Justice or Justices of the Peace” and substitute “on conviction in accordance with Part 3 of the Summary Proceedings Act 1957”.
 
 <a id="DLM3361505"></a>
 
-#### [New Plymouth Borough Land Exchange and Empowering Act 1939](../../local/1939/6-new-plymouth-borough-land-exchange-and-empowering-act-1939.md#DLM50389) (1939 No 6)
+#### New Plymouth Borough Land Exchange and Empowering Act 1939 (1939 No 6)
 
 [Section 9(2)](../../local/1939/6-new-plymouth-borough-land-exchange-and-empowering-act-1939.md#DLM50910): omit “by complaint under the Summary Proceedings Act 1957 (the provisions whereof shall, with the necessary modifications, apply),”.
 
@@ -15429,31 +15428,31 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361506"></a>
 
-#### [New Plymouth High School Act 1889](../../local/1889/2-new-plymouth-high-school-act-1889.md#DLM21169) (1889 No 2)
+#### New Plymouth High School Act 1889 (1889 No 2)
 
 [Section 6](../../local/1889/2-new-plymouth-high-school-act-1889.md#DLM21182): omit “indictable offence” and substitute “offence punishable by 2 or more years' imprisonment”.
 
 <a id="DLM3361507"></a>
 
-#### [Ohai Railway Board Act 1932](../../local/1932/2-ohai-railway-board-act-1932.md#DLM48422) (1932 No 2)
+#### Ohai Railway Board Act 1932 (1932 No 2)
 
 [Section 19A(2)](../../local/1932/2-ohai-railway-board-act-1932.md#DLM48492): omit “summary”.
 
 <a id="DLM3361508"></a>
 
-#### [Otago Boys' and Girls' High School Act 1877](../../local/1877/52-otago-boys-and-girls-high-schools-act-1877.md#DLM13337) (1877 No 52)
+#### Otago Boys' and Girls' High School Act 1877 (1877 No 52)
 
 [Section 4](../../local/1877/52-otago-boys-and-girls-high-schools-act-1877.md#DLM13353): omit “indictable offence” and substitute “offence punishable by 2 or more years' imprisonment”.
 
 <a id="DLM3361509"></a>
 
-#### [Riccarton Bush Act 1914](../../local/1914/15-riccarton-bush-act-1914.md#DLM39529) (1914 No 15)
+#### Riccarton Bush Act 1914 (1914 No 15)
 
 [Section 19](../../local/1914/15-riccarton-bush-act-1914.md#DLM39565): insert “on conviction” after “is liable” and also omit “in a summary way” and substitute “in accordance with Part 3 of the Summary Proceedings Act 1957”.
 
 <a id="DLM3361510"></a>
 
-#### [Rotorua City Geothermal Energy Empowering Act 1967](../../local/1967/2-rotorua-city-geothermal-energy-empowering-act-1967.md#DLM64623) (1967 No 2)
+#### Rotorua City Geothermal Energy Empowering Act 1967 (1967 No 2)
 
 [Section 4(3)](../../local/1967/2-rotorua-city-geothermal-energy-empowering-act-1967.md#DLM64650): omit “summary”.
 
@@ -15461,7 +15460,7 @@ Paragraph (d) of the definition of **fines defaulter** in [section 85A(6)](../19
 
 <a id="DLM3361511"></a>
 
-#### [Summit Road (Canterbury) Protection Act 2001](../../local/2001/3-summit-road-canterbury-protection-act-2001.md#DLM85720) (2001 No 3)
+#### Summit Road (Canterbury) Protection Act 2001 (2001 No 3)
 
 [Section 32](../../local/2001/3-summit-road-canterbury-protection-act-2001.md#DLM85792): repeal and substitute:
 
@@ -15479,19 +15478,19 @@ Section 34(3): omit “(whether or not an informant)”.
 
 <a id="DLM3361513"></a>
 
-#### [Tauranga City Council and Maunganui Borough Council (Tauranga Harbour Bridge) Empowering Act 1972](../../local/1972/4-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md#DLM70959) (1972 No 4)
+#### Tauranga City Council and Maunganui Borough Council (Tauranga Harbour Bridge) Empowering Act 1972 (1972 No 4)
 
 [Section 25](../../local/1972/4-tauranga-city-council-and-mount-maunganui-borough-council-tauranga-harbour.md#DLM71344): omit “summary”.
 
 <a id="DLM3361514"></a>
 
-#### [Tauranga District Council (Route K Toll) Empowering Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md) (2000 No 1)
+#### Tauranga District Council (Route K Toll) Empowering Act 2000 (2000 No 1)
 
 [Section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2000/1-tauranga-district-council-route-k-toll-empowering-act-2000.md): omit “summary”.
 
 <a id="DLM3361515"></a>
 
-#### [Timaru Borough Drainage, Sewerage, and Loans Act 1905](../../local/1905/5-timaru-borough-drainage-sewerage-and-loans-act-1905.md#DLM29519) (1905 No 5)
+#### Timaru Borough Drainage, Sewerage, and Loans Act 1905 (1905 No 5)
 
 [Section 18](../../local/1905/5-timaru-borough-drainage-sewerage-and-loans-act-1905.md#DLM29575): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -15499,7 +15498,7 @@ Section 34(3): omit “(whether or not an informant)”.
 
 <a id="DLM3361516"></a>
 
-#### [Wanganui District Council (Prohibition of Gang Insignia) Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2009/1-wanganui-district-council-prohibition-of-gang-insignia-act-2009.md) (2009 No 1)
+#### Wanganui District Council (Prohibition of Gang Insignia) Act 2009 (2009 No 1)
 
 [Section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2009/1-wanganui-district-council-prohibition-of-gang-insignia-act-2009.md): omit “summary”.
 
@@ -15513,13 +15512,13 @@ Section 34(3): omit “(whether or not an informant)”.
 
 <a id="DLM3361518"></a>
 
-#### [Wellington College and Girls' High School Act 1887](../../local/1887/17-wellington-college-and-girls-high-school-act-1887.md#DLM20653) (1887 No 17)
+#### Wellington College and Girls' High School Act 1887 (1887 No 17)
 
 [Section 5](../../local/1887/17-wellington-college-and-girls-high-school-act-1887.md#DLM20666): omit “indictable misdemeanour” and substitute “offence punishable by 2 or more years' imprisonment”.
 
 <a id="DLM3361519"></a>
 
-#### [Wellington and Karori Sanitation and Water-supply Act 1912](../../local/1912/17-wellington-and-karori-sanitation-and-water-supply-act-1912.md#DLM38389) (1912 No 17)
+#### Wellington and Karori Sanitation and Water-supply Act 1912 (1912 No 17)
 
 [Section 13](../../local/1912/17-wellington-and-karori-sanitation-and-water-supply-act-1912.md#DLM38724): repeal and substitute:
 
@@ -15529,25 +15528,25 @@ Section 34(3): omit “(whether or not an informant)”.
 
 <a id="DLM3361521"></a>
 
-#### [Wellington City (Cuba Street Mall) Empowering Act 1967](../../local/1967/1-wellington-city-cuba-street-mall-empowering-act-1967.md#DLM64607) (1967 No 1)
+#### Wellington City (Cuba Street Mall) Empowering Act 1967 (1967 No 1)
 
 [Section 4](../../local/1967/1-wellington-city-cuba-street-mall-empowering-act-1967.md#DLM64622): omit “summary”.
 
 <a id="DLM3361522"></a>
 
-#### [Wellington City Drainage Empowering Act 1894](../../local/1894/6-wellington-city-drainage-empowering-act-1894.md#DLM24330) (1894 No 6)
+#### Wellington City Drainage Empowering Act 1894 (1894 No 6)
 
 [Section 25](../../local/1894/6-wellington-city-drainage-empowering-act-1894.md#DLM24384): repeal.
 
 <a id="DLM3361523"></a>
 
-#### [Wellington City Reclamation and Empowering Act 1906](../../local/1906/28-wellington-city-reclamation-and-empowering-act-1906.md#DLM31630) (1906 No 28)
+#### Wellington City Reclamation and Empowering Act 1906 (1906 No 28)
 
 [Section 5(2)](../../local/1906/28-wellington-city-reclamation-and-empowering-act-1906.md#DLM31648): omit “summary”.
 
 <a id="DLM3361524"></a>
 
-#### [Wellington Regional Water Board Act 1972](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70016) (1972 No 3)
+#### Wellington Regional Water Board Act 1972 (1972 No 3)
 
 [Section 11(2)](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70066): omit “summary”.
 
@@ -15575,7 +15574,7 @@ Section 34(3): omit “(whether or not an informant)”.
 
 <a id="DLM3361526"></a>
 
-#### [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550) (1877 No 73)
+#### Westland and Nelson Coal Fields Administration Act 1877 (1877 No 73)
 
 [Section 34](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13747): omit “in a summary way” and substitute “in accordance with Part 3 of the Summary Proceedings Act 1957”.
 
@@ -15589,37 +15588,37 @@ Section 34(3): omit “(whether or not an informant)”.
 
 <a id="DLM3361528"></a>
 
-#### [Ashburton County Council Empowering Act 1882](../../private/1882/3-ashburton-county-council-empowering-act-1882.md#DLM90381) (1882 No 3)
+#### Ashburton County Council Empowering Act 1882 (1882 No 3)
 
 [Section 8](../../private/1882/3-ashburton-county-council-empowering-act-1882.md#DLM90606): omit “in a summary way before any two or more Justices of the Peace in the manner provided by the Justices of the Peace Act 1882” and substitute “on conviction in accordance with Part 3 of the Summary Proceedings Act 1957”.
 
 <a id="DLM3361529"></a>
 
-#### [Auckland Agricultural Pastoral and Industrial Shows Board Act 1972](../../private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md#DLM107086) (1972 No 4)
+#### Auckland Agricultural Pastoral and Industrial Shows Board Act 1972 (1972 No 4)
 
 [Section 14(1)](../../private/1972/4-auckland-agricultural-pastoral-and-industrial-shows-board-act-1972.md#DLM107516): omit “summary”.
 
 <a id="DLM3361530"></a>
 
-#### [Dunedin Waterworks Extension Act 1875](../../private/1875/5-dunedin-waterworks-extension-act-1875.md#DLM90020) (1875 No 5)
+#### Dunedin Waterworks Extension Act 1875 (1875 No 5)
 
 [Section 8](../../private/1875/5-dunedin-waterworks-extension-act-1875.md#DLM90062): insert “on conviction” after “liable” and omit “a summary way under the Justices of the Peace Act 1866, or any Act or Acts amending the same as aforesaid” and substitute “accordance with Part 3 of the Summary Proceedings Act 1957”.
 
 <a id="DLM3361531"></a>
 
-#### [Eastwoodhill Trust Act 1975](../../private/1975/1-eastwoodhill-trust-act-1975.md#DLM108364) (1975 No 1)
+#### Eastwoodhill Trust Act 1975 (1975 No 1)
 
 [Section 15(1)](../../private/1975/1-eastwoodhill-trust-act-1975.md#DLM109001): omit “summary”.
 
 <a id="DLM3361532"></a>
 
-#### [Eden Park Trust Act 1955](../../private/1955/3-eden-park-trust-act-1955.md#DLM102009) (1955 No 3)
+#### Eden Park Trust Act 1955 (1955 No 3)
 
 [Section 19](../../private/1955/3-eden-park-trust-act-1955.md#DLM102060): insert “on conviction” after “liable” and omit “a summary way” and substitute “accordance with Part 3 of the Summary Proceedings Act 1957”.
 
 <a id="DLM3361533"></a>
 
-#### [Eden Park Trust Amendment Act 2009](../../private/2009/1-eden-park-trust-amendment-act-2009.md#DLM1919700) (2009 No 1)
+#### Eden Park Trust Amendment Act 2009 (2009 No 1)
 
 Definition of **offence** in [section 12(4)](../../private/2009/1-eden-park-trust-amendment-act-2009.md#DLM1919742): repeal and substitute:
 
@@ -15627,7 +15626,7 @@ Definition of **offence** in [section 12(4)](../../private/2009/1-eden-park-trus
 
 <a id="DLM3361537"></a>
 
-#### [Waikato Show Trust Act 1965](../../private/1965/3-waikato-show-trust-act-1965.md#DLM104763) (1965 No 3)
+#### Waikato Show Trust Act 1965 (1965 No 3)
 
 [Section 17](../../private/1965/3-waikato-show-trust-act-1965.md#DLM104796): insert “on conviction” after “is liable” and omit “a summary way” and substitute “accordance with Part 3 of the Summary Proceedings Act 1957”.
 
@@ -15637,25 +15636,25 @@ Definition of **offence** in [section 12(4)](../../private/2009/1-eden-park-trus
 
 <a id="DLM3361539"></a>
 
-#### [Abel Tasman National Park Bylaws 2009](../../../secondary-legislation/pco-drafted/2009/46-abel-tasman-national-park-bylaws-2009.md#DLM1890634) (SR 2009/46)
+#### Abel Tasman National Park Bylaws 2009 (SR 2009/46)
 
 [Bylaw 23](../../../secondary-legislation/pco-drafted/2009/46-abel-tasman-national-park-bylaws-2009.md#DLM1860613): omit “summary”.
 
 <a id="DLM3361541"></a>
 
-#### [Animal Welfare (Records and Statistics) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md#DLM1044) (SR 1999/392)
+#### Animal Welfare (Records and Statistics) Regulations 1999 (SR 1999/392)
 
 [Regulation 7(2)](../../../secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md#DLM1076): omit “summary”.
 
 <a id="DLM3361542"></a>
 
-#### [Armed Forces Establishments Road Traffic Bylaws 1978](../../../secondary-legislation/pco-drafted/1978/149-armed-forces-establishments-road-traffic-bylaws-1978.md#DLM63154) (SR 1978/149)
+#### Armed Forces Establishments Road Traffic Bylaws 1978 (SR 1978/149)
 
 [Bylaw 7(4)](../../../secondary-legislation/pco-drafted/1978/149-armed-forces-establishments-road-traffic-bylaws-1978.md#DLM63167): omit “summary”.
 
 <a id="DLM3361543"></a>
 
-#### [Arms Regulations 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) (SR 1992/346)
+#### Arms Regulations 1992 (SR 1992/346)
 
 [Regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md): omit “summary”.
 
@@ -15665,37 +15664,37 @@ Definition of **offence** in [section 12(4)](../../private/2009/1-eden-park-trus
 
 <a id="DLM3361544"></a>
 
-#### [Arthur's Pass National Park Bylaws 1981](../../../secondary-legislation/pco-drafted/1981/63-arthurs-pass-national-park-bylaws-1981.md#DLM73083) (SR 1981/63)
+#### Arthur's Pass National Park Bylaws 1981 (SR 1981/63)
 
 [Bylaw 17](../../../secondary-legislation/pco-drafted/1981/63-arthurs-pass-national-park-bylaws-1981.md#DLM73425): omit “summary”.
 
 <a id="DLM3361546"></a>
 
-#### [Biosecurity (Imported Animals, Embryos, and Semen Information) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md#DLM300740) (SR 1999/367)
+#### Biosecurity (Imported Animals, Embryos, and Semen Information) Regulations 1999 (SR 1999/367)
 
 [Regulation 9(3)](../../../secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md#DLM300762): omit “summary”.
 
 <a id="DLM3361548"></a>
 
-#### [Biosecurity (Meat and Food Waste for Pigs) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md#DLM332616) (SR 2005/150)
+#### Biosecurity (Meat and Food Waste for Pigs) Regulations 2005 (SR 2005/150)
 
 [Regulation 8(4)(b)(i)](../../../secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md#DLM332649): omit “informant” and substitute “prosecutor”.
 
 <a id="DLM3361549"></a>
 
-#### [Biosecurity (Ruminant Protein) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md#DLM1474) (SR 1999/410)
+#### Biosecurity (Ruminant Protein) Regulations 1999 (SR 1999/410)
 
 [Regulation 18AA(4)(b)(i)](../../../secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md#DLM1739): omit “informant” and substitute “prosecutor”.
 
 <a id="DLM3361550"></a>
 
-#### [Citizenship Regulations 2002](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md#DLM116636) (SR 2002/73)
+#### Citizenship Regulations 2002 (SR 2002/73)
 
 [Regulation 19](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md#DLM116687): omit “summary”.
 
 <a id="DLM3361551"></a>
 
-#### [Civil Aviation (Offences) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) (SR 2006/168)
+#### Civil Aviation (Offences) Regulations 2006 (SR 2006/168)
 
 [Heading to regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md): omit “**Summary offences**” and substitute “**Offences**”.
 
@@ -15705,49 +15704,49 @@ Definition of **offence** in [section 12(4)](../../private/2009/1-eden-park-trus
 
 <a id="DLM3361552"></a>
 
-#### [Civil Defence Emergency Management Regulations 2003](../../../secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md#DLM189383) (SR 2003/89)
+#### Civil Defence Emergency Management Regulations 2003 (SR 2003/89)
 
 [Regulation 4(4)](../../../secondary-legislation/pco-drafted/2003/89-civil-defence-emergency-management-regulations-2003.md#DLM189390): omit “summary”.
 
 <a id="DLM3361553"></a>
 
-#### [Continental Shelf (Kupe Wellhead Platform Safety Zone) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/381-continental-shelf-kupe-wellhead-platform-safety-zone-regulations-2006.md#DLM421657) (SR 2006/381)
+#### Continental Shelf (Kupe Wellhead Platform Safety Zone) Regulations 2006 (SR 2006/381)
 
 [Regulation 6(2)](../../../secondary-legislation/pco-drafted/2006/381-continental-shelf-kupe-wellhead-platform-safety-zone-regulations-2006.md#DLM421674): omit “summary”.
 
 <a id="DLM3361554"></a>
 
-#### [Continental Shelf (Maari Development Safety Zones) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/125-continental-shelf-maari-development-safety-zones-regulations-2008.md#DLM1286500) (SR 2008/125)
+#### Continental Shelf (Maari Development Safety Zones) Regulations 2008 (SR 2008/125)
 
 [Regulation 7(2)](../../../secondary-legislation/pco-drafted/2008/125-continental-shelf-maari-development-safety-zones-regulations-2008.md#DLM1194218): omit “summary”.
 
 <a id="DLM3361555"></a>
 
-#### [Continental Shelf (Maui A Safety Zone) Regulations 1975](../../../secondary-legislation/pco-drafted/1975/300-continental-shelf-maui-a-safety-zone-regulations-1975.md#DLM48747) (SR 1975/300)
+#### Continental Shelf (Maui A Safety Zone) Regulations 1975 (SR 1975/300)
 
 [Regulation 4(2)](../../../secondary-legislation/pco-drafted/1975/300-continental-shelf-maui-a-safety-zone-regulations-1975.md#DLM48758): omit “summary”.
 
 <a id="DLM3361556"></a>
 
-#### [Continental Shelf (Maui B Safety Zone) Regulations 1991](../../../secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md#DLM150385) (SR 1991/278)
+#### Continental Shelf (Maui B Safety Zone) Regulations 1991 (SR 1991/278)
 
 [Regulation 4(2)](../../../secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md#DLM150396): omit “summary”.
 
 <a id="DLM3361557"></a>
 
-#### [Continental Shelf (Pohokura Platform B Safety Zone) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/9-continental-shelf-pohokura-platform-b-safety-zone-regulations-2006.md#DLM367006) (SR 2006/9)
+#### Continental Shelf (Pohokura Platform B Safety Zone) Regulations 2006 (SR 2006/9)
 
 [Regulation 6(2)](../../../secondary-legislation/pco-drafted/2006/9-continental-shelf-pohokura-platform-b-safety-zone-regulations-2006.md#DLM367023): omit “summary”.
 
 <a id="DLM3361558"></a>
 
-#### [Continental Shelf (Umuroa Installation Safety Zone) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/11-continental-shelf-umuroa-installation-safety-zone-regulations-2008.md#DLM1119400) (SR 2008/11)
+#### Continental Shelf (Umuroa Installation Safety Zone) Regulations 2008 (SR 2008/11)
 
 [Regulation 6(2)](../../../secondary-legislation/pco-drafted/2008/11-continental-shelf-umuroa-installation-safety-zone-regulations-2008.md#DLM1119421): omit “summary”.
 
 <a id="DLM3361559"></a>
 
-#### [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md#DLM315416) (SR 2005/53)
+#### Corrections Regulations 2005 (SR 2005/53)
 
 [Regulation 26(2)](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md#DLM315822): repeal and substitute:
 
@@ -15767,65 +15766,65 @@ Definition of **offence** in [section 12(4)](../../private/2009/1-eden-park-trus
 
 <a id="DLM3361561"></a>
 
-#### [Coromandel County Foreshore Licence Order 1973](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/278-coromandel-county-foreshore-licence-order-1973.md) (SR 1973/278)
+#### Coromandel County Foreshore Licence Order 1973 (SR 1973/278)
 
 [Clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/278-coromandel-county-foreshore-licence-order-1973.md): omit “summary”.
 
 <a id="DLM3361562"></a>
 
-#### [Criminal Investigations (Bodily Samples) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md#DLM247947) (SR 2004/53)
+#### Criminal Investigations (Bodily Samples) Regulations 2004 (SR 2004/53)
 
-[Schedule](../../../secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md#DLM247968), form 2: omit “indictable” in each place where it appears.
+Schedule, [form 2](../../../secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md#DLM247977): omit “indictable” in each place where it appears.
 
-[Schedule](../../../secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md#DLM247968), form 5: omit “indictable” in each place where it appears.
+Schedule, [form 5](../../../secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md#DLM248603): omit “indictable” in each place where it appears.
 
 <a id="DLM3361563"></a>
 
-#### [Criminal Proceeds (Recovery) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md#DLM2474300) (SR 2009/311)
+#### Criminal Proceeds (Recovery) Regulations 2009 (SR 2009/311)
 
-[Schedule](../../../secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md#DLM2438602), form 32, paragraph 2(c), Statement A: omit “an information has been laid” and substitute “a charging document has been filed”.
+Schedule, [form 32](../../../secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md#DLM2439319), paragraph 2(c), Statement A: omit “an information has been laid” and substitute “a charging document has been filed”.
 
-[Schedule](../../../secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md#DLM2438602), form 32, paragraph 2(c), Statement B: omit “an information will be laid” and substitute “a charging document will be filed”.
+Schedule, [form 32](../../../secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md#DLM2439319), paragraph 2(c), Statement B: omit “an information will be laid” and substitute “a charging document will be filed”.
 
 <a id="DLM3361564"></a>
 
-#### [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md#DLM96274) (SR 2001/373)
+#### Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001 (SR 2001/373)
 
 [Regulation 32(1) and (2)](../../../secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md#DLM97159): omit “summary”.
 
 <a id="DLM3361565"></a>
 
-#### [Deer Industry New Zealand Regulations 2004](../../../secondary-legislation/pco-drafted/2004/323-deer-industry-new-zealand-regulations-2004.md#DLM289175) (SR 2004/323)
+#### Deer Industry New Zealand Regulations 2004 (SR 2004/323)
 
 [Regulation 45](../../../secondary-legislation/pco-drafted/2004/323-deer-industry-new-zealand-regulations-2004.md#DLM289678): omit “summary”.
 
 <a id="DLM3361566"></a>
 
-#### [Defence Regulations 1990](../../../secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md#DLM136572) (SR 1990/78)
+#### Defence Regulations 1990 (SR 1990/78)
 
 [Regulation 39](../../../secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md#DLM137467): omit “summary”.
 
 <a id="DLM3361567"></a>
 
-#### [District Courts (Categorisation of Offences) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) (SR 2008/211)
+#### District Courts (Categorisation of Offences) Regulations 2008 (SR 2008/211)
 
 Revoke.
 
 <a id="DLM3361568"></a>
 
-#### [Education (Early Childhood Centres) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md) (SR 1998/85)
+#### Education (Early Childhood Centres) Regulations 1998 (SR 1998/85)
 
 [Regulation 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/85-education-early-childhood-centres-regulations-1998.md): omit “summary”.
 
 <a id="DLM3361569"></a>
 
-#### [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md#DLM1412500) (SR 2008/204)
+#### Education (Early Childhood Services) Regulations 2008 (SR 2008/204)
 
 [Regulation 38](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md#DLM1412601): omit “summary”.
 
 <a id="DLM3361570"></a>
 
-#### [Education (Hostels) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md#DLM362024) (SR 2005/332)
+#### Education (Hostels) Regulations 2005 (SR 2005/332)
 
 [Regulation 74(3)](../../../secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md#DLM362457): omit “summary”.
 
@@ -15833,13 +15832,13 @@ Revoke.
 
 <a id="DLM3361571"></a>
 
-#### [Egmont National Park Bylaws 1981](../../../secondary-legislation/pco-drafted/1981/64-egmont-national-park-bylaws-1981.md#DLM73428) (SR 1981/64)
+#### Egmont National Park Bylaws 1981 (SR 1981/64)
 
 [Bylaw 15](../../../secondary-legislation/pco-drafted/1981/64-egmont-national-park-bylaws-1981.md#DLM73468): omit “summary”.
 
 <a id="DLM3361572"></a>
 
-#### [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM209677) (SR 1996/93)
+#### Electoral Regulations 1996 (SR 1996/93)
 
 [Regulation 46(5)](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md#DLM210523): omit “summary”.
 
@@ -15847,13 +15846,13 @@ Revoke.
 
 <a id="DLM3361573"></a>
 
-#### [Electricity (China Free Trade Agreement) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459400) (SR 2008/223)
+#### Electricity (China Free Trade Agreement) Regulations 2008 (SR 2008/223)
 
 [Regulation 7(2)](../../../secondary-legislation/pco-drafted/2008/223-electricity-china-free-trade-agreement-regulations-2008.md#DLM1459416): omit “summary”.
 
 <a id="DLM3361574"></a>
 
-#### [Electricity Industry (Enforcement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md#DLM3285300) (SR 2010/362)
+#### Electricity Industry (Enforcement) Regulations 2010 (SR 2010/362)
 
 [Regulation 7(4)](../../../secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md#DLM3285333): omit “summary”.
 
@@ -15861,7 +15860,7 @@ Revoke.
 
 <a id="DLM3361575"></a>
 
-#### [Electricity (Hazards from Trees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md#DLM233404) (SR 2003/375)
+#### Electricity (Hazards from Trees) Regulations 2003 (SR 2003/375)
 
 [Regulation 26(2)](../../../secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md#DLM233474): omit “summary”.
 
@@ -15871,7 +15870,7 @@ Revoke.
 
 <a id="DLM3361576"></a>
 
-#### [Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md#DLM283613) (SR 2004/272)
+#### Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004 (SR 2004/272)
 
 [Regulation 24(1), (2), and (3)](../../../secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md#DLM283692): omit “summary”.
 
@@ -15879,7 +15878,7 @@ Revoke.
 
 <a id="DLM3361577"></a>
 
-#### [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md#DLM2763500) (SR 2010/36)
+#### Electricity (Safety) Regulations 2010 (SR 2010/36)
 
 [Regulation 10(1) and (2)](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md#DLM2763628): omit “summary”.
 
@@ -15889,13 +15888,13 @@ Revoke.
 
 <a id="DLM3361578"></a>
 
-#### [Electricity (Statistics) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/17-electricity-statistics-regulations-1996.md#DLM208426) (SR 1996/17)
+#### Electricity (Statistics) Regulations 1996 (SR 1996/17)
 
 [Regulation 12(2)](../../../secondary-legislation/pco-drafted/1996/17-electricity-statistics-regulations-1996.md#DLM208466): omit “summary”.
 
 <a id="DLM3361579"></a>
 
-#### [Employment Court Regulations 2000](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034700) (SR 2000/250)
+#### Employment Court Regulations 2000 (SR 2000/250)
 
 [Regulation 71(2)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034839): omit “information” and substitute “charging document”.
 
@@ -15905,13 +15904,13 @@ Revoke.
 
 [Regulation 72(2)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034840): omit “section 71 of the Summary Proceedings Act 1957” and substitute “section 184 of the Criminal Procedure Act 2011”.
 
-[Schedule 1, heading to form 16](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034879): omit and substitute “**Charging document**”.
+Schedule 1, heading to [form 16](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034879): omit and substitute “**Charging document**”.
 
-[Schedule 1, form 16](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034879): omit “say on oath that I”.
+Schedule 1, [form 16](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034879): omit “say on oath that I”.
 
-[Schedule 1, form 16](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034879): omit “*informant*” and substitute “*prosecutor*”.
+Schedule 1, [form 16](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034879): omit “*informant*” and substitute “*prosecutor*”.
 
-[Schedule 1, form 16](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034879): omit:
+Schedule 1, [form 16](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034879): omit:
 
 > Sworn before me at  \_\_\_\_  this  \_\_\_\_  day of  \_\_\_\_  20 \_\_\_\_
 >
@@ -15921,75 +15920,75 @@ Revoke.
 >
 > Registrar of the Employment Court
 
-[Schedule 1, form 17](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034881): omit “on oath”.
+Schedule 1, [form 17](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034881): omit “on oath”.
 
-[Schedule 1, form 17](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034881): omit “information” and substitute “charging document”.
+Schedule 1, [form 17](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034881): omit “information” and substitute “charging document”.
 
-[Schedule 2, clause 1(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034883): omit “an information” and substitute “a charge”.
+Schedule 2, [clause 1(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034883): omit “an information” and substitute “a charge”.
 
-[Schedule 2, clause 1(2)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034883): omit “information” and substitute “charge”.
+Schedule 2, [clause 1(2)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034883): omit “information” and substitute “charge”.
 
-[Schedule 2, clause 1(3)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034883): omit “information” in both places where it appears and substitute in each case “charge”.
+Schedule 2, [clause 1(3)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034883): omit “information” in both places where it appears and substitute in each case “charge”.
 
-[Schedule 2, heading to clause 2](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034884): omit “**Information**” and substitute “**Charge**”.
+Schedule 2, heading to [clause 2](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034884): omit “**Information**” and substitute “**Charge**”.
 
-[Schedule 2, clause 2](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034884): omit “An information” and substitute “A charge”.
+Schedule 2, [clause 2](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034884): omit “An information” and substitute “A charge”.
 
-[Schedule 2, heading to clause 3](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034885): omit “**Information**” and substitute “**Charge**”.
+Schedule 2, heading to [clause 3](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034885): omit “**Information**” and substitute “**Charge**”.
 
-[Schedule 2, clause 3](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034885): omit “information” and substitute “charge”.
+Schedule 2, [clause 3](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034885): omit “information” and substitute “charge”.
 
-[Schedule 2, heading to clause 4](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034886): omit “**Information**” and substitute “**Charge**”.
+Schedule 2, heading to [clause 4](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034886): omit “**Information**” and substitute “**Charge**”.
 
-[Schedule 2, clause 4](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034886): omit “an information” and substitute “a charge”.
+Schedule 2, [clause 4](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034886): omit “an information” and substitute “a charge”.
 
-[Schedule 2, clause 4](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034886): omit “that information” and substitute “that charge”.
+Schedule 2, [clause 4](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034886): omit “that information” and substitute “that charge”.
 
-[Schedule 2, clause 4](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034886): omit “informant” in each place where it appears and substitute in each case “prosecutor”.
+Schedule 2, [clause 4](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034886): omit “informant” in each place where it appears and substitute in each case “prosecutor”.
 
-[Schedule 2, clause 5](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034887): omit “When an information has been substantiated on oath or by affirmation” and substitute “When a charging document has been filed”.
+Schedule 2, [clause 5](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034887): omit “When an information has been substantiated on oath or by affirmation” and substitute “When a charging document has been filed”.
 
-[Schedule 2, heading to clause 6](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034888): omit “**information by informant**” and substitute “**charge by prosecutor**”.
+Schedule 2, heading to [clause 6](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034888): omit “**information by informant**” and substitute “**charge by prosecutor**”.
 
-[Schedule 2, clause 6(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034888): omit “information” in each place where it appears and substitute in each case “charge”.
+Schedule 2, [clause 6(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034888): omit “information” in each place where it appears and substitute in each case “charge”.
 
-[Schedule 2, clause 6(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034888): omit “informant” and substitute “prosecutor”.
+Schedule 2, [clause 6(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034888): omit “informant” and substitute “prosecutor”.
 
-[Schedule 2, clause 6(2)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034888): omit “an information” and substitute “a charge”.
+Schedule 2, [clause 6(2)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034888): omit “an information” and substitute “a charge”.
 
-[Schedule 2, clause 8(2)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034890): omit “informant” and substitute “prosecutor”.
+Schedule 2, [clause 8(2)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034890): omit “informant” and substitute “prosecutor”.
 
-[Schedule 2, heading to clause 10](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034892): omit “**information**” and substitute “**charge**”.
+Schedule 2, heading to [clause 10](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034892): omit “**information**” and substitute “**charge**”.
 
-[Schedule 2, clause 10(1) and (3)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034892): omit “information” in each place where it appears and substitute in each case “charge”.
+Schedule 2, [clause 10(1) and (3)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034892): omit “information” in each place where it appears and substitute in each case “charge”.
 
-[Schedule 2, clause 10(2)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034892): omit “an information” and substitute “a charge”.
+Schedule 2, [clause 10(2)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034892): omit “an information” and substitute “a charge”.
 
-[Schedule 2, clause 11](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034893): omit “informant” and substitute “prosecutor”.
+Schedule 2, [clause 11](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034893): omit “informant” and substitute “prosecutor”.
 
-[Schedule 2, heading to clause 12](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034894): omit “**informant**” and substitute “**prosecutor**”.
+Schedule 2, heading to [clause 12](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034894): omit “**informant**” and substitute “**prosecutor**”.
 
-[Schedule 2, clause 12](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034894): omit “information” and substitute “charge”.
+Schedule 2, [clause 12](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034894): omit “information” and substitute “charge”.
 
-[Schedule 2, clause 13](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034895): omit “informant” and substitute “prosecutor”.
+Schedule 2, [clause 13](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034895): omit “informant” and substitute “prosecutor”.
 
-[Schedule 2, clause 13](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034895): omit “information” and substitute “charge”.
+Schedule 2, [clause 13](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034895): omit “information” and substitute “charge”.
 
-[Schedule 2, clause 14](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034896): omit “an information” and substitute “a charge”.
+Schedule 2, [clause 14](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034896): omit “an information” and substitute “a charge”.
 
-[Schedule 2, clause 15(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034897): omit “informant” and substitute “prosecutor”.
+Schedule 2, [clause 15(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034897): omit “informant” and substitute “prosecutor”.
 
-[Schedule 2, clause 16](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034898): omit “informant” in each place where it appears and substitute in each case “prosecutor”.
+Schedule 2, [clause 16](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034898): omit “informant” in each place where it appears and substitute in each case “prosecutor”.
 
-[Schedule 2, clause 16(7)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034898): omit “information” and substitute “charge”.
+Schedule 2, [clause 16(7)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034898): omit “information” and substitute “charge”.
 
-[Schedule 2, clause 17(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034900): omit “information” and substitute “charge”.
+Schedule 2, [clause 17(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034900): omit “information” and substitute “charge”.
 
-[Schedule 2, clause 18(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034901): omit “informant” and substitute “prosecutor”.
+Schedule 2, [clause 18(1)](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md#DLM2034901): omit “informant” and substitute “prosecutor”.
 
 <a id="DLM3361580"></a>
 
-#### [Energy Efficiency (Energy Using Products) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md#DLM108729) (SR 2002/9)
+#### Energy Efficiency (Energy Using Products) Regulations 2002 (SR 2002/9)
 
 [Regulation 13(1)](../../../secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md#DLM108787): omit “summary”.
 
@@ -15997,19 +15996,19 @@ Revoke.
 
 <a id="DLM3361581"></a>
 
-#### [Energy Efficiency (Vehicle Fuel Economy Labelling) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md#DLM1106962) (SR 2007/398)
+#### Energy Efficiency (Vehicle Fuel Economy Labelling) Regulations 2007 (SR 2007/398)
 
 [Regulation 11(2)](../../../secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md#DLM1107006): omit “summary”.
 
 <a id="DLM3361582"></a>
 
-#### [Engine Fuel Specifications Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/138-engine-fuel-specifications-regulations-2008.md) (SR 2008/138)
+#### Engine Fuel Specifications Regulations 2008 (SR 2008/138)
 
 [Regulation 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/138-engine-fuel-specifications-regulations-2008.md): omit “summary”.
 
 <a id="DLM3361583"></a>
 
-#### [Evidence Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) (SR 2007/204)
+#### Evidence Regulations 2007 (SR 2007/204)
 
 [Regulation 4(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md): omit “informant” and substitute “prosecutor”.
 
@@ -16029,217 +16028,217 @@ Revoke.
 
 <a id="DLM3361584"></a>
 
-#### [Films, Videos, and Publications Classification Regulations 1994](../../../secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md#DLM194133) (SR 1994/189)
+#### Films, Videos, and Publications Classification Regulations 1994 (SR 1994/189)
 
 [Regulation 46(3)](../../../secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md#DLM194650): omit “summary”.
 
 <a id="DLM3361585"></a>
 
-#### [Fiordland National Park Bylaws 1981](../../../secondary-legislation/pco-drafted/1981/65-fiordland-national-park-bylaws-1981.md#DLM73471) (SR 1981/65)
+#### Fiordland National Park Bylaws 1981 (SR 1981/65)
 
 [Bylaw 16](../../../secondary-legislation/pco-drafted/1981/65-fiordland-national-park-bylaws-1981.md#DLM73718): omit “summary”.
 
 <a id="DLM3361586"></a>
 
-#### [Fire Safety and Evacuation of Buildings Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) (SR 2006/123)
+#### Fire Safety and Evacuation of Buildings Regulations 2006 (SR 2006/123)
 
 [Regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md): omit “summary”.
 
 <a id="DLM3361587"></a>
 
-#### [Fire Service Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/241-fire-service-regulations-2003.md) (SR 2003/241)
+#### Fire Service Regulations 2003 (SR 2003/241)
 
 [Regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/241-fire-service-regulations-2003.md): omit “summary”.
 
 <a id="DLM3361588"></a>
 
-#### [Fish and Game Council Elections Regulations 1990](../../../secondary-legislation/pco-drafted/1990/361-fish-and-game-council-elections-regulations-1990.md#DLM143458) (SR 1990/361)
+#### Fish and Game Council Elections Regulations 1990 (SR 1990/361)
 
 [Regulation 25(1) and (2)](../../../secondary-legislation/pco-drafted/1990/361-fish-and-game-council-elections-regulations-1990.md#DLM143902): omit “summary”.
 
 <a id="DLM3361590"></a>
 
-#### [Fisheries (Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md) (SR 1986/221)
+#### Fisheries (Amateur Fishing) Regulations 1986 (SR 1986/221)
 
 [Regulation 29(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md): omit “summary”.
 
 <a id="DLM3361591"></a>
 
-#### [Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md) (SR 1986/222)
+#### Fisheries (Auckland and Kermadec Areas Amateur Fishing) Regulations 1986 (SR 1986/222)
 
 [Regulation 11(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md): omit “summary”.
 
 <a id="DLM3361592"></a>
 
-#### [Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md#DLM104497) (SR 1986/216)
+#### Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986 (SR 1986/216)
 
 [Regulation 24(1) and (2)](../../../secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md#DLM106513): omit “summary”.
 
 <a id="DLM3361593"></a>
 
-#### [Fisheries (Benthic Protection Areas) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/308-fisheries-benthic-protection-areas-regulations-2007.md#DLM973967) (SR 2007/308)
+#### Fisheries (Benthic Protection Areas) Regulations 2007 (SR 2007/308)
 
 [Regulation 13(1), (2), and (3)](../../../secondary-legislation/pco-drafted/2007/308-fisheries-benthic-protection-areas-regulations-2007.md#DLM973997): omit “summary”.
 
 <a id="DLM3361594"></a>
 
-#### [Fisheries (Central Area Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md) (SR 1986/223)
+#### Fisheries (Central Area Amateur Fishing) Regulations 1986 (SR 1986/223)
 
 [Regulation 6(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md): omit “summary”.
 
 <a id="DLM3361595"></a>
 
-#### [Fisheries (Central Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md#DLM106538) (SR 1986/217)
+#### Fisheries (Central Area Commercial Fishing) Regulations 1986 (SR 1986/217)
 
 [Regulation 16(1) and (2)](../../../secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md#DLM107935): omit “summary”.
 
 <a id="DLM3361596"></a>
 
-#### [Fisheries (Challenger Area Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md) (SR 1986/224)
+#### Fisheries (Challenger Area Amateur Fishing) Regulations 1986 (SR 1986/224)
 
 [Regulation 5(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md): omit “summary”.
 
 <a id="DLM3361597"></a>
 
-#### [Fisheries (Challenger Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md#DLM107954) (SR 1986/218)
+#### Fisheries (Challenger Area Commercial Fishing) Regulations 1986 (SR 1986/218)
 
 [Regulation 15(1) and (2)](../../../secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md#DLM109241): omit “summary”.
 
 <a id="DLM3361598"></a>
 
-#### [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM76406) (SR 2001/253)
+#### Fisheries (Commercial Fishing) Regulations 2001 (SR 2001/253)
 
 [Regulation 85(1), (2), (3) and (4)](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78076): omit “summary”.
 
 <a id="DLM3361600"></a>
 
-#### [Fisheries (Licensed Fish Receivers) Regulations 1997](../../../secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md#DLM241426) (SR 1997/291)
+#### Fisheries (Licensed Fish Receivers) Regulations 1997 (SR 1997/291)
 
 [Regulation 23(2)](../../../secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md#DLM241931): omit “summary”.
 
 <a id="DLM3361601"></a>
 
-#### [Fisheries (Recordkeeping) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md#DLM139497) (SR 1990/219)
+#### Fisheries (Recordkeeping) Regulations 1990 (SR 1990/219)
 
 [Regulation 28(2)](../../../secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md#DLM140646): omit “summary”.
 
 <a id="DLM3361602"></a>
 
-#### [Fisheries (Reporting) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md) (SR 2001/188)
+#### Fisheries (Reporting) Regulations 2001 (SR 2001/188)
 
 [Regulation 43(a), (b), and (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/188-fisheries-reporting-regulations-2001.md): omit “summary”.
 
 <a id="DLM3361603"></a>
 
-#### [Fisheries (Satellite Vessel Monitoring) Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md) (SR 1993/354)
+#### Fisheries (Satellite Vessel Monitoring) Regulations 1993 (SR 1993/354)
 
 [Regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/354-fisheries-satellite-vessel-monitoring-regulations-1993.md): omit “summary”.
 
 <a id="DLM3361604"></a>
 
-#### [Fisheries (South-East Area Amateur Fishing) Regulations 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md) (SR 1986/225)
+#### Fisheries (South-East Area Amateur Fishing) Regulations 1986 (SR 1986/225)
 
 [Regulation 8(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md): omit “summary”.
 
 <a id="DLM3361605"></a>
 
-#### [Fisheries (South-East Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM109258) (SR 1986/219)
+#### Fisheries (South-East Area Commercial Fishing) Regulations 1986 (SR 1986/219)
 
 [Regulation 12(1) and (2)](../../../secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md#DLM111048): omit “summary”.
 
 <a id="DLM3361606"></a>
 
-#### [Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md) (SR 1991/57)
+#### Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Regulations 1991 (SR 1991/57)
 
 [Regulation 7(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md): omit “summary”.
 
 <a id="DLM3361607"></a>
 
-#### [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM111063) (SR 1986/220)
+#### Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986 (SR 1986/220)
 
 [Regulation 16(1) and (2)](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md#DLM112647): omit “summary”.
 
 <a id="DLM3361608"></a>
 
-#### [Fisheries (South Tasman Rise Orange Roughy Fishery) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/11-fisheries-south-tasman-rise-orange-roughy-fishery-regulations-2000.md) (SR 2000/11)
+#### Fisheries (South Tasman Rise Orange Roughy Fishery) Regulations 2000 (SR 2000/11)
 
 [Regulation 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/11-fisheries-south-tasman-rise-orange-roughy-fishery-regulations-2000.md): omit “summary”.
 
 <a id="DLM3361609"></a>
 
-#### [Fisheries (Toothfish Catch Documentation Scheme) Regulations 2000](../../../secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md#DLM4116) (SR 2000/57)
+#### Fisheries (Toothfish Catch Documentation Scheme) Regulations 2000 (SR 2000/57)
 
 [Regulation 9(4)](../../../secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md#DLM4154): omit “summary”.
 
 <a id="DLM3361610"></a>
 
-#### [Fisheries (Western and Central Pacific Ocean Highly Migratory Fish Stocks) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/347-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md#DLM227210) (SR 2003/347)
+#### Fisheries (Western and Central Pacific Ocean Highly Migratory Fish Stocks) Regulations 2003 (SR 2003/347)
 
 [Regulation 9(2)](../../../secondary-legislation/pco-drafted/2003/347-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md#DLM227243): omit “summary”.
 
 <a id="DLM3361611"></a>
 
-#### [Fisheries (White Pointer Shark—High Seas Protection) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/48-fisheries-white-pointer-sharkhigh-seas-protection-regulations-2007.md) (SR 2007/48)
+#### Fisheries (White Pointer Shark—High Seas Protection) Regulations 2007 (SR 2007/48)
 
 [Regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/48-fisheries-white-pointer-sharkhigh-seas-protection-regulations-2007.md): omit “summary”.
 
 <a id="DLM3361612"></a>
 
-#### [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) (SR 1974/169)
+#### Food Hygiene Regulations 1974 (SR 1974/169)
 
 [Regulation 86(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md): omit “summary”.
 
 <a id="DLM3361613"></a>
 
-#### [Foreshore Licence Regulations 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/32-foreshore-licence-regulations-1960.md) (SR 1960/32)
+#### Foreshore Licence Regulations 1960 (SR 1960/32)
 
 [Regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/32-foreshore-licence-regulations-1960.md): omit “summary”.
 
 <a id="DLM3361614"></a>
 
-#### [Forest and Rural Fires Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/153-forest-and-rural-fires-regulations-2005.md) (SR 2005/153)
+#### Forest and Rural Fires Regulations 2005 (SR 2005/153)
 
 [Regulation 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/153-forest-and-rural-fires-regulations-2005.md): omit “summary”.
 
 <a id="DLM3361615"></a>
 
-#### [Forestry (East Coast) Grants Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/55-forestry-east-coast-grants-regulations-2000.md) (SR 2000/55)
+#### Forestry (East Coast) Grants Regulations 2000 (SR 2000/55)
 
 [Regulation 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/55-forestry-east-coast-grants-regulations-2000.md): omit “summary”.
 
 <a id="DLM3361616"></a>
 
-#### [Forestry (Indigenous Timber Milling) Regulations 1993](../../../secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md#DLM178498) (SR 1993/227)
+#### Forestry (Indigenous Timber Milling) Regulations 1993 (SR 1993/227)
 
 [Regulation 9(2)](../../../secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md#DLM179625): omit “summary”.
 
 <a id="DLM3361617"></a>
 
-#### [Freshwater Fisheries Regulations 1983](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM92491) (SR 1983/277)
+#### Freshwater Fisheries Regulations 1983 (SR 1983/277)
 
 [Regulation 72(1)](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md#DLM93733): omit “summary”.
 
 <a id="DLM3361618"></a>
 
-#### [Freshwater Fish Farming Regulations 1983](../../../secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md#DLM93755) (SR 1983/278)
+#### Freshwater Fish Farming Regulations 1983 (SR 1983/278)
 
 [Regulation 35(2)(a) and (b)](../../../secondary-legislation/pco-drafted/1983/278-freshwater-fish-farming-regulations-1983.md#DLM94165): omit “summary”.
 
 <a id="DLM3361619"></a>
 
-#### [Futures Industry (Client Funds) Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) (SR 1990/227)
+#### Futures Industry (Client Funds) Regulations 1990 (SR 1990/227)
 
 [Regulation 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md): omit “summary”.
 
 <a id="DLM3361620"></a>
 
-#### [Gas Governance (Compliance) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md#DLM1452900) (SR 2008/253)
+#### Gas Governance (Compliance) Regulations 2008 (SR 2008/253)
 
 [Regulation 51](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md#DLM1452999): omit “summary”.
 
 <a id="DLM3361621"></a>
 
-#### [Gas (Safety and Measurement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359500) (SR 2010/76)
+#### Gas (Safety and Measurement) Regulations 2010 (SR 2010/76)
 
 [Regulation 6(1) and (2)](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359567): omit “summary”.
 
@@ -16247,109 +16246,109 @@ Revoke.
 
 <a id="DLM3361622"></a>
 
-#### [Gas (Statistics) Regulations 1997](../../../secondary-legislation/pco-drafted/1997/128-gas-statistics-regulations-1997.md#DLM235058) (SR 1997/128)
+#### Gas (Statistics) Regulations 1997 (SR 1997/128)
 
 [Regulation 13(2)](../../../secondary-legislation/pco-drafted/1997/128-gas-statistics-regulations-1997.md#DLM235303): omit “summary”.
 
 <a id="DLM3361623"></a>
 
-#### [Geothermal Energy Regulations 1961](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM15784) (SR 1961/124)
+#### Geothermal Energy Regulations 1961 (SR 1961/124)
 
 [Regulation 36(2)](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16217): omit “summary”.
 
 <a id="DLM3361624"></a>
 
-#### [Golden Bay County Foreshore Licence Order 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/69-golden-bay-county-foreshore-licence-order-1960.md) (SR 1960/69)
+#### Golden Bay County Foreshore Licence Order 1960 (SR 1960/69)
 
 [Clause 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/69-golden-bay-county-foreshore-licence-order-1960.md): omit “summary”.
 
 <a id="DLM3361626"></a>
 
-#### [Health and Safety in Employment (Asbestos) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md) (SR 1998/443)
+#### Health and Safety in Employment (Asbestos) Regulations 1998 (SR 1998/443)
 
 [Regulation 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md): omit “summary”.
 
 <a id="DLM3361627"></a>
 
-#### [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) (SR 1996/220)
+#### Health and Safety in Employment (Mining Administration) Regulations 1996 (SR 1996/220)
 
 [Regulation 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md): omit “summary”.
 
 <a id="DLM3361628"></a>
 
-#### [Health and Safety in Employment (Mining—Underground) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md) (SR 1999/331)
+#### Health and Safety in Employment (Mining—Underground) Regulations 1999 (SR 1999/331)
 
 [Regulation 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md): omit “summary”.
 
 <a id="DLM3361629"></a>
 
-#### [Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) (SR 1999/349)
+#### Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 1999 (SR 1999/349)
 
 [Regulation 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md): omit “summary”.
 
 <a id="DLM3361630"></a>
 
-#### [Health and Safety in Employment (Pipelines) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM298847) (SR 1999/350)
+#### Health and Safety in Employment (Pipelines) Regulations 1999 (SR 1999/350)
 
 [Regulation 19(2)](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299620): omit “summary”.
 
 <a id="DLM3361631"></a>
 
-#### [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284451) (SR 1999/128)
+#### Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999 (SR 1999/128)
 
 [Regulation 39(2)](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284821): omit “summary”.
 
 <a id="DLM3361632"></a>
 
-#### [Health and Safety in Employment Regulations 1995](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202256) (SR 1995/167)
+#### Health and Safety in Employment Regulations 1995 (SR 1995/167)
 
 [Regulation 70(2)](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM203143): omit “summary”.
 
 <a id="DLM3361633"></a>
 
-#### [Health (Cervical Screening (Kaitiaki)) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md#DLM198872) (SR 1995/29)
+#### Health (Cervical Screening (Kaitiaki)) Regulations 1995 (SR 1995/29)
 
 [Regulation 11](../../../secondary-legislation/pco-drafted/1995/29-health-cervical-screening-kaitiaki-regulations-1995.md#DLM2195906): omit “summary”.
 
 <a id="DLM3361634"></a>
 
-#### [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM176252) (SR 1993/169)
+#### Health Entitlement Cards Regulations 1993 (SR 1993/169)
 
 [Regulation 15(3)](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md#DLM177242): omit “summary”.
 
 <a id="DLM3361635"></a>
 
-#### [Health (Needles and Syringes) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md#DLM258071) (SR 1998/254)
+#### Health (Needles and Syringes) Regulations 1998 (SR 1998/254)
 
 [Regulation 14](../../../secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md#DLM258343): omit “summary”.
 
 <a id="DLM3361636"></a>
 
-#### [Health (Retention of Health Information) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md#DLM225615) (SR 1996/343)
+#### Health (Retention of Health Information) Regulations 1996 (SR 1996/343)
 
 [Regulation 11(2)](../../../secondary-legislation/pco-drafted/1996/343-health-retention-of-health-information-regulations-1996.md#DLM225659): omit “summary”.
 
 <a id="DLM3361637"></a>
 
-#### [Heavy Motor Vehicle Regulations 1974](../../../secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md#DLM43788) (SR 1974/218)
+#### Heavy Motor Vehicle Regulations 1974 (SR 1974/218)
 
 [Regulation 18(2)](../../../secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md#DLM44762): omit “summary”.
 
 <a id="DLM3361638"></a>
 
-#### [Herd Testing Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) (SR 1958/44)
+#### Herd Testing Regulations 1958 (SR 1958/44)
 
 [Regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md): omit “summary”.
 
 <a id="DLM3361639"></a>
 
-#### [Historic Places Trust Elections Regulations 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/302-historic-places-trust-elections-regulations-1993.md) (SR 1993/302)
+#### Historic Places Trust Elections Regulations 1993 (SR 1993/302)
 
 [Regulation 22(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/302-historic-places-trust-elections-regulations-1993.md): omit “summary”.
 
 <a id="DLM3361640"></a>
 
-#### [Housing Improvement Regulations 1947](../../../secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md#DLM3504) (SR 1947/200)
+#### Housing Improvement Regulations 1947 (SR 1947/200)
 
 [Regulation 20(1)](../../../secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md#DLM3573): omit “summary”.
 
@@ -16357,13 +16356,13 @@ Revoke.
 
 <a id="DLM3361641"></a>
 
-#### [Housing Restructuring and Tenancy Matters (Appeals) Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md) (SR 2000/212)
+#### Housing Restructuring and Tenancy Matters (Appeals) Regulations 2000 (SR 2000/212)
 
 [Regulation 20(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/212-housing-restructuring-and-tenancy-matters-appeals-regulations-2000.md): omit “Part 7 of the Summary Proceedings Act 1957” and substitute “sections 4A to 4F of the Justices of the Peace Act 1957”.
 
 <a id="DLM3361642"></a>
 
-#### [International Criminal Court Regulations 2004](../../../secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md#DLM252042) (SR 2004/80)
+#### International Criminal Court Regulations 2004 (SR 2004/80)
 
 [Regulation 6(2)](../../../secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md#DLM252053): omit “section 24 of the Summary Proceedings Act 1957 as if references in that section to the defendant were references to the person required to be served” and substitute “rules in relation to service of a summons made under the Criminal Procedure Act 2011 that apply (with all necessary modifications)”.
 
@@ -16371,7 +16370,7 @@ Revoke.
 
 <a id="DLM3361643"></a>
 
-#### [International War Crimes Tribunals Regulations 1995](../../../secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md#DLM201185) (SR 1995/138)
+#### International War Crimes Tribunals Regulations 1995 (SR 1995/138)
 
 [Regulation 4(2)](../../../secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md#DLM201193): omit “provisions of section 24 of the Summary Proceedings Act 1957 as if references in that section to the defendant were references to the person required to be served” and substitute “rules in relation to service of a summons made under the Criminal Procedure Act 2011 that apply (with all necessary modifications)”.
 
@@ -16379,31 +16378,31 @@ Revoke.
 
 <a id="DLM3361644"></a>
 
-#### [Kahurangi National Park Bylaws 2009](../../../secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md#DLM1679855) (SR 2009/14)
+#### Kahurangi National Park Bylaws 2009 (SR 2009/14)
 
 [Bylaw 22](../../../secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md#DLM1680103): omit “summary”.
 
 <a id="DLM3361645"></a>
 
-#### [Kiwifruit Export Regulations 1999](../../../secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md#DLM293953) (SR 1999/310)
+#### Kiwifruit Export Regulations 1999 (SR 1999/310)
 
 [Regulation 3(2)](../../../secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md#DLM294407): omit “summary”.
 
 <a id="DLM3361646"></a>
 
-#### [Labour Relations Regulations 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/226-labour-relations-regulations-1987.md) (SR 1987/226)
+#### Labour Relations Regulations 1987 (SR 1987/226)
 
 [Regulation 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1987/226-labour-relations-regulations-1987.md): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
 <a id="DLM3361647"></a>
 
-#### [Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md#DLM259090) (SR 2004/140)
+#### Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004 (SR 2004/140)
 
 [Regulation 13(1) and (2)](../../../secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md#DLM259534): omit “summary”.
 
 <a id="DLM3361648"></a>
 
-#### [Land Act Regulations 1949](../../../secondary-legislation/pco-drafted/1949/37-land-act-regulations-1949.md#DLM4007) (SR 1949/37)
+#### Land Act Regulations 1949 (SR 1949/37)
 
 [Regulation 17(16)](../../../secondary-legislation/pco-drafted/1949/37-land-act-regulations-1949.md#DLM4041): omit “summary”.
 
@@ -16415,7 +16414,7 @@ Revoke.
 
 <a id="DLM3866092"></a>
 
-#### [Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938300) (SR 2011/79)
+#### Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79)
 
 [Regulation 92](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md#DLM2938452): omit “summary”.
 
@@ -16423,7 +16422,7 @@ Revoke.
 
 <a id="DLM3361650"></a>
 
-#### [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280109) (SR 1999/99)
+#### Land Transport (Offences and Penalties) Regulations 1999 (SR 1999/99)
 
 [Heading to regulation 3](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280509): omit “**Summary offences**” and substitute “**Offences**”.
 
@@ -16433,25 +16432,25 @@ Revoke.
 
 <a id="DLM3361651"></a>
 
-#### [Lawyers and Conveyancers Act (Trust Account) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md#DLM1387281) (SR 2008/183)
+#### Lawyers and Conveyancers Act (Trust Account) Regulations 2008 (SR 2008/183)
 
 [Regulation 41](../../../secondary-legislation/pco-drafted/2008/183-lawyers-and-conveyancers-act-trust-account-regulations-2008.md#DLM1387357): omit “summary”.
 
 <a id="DLM3361659"></a>
 
-#### [Maori Community Development Regulations 1963](../../../secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md#DLM18863) (SR 1963/87)
+#### Maori Community Development Regulations 1963 (SR 1963/87)
 
 [Regulation 8(1)](../../../secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md#DLM18881): omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
 <a id="DLM3361660"></a>
 
-#### [Maori Reservations Regulations 1994](../../../secondary-legislation/pco-drafted/1994/57-maori-reservations-regulations-1994.md#DLM188273) (SR 1994/57)
+#### Maori Reservations Regulations 1994 (SR 1994/57)
 
 [Regulation 23(2)](../../../secondary-legislation/pco-drafted/1994/57-maori-reservations-regulations-1994.md#DLM189008): omit “summary”.
 
 <a id="DLM3361661"></a>
 
-#### [Marine Protection (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md#DLM252962) (SR 1998/205)
+#### Marine Protection (Offences) Regulations 1998 (SR 1998/205)
 
 Heading to regulation 3: omit “**Summary offences**” and substitute “**Offences**”.
 
@@ -16461,13 +16460,13 @@ Heading to regulation 3: omit “**Summary offences**” and substitute “**Off
 
 <a id="DLM3361662"></a>
 
-#### [Marine Reserves Regulations 1993](../../../secondary-legislation/pco-drafted/1993/230-marine-reserves-regulations-1993.md#DLM179648) (SR 1993/230)
+#### Marine Reserves Regulations 1993 (SR 1993/230)
 
 [Regulation 17(2)](../../../secondary-legislation/pco-drafted/1993/230-marine-reserves-regulations-1993.md#DLM179681): omit “summary”.
 
 <a id="DLM3361663"></a>
 
-#### [Maritime (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md#DLM269594) (SR 1998/444)
+#### Maritime (Offences) Regulations 1998 (SR 1998/444)
 
 [Heading to regulation 3](../../../secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md#DLM269907): omit “**Summary offences**” and substitute “**Offences**”.
 
@@ -16477,43 +16476,43 @@ Heading to regulation 3: omit “**Summary offences**” and substitute “**Off
 
 <a id="DLM3361664"></a>
 
-#### [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM95667) (SR 1984/143)
+#### Medicines Regulations 1984 (SR 1984/143)
 
 [Regulation 64(2)](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM96854): omit “summary”.
 
 <a id="DLM3361665"></a>
 
-#### [Medicines (Database of Medical Devices) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md#DLM224222) (SR 2003/325)
+#### Medicines (Database of Medical Devices) Regulations 2003 (SR 2003/325)
 
 [Regulation 14](../../../secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md#DLM224290): omit “summary”.
 
 <a id="DLM3361666"></a>
 
-#### [Medicines (Designated Prescriber: Nurse Practitioners) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md) (SR 2005/266)
+#### Medicines (Designated Prescriber: Nurse Practitioners) Regulations 2005 (SR 2005/266)
 
 [Regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md): omit “summary”.
 
 <a id="DLM3361667"></a>
 
-#### [Medicines (Designated Prescriber: Optometrists) Regulations 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/256-medicines-designated-prescriber-optometrists-regulations-2005.md) (SR 2005/256)
+#### Medicines (Designated Prescriber: Optometrists) Regulations 2005 (SR 2005/256)
 
 [Regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/256-medicines-designated-prescriber-optometrists-regulations-2005.md): omit “summary”.
 
 <a id="DLM3653900"></a>
 
-#### [Medicines (Designated Prescriber—Registered Nurses Practising in Diabetes Health) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/54-medicines-designated-prescriberregistered-nurses-practising-in-diabetes-health.md) (SR 2011/54)
+#### Medicines (Designated Prescriber—Registered Nurses Practising in Diabetes Health) Regulations 2011 (SR 2011/54)
 
 [Regulation 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/54-medicines-designated-prescriberregistered-nurses-practising-in-diabetes-health.md): omit “summary”.
 
 <a id="DLM3361668"></a>
 
-#### [Medicines (Standing Order) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/373-medicines-standing-order-regulations-2002.md#DLM170106) (SR 2002/373)
+#### Medicines (Standing Order) Regulations 2002 (SR 2002/373)
 
 [Regulation 10(3)](../../../secondary-legislation/pco-drafted/2002/373-medicines-standing-order-regulations-2002.md#DLM170137): omit “summary”.
 
 <a id="DLM3361669"></a>
 
-#### [Mental Health (Forms) Regulations 1992](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167619) (SR 1992/305)
+#### Mental Health (Forms) Regulations 1992 (SR 1992/305)
 
 [Regulation 4(1)](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167629): omit “section 115(1)(a) of the Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
@@ -16523,47 +16522,47 @@ Heading to regulation 3: omit “**Summary offences**” and substitute “**Off
 
 [Regulation 7(2)](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167633): omit “section 115(1)(b) of the Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
-[Schedule 1, form 2](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167648): omit “section 115(1)(a) of the Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
+Schedule 1, [form 2](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167648): omit “section 115(1)(a) of the Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
-[Schedule 1, form 2](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167648): omit “section 116 of the Criminal Justice Act 1985” in each place where it appears and substitute in each case “section 31 of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
+Schedule 1, [form 2](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167648): omit “section 116 of the Criminal Justice Act 1985” in each place where it appears and substitute in each case “section 31 of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
-[Schedule 1, form 3](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167656): omit “section 115(1)(b) of the Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
+Schedule 1, [form 3](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167656): omit “section 115(1)(b) of the Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
-[Schedule 1, form 3](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167656): omit “section 117 of the Criminal Justice Act 1985” in each place where it appears and substitute in each case “section 33 of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
+Schedule 1, [form 3](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167656): omit “section 117 of the Criminal Justice Act 1985” in each place where it appears and substitute in each case “section 33 of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
-[Schedule 1, heading to form 6](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167677): omit “section 115(1)(a), Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
+Schedule 1, heading to [form 6](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167677): omit “section 115(1)(a), Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
-[Schedule 1, form 6](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167677): omit “section 115(1)(a) of the Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
+Schedule 1, form 6: omit “section 115(1)(a) of the Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
-[Schedule 1, form 6](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167677): omit “section 116 of the Criminal Justice Act 1985” and substitute “section 31 of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
+Schedule 1, [form 6](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167677): omit “section 116 of the Criminal Justice Act 1985” and substitute “section 31 of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
-[Schedule 1, heading to form 7](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167680): omit “section 115(1)(b), Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
+Schedule 1, heading to [form 7](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167680): omit “section 115(1)(b), Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
-[Schedule 1, form 7](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167680): omit “section 115(1)(b) of the Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
+Schedule 1, [form 7](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167680): omit “section 115(1)(b) of the Criminal Justice Act 1985” and substitute “section 24(2)(a) of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
-[Schedule 1, form 7](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167680): omit “section 117 of the Criminal Justice Act 1985” and substitute “section 33 of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
+Schedule 1, [form 7](../../../secondary-legislation/pco-drafted/1992/305-mental-health-forms-regulations-1992.md#DLM167680): omit “section 117 of the Criminal Justice Act 1985” and substitute “section 33 of the Criminal Procedure (Mentally Impaired Persons) Act 2003”.
 
 <a id="DLM3361670"></a>
 
-#### [Microwave Ovens Regulations 1982](../../../secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md#DLM82926) (SR 1982/221)
+#### Microwave Ovens Regulations 1982 (SR 1982/221)
 
 [Regulation 5(2)](../../../secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md#DLM82946): omit “summary”.
 
 <a id="DLM3361672"></a>
 
-#### [Mount Aspiring National Park Bylaws 1981](../../../secondary-legislation/pco-drafted/1981/66-mount-aspiring-national-park-bylaws-1981.md#DLM73721) (SR 1981/66)
+#### Mount Aspiring National Park Bylaws 1981 (SR 1981/66)
 
 [Bylaw 16](../../../secondary-legislation/pco-drafted/1981/66-mount-aspiring-national-park-bylaws-1981.md#DLM73765): omit “summary”.
 
 <a id="DLM3361673"></a>
 
-#### [Mount Cook National Park Bylaws 1981](../../../secondary-legislation/pco-drafted/1981/67-mount-cook-national-park-bylaws-1981.md#DLM73768) (SR 1981/67)
+#### Mount Cook National Park Bylaws 1981 (SR 1981/67)
 
 [Bylaw 16](../../../secondary-legislation/pco-drafted/1981/67-mount-cook-national-park-bylaws-1981.md#DLM74112): omit “summary”.
 
 <a id="DLM3361674"></a>
 
-#### [Mutual Assistance in Criminal Matters Regulations 1993](../../../secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md#DLM173026) (SR 1993/92)
+#### Mutual Assistance in Criminal Matters Regulations 1993 (SR 1993/92)
 
 [Regulation 4(2)](../../../secondary-legislation/pco-drafted/1993/92-mutual-assistance-in-criminal-matters-regulations-1993.md#DLM173034): omit “provisions of section 24 of the Summary Proceedings Act 1957 as if references in that section to the defendant were references to the person required to be served” and substitute “rules in relation to service of a summons made under the Criminal Procedure Act 2011 that apply (with all necessary modifications)”.
 
@@ -16571,13 +16570,13 @@ Heading to regulation 3: omit “**Summary offences**” and substitute “**Off
 
 <a id="DLM3361675"></a>
 
-#### [Nelson Lakes National Park Bylaws 2006](../../../secondary-legislation/pco-drafted/2006/175-nelson-lakes-national-park-bylaws-2006.md#DLM394495) (SR 2006/175)
+#### Nelson Lakes National Park Bylaws 2006 (SR 2006/175)
 
 [Bylaw 21](../../../secondary-legislation/pco-drafted/2006/175-nelson-lakes-national-park-bylaws-2006.md#DLM395266): omit “summary”.
 
 <a id="DLM3361676"></a>
 
-#### [New Zealand Teachers Council (Conduct) Rules 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) (SR 2004/143)
+#### New Zealand Teachers Council (Conduct) Rules 2004 (SR 2004/143)
 
 Text of [section 139AY(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, as set out in the box after rule 36: omit “Summary Proceedings Act 1957” and substitute “Criminal Procedure Act 2011”.
 
@@ -16585,37 +16584,37 @@ Text of [section 139AZ(1) and (2)](https://github.com/joshmcarthur/nz-legislatio
 
 <a id="DLM3361677"></a>
 
-#### [Noxious Substances Regulations 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/128-noxious-substances-regulations-1954.md) (SR 1954/128)
+#### Noxious Substances Regulations 1954 (SR 1954/128)
 
 [Regulation 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1954/128-noxious-substances-regulations-1954.md): omit “summary”.
 
 <a id="DLM3361678"></a>
 
-#### [Otamatea County Council Wharves Vesting Order 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1962/185-otamatea-county-council-wharves-vesting-order-1962.md) (SR 1962/185)
+#### Otamatea County Council Wharves Vesting Order 1962 (SR 1962/185)
 
 [Clause 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1962/185-otamatea-county-council-wharves-vesting-order-1962.md): omit “summary”.
 
 <a id="DLM3361679"></a>
 
-#### [Ozone Layer Protection Regulations 1996](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM217750) (SR 1996/222)
+#### Ozone Layer Protection Regulations 1996 (SR 1996/222)
 
 [Regulation 37](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218407): omit “summary”.
 
 <a id="DLM3361680"></a>
 
-#### [Parole Regulations 2002](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132903) (SR 2002/179)
+#### Parole Regulations 2002 (SR 2002/179)
 
 Definition of **controlling officer** in [regulation 3](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md#DLM132909): omit “section 127 of the Criminal Justice Act 1985” and substitute “section 27 of the Corrections Act 2004”.
 
 <a id="DLM3361682"></a>
 
-#### [Patents Regulations 1954](../../../secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md#DLM7254) (SR 1954/211)
+#### Patents Regulations 1954 (SR 1954/211)
 
 [Regulation 147](../../../secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md#DLM7697): omit “summary”.
 
 <a id="DLM3866093"></a>
 
-#### [Private Security Personnel and Private Investigators (Forms) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) (SR 2011/73)
+#### Private Security Personnel and Private Investigators (Forms) Regulations 2011 (SR 2011/73)
 
 [Schedule, forms 1 and 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md), Notes, paragraph 2: omit “summary”.
 
@@ -16625,7 +16624,7 @@ Definition of **controlling officer** in [regulation 3](../../../secondary-legis
 
 <a id="DLM3361684"></a>
 
-#### [Proceeds of Crime Regulations 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/167-proceeds-of-crime-regulations-1992.md) (SR 1992/167)
+#### Proceeds of Crime Regulations 1992 (SR 1992/167)
 
 [Schedule, form 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/167-proceeds-of-crime-regulations-1992.md): omit “an information” in each place where it appears and substitute in each case “a charging document”.
 
@@ -16633,25 +16632,25 @@ Definition of **controlling officer** in [regulation 3](../../../secondary-legis
 
 <a id="DLM3361685"></a>
 
-#### [Radiocommunications Regulations 2001](../../../secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md#DLM71512) (SR 2001/240)
+#### Radiocommunications Regulations 2001 (SR 2001/240)
 
 [Regulation 48(2)](../../../secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md#DLM72108): omit “summary”.
 
 <a id="DLM3361686"></a>
 
-#### [Rangitoto Island Foreshore Licence Order 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/52-rangitoto-island-foreshore-licence-order-1960.md) (SR 1960/52)
+#### Rangitoto Island Foreshore Licence Order 1960 (SR 1960/52)
 
 [Clause 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/52-rangitoto-island-foreshore-licence-order-1960.md): omit “summary”.
 
 <a id="DLM3361687"></a>
 
-#### [Real Estate Agents (Audit) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md#DLM2393204) (SR 2009/279)
+#### Real Estate Agents (Audit) Regulations 2009 (SR 2009/279)
 
 [Regulation 30](../../../secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md#DLM2393264): omit “summary”.
 
 <a id="DLM3361689"></a>
 
-#### [Rock Oyster Farming Regulations 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md) (SR 1964/207)
+#### Rock Oyster Farming Regulations 1964 (SR 1964/207)
 
 [Heading to regulation 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/207-rock-oyster-farming-regulations-1964.md): omit “**summary**”.
 
@@ -16659,25 +16658,25 @@ Definition of **controlling officer** in [regulation 3](../../../secondary-legis
 
 <a id="DLM3361690"></a>
 
-#### [Rock Oyster Farming Regulations 1964, Amendment No 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) (SR 1966/142)
+#### Rock Oyster Farming Regulations 1964, Amendment No 1 (SR 1966/142)
 
 [Regulation 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md): omit “summary”.
 
 <a id="DLM3361691"></a>
 
-#### [Rotoaira Trout Fishing Regulations 1979](../../../secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md#DLM65417) (SR 1979/38)
+#### Rotoaira Trout Fishing Regulations 1979 (SR 1979/38)
 
 [Regulation 53](../../../secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md#DLM65724): omit “summary”.
 
 <a id="DLM3361692"></a>
 
-#### [Securities Act (Contributory Mortgage) Regulations 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) (SR 1988/143)
+#### Securities Act (Contributory Mortgage) Regulations 1988 (SR 1988/143)
 
 [Regulation 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md): omit “summary”.
 
 <a id="DLM3361693"></a>
 
-#### [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) (SR 2009/230)
+#### Securities Regulations 2009 (SR 2009/230)
 
 [Regulation 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md): omit “summary”.
 
@@ -16687,51 +16686,51 @@ Definition of **controlling officer** in [regulation 3](../../../secondary-legis
 
 <a id="DLM3361694"></a>
 
-#### [Serious Fraud Office (Prescribed Forms) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md#DLM138957) (SR 1990/163)
+#### Serious Fraud Office (Prescribed Forms) Regulations 1990 (SR 1990/163)
 
-[Schedule, form 1](../../../secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md#DLM2744000): omit “on indictment” in each place where it appears.
+Schedule, [form 1](../../../secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md#DLM2744000): omit “on indictment” in each place where it appears.
 
-[Schedule](../../../secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md#DLM138969), form 3: omit “on indictment” in each place where it appears.
+Schedule, [form 3](../../../secondary-legislation/pco-drafted/1990/163-serious-fraud-office-prescribed-forms-regulations-1990.md#DLM2744002): omit “on indictment” in each place where it appears.
 
 <a id="DLM3361695"></a>
 
-#### [Social Security (SuperGold Card) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md) (SR 2007/209)
+#### Social Security (SuperGold Card) Regulations 2007 (SR 2007/209)
 
 [Regulation 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/209-social-security-supergold-card-regulations-2007.md): omit “summary”.
 
 <a id="DLM3361696"></a>
 
-#### [Spray Coating Regulations 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1962/54-spray-coating-regulations-1962.md) (SR 1962/54)
+#### Spray Coating Regulations 1962 (SR 1962/54)
 
 [Regulation 40A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1962/54-spray-coating-regulations-1962.md): omit “summary”.
 
 <a id="DLM3361697"></a>
 
-#### [State Forest Parks and Forest Recreation Regulations 1979](../../../secondary-legislation/pco-drafted/1979/214-state-forest-parks-and-forest-recreation-regulations-1979.md#DLM67015) (SR 1979/214)
+#### State Forest Parks and Forest Recreation Regulations 1979 (SR 1979/214)
 
 [Regulation 29](../../../secondary-legislation/pco-drafted/1979/214-state-forest-parks-and-forest-recreation-regulations-1979.md#DLM67073): omit “summary”.
 
 <a id="DLM3361698"></a>
 
-#### [Taupo Fishery Regulations 2004](../../../secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md#DLM257873) (SR 2004/135)
+#### Taupo Fishery Regulations 2004 (SR 2004/135)
 
 [Regulation 29(2)](../../../secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md#DLM258459): omit “summary”.
 
 <a id="DLM3361699"></a>
 
-#### [Te Arawa Lakes (Fisheries) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md#DLM415605) (SR 2006/340)
+#### Te Arawa Lakes (Fisheries) Regulations 2006 (SR 2006/340)
 
 [Regulation 30(1), (2), and (3)](../../../secondary-legislation/pco-drafted/2006/340-te-arawa-lakes-fisheries-regulations-2006.md#DLM415671): omit “summary”.
 
 <a id="DLM3361700"></a>
 
-#### [Te Urewera National Park Bylaws 2006](../../../secondary-legislation/pco-drafted/2006/115-te-urewera-national-park-bylaws-2006.md#DLM381009) (SR 2006/115)
+#### Te Urewera National Park Bylaws 2006 (SR 2006/115)
 
 [Bylaw 24](../../../secondary-legislation/pco-drafted/2006/115-te-urewera-national-park-bylaws-2006.md#DLM381080): omit “summary”.
 
 <a id="DLM3361701"></a>
 
-#### [Titi (Muttonbird) Islands Regulations 1978](../../../secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md#DLM61920) (SR 1978/59)
+#### Titi (Muttonbird) Islands Regulations 1978 (SR 1978/59)
 
 [Regulation 11(1)](../../../secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md#DLM61968): omit “lay an information” and substitute “file a charging document”.
 
@@ -16739,7 +16738,7 @@ Definition of **controlling officer** in [regulation 3](../../../secondary-legis
 
 <a id="DLM3361702"></a>
 
-#### [Tokelau (Exclusive Economic Zone) Fishing Regulations 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/262-tokelau-exclusive-economic-zone-fishing-regulations-1988.md) (SR 1988/262)
+#### Tokelau (Exclusive Economic Zone) Fishing Regulations 1988 (SR 1988/262)
 
 [Regulation 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/262-tokelau-exclusive-economic-zone-fishing-regulations-1988.md): omit “summary”.
 
@@ -16765,49 +16764,49 @@ Schedule, paragraph 2: omit “An information \[*or* charge\] has been laid” a
 
 <a id="DLM3361703"></a>
 
-#### [Tongariro National Park Bylaws 1981](../../../secondary-legislation/pco-drafted/1981/69-tongariro-national-park-bylaws-1981.md#DLM74115) (SR 1981/69)
+#### Tongariro National Park Bylaws 1981 (SR 1981/69)
 
 [Bylaw 18](../../../secondary-legislation/pco-drafted/1981/69-tongariro-national-park-bylaws-1981.md#DLM74179): omit “summary”.
 
 <a id="DLM3361704"></a>
 
-#### [Trade in Endangered Species Regulations 1991](../../../secondary-legislation/pco-drafted/1991/274-trade-in-endangered-species-regulations-1991.md#DLM150362) (SR 1991/274)
+#### Trade in Endangered Species Regulations 1991 (SR 1991/274)
 
 [Regulation 7](../../../secondary-legislation/pco-drafted/1991/274-trade-in-endangered-species-regulations-1991.md#DLM150373): omit “summary”.
 
 <a id="DLM3361705"></a>
 
-#### [Transport (Vehicular Traffic Road Closure) Regulations 1965](../../../secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md#DLM21321) (SR 1965/63)
+#### Transport (Vehicular Traffic Road Closure) Regulations 1965 (SR 1965/63)
 
 [Regulation 11(3)](../../../secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md#DLM21351): omit “summary”.
 
 <a id="DLM3361706"></a>
 
-#### [Tuberculosis Regulations 1951](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1951/290-tuberculosis-regulations-1951.md) (SR 1951/290)
+#### Tuberculosis Regulations 1951 (SR 1951/290)
 
 [Regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1951/290-tuberculosis-regulations-1951.md): omit “summary”.
 
 <a id="DLM3361707"></a>
 
-#### [Valuers Regulations 1949](../../../secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md#DLM3902) (SR 1949/25)
+#### Valuers Regulations 1949 (SR 1949/25)
 
 [Regulation 28(2)](../../../secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md#DLM3947): omit “summary”.
 
 <a id="DLM3361708"></a>
 
-#### [Waiheke Road District Foreshore Licence Order 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1962/63-waiheke-road-district-foreshore-licence-order-1962.md) (SR 1962/63)
+#### Waiheke Road District Foreshore Licence Order 1962 (SR 1962/63)
 
 [Clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1962/63-waiheke-road-district-foreshore-licence-order-1962.md): omit “summary”.
 
 <a id="DLM3361709"></a>
 
-#### [War Pensions Regulations 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md) (SR 1956/7)
+#### War Pensions Regulations 1956 (SR 1956/7)
 
 [Regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1956/7-war-pensions-regulations-1956-reprint.md): omit “summary”.
 
 <a id="DLM3361710"></a>
 
-#### [Weights and Measures Regulations 1999](../../../secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md#DLM301527) (SR 1999/373)
+#### Weights and Measures Regulations 1999 (SR 1999/373)
 
 [Regulation 7(2)](../../../secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md#DLM301813): omit “summary”.
 
@@ -16821,43 +16820,43 @@ Schedule, paragraph 2: omit “An information \[*or* charge\] has been laid” a
 
 <a id="DLM3361711"></a>
 
-#### [Westland National Park Bylaws 1981](../../../secondary-legislation/pco-drafted/1981/71-westland-national-park-bylaws-1981.md#DLM74188) (SR 1981/71)
+#### Westland National Park Bylaws 1981 (SR 1981/71)
 
 [Bylaw 16](../../../secondary-legislation/pco-drafted/1981/71-westland-national-park-bylaws-1981.md#DLM74329): omit “summary”.
 
 <a id="DLM3361712"></a>
 
-#### [Whangamata Foreshore Licence Order 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/53-whangamata-foreshore-licence-order-1960.md) (SR 1960/53)
+#### Whangamata Foreshore Licence Order 1960 (SR 1960/53)
 
 [Clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1960/53-whangamata-foreshore-licence-order-1960.md): omit “summary”.
 
 <a id="DLM3361713"></a>
 
-#### [Whanganui National Park Bylaws 1993](../../../secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md#DLM183202) (SR 1993/342)
+#### Whanganui National Park Bylaws 1993 (SR 1993/342)
 
 [Bylaw 7](../../../secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md#DLM183230): omit “summary”.
 
 <a id="DLM3361714"></a>
 
-#### [Whitebait Fishing Regulations 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md) (SR 1994/65)
+#### Whitebait Fishing Regulations 1994 (SR 1994/65)
 
 [Regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md): omit “summary”.
 
 <a id="DLM3361715"></a>
 
-#### [Whitebait Fishing (West Coast) Regulations 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) (SR 1994/66)
+#### Whitebait Fishing (West Coast) Regulations 1994 (SR 1994/66)
 
 [Regulation 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md): omit “summary”.
 
 <a id="DLM3361716"></a>
 
-#### [Wildlife (Farming of Unprotected Wildlife) Regulations 1985](../../../secondary-legislation/pco-drafted/1985/201-wildlife-farming-of-unprotected-wildlife-regulations-1985.md#DLM101554) (SR 1985/201)
+#### Wildlife (Farming of Unprotected Wildlife) Regulations 1985 (SR 1985/201)
 
 [Regulation 25](../../../secondary-legislation/pco-drafted/1985/201-wildlife-farming-of-unprotected-wildlife-regulations-1985.md#DLM102103): omit “summary”.
 
 <a id="DLM3361717"></a>
 
-#### [Wildlife Regulations 1955](../../../secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md#DLM8734) (SR 1955/28)
+#### Wildlife Regulations 1955 (SR 1955/28)
 
 [Regulation 44](../../../secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md#DLM8951): omit “summary”.
 
@@ -16885,6 +16884,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Maritime Crimes Amendment Act 2017 (2017 No 49): [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210)
+
+Land Transport Amendment Act 2017 (2017 No 34): [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
