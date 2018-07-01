@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 1 July 2018
 
 Michael Hardie Boys, Governor-General
 
@@ -157,7 +157,9 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
     - (A) the total of all amounts received by the student under merit grants:
     - (B) $750; or
   - (vii) any student loan, as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, received by the student; and
-- (d) does not include any amount received by way of family tax credit under the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300); and
+- (d) does not include any amount received by way of any tax credit under—
+  - (i) [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) of the Income Tax Act 2007; or
+  - (ii) [subpart MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
 - (e) does not include income from work that is a pre-requisite to a course
 
 **programme** has the meaning set out in [regulation 2A](#DLM4733403)
@@ -214,7 +216,9 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
     - (A) the total of all amounts received by the spouse or partner under merit grants:
     - (B) $750; or
   - (v) any student loan, as defined in [section 4(1)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, received by the spouse or partner; and
-- (d) does not include any amount received by way of family tax credit under the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300); and
+- (d) does not include any amount received by way of any tax credit under—
+  - (i) [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) of the Income Tax Act 2007; or
+  - (ii) [subpart MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
 - (e) does not include income from work that is a pre-requisite to a course
 
 **spouse**, in relation to an applicant, means a person who is legally married to that applicant if—
@@ -293,8 +297,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **personal income** paragraph (c)(iii): amended, on 7 October 2004, by [regulation 3(1)(c)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **personal income** paragraph (c)(v): amended, on 7 October 2004, by [regulation 3(1)(d)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **personal income** paragraph (c)(vii): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Regulation 2(1) **personal income** paragraph (d): amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Regulation 2(1) **personal income** paragraph (d): amended (with effect on 1 April 2007), on 19 December 2007, by [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 2(1) **personal income** paragraph (d): replaced, on 1 July 2018, by [regulation 5(1)](../2018/24-student-allowances-amendment-regulations-2018.md#LMS12626) of the Student Allowances Amendment Regulations 2018 (LI 2018/24).
 - Regulation 2(1) **programme**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **recognised course of study** paragraph (b)(ii): amended, on 28 September 2006, by [regulation 5(1)](../2006/270-student-allowances-amendment-regulations-no-2-2006.md#DLM407802) of the Student Allowances Amendment Regulations (No 2) 2006 (SR 2006/270).
 - Regulation 2(1) **recognised programme** paragraph (a): amended, on 28 September 2006, by [regulation 5(2)](../2006/270-student-allowances-amendment-regulations-no-2-2006.md#DLM407802) of the Student Allowances Amendment Regulations (No 2) 2006 (SR 2006/270).
@@ -318,8 +321,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(iv)(A): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(v): amended, on 1 April 2012, by [section 224](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180447) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(v): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 2(1) **spousal or partner's income** paragraph (d): amended, on 1 September 2013, by [regulation 4](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499208) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
-- Regulation 2(1) **spousal or partner's income** paragraph (d): amended (with effect on 1 April 2007), on 19 December 2007, by [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Regulation 2(1) **spousal or partner's income** paragraph (d): replaced, on 1 July 2018, by [regulation 5(2)](../2018/24-student-allowances-amendment-regulations-2018.md#LMS12626) of the Student Allowances Amendment Regulations 2018 (LI 2018/24).
 - Regulation 2(1) **spouse**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(5)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
@@ -2157,8 +2159,6 @@ Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-
 [Student Allowances Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) (SR 2009/22)
 
 [Student Allowances Amendment Regulations (No 2) 2008](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486400) (SR 2008/282)
-
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 305](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172353)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
 
