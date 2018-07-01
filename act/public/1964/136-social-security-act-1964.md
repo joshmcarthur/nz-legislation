@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 1 July 2018
 
 **Assent:** 4 December 1964
 
@@ -138,6 +138,7 @@ Every person exercising or performing a function, duty or power under this Act m
   - (ii) *\[Repealed\]*
   - (iia) an incentive payment, a youth payment, and a young parent payment:
   - (iii) an accommodation supplement payable under [section 61EA](#DLM362856):
+  - (iiia) a winter energy payment:
   - (iv) a child disability allowance under [section 39A](#DLM361659):
   - (iva) childcare assistance payable under [section 61GA](#DLM362956):
   - (ivb) temporary additional support payable under [section 61G](#DLM362924):
@@ -199,7 +200,8 @@ Every person exercising or performing a function, duty or power under this Act m
   - (ii) to whom [section 361](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154309) of that Act applies; and
   - (iii) who, under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act, is placed in the charge of the person:
 - (d) for the purposes only of [Schedules 3](#DLM366364), [3A](#DLM5494605), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), [17](#DLM366684), [18](#DLM366918), and [26](#DLM367410), does not include a child in respect of whom an orphan's benefit or an unsupported child's benefit is being paid:
-- (e) does not include a child in respect of whom a young parent payment is being paid except in relation to that child's parent or step-parent
+- (e) does not include a child in respect of whom a young parent payment is being paid except in relation to that child's parent or step-parent:
+- (f) for the purposes of clause 1(a) and (b) of [Schedule 18A](#LMS59395) (rates of winter energy payment), has the meaning given to it by clause 2 of Schedule 18A
 
 **disability services** has the same meaning as disability support services in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
@@ -308,7 +310,7 @@ and used for paying or reimbursing those costs
     - (B) to pay any essential costs arising as a consequence of the applicant's health or disability (being costs arising from the contingency in respect of which the payment was made) to the extent that assistance towards those costs is not available under this Act or any other Act:
   - (xvi) any income-related rent within the meaning of the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427):
   - (xvii) any specified item or amount of income, or income from a specified source, that is declared not to be income for the purposes of this Act by regulations made under [section 132](#DLM365893):
-  - (xviii) any tax credit or amount received under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976
+  - (xviii) any tax credit or amount received under [subparts MA to MG](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or under Part 11A of the Income Tax Act 1976
 
 **income-related insurance payment**, in relation to a person, means a payment, or the value of any credit or service, that, in the opinion of the chief executive, having regard to the matters specified in subsection (4), is—
 
@@ -501,6 +503,8 @@ and used for paying or reimbursing those costs
 
 **veteran's pension** means a veteran's pension payable under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014
 
+**winter energy payment** means a winter energy payment payable under [Part 1KA](#LMS59330)
+
 **work test**, in relation to a person, means the person's obligations under [section 102A(1)](#DLM365297); and **work test obligations** has a corresponding meaning
 
 **work-test couple rate**—
@@ -632,6 +636,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **benefit** paragraph (b)(ii): repealed, on 2 September 2013, by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 3(1) **benefit** paragraph (b)(iia): inserted, on 20 August 2012, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **benefit** paragraph (b)(iii): replaced, on 1 July 1993, by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 3(1) **benefit** paragraph (b)(iiia): inserted, on 1 July 2018, by [section 60(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512425) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) **benefit** paragraph (b)(iv): replaced, on 1 September 1998, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) **benefit** paragraph (b)(iva): inserted, on 4 October 2004, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 3(1) **benefit** paragraph (b)(ivb): inserted, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -665,6 +670,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **dependent child** paragraph (d): amended, on 15 July 2013, by [section 81(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **dependent child** paragraph (d): amended, on 20 August 2012, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **dependent child** paragraph (e): inserted, on 20 August 2012, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) **dependent child** paragraph (f): inserted, on 1 July 2018, by [section 60(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512425) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) **Director-General**: repealed, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) **disability services**: replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 3(1) **district health board**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -730,6 +736,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **income** paragraph (f)(xvi): amended, on 1 July 2006, by [section 5(2)(h)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 3(1) **income** paragraph (f)(xvii): inserted, on 26 September 2002, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) **income** paragraph (f)(xviii): inserted, on 4 June 2004, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 3(1) **income** paragraph (f)(xviii): amended, on 1 July 2018, by [section 42](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512393) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) **income** paragraph (f)(xviii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **income-related insurance payment**: inserted, on 2 October 1994, by [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/86-social-security-amendment-act-1994.md) of the Social Security Amendment Act 1994 (1994 No 86).
 - Section 3(1) **income-related insurance payment**: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -835,6 +842,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **union**: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) **veteran's pension**: replaced, on 15 April 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 3(1) **veteran’s pension**: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 3(1) **winter energy payment**: inserted, on 1 July 2018, by [section 60(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512425) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 3(1) **work preparation exercise**: repealed, on 15 July 2013, by [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **work test**: replaced, on 1 October 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/94-social-security-work-test-amendment-act-1998.md) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 3(1) **work test**: amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -949,6 +957,7 @@ and used for paying or reimbursing those costs
 | Social Security Amendment Act (No 2) 2015 | [Part 4](#DLM6807005) |
 | Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 | [Part 5](#DLM4686044) |
 | Families Package (Income Tax and Benefits) Act 2017, Part 2, subpart 3 | [Part 6](#LMS2976) |
+| Families Package (Income Tax and Benefits) Act 2017, Part 2, subpart 1 | [Part 7](#LMS59400) |
 
 <details><summary>Amendment history</summary>
 
@@ -3087,6 +3096,20 @@ The rate of the orphan's benefit and the rate of the unsupported child's benefit
 
 - Section 29A: inserted, on 1 October 1990, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/74-social-security-amendment-act-no-2-1990.md) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
 - Section 29A: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+
+</details>
+
+<a id="LMS59625"></a>
+
+#### 29B Clothing allowance for orphans and unsupported children
+
+(1) This section applies if, under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989, the rates of payment to persons or organisations in whose charge a child or young person is placed under [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act include a clothing allowance.
+
+(2) A person who receives an orphan’s or unsupported child’s benefit in respect of a child is entitled to receive a clothing allowance for that child in the same amount or at the same rate as the clothing allowance referred to in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 29B: inserted, on 1 July 2018, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/58-social-security-clothing-allowances-for-orphans-and-unsupported-children.md) of the Social Security (Clothing Allowances for Orphans and Unsupported Children) Amendment Act 2015 (2015 No 58).
 
 </details>
 
@@ -5792,6 +5815,144 @@ shall be deemed to be $1 a week of income.
 
 *\[Repealed\]*
 
+<a id="LMS59330"></a>
+
+## Part 1KA Winter energy payment
+
+<details><summary>Amendment history</summary>
+
+- Part 1KA: inserted, on 1 July 2018, by [section 61](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512430) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS59318"></a>
+
+#### 61FE Winter energy payment: purpose
+
+The purpose of the winter energy payment is to provide targeted financial assistance to help certain people meet their household heating costs during the winter period.
+
+<details><summary>Amendment history</summary>
+
+- Section 61FE: inserted, on 1 July 2018, by [section 61](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512430) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS59325"></a>
+
+#### 61FF Winter energy payment: interpretation
+
+In this Part and [Schedule 18A](#LMS59395), unless the context otherwise requires,—
+
+**qualifying benefit** means—
+
+- (a) a main benefit under this Act; or
+- (b) New Zealand superannuation; or
+- (c) veteran’s pension
+
+**relevant payment date**, for a person who is receiving a qualifying benefit (or a portion of it), either as the person granted that benefit or as the spouse or partner of that person, for 1 or more days during the winter period, means the date on which the person is paid a weekly or fortnightly instalment of the person’s qualifying benefit (or a portion of it) for those days
+
+**winter period**, for a calendar year, means the 22-week period starting on 1 May.
+
+<details><summary>Amendment history</summary>
+
+- Section 61FF: inserted, on 1 July 2018, by [section 61](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512430) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS59326"></a>
+
+#### 61FG Winter energy payment: eligibility requirements
+
+(1) A person is entitled to a winter energy payment for 1 or more days during the winter period if, for those days,—
+
+- (a) the person is receiving a qualifying benefit (or a portion of it), either as the person granted that benefit or as the spouse or partner of that person; and
+- (b) the qualifying benefit (or a portion of it) is payable to the person; and
+- (c) the person is not disqualified under subsection (2).
+
+(2) However, the person is not entitled to a winter energy payment for 1 or more days during the winter period if, for those days,—
+
+- (a) the qualifying benefit is payable at a rate prescribed in respect of a person who is married or in a civil union or in a de facto relationship, and the chief executive has determined under subsection (3) that the person’s spouse or partner is entitled to a winter energy payment; or
+- (b) the rate of the person’s qualifying benefit is required by [section 75(3)](#DLM363920) to be reduced to the rate payable to long-term hospital patients, and the payment has been reviewed under [section 81(1)](#DLM364431) and terminated under section 81(5); or
+- (c) the person is receiving long-term residential care in a hospital or rest home, and that care is funded, in whole or in part, under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
+- (d) the person is receiving residential care services, and those services are funded, in whole or in part, under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
+- (e) the person has made, and not revoked, an election not to receive the payment (*see* [section 61FH](#LMS59327)).
+
+(3) If the qualifying benefit is payable at a rate prescribed in respect of a person who is married or in a civil union or in a de facto relationship, the chief executive must determine which 1 of the spouses or partners is (as only 1 of them can be) entitled to a winter energy payment.
+
+<details><summary>Amendment history</summary>
+
+- Section 61FG: inserted, on 1 July 2018, by [section 61](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512430) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS59327"></a>
+
+#### 61FH Winter energy payment: election not to receive
+
+(1) A person entitled to a winter energy payment may make an election not to receive the payment.
+
+(2) If the payment would be payable at a rate prescribed in respect of a person who is married or in a civil union or in a de facto relationship, the chief executive must be satisfied that the election has been made by both spouses or partners.
+
+(3) The election must be made, and may be revoked, in a form and manner approved by the chief executive.
+
+(4) Unless it is revoked, the election stops the person from being entitled to the payment for any days after the election is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 61FH: inserted, on 1 July 2018, by [section 61](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512430) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS59328"></a>
+
+#### 61FI Winter energy payment: instalments, rates, and payment
+
+(1) A winter energy payment is payable,—
+
+- (a) if the person’s qualifying benefit is a main benefit under this Act, in 22 weekly instalments; or
+- (b) if the person’s qualifying benefit is New Zealand superannuation or a veteran’s pension, in 11 fortnightly instalments.
+
+(2) The amount of an instalment is ascertained by dividing the appropriate rate per winter period set out in [Schedule 18A](#LMS59395),—
+
+- (a) for recipients of a main benefit under this Act, by 22; or
+- (b) for recipients of New Zealand superannuation or a veteran’s pension, by 11.
+
+(3) However, the amount ascertained under subsection (2) must be rounded up to the nearest whole cent, and then reduced to reflect any 1 or more days of the week or fortnight covered by the instalment that are days for which—
+
+- (a) the person is not entitled to the payment; or
+- (b) the payment is not payable (for example, under [section 61FJ](#LMS59329)).
+
+(4) An instalment must be paid on the relevant payment date.
+
+(5) The winter energy payment must not be paid in advance.
+
+(6) This section overrides [sections 11D](#DLM1001034), [80](#DLM364308), and [82(1), (2), and (6)](#DLM364441).
+
+<details><summary>Amendment history</summary>
+
+- Section 61FI: inserted, on 1 July 2018, by [section 61](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512430) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS59329"></a>
+
+#### 61FJ Winter energy payment: effect of absence of beneficiary from New Zealand
+
+(1) The winter energy payment is not payable for 1 or more days while a beneficiary is absent from New Zealand unless it is so payable under subsection (2).
+
+(2) The winter energy payment is payable to a beneficiary for 1 or more days during any 1 or more absences of the beneficiary from New Zealand so long as each such absence is equal to or shorter than 4 weeks during the winter period and—
+
+- (a) the payment would, but for those 1 or more absences, be payable to the beneficiary; and
+- (b) the chief executive is satisfied that the 1 or more absences do not affect the beneficiary’s eligibility for the payment under [section 61FG](#LMS59326).
+
+(3) [Section 77](#DLM363974) does not apply to the winter energy payment.
+
+<details><summary>Amendment history</summary>
+
+- Section 61FJ: inserted, on 1 July 2018, by [section 61](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512430) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
 <a id="DLM5468374"></a>
 
 ## Part 1L Temporary additional support
@@ -5851,11 +6012,12 @@ shall be deemed to be $1 a week of income.
 
 **standard costs** has the same meaning as in [section 132AB(1)(b)](#DLM365896)
 
-**tax credit** means a credit of tax or amount received under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994.
+**tax credit** means a credit of tax or amount received under [subparts MA to MG](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994.
 
 <details><summary>Amendment history</summary>
 
 - Section 61G: replaced, on 1 April 2006, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61G(7) **tax credit**: amended, on 1 July 2018, by [section 43](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512394) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 61G(7) **tax credit**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -5918,7 +6080,7 @@ shall be deemed to be $1 a week of income.
 - (b) amend the definitions, in [section 3(1)](#DLM359124), of the terms Income Test 1, Income Test 2, Income Test 3, and Income Test 4; and
 - (c) *\[Repealed\]*
 - (ca) amend [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; and
-- (d) amend [Schedules 3](#DLM366364), [3A](#DLM5494605), [16](#DLM366671), and [31](#DLM367714), and [Schedules 4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [18](#DLM366918), [19](#DLM367136), [22](#DLM367163), [23](#DLM367400), [26](#DLM367410), [27](#DLM3313169), and [28](#DLM367486)—
+- (d) amend [Schedules 3](#DLM366364), [3A](#DLM5494605), [16](#DLM366671), and [31](#DLM367714), and [Schedules 4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [18](#DLM366918), [18A](#LMS59395), [19](#DLM367136), [22](#DLM367163), [23](#DLM367400), [26](#DLM367410), [27](#DLM3313169), and [28](#DLM367486)—
 
 by increasing the amount of any benefit, allowance, lump sum payment, subsidy rate, maximum amount of any component, maximum amount of supplements, asset limit, income limit, income exemption, maximum amount of advance, cash assets test, benefit stand down income test, or annual or weekly income test (but not the rate of diminution of any benefit or allowance) set out in those sections and those schedules, and by decreasing the amount of any average regional rental.
 
@@ -5950,6 +6112,7 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 - Section 61H(1)(ca): inserted, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 61H(1)(ca): amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 61H(1)(d): replaced, on 1 February 1999, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61H(1)(d): amended, on 1 July 2018, by [section 62](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512444) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 61H(1)(d): amended, on 15 July 2013, by [section 81(3)](#DLM364431) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61H(1)(d): amended, on 15 July 2013, by [section 95(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61H(1)(d): amended, on 4 June 2004, by [section 12(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -7164,7 +7327,7 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 
 Notwithstanding anything to the contrary in this Act,—
 
-- (a) no person is entitled to receive more than 1 benefit in his or her own right, except as provided in [sections 39D](#DLM361675), [61EA](#DLM362856), [61G](#DLM362924), [61GA](#DLM362956), and [69C](#DLM363196), and [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004:
+- (a) no person is entitled to receive more than 1 benefit in his or her own right, except as provided in [sections 39D](#DLM361675), [61EA](#DLM362856), [61FG](#LMS59326), [61G](#DLM362924), [61GA](#DLM362956), and [69C](#DLM363196), and [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004:
 - (b) no person who is granted a pension or allowance under the [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) or in respect of whom such a pension or allowance is payable, other than—
   - (i) a pension or allowance granted to that person by reason of his own disablement; or
   - (ia) a pension or payment granted under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of that Act; or
@@ -7184,6 +7347,7 @@ Notwithstanding anything to the contrary in this Act,—
 - Section 72 heading: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 72: amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 72(a): replaced, on 3 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
+- Section 72(a): amended, on 1 July 2018, by [section 63](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512445) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 72(a): amended, on 7 July 2010, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 72(a): amended, on 17 November 2000, by [section 7(1)](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57867) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 72(b): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
@@ -8308,6 +8472,11 @@ and for that purpose may require the beneficiary or his or her spouse or partner
 - (a) cancel that benefit on the stated eligibility ground; and
 - (b) grant that benefit instead on the other eligibility ground commencing from the date of cancellation.
 
+(5) The chief executive may terminate a winter energy payment if satisfied, after reviewing the payment under subsection (1), that—
+
+- (a) the rate of the beneficiary’s qualifying benefit (under [section 61FG(1)(a)](#LMS59326)) is required by [section 75(3)](#DLM363920) to be reduced to the rate payable to long-term hospital patients (even if a higher rate is paid under section 75(4)); and
+- (b) continuing the payment is not consistent with the purpose stated in [section 61FE](#LMS59318).
+
 <details><summary>Amendment history</summary>
 
 - Section 81: replaced, on 1 April 1990, by [section 37(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (1990 No 26).
@@ -8319,6 +8488,7 @@ and for that purpose may require the beneficiary or his or her spouse or partner
 - Section 81(3): inserted, on 1 March 1991, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/1-social-security-amendment-act-1991.md) of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 81(3): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 81(4): inserted, on 15 July 2013, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 81(5): inserted, on 1 July 2018, by [section 64](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512446) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -8330,7 +8500,7 @@ and for that purpose may require the beneficiary or his or her spouse or partner
 
 (2) The amount of a weekly instalment of a benefit that is payable at an annual rate shall be ascertained by dividing the annual rate by 52.
 
-(2A) The following benefits are paid in respect of a 7-day week: sole parent support, a youth payment, a young parent payment, a supported living payment, an emergency benefit, and jobseeker support.
+(2A) The following benefits are paid in respect of a 7-day week: sole parent support, a youth payment, a young parent payment, a supported living payment, an emergency benefit, jobseeker support, and a winter energy payment.
 
 (3) Except as otherwise provided in this Act, every instalment of a benefit shall be paid to or on account of the beneficiary personally:
 
@@ -8413,11 +8583,11 @@ and every instalment of the benefit may be paid by the chief executive into such
 - Section 82(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(1): amended, on 17 September 1997, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 82(2A): inserted, on 2 July 2007, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 82(2A): amended, on 1 July 2018, by [section 65](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512447) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 82(2A): amended, on 15 July 2013, by [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 82(2A): amended, on 15 July 2013, by [section 85(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 82(2A): amended, on 15 July 2013, by [section 96(1)(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 82(2A): amended, on 15 July 2013, by [section 113(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 82(2A): amended, on 15 July 2013, by [section 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 82(2A): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 82(3): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 82(3) proviso: amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -14075,18 +14245,18 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| 1 | (a) | In respect of a child aged 14 years or over | $209.52 a week |
-|  | (b) | In respect of a child aged over 10 years and under 14 years | $191.64 a week |
-|  | (c) | In respect of a child aged over 5 years and under 10 years | $173.68 a week |
-|  | (d) | In respect of a child aged under 5 years | $149.66 a week |
+| 1 | (a) | In respect of a child aged 14 years or over | $229.83 a week |
+|  | (b) | In respect of a child aged over 10 years and under 14 years | $211.95 a week |
+|  | (c) | In respect of a child aged over 5 years and under 10 years | $193.99 a week |
+|  | (d) | In respect of a child aged under 5 years | $169.97 a week |
 | 2 |  | The amount specified in clause 1 of this schedule shall be diminished by $1 for every complete $1 of the annual income of the child (other than personal earnings of the child) in excess of 50% of the appropriate amount specified under that clause. |  |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 clause 1(a): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
-- Schedule 4 clause 1(b): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
-- Schedule 4 clause 1(c): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
-- Schedule 4 clause 1(d): amended, on 1 April 2018 (applying to benefits payable on and after that date), by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md) of the Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19).
+- Schedule 4 clause 1(a): amended, on 1 July 2018 (as in force immediately before this date), by [section 70(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512453) (see [section 70(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512453) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Schedule 4 clause 1(b): amended, on 1 July 2018 (as in force immediately before this date), by [section 70(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512453) (see [section 70(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512453) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Schedule 4 clause 1(c): amended, on 1 July 2018 (as in force immediately before this date), by [section 70(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512453) (see [section 70(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512453) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Schedule 4 clause 1(d): amended, on 1 July 2018 (as in force immediately before this date), by [section 70(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512453) (see [section 70(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512453) for application) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -14964,6 +15134,34 @@ In determining the base rate in relation to a person in respect of any period th
 
 *\[Repealed\]*
 
+<a id="LMS59395"></a>
+
+## Schedule 18A Rates of winter energy payment
+
+[ss 61FF](#LMS59325), [61FI](#LMS59328)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 18A: inserted, on 1 July 2018, by [section 66](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512448) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+|  |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| 1 | The rates of winter energy payment are as follows: |  |  |  |
+|  | (a) | to a person who is single and has no dependent children |  | $450 per winter period |
+|  | (b) | to a person who is single and has 1 or more dependent children |  | $700 per winter period |
+|  | (c) | to a person who is married, in a civil union, or in a de facto relationship, and who is the 1 spouse or partner who is entitled under [section 61FG(3)](#LMS59326) |  | $700 per winter period |
+|  |  |  |  |  |
+| 2 | For the purposes of clause 1(a) and (b), **dependent child**, in relation to a person, means any other person who— |  |  |  |
+|  | (a) | is a child— |  |  |
+|  |  | (i) | whose care is primarily the responsibility of the person; and |  |
+|  |  | (ii) | who is being maintained as a member of that person’s family; and |  |
+|  |  | (iii) | who is financially dependent on that person; and |  |
+|  | (b) | may be, but need not be, a child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989; and |  |  |
+|  | (c) | may be, but need not be, a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid; and |  |  |
+|  | (d) | is not a child in respect of whom a young parent payment is being paid in relation to a person who is not the child’s parent or step-parent. |  |  |
+
 <a id="DLM367136"></a>
 
 ## Schedule 19 Rates of child disability allowance and disability allowance
@@ -15168,13 +15366,13 @@ In determining the base rate in relation to a person in respect of any period th
 
 (1) This clause specifies the applicable asset thresholds that apply annually for the year 1 July 2012 to 30 June 2013 and for all later years beginning on 1 July.
 
-(2) Threshold A is $224,654 and applies to every resident assessed as requiring care—
+(2) Threshold A is $227,125 and applies to every resident assessed as requiring care—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a resident assessed as requiring care; or
 - (c) whose spouse or partner is not a resident assessed as requiring care but who has elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her rather than Threshold B.
 
-(3) Threshold B is $123,025 and applies to every resident assessed as requiring care—
+(3) Threshold B is $124,379 and applies to every resident assessed as requiring care—
 
 - (a) whose spouse or partner is not a resident assessed as requiring care; and
 - (b) who has not elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her.
@@ -15182,8 +15380,8 @@ In determining the base rate in relation to a person in respect of any period th
 <details><summary>Amendment history</summary>
 
 - Schedule 27 clause 1: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
-- Schedule 27 clause 1(2): amended, on 1 July 2017, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
-- Schedule 27 clause 1(3): amended, on 1 July 2017, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
+- Schedule 27 clause 1(2): amended, on 1 July 2018, by [regulation 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/78-social-security-long-term-residential-care-amendment-regulations-no-2-2018.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2018 (LI 2018/78).
+- Schedule 27 clause 1(3): amended, on 1 July 2018, by [regulation 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/78-social-security-long-term-residential-care-amendment-regulations-no-2-2018.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2018 (LI 2018/78).
 
 </details>
 
@@ -15285,9 +15483,9 @@ but does not include the following:
 
 **income-from-assets exemption** means the amount of income derived from assets each year not exceeding the following (or such other amount or amounts as may be prescribed by regulations made under [section 155](#DLM366354)):
 
-- (a) $982, if the person is single; or
-- (b) $1,964, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $2,946, if the person's spouse or partner is not a resident assessed as requiring care.
+- (a) $992, if the person is single; or
+- (b) $1,983, if the person's spouse or partner is a resident assessed as requiring care; or
+- (c) $2,975, if the person's spouse or partner is not a resident assessed as requiring care.
 
 <details><summary>Amendment history</summary>
 
@@ -15297,9 +15495,9 @@ but does not include the following:
 - Schedule 27 clause 5 **income** paragraph (e): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 clause 5 **income** paragraph (i): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 clause 5 **income-from-assets exemption**: replaced, on 22 November 2006, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2017, by [regulation 3(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
-- Schedule 27 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2017, by [regulation 3(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
-- Schedule 27 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2017, by [regulation 3(c)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017 (LI 2017/96).
+- Schedule 27 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2018, by [regulation 3(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/78-social-security-long-term-residential-care-amendment-regulations-no-2-2018.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2018 (LI 2018/78).
+- Schedule 27 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2018, by [regulation 3(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/78-social-security-long-term-residential-care-amendment-regulations-no-2-2018.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2018 (LI 2018/78).
+- Schedule 27 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2018, by [regulation 3(c)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/78-social-security-long-term-residential-care-amendment-regulations-no-2-2018.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2018 (LI 2018/78).
 - Schedule 27 clause 5 **personal allowance**: repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 </details>
@@ -16414,6 +16612,45 @@ Nothing in [section 74AA(1)(c)](#DLM363796) (as replaced on 15 July 2013) applie
 - (b) the [Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) (the **order**).
 
 (2) Despite the amendments, the area alterations made by the order continue, and continue to commence as provided in clause 2 of the order.
+
+<a id="LMS59400"></a>
+
+## Part 7 Families Package (Income Tax and Benefits) Act 2017: winter energy payment
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 Part 7: inserted, on 1 July 2018, by [section 67](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512449) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
+
+<a id="LMS59397"></a>
+
+#### 29 Eligibility based on qualifying benefit
+
+(1) This clause applies to a person who, on or after 1 July 2018, is receiving a qualifying benefit (or a portion of it), either as the person granted that benefit or as the spouse or partner of that person.
+
+(2) [Section 61FG(1)(a)](#LMS59326) applies to the person regardless of whether—
+
+- (a) the person’s, or the person’s spouse’s or partner’s, entitlement to that benefit arose before, on, or after 1 July 2018:
+- (b) the person, or the person’s spouse or partner, was granted that benefit before, on, or after 1 July 2018:
+- (c) the person, or the person’s spouse or partner, started receiving that benefit (or a portion of it) before, on, or after 1 July 2018.
+
+<a id="LMS59399"></a>
+
+#### 30 Special winter period, instalments, and rates for 2018
+
+(1) For the purposes of [Part 1KA](#LMS59330) and [Schedule 18A](#LMS59395), **winter period**, for the 2018 calendar year, means (despite [section 61FF](#LMS59325)) the 13-week period starting on 1 July.
+
+(2) For the 2018 calendar year,—
+
+- (a) “22 weekly instalments” in [section 61FI(1)(a)](#LMS59328) must be read as “13 weekly instalments”; and
+- (b) “11 fortnightly instalments” in [section 61FI(1)(b)](#LMS59328) must be read as “6 fortnightly instalments”; and
+- (c) “by 22” in [section 61FI(2)(a)](#LMS59328) must be read as “by 13”; and
+- (d) “by 11” in [section 61FI(2)(b)](#LMS59328) must be read as “by 6”; and
+- (e) “\$450 per winter period” in clause 1(a) of [Schedule 18A](#LMS59395) must be read as “\$265.91 per winter period”; and
+- (f) “\$700 per winter period” in clause 1(b) and (c) of [Schedule 18A](#LMS59395) must be read as “\$413.64 per winter period”.
+
+(3) An order made under [section 61H(1)](#DLM362960) may increase the rates per winter period (for the 2018 calendar year) set out in subclause (2)(e) and (f).
 
 **Social Security Amendment Act 1972**
 
@@ -17708,15 +17945,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2018 (LI 2018/78): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/78-social-security-long-term-residential-care-amendment-regulations-no-2-2018.md)
+
 Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19): [clauses 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md), [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md), [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/19-social-security-rates-of-benefits-and-allowances-order-2018.md)
 
-Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): Part 2 [subparts 3](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512454), [4](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512462)
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): Part 1 [sections 42](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512393), [43](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512394), [Part 2](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512422)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 [Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) (LI 2017/133)
-
-[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/96-social-security-long-term-residential-care-amendment-regulations-no-2-2017.md) (LI 2017/96)
 
 Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
@@ -17743,6 +17980,8 @@ Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-st
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): Part 2 [subpart 3](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222926)
+
+[Social Security (Clothing Allowances for Orphans and Unsupported Children) Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/58-social-security-clothing-allowances-for-orphans-and-unsupported-children.md) (2015 No 58)
 
 [Social Security Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) (2015 No 41)
 
