@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2018-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 March 2018
+**Version as at:** 1 July 2018
 
 **Assent:** 24 October 1957
 
@@ -68,6 +68,7 @@ Title
   - (i) an orphan's benefit payable under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
   - (ii) an unsupported child's benefit payable under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
   - (iii) a child disability allowance payable under [section 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
+  - (iiia) a winter energy payment payable under [Part 1KA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
   - (iv) temporary additional support under [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act or a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004; or
   - (v) a disability allowance payable under [section 69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act
 
@@ -114,8 +115,8 @@ Title
 - (jba) [section 82](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966549) of the Outer Space and High-altitude Activities Act 2017; or
 - (jc) [section 153](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888415) of the Fire and Emergency New Zealand Act 2017; or
 - (jca) [section 219](../2014/32-food-act-2014.md#DLM2996333) of the Food Act 2014; or
-- (jd) section 125B of the Animal Products Act 1999; or
-- (je) section 96B of the Wine Act 2003; or
+- (jd) [section 125B](../1999/93-animal-products-act-1999.md#LMS19233) of the Animal Products Act 1999; or
+- (je) [section 96B](../2003/114-wine-act-2003.md#LMS20118) of the Wine Act 2003; or
 - (k) any provision of any other Act providing for the use of the infringement notice procedure under [section 21](#DLM311346)
 
 **infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
@@ -130,6 +131,7 @@ Title
 
 - Section 2(1) **bank**: inserted, on 1 November 1998, by [section 2](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428844) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 2(1) **benefit**: inserted, on 1 November 1998, by [section 2](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428844) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 2(1) **benefit** paragraph (b)(iiia): inserted, on 1 July 2018, by [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 2(1) **benefit** paragraph (b)(iv): replaced, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 2(1) **committal for trial**: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) **constable**: replaced, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
@@ -7528,6 +7530,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Food Safety Law Reform Act 2018 (2018 No 3): [section 253](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
+
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
