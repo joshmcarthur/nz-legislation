@@ -10,13 +10,19 @@ gazetted: "2017-07-27"
 
 # Local Government Members (2017/18) (Local Authorities) Determination 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/167/en/2018-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/167/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2018
+**Version as at:** 1 July 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Local Government Members (2017/18) (Local Authorities) Determination 2017: expired, on the close of 30 June 2018, by [clause 3](#DLM7359882).
+
+</details>
 
 Pursuant to [clause 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) of Schedule 7 of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority, after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule, makes the following determination (to which is appended an explanatory memorandum).
 
@@ -2928,3 +2934,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Local Government Members (2017/18) (Local Authorities) Amendment Determination 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/14-local-government-members-2017-18-local-authorities-amendment-determination-2018.md) (LI 2018/14)
 
 [Local Government Members (2017/18) (Local Authorities) Amendment Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/278-local-government-members-2017-18-local-authorities-amendment-determination-2017.md) (LI 2017/278)
+
+Local Government Members (2017/18) (Local Authorities) Determination 2017 (LI 2017/167): [clause 3](#DLM7359882)
