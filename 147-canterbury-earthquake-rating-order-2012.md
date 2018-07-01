@@ -10,9 +10,9 @@ gazetted: "2012-06-21"
 
 # Canterbury Earthquake (Rating) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/147/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/147/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2016
+**Version as at:** 1 July 2018
 
 Jerry Mateparae, Governor-General
 
@@ -30,11 +30,11 @@ This order is administered by the Department of Internal Affairs.
 
 <details><summary>Amendment history</summary>
 
-- Canterbury Earthquake (Rating) Order 2012: revoked, on 31 March 2016, by clause 3, and continued, on and from 19 April 2016, by [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+- Canterbury Earthquake (Rating) Order 2012: revoked, on 1 July 2018, by [clause 3](#DLM4502949).
 
 </details>
 
-Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
+Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the relevant Minister, made after taking into account the purposes of the Act and having had regard to the recommendations of the Canterbury Earthquake Recovery Review Panel.
@@ -195,4 +195,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356)
 
-Canterbury Earthquake (Rating) Order 2012 (SR 2012/147): clause 3
+Canterbury Earthquake (Rating) Order 2012 (SR 2012/147): [clause 3](#DLM4502949)
