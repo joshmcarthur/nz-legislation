@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 1 July 2018
 
 Silvia Cartwright, Governor-General
 
@@ -611,7 +611,7 @@ P is a single jobseeker support beneficiary with 2 dependent children, both of w
 | --- | --- | --- |
 | 1 | P’s weekly chargeable income is $503.14, and is made up of— |  |
 |  | $249.10 | net jobseeker support; and |
-|  | $119.00 | family tax credit—a credit of tax under subparts MA to MF and MZ of the Income Tax Act 2007; and |
+|  | $119.00 | family tax credit—a credit of tax under subparts MA to MG and MZ of the Income Tax Act 2007; and |
 |  | $84.00 | accommodation supplement for a resident renting in area 1; and |
 |  | $51.04 | disability allowance (paid at the maximum). |
 | 2 | P’s weekly allowable costs are $313.96, and are made up of— |  |
@@ -638,7 +638,7 @@ S is a married jobseeker support beneficiary with 3 dependent children, all of w
 | --- | --- | --- |
 | 1 | S’s weekly chargeable income is $557.92, and is made up of— |  |
 |  | $289.84 | net jobseeker support; and |
-|  | $166.00 | family tax credit—a credit of tax under subparts MA to MF and MZ of the Income Tax Act 2007; and |
+|  | $166.00 | family tax credit—a credit of tax under subparts MA to MG and MZ of the Income Tax Act 2007; and |
 |  | $102.08 | disability allowance × 2 (paid at the maximum). |
 | 2 | S’s weekly allowable costs are $327.48, and are made up of— |  |
 |  | $200.00 | Housing New Zealand rent in area 1 (deduct $20.96 loading from accommodation costs); and |
@@ -689,6 +689,7 @@ If X is eligible for temporary additional support under regulations 6 to 8, and 
 - Regulation 13 example 1: substituted, on 1 April 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
 - Regulation 13 example 1 heading: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13 example 1: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13 example 1 item 1: amended, on 1 July 2018, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
 - Regulation 13 example 1 item 1: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13 example 1 item 1: amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 13 example 1 item 1: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -698,6 +699,7 @@ If X is eligible for temporary additional support under regulations 6 to 8, and 
 - Regulation 13 example 2: substituted, on 1 April 2006, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
 - Regulation 13 example 2 heading: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13 example 2: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Regulation 13 example 2 item 1: amended, on 1 July 2018, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
 - Regulation 13 example 2 item 1: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 13 example 2 item 1: amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 13 example 2 item 1: amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -790,8 +792,8 @@ A reference in this schedule to a person includes a reference to the person’s 
 
 The items referred to in [clause 1](#DLM1794700) are—
 
-- (a) the net rate of any benefit payable to the person under the Act (other than an orphan’s benefit, an unsupported child’s benefit, or any childcare assistance payable under [section 61GA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act):
-- (b) the amount of any credit of tax under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 that is—
+- (a) the net rate of any benefit payable to the person under the Act (other than an orphan’s benefit, an unsupported child’s benefit, a winter energy payment, or any childcare assistance payable under [section 61GA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act):
+- (b) the amount of any credit of tax under [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 that is—
   - (i) paid to the person by instalments in accordance with [section 80KI to 80KU](../../../act/public/1994/166-tax-administration-act-1994.md#DLM1259631) of the Tax Administration Act 1994; or
   - (ii) not paid by instalments but is one to which, in the chief executive’s opinion, the person is entitled under that subpart:
 - (c) any parental leave payment payable to the person under [Part 7A](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987:
@@ -809,6 +811,8 @@ The items referred to in [clause 1](#DLM1794700) are—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 3(a): amended, on 1 July 2018, by [regulation 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
+- Schedule 1 clause 3(b): amended, on 1 July 2018, by [regulation 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
 - Schedule 1 clause 3(b): amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 1 clause 3(b)(i): amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 1 clause 3(d): replaced, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
@@ -1113,13 +1117,14 @@ In [clause 3(k)](#DLM1794709), **gross costs of essential childcare**, in relati
 | **Applicant** |  | **Standard costs** |
 | 1 | Person who is a beneficiary | 70% of the total before any abatement on account of income or other deduction of the amount per week of— |
 |  |  | - (a) the net rate of the 1 or more specified benefits payable to the person and his or her spouse or partner (if any); and |
-|  |  | - (b) any family tax credit payable to the person or the person’s spouse or partner under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 |
-| 2 | Person who is a non-beneficiary | The amount in [clause 1](#DLM363607), calculated as if jobseeker support were payable to the person and to his or her spouse or partner (if any) |
+|  |  | - (b) any family tax credit payable to the person or the person’s spouse or partner under [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 |
+| 2 | Person who is a non-beneficiary | The amount in clause 1, calculated as if jobseeker support were payable to the person and to his or her spouse or partner (if any) |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 1: amended, on 1 April 2006, by [regulation 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
 - Schedule 3 clause 1(a): amended, on 1 April 2006, by [regulation 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/48-social-security-temporary-additional-support-amendment-regulations-2006.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2006 (SR 2006/48).
+- Schedule 3 clause 1(b): amended, on 1 July 2018, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2018 (LI 2018/23).
 - Schedule 3 clause 1(b): amended, on 1 April 2008, by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 3 clause 1(b): amended (with effect from 1 April 2007), on 19 December 2007, by [section 304](../../../act/public/2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172351) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 3 clause 2: amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
