@@ -10,7 +10,9 @@ gazetted: "2017-08-03"
 
 # Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/176/en/2017-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/176/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2018
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 31st day of July 2017
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Inland Revenue Department.
 
 This order is made under [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Revenue made in accordance with [section 96N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
 
@@ -292,10 +300,10 @@ The following types of personal information may be shared under the agreement:
 
 - (a) if—
   - (i) Inland Revenue identifies a discrepancy between the information shared and information supplied to Inland Revenue; and
-  - (ii) the discrepancy is relevant to decision making on the suspension of a payment to an individual of all or part of an interim instalment of a tax credit under any of [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
+  - (ii) the discrepancy is relevant to decision making on the suspension of a payment to an individual of all or part of an interim instalment of a tax credit under any of [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
   - (iii) the adverse action proposed is suspension of that payment; or
 - (b) if paragraph (a) applies and—
-  - (i) Inland Revenue decides to suspend a payment to an individual of all or part of an interim instalment of a tax credit under any of [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
+  - (i) Inland Revenue decides to suspend a payment to an individual of all or part of an interim instalment of a tax credit under any of [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
   - (ii) on the basis of the discrepancy identified from the personal information shared, Inland Revenue proposes to take further adverse action.
 
 (4) Subclause (3) does not limit subclause (2) (*see also* subclause (6)).
@@ -312,6 +320,13 @@ The following types of personal information may be shared under the agreement:
   - (ii) Inland Revenue must not take the further adverse action (or any of it) until expiration of those 5 working days.
 
 (6) However, subclause (5)(b), to the extent that it might otherwise apply, does not apply if the adverse action is taken by Inland Revenue in the circumstance referred to in subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Clause 13(3)(a)(ii): amended, on 1 July 2018, by [section 44(1)](../../../act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512395) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Clause 13(3)(b)(i): amended, on 1 July 2018, by [section 44(2)](../../../act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512395) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+
+</details>
 
 ### Miscellaneous
 
@@ -347,37 +362,24 @@ The following types of personal information may be shared under the agreement:
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM7358929"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 31 August 2017, approves a new information sharing agreement under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (the **Act**).
-
-The agreement is between the Inland Revenue Department and the Ministry of Social Development. It authorises the 2 agencies to share information for purposes that relate to assessing entitlements to benefits and subsidies, assessing and enforcing tax obligations and obligations related to benefits and subsidies (including the recovery of any associated debt), registering new customers, and updating contact and identifying information.
-
-This order includes provisions stating—
-
-- the information privacy principles that are modified in respect of the parties to the agreement:
-- the public services that the agreement is intended to facilitate:
-- how the parties may use the personal information:
-- the adverse actions that the parties may take as a result of the sharing of the personal information:
-- the circumstances in which a party does not need to give written notice to an individual before it takes adverse action against the individual on the basis of personal information shared, and the procedure that a party must follow before taking that adverse action.
-
-This order inserts into [Schedule 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act information regarding the agreement that is required to be inserted under [section 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Act.
-
-**Regulatory impact statement**
-
-The Inland Revenue Department produced a regulatory impact statement on 17 February 2017 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://taxpolicy.ird.govt.nz/publications/year/2017
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 August 2017.
 
-This order is administered by the Inland Revenue Department.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 44](../../../act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512395)
