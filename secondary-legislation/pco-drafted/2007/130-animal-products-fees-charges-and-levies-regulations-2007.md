@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Fees, Charges, and Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 July 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the Animal Products Act 1999, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 166](../../../act/public/1999/93-animal-products-act-1999.md#DLM36129) of the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -49,6 +49,24 @@ These regulations come into force on 1 July 2007.
 #### 3 Dairy processing excluded
 
 Nothing in these regulations requires the payment of any fee, charge, or levy by any dairy processor in respect of dairy processing operations or premises.
+
+<a id="LMS60795"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS60800) have effect according to their terms.
+
+2020-07-01
+
+[Animal Products (Fees, Charges, and Levies) Regulations 2007](#DLM437293)
+
+In clause 1(4) of Schedule 1AA: clause is revoked at the close of 30 June 2020.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 July 2018, by [regulation 4](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45317) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/92).
+
+</details>
 
 <a id="DLM437402"></a>
 
@@ -173,6 +191,41 @@ The fees, charges, and levies in [Schedules 1](#DLM437410) and [2](#DLM437461) a
 #### 11 Revocation
 
 The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) are revoked.
+
+<a id="LMS60800"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS60795)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 July 2018, by [regulation 5](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45318) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/92).
+
+</details>
+
+<a id="LMS60799"></a>
+
+## Part 1 Provision relating to Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018
+
+<a id="LMS60798"></a>
+
+#### 1 Additional hourly rate for certain circuit charges
+
+(1) Subclause (2) applies—
+
+- (a) in the following financial years:
+  - (i) the financial year 1 July 2018 to 30 June 2019; and
+  - (ii) the financial year 1 July 2019 to 30 June 2020; and
+- (b) to the following:
+  - (i) coolstores and other storage premises; and
+  - (ii) processors of fish (including shellfish).
+
+(2) The additional hourly rate applying under this clause is $23.60.
+
+(3) The additional hourly rate applies in addition to the circuit charges set out in items A and B of item 2 in [clause 3](#DLM1369009) in Part 7 of Schedule 1.
+
+(4) This clause is revoked at the close of 30 June 2020.
 
 <a id="DLM437410"></a>
 
@@ -580,27 +633,25 @@ In this schedule, **dual operator butcher**, **homekill**, and **recreational ca
 | 1 | *Levies per head where animals slaughtered and dressed* |  |  |  |  |  |  |
 |  | The following levies are payable by the operators (not being homekill or recreational catch service providers) of premises or places where the animals specified are slaughtered and dressed, on the basis of the number of animals slaughtered and dressed: |  |  |  |  |  |  |
 |  |  |  | **Operators that process wholly or partly for export** |  | **Operators that process only for consumption within New Zealand** |  |  |
-|  | Lambs, bobby calves |  | $0.135 per head |  | $0.04 per head |  |  |
-|  | Goats |  | $0.12 per head |  | $0.04 per head |  |  |
-|  | Sheep |  | $0.157 per head |  | $0.04 per head |  |  |
-|  | Pigs |  | $0.31 per head |  | $0.09 per head |  |  |
-|  | Cattle |  | $0.974 per head |  | $0.25 per head |  |  |
-|  | Horses |  | $0.86 per head |  | $0.25 per head |  |  |
-|  | Deer |  | $1.38 per head |  | $1.04 per head |  |  |
-|  | Ostriches, emus |  | $22.00 per head |  | $3.50 per head |  |  |
+|  | Lambs, bobby calves |  | $0.150 per head |  | $0.027 per head |  |  |
+|  | Goats |  | $0.125 per head |  | $0.027 per head |  |  |
+|  | Sheep |  | $0.169 per head |  | $0.030 per head |  |  |
+|  | Pigs |  | $0.311 per head |  | $0.067 per head |  |  |
+|  | Cattle |  | $1.047 per head |  | $0.188 per head |  |  |
+|  | Deer and other large species (horses, ostriches, and emus) |  | $0.872 per head |  | $0.188 per head |  |  |
 |  | Poultry |  | $0.004430 per bird |  | $0.004430 per bird |  |  |
 |  | Other species (other than fish) |  | $0.27 per head |  | $0.27 per head |  |  |
 |  |  |  |  |  |  |  |  |
 | 2 | *Annual levies for fish* |  |  |  |  |  |  |
 |  | The following levies are payable on the basis of greenweight tonnage of fish or bivalve molluscan shellfish processed on the fishing vessel: |  |  |  |  |  |  |
-|  | (a) | primary processors of fish other than bivalve molluscan shellfish |  |  | $0.20 per tonne of fish— |  |  |
+|  | (a) | primary processors of fish other than bivalve molluscan shellfish |  |  | $0.22 per tonne of fish— |  |  |
 |  |  |  |  | (a) |  | processed on a fishing vessel that are— |  |
 |  |  |  |  |  |  | (i) | filleted at sea for consumption in New Zealand; or |
 |  |  |  |  |  |  | (ii) | otherwise processed at sea for consumption in New Zealand and that are not delivered to an onshore primary processor (except for the purposes of storage or transport); or |
 |  |  |  |  |  | (b) | processed by an onshore processor except for fish that are— |  |
 |  |  |  |  |  |  | (i) | filleted at sea for consumption in New Zealand; or |
 |  |  |  |  |  |  | (ii) | otherwise processed at sea for consumption in New Zealand and that are only transported or stored by the onshore processor; or |
-|  |  |  |  |  | $0.50 per tonne of fish— |  |  |
+|  |  |  |  |  | $1.12 per tonne of fish— |  |  |
 |  |  |  |  |  | (a) | processed on a fishing vessel that are— |  |
 |  |  |  |  |  |  | (i) | filleted at sea for export; or |
 |  |  |  |  |  |  | (ii) | otherwise processed at sea for the purposes of export and that are not delivered to an onshore primary processor (except for the purposes of storage or transport); or |
@@ -629,6 +680,9 @@ In this schedule, **dual operator butcher**, **homekill**, and **recreational ca
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 item 1: replaced, on 1 July 2018, by [regulation 6(1)](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45320) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/92).
+- Schedule 2 item 2: amended, on 1 July 2018, by [regulation 6(2)(a)](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45320) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/92).
+- Schedule 2 item 2: amended, on 1 July 2018, by [regulation 6(2)(b)](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45320) of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018 (LI 2018/92).
 - Schedule 2 item 5(h): amended, on 1 July 2016, by [regulation 6](../2016/99-animal-products-fees-charges-and-levies-amendment-regulations-2016.md#DLM6836829)of the Animal Products (Fees, Charges, and Levies) Amendment Regulations 2016 (LI 2016/99).
 
 </details>
@@ -654,6 +708,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018](../2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45309) (LI 2018/92)
 
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2016](../2016/99-animal-products-fees-charges-and-levies-amendment-regulations-2016.md#DLM6836819) (LI 2016/99)
 
