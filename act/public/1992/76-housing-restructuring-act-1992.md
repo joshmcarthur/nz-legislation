@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Housing Restructuring and Tenancy Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 July 2018
 
 **Former title:** Housing Restructuring Act 1992
 
@@ -5010,8 +5010,8 @@ The proportion of 25% is prescribed for the purposes of [section 107(2)(a)](#DLM
 
 The following thresholds are prescribed for the purposes of paragraphs (a) and (b) of [section 107(2)](#DLM6090030):
 
-- (a) in the case of a sole tenant who has no spouse or partner and no dependent children (within the meaning of [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964), is the rate stated in [clause 1(a)](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax; and
-- (b) in every other case, is the rate stated in [clause 1(c)](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax, multiplied by 2.
+- (a) in the case of a sole tenant who has no spouse or partner and no dependent children (within the meaning of [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964), is the rate stated in clause 1(a) of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax; and
+- (b) in every other case, is the rate stated in clause 1(c) of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001, after deduction of standard tax, multiplied by 2.
 
 <details><summary>Amendment history</summary>
 
@@ -5149,7 +5149,7 @@ For the purposes of [section 110(1)(b)](#DLM6090033), a person's weekly income d
 
 - (a) an amount or payment—
   - (i) received as a benefit, allowance, or other payment under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) not referred to in [clause 9(a)](#DLM270321); or
-  - (ii) received as a parental tax credit, child tax credit, or in-work tax credit under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
+  - (ii) received as a parental tax credit, child tax credit, in-work tax credit, or Best Start tax credit under [subparts MA to MG](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
   - (iii) of a kind stated in any of subparagraphs (ii) to (xv) of paragraph (f) of the definition of income in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; or
 - (b) in the case of a person with a disability, the value of any regular disability support services supplied to the person; or
 - (c) the value of any regular disability support services supplied to any dependent child of the person who—
@@ -5159,9 +5159,7 @@ For the purposes of [section 110(1)(b)](#DLM6090033), a person's weekly income d
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 10: amended, on 14 April 2014, by [section 23(11)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
-- Schedule 2 clause 10(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 2 clause 10(a)(ii): amended (with effect on 1 April 2007), on 19 December 2007, by [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Schedule 2 clause 10(a)(ii): amended, on 1 April 2006, by [section 23(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299807) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Schedule 2 clause 10(a)(ii): replaced, on 1 July 2018, by [section 41](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512392) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Schedule 2 clause 10(c)(i): amended, on 14 April 2014, by [section 23(12)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200969) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
@@ -5686,6 +5684,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 41](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512392)
+
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -5715,8 +5715,6 @@ Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-20
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
-
-Taxation (Working for Families) Act 2004 (2004 No 52): [section 23(1)](../2004/52-taxation-working-for-families-act-2004.md#DLM299807)
 
 Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
