@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 July 2018
 
 **Assent:** 17 August 1993
 
@@ -8529,7 +8529,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a party secretary:
 - (b) a candidate:
 - (c) a registered promoter:
-- (d) an unregistered promoter who does not incur advertising expenses exceeding $12,900 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
+- (d) an unregistered promoter who does not incur advertising expenses exceeding $13,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
 
 (2) The amount in subsection (1)(d) is inclusive of goods and services tax.
 
@@ -8540,7 +8540,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 204B: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 204B(1)(d): amended, on 1 July 2017, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/93-electoral-expenditure-limit-order-2017.md) of the Electoral (Expenditure Limit) Order 2017 (LI 2017/93).
+- Section 204B(1)(d): amended, on 1 July 2018, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
 
 </details>
 
@@ -9070,8 +9070,8 @@ Every person is guilty of—
 
 (1) The total election expenses of a candidate in respect of any regulated period must not exceed—
 
-- (a) $26,800 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
-- (b) $53,500 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
+- (a) $27,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
+- (b) $54,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
 
 (2) The amounts in subsection (1) are inclusive of goods and services tax.
 
@@ -9080,8 +9080,8 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 205C: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 205C(1)(a): amended, on 1 July 2017, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/93-electoral-expenditure-limit-order-2017.md) of the Electoral (Expenditure Limit) Order 2017 (LI 2017/93).
-- Section 205C(1)(b): amended, on 1 July 2017, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/93-electoral-expenditure-limit-order-2017.md) of the Electoral (Expenditure Limit) Order 2017 (LI 2017/93).
+- Section 205C(1)(a): amended, on 1 July 2018, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
+- Section 205C(1)(b): amended, on 1 July 2018, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
 
 </details>
 
@@ -9503,10 +9503,10 @@ Every person is guilty of—
 
 (1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed—
 
-- (a) $1,139,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
-- (b) $26,800 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
+- (a) $1,152,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
+- (b) $27,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
 
-(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $26,800 for each electoral district contested by a candidate for the party.
+(2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $27,100 for each electoral district contested by a candidate for the party.
 
 (3) The amounts in subsections (1) and (2) are inclusive of goods and services tax.
 
@@ -9515,9 +9515,9 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206C: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206C(1)(a): amended, on 1 July 2017, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/93-electoral-expenditure-limit-order-2017.md) of the Electoral (Expenditure Limit) Order 2017 (LI 2017/93).
-- Section 206C(1)(b): amended, on 1 July 2017, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/93-electoral-expenditure-limit-order-2017.md) of the Electoral (Expenditure Limit) Order 2017 (LI 2017/93).
-- Section 206C(2): amended, on 1 July 2017, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/93-electoral-expenditure-limit-order-2017.md) of the Electoral (Expenditure Limit) Order 2017 (LI 2017/93).
+- Section 206C(1)(a): amended, on 1 July 2018, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
+- Section 206C(1)(b): amended, on 1 July 2018, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
+- Section 206C(2): amended, on 1 July 2018, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
 
 </details>
 
@@ -9732,7 +9732,7 @@ Every payment made in respect of any election expenses of a party, other than a 
 
 (1) A party must appoint an auditor.
 
-(2) On the registration of a party under [section 67](#DLM6011514), the person named in the party's application under [section 63(2)(c)(v)](#DLM6011514) as the person who is to be appointed as the party's auditor is to be taken to have been appointed under subsection (1).
+(2) On the registration of a party under [section 67](#DLM6011536), the person named in the party's application under [section 63(2)(c)(v)](#DLM6011514) as the person who is to be appointed as the party's auditor is to be taken to have been appointed under subsection (1).
 
 (3) A party must without delay appoint another auditor if the auditor appointed by the party under subsection (1) or taken to have been appointed under subsection (2)—
 
@@ -10032,14 +10032,14 @@ Every person is guilty of—
 
 #### 206V Maximum amount of registered promoter's total election expenses
 
-(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $321,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
+(1) The total election expenses of a registered promoter in respect of any regulated period must not exceed $325,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)).
 
 (2) The amount in subsection (1) is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Section 206V: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206V(1): amended, on 1 July 2017, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/93-electoral-expenditure-limit-order-2017.md) of the Electoral (Expenditure Limit) Order 2017 (LI 2017/93).
+- Section 206V(1): amended, on 1 July 2018, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) of the Electoral (Expenditure Limit) Order 2018 (LI 2018/77).
 
 </details>
 
@@ -13892,21 +13892,33 @@ Vote by putting a tick in the circle immediately before the name of the candidat
 
 see section 2
 
+<a id="LMS63245"></a>
+
 #### 1 Title
 
 This Act is the [Electoral Amendment Act 2009](../2009/1-electoral-amendment-act-2009.md#DLM1833600).
+
+<a id="LMS63246"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 March 2009.
 
+<a id="LMS63247"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Electoral Act 1993.
 
+<a id="LMS63257"></a>
+
 ## Part 2 Repeal, consequential amendments, and transitional and savings provisions
 
+<a id="LMS63256"></a>
+
 ### Subpart 2 Transitional and savings provisions
+
+<a id="LMS63248"></a>
 
 #### 17 Continuation of obligations and rights arising from election expenses in respect of 2008 general election
 
@@ -13922,6 +13934,8 @@ This Act amends the Electoral Act 1993.
 (2) The duty, liability, restriction, or entitlement must be complied with or recognised, as the case may be, and for that purpose the Electoral Finance Act 2007 continues in force as if it had not been repealed.
 
 (3) This section has effect despite section 15 of this Act.
+
+<a id="LMS63249"></a>
 
 #### 18 Continuation of obligations and rights arising under the Electoral Finance Act 2007 in respect of donations
 
@@ -13942,11 +13956,15 @@ This Act amends the Electoral Act 1993.
 
 (3) This section has effect despite section 15 of this Act.
 
+<a id="LMS63250"></a>
+
 #### 19 Annual return of party donations for year ending 31 December 2008
 
 (1) A party secretary is not required by section 210 of the principal Act to file by 30 April 2009 an annual return of party donations for the year ending 31 December 2008.
 
 (2) Subsection (1) does not affect the obligations arising under section 51 of the Electoral Finance Act 2007 as continued by section 18 of this Act.
+
+<a id="LMS63252"></a>
 
 #### 20 Annual return of party donations for year ending 31 December 2009
 
@@ -13959,13 +13977,19 @@ This Act amends the Electoral Act 1993.
 
 (3) In this section, **party financial agent** means the financial agent of a party appointed under section 7 of the Electoral Finance Act 2007.
 
+<a id="LMS63253"></a>
+
 #### 21 Transitional provision relating to section 210C of principal Act
 
 Until 1 March 2010, section 210C(3) of the principal Act must be read as if the reference to subsection (2) of that section was a reference to subsection (2) of that section or section 54(2) of the Electoral Finance Act 2007.
 
+<a id="LMS63254"></a>
+
 #### 22 Saving of section 19 of Interpretation Act 1999
 
 Sections 17 and 18 of this Act do not limit section 19 of the Interpretation Act 1999 (which enables the investigation and prosecution of offences committed under the Electoral Finance Act 2007 before it was repealed).
+
+<a id="LMS63255"></a>
 
 #### 24 Expiry of section 23
 
@@ -13977,9 +14001,13 @@ Section 23 expires on the close of 1 March 2011 and on the close of that date is
 
 see section 2
 
+<a id="LMS63258"></a>
+
 #### 1 Title
 
 This Act is the [Electoral (Administration) Amendment Act 2010](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469700).
+
+<a id="LMS63259"></a>
 
 #### 2 Commencement
 
@@ -13990,11 +14018,17 @@ This Act is the [Electoral (Administration) Amendment Act 2010](../2010/26-elect
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS63260"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Electoral Act 1993.
 
+<a id="LMS63289"></a>
+
 ## Part 2 Consequential amendments and transitional provisions
+
+<a id="LMS63271"></a>
 
 #### 15 Interpretation
 
@@ -14013,15 +14047,23 @@ In this Part, unless the context requires otherwise,—
 - (a) immediately before 1 October 2010, was employed by the Ministry of Justice or the existing Electoral Commission; and
 - (b) is transferred to the new Electoral Commission under section 20 or 23.
 
+<a id="LMS63284"></a>
+
 ### Subpart 1 Provisions coming into force on day after Royal assent
+
+<a id="LMS63272"></a>
 
 #### 16 New Electoral Commission may perform certain functions before 1 October 2010
 
 Until the close of 30 September 2010, the new Electoral Commission may perform only those functions that are necessary or desirable to bring, or in connection with bringing, the principal Act as amended by this Act into operation.
 
+<a id="LMS63273"></a>
+
 #### 17 Statement of intent
 
 The existing Electoral Commission is not required to produce a statement of intent for the financial year commencing 1 July 2010.
+
+<a id="LMS63274"></a>
 
 #### 18 References to Electoral Commission
 
@@ -14036,15 +14078,21 @@ The existing Electoral Commission is not required to produce a statement of inte
 
 (2) On and from 1 October 2010, any reference to the Electoral Commission in any enactment must be read as a reference to the Electoral Commission established by section 4B of the principal Act.
 
+<a id="LMS63275"></a>
+
 #### 19 Assets and liabilities of existing Electoral Commission
 
 On 1 October 2010, all assets, records, liabilities, and debts of the existing Electoral Commission vest in the new Electoral Commission.
+
+<a id="LMS63276"></a>
 
 #### 20 Employees of existing Electoral Commission
 
 (1) On 1 October 2010, all employees of the existing Electoral Commission are transferred to the new Electoral Commission.
 
 (2) Subsection (1) does not apply to any employee who does not consent to being transferred.
+
+<a id="LMS63277"></a>
 
 #### 21 References to Chief Electoral Officer
 
@@ -14055,11 +14103,15 @@ On 1 October 2010, all assets, records, liabilities, and debts of the existing E
 - (a) the references to the Chief Electoral Officer in sections 28(2)(c) and 33(4) of the principal Act must be read as references to the Chief Electoral Officer appointed under section 4D(1)(a) of the principal Act; and
 - (b) any other reference to the Chief Electoral Officer in any enactment must be read as a reference to the Electoral Commission established by section 4B of the principal Act.
 
+<a id="LMS63278"></a>
+
 #### 22 Assets and liabilities of Chief Electoral Office
 
 (1) The Secretary for Justice must identify all assets, records, liabilities, and debts of the Ministry of Justice that, immediately before 1 October 2010, are assets, records, liabilities, and debts used or incurred by the Chief Electoral Office of the Ministry of Justice.
 
 (2) On 1 October 2010, the assets, records, liabilities, and debts identified by the Secretary for Justice under subsection (1) vest in the new Electoral Commission.
+
+<a id="LMS63279"></a>
 
 #### 23 Employees of Ministry of Justice
 
@@ -14073,6 +14125,8 @@ On 1 October 2010, all assets, records, liabilities, and debts of the existing E
 - (b) any person appointed as Deputy Chief Electoral Officer under section 19 of the principal Act; or
 - (c) any employee who does not consent to being transferred.
 
+<a id="LMS63280"></a>
+
 #### 24 Terms and conditions of transferred employees
 
 (1) The employment of a transferred employee must be on terms and conditions no less favourable to the transferred employee than those applying to the employee immediately before 1 October 2010.
@@ -14082,6 +14136,8 @@ On 1 October 2010, all assets, records, liabilities, and debts of the existing E
 - (a) continues to apply to the terms and conditions of employment of a transferred employee until those terms and conditions are varied by agreement between the transferred employee and the new Electoral Commission; but
 - (b) does not apply to a transferred employee who receives any subsequent appointment with the new Electoral Commission.
 
+<a id="LMS63281"></a>
+
 #### 25 Continuity of employment
 
 (1) Every transferred employee becomes an employee of the new Electoral Commission on 1 October 2010.
@@ -14090,6 +14146,8 @@ On 1 October 2010, all assets, records, liabilities, and debts of the existing E
 
 - (a) the contract of employment of that employee is deemed to have been unbroken; and
 - (b) that employee's period of service with his or her previous employer, and every other period of service of that employee that is recognised as continuous service by his or her previous employer, is deemed to have been a period of service with the new Electoral Commission.
+
+<a id="LMS63283"></a>
 
 #### 26 Restriction of compensation for technical redundancy
 
@@ -14106,6 +14164,8 @@ On 1 October 2010, all assets, records, liabilities, and debts of the existing E
 - (b) on terms and conditions of employment that are no less favourable than those that apply to the employee immediately before the offer of equivalent employment (including any service-related, redundancy, and superannuation conditions); and
 - (c) on terms that treat the period of service with the previous employer (and any other service recognised by the previous employer as continuous service) as if it were continuous service with the new Electoral Commission.
 
+<a id="LMS63288"></a>
+
 ### Subpart 2 Provisions coming into force on 1 October 2010
 
 <a id="DLM3283772"></a>
@@ -14120,9 +14180,13 @@ On 1 October 2010, all assets, records, liabilities, and debts of the existing E
 
 (4) Any appointment of a deputy of a member of the existing Electoral Commission made under section 11A(2) of the principal Act (as in force immediately before its repeal by section 8 of this Act) is revoked.
 
+<a id="LMS63285"></a>
+
 #### 29 Appointment of existing Chief Electoral Officer revoked
 
 The appointment of the existing Chief Electoral Officer is revoked.
+
+<a id="LMS63286"></a>
 
 #### 30 Enforcement of existing rights
 
@@ -14132,6 +14196,8 @@ The appointment of the existing Chief Electoral Officer is revoked.
 - (b) any proceedings commenced by or against the existing Electoral Commission, or by or against the Crown in respect of any act or omission of the existing Chief Electoral Officer, relating to an existing right, interest, title, immunity, or duty and not completed by 1 October 2010.
 
 (2) Any matter, thing, or proceedings to which this section applies may be continued, completed, or enforced by or against the new Electoral Commission.
+
+<a id="LMS63287"></a>
 
 #### 31 Responsibility for reports and accounts of existing Electoral Commission from 1 July 2010
 
@@ -14147,17 +14213,25 @@ The appointment of the existing Chief Electoral Officer is revoked.
 
 see section 2
 
+<a id="LMS63290"></a>
+
 #### 1 Title
 
 This Act is the [Electoral (Disqualification of Sentenced Prisoners) Amendment Act 2010](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM2739700).
+
+<a id="LMS63291"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS63292"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Electoral Act 1993.
+
+<a id="LMS63293"></a>
 
 #### 6 Existing status under section 80(1)(d) of principal Act not affected
 
@@ -14173,15 +14247,23 @@ To avoid doubt,—
 
 see section 2
 
+<a id="LMS63294"></a>
+
 #### 1 Title
 
 This Act is the [Electoral (Finance Reform and Advance Voting) Amendment Act 2010](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926303).
+
+<a id="LMS63295"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 January 2011.
 
+<a id="LMS63300"></a>
+
 ## Part 2 Transitional provisions and consequential amendments to other enactments
+
+<a id="LMS63296"></a>
 
 #### 35 Provision relating to donations and contributions received before 1 January 2011
 
@@ -14189,6 +14271,8 @@ For the avoidance of doubt,—
 
 - (a) any provision in this Act that amends the principal Act in respect of the amount of a donation or contribution does not apply to any donation or contribution received before 1 January 2011; and
 - (b) section 210(6A) of the principal Act (as inserted by section 27(7) of this Act) does not apply to any donation received before 1 January 2011.
+
+<a id="LMS63299"></a>
 
 #### 36 Transitional elections
 
@@ -14209,9 +14293,13 @@ For the avoidance of doubt,—
 
 see section 2
 
+<a id="LMS63301"></a>
+
 #### 1 Title
 
 This Act is the [Electoral (Administration) Amendment Act 2011](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367601).
+
+<a id="LMS63302"></a>
 
 #### 2 Commencement
 
@@ -14222,15 +14310,23 @@ This Act is the [Electoral (Administration) Amendment Act 2011](../2011/57-elect
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS63303"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Electoral Act 1993.
 
+<a id="LMS63316"></a>
+
 ## Part 2 Consequential amendments and transitional provisions
+
+<a id="LMS63315"></a>
 
 ### Subpart 1 Provisions coming into force on day after assent
 
 ### Transitional provisions relating to abolition of Chief Registrar of Electors
+
+<a id="LMS63305"></a>
 
 #### 39 Office of Chief Registrar of Electors abolished
 
@@ -14239,6 +14335,8 @@ At the close of 30 June 2012,—
 - (a) the office of Chief Registrar of Electors under section 21(1) of the principal Act is abolished and ceases to be held by the incumbent; and
 - (b) the office of Deputy Chief Registrar of Electors under section 21(3) of the principal Act is abolished and ceases to be held by any person appointed to it; and
 - (c) all delegations (if any) under section 21(4) to (9) of the principal Act cease to have effect.
+
+<a id="LMS63306"></a>
 
 #### 40 No compensation for loss of office
 
@@ -14249,11 +14347,15 @@ No person is entitled to compensation or any other payment or benefit in respect
 
 2007 No 25 Schedule 1 cl 9
 
+<a id="LMS63307"></a>
+
 #### 41 Crown-owned assets (other than intellectual property) and records that Chief Registrar controls or possesses
 
 (1) The Secretary for Justice must identify all assets and records that, at the close of 30 June 2012, are Crown-owned assets or records controlled or possessed by or on behalf of the Chief Registrar of Electors.
 
 (2) Assets and records identified under subsection (1) (other than intellectual property) must be treated as having been vested in the Electoral Commission on 1 July 2012.
+
+<a id="LMS63308"></a>
 
 #### 42 Liabilities for expenses after 30 June 2012
 
@@ -14269,17 +14371,25 @@ No person is entitled to compensation or any other payment or benefit in respect
 - (a) the Crown, if the Minister of Finance under section 45 approves them being paid by the Crown; or
 - (b) the Electoral Commission, if the Minister of Finance under section 45 approves them being paid by the Electoral Commission.
 
+<a id="LMS63309"></a>
+
 #### 43 Expenses before 1 July 2012 (whether from commitments before, on, or after 17 August 2009)
 
 Expenses incurred before 1 July 2012 by New Zealand Post Limited in the administration of Part 5 of the principal Act (regardless of whether those expenses arise from commitments New Zealand Post Limited entered into before, on, or after 17 August 2009) must, despite the repeal (by section 32 of this Act) of section 23 of the principal Act, be paid out of public money appropriated by Parliament.
+
+<a id="LMS63310"></a>
 
 #### 44 Expenses after 30 June 2012 from commitments before 18 August 2009
 
 Expenses incurred after 30 June 2012 by New Zealand Post Limited in the administration of Part 5 of the principal Act and arising from commitments New Zealand Post Limited entered into before 18 August 2009 must be paid by the Electoral Commission out of public money appropriated by Parliament.
 
+<a id="LMS63311"></a>
+
 #### 45 Expenses after 30 June 2012 from commitments after 17 August 2009 and before 1 July 2012
 
 Expenses incurred after 30 June 2012 by New Zealand Post Limited in the administration of Part 5 of the principal Act and arising from commitments New Zealand Post Limited entered into after 17 August 2009 and before 1 July 2012 may, with the approval of the Minister of Finance, be paid by the Crown or by the Electoral Commission (in either case) out of public money appropriated by Parliament.
+
+<a id="LMS63312"></a>
 
 #### 46 Matters incomplete on 1 July 2012
 
@@ -14287,11 +14397,15 @@ A matter or thing commenced under any enactment by the Chief Registrar of Electo
 
 1999 No 85 s 18
 
+<a id="LMS63313"></a>
+
 #### 47 Proceedings incomplete on 1 July 2012
 
 Proceedings relating to an existing right, interest, title, immunity, or duty, commenced by or against (or commenced by or against the Crown in respect of an act or omission of) the Chief Registrar of Electors, and not completed before 1 July 2012 may be completed by the Electoral Commission.
 
 1999 No 85 ss 17, 18
+
+<a id="LMS63314"></a>
 
 #### 48 Transitional or savings regulations
 
@@ -14326,6 +14440,8 @@ This Act is the [Electoral Amendment Act 2014](../2014/8-electoral-amendment-act
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS63317"></a>
 
 ## Part 1 Amendments to principal Act
 
@@ -14373,7 +14489,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Electoral (Expenditure Limit) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/93-electoral-expenditure-limit-order-2017.md) (LI 2017/93)
+[Electoral (Expenditure Limit) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) (LI 2018/77)
 
 [Electoral Amendment Act 2017](../2017/9-electoral-amendment-act-2017.md#DLM6963338) (2017 No 9)
 
