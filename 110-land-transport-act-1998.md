@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 June 2018
+**Version as at:** 1 July 2018
 
 **Assent:** 8 December 1998
 
@@ -72,9 +72,11 @@ An Act—
 
 - (a) is a part of the starting system of a motor vehicle; and
 - (b) uses breathalyser technology to determine whether the starting system should start the motor vehicle; and
-- (c) is, for the purposes of [section 65A](#DLM4738730), approved by the Minister of Transport (after consulting the Science Minister) by notice in the *Gazette*
+- (c) is, for the purposes of [sections 65AB to 65AK](#LMS63089), approved by the Minister of Transport (after consulting the Science Minister) by notice in the *Gazette*
 
-**alcohol interlock licence** means a driver licence issued to a person who has been authorised to obtain an alcohol interlock licence by an order of a court made under [section 65A(2)](#DLM4738730)
+**alcohol interlock licence** means a driver licence issued to a person who has been authorised to obtain an alcohol interlock licence by an order of a court made under [section 65AC](#LMS61395)
+
+**alcohol interlock sentence** has the meaning given in [section 65AC](#LMS61395)
 
 **alternative fuel system** means a fuel storage and conducting system that is used to provide liquid petroleum gas, compressed natural gas, or any other pressurised liquid or gaseous fuel (other than petrol or diesel) for the purpose of propulsion of a vehicle
 
@@ -131,6 +133,12 @@ An Act—
 **Commissioner** means the Commissioner of Police
 
 **compulsory impairment test** means a test, carried out in a manner prescribed by the Minister of Police by notice in the *Gazette*, to determine whether a person’s capacity to drive is impaired
+
+**concurrent offence** means an offence—
+
+- (a) that is not a qualifying offence; and
+- (b) that occurred as part of the same series of events as the facts that gave rise to the person’s conviction for a qualifying offence; and
+- (c) for which the offender may or must be disqualified from holding or obtaining a driver licence under this Act or under [section 124](../2002/9-sentencing-act-2002.md#DLM136832) of the Sentencing Act 2002
 
 **control**, in relation to a transport service, means direct or indirect control of the management of the whole or part of the transport service by a shareholding or the holding of any position (however described) in the management of the whole or part of the transport service that gives the person a significant influence on the operation of the whole or part of the service (whether or not other persons are also involved)
 
@@ -369,6 +377,11 @@ An Act—
 - (c) any offence against regulations made under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition; or
 - (d) a toll offence
 
+**non-serviced area** means an area that is identified on an Internet site maintained by or on behalf of the Agency and—
+
+- (a) is 70 km or more from an approved provider’s service centre or is on an island without an approved provider’s service centre; and
+- (b) is not able to be serviced by an approved provider via remote technology
+
 **novice driver** has the meaning specified by the rules
 
 **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
@@ -503,6 +516,8 @@ in which case **owner** means the person who, but for the bailment or letting on
   - (i) any controlled drug analogue (within the meaning of controlled drug analogue in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975); and
   - (ii) any prescription medicine; but
 - (c) excludes any substance, preparation, mixture, or article specified in paragraph (a) or (b)(i) if it is excluded by regulations made under this Act
+
+**qualifying offence** is an offence described in [section 65AB(1)](#LMS63089)
 
 **rail operator** has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
 
@@ -720,7 +735,7 @@ used on a road for the purpose of traffic control
 
 **zero alcohol licence** means a licence that—
 
-- (a) is issued to a person who is authorised to obtain the licence by a court order made under [section 65B(2)](#DLM4738731); and
+- (a) is issued to a person who is authorised to obtain the licence by a court order referred to in [section 65B(1)](#DLM4738731); and
 - (b) authorises the person to drive on the condition that neither the person’s breath nor the person’s blood contains alcohol.
 
 (1A) If a transport service includes the use of vehicles that are specified as exempt vehicles in the regulations or the rules, the operation of those vehicles is not to be treated as part of the operation of the service.
@@ -752,7 +767,10 @@ used on a road for the purpose of traffic control
 
 - Section 2(1) **Agency**: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **alcohol interlock device**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **alcohol interlock device** paragraph (c): amended, on 1 July 2018, by [section 5(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **alcohol interlock licence**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **alcohol interlock licence**: amended, on 1 July 2018, by [section 5(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **alcohol interlock sentence**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **approved provider**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **approved taxi organisation**: repealed, on 1 October 2017, by [section 61(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **assessment centre**: amended, on 11 August 2017, by [section 89(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -766,6 +784,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **commercial public transport service**: repealed, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 2(1) **compulsory impairment test**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) **conclusive evidential breath-testing device**: repealed, on 29 December 2001, by [section 4(2)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 2(1) **concurrent offence**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **control**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **control**: amended, on 1 October 2017, by [section 61(2)(a)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **control**: amended, on 1 October 2017, by [section 61(2)(b)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -847,6 +866,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **moving vehicle offence** paragraph (c): amended, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **moving vehicle offence** paragraph (d): added, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **national land transport strategy** or **strategy**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **non-serviced area**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **optometrist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **organised criminal activity**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -875,6 +895,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **qualifying bylaw**: amended, on 10 May 2011, by [section 4(10)(b)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **qualifying drug**: inserted, on 1 November 2009, by [section 4(3)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095518) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) **qualifying drug** paragraph (a)(i): amended, on 9 August 2011, by [section 12(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 2(1) **qualifying offence**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **rail operator**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **rail participant**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **rail service operator**: repealed, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
@@ -934,6 +955,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **vehicle recovery service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **work time**: substituted, on 10 May 2011, by [section 4(16)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **zero alcohol licence**: added, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **zero alcohol licence** paragraph (a): amended, on 1 July 2018, by [section 5(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1A): inserted, on 1 October 2007, by [section 4(13)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(2): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(2): amended, on 10 May 2011, by [section 4(19)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -3256,14 +3278,18 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
+(3A) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (3)(b) does not apply and [section 65AH(3)(b)](#LMS61405) applies.
+
 (4) If a person is convicted of a third or subsequent offence against subsection (1) (whether or not of the same kind of offence as the previous offences),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
+(4A) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (4)(b) does not apply and [section 65AH(3)(b)](#LMS61405) applies.
+
 (5) For the purposes of this section, a conviction for an offence against a provision of the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) or the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence specified in subsection (1) is to be treated as a conviction for an offence specified in that subsection.
 
-(6) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(6) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [ss 30AA(2B), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [35(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -3276,7 +3302,10 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - Section 32(2)(b): amended, on 16 January 2006, by [section 21(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)(b)(i): substituted, on 16 January 2006, by [section 21(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 32(2)(b)(ii): substituted, on 16 January 2006, by [section 21(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352549) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 32(3A): inserted, on 1 July 2018, by [section 6(1)](../2017/34-land-transport-amendment-act-2017.md#DLM7158306) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 32(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 32(4A): inserted, on 1 July 2018, by [section 6(2)](../2017/34-land-transport-amendment-act-2017.md#DLM7158306) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 32(6): replaced, on 1 July 2018, by [section 6(3)](../2017/34-land-transport-amendment-act-2017.md#DLM7158306) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3286,14 +3315,29 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 (1) A person commits an offence if the person holds or applies for a driver licence while disqualified from doing so or while his or her driver licence is suspended.
 
+(1A) Subsection (1) does not apply in relation to—
+
+- (a) an application for an alcohol interlock licence made in accordance with an alcohol interlock sentence; or
+- (b) an application for a zero alcohol licence made in accordance with [section 65B](#DLM4738731).
+
 (2) If a person is convicted of an offence against subsection (1),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(2A) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (2)(b) does not apply and [section 65AH(3)(b)](#LMS61405) applies.
+
+(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [ss 30AA(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1A): inserted, on 1 July 2018, by [section 7(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960736) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 33(2A): inserted, on 1 July 2018, by [section 7(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960736) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 33(3): replaced, on 1 July 2018, by [section 7(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960736) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM434646"></a>
 
@@ -3340,9 +3384,18 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(2A) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (2)(b) does not apply and [section 65AH(3)(b)](#LMS61405) applies.
+
+(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [ss 30AA(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [65(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2A): inserted, on 1 July 2018, by [section 8(1)](../2017/34-land-transport-amendment-act-2017.md#DLM7158307) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 35(3): replaced, on 1 July 2018, by [section 8(2)](../2017/34-land-transport-amendment-act-2017.md#DLM7158307) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM434651"></a>
 
@@ -3359,7 +3412,9 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - (a) the maximum penalty is imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(2A) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (2)(b) is the period of disqualification for the purposes of [section 65AE(d)](#LMS61399) (*see* [section 65AH(3)(a)](#LMS61405)).
+
+(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [ss 30AA(1), (2A)(b), (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [55(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -3370,6 +3425,8 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - Section 36(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 36(1)(a): amended, on 10 May 2011, by [section 19(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231179) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 36(1)(b): amended, on 10 May 2011, by [section 19(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231179) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 36(2A): inserted, on 1 July 2018, by [section 9(1)](../2017/34-land-transport-amendment-act-2017.md#DLM7158308) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 36(3): replaced, on 1 July 2018, by [section 9(2)](../2017/34-land-transport-amendment-act-2017.md#DLM7158308) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3387,12 +3444,16 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - (a) the maximum penalty is imprisonment for a term not exceeding 10 years or a fine not exceeding $20,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(2A) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (2)(b) is the period of disqualification for the purposes of [section 65AE(d)](#LMS61399) (*see* [section 65AH(3)(a)](#LMS61405)).
+
+(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 <details><summary>Amendment history</summary>
 
 - Section 36AA: inserted, on 10 May 2011, by [section 20](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231180) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 36AA(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36AA(2A): inserted, on 1 July 2018, by [section 10(1)](../2017/34-land-transport-amendment-act-2017.md#DLM7158309) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 36AA(3): replaced, on 1 July 2018, by [section 10(2)](../2017/34-land-transport-amendment-act-2017.md#DLM7158309) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3413,25 +3474,32 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - (a) is liable on conviction to imprisonment for a term not exceeding 5 years or a fine not exceeding $20,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
+(2A) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (2)(b) is the period of disqualification for the purposes of [section 65AE(d)](#LMS61399) (*see* [section 65AH(3)(a)](#LMS61405)).
+
 (3) A person who commits an offence against subsection (1)(a) or (c) and by the act or omission causes the death of another person—
 
 - (a) is liable on conviction to imprisonment for a term not exceeding 10 years or a fine not exceeding $20,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(4) A person who commits an offence against subsection (1)(a) or (c) but does not, by that act or omission, cause injury to, or the death of, another person is liable on conviction to the penalties set out in [section 35(2)](#DLM434650), and section 35(2) and (3) apply as if the offence were an offence against section 35(1)(a) (operating a motor vehicle recklessly on a road).
+(3A) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (3)(b) is the period of disqualification for the purposes of [section 65AE(d)](#LMS61399) (*see* [section 65AH(3)(a)](#LMS61405)).
+
+(4) A person who commits an offence against subsection (1)(a) or (c) but does not, by that act or omission, cause injury to, or the death of, another person is liable on conviction to the penalties set out in [section 35(2)](#DLM434650), and section 35(2), (2A), and (3) apply as if the offence were an offence against section 35(1)(a) (operating a motor vehicle recklessly on a road).
 
 (5) A person who commits an offence against subsection (1)(b) is liable on conviction to a fine not exceeding $3,000.
 
-(6) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(6) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 <details><summary>Amendment history</summary>
 
 - Section 36A: inserted, on 2 May 2003, by [section 6](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187883) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 - Section 36A(2): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36A(2A): inserted, on 1 July 2018, by [section 11(1)](../2017/34-land-transport-amendment-act-2017.md#DLM7158310) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 36A(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 36A(3A): inserted, on 1 July 2018, by [section 11(2)](../2017/34-land-transport-amendment-act-2017.md#DLM7158310) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 36A(4): amended, on 1 July 2018, by [section 11(3)](../2017/34-land-transport-amendment-act-2017.md#DLM7158310) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 36A(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 36A(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 36A(6): added, on 10 May 2011, by [section 21(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231182) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 36A(6): replaced, on 1 July 2018, by [section 11(4)](../2017/34-land-transport-amendment-act-2017.md#DLM7158310) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3497,7 +3565,9 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(2A) If an offence against subsection (1) or (1A) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (2)(b) is the period of disqualification for the purposes of [section 65AE(d)](#LMS61399) (*see* [section 65AH(3)(a)](#LMS61405)).
+
+(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [ss 30AA(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -3505,6 +3575,8 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 
 - Section 38(1A): inserted, on 22 June 2005, by [section 25(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352556) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 38(2): amended, on 22 June 2005, by [section 25(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352556) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 38(2A): inserted, on 1 July 2018, by [section 12(1)](../2017/34-land-transport-amendment-act-2017.md#DLM7158311) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 38(3): replaced, on 1 July 2018, by [section 12(2)](../2017/34-land-transport-amendment-act-2017.md#DLM7158311) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3522,13 +3594,17 @@ The Agency may, in accordance with the rules, approve or revoke an alternative m
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 years or a fine not exceeding $10,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(2A) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (2)(b) is the period of disqualification for the purposes of [section 65AE(d)](#LMS61399) (*see* [section 65AH(3)(a)](#LMS61405)).
+
+(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [ss 30AA(2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [56(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 39(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 39(2A): inserted, on 1 July 2018, by [section 13(1)](../2017/34-land-transport-amendment-act-2017.md#DLM7158312) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 39(3): replaced, on 1 July 2018, by [section 13(2)](../2017/34-land-transport-amendment-act-2017.md#DLM7158312) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3804,8 +3880,8 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (7) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then in relation to that alcohol interlock sentence—
 
-- (a) section 65AH(3) does not apply; and
-- (b) the mandatory disqualification in subsection (3), (4), or (5) is the period of disqualification for the purposes of section 65AE(d).
+- (a) [section 65AH(3)](#LMS61405) does not apply; and
+- (b) the mandatory disqualification in subsection (3), (4), or (5) is the period of disqualification for the purposes of [section 65AE(d)](#LMS61399).
 
 (8) Subsection (6) does not apply to offending that occurs after the facts that gave rise to the person’s conviction for an offence described in subsection (1).
 
@@ -3862,16 +3938,16 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 #### 55A Offences concerning alcohol interlock devices
 
-(1) This section applies if a person tampers with, or attempts to tamper with, an alcohol interlock device, or uses an alcohol interlock device in contravention of an order made by a court under [section 65A(2)](#DLM4738730).
+(1) This section applies if a person tampers with, or attempts to tamper with, an alcohol interlock device, or uses an alcohol interlock device in contravention of an alcohol interlock sentence.
 
 (2) If this section applies,—
 
 - (a) the person who holds the alcohol interlock licence to which the alcohol interlock device applies commits an offence; or
-- (b) the person who tampered with, or attempted to tamper with, the alcohol interlock device or used the alcohol interlock device in contravention of an order made under [section 65A(2)](#DLM4738730) commits an offence.
+- (b) the person who tampered with, or attempted to tamper with, the alcohol interlock device or used the alcohol interlock device in contravention of an alcohol interlock sentence commits an offence.
 
 (3) It is a defence to proceedings for an offence against subsection (2)(a) if the person who holds an alcohol interlock licence establishes that the person—
 
-- (a) did not tamper with, or attempt to tamper with, the alcohol interlock device or use the alcohol interlock device in contravention of an order made under [section 65A(2)](#DLM4738730); and
+- (a) did not tamper with, or attempt to tamper with, the alcohol interlock device or use the alcohol interlock device in contravention of an alcohol interlock sentence; and
 - (b) was not involved in the commission of the offence against subsection (2)(b).
 
 (4) The maximum penalty on conviction for an offence against subsection (2)(a) or (b) is a fine not exceeding $3,000.
@@ -3879,6 +3955,9 @@ A court may impose a fine for an infringement offence, other than an overloading
 <details><summary>Amendment history</summary>
 
 - Section 55A: inserted, on 10 September 2012, by [section 24](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231185) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 55A(1): amended, on 1 July 2018, by [section 14(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960737) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 55A(2)(b): amended, on 1 July 2018, by [section 14(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960737) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 55A(3)(a): amended, on 1 July 2018, by [section 14(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960737) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3910,16 +3989,24 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
+(3A) The mandatory disqualification in subsection (3)(b) does not apply if—
+
+- (a) an order is made under [section 65](#DLM434820); or
+- (b) an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395).
+
 (4) If a person is convicted of a third or subsequent offence against subsection (1) or subsection (2), or any of [sections 57A(1)](#DLM2507342), [58(1)](#DLM434697), [60(1)](#DLM434802), or [61(1) or (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
-(4A) Subsection (4)(b) does not apply if an order is made under [section 65](#DLM434820).
+(4A) The mandatory disqualification in subsection (4)(b) does not apply if—
+
+- (a) an order is made under [section 65](#DLM434820); or
+- (b) an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395).
 
 (5) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence specified in subsection (4) is to be treated as a conviction for an offence specified in that subsection.
 
-(6) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(6) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [ss 30AB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58(1)(a), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -3928,8 +4015,10 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 56(1A): inserted, on 1 December 2014, by [section 5(1)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735714) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 56(2A): inserted, on 1 December 2014, by [section 5(2)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735714) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 56(2B): inserted, on 1 December 2014, by [section 5(2)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735714) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 56(3A): inserted, on 1 July 2018, by [section 15(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960738) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 56(4): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 56(4A): inserted, on 16 January 2006, by [section 31(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352565) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 56(4A): replaced, on 1 July 2018, by [section 15(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960738) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 56(6): replaced, on 1 July 2018, by [section 15(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960738) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3950,7 +4039,12 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,250; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 3 months or more.
 
-(4) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(4) The mandatory disqualification in subsection (3)(b) does not apply if—
+
+- (a) an order is made under [section 65](#DLM434820); or
+- (b) an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395).
+
+(5) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [ss 30AB(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58(1)(f), (g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -3958,6 +4052,8 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 - Section 57(1A): inserted, on 7 August 2011, by [section 25(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231187) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 57(2A): inserted, on 7 August 2011, by [section 25(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231187) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 57(4): replaced, on 1 July 2018, by [section 16](../2017/34-land-transport-amendment-act-2017.md#DLM6960739) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 57(5): inserted, on 1 July 2018, by [section 16](../2017/34-land-transport-amendment-act-2017.md#DLM6960739) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -3974,6 +4070,11 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $2,250; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 3 months or more.
 
+(3A) The mandatory disqualification in subsection (3)(b) does not apply if—
+
+- (a) an order is made under [section 65](#DLM434820); or
+- (b) an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395).
+
 (4) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), exceeds 250 micrograms of alcohol per litre of breath.
 
 (5) A person who holds an alcohol interlock licence or a zero alcohol licence commits an offence if the person drives or attempts to drive a motor vehicle on a road while the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), exceeds 50 milligrams of alcohol per 100 millilitres of blood.
@@ -3983,7 +4084,12 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(7) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(7) The mandatory disqualification in subsection (6)(b) does not apply if—
+
+- (a) an order is made under [section 65](#DLM434820); or
+- (b) an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395).
+
+(8) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 <details><summary>Amendment history</summary>
 
@@ -3992,10 +4098,13 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 57AA(1): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 57AA(2): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 57AA(2): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 57AA(3A): inserted, on 1 July 2018, by [section 17(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960740) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 57AA(4): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 57AA(4): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 57AA(5): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 57AA(5): amended, on 1 July 2013, pursuant to [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 57AA(7): replaced, on 1 July 2018, by [section 17(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960740) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 57AA(8): inserted, on 1 July 2018, by [section 17(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960740) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -4013,23 +4122,30 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
+(2A) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (2)(b) does not apply and [section 65AH(3)(b)](#LMS61405) applies.
+
 (3) If a person is convicted of a third or subsequent offence against subsection (1) or any of [sections 56(1)](#DLM434692), 56(2), [58(1)](#DLM434697), [60(1)](#DLM434802), [61(1)](#DLM434807), and 61(2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
+(3A) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (3)(b) does not apply and [section 65AH(3)(b)](#LMS61405) applies.
+
 (4) Subsection (3)(b) does not apply if an order is made under [section 65](#DLM434820).
 
 (5) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) that corresponds to an offence specified in subsection (3) is to be treated as a conviction for an offence specified in that subsection.
 
-(6) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(6) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 <details><summary>Amendment history</summary>
 
 - Section 57A: inserted, on 1 November 2009, by [section 7](../2009/17-land-transport-amendment-act-2009.md#DLM2014928) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 57A heading: amended, on 1 November 2009, by [section 13(1)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475704) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 57A(1)(b): substituted, on 1 November 2009, by [section 13(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475704) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 57A(2A): inserted, on 1 July 2018, by [section 18(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960741) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 57A(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 57A(3A): inserted, on 1 July 2018, by [section 18(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960741) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 57A(6): replaced, on 1 July 2018, by [section 18(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960741) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -4049,16 +4165,28 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
+(2A) The mandatory disqualification in subsection (2)(b) does not apply to an offence against subsection (1)(a) that is a qualifying offence if—
+
+- (a) an order is made under [section 65](#DLM434820); or
+- (b) an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395).
+
+(2B) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (3)(b) does not apply and [section 65AH(3)(b)](#LMS61405) applies.
+
 (3) If a person is convicted of a third or subsequent offence against subsection (1) or any of [sections 56(1)](#DLM434692), 56(2), [57A(1)](#DLM2507342), [60(1)](#DLM434802), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
-(3A) Subsection (3)(b) does not apply if an order is made under [section 65](#DLM434820).
+(3A) The mandatory disqualification in subsection (3)(b) does not apply to an offence against subsection (1)(a) that is a qualifying offence if—
+
+- (a) an order is made under [section 65](#DLM434820); or
+- (b) an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395).
+
+(3B) If an offence against subsection (1) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (3)(b) does not apply and [section 65AH(3)(b)](#LMS61405) applies.
 
 (4) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence specified in subsection (3) is to be treated as a conviction for an offence specified in that subsection.
 
-(5) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(5) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [s 58(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -4067,8 +4195,12 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 58(1): substituted, on 1 November 2009, by [section 8](../2009/17-land-transport-amendment-act-2009.md#DLM2165124) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(1)(b): amended, on 9 August 2011, by [section 12(3)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827723) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 58(1A): inserted, on 1 November 2009, by [section 8](../2009/17-land-transport-amendment-act-2009.md#DLM2165124) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 58(2A): inserted, on 1 July 2018, by [section 19(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960742) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 58(2B): inserted, on 1 July 2018, by [section 19(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960742) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 58(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 58(3A): inserted, on 16 January 2006, by [section 32(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352566) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 58(3A): replaced, on 1 July 2018, by [section 19(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960742) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 58(3B): inserted, on 1 July 2018, by [section 19(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960742) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 58(5): replaced, on 1 July 2018, by [section 19(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960742) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -4118,12 +4250,20 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 months or a fine not exceeding $4,500; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
+(2A) The mandatory disqualification in subsection (2)(b) does not apply if—
+
+- (a) an order is made under [section 65](#DLM434820); or
+- (b) an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395).
+
 (3) If a person is convicted of a third or subsequent offence against subsection (1) or any of [sections 56(1), 56(2)](#DLM434692), [57A(1)](#DLM2507342), [58(1)](#DLM434697), and [61(1) and (2)](#DLM434807) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions),—
 
 - (a) the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
-(3A) Subsection (3)(b) does not apply if an order is made under [section 65](#DLM434820).
+(3A) The mandatory disqualification in subsection (3)(b) does not apply if—
+
+- (a) an order is made under [section 65](#DLM434820); or
+- (b) an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395).
 
 (3B) Subsection (3C) applies to a person who—
 
@@ -4134,7 +4274,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (4) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence specified in subsection (3) is to be treated as a conviction for an offence specified in that subsection.
 
-(5) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(5) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [ss 30AB(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [58E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -4145,10 +4285,12 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 60(1)(c): amended, on 1 November 2009, by [section 10(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014932) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(1)(c): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 60(1)(d): added, on 1 November 2009, by [section 10(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014932) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 60(2A): inserted, on 1 July 2018, by [section 20(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960743) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 60(3): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 60(3A): inserted, on 16 January 2006, by [section 33(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352567) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 60(3A): replaced, on 1 July 2018, by [section 20(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960743) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 60(3B): inserted, on 1 December 2014, by [section 6](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735715) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 60(3C): inserted, on 1 December 2014, by [section 6](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735715) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 60(5): replaced, on 1 July 2018, by [section 20(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960743) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -4185,9 +4327,13 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (3B) Subsection (3A) does not apply if an order is made under [section 65](#DLM434820).
 
+(3BA) If an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395) for an offence against subsection (1) or (2)(a) that is a qualifying offence, then the mandatory disqualification in subsection (3)(b), (3AA)(b), or (3A) (whichever applies) is the period of disqualification for the purposes of [section 65AE(d)](#LMS61399) (*see* [section 65AD](#LMS61397)).
+
+(3BB) If an offence against subsection (2) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (3)(b), (3AA)(b), or (3A) (whichever applies) is the period of disqualification for the purposes of [section 65AE(d)](#LMS61399) (*see* [section 65AH(3)(a)](#LMS61405)).
+
 (3C) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence specified in subsection (3A) is to be treated as a conviction for an offence specified in that subsection.
 
-(4) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(4) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [ss 30AB(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -4208,7 +4354,10 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 61(3A): inserted, on 16 January 2006, by [section 34(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352568) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(3A): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(3B): inserted, on 16 January 2006, by [section 34(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352568) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(3BA): inserted, on 1 July 2018, by [section 21(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960744) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 61(3BB): inserted, on 1 July 2018, by [section 21(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960744) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 61(3C): inserted, on 10 May 2011, by [section 27(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231190) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 61(4): replaced, on 1 July 2018, by [section 21(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960744) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -4234,7 +4383,13 @@ A court may impose a fine for an infringement offence, other than an overloading
 - (a) the maximum penalty is imprisonment for a term not exceeding 3 years or a fine not exceeding $10,000; and
 - (b) the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more.
 
-(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
+(3) Subsection (2)(b) does not apply if an order is made under [section 65](#DLM434820).
+
+(4) If an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395) for an offence described in subsection (1)(a) that is a qualifying offence, then the mandatory disqualification in subsection (2)(b) is the period of disqualification for the purposes of [section 65AE(d)](#LMS61399) (*see* [section 65AD](#LMS61397)).
+
+(5) If an offence against subsection (1) or (1B) is a concurrent offence in relation to a qualifying offence for an alcohol interlock sentence, then the mandatory disqualification in subsection (2)(b) is the period of disqualification for the purposes of [section 65AE(d)](#LMS61399) (*see* [section 65AH(3)(a)](#LMS61405)).
+
+(6) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887) (which allows a court not to order disqualification for special reasons relating to the offence).
 
 1962 No 135 [ss 30AA(2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), [56(1A)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -4248,6 +4403,10 @@ A court may impose a fine for an infringement offence, other than an overloading
 - Section 62(1B): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 62(1B)(c): substituted, on 1 November 2009, by [section 14](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475705) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 62(2): amended, on 1 November 2009, by [section 12(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2165126) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 62(3): replaced, on 1 July 2018, by [section 22](../2017/34-land-transport-amendment-act-2017.md#DLM6960745) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 62(4): inserted, on 1 July 2018, by [section 22](../2017/34-land-transport-amendment-act-2017.md#DLM6960745) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 62(5): inserted, on 1 July 2018, by [section 22](../2017/34-land-transport-amendment-act-2017.md#DLM6960745) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 62(6): inserted, on 1 July 2018, by [section 22](../2017/34-land-transport-amendment-act-2017.md#DLM6960745) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -4259,9 +4418,15 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 (2) This section does not limit the power of a court under any other provision of this Act to disqualify a person for a period exceeding 10 years.
 
-(3) This section overrides [section 94](#DLM435018) (which relates to community-based sentences).
+(3) This section overrides [section 94](#DLM435018) (which allows a court to substitute disqualification with a community-based sentence).
 
 1962 No 135 [s 30AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 63(3): amended, on 1 July 2018, by [section 23](../2017/34-land-transport-amendment-act-2017.md#DLM6960746) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 ### Defences
 
@@ -4332,17 +4497,17 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 </details>
 
-### Repeat offences and certain first time offences
+### Mandatory disqualification and assessment for repeat offences
 
 <details><summary>Amendment history</summary>
 
-- Heading: amended, on 10 May 2011, by [section 29(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231192) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Heading: replaced, on 1 July 2018, by [section 24](../2017/34-land-transport-amendment-act-2017.md#DLM6960747) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
 <a id="DLM434820"></a>
 
-#### 65 Mandatory penalties for repeat offences involving use of alcohol or drugs
+#### 65 Mandatory disqualification and assessment for repeat offences
 
 (1) This section applies to offences against any of [sections 56 to 62](#DLM434692).
 
@@ -4358,10 +4523,14 @@ A court may impose a fine for an infringement offence, other than an overloading
   - (ii) the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen, exceeded 200 milligrams of alcohol per 100 millilitres of blood; or
 - (b) an offence against [section 59](#DLM434801) or [section 60](#DLM434802) (which relate to failing to remain or to accompany or to permit a blood specimen to be taken for the purposes of the administration of breath tests and blood tests).
 
+(3A) The mandatory disqualification in subsection (2) is replaced by any alcohol interlock sentence ordered under [section 65AC(1)](#LMS61395) (whether or not the alcohol interlock sentence is ordered at the same time as, or after, the order made under subsection (2)).
+
 (4) The court must make an order that requires a person to attend an assessment centre and that disqualifies that person from holding or obtaining a driver licence until the Agency removes that disqualification under [section 100](#DLM435064) if—
 
 - (a) the court convicts that person of a third or subsequent offence to which this section applies; and
 - (b) the 2 or more previous offences were committed within 5 years of the date of the commission of the offence being dealt with by the court.
+
+(4A) The mandatory disqualification in subsection (4) is replaced by any alcohol interlock sentence ordered under [section 65AC(1)](#LMS61395) (whether or not the alcohol interlock sentence is ordered at the same time as, or after, the order made under subsection (4)).
 
 (5) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) corresponding to an offence to which this section applies is to be treated as a conviction for an offence specified in subsection (1).
 
@@ -4369,10 +4538,13 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 <details><summary>Amendment history</summary>
 
+- Section 65 heading: replaced, on 1 July 2018, by [section 25(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960749) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65(2): substituted, on 10 May 2011, by [section 29(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231192) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 65(3): amended, on 10 May 2011, by [section 29(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231192) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 65(3A): inserted, on 1 July 2018, by [section 25(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960749) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 65(4): substituted, on 16 January 2006, by [section 36](../2005/77-land-transport-amendment-act-2005.md#DLM352570) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 65(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65(4A): inserted, on 1 July 2018, by [section 25(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960749) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -4380,60 +4552,262 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 #### 65A Alcohol interlock requirements for repeat offences or certain first time offences involving use of alcohol
 
-(1) This section applies if—
+<details><summary>Amendment history</summary>
 
-- (a) a court convicts a person of an offence involving the use of alcohol against any of [sections 56(1)](#DLM434692), 56(2), [57(1)](#DLM434696), 57(2), [58(1)(a)](#DLM434697), [60(1)(a) to (c)](#DLM434802), [61(1)](#DLM434807), 61(2), and [62(1)(a)](#DLM434811); and
-- (b) either—
-  - (i) the person convicted has previously been convicted of such an offence committed within 5 years of the date of the commission of the offence being dealt with by the court; or
-  - (ii) the offence for which the person is convicted under paragraph (a) involves either or both of the following:
-    - (A) the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), is 800 micrograms of alcohol per litre of breath or higher:
-    - (B) the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), is 160 milligrams of alcohol per 100 millilitres of blood or higher.
+- Section 65A: repealed, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
 
-(2) If this section applies, the court must, if the court imposes a sentence for an alcohol interlock licence disqualification,—
+</details>
 
-- (a) disqualify the person from holding any driver licence for a period of 3 months; and
-- (b) make an order that—
-  - (i) authorises the person to apply for an alcohol interlock licence at the end of the 3-month disqualification period; and
-  - (ii) requires the person, while holding an alcohol interlock licence, to—
-    - (A) drive only a vehicle or vehicles to which an alcohol interlock device is fitted; and
-    - (B) apply for a zero alcohol licence, which the Agency may issue only on successful completion of the criteria specified in subparagraph (iv); and
-  - (iii) provides that the person may apply for any other driver licence (including, but not limited to, a limited licence) only if the person has obtained, and has satisfied the requirements of, the alcohol interlock licence; and
-  - (iv) provides that the alcohol interlock device in the person's vehicle may be removed only if the person—
-    - (A) has held the alcohol interlock licence for at least 12 months; and
-    - (B) has not violated any of the requirements of the alcohol interlock licence during the 6-month period preceding the date on which the alcohol interlock device is removed, or has completed an assessment and has not violated any of the requirements of the alcohol interlock licence during the 3-month period preceding the date on which the alcohol interlock device is removed; and
-  - (v) ends the person's disqualification under [section 65](#DLM434820), if the person was disqualified under section 65.
+*\[Repealed\]*
 
-(3) The imposition of a mandatory disqualification under this section is subject to [section 81](#DLM434887).
-
-(4) A person who is subject to an order under subsection (2) and does not apply for an interlock licence is to be treated as a person with a licence of no effect.
+### Mandatory alcohol interlock sentence for repeat offences and certain first offences
 
 <details><summary>Amendment history</summary>
 
-- Section 65A: inserted, on 10 September 2012, by [section 30](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231193) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Heading: inserted, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS63089"></a>
+
+#### 65AB Qualifying offences
+
+(1) [Section 65AC](#LMS61395) applies if a court convicts a person of an offence in relation to alcohol against any of [sections 56(1)](#DLM434692), 56(2), [57(1)](#DLM434696), 57(2), [57AA](#DLM4738719), [58(1)(a)](#DLM434697), [60(1)(a) to (c)](#DLM434802), [61(1)](#DLM434807), 61(2)(a), and [62(1)(a)](#DLM434811) and either—
+
+- (a) the person convicted has previously been convicted of such an offence committed within 5 years of the date of the commission of the offence being dealt with by the court (whether or not [section 65(2) or (4)](#DLM434820) also applies); or
+- (b) the offence for which the person is convicted involves either or both of the following:
+  - (i) the proportion of alcohol in the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under [section 69](#DLM434828), is or exceeds 800 micrograms of alcohol per litre of breath:
+  - (ii) the proportion of alcohol in the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under [section 72](#DLM434833) or [73](#DLM434836), is or exceeds 160 milligrams of alcohol per 100 millilitres of blood.
+
+(2) However, [section 65AI](#LMS61412) applies instead of [section 65AC](#LMS61395) if a person described in subsection (1)—
+
+- (a) has a medical condition (as certified by an appropriately qualified health practitioner) that renders him or her incapable of providing a valid breath sample to activate an alcohol interlock device; or
+- (b) usually lives in a non-serviced area and is not prepared to drive to a serviced area for an initial installation and any necessary service; or
+- (c) has never held a New Zealand licence; or
+- (d) holds a licence that has been revoked or is suspended (except one that is suspended under [section 90](#DLM435012), [95](#DLM435024), or [95A](#DLM3820327)); or
+- (e) is not likely, during the term of any alcohol interlock sentence that would otherwise apply, to—
+  - (i) have lawful possession of a motor vehicle to the extent of being able to use it and fit it with an alcohol interlock device; or
+  - (ii) have the type of possession described in subparagraph (i) of a motor vehicle that is technically able to be fitted with an alcohol interlock device.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AB: inserted, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61395"></a>
+
+#### 65AC Alcohol interlock sentence
+
+(1) If this section applies, the court must order an alcohol interlock sentence.
+
+(2) An alcohol interlock sentence—
+
+- (a) disqualifies the person from holding or obtaining a driver licence for the period required by [section 65AE](#LMS61399); and
+- (b) authorises the person to apply for an alcohol interlock licence at the end of that period; and
+- (c) disqualifies the person from holding or obtaining any licence except an alcohol interlock licence; and
+- (d) authorises the person, after complying with the alcohol interlock licence requirements, to apply to replace the alcohol interlock licence with a zero alcohol licence.
+
+(3) Subsection (1) applies unless for special reasons relating to the qualifying offence the court thinks fit to order otherwise and, if so,—
+
+- (a) [section 94](#DLM435018) may apply (and a reference to disqualification in section 94 must be treated as if it referred to an alcohol interlock sentence); but
+- (b) an alcohol interlock sentence may not otherwise be substituted by a community-based sentence.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AC: inserted, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61397"></a>
+
+#### 65AD Injury or death
+
+If a qualifying offence resulted in injury or death, the court must disqualify the person from holding or obtaining a driver licence for the period of disqualification that is appropriate under the provision relating to the qualifying offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AD: inserted, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61399"></a>
+
+#### 65AE Period of disqualification
+
+The period of disqualification for an alcohol interlock sentence is the greatest of the following periods:
+
+- (a) 28 days; and
+- (b) any period when the person’s licence is expired or suspended under [section 90](#DLM435012), [95](#DLM435024), or [95A](#DLM3820327); and
+- (c) any period when the person is in prison (because of the qualifying offence or otherwise); and
+- (d) any period when the person is disqualified from holding or obtaining a driver licence, including—
+  - (i) under [section 65AD](#LMS61397); or
+  - (ii) under [section 65AH(3)](#LMS61405); or
+  - (iii) because of an existing disqualification (except a disqualification under [section 65(2) or (4)](#DLM434820): *see* [section 65(3A) and (4A)](#DLM434820)).
+
+<details><summary>Amendment history</summary>
+
+- Section 65AE: inserted, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61401"></a>
+
+#### 65AF Alcohol interlock sentence disqualifies person from driving except under alcohol interlock licence
+
+A person who is subject to an alcohol interlock sentence and who does not apply for an alcohol interlock licence is disqualified from holding or obtaining a driver licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AF: inserted, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61403"></a>
+
+#### 65AG Alcohol interlock licence requirements
+
+(1) An alcohol interlock licence replaces any licence held by a person.
+
+(2) An alcohol interlock licence requires a person holding it to drive only a motor vehicle or vehicles to which an alcohol interlock device is fitted.
+
+(3) A person may apply under [section 100A](#DLM4740418) to replace an alcohol interlock licence with a zero alcohol licence if—
+
+- (a) every motor vehicle the person has driven for 12 months (or more) had an alcohol interlock device fitted and operating; and
+- (b) in relation to a person who is required to attend an assessment centre under [section 65](#DLM434820) (or any other section), the person has attended and been assessed as being a fit person to hold a driver licence; and
+- (c) during the previous 6 months, the person—
+  - (i) has not attempted to drive while the person’s breath contained a proportion of alcohol above the level to which the device is set; and
+  - (ii) has not committed a qualifying offence or an offence against [section 55A](#DLM4738716); and
+  - (iii) has complied with any relevant regulations made under this Act.
+
+(4) The 6-month period referred to in subsection (3)(c) may be reduced to 3 months if the person has been assessed at an assessment centre (whether the attendance was voluntary or ordered by a court) as a fit person to hold a driver licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AG: inserted, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61405"></a>
+
+#### 65AH When court may take alcohol interlock sentence into account
+
+**Fines, imprisonment, assessments, or community-based sentences**
+
+(1) A court must order any fine, imprisonment, assessment, or community-based sentence that is appropriate for a qualifying offence or a concurrent offence regardless of the requirement to impose an alcohol interlock sentence.
+
+(2) However, the court may take into account the cost of an alcohol interlock sentence and may discount the amount of any fine.
+
+**Disqualifications**
+
+(3) For a concurrent offence,—
+
+**Injury or death**
+
+- (a) that resulted in injury or death, the court must disqualify the person from holding or obtaining a driver licence for the period of disqualification that is appropriate under the provision relating to the concurrent offence:
+
+**No injury or death**
+
+- (b) that did not result in injury or death, the court may, taking into account the alcohol interlock sentence that must be ordered for the qualifying offence under [section 65AC](#LMS61395), choose not to order any disqualification that might otherwise apply to the concurrent offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AH: inserted, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61412"></a>
+
+#### 65AI Exceptions: persons who are not to be given alcohol interlock sentence
+
+If this section applies because an exception described in [section 65AB(2)](#LMS63089) applies to the person, a court must—
+
+- (a) disqualify the person from holding or obtaining a driver licence for the period that is appropriate under the provision relating to the qualifying offence; and
+- (b) order any fine, imprisonment, assessment, or community-based sentence that is appropriate for the qualifying offence; and
+- (c) if a disqualification is ordered, authorise the person to apply for a zero alcohol licence at the end of the period of disqualification.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AI: inserted, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61414"></a>
+
+#### 65AJ Effect of subsequent qualifying offences on alcohol interlock sentence
+
+(1) This section applies to a person with an alcohol interlock sentence who is convicted of a subsequent qualifying offence.
+
+(2) The court must replace the alcohol interlock sentence with a new alcohol interlock sentence under [section 65AC](#LMS61395) unless—
+
+- (a) [section 65AC(3)](#LMS61395) applies to the subsequent qualifying offence; or
+- (b) an exception described in [section 65AB(2)](#LMS63089) now applies to the person (in which case, [section 65AI](#LMS61412) applies).
+
+(3) [Sections 65AC to 65AI](#LMS61395) apply to the new alcohol interlock sentence as if a reference to a qualifying offence in those sections were a reference to the subsequent qualifying offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AJ: inserted, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61417"></a>
+
+#### 65AK Effect of other subsequent offences on alcohol interlock licence
+
+(1) This section applies to a person with an existing alcohol interlock licence—
+
+- (a) who is convicted of a subsequent offence that is not a qualifying offence; and
+- (b) who is disqualified under this Act or under [section 124](../2002/9-sentencing-act-2002.md#DLM136832) of the Sentencing Act 2002 from holding or obtaining a driver licence for that subsequent offence.
+
+(2) In order to continue the existing alcohol interlock licence, the court must authorise the person to apply for a new alcohol interlock licence at the end of the disqualification referred to in subsection (1)(b).
+
+(3) [Sections 65AG](#LMS61403), [65AJ](#LMS61414), and this section continue to apply to the new alcohol interlock licence as if it were the previous alcohol interlock licence and the previous alcohol interlock licence had not been interrupted by the disqualification.
+
+(4) When the person applies under [section 100A(1)](#DLM4740418) in relation to the new alcohol interlock licence, the Agency must accept any compliance with the requirements of [section 65AG](#LMS61403) in relation to the person’s previous alcohol interlock licence as compliance with the requirements of section 65AG in relation to the person’s new alcohol interlock licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 65AK: inserted, on 1 July 2018, by section 26 of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+### Mandatory zero alcohol requirements for repeat offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2018, by [section 26](../2017/34-land-transport-amendment-act-2017.md#DLM6960750) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
 <a id="DLM4738731"></a>
 
-#### 65B Mandatory zero alcohol requirements for repeat offences involving use of alcohol
+#### 65B Mandatory zero alcohol requirements for repeat offences and certain first offences
 
-(1) This section applies if—
+(1) This section applies if a court has authorised a person to apply for a zero alcohol licence under any of the following sections:
 
-- (a) a court convicts a person of an offence against any of [sections 56(1)](#DLM434692), 56(2), [57(1)](#DLM434696), 57(2), [57AA](#DLM4738719), [58(1)(a)](#DLM434697), [60(1)(a) to (c)](#DLM434802), [61(1)](#DLM434807), 61(2), and [62(1)(a)](#DLM434811); and
-- (b) the person convicted has previously been convicted of such an offence committed within 5 years of the date of the commission of the offence being dealt with by the court.
+- (a) [section 65AC(2)(d)](#LMS61395):
+- (b) [section 65AI(c)](#LMS61412):
+- (c) [section 100B(2)(b)](#LMS61822).
 
-(2) If this section applies, the court must make an order authorising the person to apply for a zero alcohol licence that has effect for a period of 3 years from the issue of the licence.
+(2) A zero alcohol licence has effect for a period of 3 years from the date the licence is issued.
 
-(3) A person authorised under subsection (2) may apply for a zero alcohol licence,—
+(3) A person authorised under a section referred to in subsection (1) may apply for a zero alcohol licence,—
 
 - (a) in the case of a person who is subject to 1 or more orders of disqualification, no earlier than the day after the end of the last period of disqualification to which the person is subject; or
-- (b) in the case of a person who is subject to an order made under [section 65A(2)(b)](#DLM4738730), when the Agency makes an order under [section 100A(1)](#DLM4740418).
+- (b) in the case of a person who is subject to an alcohol interlock sentence, when the Agency makes an order under [section 100A(1)](#DLM4740418).
 
-(4) A person who is subject to an order under subsection (2) and does not apply for a zero alcohol licence is to be treated as a person with a licence of no effect under [section 29(1)](#DLM434565).
+(4) A person who has been authorised to apply for a zero alcohol licence and who does not apply for a zero alcohol licence is disqualified from holding or obtaining a driver licence.
 
 <details><summary>Amendment history</summary>
 
 - Section 65B: inserted, on 10 September 2012, by [section 30](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231193) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 65B heading: amended, on 1 July 2018, by [section 27(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960763) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 65B(1): replaced, on 1 July 2018, by [section 27(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960763) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 65B(2): replaced, on 1 July 2018, by [section 27(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960763) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 65B(3): amended, on 1 July 2018, by [section 27(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960763) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 65B(3)(b): amended, on 1 July 2018, by [section 27(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960763) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 65B(4): replaced, on 1 July 2018, by [section 27(5)](../2017/34-land-transport-amendment-act-2017.md#DLM6960763) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -5692,19 +6066,21 @@ Every person commits an offence, and is liable on conviction to a fine not excee
 
 <a id="DLM434887"></a>
 
-#### 81 Provisions relating to mandatory disqualification
+#### 81 Mandatory disqualification: court’s discretion if special reasons relating to offence
 
 (1) If any provision of this Act (other than [section 63](#DLM434812)) requires a court to disqualify a person from holding or obtaining a driver licence or transport service licence for a period not less than the specified minimum period, the court must order that the person be disqualified accordingly unless for special reasons relating to the offence it thinks fit to order otherwise.
 
 (2) Nothing in any provision referred to in subsection (1) or in [section 65](#DLM434820) restricts any other duty or power of the court to disqualify a person from holding or obtaining a driver licence or transport service licence or to impose any other penalty.
 
-(3) This section is subject to [section 94](#DLM435018) (which relates to community-based sentences).
+(3) This section is subject to [section 94](#DLM435018) (which allows a court to substitute disqualification with a community-based sentence).
 
 <details><summary>Amendment history</summary>
 
+- Section 81 heading: replaced, on 1 July 2018, by [section 28(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960764) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 81(1): amended, on 1 October 2007, by [section 42(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352907) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 81(2): amended, on 1 October 2007, by [section 42(2)(a)](../2005/77-land-transport-amendment-act-2005.md#DLM352907) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 81(2): amended, on 1 October 2007, by [section 42(2)(b)](../2005/77-land-transport-amendment-act-2005.md#DLM352907) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 81(3): amended, on 1 July 2018, by [section 28(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960764) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -5851,9 +6227,17 @@ To avoid doubt, [section 82A](#DLM3805440) applies if a period of disqualificati
 
 the court must order the person to be disqualified from holding or obtaining a driver licence for a period of 6 months, unless the court for special reasons relating to the offence thinks fit to order otherwise or the court makes an order under [section 94](#DLM435018).
 
+(1A) Subsection (1) does not apply if an alcohol interlock sentence is ordered under [section 65AC(1)](#LMS61395).
+
 (2) Nothing in subsection (1) restricts the power of the court to impose any other penalty specified for the offence, and the imposition of a penalty under that subsection does not limit or affect any duty or power of the court to order a longer period of disqualification.
 
 1962 No 135 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 86(1A): inserted, on 1 July 2018, by [section 29](../2017/34-land-transport-amendment-act-2017.md#DLM7158313) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM434897"></a>
 
@@ -5862,8 +6246,8 @@ the court must order the person to be disqualified from holding or obtaining a d
 (1) This section applies to the following orders:
 
 - (a) an order disqualifying a person from holding or obtaining a driver licence:
-- (b) an order under [section 65A(2)(b)(i)](#DLM4738730) (authorising the person to apply for an alcohol interlock licence):
-- (c) an order under [section 65B(2)](#DLM4738731) (authorising the person to apply for a zero alcohol licence):
+- (b) an order under [section 65AC](#LMS61395) (authorising the person to apply for an alcohol interlock licence):
+- (c) an order authorising the person to apply for a zero alcohol licence under [section 65AC(2)(d)](#LMS61395), [65AI(c)](#LMS61412), or [100B(2)(b)](#LMS61822):
 - (d) an order under [section 99](#DLM435051) (reducing a disqualification):
 - (e) an order under [section 105](#DLM435080) (authorising the issue of a limited licence).
 
@@ -5876,6 +6260,8 @@ the court must order the person to be disqualified from holding or obtaining a d
 - Section 87 heading: amended, on 10 September 2012, by [section 50(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 87 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 87(1): replaced, on 10 September 2012, by [section 50(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 87(1)(b): amended, on 1 July 2018, by [section 30(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960765) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 87(1)(c): replaced, on 1 July 2018, by [section 30(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960765) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 87(2): inserted, on 10 September 2012, by [section 50(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231219) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -6481,6 +6867,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 (4) This section does not apply if—
 
 - (a) [section 63](#DLM434812) or [section 65](#DLM434820) applies; or
+- (aa) an alcohol interlock sentence has been ordered under [section 65AC(1)](#LMS61395); or
 - (b) the offender is prohibited from applying for a limited licence under [section 103(2)(a), (b), or (d)](#DLM435075).
 
 1962 No 135 [s 30AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
@@ -6492,6 +6879,7 @@ A defendant who is obliged to pay a traffic fine is liable to the imposition of 
 - Section 94(3A): inserted, on 16 January 2006, by [section 48(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352929) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 94(3A): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 94(4): substituted, on 16 January 2006, by [section 48(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352929) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 94(4)(aa): inserted, on 1 July 2018, by [section 31](../2017/34-land-transport-amendment-act-2017.md#DLM6960766) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -7049,7 +7437,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 (6) If a court makes an order under this section and the person to whom it applies is, before the end of the period for which the original order of disqualification was made, convicted of an offence for which the applicant is liable for disqualification, the court must, whether or not it imposes a penalty for that offence, order that the applicant be disqualified from holding or obtaining a driver licence for the balance of the disqualification period specified in the original order.
 
-(7) No application or order under this section may be made by or apply to a person who is subject to an order made under [section 65](#DLM434820) disqualifying the person from holding or obtaining a driver licence.
+(7) No application or order under this section may be made by or apply to a person who is subject to an alcohol interlock sentence or to an order made under [section 65](#DLM434820) disqualifying the person from holding or obtaining a driver licence.
 
 1962 No 135 [s 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -7068,6 +7456,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - Section 99(3)(d): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 99(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 99(5): amended, on 16 January 2006, by [section 53(7)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(7): amended, on 1 July 2018, by [section 32](../2017/34-land-transport-amendment-act-2017.md#DLM6960767) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -7103,6 +7492,8 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 (3) No order may be made under subsection (1) if the applicant concerned is subject to an order made under [section 65](#DLM434820) that has been in force less than 1 year and 1 day.
 
+(4) If the Agency decides not to remove the disqualification under subsection (1), the Agency must refer the applicant to the right of appeal under [section 108](#DLM435087).
+
 1962 No 135 [s 30C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
@@ -7115,29 +7506,65 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - Section 100(1)(b): repealed, on 16 January 2006, by [section 55(1)](../2005/77-land-transport-amendment-act-2005.md#DLM352940) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 100(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 100(3): amended, on 16 January 2006, by [section 55(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352940) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 100(4): inserted, on 1 July 2018, by [section 33](../2017/34-land-transport-amendment-act-2017.md#DLM6960768) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
 <a id="DLM4740418"></a>
 
-#### 100A Agency to remove alcohol interlock requirements
+#### 100A Agency may authorise removal of alcohol interlock device and certify that requirements of alcohol interlock sentence have been fulfilled
 
-(1) If orders have been made under [section 65A(2)](#DLM4738730) in respect of a person (the **applicant**), the Agency must make an order removing the requirements imposed by those orders, if satisfied that the applicant is a fit person to hold a driver licence, having regard to—
+(1) If satisfied that the holder of an alcohol interlock licence (the **applicant**) is a fit person to hold a driver licence and has complied with [section 65AG](#LMS61403), the Agency must—
 
-- (a) both of the following:
-  - (i) a report from a medical practitioner attached to an assessment centre that is made available to the Agency by the applicant or the assessment centre; and
-  - (ii) the applicant establishing to the satisfaction of the Agency that the applicant has complied with every requirement imposed by those orders, and by this Act or the rules or regulations made under this Act in relation to those orders, for a period of at least 3 months immediately before the applicant applied to have the requirements relating to the orders made under [section 65A(2)](#DLM4738730) removed; or
-- (b) the applicant establishing to the satisfaction of the Agency that the applicant has complied with every requirement imposed by those orders, and by this Act or the rules or regulations made under this Act in relation to those orders, for a period of at least 6 months immediately before the applicant applied to have the requirements relating to the orders made under [section 65A(2)](#DLM4738730) removed.
+- (a) authorise the removal of the alcohol interlock device from every motor vehicle or vehicle the person drives; and
+- (b) certify that the requirements of the alcohol interlock sentence have been fulfilled.
 
-(2) If the Agency makes an order under subsection (1), every order made under [section 65A(2)](#DLM4738730) that applies to the applicant concerned must be treated as having expired.
+(2) If the Agency acts under subsection (1), every order made under [section 65AC(1)](#LMS61395) that applies to the applicant must be treated as having expired.
 
-(3) No order may be made under subsection (1) if the applicant’s alcohol interlock licence has been in force less than 12 months.
-
-(4) If the Agency decides not to remove the requirements imposed by the orders made under [section 65A(2)](#DLM4738730), the Agency must refer the applicant to the right of appeal under [section 106](#DLM435083).
+(3) If the Agency does not act under subsection (1), the Agency must refer the applicant to the right of appeal under [section 108(1)](#DLM435087).
 
 <details><summary>Amendment history</summary>
 
-- Section 100A: inserted, on 10 September 2012, by [section 63](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231238) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 100A: replaced, on 1 July 2018, by [section 34](../2017/34-land-transport-amendment-act-2017.md#DLM6960769) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61822"></a>
+
+#### 100B Court may cancel alcohol interlock sentence and disqualify driver instead
+
+(1) A person may apply to a court seeking the cancellation of an alcohol interlock sentence if the person’s personal circumstances have changed significantly.
+
+(2) The court may cancel an alcohol interlock sentence, and if it does so, the court must—
+
+- (a) disqualify the person from holding or obtaining a driver licence for the period that is appropriate under the provision relating to the qualifying offence that would have applied under [section 65AI](#LMS61412) if an exception described in [section 65AB(2)](#LMS63089) had applied to the person; and
+- (b) authorise the person to apply for a zero alcohol licence at the end of the period of disqualification.
+
+(3) The court may set the length of the disqualification imposed under subsection (2)(a) after having regard to—
+
+- (a) the length of time that has elapsed since the alcohol interlock sentence was imposed; and
+- (b) the person’s compliance with [section 65AG](#LMS61403).
+
+<details><summary>Amendment history</summary>
+
+- Section 100B: inserted, on 1 July 2018, by [section 34](../2017/34-land-transport-amendment-act-2017.md#DLM6960769) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61913"></a>
+
+#### 100C Court may impose alcohol interlock sentence if exception no longer applies
+
+(1) A person may apply to a court seeking an alcohol interlock sentence if—
+
+- (a) an exception described in [section 65AB(2)](#LMS63089) applied to the person and therefore the person was disqualified from holding or obtaining a driver licence in accordance with [section 65AI](#LMS61412); but
+- (b) the exception no longer applies.
+
+(2) The court may cancel the person’s disqualification, and if it does so, the court must impose an alcohol interlock sentence.
+
+<details><summary>Amendment history</summary>
+
+- Section 100C: inserted, on 1 July 2018, by [section 34](../2017/34-land-transport-amendment-act-2017.md#DLM6960769) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -7252,8 +7679,8 @@ the storage provider may apply to an enforcement officer authorised for the purp
   committed within 5 years after the commission of any other offence specified in this paragraph and arising from a different incident (whether or not both offences are of the same kind, regardless of when convictions were entered for those offences):
 
 - (e) a person who—
-  - (i) is subject to the requirements of an alcohol interlock licence; or
-  - (ii) is subject to an order under [section 65A](#DLM4738730) but is yet to obtain an alcohol interlock licence:
+  - (i) is subject to an alcohol interlock sentence under [section 65AC](#LMS61395); or
+  - (ii) would have been subject to an alcohol interlock sentence but an exception described in [section 65AB(2)](#LMS63089) applied:
 - (f) a person in respect of whom a driver licence stop order is in effect.
 
 1962 No 135 [s 38(1)–(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
@@ -7263,7 +7690,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - Section 103(2)(d)(ii): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 103(2)(d)(iii): amended, on 22 June 2005, by [section 57](../2005/77-land-transport-amendment-act-2005.md#DLM352942) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 103(2)(d)(iv): added, on 22 June 2005, by [section 57](../2005/77-land-transport-amendment-act-2005.md#DLM352942) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 103(2)(e): inserted, on 10 September 2012, by [section 64](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231240) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 103(2)(e): replaced, on 1 July 2018, by [section 35](../2017/34-land-transport-amendment-act-2017.md#DLM6960773) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 103(2)(f): inserted, on 1 November 2013, by [section 10](../2011/31-land-transport-amendment-act-2011.md#DLM3556236) of the Land Transport Amendment Act 2011 (2011 No 31).
 
 </details>
@@ -7446,28 +7873,21 @@ and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3
 
 <a id="DLM435087"></a>
 
-#### 108 Appeal against Agency’s refusal to remove disqualification
+#### 108 Appeal against Agency’s refusal to remove disqualification or replace alcohol interlock licence with zero alcohol licence
 
-(1) If an order has been made under [section 65](#DLM434820) and the person in respect of whom the order was made—
+(1) A person may appeal to the District Court against the refusal of the Agency to—
 
-- (a) has unsuccessfully applied to the Agency for an order under [section 100](#DLM435064); and
-- (b) considers that the Agency should have made an order under that section,—
-
-that person may appeal to the District Court against the refusal of the Agency to make that order.
+- (a) remove a disqualification under [section 100](#DLM435064); or
+- (b) replace an alcohol interlock licence with a zero alcohol licence under [section 100A](#DLM4740418).
 
 (2) In determining the appeal, the court may—
 
-- (a) direct the Agency to make an order under [section 100](#DLM435064); or
+- (a) direct the Agency to remove a disqualification or replace an alcohol interlock licence with a zero alcohol licence; or
 - (b) dismiss the appeal.
 
 <details><summary>Amendment history</summary>
 
-- Section 108 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 108(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 108(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 108(1)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 108(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 108(2)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 108: replaced, on 1 July 2018, by [section 36](../2017/34-land-transport-amendment-act-2017.md#DLM6960774) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -12358,6 +12778,72 @@ All fees and charges (excluding applicable refunds and goods and services tax) i
 #### 1 Interpretation
 
 In this Part, **amendment Act** means the [Land Transport Amendment Act 2017](../2017/34-land-transport-amendment-act-2017.md#DLM6960703).
+
+### Alcohol interlock sentences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2018, by [section 109(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61921"></a>
+
+#### 2 Pre-existing alcohol interlock orders, licences, and applications for alcohol interlock licences unaffected by subpart 1 of Part 1 of amendment Act
+
+Except as provided in [clauses 3](#LMS61922) and [4](#LMS61923), [subpart 1](../2017/34-land-transport-amendment-act-2017.md#DLM6960727) of Part 1 of the amendment Act does not affect an alcohol interlock order made under [section 65A(2)](#DLM4738730) before that subpart came into force, and does not affect—
+
+- (a) the existing licensed status of a person who was issued with an alcohol interlock licence before that subpart came into force; or
+- (b) any application for an alcohol interlock licence made before that subpart came into force, and the application must be processed as if that subpart had not come into force; or
+- (c) the period of disqualification required by [section 65A(2)(a)](#DLM4738730); or
+- (d) the requirement in [section 65A(4)](#DLM4738730) that a person who is subject to an order under section 65A(2) and who does not apply for an interlock licence is to be treated as a person with a licence of no effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 July 2018, by [section 109(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61922"></a>
+
+#### 3 Pre-existing alcohol interlock order
+
+A person subject to an alcohol interlock order made under [section 65A(2)](#DLM4738730) before [subpart 1](../2017/34-land-transport-amendment-act-2017.md#DLM6960727) of Part 1 of the amendment Act came into force may apply for the order to be cancelled under [section 100B](#LMS61822) as if the order were an alcohol interlock sentence ordered under that subpart.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 1 July 2018, by [section 109(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61923"></a>
+
+#### 4 Effect of subsequent offence on pre-existing alcohol interlock licence
+
+(1) This clause applies to a person who has an alcohol interlock licence that was issued before [subpart 1](../2017/34-land-transport-amendment-act-2017.md#DLM6960727) of Part 1 of the amendment Act came into force and who commits a subsequent offence after that subpart came into force.
+
+(2) [Sections 65AJ](#LMS61414) and [65AK](#LMS61417) apply to the person as if the person had an alcohol interlock licence issued under [section 65AC](#LMS61395).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 1 July 2018, by [section 109(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
+
+<a id="LMS61925"></a>
+
+#### 5 Existing zero alcohol licences and applications for zero alcohol licences unaffected by subpart 1 of Part 1 of amendment Act
+
+[Subpart 1](../2017/34-land-transport-amendment-act-2017.md#DLM6960727) of Part 1 of the amendment Act does not affect a zero alcohol licence order that was made under [section 65B(2)](#DLM4738731) before that subpart came into force, and does not affect—
+
+- (a) the existing licensed status of a person who was issued with a zero alcohol licence before that subpart came into force; or
+- (b) any application for a zero alcohol licence made before that subpart came into force, and the application must be processed as if that subpart had not come into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 1 July 2018, by [section 109(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960917) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 ### Heavy vehicles
 
