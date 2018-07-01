@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2018
+**Version as at:** 1 July 2018
 
 **Assent:** 11 April 2011
 
@@ -3277,8 +3277,10 @@ In this schedule, unless the context otherwise requires,—
   - (iii) a child disability allowance payable under [section 39A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
   - (iv) an emergency benefit payable under [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
   - (v) an accommodation supplement payable under [section 61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
-  - (vi) a special benefit fixed under [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
+  - (va) a winter energy payment payable under [Part 1KA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
+  - (vi) temporary additional support payable under [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; or
   - (vii) a disability allowance payable under [section 69C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act; and
+- (ca) excludes a special benefit continued under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004; and
 - (d) excludes any payment payable under a welfare programme approved by the Minister under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964; but
 - (e) includes any tax credit or amount received under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 or [subpart KD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 or Part 11A of the Income Tax Act 1976.
 
@@ -3287,6 +3289,9 @@ In this schedule, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 2(1)(c): amended, on 15 July 2013, by [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 1 clause 2(1)(c)(va): inserted, on 1 July 2018, by [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Schedule 1 clause 2(1)(c)(vi): replaced, on 1 July 2018, by [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Schedule 1 clause 2(1)(ca): inserted, on 1 July 2018, by [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
 
@@ -3643,13 +3648,13 @@ The Ministry must provide the administrative support necessary to enable the Rev
 
 <a id="DLM3143071"></a>
 
-#### [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) (1995 No 55)
+#### Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55)
 
 [Section 67(3)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369821): repeal.
 
 <a id="DLM3143072"></a>
 
-#### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43)
+#### Crimes Act 1961 (1961 No 43)
 
 [Section 392(1B)(c)](../1961/43-crimes-act-1961.md#DLM332104): repeal and substitute:
 
@@ -3657,7 +3662,7 @@ The Ministry must provide the administrative support necessary to enable the Rev
 
 <a id="DLM3143073"></a>
 
-#### [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) (2009 No 8)
+#### Criminal Proceeds (Recovery) Act 2009 (2009 No 8)
 
 [Section 82(1)(b)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451229): omit “Legal Services Agency” and substitute “Secretary for Justice”.
 
@@ -3667,19 +3672,19 @@ The Ministry must provide the administrative support necessary to enable the Rev
 
 <a id="DLM3143074"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 Item relating to Legal Services Agency in [Part 1](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1: omit.
 
 <a id="DLM3143075"></a>
 
-#### [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098) (1981 No 23)
+#### Juries Act 1981 (1981 No 23)
 
 [Section 8(haa)](../1981/23-juries-act-1981.md#DLM44673): repeal.
 
 <a id="DLM3143076"></a>
 
-#### [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) (2006 No 1)
+#### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
 Definition of **community law centre** in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948): repeal and substitute:
 
@@ -3701,13 +3706,13 @@ Definition of **community law centre** in [section 6](../2006/1-lawyers-and-conv
 
 <a id="DLM3143079"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 Item relating to the Legal Services Agency in [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1: omit.
 
 <a id="DLM3143080"></a>
 
-#### [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820) (2005 No 74)
+#### Prisoners' and Victims' Claims Act 2005 (2005 No 74)
 
 [Section 18(1)(a)(i)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351440): omit “Legal Services Agency” and substitute “Secretary for Justice”.
 
@@ -3715,7 +3720,7 @@ Item relating to the Legal Services Agency in [Part 2](../1975/9-ombudsmen-act-1
 
 <a id="DLM3143081"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): under the heading **Ministry of Justice Records**: omit “Legal Services Agency” in each place where it appears and substitute in each case “Legal Services Commissioner”.
 
@@ -3725,7 +3730,7 @@ Item relating to the Legal Services Agency in [Part 2](../1975/9-ombudsmen-act-1
 
 <a id="DLM3143082"></a>
 
-#### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 [Section 98(4)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291203): omit “Legal Services Agency” and substitute “Legal Services Commissioner”.
 
@@ -3796,6 +3801,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
