@@ -10,7 +10,9 @@ gazetted: "2015-11-12"
 
 # Biosecurity (Border Processing Levy) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/259/en/2015-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/259/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2018
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 9th day of November 2015
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Pursuant to [section 140AA](../../../act/public/1993/95-biosecurity-act-1993.md#DLM6490902) of the Biosecurity Act 1993, His Excellency the Governor-General makes the following order, acting—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for Primary Industries.
+
+Pursuant to [section 140AA](../../../act/public/1993/95-biosecurity-act-1993.md#DLM6490902) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Primary Industries made after consultation in accordance with [section 140AA(4)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM6490902) of the Biosecurity Act 1993.
@@ -77,7 +85,7 @@ In this order, unless the context otherwise requires,—
 **levy period** means—
 
 - (a) the initial levy period; or
-- (b) a later period of 12 months beginning with 1 July and ending with 30 June
+- (b) a later period of 12, 24, or 36 months beginning with 1 July and ending with 30 June
 
 **non-levy funded exempt traveller** means a traveller who is exempt from the levy under any of paragraphs (e) to (i) of [clause 9(1)](#DLM6642069) (whether or not the traveller is also exempt under any of paragraphs (a) to (d) of clause 9(1))
 
@@ -95,6 +103,12 @@ In this order, unless the context otherwise requires,—
 **scheduled international air service** has the meaning given by [section 87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
 
 **traveller** has the meaning given by [section 140AA(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM6490902) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **levy period** paragraph (b): amended, on 1 July 2018, by [clause 4](../2018/89-biosecurity-border-processing-levy-amendment-order-2018.md#LMS44413) of the Biosecurity (Border Processing Levy) Amendment Order 2018 (LI 2018/89).
+
+</details>
 
 ### Initial levy period
 
@@ -119,7 +133,10 @@ In this order, unless the context otherwise requires,—
 
 (1) The rates of levy for each levy period after the initial levy period must be set and notified as follows.
 
-(2) The Director-General must, before the levy period begins, set the rates of levy referred to in subclause (3) for the levy period in accordance with [clauses 6](#DLM6642078) and [7](#DLM6642076).
+(2) The Director-General must, before the levy period begins,—
+
+- (a) decide the duration of the levy period; and
+- (b) set the rates of levy referred to in subclause (3) for the levy period in accordance with [clauses 6](#DLM6642078) and [7](#DLM6642076).
 
 (3) The rates of levy to be set are as follows:
 
@@ -128,9 +145,19 @@ In this order, unless the context otherwise requires,—
 
 (4) The rates of levy set under subclause (2) are exclusive of goods and services tax.
 
-(5) The Director-General must, before the levy period begins, notify by notice in the *Gazette* each rate of levy set under subclause (2) that is higher or lower than the corresponding rate for the previous levy period.
+(5) The Director-General must, before the levy period begins, notify by notice in the *Gazette*—
+
+- (a) the duration of the levy period; and
+- (b) each rate of levy set under subclause (2) that is higher or lower than the corresponding rate for the previous levy period.
 
 (6) *See also* [clause 8](#DLM6642080), which provides that a rate of levy may be reset because of unanticipated circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(2): replaced, on 1 July 2018, by [clause 5(1)](../2018/89-biosecurity-border-processing-levy-amendment-order-2018.md#LMS44414) of the Biosecurity (Border Processing Levy) Amendment Order 2018 (LI 2018/89).
+- Clause 5(5): replaced, on 1 July 2018, by [clause 5(2)](../2018/89-biosecurity-border-processing-levy-amendment-order-2018.md#LMS44414) of the Biosecurity (Border Processing Levy) Amendment Order 2018 (LI 2018/89).
+
+</details>
 
 <a id="DLM6642078"></a>
 
@@ -418,32 +445,24 @@ A person appointed as an auditor under [section 141B](../../../act/public/1993/9
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6642692"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order is a levy order made under [section 140AA(3)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM6490902) of the Biosecurity Act 1993 relating to the levy imposed by section 140AA(2) of that Act on travellers who arrive in New Zealand on or after 1 January 2016. *[Clause 4(3)](#DLM6642064)* comes into force on the day after the date on which the order is notified in the *Gazette*. The rest of the order comes into force on 1 January 2016.
-
-The order does the following:
-
-- sets the rates of levy for the period of 1 January 2016 to 30 June 2018, prescribes how the rates of levy are to be set for subsequent periods, and provides for the notification of the rates of levy (*see [clauses 4 to 8](#DLM6642064)*):
-- exempts certain travellers from the levy (*see [clause 9](#DLM6642069)*):
-- prescribes when and how the levy is to be paid, including by prescribing the persons who are responsible for collecting the levy from travellers and paying it to the Ministry for Primary Industries, and providing for the payment of additional levy in the event of late payment (*see [clauses 10 to 14](#DLM6642067)*):
-- makes provision about returns, records, and auditors (*see [clauses 15 to 19](#DLM6642606)*).
-
-**Regulatory impact statement**
-
-The New Zealand Customs Service and the Ministry for Primary Industries produced a regulatory impact statement on 11 September 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://mpi.govt.nz/news-and-resources/consultations/border-clearance-levy/
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 November 2015.
 
-This order is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Biosecurity (Border Processing Levy) Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Biosecurity (Border Processing Levy) Amendment Order 2018](../2018/89-biosecurity-border-processing-levy-amendment-order-2018.md#LMS44405) (LI 2018/89)
