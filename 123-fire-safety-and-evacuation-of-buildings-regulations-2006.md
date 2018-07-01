@@ -10,9 +10,9 @@ gazetted: "2006-05-18"
 
 # Fire Safety and Evacuation of Buildings Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/123/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/123-fire-safety-and-evacuation-of-buildings-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/123/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 July 2018
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Department of Internal Affairs.
 
-Pursuant to [section 92(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Fire Safety and Evacuation of Buildings Regulations 2006: revoked, on 1 July 2018, by [regulation 36](../2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS46422) of the Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018 (LI 2018/96).
+
+</details>
+
+Pursuant to [section 92(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -154,7 +160,7 @@ Every tenant of a building must, in a fire emergency requiring evacuation of the
 
 #### 8 Owners or tenants of certain buildings must have employees trained to assist occupants to evacuate
 
-(1) Subclause (2) applies to a building described in paragraphs (d), (e), (j), (m), or (n) of [Schedule 1](#DLM382086).
+(1) Subclause (2) applies to a building described in paragraphs (d), (e), (j), (m), or (n) of [Schedule 1](#DLM382085).
 
 (2) The occupants of a building who are employees of the owner of the building or, if the building is tenanted, the occupants of the building who are employees of the tenant, must be trained to assist any other occupants of the building to evacuate the building, in a fire emergency requiring evacuation, in accordance with the evacuation procedure for the building.
 
@@ -419,7 +425,7 @@ The Fire Safety and Evacuation of Buildings Regulations 1992 (SR 1992/361) are r
 
 [r 3](#DLM382023)
 
-The buildings in respect of which [Part 1](#DLM382087) applies are, without limitation, as follows:
+The buildings in respect of which [Part 1](#DLM382046) applies are, without limitation, as follows:
 
 - (a) land, sea, and air passenger transport terminals and facilities and interchanges, whether wholly on land or otherwise:
 - (b) public toilets wherever situated:
@@ -724,7 +730,7 @@ The owner of a building which has an approved evacuation scheme under [section 2
 | \[Note: *Complete this paragraph only if question 23(a) applies*.\] |  |
 | 25 | Special provisions or conditions: <br>\[*Include any special provisions or conditions required for the proposed scheme (for example, what happens if a sprinkler or means of warning system is shut down or becomes inoperative) or whether there are any legal restrictions on the maximum number of building occupants at any particular time*.\] |
 | \[Note: *Completing this paragraph is optional*.\] |  |
-| 26 | The owner of the building will notify the National Commander, in writing, if 1 or more of the following events occurs:<br>- building work is carried out on the building under [section 112](../../../act/public/2004/72-building-act-2004.md#DLM306875) or [133AT](../../../act/public/2004/72-building-act-2004.md#DLM7333567) of the Building Act 2004 resulting in its means of escape from fire being significantly affected:<br>- the means of escape from fire for the building are required to be altered as a specified system under [section 107](../../../act/public/2004/72-building-act-2004.md#DLM306868) of the Building Act 2004:<br>- if the building is a building with a specified intended life within the meaning of [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004, its life is extended under [section 116](../../../act/public/2004/72-building-act-2004.md#DLM306054) of that Act:<br>- the occupancy of the building is changed to the extent that its means of escape from fire are no longer adequate:<br>- the building is no longer required to have an evacuation scheme (for example, the building is demolished or is no longer used for a purpose described in [section 21A(1)(a) to (h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Act). |
+| 26 | The owner of the building will notify the National Commander, in writing, if 1 or more of the following events occurs:<br>- building work is carried out on the building under [section 112](../../../act/public/2004/72-building-act-2004.md#DLM306875) or [133AT](../../../act/public/2004/72-building-act-2004.md#DLM7333567) of the Building Act 2004 resulting in its means of escape from fire being significantly affected:<br>- the means of escape from fire for the building are required to be altered as a specified system under [section 107](../../../act/public/2004/72-building-act-2004.md#DLM306868) of the Building Act 2004:<br>- if the building is a building with a specified intended life within the meaning of [section 7](../../../act/public/2004/72-building-act-2004.md#DLM306054) of the Building Act 2004, its life is extended under [section 116](../../../act/public/2004/72-building-act-2004.md#DLM306882) of that Act:<br>- the occupancy of the building is changed to the extent that its means of escape from fire are no longer adequate:<br>- the building is no longer required to have an evacuation scheme (for example, the building is demolished or is no longer used for a purpose described in [section 21A(1)(a) to (h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Act). |
 |  |  |
 |  | \_\_\_\_ <br>Signature |
 |  |  |
@@ -781,6 +787,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018 (LI 2018/96): [regulation 36](../2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md#LMS46422)
 
 Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22): [section 43](../../../act/public/2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM6571966)
 
