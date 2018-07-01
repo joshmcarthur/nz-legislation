@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 1 July 2018
 
 Catherine A Tizard, Governor-General
 
@@ -69,7 +69,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 
 **eligible**, in relation to a community services card, means eligible within the meaning of [regulation 8](#DLM176710)
 
-**family assistance credit** means a credit of tax identified in [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406), and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007, excluding any minimum family tax credit
+**family assistance credit** means a credit of tax identified in [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406), and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007, excluding any minimum family tax credit
 
 **family credit income** means the family scheme income of any person (or, in the case of a married or partnered person, the combined income of the person and his or her spouse or partner) that—
 
@@ -188,6 +188,7 @@ Pursuant to section 52 of the Health and Disability Services Act 1993, [section 
 - Regulation 2(1): substituted, on 1 February 1999, by [regulation 2](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271471) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 2(1) **Act**: substituted, on 1 January 2001, by [section 111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Regulation 2(1) **family assistance credit**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 2(1) **family assistance credit**: amended, on 1 July 2018, by [regulation 5](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12881) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
 - Regulation 2(1) **family assistance credit**: amended (with effect on 1 April 2008), on 27 February 2014, by [section 144(a)](../../../act/public/2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747981) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Regulation 2(1) **family credit income**: amended, on 1 April 2014, by [section 144(b)](../../../act/public/2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747981) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Regulation 2(1) **family credit income**: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -352,7 +353,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
   - (ii) wording in black indicating that the card is issued by the department:
 - (e) may have, on the card back, any other information or wording the Director-General from time to time requires.
 
-(2A) A community services card signed by the cardholder is evidence that the cardholder is eligible for a community service card.
+(2A) A community services card signed by the cardholder is evidence that the cardholder is eligible for a community services card.
 
 (3) Where a date is required on a community services card—
 
@@ -398,7 +399,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - (b) a child in respect of whom an orphan's benefit, an unsupported child's benefit, or a child disability allowance is payable under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (c) a person whose family credit income is of or less than the appropriate amount specified in subclause (6), and who has 1 or more dependent children, and who—
   - (i) is ordinarily resident in New Zealand; or
-  - (ii) is eligible to receive a family assistance credit in accordance with [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007:
+  - (ii) is eligible to receive a family assistance credit in accordance with [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007:
 - (d) a person whose family income is of or less than the appropriate amount specified in subclause (5), and who—
   - (i) does not have any dependent children; and
   - (ii) is ordinarily resident in New Zealand; and
@@ -421,8 +422,8 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 (4) For the purposes of this regulation, a person is entitled to receive a family assistance credit if the person—
 
-- (a) receives instalments of a family assistance credit under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 for a period commencing on or about the date the person applies for a community services card; or
-- (b) received, in respect of the preceding tax year, under [subparts MA to MF](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007, a family assistance credit (for a period ending before 1 July 1996) or a family assistance credit (for a period commencing on or after 1 July 1996).
+- (a) receives instalments of a family assistance credit under [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 for a period commencing on or about the date the person applies for a community services card; or
+- (b) received, in respect of the preceding tax year, under [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007, a family assistance credit (for a period ending before 1 July 1996) or a family assistance credit (for a period commencing on or after 1 July 1996).
 
 (5) For the purposes of this regulation, the appropriate amount of family income is—
 
@@ -438,11 +439,11 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 (6) For the purposes of this regulation, the appropriate amount of family credit income is—
 
-- (a) for a 2-person family, $50,673 per annum:
-- (b) for a 3-person family, $61,224 per annum:
-- (c) for a 4-person family, $69,616 per annum:
-- (d) for a 5-person family, $77,835 per annum:
-- (e) for a family with 6 or more persons, $87,020 for the first 6 people, plus a further $8,095 per annum for each additional person.
+- (a) for a 2-person family, $51,730 per annum:
+- (b) for a 3-person family, $63,675 per annum:
+- (c) for a 4-person family, $73,461 per annum:
+- (d) for a 5-person family, $83,074 per annum:
+- (e) for a family with 6 or more persons, $93,653 for the first 6 people, plus a further $9,490 per annum for each additional person.
 
 (7) For the purposes of subclause (6), **family** means a group of persons who live together in the same household, being a group that comprises not less than 1 adult or more than 2 adults who care for 1 or more dependent children who are part of the group, and the dependent children who are part of the group.
 
@@ -459,6 +460,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(1)(a)(viii): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Regulation 8(1)(a)(ix): inserted, on 20 August 2012, by [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Regulation 8(1)(ab): inserted, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Regulation 8(1)(c)(ii): amended, on 1 July 2018, by [regulation 6(1)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
 - Regulation 8(1)(c)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(1)(d)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(1)(d)(v): substituted, on 15 April 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -477,8 +479,10 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(3A): inserted, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Regulation 8(4): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 - Regulation 8(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 8(4)(a): amended, on 1 July 2018, by [regulation 6(1)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
 - Regulation 8(4)(a): amended, on 27 February 2014, by [section 145](../../../act/public/2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198449) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Regulation 8(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 8(4)(b): amended, on 1 July 2018, by [regulation 6(1)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
 - Regulation 8(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(4)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 8(5): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
@@ -493,12 +497,12 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(5A)(b): amended, on 1 April 2018, by [regulation 4(5)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
 - Regulation 8(5A)(c): amended, on 1 April 2018, by [regulation 4(6)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
 - Regulation 8(6): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
-- Regulation 8(6)(a): amended, on 1 April 2018, by [regulation 4(7)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
-- Regulation 8(6)(b): amended, on 1 April 2018, by [regulation 4(8)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
-- Regulation 8(6)(c): amended, on 1 April 2018, by [regulation 4(9)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
-- Regulation 8(6)(d): amended, on 1 April 2018, by [regulation 4(10)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
+- Regulation 8(6)(a): amended, on 1 July 2018, by [regulation 6(2)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
+- Regulation 8(6)(b): amended, on 1 July 2018, by [regulation 6(3)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
+- Regulation 8(6)(c): amended, on 1 July 2018, by [regulation 6(4)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
+- Regulation 8(6)(d): amended, on 1 July 2018, by [regulation 6(5)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
 - Regulation 8(6)(e): substituted, on 1 February 1999, by [regulation 6(3)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
-- Regulation 8(6)(e): amended, on 1 April 2018, by [regulation 4(11)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12879) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
+- Regulation 8(6)(e): amended, on 1 July 2018, by [regulation 6(6)](../2018/25-health-entitlement-cards-amendment-regulations-2018.md#LMS12882) of the Health Entitlement Cards Amendment Regulations 2018 (LI 2018/25).
 - Regulation 8(7): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
 
 </details>
@@ -825,7 +829,7 @@ A cardholder may use the high use health card issued to that person for 1 or mor
 
 (4) No person may—
 
-- (a) accept any high use health card by way of assignment, transfer loan, bailment, gift, sale, pledge, or mortgage; or
+- (a) accept any high use health card by way of assignment, transfer, loan, bailment, gift, sale, pledge, or mortgage; or
 - (b) make use of another person's high use health card; or
 - (c) use any high use health card not issued to that person in any other way.
 
