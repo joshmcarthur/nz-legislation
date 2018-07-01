@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2018-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/223/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2018
+**Version as at:** 1 July 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [sections 153](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141061) and [154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 and [section 56(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996, His Excellency the Governor-General makes the following regulations acting—
+Pursuant to [sections 153](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141061) and [154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)and [section 56(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md), His Excellency the Governor-General makes the following regulations acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) in relation to regulations made under [section 154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, on the recommendation of the Minister (as defined by [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of that Act) made in accordance with section 154(2) and (3) of that Act.
@@ -181,8 +181,14 @@ A reporting entity that is an intermediary institution is exempt from making a p
 (2) A transaction to which this regulation applies is exempt from the provisions of the Act except—
 
 - (a) [subpart 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140891) of Part 2; and
-- (b) where the transaction is relevant to a suspicious transaction report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
+- (b) where the transaction is relevant to a suspicious activity report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
 - (c) [sections 92 to 100](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140973).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2)(b): amended, on 1 July 2018, by [regulation 6](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498404) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+
+</details>
 
 ### Classes of services
 
@@ -212,7 +218,7 @@ A reporting entity that is an intermediary institution is exempt from making a p
 (2) A relevant service to which this regulation applies is exempt from the provisions of the Act except—
 
 - (a) [subpart 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140891) of Part 2 ; and
-- (b) where the transaction is relevant to a suspicious transaction report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
+- (b) where the transaction is relevant to a suspicious activity report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
 - (c) [sections 92 to 100](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140973).
 
 (3) For the purposes of this regulation,—
@@ -223,6 +229,12 @@ A reporting entity that is an intermediary institution is exempt from making a p
 
 - (a) has as its principal purpose the withdrawal of cash from an automatic teller machine outside New Zealand or the transfer of value or withdrawal of cash at a point of sale outside New Zealand; and
 - (b) is accessed by means of a portable device in the form of a card that can operate on an international automatic teller machine and electronic funds transfer at point of sale network.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(2)(b): amended, on 1 July 2018, by [regulation 7](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498406) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+
+</details>
 
 <a id="DLM3844314"></a>
 
@@ -503,10 +515,16 @@ A reporting entity that is an intermediary institution is exempt from making a p
 (2) Securities registry services are exempt from the provisions of the Act except—
 
 - (a) [subpart 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140891) of Part 2; and
-- (b) where the transaction is relevant to a suspicious transaction report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
+- (b) where the transaction is relevant to a suspicious activity report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
 - (c) [sections 92 to 100](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140973).
 
 (3) For the purposes of this regulation, **securities registry services** means the provision of registry and management services to an issuer or collective investment scheme, including the maintenance of a securities register, the recording of securities transfers, and administrative services in relation to corporate actions or general funds management.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(2)(b): amended, on 1 July 2018, by [regulation 10](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498408) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+
+</details>
 
 <a id="DLM3844334"></a>
 
@@ -515,10 +533,16 @@ A reporting entity that is an intermediary institution is exempt from making a p
 (1) Debt collection services are exempt from the provisions of the Act other than—
 
 - (a) [subpart 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140891) of Part 2; and
-- (b) where the transaction is relevant to a suspicious transaction report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
+- (b) where the transaction is relevant to a suspicious activity report, [section 49(1) and (2)(a) to (f)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904); and
 - (c) [sections 92 to 100](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140973).
 
 (2) For the purposes of this regulation, **debt collection services** means the collection of debt by a person other than the creditor to whom it is owed or, where it has been assigned, to whom it was originally owed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1)(b): amended, on 1 July 2018, by [regulation 11](../2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM7498410) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2017 (LI 2017/303).
+
+</details>
 
 <a id="DLM3844336"></a>
 
