@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 June 2018
+**Version as at:** 1 July 2018
 
 **Assent:** 24 December 2002
 
@@ -5785,74 +5785,35 @@ If an enforcement officer believes on reasonable grounds that a person is commit
 
 ### Powers relating to owners and occupiers of land
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 July 2018, by [section 200](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7073053) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+
+</details>
+
 <a id="DLM173468"></a>
 
 #### 183 Removal of fire hazards
 
-(1) A territorial authority may, by notice in writing, require the occupier or (if there is no occupier) the owner of land to cut down, eradicate, or remove any growth on the land or to remove or destroy any matter on the land if the growth or matter is likely to become a source of danger from fire in the opinion of—
-
-- (a) the chief executive officer of the territorial authority; or
-- (b) the Chief Fire Officer of the New Zealand Fire Service; or
-- (c) if the land is in a rural fire district under the [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), a rural fire officer.
-
-(2) A resident of the district may, by notice in writing to a territorial authority, request the territorial authority to issue a notice under this section.
-
-(3) If the territorial authority has not, within 1 month after the notice, complied with the request, the resident may apply to the District Court for an order requiring the territorial authority to comply with the request.
-
-(4) On hearing the application, the court may order that the territorial authority comply with the request or cancel the request.
-
-(5) A territorial authority may, after oral notice from an authorised officer of the territorial authority to the occupier or (if there is no occupier) the owner, eradicate or remove growth or remove or destroy matter on land in its district if the growth or matter is an imminent danger to life, property, or any road.
-
-(6) The cost of work done under subsection (5) is a charge on the land.
-
-(7) The powers in this section—
-
-- (a) are in addition to any powers a territorial authority has under any other enactment; and
-- (b) may be exercised in accordance with any agreement or arrangement under [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) of the Forest and Rural Fires Act 1977.
-
-(8) In this section,—
-
-**cut down** means cutting down and keeping cut down, or removing or controlling by chemical means, the stem and roots of a tree so as to prevent the tree from throwing out leaves, offshoots, or flowers
-
-**growth** means broom, gorse, scrub, weeds, undergrowth, dry grass, or other growth on land, whether or not it is standing or growing
-
-**matter** means accumulated refuse or flammable waste.
-
-1974 No 66 [s 650](../1974/66-local-government-act-1974.md#DLM423522)
-
 <details><summary>Amendment history</summary>
 
-- Section 183(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 183: repealed, on 1 July 2018, by [section 200](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7073053) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM173475"></a>
 
 #### 184 Rights and obligations if notice given under section 183(1)
 
-(1) This section applies if a notice is given under [section 183(1)](#DLM173468).
-
-(2) The owner or occupier may, within 10 days after service of the notice, apply to the District Court for an order cancelling the notice.
-
-(3) On hearing the application, the District Court may confirm the notice or cancel the notice.
-
-(4) An owner or occupier, as the case may be, must comply with a notice within 1 month after—
-
-- (a) the notice is served on the owner or occupier; or
-- (b) if the owner or occupier applies to the District Court under subsection (2), the court confirms the order.
-
-(5) If the owner or occupier fails to comply with subsection (4), the territorial authority may enter the land and do the thing or things required by the notice.
-
-(6) The territorial authority may recover from the owner or occupier the cost of anything done under subsection (5).
-
-(7) The costs are a charge on the land.
-
 <details><summary>Amendment history</summary>
 
-- Section 184(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 184(4)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 184: repealed, on 1 July 2018, by [section 200](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7073053) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
+
+*\[Repealed\]*
 
 ### Default by owner or occupier
 
@@ -6111,7 +6072,7 @@ All persons exercising duties and functions under this subpart must take into ac
 
 **methodology** means the methodology for calculating development contributions set out in [Schedule 13](#DLM176090)
 
-**network utility operator** has the meaning given to it by section 166 of the Resource Management Act 1991.
+**network utility operator** has the meaning given to it by [section 166](../1991/69-resource-management-act-1991.md#DLM236206) of the Resource Management Act 1991.
 
 (2) In this Act, unless the context otherwise requires,—
 
@@ -19589,7 +19550,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 10](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704)
 
-Fire and Emergency New Zealand Act 2017 (2017 No 17): [sections 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752), [199](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7073050)
+Fire and Emergency New Zealand Act 2017 (2017 No 17): [sections 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752), [199](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7073050), [200](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7073053)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
