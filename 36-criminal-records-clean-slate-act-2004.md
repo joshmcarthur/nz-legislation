@@ -9,9 +9,9 @@ assent: "2004-05-16"
 
 # Criminal Records (Clean Slate) Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2018-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/36-criminal-records-clean-slate-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/36/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2018
+**Version as at:** 1 July 2018
 
 **Assent:** 16 May 2004
 
@@ -261,9 +261,15 @@ This Act binds the Crown.
 - (d) he or she has not been convicted of a specified offence; and
 - (e) in the case of a court having imposed a sentence of a fine or reparation on the individual, the amount owing has been paid in full or has been deemed to have been remitted; and
 - (f) in the case of a court having ordered the individual to pay costs or compensation under [section 106](../2002/9-sentencing-act-2002.md#DLM136807), [section 108](../2002/9-sentencing-act-2002.md#DLM136810), or [section 110](../2002/9-sentencing-act-2002.md#DLM136814) of the Sentencing Act 2002 (or a corresponding provision of an earlier enactment), the amount owing has been paid in full or has been deemed to have been remitted; and
-- (g) no order has ever been made disqualifying him or her from holding or obtaining a driver licence under [section 65](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 or a driver's licence under [section 30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962.
+- (g) no order has ever been made about him or her under [section 65](../1998/110-land-transport-act-1998.md#DLM434820) of the Land Transport Act 1998 or under [section 30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962.
 
 (2) An individual in relation to whom a disqualification order has been made under either of the sections referred to in subsection (1)(g) does not become eligible to have the clean slate scheme apply to him or her as a consequence of the Director removing, or having removed, the disqualification under [section 100](../1998/110-land-transport-act-1998.md#DLM435064) of the Land Transport Act 1998 or [section 30C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) of the Transport Act 1962.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1)(g): replaced, on 1 July 2018, by [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
+
+</details>
 
 <a id="DLM293500"></a>
 
@@ -644,6 +650,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7): [section 24](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#LMS9481)
+
+Land Transport Amendment Act 2017 (2017 No 34): [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
