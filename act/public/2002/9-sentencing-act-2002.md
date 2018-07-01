@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 1 July 2018
 
 **Assent:** 5 May 2002
 
@@ -6335,7 +6335,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - (h) [section 103](../1998/110-land-transport-act-1998.md#DLM435075) (persons who may apply to court for limited licence):
 - (i) [section 104](../1998/110-land-transport-act-1998.md#DLM435078) (issue of limited licence to be delayed or prohibited in certain cases):
 - (j) [section 105](../1998/110-land-transport-act-1998.md#DLM435080) (court may make order authorising grant of limited licence):
-- (ja) [section 65A(2)](../1998/110-land-transport-act-1998.md#DLM4738730) (court may authorise person to apply for an alcohol interlock licence):
+- (ja) [section 65AC](../1998/110-land-transport-act-1998.md#LMS61395) (court must impose alcohol interlock sentence):
 - (k) [section 107](../1998/110-land-transport-act-1998.md#DLM435084) (appeals against court orders relating to disqualification or grant of limited licence, and deferral of disqualification).
 
 1985 No 120 [s 83(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
@@ -6343,7 +6343,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 <details><summary>Amendment history</summary>
 
 - Section 126(f): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 126(ja): inserted, on 10 September 2012, by [section 100(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 126(ja): replaced, on 1 July 2018, by [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -6469,7 +6469,10 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (3) If the court by or before which the offender is convicted of the subsequent offence is satisfied that any motor vehicle owned by the offender or in which the offender has any interest was being driven by, or in the charge of, the offender at the material time, the court must order that the motor vehicle be confiscated.
 
-(4) Despite subsection (3), the court must not make an order under that subsection if it will result in extreme hardship to the offender or undue hardship to any other person.
+(4) Despite subsection (3), the court must not make an order under that subsection if—
+
+- (a) it will result in extreme hardship to the offender or undue hardship to any other person; or
+- (b) an interlock is or is to be fitted to the motor vehicle.
 
 (5) For the purposes of this section, a conviction for an offence against a provision of the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) that corresponds to an offence specified in subsection (1) must be treated as a conviction for an offence specified in that subsection.
 
@@ -6488,6 +6491,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - Section 129(1)(b): amended, on 11 August 2017, by [section 105(5)](../2017/34-land-transport-amendment-act-2017.md#DLM6960914) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 129(2): amended, on 11 August 2017, by [section 105(6)](../2017/34-land-transport-amendment-act-2017.md#DLM6960914) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 129(3): amended, on 11 August 2017, by [section 105(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960914) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 129(4): replaced, on 1 July 2018, by [section 110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 
 </details>
 
@@ -8893,7 +8897,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [sections 57–65](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887976)
 
-Land Transport Amendment Act 2017 (2017 No 34): [section 105](../2017/34-land-transport-amendment-act-2017.md#DLM6960914)
+Land Transport Amendment Act 2017 (2017 No 34): [sections 105](../2017/34-land-transport-amendment-act-2017.md#DLM6960914), [110(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
