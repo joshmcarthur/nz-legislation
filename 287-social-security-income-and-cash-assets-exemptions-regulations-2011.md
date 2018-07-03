@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Social Security (Income and Cash Assets Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2018-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 3 July 2018
 
 Anand Satyanand, Governor-General
 
@@ -1232,6 +1232,75 @@ The regulations specified in the [Schedule](#DLM3923619) are revoked on the comm
 
 </details>
 
+<a id="LMS64563"></a>
+
+## Part 15 Best Start tax credit arrears payments
+
+<details><summary>Amendment history</summary>
+
+- Part 15: inserted, on 3 July 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/109-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2018 (LI 2018/109).
+
+</details>
+
+<a id="LMS64564"></a>
+
+#### 53 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**Best Start tax credit** means a tax credit under [section MG 1](../../../act/public/2007/97-income-tax-act-2007.md#LMS63782) of the Income Tax Act 2007 (as that section is inserted on 1 July 2018 by [section 22](../../../act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512349) of the Families Package (Income Tax and Benefits) Act 2017)
+
+**lump sum payment of arrears of Best Start tax credit** means a lump sum payment of a Best Start tax credit made to a person entitled to the credit for an entitlement period for a dependent child if (and only if)—
+
+- (a) the entitlement period ends before 1 July 2018; and
+- (b) the dependent child is born before 1 July 2018, but the expected due date for the child is on or after 1 July 2018.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53: inserted, on 3 July 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/109-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2018 (LI 2018/109).
+
+</details>
+
+<a id="LMS64569"></a>
+
+#### 54 Application
+
+The exemptions in [regulations 55](#LMS64570) and [56](#LMS64571)—
+
+- (a) apply to a lump sum payment of arrears of Best Start tax credit made to a person on or after 3 July 2018; and
+- (b) have effect, in respect of the income or cash assets specified in [regulations 55](#LMS64570) and [56](#LMS64571), on and after 3 July 2018; but
+- (c) apply only for the first 12 months after the payment concerned is made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54: inserted, on 3 July 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/109-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2018 (LI 2018/109).
+
+</details>
+
+<a id="LMS64570"></a>
+
+#### 55 Items declared not to be income
+
+Any income derived by the person from a payment specified in [regulation 54(a)](#LMS64569) is not income for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55: inserted, on 3 July 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/109-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2018 (LI 2018/109).
+
+</details>
+
+<a id="LMS64571"></a>
+
+#### 56 Payments and income declared not to be cash assets
+
+A payment specified in [regulation 54(a)](#LMS64569), and any income derived by the person from the payment, is not cash assets for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 56: inserted, on 3 July 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/109-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2018 (LI 2018/109).
+
+</details>
+
 <a id="DLM3923619"></a>
 
 ## Schedule Regulations revoked
@@ -1275,6 +1344,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/109-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) (LI 2018/109)
 
 [Social Security (Income and Cash Assets Exemptions) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/21-social-security-income-and-cash-assets-exemptions-amendment-regulations-2018.md) (LI 2018/21)
 
