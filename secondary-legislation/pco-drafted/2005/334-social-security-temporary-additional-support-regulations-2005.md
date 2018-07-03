@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2018-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 3 July 2018
 
 Silvia Cartwright, Governor-General
 
@@ -74,6 +74,8 @@ In these regulations, unless the context otherwise requires,—
 
 **beneficiary** means a person who is being paid a specified benefit
 
+**Best Start tax credit** means a tax credit under [section MG 1](../../../act/public/2007/97-income-tax-act-2007.md#LMS63782) of the Income Tax Act 2007 (as that section is inserted on 1 July 2018 by [section 22](../../../act/public/2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512349) of the Families Package (Income Tax and Benefits) Act 2017)
+
 **Canterbury earthquake** means the earthquake that occurred on 4 September 2010 in Canterbury, and includes all of its aftershocks
 
 **Canterbury earthquake-related temporary accommodation costs** means, in relation to a person, any accommodation costs that the person pays or incurs only or mainly because—
@@ -105,6 +107,11 @@ In these regulations, unless the context otherwise requires,—
 **family**, in relation to a person, means that person’s spouse or partner and the dependent children of the person or the person’s spouse or partner
 
 **Individual Support Payments Programme** means the programme by that name that has been established and approved by the Minister, under section 124(1)(d) of the Act, for the purpose of providing short-term special assistance to certain people affected by the aftershock of the Canterbury earthquake that occurred on 22 February 2011
+
+**lump sum payment of arrears of Best Start tax credit** means a lump sum payment of a Best Start tax credit made to a person entitled to the credit for an entitlement period for a dependent child if (and only if)—
+
+- (a) the entitlement period ends before 1 July 2018; and
+- (b) the dependent child is born before 1 July 2018, but the expected due date for the child is on or after 1 July 2018
 
 **net rate**, in relation to any benefit,—
 
@@ -138,10 +145,12 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 4 **ACC earner levies**: amended, on 3 March 2010, by [section 49](../../../act/public/2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Regulation 4 **Best Start tax credit**: inserted, on 3 July 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/110-social-security-temporary-additional-support-amendment-regulations-no-2-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2018 (LI 2018/110).
 - Regulation 4 **Canterbury earthquake**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/41-social-security-temporary-additional-support-amendment-regulations-no-3-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2011 (SR 2011/41).
 - Regulation 4 **Canterbury earthquake-related temporary accommodation costs**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
 - Regulation 4 **Canterbury Earthquake TAA Programme**: inserted, on 11 March 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/42-social-security-temporary-additional-support-canterbury-earthquake-taa.md) of the Social Security (Temporary Additional Support―Canterbury Earthquake TAA Programme) Amendment Regulations 2011 (SR 2011/42).
 - Regulation 4 **Individual Support Payments Programme**: inserted, on 19 April 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/100-social-security-temporary-additional-support-amendment-regulations-no-4-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 4) 2011 (SR 2011/100).
+- Regulation 4 **lump sum payment of arrears of Best Start tax credit**: inserted, on 3 July 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/110-social-security-temporary-additional-support-amendment-regulations-no-2-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2018 (LI 2018/110).
 - Regulation 4 **net rate** paragraph (a): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Regulation 4 **specified benefits** paragraph (a): replaced, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Regulation 4 **specified benefits** paragraph (b): revoked, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -240,6 +249,8 @@ In these regulations, unless the context otherwise requires,—
 - (d) the personal effects of the person; or
 - (da) for the first 12 months after the payment concerned is made, any lump sum payment of arrears of accommodation supplement made to the person, on or after 1 November 2016, and as a result of the department correcting a specified processing error (as defined in [regulation 8(4A)](#DLM363239)); or
 - (db) for the first 12 months after the payment concerned is made, any lump sum payment of arrears of temporary additional support (as defined in [regulation 15(3)](#DLM363281)) made to a person on or after 18 August 2017; or
+- (dc) for the first 12 months after the payment concerned is made, any lump sum payment of arrears of Best Start tax credit made to a person on or after 3 July 2018; or
+- (dd) for the first 12 months after any payment of a kind referred to in paragraph (dc) is made, any amount of income derived by the person from that payment; or
 - (e) any *ex gratia* payment—
   - (i) made to the person, on or after 27 April 2007, by the Crown; and
   - (ii) made in accordance with the MoU on measures related to veterans; or
@@ -291,6 +302,8 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 8(3)(d): amended, on 27 April 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/96-social-security-temporary-additional-support-amendment-regulations-no-2-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2007 (SR 2007/96).
 - Regulation 8(3)(da): inserted, on 31 October 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/233-social-security-temporary-additional-support-amendment-regulations-2016.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2016 (LI 2016/233).
 - Regulation 8(3)(db): inserted, on 18 August 2017, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/225-social-security-temporary-additional-support-amendment-regulations-no-2-2017.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2017 (LI 2017/225).
+- Regulation 8(3)(dc): inserted, on 3 July 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/110-social-security-temporary-additional-support-amendment-regulations-no-2-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2018 (LI 2018/110).
+- Regulation 8(3)(dd): inserted, on 3 July 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/110-social-security-temporary-additional-support-amendment-regulations-no-2-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2018 (LI 2018/110).
 - Regulation 8(3)(e): added, on 27 April 2007, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/96-social-security-temporary-additional-support-amendment-regulations-no-2-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2007 (SR 2007/96).
 - Regulation 8(3)(e)(ii): amended, on 29 June 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
 - Regulation 8(3)(f): added, on 29 June 2007, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
@@ -892,6 +905,21 @@ For the first 12 months after the payment concerned is made, the items referred 
 
 </details>
 
+<a id="LMS64755"></a>
+
+#### 5AC
+
+For the first 12 months after the payment concerned is made, the items referred to in clause 1 do not include—
+
+- (a) any lump sum payment of arrears of Best Start tax credit made to a person on or after 3 July 2018:
+- (b) any income derived by the person from a payment referred to in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5AC: inserted, on 3 July 2018, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/110-social-security-temporary-additional-support-amendment-regulations-no-2-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2018 (LI 2018/110).
+
+</details>
+
 <a id="DLM3244502"></a>
 
 #### 5A
@@ -1161,6 +1189,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/110-social-security-temporary-additional-support-amendment-regulations-no-2-2018.md) (LI 2018/110)
 
 [Social Security (Temporary Additional Support) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) (LI 2018/23)
 
