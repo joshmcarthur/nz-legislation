@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2018-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 June 2018
+**Version as at:** 5 July 2018
 
 **Assent:** 22 July 1991
 
@@ -28736,11 +28736,13 @@ Maungaharuru-Tangitū Hapū Claims Settlement Act 2014
 
 Ngaa Rauru Kiitahi Claims Settlement Act 2005
 
-NgāiTakoto Claims Settlement Act 2015
-
 Ngāi Tahu Claims Settlement Act 1998
 
+Ngāi Tai ki Tāmaki Claims Settlement Act 2018
+
 Ngai Tāmanuhiri Claims Settlement Act 2012
+
+NgāiTakoto Claims Settlement Act 2015
 
 Ngāruahine Claims Settlement Act 2016
 
@@ -28832,8 +28834,9 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Maraeroa A and B Blocks Claims Settlement Act 2012: inserted, on 31 July 2012, by [section 36](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329092) of the Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52).
 - Schedule 11 Maungaharuru-Tangitū Hapū Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 50](../2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5323134) of the Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12).
 - Schedule 11 Ngaa Rauru Kiitahi Claims Settlement Act 2005: inserted, on 28 June 2005, by [section 57](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359653) of the Ngaa Rauru Kiitahi Claims Settlement Act 2005 (2005 No 84).
-- Schedule 11 NgāiTakoto Claims Settlement Act 2015: inserted, on 23 September 2015, by [section 119(2)](../2015/78-ngaitakoto-claims-settlement-act-2015.md#DLM6578729) of the NgāiTakoto Claims Settlement Act 2015 (2015 No 78).
+- Schedule 11 Ngāi Tai ki Tāmaki Claims Settlement Act 2018: inserted, on 5 July 2018, by [section 86(2)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396269) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18).
 - Schedule 11 Ngai Tāmanuhiri Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 40](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947234) of the Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55).
+- Schedule 11 NgāiTakoto Claims Settlement Act 2015: inserted, on 23 September 2015, by [section 119(2)](../2015/78-ngaitakoto-claims-settlement-act-2015.md#DLM6578729) of the NgāiTakoto Claims Settlement Act 2015 (2015 No 78).
 - Schedule 11 Ngāruahine Claims Settlement Act 2016: inserted, on 6 December 2016, by [section 42(2)](../2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6536907) of the Ngāruahine Claims Settlement Act 2016 (2016 No 93).
 - Schedule 11 Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014: inserted, on 23 April 2014, by [section 52](../2014/19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214663) of the Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 (2014 No 19).
 - Schedule 11 Ngāti Apa (North Island) Claims Settlement Act 2010: inserted, on 16 December 2010, by [section 41](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274922) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
@@ -29727,6 +29730,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18): [section 86(2)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396269)
 
 Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14): [section 34](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317768)
 
