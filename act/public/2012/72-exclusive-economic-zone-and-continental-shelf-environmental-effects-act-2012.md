@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2018-07-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2017
+**Version as at:** 11 July 2018
 
 **Assent:** 3 September 2012
 
@@ -41,7 +41,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act brought into force, on 28 June 2013, by the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/282-exclusive-economic-zone-and-continental-shelf-environmental-effects-act.md#DLM5266200) (SR 2013/282).
+- Section 2(1): this Act brought into force, on 28 June 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/282-exclusive-economic-zone-and-continental-shelf-environmental-effects-act.md#DLM5266205) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act Commencement Order 2013 (SR 2013/282).
 
 </details>
 
@@ -503,8 +503,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (ga) [Kaikōura (Te Tai o Marokura) Marine Management Act 2014](../2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851200):
 - (h) [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102):
 - (i) [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
-- (j) [Marine Reserves Act 1971](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
-- (k) [Maritime Transport Act 1994](../1978/80-marine-mammals-protection-act-1978.md#DLM25110):
+- (j) [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837):
+- (k) [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
 - (l) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (m) [Submarine Cables and Pipelines Protection Act 1996](../1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375802):
 - (n) [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813).
@@ -718,7 +718,13 @@ In order to recognise and respect the Crown's responsibility to give effect to t
 
 #### 14 Restriction on ministerial direction to Environmental Protection Authority
 
-The Minister may not give a direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 that relates to the exercise of any power, duty, or function of the Environmental Protection Authority under [section 13(a) and (c)](#DLM3956161), and [Parts 3](#DLM3956169) and [4](#DLM3956276).
+The Minister may not give a direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 that relates to the exercise of any power, duty, or function of the Environmental Protection Authority under [section 13(a) and (c)](#DLM3956161), and  [Parts 3A](#DLM7285164) and [4](#DLM3956276).
+
+<details><summary>Amendment history</summary>
+
+- Section 14: amended, on 11 July 2018, by [section 4](../2018/20-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#LMS39241) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2018 (2018 No 20).
+
+</details>
 
 <a id="DLM3956163"></a>
 
@@ -1337,7 +1343,7 @@ To avoid doubt,—
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that prescribe requirements, methods, or technical standards for—
 
-- (a) activities described in section 20 that are carried out in the exclusive economic zone or in or on the continental shelf:
+- (a) activities described in [section 20](#DLM4312100) that are carried out in the exclusive economic zone or in or on the continental shelf:
 - (b) the effects of the activities referred to in paragraph (a), including effects that occur in the territorial sea or in the sea above and beyond the continental shelf:
 - (c) assessing the state of the environment of the exclusive economic zone and the continental shelf.
 
@@ -1374,7 +1380,7 @@ To avoid doubt,—
 - (d) are, or are likely to be, the subject of competition or conflict arising from the incompatibility of different activities; or
 - (e) are experiencing, or likely to experience, cumulative adverse environmental effects.
 
-(2) The regulations may close an area of the exclusive economic zone or the continental shelf to all or any activities described in section 20 or [subpart 2](#DLM6642351) of Part 2.
+(2) The regulations may close an area of the exclusive economic zone or the continental shelf to all or any activities described in [section 20](#DLM4312100) or [subpart 2](#DLM6642351) of Part 2.
 
 <details><summary>Amendment history</summary>
 
@@ -2400,6 +2406,31 @@ As soon as is reasonably practicable after the closing date for submissions, the
 
 </details>
 
+<a id="LMS65040"></a>
+
+#### 52A Cost recovery for boards of inquiry
+
+(1) The Minister may recover from an applicant the actual and reasonable costs incurred in relation to a board of inquiry appointed under [section 52](#DLM4670829) or [99A](#DLM7286011).
+
+(2) The Minister must, upon request by an applicant, provide an estimate of the costs likely to be recovered under this section.
+
+(3) When recovering costs under this section, the Minister must have regard to the following criteria:
+
+- (a) the sole purpose is to recover the reasonable costs incurred in respect of the matter to which the costs relate:
+- (b) the extent to which any activity by the applicant reduces the costs to the Minister in carrying out any of the Minister’s functions, powers, or duties.
+
+(4) The costs referred to in subsection (1) are a debt due to the Crown that is recoverable by the EPA on behalf of the Crown in any court of competent jurisdiction.
+
+(5) The Minister may, in writing, delegate to the EPA his or her functions, powers, and duties under this section.
+
+(6) *See* [sections 143 to 147](#DLM3956333) in relation to recovery of costs incurred by the EPA.
+
+<details><summary>Amendment history</summary>
+
+- Section 52A: inserted, on 11 July 2018, by [section 5](../2018/20-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#LMS39243) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2018 (2018 No 20).
+
+</details>
+
 ### Provisions that apply to all applications
 
 <details><summary>Amendment history</summary>
@@ -3064,7 +3095,7 @@ Every decision of a marine consent authority on an application for a marine cons
 - (d) if the information made available to the EPA by the applicant for the consent for the purposes of the application contained inaccuracies that materially influenced the decision made on the application and the effects of the exercise of the consent are such that it is necessary to apply more appropriate conditions:
 - (e) if information becomes available to the EPA that was not available to the EPA when the consent was granted and the information shows that more appropriate conditions are necessary to deal with the effects of the exercise of the consent.
 
-(2) The EPA must serve notice on a consent holder of its intention to review the conditions of a marine consent if required by an order made under [section 133(5)(b)](#DLM3956314).
+(2) The EPA must serve notice on a consent holder of its intention to review the conditions of a marine consent if required by an order made under [section 133(5)(b)](#DLM3956312).
 
 (3) A notice of review must comply with [section 77](#DLM3956232).
 
@@ -3712,7 +3743,7 @@ A person who intends to undertake a cross-boundary activity may—
 (5) The provisions referred to in subsection (3)(b) are—
 
 - (a) [section 149L](../1991/69-resource-management-act-1991.md#DLM2417780) (which deals with the conduct of the inquiry):
-- (b) [section 149Q](../1991/69-resource-management-act-1991.md#DLM2417785) (which requires the board to produce a draft report) except subsections (2)(e) and (f) and (3)(b) and (c):
+- (b) *\[Repealed\]*
 - (c) [section 149R](../1991/69-resource-management-act-1991.md#DLM2417786) (which requires the board to produce a final report), but not subsections (3)(e) and (f) and (4)(b) and (c):
 - (d) [section 149RA(1) and (2)](../1991/69-resource-management-act-1991.md#DLM5596236) (which allows the board to make minor corrections to board decisions and resource consents):
 - (da) [section 149S](../1991/69-resource-management-act-1991.md#DLM2417787) (which allows the Minister to extend the time by which the board must report), but not subsection (4)(b):
@@ -3728,6 +3759,7 @@ A person who intends to undertake a cross-boundary activity may—
 - Section 99(4)(a): amended, on 1 June 2017, by [section 258(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669668) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 99(4)(a)(ii): amended, on 1 June 2017, by [section 258(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669668) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 99(4)(b): amended, on 1 June 2017, by [section 258(4)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669668) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 99(5)(b): repealed, on 11 July 2018, by [section 6](../2018/20-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#LMS39244) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2018 (2018 No 20).
 - Section 99(5)(c): replaced, on 28 February 2014, by [section 37(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 99(5)(d): replaced, on 28 February 2014, by [section 37(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 99(5)(da): inserted, on 28 February 2014, by [section 37(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644740) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
@@ -4646,7 +4678,7 @@ No person may serve an abatement notice on a person in respect of anything done 
 
 #### 132 Offences in relation to activities regulated under section 20
 
-(1) This section applies if an activity described in section 20(2) or (4) is carried out in breach of section 20(1) or (3) (as applicable).
+(1) This section applies if an activity described in [section 20(2) or (4)](#DLM4312100) is carried out in breach of section 20(1) or (3) (as applicable).
 
 (2) The following persons commit an offence:
 
@@ -4654,8 +4686,8 @@ No person may serve an abatement notice on a person in respect of anything done 
 - (b) if the activity involves a ship, the master and owner of the ship:
 - (c) if the activity involves a submarine pipeline, the owner of the pipeline:
 - (d) if the activity involves a submarine cable, the owner of the cable:
-- (e) if the activity is one described in section 20(2)(d) to (g), the person who carried out the activity:
-- (f) if the activity is one described in section 20(4)(b) or (c), the person who carried out the activity.
+- (e) if the activity is one described in [section 20(2)(d) to (g)](#DLM4312100), the person who carried out the activity:
+- (f) if the activity is one described in [section 20(4)(b) or (c)](#DLM4312100), the person who carried out the activity.
 
 (3) In this section and [sections 134](#DLM3956313) and [134B to 134D](#DLM6644008), **owner**,—
 
@@ -4680,7 +4712,7 @@ No person may serve an abatement notice on a person in respect of anything done 
 
 #### 133 Strict liability and defences
 
-(1) In a prosecution for an offence of breaching, or permitting a breach of, section 20, it is not necessary to prove that the defendant intended to commit the offence.
+(1) In a prosecution for an offence of breaching, or permitting a breach of, [section 20](#DLM4312100), it is not necessary to prove that the defendant intended to commit the offence.
 
 (2) It is a defence to a prosecution of the kind referred to in subsection (1) if the defendant proves—
 
@@ -6182,6 +6214,31 @@ Brought into force on 28 June 2013 by SR 2013/282
 
 (3) In this clause, **decommissioning regulations date** means the date on which the first regulations made under [section 29E](#DLM7284708) come into force.
 
+<a id="LMS65048"></a>
+
+## Part 2 Provision relating to Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 11 July 2018, by [section 7](../2018/20-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#LMS39245) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2018 (2018 No 20).
+
+</details>
+
+<a id="LMS65049"></a>
+
+#### 3 Boards of inquiry in process before commencement of section 52A
+
+[Section 52A](#LMS65040) does not apply to a board of inquiry appointed in respect of an application for a [section 20](#DLM4312100) activity if the application—
+
+- (a) was made before the date of commencement of the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2018](../2018/20-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#LMS39233); and
+- (b) complied with [section 38](#DLM3956189).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 11 July 2018, by [section 7](../2018/20-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#LMS39245) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2018 (2018 No 20).
+
+</details>
+
 <a id="DLM5968419"></a>
 
 ## Schedule 2 Hearings of applications for marine consents for non-notified activities
@@ -6679,6 +6736,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2018](../2018/20-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#LMS39233) (2018 No 20)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [Part 5](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669557)
 
