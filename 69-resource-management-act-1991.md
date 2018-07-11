@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2018-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2018-07-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2018
+**Version as at:** 11 July 2018
 
 **Assent:** 22 July 1991
 
@@ -687,7 +687,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **biological diversity**: inserted, on 1 August 2003, by [section 3(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195904) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 2(1) **board**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **board of inquiry**: repealed, on 1 October 2009, by [section 4(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 2(1) **boundary activity** and **boundary rule**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Management Amendment Act 2017 (2017 No 15).
+- Section 2(1) **boundary activity** and **boundary rule**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **certificate of compliance**: amended, on 1 October 2009, by [section 4(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **change**: replaced, on 1 October 2009, by [section 4(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **climate change**: inserted, on 2 March 2004, by [section 4](../2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md#DLM237591) of the Resource Management (Energy and Climate Change) Amendment Act 2004 (2004 No 2).
@@ -728,7 +728,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **esplanade strip**: inserted, on 7 July 1993, by [section 2(11)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **existing use certificate**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **exploration**: inserted, on 26 November 1997, by [section 4(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417074) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
-- Section 2(1) **fast-track application**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Management Amendment Act 2017 (2017 No 15).
+- Section 2(1) **fast-track application**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **fish**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **fisheries resources**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **fishing**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
@@ -745,7 +745,7 @@ and **production** has a corresponding meaning
 - Section 2(1) **infrastructure**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **infrastructure**: amended, on 19 April 2017, by section 4(2) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **infrastructure** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 2(1) **infringed boundary**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Management Amendment Act 2017 (2017 No 15).
+- Section 2(1) **infringed boundary**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **internal waters**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **iwi participation legislation**: inserted, on 19 April 2017, by [section 4(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669141) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **joint management agreement**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
@@ -795,9 +795,9 @@ and **production** has a corresponding meaning
 - Section 2(1) **protected customary rights group**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **protected customary rights order**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **public authority**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
-- Section 2(1) **public boundary**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Management Amendment Act 2017 (2017 No 15).
+- Section 2(1) **public boundary**: inserted, on 18 October 2017, by [section 124(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **public foreshore and seabed**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
-- Section 2(1) **public notice**: replaced, on 18 October 2017, by [section 124(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Management Amendment Act 2017 (2017 No 15).
+- Section 2(1) **public notice**: replaced, on 18 October 2017, by [section 124(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669359) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 2(1) **raft**: inserted, on 7 July 1993, by [section 2(15)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **recognised customary activity**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **region**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -28782,6 +28782,8 @@ Ngati Ruanui Claims Settlement Act 2003
 
 Ngati Tama Claims Settlement Act 2003
 
+Ngāti Tamaoho Claims Settlement Act 2018
+
 Ngati Toa Rangatira Claims Settlement Act 2014
 
 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005
@@ -28856,6 +28858,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Ngāti Rangiwewehi Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 46](../2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992605) of the Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14).
 - Schedule 11 Ngati Ruanui Claims Settlement Act 2003: inserted, on 6 May 2003, by [section 107](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM193390) of the Ngati Ruanui Claims Settlement Act 2003 (2003 No 20).
 - Schedule 11 Ngati Tama Claims Settlement Act 2003: inserted, on 26 November 2003, by [section 71](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM234287) of the Ngati Tama Claims Settlement Act 2003 (2003 No 126).
+- Schedule 11 Ngāti Tamaoho Claims Settlement Act 2018: inserted, on 11 July 2018, by [section 41(2)](../2018/19-ngati-tamaoho-claims-settlement-act-2018.md#DLM7311774) of the Ngāti Tamaoho Claims Settlement Act 2018 (2018 No 19).
 - Schedule 11 Ngati Toa Rangatira Claims Settlement Act 2014: inserted, on 23 April 2014, by [section 39](../2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953831) of the Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17).
 - Schedule 11 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005: inserted, on 24 May 2005, by [section 63](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM350255) of the Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005 (2005 No 72).
 - Schedule 11 Ngāti Whare Claims Settlement Act 2012: inserted, on 6 April 2012, by [section 62](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4340130) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
@@ -29731,7 +29734,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18): [section 86(2)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396269)
+Ngāti Tamaoho Claims Settlement Act 2018 (2018 No 19): [section 41](../2018/19-ngati-tamaoho-claims-settlement-act-2018.md#DLM7311774)
+
+Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18): [section 86](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396269)
 
 Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14): [section 34](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317768)
 
