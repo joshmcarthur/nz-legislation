@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2018-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2018-07-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2018
+**Version as at:** 11 July 2018
 
 **Assent:** 10 October 1975
 
@@ -1298,7 +1298,7 @@ For the purposes of an inquiry into a particular claim or other matter under [se
 
 (2) Witnesses appearing before the Tribunal may give their evidence in the Maori language.
 
-(3) Subject to subclause (1), the [Evidence Act 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/56-evidence-act-1908.md) shall apply to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
+(3) Subject to subclause (1), the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) shall apply to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -1513,6 +1513,8 @@ Ngati Ruanui Claims Settlement Act 2003, [section 15(3) and (4)](../2003/20-ngat
 
 Ngati Tama Claims Settlement Act 2003, [section 12(3) and (4)](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233958)
 
+Ngāti Tamaoho Claims Settlement Act 2018, [section 15(4) and (5)](../2018/19-ngati-tamaoho-claims-settlement-act-2018.md#DLM7311708)
+
 Ngati Toa Rangatira Claims Settlement Act 2014, [section 16(4) and (5)](../2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953786)
 
 Ngāti Tūrangitukua Claims Settlement Act 1999, [section 9(3) and (4)](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44475)
@@ -1569,6 +1571,7 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 11 July 2018, by [section 16(2)](../2018/19-ngati-tamaoho-claims-settlement-act-2018.md#DLM7311714) of the Ngāti Tamaoho Claims Settlement Act 2018 (2018 No 19).
 - Schedule 3: amended, on 5 July 2018, by [section 16(2)](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396128) of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18).
 - Schedule 3: amended, on 27 June 2018, by [section 16(2)](../2018/14-heretaunga-tamatea-claims-settlement-act-2018.md#DLM7317731) of the Heretaunga Tamatea Claims Settlement Act 2018 (2018 No 14).
 - Schedule 3: amended, on 22 August 2017, by [section 16(2)](../2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md#DLM6774916) of the Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41).
@@ -1632,6 +1635,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Ngāti Tamaoho Claims Settlement Act 2018 (2018 No 19): [section 16](../2018/19-ngati-tamaoho-claims-settlement-act-2018.md#DLM7311714)
 
 Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18): [section 16](../2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md#DLM7396128)
 
