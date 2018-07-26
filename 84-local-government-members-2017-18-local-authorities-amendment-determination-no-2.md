@@ -10,9 +10,9 @@ gazetted: "2018-05-24"
 
 # Local Government Members (2017/18) (Local Authorities) Amendment Determination (No 2) 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/84/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/84-local-government-members-2017-18-local-authorities-amendment-determination-no-2.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/84/en/2018-07-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 26 July 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Local Government Members (2017/18) (Local Authorities) Amendment Determination (No 2) 2018: expired, on the close of 30 June 2018, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md) of the Local Government Members (2017/18) (Local Authorities) Determination 2017 (LI 2017/167).
+- Local Government Members (2017/18) (Local Authorities) Amendment Determination (No 2) 2018: revoked (with effect on 1 July 2018, and after expiring on the close of 30 June 2018), on 26 July 2018, pursuant to [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) of the Local Government Members (2018/19) (Local Authorities) Determination 2018 (LI 2018/124).
 
 </details>
 
@@ -127,5 +127,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Government Members (2018/19) (Local Authorities) Determination 2018 (LI 2018/124): [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md)
 
 Local Government Members (2017/18) (Local Authorities) Determination 2017 (LI 2017/167): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/167-local-government-members-2017-18-local-authorities-determination-2017.md)
