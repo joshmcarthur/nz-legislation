@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2018-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2018-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2018
+**Version as at:** 1 August 2018
 
 **Assent:** 26 June 1975
 
@@ -916,6 +916,8 @@ Ministry of Foreign Affairs and Trade
 
 Ministry of Health
 
+Ministry of Housing and Urban Development
+
 Ministry of Justice
 
 Ministry of Maori Development
@@ -1008,6 +1010,7 @@ Treasury
 - Schedule 1 Part 1 Ministry of Forestry: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Schedule 1 Part 1 Ministry of Health: inserted, on 1 July 1993, by [section 30(2)(b)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295176) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Schedule 1 Part 1 Ministry of Housing: repealed, on 1 November 2004, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) of the Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
+- Schedule 1 Part 1 Ministry of Housing and Urban Development: inserted, on 1 August 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/106-ombudsmen-act-schedule-1ministry-of-housing-and-urban-development-order-2018.md#LMS51669) of the Ombudsmen Act (Schedule 1—Ministry of Housing and Urban Development) Order 2018 (LI 2018/106).
 - Schedule 1 Part 1 Ministry of Justice: inserted, on 1 October 1995, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Schedule 1 Part 1 Ministry of Maori Affairs: repealed, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Schedule 1 Part 1 Ministry of Maori Development: inserted, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
@@ -1941,6 +1944,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Ombudsmen Act (Schedule 1—Ministry of Housing and Urban Development) Order 2018](../../../secondary-legislation/pco-drafted/2018/106-ombudsmen-act-schedule-1ministry-of-housing-and-urban-development-order-2018.md#LMS51664) (LI 2018/106)
 
 Families Commission Act Repeal Act 2018 (2018 No 10): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/10-families-commission-act-repeal-act-2018.md)
 
