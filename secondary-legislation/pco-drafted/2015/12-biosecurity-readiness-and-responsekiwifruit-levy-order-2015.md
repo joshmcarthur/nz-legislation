@@ -10,9 +10,9 @@ gazetted: "2015-02-05"
 
 # Biosecurity (Readiness and Response—Kiwifruit Levy) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/12-biosecurity-readiness-and-responsekiwifruit-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/12-biosecurity-readiness-and-responsekiwifruit-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/12-biosecurity-readiness-and-responsekiwifruit-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/12/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/12-biosecurity-readiness-and-responsekiwifruit-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/12-biosecurity-readiness-and-responsekiwifruit-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/12-biosecurity-readiness-and-responsekiwifruit-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/12/en/2018-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 2015
+**Version as at:** 9 August 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 100ZB(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758148) of the Biosecurity Act 1993, His Excellency the Governor-General makes the following order, acting—
+Pursuant to [section 100ZB(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758148) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Primary Industries given after being satisfied of the matter described in [section 100ZB(6)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758148) of that Act.
@@ -66,9 +66,9 @@ This order comes into force on 6 March 2015.
 - (a) means the deed; and
 - (b) includes any operational agreement of the kind referred to in [section 100Z(3)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758146) of the Act that is made between—
   - (i) the Director-General; and
-  - (ii) The KVH Foundation Incorporated and Kiwifruit Vine Health Incorporated
+  - (ii) Kiwifruit Vine Health Incorporated
 
-**annual general meeting** means a combined annual general meeting of The KVH Foundation Incorporated and Kiwifruit Vine Health Incorporated held in accordance with the rules of those societies
+**annual general meeting** means an annual general meeting of Kiwifruit Vine Health Incorporated held in accordance with its rules
 
 **deed**—
 
@@ -81,7 +81,7 @@ This order comes into force on 6 March 2015.
 
 **grower** means a person whose business is, or includes, growing kiwifruit
 
-**industry organisation** means The KVH Foundation Incorporated and Kiwifruit Vine Health Incorporated acting jointly
+**industry organisation** means Kiwifruit Vine Health Incorporated
 
 **kiwifruit** means the fruit of any plant of the genus *Actinidia* other than the species *Actinidia arguta*
 
@@ -105,22 +105,29 @@ This order comes into force on 6 March 2015.
 
 **response activity** has the meaning given in [section 100Y](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758129) of the Act
 
-**The KVH Foundation Incorporated**—
-
-- (a) means The KVH Foundation Incorporated; and
-- (b) includes any body corporate that succeeds that society as a party to the deed
+**The KVH Foundation Incorporated** means the society called The KVH Foundation Incorporated that was formerly a party to the deed
 
 **tray equivalent** means 3.6 kilograms of kiwifruit.
 
 (2) Unless the context otherwise requires, any term or expression that is defined in the Act and used, but not defined, in this order has the meaning given in the Act.
 
-(3) The provisions of this order must be read with all appropriate modifications if The KVH Foundation Incorporated and Kiwifruit Vine Health Incorporated are together succeeded as parties to the deed by a single body corporate.
+(3) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **agreement** paragraph (b)(ii): amended, on 9 August 2018, by [clause 4(1)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62360) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+- Clause 3(1) **annual general meeting**: replaced, on 9 August 2018, by [clause 4(2)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62360) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+- Clause 3(1) **industry organisation**: replaced, on 9 August 2018, by [clause 4(3)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62360) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+- Clause 3(1) **The KVH Foundation Incorporated**: replaced, on 9 August 2018, by [clause 4(4)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62360) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+- Clause 3(3): revoked, on 9 August 2018, by [clause 4(5)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62360) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+
+</details>
 
 <a id="DLM6375278"></a>
 
 #### 4 When order ceases to apply
 
-(1) This order ceases to apply if The KVH Foundation Incorporated or Kiwifruit Vine Health Incorporated withdraws from, or is removed as a signatory to, the part of the agreement that consists of the deed.
+(1) This order ceases to apply if Kiwifruit Vine Health Incorporated withdraws from, or is removed as a signatory to, the part of the agreement that consists of the deed.
 
 (2) The order ceases to apply at whichever of the following is the relevant point in time:
 
@@ -132,15 +139,26 @@ This order comes into force on 6 March 2015.
 - (a) the payment of that amount became due before the relevant point in time under subclause (2); and
 - (b) that amount was unpaid at that point in time.
 
-(4) Despite this clause, this order continues to apply if either or both of the societies referred to in subclause (1) are succeeded as a party to the deed by another body corporate.
+(4) Despite this clause, this order continues to apply if Kiwifruit Vine Health Incorporated is succeeded as a party to the deed by another body corporate.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1): amended, on 9 August 2018, by [clause 5(1)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62361) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+- Clause 4(4): replaced, on 9 August 2018, by [clause 5(2)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62361) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+
+</details>
 
 <a id="DLM6375228"></a>
 
 #### 5 Levy imposed
 
-(1) A levy is payable to The KVH Foundation Incorporated on kiwifruit that is grown in New Zealand and exported.
+A levy is payable to Kiwifruit Vine Health Incorporated on kiwifruit that is grown in New Zealand and exported.
 
-(2) The KVH Foundation Incorporated receives the levy on behalf of the industry organisation.
+<details><summary>Amendment history</summary>
+
+- Clause 5: replaced, on 9 August 2018, by [clause 6](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62363) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+
+</details>
 
 <a id="DLM6375279"></a>
 
@@ -179,7 +197,13 @@ This order comes into force on 6 March 2015.
 
 #### 9 Maximum rate of levy
 
-The maximum rate of levy is 0.28 cents per kilogram for all levy rates.
+The maximum rate of levy is 1.4 cents per kilogram for all levy rates.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9: amended, on 9 August 2018, by [clause 7](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62364) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+
+</details>
 
 <a id="DLM6375210"></a>
 
@@ -190,7 +214,7 @@ The maximum rate of levy is 0.28 cents per kilogram for all levy rates.
 (2) In relation to the levy payable in respect of a levy year after the 2015 levy year, the industry organisation must—
 
 - (a) include the setting of the levy rates as an agenda item for discussion at its annual general meeting; and
-- (b) permit all growers (whether or not those growers are members of The KVH Foundation Incorporated or Kiwifruit Vine Health Incorporated) to—
+- (b) permit all growers (whether or not those growers are members of Kiwifruit Vine Health Incorporated) to—
   - (i) attend the meeting; and
   - (ii) have speaking rights in respect of the proposed levy rates; and
 - (c) set the levy rates before the beginning of the levy year to which they relate.
@@ -199,13 +223,20 @@ The maximum rate of levy is 0.28 cents per kilogram for all levy rates.
 
 - (a) in the *Gazette*; and
 - (b) in the industry organisation’s newsletter or other similar publication; and
-- (c) by post or email to all growers and exporters known to the industry organisation (whether or not those growers or exporters are members of The KVH Foundation Incorporated or Kiwifruit Vine Health Incorporated).
+- (c) by post or email to all growers and exporters known to the industry organisation (whether or not those growers or exporters are members of Kiwifruit Vine Health Incorporated).
 
 (4) If the industry organisation fails to set the levy rates in accordance with subclause (2), the levy rates for the previous levy year continue to apply.
 
 (5) One or more of the levy rates set in accordance with this clause or [clause 11](#DLM6375224) may be set at zero.
 
 (6) This clause is subject to [clause 11](#DLM6375224).
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(2)(b): amended, on 9 August 2018, by [clause 8(1)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62365) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+- Clause 10(3)(c): amended, on 9 August 2018, by [clause 8(2)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62365) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+
+</details>
 
 <a id="DLM6375224"></a>
 
@@ -215,12 +246,9 @@ The maximum rate of levy is 0.28 cents per kilogram for all levy rates.
 
 (1) The industry organisation may vary the levy rates in accordance with this clause without holding an annual general meeting.
 
-(2) The variation of the levy rates (the **varied rates**) and the period during which the varied rates will apply (the **variation period**) must be approved—
+(2) The variation of the levy rates (the **varied rates**) and the period during which the varied rates will apply (the **variation period**) must be approved by a decision of the board of Kiwifruit Vine Health Incorporated made in accordance with that society’s rules.
 
-- (a) by a decision of the board of The KVH Foundation Incorporated made in accordance with that society’s rules; and
-- (b) by a decision of the board of Kiwifruit Vine Health Incorporated made in accordance with that society’s rules.
-
-(3) Each board may approve the varied rates and the variation period only if the board is satisfied, on reasonable grounds, that the varied rates need to apply for that period to enable the industry organisation to undertake a response activity.
+(3) The board may approve the varied rates and the variation period only if the board is satisfied, on reasonable grounds, that the varied rates need to apply for that period to enable the industry organisation to undertake a response activity.
 
 (4) The variation period must—
 
@@ -231,7 +259,7 @@ The maximum rate of levy is 0.28 cents per kilogram for all levy rates.
 
 - (a) in the *Gazette*; and
 - (b) in the industry organisation’s newsletter or other similar publication; and
-- (c) by post or email to all growers and exporters known to the industry organisation (whether or not those growers or exporters are members of The KVH Foundation Incorporated or Kiwifruit Vine Health Incorporated).
+- (c) by post or email to all growers and exporters known to the industry organisation (whether or not those growers or exporters are members of Kiwifruit Vine Health Incorporated).
 
 (6) The industry organisation is deemed to have given notice for the purpose of subclause (5)(c),—
 
@@ -248,6 +276,14 @@ The maximum rate of levy is 0.28 cents per kilogram for all levy rates.
 
 - (a) the levy rates set, in accordance with [clause 10(2)](#DLM6375210), for the levy year in which the day after the last date of the variation period falls; or
 - (b) if the industry organisation has failed to set the levy rates for that levy year in accordance with [clause 10(2)](#DLM6375210), the levy rates that applied immediately before the variation period started.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(2): replaced, on 9 August 2018, by [clause 9(1)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62368) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+- Clause 11(3): amended, on 9 August 2018, by [clause 9(2)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62368) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+- Clause 11(5)(c): amended, on 9 August 2018, by [clause 9(3)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62368) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+
+</details>
 
 ### Payment of levy
 
@@ -293,13 +329,19 @@ There are no exemptions for growers from the responsibility for the payment of t
 
 (1) The exporter is responsible for collecting the levy.
 
-(2) The exporter must pay the levy to The KVH Foundation Incorporated (which receives the levy on behalf of the industry organisation).
+(2) The exporter must pay the levy to Kiwifruit Vine Health Incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16(2): replaced, on 9 August 2018, by [clause 10](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62369) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+
+</details>
 
 <a id="DLM6375288"></a>
 
-#### 17 Exporter must make returns to The KVH Foundation Incorporated
+#### 17 Exporter must make returns to Kiwifruit Vine Health Incorporated
 
-(1) An exporter must, when paying the levy to The KVH Foundation Incorporated, provide a completed return in a form approved by the industry organisation.
+(1) An exporter must, when paying the levy to Kiwifruit Vine Health Incorporated, provide a completed return in a form approved by that industry organisation.
 
 (2) The return must include, in relation to the levy being paid,—
 
@@ -307,6 +349,13 @@ There are no exemptions for growers from the responsibility for the payment of t
 - (b) the date or dates on which the kiwifruit was exported; and
 - (c) the amount of levy paid per kilogram, or tray equivalent, of kiwifruit exported on behalf of each grower; and
 - (d) the name or names of the grower or growers of the kiwifruit.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17 heading: amended, on 9 August 2018, by [clause 11(1)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62370) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+- Clause 17(1): replaced, on 9 August 2018, by [clause 11(2)](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62370) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+
+</details>
 
 <a id="DLM6375289"></a>
 
@@ -330,7 +379,7 @@ The exporter is not entitled to charge a fee for recovering the levy.
 (2) An exporter must obtain and keep records, for each levy year, of—
 
 - (a) the quantity of kiwifruit exported; and
-- (b) the amount of levy money paid, in respect of each grower, to The KVH Foundation Incorporated in accordance with [clause 16](#DLM6375214); and
+- (b) the amount of levy money paid, in respect of each grower, to Kiwifruit Vine Health Incorporated in accordance with [clause 16](#DLM6375214); and
 - (c) the name of each grower of kiwifruit exported; and
 - (d) the quantity, values, and classes of kiwifruit exported; and
 - (e) a copy of every Customs declaration in respect of the kiwifruit exported.
@@ -347,13 +396,25 @@ The exporter is not entitled to charge a fee for recovering the levy.
 
 (5) Every grower and exporter who is required to keep records must provide the industry organisation with information from the records as soon as is reasonably practicable after receiving a request, by post or email, from the industry organisation for the information.
 
+<details><summary>Amendment history</summary>
+
+- Clause 19(2)(b): amended, on 9 August 2018, by [clause 12](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62371) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+
+</details>
+
 <a id="DLM6375234"></a>
 
 #### 20 Conscientious objectors
 
 (1) A grower who objects on conscientious or religious grounds to paying the levy in the manner provided for by this order may pay the amount concerned to the Director-General.
 
-(2) The Director-General must pay the amount to The KVH Foundation Incorporated (which receives the amount on behalf of the industry organisation).
+(2) The Director-General must pay the amount to Kiwifruit Vine Health Incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Clause 20(2): replaced, on 9 August 2018, by [clause 13](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62372) of the Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018 (LI 2018/119).
+
+</details>
 
 <a id="DLM6375292"></a>
 
@@ -387,7 +448,7 @@ The exporter is not entitled to charge a fee for recovering the levy.
 
 #### 23 Application of Arbitration Act 1996 to dispute
 
-(1) The provisions of the [Arbitration Act 199](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276)6 (including the provisions for procedures to be followed by an arbitral tribunal) apply to the resolution of a dispute submitted to arbitration under this order.
+(1) The provisions of the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) (including the provisions for procedures to be followed by an arbitral tribunal) apply to the resolution of a dispute submitted to arbitration under this order.
 
 (2) However, the provisions of this order prevail if there is any inconsistency between those provisions and the provisions of the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276).
 
@@ -418,22 +479,6 @@ The costs of the arbitration (including the arbitrator’s remuneration) must, u
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6375299"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 6 March 2015, imposes a levy on kiwifruit that is grown in New Zealand and exported. The levy must be paid by growers, collected by exporters, and paid to The KVH Foundation Incorporated, which receives the levy on behalf of the industry organisation. The industry organisation must spend the levy money paid to it on meeting its commitments under the Biosecurity Readiness and Response Government Industry Agreement (and any related operational agreements).
-
-*[Clause 3](#DLM6375221)* defines—
-
-- export as meaning export to any place other than Australia:
-- grower as meaning a person whose business is, or includes, growing kiwifruit:
-- industry organisation as meaning The KVH Foundation Incorporated and Kiwifruit Vine Health Incorporated acting jointly.
-
-Under [section 100ZH(2)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758154) of the Biosecurity Act 1993, this order will be deemed to be revoked at the close of 30 June 2016 unless it has been confirmed by an Act of Parliament passed before or on that day.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 February 2015.
@@ -453,5 +498,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018](../2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62343) (LI 2018/119)
 
 Subordinate Legislation (Confirmation and Validation) Act 2015 (2015 No 119): [section 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/119-subordinate-legislation-confirmation-and-validation-act-2015.md)
