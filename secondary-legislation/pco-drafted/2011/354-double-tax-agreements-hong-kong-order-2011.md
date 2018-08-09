@@ -10,7 +10,9 @@ gazetted: "2011-10-06"
 
 # Double Tax Agreements (Hong Kong) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/354-double-tax-agreements-hong-kong-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/354-double-tax-agreements-hong-kong-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/354-double-tax-agreements-hong-kong-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/354/en/2011-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/354-double-tax-agreements-hong-kong-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/354-double-tax-agreements-hong-kong-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/354-double-tax-agreements-hong-kong-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/354/en/2018-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 9 August 2018
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 3rd day of October 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section BH 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512385) of the Income Tax Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Inland Revenue Department.
+
+Pursuant to [section BH 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512385) of the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -38,25 +46,50 @@ This order comes into force on the 28th day after the date of its notification i
 
 <a id="DLM3995506"></a>
 
-#### 3 Commencement of agreement
+#### 3 Commencement of agreement and protocols
 
-The agreement and protocol set out in the [Schedule](#DLM3995509) come into force on the date referred to in [Article 26](#DLM3995540) of the agreement as the date on which the agreement enters into force.
+(1) The agreement and protocol set out in [Schedule 1](#DLM3995509) come into force on the date referred to in [Article 26](#DLM3995540) of the agreement as the date on which the agreement enters into force.
+
+(2) The protocol set out in [Schedule 2](#LMS73168) comes into force on the date referred to in [Article 2](#DLM3995513) of that protocol as the date on which that protocol enters into force.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 heading: amended, on 9 August 2018, by [clause 4(1)](../2018/118-double-tax-agreements-hong-kong-amendment-order-2018.md#LMS56286) of the Double Tax Agreements (Hong Kong) Amendment Order 2018 (LI 2018/118).
+- Clause 3(1): amended, on 9 August 2018, by [clause 4(2)](../2018/118-double-tax-agreements-hong-kong-amendment-order-2018.md#LMS56286) of the Double Tax Agreements (Hong Kong) Amendment Order 2018 (LI 2018/118).
+- Clause 3(2): inserted, on 9 August 2018, by [clause 4(3)](../2018/118-double-tax-agreements-hong-kong-amendment-order-2018.md#LMS56286) of the Double Tax Agreements (Hong Kong) Amendment Order 2018 (LI 2018/118).
+
+</details>
 
 <a id="DLM3995507"></a>
 
 #### 4 Purposes
 
-The arrangements specified in the agreement and protocol set out in the [Schedule](#DLM3995509) have been negotiated with the Government of the Hong Kong Special Administrative Region of the People's Republic of China for 1 or more of the purposes set out in [section BH 1(2)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512385) of the Income Tax Act 2007.
+(1) The arrangements specified in the agreement set out in [Schedule 1](#DLM3995509) and the protocols set out in Schedules 1 and [2](#LMS73168) have been negotiated with the Government of the Hong Kong Special Administrative Region of the People's Republic of China for 1 or more of the purposes set out in [section BH 1(2)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512385) of the Income Tax Act 2007.
+
+(2) The protocol set out in [Schedule 2](#LMS73168) amends the agreement and protocol set out in [Schedule 1](#DLM3995509).
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1): amended, on 9 August 2018, by [clause 5(1)](../2018/118-double-tax-agreements-hong-kong-amendment-order-2018.md#LMS56287) of the Double Tax Agreements (Hong Kong) Amendment Order 2018 (LI 2018/118).
+- Clause 4(2): inserted, on 9 August 2018, by [clause 5(2)](../2018/118-double-tax-agreements-hong-kong-amendment-order-2018.md#LMS56287) of the Double Tax Agreements (Hong Kong) Amendment Order 2018 (LI 2018/118).
+
+</details>
 
 <a id="DLM3995508"></a>
 
 #### 5 Arrangements to have effect
 
-The arrangements specified in the agreement and protocol set out in the [Schedule](#DLM3995509) have effect according to the agreement and protocol.
+The arrangements specified in the agreement set out in [Schedule 1](#DLM3995509) and the protocols set out in Schedules 1 and [2](#LMS73168) have effect according to that agreement and those protocols.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5: amended, on 9 August 2018, by [clause 6](../2018/118-double-tax-agreements-hong-kong-amendment-order-2018.md#LMS56288) of the Double Tax Agreements (Hong Kong) Amendment Order 2018 (LI 2018/118).
+
+</details>
 
 <a id="DLM3995509"></a>
 
-## Schedule Agreement between the Government of the Hong Kong Special Administrative Region of the People's Republic of China and the Government of New Zealand for the avoidance of double taxation and the prevention of fiscal evasion with respect to taxes on income
+## Schedule 1 Agreement between the Government of the Hong Kong Special Administrative Region of the People's Republic of China and the Government of New Zealand for the avoidance of double taxation and the prevention of fiscal evasion with respect to taxes on income
 
 [cls 3–5](#DLM3995506)
 
@@ -509,22 +542,63 @@ DONE in duplicate at Auckland this 1st day of December 2010 in the English langu
 | John Tsang | Hon Bill English |
 | Financial Secretary | Minister of Finance |
 
+<a id="LMS73168"></a>
+
+## Schedule 2 Second Protocol to amend the Agreement between the Government of New Zealand and the Government of the Hong Kong Special Administrative Region of the People’s Republic of China for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income, signed at Auckland on 1 December 2010 and the Protocol thereto
+
+[cls 3–5](#DLM3995506)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 9 August 2018, by [clause 7](../2018/118-double-tax-agreements-hong-kong-amendment-order-2018.md#LMS56289) of the Double Tax Agreements (Hong Kong) Amendment Order 2018 (LI 2018/118).
+
+</details>
+
+The Government of New Zealand and the Government of the Hong Kong Special Administrative Region of the People’s Republic of China,
+
+Desiring to conclude a Second Protocol to amend the Agreement between the Government of New Zealand and the Government of the Hong Kong Special Administrative Region of the People’s Republic of China for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income, signed at Auckland on 1 December 2010 (hereinafter “the Agreement”) and the Protocol thereto (hereinafter “the Protocol to the Agreement”),
+
+Have agreed as follows:
+
+- (1.) Paragraph 4 of the Protocol to the Agreement shall be deleted and replaced by the following:
+
+  With reference to Article 24:
+
+  The New Zealand competent authority may disclose information to the Office of the Ombudsman in the investigation of complaints against the administrative actions of the New Zealand Inland Revenue Department.
+
+- (2.) This Second Protocol, which shall form an integral part of the Agreement, shall, upon written notifications by both Contracting Parties of the completion of their respective required approval procedures, enter into force on the date of the later of these notifications.
+
+IN WITNESS WHEREOF, the undersigned, duly authorised thereto, have signed this Second Protocol.
+
+DONE in duplicate in the Hong Kong Special Administrative Region of the People’s Republic of China on this 15 day of June 2017 and at Wellington on this 28th day of June 2017 in the English language.
+
+\_\_\_\_
+
+|  |  |
+| --- | --- |
+| For the Government of New Zealand | For the Government of the Hong Kong Special Administrative Region of the People’s Republic of China |
+| Hon Judith Collins | K C Chan |
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3995544"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on the 28th day after the date of its notification in the *Gazette*, gives effect to the agreement and protocol between New Zealand and Hong Kong signed on 1 December 2010 (the **agreement and protocol**). The agreement and protocol relate to double taxation with respect to income tax (in the case of New Zealand) and profits tax, salaries tax, and property tax (in the case of Hong Kong). The agreement also provides for the exchange of information between the parties for the purpose of administering and enforcing domestic law relating to taxes.
-
-The agreement and protocol come into force when the parties have notified each other that domestic procedures for bringing the agreement and protocol into force have been completed. Once they have entered into force, the agreement and protocol have effect despite anything in the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300) (other than [section BH 1(5)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512385)), any other Inland Revenue Act, the [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
-
-The date on which the agreement comes into force will be publicised on http://taxpolicy.ird.govt.nz/tax-treaties
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 October 2011.
 
-This order is administered by the Inland Revenue Department.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Double Tax Agreements (Hong Kong) Order 2011 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Double Tax Agreements (Hong Kong) Amendment Order 2018](../2018/118-double-tax-agreements-hong-kong-amendment-order-2018.md#LMS56279) (LI 2018/118)
