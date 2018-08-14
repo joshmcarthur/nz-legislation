@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 14 August 2018
 
 **Assent:** 21 November 2004
 
@@ -364,6 +364,18 @@ This Act applies to—
 - (b) children born after that time.
 
 1968 No 63 s 37
+
+<a id="LMS74057"></a>
+
+#### 11A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS74073) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 14 August 2018, by [section 19](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25387) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
 
 <a id="DLM317405"></a>
 
@@ -1224,17 +1236,24 @@ In this section and [section 41](#DLM317477),—
 
 #### 46A Consent for de facto relationship
 
-(1) A child aged 16 or 17 who wishes to obtain consent for his or her de facto relationship must obtain the express written consent of each of his or her guardians to living together as a couple with the other party to the relationship.
+(1) A child aged 16 or 17 who wishes to obtain consent for his or her de facto relationship must make an application to the Family Court for the consent of a Family Court Judge.
 
-(2) If the consent of a guardian cannot be obtained (whether because the guardian refuses to give consent, or cannot be found, or is unable to give consent as a result of incapacity), the child may apply to the court for consent.
+(2) A Family Court Judge may, on an application of a child made under subsection (1), consent to the de facto relationship only if the Judge is satisfied that—
 
-(3) A Family Court Judge may make an order giving consent for the de facto relationship of a child aged 16 or 17.
+- (a) the child has made the application voluntarily, free of undue influence or coercion; and
+- (b) the child understands the consequences of the application and wants the Judge to consent to the de facto relationship; and
+- (c) the de facto relationship is in the child’s interests.
 
-(4) A consent given by a Family Court Judge under this section has the same effect as if it had been given by all of the child’s guardians.
+(3) In determining whether the de facto relationship is in the child’s interests, the matters that the Judge must take into account include, without limitation,—
+
+- (a) the age and maturity of the child; and
+- (b) the child’s views; and
+- (c) any views of the child’s parents and guardians that can reasonably be ascertained; and
+- (d) any other information available to the court relevant to the child’s application.
 
 <details><summary>Amendment history</summary>
 
-- Section 46A: inserted, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+- Section 46A: replaced, on 14 August 2018, by [section 20](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25388) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -1267,11 +1286,12 @@ In this section and [section 41](#DLM317477),—
 
 (2) A consent given by a Family Court Judge under this section has the same effect as if it had been given by the parent or guardian.
 
-(3) This section does not apply where a parent or guardian refuses to give consent to a child's marriage, civil union, or entry into a de facto relationship. In those cases, [sections 18 to 20](../1955/92-marriage-act-1955.md#DLM292097) of the Marriage Act 1955, [sections 19](102-civil-union-act-2004.md#DLM323431) and [20](102-civil-union-act-2004.md#DLM323432) of the Civil Union Act 2004, and [section 46A](#DLM317601) of this Act, respectively, apply instead.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 46C: inserted, on 31 March 2014, by [section 10](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897310) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 46C(3): repealed, on 14 August 2018, by [section 21](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25389) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -3450,7 +3470,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 (5) However, no order under [section 135A](#DLM6028012) may be made—
 
-- (a) in any proceedings commenced by an application under [section 105](#DLM317928) or a request under [section 111](#DLM317934); or
+- (a) in any proceedings commenced by an application under [section 46A](#DLM317601) or [105](#DLM317928) or a request under [section 111](#DLM317934); or
 - (b) against—
   - (i) the Crown, whether acting through the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) or otherwise; or
   - (ii) a person in whose custody the child concerned has been placed pursuant to an order made under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
@@ -3460,6 +3480,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 - Section 131: replaced, on 31 March 2014, by [section 26](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5242823) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 131(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 131(5)(a): amended, on 14 August 2018, by [section 22](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25390) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 131(5)(b)(i): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 131(5)(b)(ii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
@@ -3507,6 +3528,7 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 - (a) means—
   - (i) an application for guardianship; or
   - (ii) an application for a parenting order; or
+  - (iia) an application under [section 46A](#DLM317601); or
   - (iii) an application under [section 105(1)](#DLM317928); but
 - (b) does not include an application for an interim order about the role of providing day-to-day care for a child
 
@@ -3546,6 +3568,14 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 **Court's power to obtain cultural reports, medical reports, or psychiatric reports**
 
+(1A) In proceedings relating to an application under [section 46A](#DLM317601), the court may obtain only a cultural report.
+
+(1B) In proceedings relating to any other application, the court may obtain any 1 or more of the following:
+
+- (a) a cultural report:
+- (b) a medical report:
+- (c) a psychiatric report.
+
 (2) To obtain a written cultural report, medical report, or psychiatric report, the court may—
 
 - (a) request a person whom the court considers qualified for the purpose to prepare one; or
@@ -3561,6 +3591,8 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 (4) If the court is entitled by subsection (3) to act under subsection (2) and if the court knows the parties' wishes about the obtaining of a report or can speedily ascertain them, the court must have regard to the parties' wishes before deciding whether or not to act under subsection (2).
 
 **Court's power to obtain psychological reports**
+
+(4A) In proceedings relating to an application, other than an application under [section 46A](#DLM317601), the court may obtain a psychological report.
 
 (5) To obtain a written psychological report,—
 
@@ -3611,6 +3643,10 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 133: replaced, on 31 March 2014, by [section 28](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897346) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 133(1) **application** paragraph (a)(iia): inserted, on 14 August 2018, by [section 23(1)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25391) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 133(1A): inserted, on 14 August 2018, by [section 23(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25391) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 133(1B): inserted, on 14 August 2018, by [section 23(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25391) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 133(4A): inserted, on 14 August 2018, by [section 23(3)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25391) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -3657,10 +3693,13 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 (2) Where in any proceedings a report requested under [section 133](#DLM317963) has been prepared and the fees and expenses relating to that report have been paid under subsection (1), the court must make an order under [section 135A](#DLM6028012) unless the court declines to do so in accordance with that section.
 
+(3) However, no order under [section 135A](#DLM6028012) may be made in any proceedings commenced by an application under [section 46A](#DLM317601).
+
 <details><summary>Amendment history</summary>
 
 - Section 135: replaced, on 31 March 2014, by [section 30](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4897367) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 135(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 135(3): inserted, on 14 August 2018, by [section 24](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25392) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -4280,6 +4319,38 @@ The repeal of the Guardianship Amendment Act 1991 by [section 152](#DLM317989) o
 
 </details>
 
+<a id="LMS74073"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 11A](#LMS74057)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 14 August 2018, by [section 25](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25393) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
+
+<a id="LMS74072"></a>
+
+## Part 1 Provisions relating to Minors (Court Consent to Relationships) Legislation Act 2018
+
+<a id="LMS74070"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**2018 Act** means the [Minors (Court Consent to Relationships) Legislation Act 2018](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#DLM4704100)
+
+**commencement date** means the day on which the 2018 Act comes into force.
+
+<a id="LMS74071"></a>
+
+#### 2 Consents given under section 46A before commencement date
+
+Consents given under [section 46A](#DLM317601) before the commencement date continue to have effect as if the 2018 Act had not been enacted.
+
 <a id="DLM318104"></a>
 
 ## Schedule 1 Convention on the Civil Aspects of International Child Abduction
@@ -4888,6 +4959,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [Part 3](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25376)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
