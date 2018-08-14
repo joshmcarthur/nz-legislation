@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Court Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 14 August 2018
 
 **Former title:** Family Courts Act 1980
 
@@ -489,7 +489,7 @@ For the purposes of [section 11B](#DLM2061203), **vulnerable person** means—
 
 #### 12 Proceedings to be brought and dealt with under Family Court Rules
 
-While any Family Court Rules are in force, all proceedings in the Family Court (and all proceedings in the District Court under [section 15](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149467) of this Act or [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989) must be brought and dealt with under those rules, except to the extent that the Act under which the proceedings are brought provides for them to be brought or dealt with under some other enactment.
+While any Family Court Rules are in force, all proceedings in the Family Court (and all proceedings in the District Court under [section 15](#DLM42292) of this Act or [section 151](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151058) of the Oranga Tamariki Act 1989) must be brought and dealt with under those rules, except to the extent that the Act under which the proceedings are brought provides for them to be brought or dealt with under some other enactment.
 
 <details><summary>Amendment history</summary>
 
@@ -518,7 +518,9 @@ While any Family Court Rules are in force, all proceedings in the Family Court (
 - (e) [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
 - (f) [Family Proceedings Act 1980](94-family-proceedings-act-1980.md#DLM39722):
 - (g) [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944):
-- (h) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527).
+- (h) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
+- (i) [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384):
+- (j) [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027).
 
 (3) The courts referred to in subsection (1)(b) are as follows:
 
@@ -537,6 +539,8 @@ While any Family Court Rules are in force, all proceedings in the Family Court (
 
 - Section 12A: inserted, on 31 March 2014, by [section 5](../2013/78-family-courts-amendment-act-2013.md#DLM5616612) of the Family Courts Amendment Act 2013 (2013 No 78).
 - Section 12A(2)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 12A(2)(i): inserted, on 14 August 2018, by [section 31](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25394) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 12A(2)(j): inserted, on 14 August 2018, by [section 31](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25394) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 12A(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 12A(3)(d): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
@@ -736,14 +740,18 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
   - (iii) [section 159](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151084) of the Oranga Tamariki Act 1989:
   - (iv) [section 81(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
   - (v) [section 162](94-family-proceedings-act-1980.md#DLM41840) of the Family Proceedings Act 1980:
-  - (vi) [section 37A](../1976/166-matrimonial-property-act-1976.md#DLM441685) of the Property (Relationships) Act 1976; or
+  - (vi) [section 37A](../1976/166-matrimonial-property-act-1976.md#DLM441685) of the Property (Relationships) Act 1976:
+  - (vii) [section 20(1)](../2004/102-civil-union-act-2004.md#DLM323432) of the Civil Union Act 2004:
+  - (viii) [section 19(1)](../1955/92-marriage-act-1955.md#DLM292302) of the Marriage Act 1955; or
 - (b) a lawyer appointed under any of the following provisions to assist the court:
   - (i) [section 130](../2004/90-care-of-children-act-2004.md#DLM317960) of the Care of Children Act 2004:
   - (ii) [section 226A](../1991/142-child-support-act-1991.md#DLM6026506) of the Child Support Act 1991:
   - (iii) [section 160](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151086) of the Oranga Tamariki Act 1989:
   - (iv) [section 81(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995:
   - (v) [section 162A](94-family-proceedings-act-1980.md#DLM6029205) of the Family Proceedings Act 1980:
-  - (vi) [section 65A](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM6027518) of the Protection of Personal and Property Rights Act 1988.
+  - (vi) [section 65A](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM6027518) of the Protection of Personal and Property Rights Act 1988:
+  - (vii) [section 20(2)](../2004/102-civil-union-act-2004.md#DLM323432) of the Civil Union Act 2004:
+  - (viii) [section 19(2)](../1955/92-marriage-act-1955.md#DLM292302) of the Marriage Act 1955.
 
 (2) The Governor-General may, from time to time, by Order in Council, make regulations for determining—
 
@@ -768,11 +776,14 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 - (b) the rate of reimbursement of those expenses:
 - (c) the circumstances in which expenses may be reimbursed.
 
-**Fees and expenses for report writers under Care of Children Act 2004**
+**Fees and expenses for report writers**
 
 (6) In subsections (7) to (10), **report writer** means any of the following:
 
-- (a) a person who prepares a cultural report when requested to do so under [section 133(2)](../2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
+- (a) a person who prepares a cultural report when requested to do so under—
+  - (i) [section 133(2)](../2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
+  - (ii) [section 20A](../2004/102-civil-union-act-2004.md#LMS74347) of the Civil Union Act 2004:
+  - (iii) [section 20](../1955/92-marriage-act-1955.md#DLM292304) of the Marriage Act 1955:
 - (b) a person who prepares a medical report when requested to do so under [section 133(2)](../2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
 - (c) a person who prepares a psychiatric report when requested to do so under [section 133(2)](../2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004:
 - (d) a person who prepares a psychological report when requested to do so under [section 133(5)](../2004/90-care-of-children-act-2004.md#DLM317963) of the Care of Children Act 2004.
@@ -810,7 +821,14 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 
 - Section 16D: inserted, on 31 March 2014, by [section 7](../2013/78-family-courts-amendment-act-2013.md#DLM5616615) of the Family Courts Amendment Act 2013 (2013 No 78).
 - Section 16D(1)(a)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 16D(1)(a)(vi): amended, on 14 August 2018, by [section 32(1)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 16D(1)(a)(vii): inserted, on 14 August 2018, by [section 32(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 16D(1)(a)(viii): inserted, on 14 August 2018, by [section 32(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 16D(1)(b)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 16D(1)(b)(vii): inserted, on 14 August 2018, by [section 32(3)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 16D(1)(b)(viii): inserted, on 14 August 2018, by [section 32(3)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 16D(6) heading: replaced, on 14 August 2018, by [section 32(4)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 16D(6)(a): replaced, on 14 August 2018, by [section 32(5)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -923,6 +941,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [sections 31](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25394), [32](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
