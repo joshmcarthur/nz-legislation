@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 14 August 2018
 
 **Assent:** 21 January 1981
 
@@ -37,7 +37,7 @@ An Act to revise the law relating to matrimonial and domestic proceedings
 
 <details><summary>Amendment history</summary>
 
-- Section 2: sections 144–146 and 149 brought into force, on 1 March 1986, by the Family Proceedings Act (United Nations Convention) Commencement Order 1986 (SR 1986/9).
+- Section 2: sections 144–146 and 149 brought into force, on 1 March 1986, by [clause 2](../../../secondary-legislation/pco-drafted/1986/9-family-proceedings-act-united-nations-convention-commencement-order-1986.md#DLM103984) of the Family Proceedings Act (United Nations Convention) Commencement Order 1986 (SR 1986/9).
 
 </details>
 
@@ -727,10 +727,13 @@ Every application under [section 29](#DLM40270) shall be heard and determined in
 
 - (a) in the case of a marriage or civil union that is governed by New Zealand law so far as it relates to capacity to marry,—
   - (i) at the time of the solemnisation of the marriage or civil union, either party was already married or in a civil union; or
+  - (ia) at the time of the solemnisation of the marriage or civil union, 1 of the parties to the marriage or civil union was under the age of 16 years; or
+  - (ib) at the time of the solemnisation of the marriage, 1 of the parties to the marriage was aged 16 or 17 years and the consent of a Family Court Judge required under [section 18](../1955/92-marriage-act-1955.md#DLM292097) of the Marriage Act 1955 had not been obtained; or
+  - (ic) at the time of the solemnisation of the civil union, 1 of the parties to the civil union was aged 16 or 17 years and the consent of a Family Court Judge required under [section 19](../2004/102-civil-union-act-2004.md#DLM323431) of the Civil Union Act 2004 had not been obtained; or
   - (ii) by reason of duress, mistake, or insanity, or for any other reason, there was at the time of the marriage or civil union an absence of consent by either party to marriage to or civil union with the other party; or
   - (iii) the parties to the marriage are within the prohibited degrees of relationship set out in [Schedule 2](../1955/92-marriage-act-1955.md#DLM292639) of the Marriage Act 1955, and no order is in force under [section 15(2)](../1955/92-marriage-act-1955.md#DLM292093) of that Act dispensing with the prohibition; or
   - (iv) the parties to the civil union are within the prohibited degrees of civil union set out in [Schedule 2](../2004/102-civil-union-act-2004.md#DLM323488) of the Civil Union Act 2004, and no order is in force under [section 10](../2004/102-civil-union-act-2004.md#DLM323419) of that Act dispensing with the prohibition; or
-- (b) in the case of a marriage or civil union that is governed by New Zealand law so far as it relates to the formalities of marriage or civil union, the parties knowingly and wilfully married without a marriage or civil union licence, or in the absence of a marriage or civil union celebrant or Registrar of Marriages, in contravention of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027); or
+- (b) in the case of a marriage or civil union that is governed by New Zealand law so far as it relates to the formalities of marriage or civil union, the parties knowingly and wilfully married without a marriage or civil union licence, or in the absence of a marriage or civil union celebrant or Registrar of Marriages; or
 - (c) in the case of a civil union that is governed by New Zealand law so far as it relates to the formalities of civil union, the parties knowingly and wilfully entered into a civil union without a licence, or in the absence of a Registrar (as defined in [section 3](../2004/102-civil-union-act-2004.md#DLM323391) of the Civil Union Act 2004) or civil union celebrant, or otherwise than in accordance with the rules and procedures of an exempt body (as also defined in section 3 of that Act).
 
 (2) Nothing in subsection (1) shall affect the law as to the validity in New Zealand of a marriage or civil union that is not governed by the law of New Zealand, or the jurisdiction of the Family Court to make an order declaring any such marriage or civil union to be void *ab initio*.
@@ -743,8 +746,12 @@ Every application under [section 29](#DLM40270) shall be heard and determined in
 - Section 31(1): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 31(1)(a): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 31(1)(a)(i): replaced, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 31(1)(a)(ia): inserted, on 14 August 2018, by [section 34(1)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26389) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 31(1)(a)(ib): inserted, on 14 August 2018, by [section 34(1)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26389) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 31(1)(a)(ic): inserted, on 14 August 2018, by [section 34(1)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26389) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 31(1)(a)(ii): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 31(1)(a)(iv): inserted, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
+- Section 31(1)(b): amended, on 14 August 2018, by [section 34(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26389) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 31(1)(b): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 31(1)(b): amended, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
 - Section 31(1)(c): inserted, on 26 April 2005, by [section 44(2)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
@@ -4879,6 +4886,8 @@ If any counselling or mediation has been arranged under [Part 2](#DLM40071) befo
 
 see section 1(3), (4)
 
+<a id="LMS74632"></a>
+
 #### 1 Short Tide and commencement
 
 (1) This Act may be cited as the Child Support Act 1991.
@@ -4895,9 +4904,13 @@ see section 1(3), (4)
 
 </details>
 
+<a id="LMS74635"></a>
+
 ## Part 16 Transitional and savings provisions
 
 ### Enforcement of maintenance liabilities payable before 1 July 1992
+
+<a id="LMS74634"></a>
 
 #### 259 Savings in respect of outstanding maintenance liabilities
 
@@ -4932,6 +4945,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [section 34](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26389)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
