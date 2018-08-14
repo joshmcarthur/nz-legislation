@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 14 August 2018
 
 **Former title:** District Courts Rules 2014
 
@@ -426,7 +426,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 
 #### 1.17 Failure to give notice
 
-A failure to comply with [rule 1.15](#DLM4891271) does not prevent a person speaking Māori at a conference or hearing, but—
+A failure to comply with [rule 1.15](#DLM4891460) does not prevent a person speaking Māori at a conference or hearing, but—
 
 - (a) the court may adjourn the conference or hearing to enable the Registrar to arrange for a person who holds a certificate of competency under [clause 1(2)(a) or (c)](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174652) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016, or some other person competent to interpret Māori, to be available at the adjourned conference or hearing:
 - (b) the court may treat the failure to comply as a relevant consideration in an award of costs.
@@ -443,7 +443,7 @@ A failure to comply with [rule 1.15](#DLM4891271) does not prevent a person spea
 
 #### 1.18 Translation may be ordered by court
 
-(1) The court may at any time order that a translation into the Māori language, complying with [rule 1.16(2) to (7)](#DLM6115771), of any document served, before or after the making of the order, upon a Māori person concerned in a proceeding be served on that person, whether or not the person has applied for it under rule 1.16(1).
+(1) The court may at any time order that a translation into the Māori language, complying with [rule 1.16(2) to (7)](#DLM4891461), of any document served, before or after the making of the order, upon a Māori person concerned in a proceeding be served on that person, whether or not the person has applied for it under rule 1.16(1).
 
 (2) An order may be made subject to such terms and conditions as the court thinks fit in the interests of justice.
 
@@ -10863,7 +10863,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 - (o) [Part 3A](../../../act/public/1956/65-health-act-1956.md#DLM307296) and [section 126](../../../act/public/1956/65-health-act-1956.md#DLM308473) of the Health Act 1956:
 - (p) [section 105](../../../act/public/1998/110-land-transport-act-1998.md#DLM435080) of the Land Transport Act 1998:
 - (q) [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/80-layby-sales-act-1971.md) of the Layby Sales Act 1971:
-- (r) [section 18(2)(c)](../../../act/public/1955/92-marriage-act-1955.md#DLM292097) of the Marriage Act 1955:
+- (r) *\[Revoked\]*
 - (s) [section 14(4)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263018) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (t) [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), and [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) of the Minors’ Contracts Act 1969:
 - (u) [sections 313 to 318](../../../act/public/2007/91-property-law-act-2007.md#DLM969549), [332 to 343](../../../act/public/2007/91-property-law-act-2007.md#DLM969590), and [357](../../../act/public/2007/91-property-law-act-2007.md#DLM969630) of the Property Law Act 2007:
@@ -10884,6 +10884,7 @@ SR 2009/257 [r 6.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Rule 20.13(1)(o): amended, on 4 January 2017, by [section 20(1)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Rule 20.13(1)(r): revoked, on 14 August 2018, by [section 38](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25422) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Rule 20.13(1)(x): revoked, on 4 January 2017, by [section 20(2)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
@@ -17231,7 +17232,7 @@ Where the application is made by a representative, the accompanying affidavit or
 
 ###### Other accompanying documents
 
-A notice of proceeding in [form 23](#DLM6121186) must also be filed with this application.
+A notice of proceeding in [form 94](#DLM6124940) must also be filed with this application.
 
 ###### Advice
 
@@ -18803,6 +18804,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [section 38](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25422)
 
 [District Court Amendment Rules 2017](../2017/187-district-court-amendment-rules-2017.md#DLM7373100) (LI 2017/187)
 
