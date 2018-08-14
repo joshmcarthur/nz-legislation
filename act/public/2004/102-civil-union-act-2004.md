@@ -9,9 +9,9 @@ assent: "2004-12-13"
 
 # Civil Union Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/102-civil-union-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/102-civil-union-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/102-civil-union-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/102/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/102-civil-union-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/102-civil-union-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/102-civil-union-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/102/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 14 August 2018
 
 **Assent:** 13 December 2004
 
@@ -106,6 +106,18 @@ In any other enactment, unless the context otherwise requires, a reference to a 
 - (b) a relationship that is entered into overseas and—
   - (i) is of a type identified by regulations made under [section 35(1)(a)](#DLM323454) as being a type of relationship that is recognised in New Zealand as a civil union; and
   - (ii) is between 2 people who are at least 18 years old or, if either party is younger than 18, was entered into with the consent of that party's guardians.
+
+<a id="LMS74341"></a>
+
+#### 5A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS74525) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 14 August 2018, by [section 13](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25370) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
 
 <a id="DLM323412"></a>
 
@@ -315,35 +327,90 @@ The purpose of [section 18](#DLM323429) is to allow couples who are married or i
 
 #### 19 Consent to civil union of persons aged 16 or 17
 
-(1) A Registrar may not issue a licence in respect of a civil union, or solemnise a civil union, in which one of the parties is aged 16 or 17 unless the Registrar is satisfied that the consents required by this section have been obtained.
+(1) This section applies if, on the date on which notice of the intended union is given under [section 11](#DLM323421),—
 
-(2) A person aged 16 or 17 who wishes to enter into a civil union must obtain the consent of each of his or her guardians to the proposed civil union.
+- (a) either party to the intended civil union is aged 16 or 17 years; or
+- (b) both parties to the intended civil union are aged 16 or 17 years.
 
-(3) However, the consent of a particular guardian is not required if the guardian cannot be found or is unable to give consent as a result of incapacity.
+(2) If this section applies, a Registrar must not issue a licence authorising the intended civil union, or solemnise the civil union, unless a Family Court Judge has, under this section, consented to the intended civil union.
 
-(4) If, because of subsection (3), there is no guardian from whom consent can be sought, consent must be obtained either from a relative who has been acting in the place of a guardian or from a Family Court Judge.
+(3) A party to an intended civil union who is aged 16 or 17 years must apply to the Family Court for a Family Court Judge’s consent to the intended civil union, and a joint application may be made if both parties to the intended civil union are aged 16 or 17 years.
 
-(5) Every consent under this section must—
+(4) A Family Court Judge may, on receipt of an application made under subsection (3), consent to the intended civil union only if the Judge is satisfied that, for each party to the intended civil union aged 16 or 17 years,—
 
-- (a) be in writing; and
-- (b) except in the case of a consent issued by a Family Court Judge, be witnessed by some person who must sign the consent and give his or her full name and address; and
-- (c) be delivered to the Registrar to whom notice of the intended civil union is given.
+- (a) the party has made the application voluntarily, free of undue influence or coercion; and
+- (b) the party understands the consequences of the application and wants the Judge to consent to the intended civil union; and
+- (c) the intended civil union is in the party’s interests.
 
-(6) A consent may be withdrawn, in writing, at any time before the Registrar issues the licence or solemnises the civil union, as the case requires.
+(5) In determining whether the intended civil union is in a party’s interests, the matters the Judge must take into account include, without limitation,—
 
-1955 No 92 [ss 18](../1955/92-marriage-act-1955.md#DLM292097), [20](../1955/92-marriage-act-1955.md#DLM292304)
+- (a) the age and maturity of the party; and
+- (b) the party’s views; and
+- (c) any views of the party’s parents and guardians that can reasonably be ascertained; and
+- (d) any other information available to the court relevant to the party’s application.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 14 August 2018, by [section 14](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25371) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
 
 <a id="DLM323432"></a>
 
-#### 20 Application to Family Court Judge if consent refused
+#### 20 Court may appoint lawyers in proceedings under section 19
 
-(1) If a person whose consent to a civil union is required under [section 19](#DLM323431) refuses to give that consent, a Family Court Judge may, on application, consent to the civil union, and that consent has the same effect as if it had been given by the person who refused to give consent.
+(1) In any proceedings under [section 19](#DLM323431), the Family Court Judge may appoint a lawyer to represent the applicant if the Judge is satisfied that the appointment is necessary or desirable.
 
-(2) When an application is made to a Family Court Judge for consent to a civil union, notice of the application must be served on every person whose consent to the civil union is required under [section 19](#DLM323431).
+(2) In any proceedings under [section 19](#DLM323431), the Family Court Judge may (whether or not an appointment is made under subsection (1))—
 
-(3) Despite subsection (2), a Family Court Judge may, at his or her discretion, dispense with serving notice on a person whose consent to a civil union is required under [section 19](#DLM323431).
+- (a) appoint a lawyer to assist the court; or
+- (b) direct a Registrar of the court to appoint a lawyer to assist the court.
 
-1955 No 92 [s 19](../1955/92-marriage-act-1955.md#DLM292302)
+(3) The fees and expenses of a lawyer appointed under subsection (1) or (2) must—
+
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by a Registrar of the Family Court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
+
+(4) An invoice for fees and expenses rendered by a lawyer appointed under this section must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+
+(5) If the lawyer is dissatisfied with the decision of the Registrar as to the amount of the invoice, the lawyer may, within 14 days after the date of the decision, apply to a Judge of the court to review the decision, and the Judge may make any order varying or confirming the decision that the Judge considers fair and reasonable.
+
+<details><summary>Amendment history</summary>
+
+- Section 20: replaced, on 14 August 2018, by [section 14](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25371) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
+
+<a id="LMS74347"></a>
+
+#### 20A Judge may obtain cultural report
+
+(1) In any proceedings under [section 19](#DLM323431), the Family Court Judge may obtain a written cultural report by—
+
+- (a) requesting a person whom the Judge considers qualified for the purpose to prepare one; or
+- (b) directing the Registrar to request a person whom the Registrar considers qualified for the purpose to prepare one.
+
+(2) The court may act under subsection (1) only if satisfied that—
+
+- (a) the information that the report will provide is essential for determining the application; and
+- (b) the report is the best source of the information, having regard to the quality, timeliness, and cost of other sources; and
+- (c) the proceedings will not be unduly delayed by the time taken to prepare the report; and
+- (d) any delay in the proceedings will not have an unacceptable effect on the applicant.
+
+(3) If the court is entitled by subsection (2) to act under subsection (1) and if the court knows the applicant’s wishes about the obtaining of a report or can speedily ascertain them, the court must have regard to the applicant’s wishes before deciding whether or not to act under subsection (1).
+
+(4) Fees for the preparation of reports obtained under this section, and reasonable expenses incurred, must—
+
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by a Registrar of the court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
+
+(5) In this section, **cultural report** means a report that is about the applicant and that covers an aspect or aspects of the applicant’s cultural background, including the applicant’s religious denomination and practice.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 14 August 2018, by [section 14](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25371) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
 
 ### Notice of objection to civil union
 
@@ -385,14 +452,18 @@ The purpose of [section 18](#DLM323429) is to allow couples who are married or i
 
 (1) The grounds on which a civil union is void *ab initio* are set out in [section 31](../1980/94-family-proceedings-act-1980.md#DLM40275) of the Family Proceedings Act 1980.
 
-(2) A civil union may also be declared to be void *ab initio* on the grounds that, at the time the civil union was solemnised,—
+(2) *\[Repealed\]*
 
-- (a) one of the parties to it was under the age of 16; or
-- (b) one of the parties to it was aged 16 or 17 and the consents required under [section 19](#DLM323431) had not be given.
-
-(3) An application for a declaration under subsection (2) may be made under [section 29](../1980/94-family-proceedings-act-1980.md#DLM40270) of the Family Proceedings Act 1980 as if the application were an application for an order declaring that the civil union was void *ab initio* on any of the grounds referred to in [section 31](../1980/94-family-proceedings-act-1980.md#DLM40275) of that Act.
+(3) *\[Repealed\]*
 
 1955 No 92 [ss 15(4)](../1955/92-marriage-act-1955.md#DLM292093), [17(2)](../1955/92-marriage-act-1955.md#DLM292096), [18(7)](../1955/92-marriage-act-1955.md#DLM292097)
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): repealed, on 14 August 2018, by [section 15](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25372) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 23(3): repealed, on 14 August 2018, by [section 15](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25372) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
 
 <a id="DLM323438"></a>
 
@@ -630,20 +701,17 @@ A prosecution under this Act may not be commenced more than 3 years from the dat
 
 #### 36 Rules of procedure
 
-(1) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980 that regulate the practice and procedure of the Family Court in proceedings under [sections 10](#DLM323419), [20](#DLM323432), and [22](#DLM323435).
+(1) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980 that regulate the practice and procedure of the Family Court in proceedings under [sections 10](#DLM323419), [19](#DLM323431), and [22](#DLM323435).
 
-(2) Rules made under the [Family Court Act 1980](../1980/161-family-courts-act-1980.md#DLM42253)—
-
-- (a) are subject to [section 20(2) and (3)](#DLM323432); and
-- (b) do not affect the practice and procedure of the District Court in proceedings under [section 22](#DLM323435).
+(2) Rules made under the [Family Court Act 1980](../1980/161-family-courts-act-1980.md#DLM42253) do not affect the practice and procedure of the District Court in proceedings under [section 22](#DLM323435).
 
 1955 No 92 [s 64A](../1955/92-marriage-act-1955.md#DLM292627)
 
 <details><summary>Amendment history</summary>
 
+- Section 36(1): amended, on 14 August 2018, by [section 16(1)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25373) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 36(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 36(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 36(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 36(2): replaced, on 14 August 2018, by [section 16(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25373) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -716,6 +784,38 @@ A prosecution under this Act may not be commenced more than 3 years from the dat
 #### 46 Consequential amendments to other enactments
 
 The enactments listed in [Schedule 5](#DLM323765) are consequentially amended in the manner indicated in that schedule.
+
+<a id="LMS74525"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 5A](#LMS74341)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 14 August 2018, by [section 17](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25374) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
+
+<a id="LMS74524"></a>
+
+## Part 1 Provisions relating to Minors (Court Consent to Relationships) Legislation Act 2018
+
+<a id="LMS74522"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**2018 Act** means the [Minors (Court Consent to Relationships) Legislation Act 2018](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#DLM4704100)
+
+**commencement date** means the day on which the 2018 Act comes into force.
+
+<a id="LMS74523"></a>
+
+#### 2 Consents given under section 19 or 20 before commencement date
+
+Consents given under [section 19](#DLM323431) or [20](#DLM323432) before the commencement date continue to have effect as if the 2018 Act had not been enacted.
 
 <a id="DLM323484"></a>
 
@@ -928,6 +1028,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [Part 2](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25369)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 1 [subpart 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962131)
 
