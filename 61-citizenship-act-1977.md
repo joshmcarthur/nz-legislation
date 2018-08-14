@@ -9,17 +9,17 @@ assent: "1977-12-01"
 
 # Citizenship Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 14 August 2018
 
 **Assent:** 1 December 1977
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -128,12 +128,10 @@ provided that, on the discharge for any reason of the adoption order in accordan
 
 (5) Where the relevant parent died before, and the birth occurs on or after, 1 January 1978, the status or description that would have been applicable to the parent had he or she died on or after that date shall be deemed to be the status or description applicable to him or her at the time of his or her death.
 
-(5A) In [subsection 3(1)(a)](#DLM443820), **de facto relationship** has the same meaning as in [section 2D](../1976/166-matrimonial-property-act-1976.md#DLM441113) of the Property (Relationships) Act 1976, except that—
+(5A) In subsection (1)(a), **de facto relationship** has the same meaning as in [section 2D](../1976/166-matrimonial-property-act-1976.md#DLM441113) of the Property (Relationships) Act 1976, except that—
 
 - (a) the reference to 18 years in subsection (1)(a) of that section is to be read as a reference to 16 years; and
-- (b) a person who has attained the age of 16 years but who is younger than 18 years may be treated as having a de facto relationship with another person only if—
-  - (i) the person is under the guardianship of a court, and the court has on an application for the purpose consented to the relationship; or
-  - (ii) in the case of a person not under the guardianship of a court, the person's parents and guardians have consented to the relationship.
+- (b) a person who has attained the age of 16 years but who is younger than 18 years may be treated as having a de facto relationship with another person only if the person has obtained consent for the relationship in accordance with [section 46A](../2004/90-care-of-children-act-2004.md#DLM317601) of the Care of Children Act 2004.
 
 (6) In subsection (2)(ba), **Contracting State** has the same meaning as in the [Adoption (Intercountry) Act 1997](../1997/109-adoption-intercountry-act-1997.md#DLM422493).
 
@@ -152,6 +150,8 @@ provided that, on the discharge for any reason of the adoption order in accordan
 - Section 3(2B)(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 3(2B)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 3(5A): inserted, on 21 April 2005, by [section 4(3)](../2005/43-citizenship-amendment-act-2005.md#DLM346740) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 3(5A): amended, on 14 August 2018, by [section 27(1)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25406) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Section 3(5A)(b): replaced, on 14 August 2018, by [section 27(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25406) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 3(6): inserted, on 1 January 1999, by [section 29(2)](../1997/109-adoption-intercountry-act-1997.md#DLM423065) of the Adoption (Intercountry) Act 1997 (1997 No 109).
 
 </details>
@@ -181,6 +181,18 @@ Subject to the control of the Minister, the Secretary for Internal Affairs is re
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 17 December 1985, by section 2 of the Citizenship Amendment Act 1985 (1985 No 169).
+
+</details>
+
+<a id="LMS74120"></a>
+
+#### 4B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS74130) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4B: inserted, on 14 August 2018, by [section 28](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS34373) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -741,7 +753,7 @@ A person who ceases to be a New Zealand citizen shall not thereby be discharged 
 
 (4) An agreement entered into under subsection (2) may be varied by the Secretary and the chief executive.
 
-(5) The Secretary may disclose citizenship information to the chief executive only in accordance with [Schedule 4](#DLM444014) and an agreement entered into under subsection (2).
+(5) The Secretary may disclose citizenship information to the chief executive only in accordance with [Schedule 4](#DLM444045) and an agreement entered into under subsection (2).
 
 (5A) Despite anything in this section, the Secretary may disclose information about a person's citizenship status or the citizenship status of a person's parent or parents to the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 for the purpose of recording that person's citizenship status on his or her birth record.
 
@@ -887,7 +899,7 @@ Be it therefore enacted as follows:
 
 The provisions of this Act shall extend to the Cook Islands as part of the law of the Cook Islands.
 
-(2) *Amendment(s) incorporated in the* [*Act(s)*](../1966/38-niue-act-1966.md#DLM377692).
+(2) *Amendment(s) incorporated in the [Act(s)](../1966/38-niue-act-1966.md#DLM374780)*.
 
 (3) The provisions of this Act shall be in force in Tokelau.
 
@@ -900,6 +912,38 @@ The provisions of this Act shall extend to the Cook Islands as part of the law o
 (2) The enactments specified in [Schedule 3](#DLM444043) are hereby consequentially amended in the manner indicated in that schedule.
 
 (3) The Citizenship Deprivation Rules 1949 are hereby consequentially revoked.
+
+<a id="LMS74130"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 4B](#LMS74120)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 14 August 2018, by [section 29](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS34380) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
+
+<a id="LMS74129"></a>
+
+## Part 1 Provisions relating to Minors (Court Consent to Relationships) Legislation Act 2018
+
+<a id="LMS74127"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**2018 Act** means the [Minors (Court Consent to Relationships) Legislation Act 2018](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#DLM4704100)
+
+**commencement date** means the day on which the 2018 Act comes into force.
+
+<a id="LMS74128"></a>
+
+#### 2 Consents given under section 3(5A)(b) before commencement date
+
+Consents given under [section 3(5A)(b)(i) or (ii)](#DLM443820) before the commencement date continue to have effect as if the 2018 Act had not been enacted.
 
 <a id="DLM444038"></a>
 
@@ -973,13 +1017,13 @@ So help me God.
 
 #### Adoption Act 1955 (1955 No 93)
 
-*Amendment(s) incorporated in the [Act(s)](../1955/93-adoption-act-1955.md#DLM293189).*
+*Amendment(s) incorporated in the [Act(s)](../1955/93-adoption-act-1955.md#DLM292660).*
 
 <a id="DLM2684917"></a>
 
 #### Age of Majority Act 1970 (1970 No 137)
 
-*Amendment(s) incorporated in the [Act(s)](../1970/137-age-of-majority-act-1970.md#DLM396810).*
+*Amendment(s) incorporated in the [Act(s)](../1970/137-age-of-majority-act-1970.md#DLM396478).*
 
 <a id="DLM2684918"></a>
 
@@ -991,7 +1035,7 @@ So help me God.
 
 #### Diplomatic Privileges and Immunities Act 1968 (1968 No 36)
 
-*Amendment(s) incorporated in the [Act(s)](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM388024).*
+*Amendment(s) incorporated in the [Act(s)](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495).*
 
 <a id="DLM2684920"></a>
 
@@ -1091,50 +1135,23 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Citizenship Act 1977. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Citizenship Act 1977 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [sections 27–29](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25406)
 
 Identity Information Confirmation Act 2012 (2012 No 124): [section 22](../2012/124-identity-information-confirmation-act-2012.md#DLM3136868)
 
