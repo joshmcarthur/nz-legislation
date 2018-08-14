@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2018
+**Version as at:** 14 August 2018
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -3169,17 +3169,13 @@ that young person may apply to the court for a review of that decision or refusa
 
 (4) Any consent given by the court pursuant to this section shall have the same effect as if it had been given by the guardian.
 
-(5) Nothing in this section limits or affects—
-
-- (a) the provisions of the [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) with respect to consents for minors to marry:
-- (b) the provisions of the [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) with respect to consents for people under the age of 18 years to enter civil unions:
-- (c) the provisions of the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) with respect to consents for people under the age of 18 years to become parties to de facto relationships.
+(5) *\[Repealed\]*
 
 1968 No 63 s 14; 1971 No 149 s 3
 
 <details><summary>Amendment history</summary>
 
-- Section 116(5): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 116(5): repealed, on 14 August 2018, by [section 36](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25416) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -13858,6 +13854,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [section 36](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25416)
 
 [Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064502) (2017 No 31)
 
