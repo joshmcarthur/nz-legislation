@@ -9,9 +9,9 @@ assent: "1955-10-26"
 
 # Marriage Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/92-marriage-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/92-marriage-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/92-marriage-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/92/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 14 August 2018
 
 **Assent:** 27 October 1955
 
@@ -51,8 +51,6 @@ An Act to consolidate and amend the law relating to marriage
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**minor** means a person under the age of 18 years
-
 **New Zealand representative** means a person who is for the time being a head of mission or head of post (within the meaning of [section 2](../1988/159-external-relations-act-1988.md#DLM138705) of the Foreign Affairs Act 1988) or a person assigned or reassigned to service overseas under [section 6](../1988/159-external-relations-act-1988.md#DLM138727) of that Act
 
 **service marriage** means a marriage solemnised outside New Zealand at a time when the person who solemnised it, and at least one party to it, is a member of a naval, military, or air force raised in New Zealand, and the person who solemnised it—
@@ -67,9 +65,21 @@ An Act to consolidate and amend the law relating to marriage
 - Section 2: replaced, on 1 September 1995, by [section 92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).
 - Section 2(1) **marriage**: inserted, on 19 August 2013, by [section 5](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM4505010) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
 - Section 2(1) **Minister**: inserted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 2(1) **minor**: inserted, on 26 April 2005, by [section 3](../2005/15-marriage-amendment-act-2005.md#DLM336312) of the Marriage Amendment Act 2005 (2005 No 15).
+- Section 2(1) **minor**: repealed, on 14 August 2018, by [section 4](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25339) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 2(1) **service marriage** paragraph (b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(2): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+
+</details>
+
+<a id="LMS74255"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS74300) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 14 August 2018, by [section 5](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25340) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -79,7 +89,13 @@ An Act to consolidate and amend the law relating to marriage
 
 (1) The provisions of this Act, so far as they relate to capacity to marry, shall apply to the marriage of any person domiciled in New Zealand at the time of the marriage, whether the marriage is solemnised in New Zealand or elsewhere.
 
-(2) The provisions of this Act, so far as they relate to the formalities of marriage, including the provisions relating to consents to the marriage of minors, shall apply to any marriage solemnised in New Zealand, and to any marriage solemnised under [section 44](#DLM292377), whether or not either of the parties to any such marriage is at the time of the marriage domiciled in New Zealand.
+(2) The provisions of this Act, so far as they relate to the formalities of marriage, including [section 18](#DLM292097) (marriage of persons 16 and 17 years of age), apply to any marriage solemnised in New Zealand, and to any marriage solemnised under [section 44](#DLM292377), whether or not either of the parties to any such marriage is at the time of the marriage domiciled in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(2): amended, on 14 August 2018, by [section 6](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25341) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
 
 <a id="DLM292058"></a>
 
@@ -412,96 +428,115 @@ provided also that this section shall not affect any estate, right, or interest 
 
 (1) A marriage licence shall not be issued by any Registrar and no marriage shall be solemnised by any Registrar or marriage celebrant if either of the persons intending marriage is under the age of 16 years on the date of the notice of the intended marriage given under [section 23](#DLM292308).
 
-(2) No marriage shall be void by reason only of an infringement of the provisions of this section.
+(2) *\[Repealed\]*
 
 1939 No 39 [s 41](../1939/39-statutes-amendment-act-1939.md#DLM228642)
 
 <details><summary>Amendment history</summary>
 
 - Section 17(1): amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
+- Section 17(2): repealed, on 14 August 2018, by [section 7](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25342) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
 <a id="DLM292097"></a>
 
-#### 18 Consent to marriage of minors
+#### 18 Marriage of persons 16 and 17 years of age
 
-(1) If either of the parties to an intended marriage is a minor, the Registrar shall not issue a licence authorising the marriage or solemnise the marriage unless it has been consented to in accordance with this section.
+(1) This section applies if, on the date on which notice of an intended marriage is given under [section 23](#DLM292308),—
 
-(2) Subject to the provisions of this section, consents to the marriage of a minor shall be obtained in accordance with the following provisions:
+- (a) either party to the intended marriage is aged 16 or 17 years; or
+- (b) both parties to the intended marriage are aged 16 or 17 years.
 
-- (a) if both the minor's parents are alive and living together, consents shall be obtained from both parents:
-- (b) if the minor's parents are living apart and he or she is living with one parent, consent shall be obtained from the parent with whom he or she is living:
-- (c) if the parents are living apart and the minor is not living with either, consent shall be obtained:
-  - (i) from both parents in any case where they are, or have been, married to each other, unless the consent of one parent is dispensed with by a District Court Judge:
-  - (ii) from the mother in any case where the parents have never been married:
-- (d) if one of the parents is dead and the parents had at any time been married to each other, consent shall be obtained from the surviving parent and any other person who is the legal guardian of the minor:
-- (e) if both parents are dead and they had at any time been married to each other, consent shall be obtained from any person who is the legal guardian of the minor:
-- (f) if the minor's parents had never been married to each other and one or both of them is dead, consent shall be obtained from the mother if she is alive and from any person who is the legal guardian of the minor if she is dead.
+(2) If this section applies, a Registrar must not issue a marriage licence authorising the intended marriage, or solemnise the marriage, unless a Family Court Judge has, under this section, consented to the intended marriage.
 
-(3) If any person is the guardian of a minor pursuant to section 5 of the Child Welfare Amendment Act 1948, consent shall be obtained from the guardian and no other consent shall be required.
+(3) A party to an intended marriage who is aged 16 or 17 years must apply to the Family Court for a Family Court Judge’s consent to the intended marriage, and a joint application may be made if both parties to the intended marriage are aged 16 or 17 years.
 
-(4) Where a parent whose consent is required or is sufficient is deprived of the guardianship of a minor, the consent of the legal guardian shall be required or be sufficient, as the case may be, in place of the consent of that parent.
+(4) A Family Court Judge may, on receipt of an application made under subsection (3), consent to the intended marriage only if the Judge is satisfied that, for each party to the intended marriage aged 16 or 17 years,—
 
-(5) Consent shall not be required from any person who cannot be found or is, because of mental incapacity, unable to give consent and, unless the minor requests the consent, consent shall not be required from any person who is not resident in New Zealand.
+- (a) the party has made the application voluntarily, free of undue influence or coercion; and
+- (b) the party understands the consequences of the application and wants the Judge to consent to the intended marriage; and
+- (c) the intended marriage is in the party’s interests.
 
-(6) Where there is no person whose consent to the marriage of a minor is required under the foregoing provisions of this section, consent to the marriage shall be obtained either from a relative who has been acting in the place of a parent or from a person who was a guardian of the minor immediately before the minor turned 18 years of age, or from a Family Court Judge.
+(5) In determining whether the intended marriage is in a party’s interests, the matters the Judge must take into account include, without limitation,—
 
-(7) No marriage shall be void by reason only of the absence of the consent of any person whose consent is required under this section.
-
-1926 No 32 s 8
+- (a) the age and maturity of the party; and
+- (b) the party’s views; and
+- (c) any views of the party’s parents and guardians that can reasonably be ascertained; and
+- (d) any other information available to the court relevant to the party’s application.
 
 <details><summary>Amendment history</summary>
 
-- Section 18(1): amended, on 26 April 2005, by [section 4](../2005/15-marriage-amendment-act-2005.md#DLM336315) of the Marriage Amendment Act 2005 (2005 No 15).
-- Section 18(2): replaced, on 1 January 1970, by [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030) of the Status of Children Act 1969 (1969 No 18).
-- Section 18(2)(c)(i): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 18(6): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
-- Section 18(6): amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
+- Section 18: replaced, on 14 August 2018, by [section 8](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25343) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
 <a id="DLM292302"></a>
 
-#### 19 Application to Family Court Judge where consent refused
+#### 19 Court may appoint lawyers in proceedings under section 18
 
-(1) Where any person whose consent is required to a marriage refuses to give his or her consent, a Family Court Judge may, on application in that behalf, consent to the marriage and that consent shall have the same effect as if it had been given by the person whose consent has been refused.
+(1) In any proceedings under [section 18](#DLM292097), the Family Court Judge may appoint a lawyer to represent the applicant if the Judge is satisfied that the appointment is necessary or desirable.
 
-(2) Where an application is made to a Family Court Judge for consent to a marriage, notice of the application shall be served on every person whose consent to the marriage is required under [section 18](#DLM292097):
+(2) In any proceedings under [section 18](#DLM292097), the Family Court Judge may (whether or not an appointment is made under subsection (1))—
 
-provided that the Family Court Judge may in his discretion dispense with the serving of notice on any such person.
+- (a) appoint a lawyer to assist the court; or
+- (b) direct a Registrar of the court to appoint a lawyer to assist the court.
 
-1926 No 32 s 8
+(3) The fees and expenses of a lawyer appointed under subsection (1) or (2) must—
+
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by a Registrar of the Family Court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
+
+(4) An invoice for fees and expenses rendered by a lawyer appointed under this section must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+
+(5) If the lawyer is dissatisfied with the decision of the Registrar as to the amount of the invoice, the lawyer may, within 14 days after the date of the decision, apply to a Judge of the court to review the decision, and the Judge may make any order varying or confirming the decision that the Judge considers fair and reasonable.
 
 <details><summary>Amendment history</summary>
 
-- Section 19 heading: amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
-- Section 19(1): amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
-- Section 19(2): amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
-- Section 19(2) proviso: amended, on 1 October 1981, by [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501) of the Family Courts Act 1980 (1980 No 161).
+- Section 19: replaced, on 14 August 2018, by [section 8](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25343) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
 <a id="DLM292304"></a>
 
-#### 20 General provisions relating to consents
+#### 20 Judge may obtain cultural report
 
-(1) Every consent under [section 18](#DLM292097) shall be in writing witnessed by some person who, if resident in New Zealand, shall add his or her occupation and address, and the consent shall be delivered to the Registrar to whom notice of the intended marriage is given.
+(1) In any proceedings under [section 18](#DLM292097), the Family Court Judge may obtain a written cultural report by—
 
-(2) Any consent given under [section 18](#DLM292097) may, by notice in writing signed by the person giving his or her consent, be withdrawn at any time before the Registrar issues the marriage licence or solemnises the marriage, as the case may be.
+- (a) requesting a person whom the Judge considers qualified for the purpose to prepare one; or
+- (b) directing the Registrar to request a person whom the Registrar considers qualified for the purpose to prepare one.
 
-<a id="DLM292305"></a>
+(2) The court may act under subsection (1) only if satisfied that—
 
-#### 21 Marriages without licence or marriage celebrant void
+- (a) the information that the report will provide is essential for determining the application; and
+- (b) the report is the best source of the information, having regard to the quality, timeliness, and cost of other sources; and
+- (c) the proceedings will not be unduly delayed by the time taken to prepare the report; and
+- (d) any delay in the proceedings will not have an unacceptable effect on the applicant.
 
-If any persons knowingly and wilfully marry without a marriage licence where a marriage licence is required by this Act, or in the absence of a marriage celebrant or Registrar where the presence of a marriage celebrant or Registrar is required by this Act, the marriage shall be void.
+(3) If the court is entitled by subsection (2) to act under subsection (1) and if the court knows the applicant’s wishes about the obtaining of a report or can speedily ascertain them, the court must have regard to the applicant’s wishes before deciding whether or not to act under subsection (1).
 
-1908 No 113 s 48
+(4) Fees for the preparation of reports obtained under this section, and reasonable expenses incurred, must—
+
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by a Registrar of the court; and
+- (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
+
+(5) In this section, **cultural report** means a report that is about the applicant and that covers an aspect or aspects of the applicant’s cultural background, including the applicant’s religious denomination and practice.
 
 <details><summary>Amendment history</summary>
 
-- Section 21 heading: amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
-- Section 21: amended, on 1 January 1977, by [section 2(1)](../1976/8-marriage-amendment-act-1976.md#DLM437925) of the Marriage Amendment Act 1976 (1976 No 8).
+- Section 20: replaced, on 14 August 2018, by [section 8](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25343) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
+
+<a id="DLM292305"></a>
+
+#### 21 When marriage is or may be declared void
+
+The grounds on which a marriage is void *ab initio* are set out in [section 31](../1980/94-family-proceedings-act-1980.md#DLM40275) of the Family Proceedings Act 1980.
+
+<details><summary>Amendment history</summary>
+
+- Section 21: replaced, on 14 August 2018, by [section 8](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25343) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -1087,7 +1122,7 @@ provided also that this section shall not affect any estate, right, or interest 
 - (a) electronically in a manner specified by the Registrar-General (*see also* [section 82A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995); or
 - (b) by the person giving notice appearing personally before the Registrar and making a statutory declaration.
 
-(3) If the person giving notice is under the age of 20 years, the same consents shall be required as in the case of a marriage to be solemnised in New Zealand.
+(3) If the person giving notice is under the age of 20 years, the same consent shall be required as in the case of a marriage to be solemnised in New Zealand.
 
 (4) The provisions of [section 25](#DLM292314) relating to caveats shall apply in respect of intended marriages to which this section relates as they apply to marriages intended to be solemnised in New Zealand.
 
@@ -1100,6 +1135,7 @@ provided also that this section shall not affect any estate, right, or interest 
 - Section 42(1): amended, on 16 December 2017, by [section 23(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962145) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 42(2): replaced, on 16 December 2017, by [section 23(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962145) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 42(2A): inserted, on 16 December 2017, by [section 23(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962145) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 42(3): amended, on 14 August 2018, by [section 9](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26378) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 42(3): amended, on 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) of the Age of Majority Act 1970 (1970 No 137).
 
 </details>
@@ -1491,18 +1527,16 @@ No prosecution under this Act shall be commenced after the expiration of 3 years
 
 #### 64A Rules of procedure
 
-(1) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980 regulating the practice and procedure of the Family Court in proceedings under [sections 19](#DLM292302) and [26](#DLM292315).
+(1) Rules may be made under [section 16A](../1980/161-family-courts-act-1980.md#DLM42296) of the Family Court Act 1980 regulating the practice and procedure of the Family Court in proceedings under [sections 18](#DLM292097) and [26](#DLM292315).
 
-(2) The rules—
-
-- (a) are subject to [section 19(2)](#DLM292302); and
-- (b) do not affect the practice and procedure of the District Court in proceedings under [section 26](#DLM292315).
+(2) The rules do not affect the practice and procedure of the District Court in proceedings under [section 26](#DLM292315).
 
 <details><summary>Amendment history</summary>
 
 - Section 64A: inserted, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 64A(1): amended, on 14 August 2018, by [section 10(1)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25346) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Section 64A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 64A(2)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 64A(2): replaced, on 14 August 2018, by [section 10(2)](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25346) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -1543,11 +1577,43 @@ All fines recovered and all fees received by a Registrar or the Registrar-Genera
 
 (4) It is hereby declared that the provisions of sections 20 and 21 of the Acts Interpretation Act 1924 shall apply to the enactments to which subsection (2) applies as if those enactments were Acts of the General Assembly of New Zealand.
 
+<a id="LMS74300"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#LMS74255)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 14 August 2018, by [section 11](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25347) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+
+</details>
+
+<a id="LMS74299"></a>
+
+## Part 1 Provisions relating to Minors (Court Consent to Relationships) Legislation Act 2018
+
+<a id="LMS74297"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**2018 Act** means the [Minors (Court Consent to Relationships) Legislation Act 2018](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#DLM4704100)
+
+**commencement date** means the day on which the 2018 Act comes into force.
+
+<a id="LMS74298"></a>
+
+#### 2 Consents given under section 18 or 19 before commencement date
+
+Consents given under [section 18](#DLM292097) or [19](#DLM292302) before the commencement date continue to have effect as if the 2018 Act had not been enacted.
+
 <a id="DLM292637"></a>
 
 ## Schedule 1 Religious bodies
 
-[s 9(1)](#DLM292066)
+[s 8(1)](#DLM292065)
 
 Baptists
 
@@ -1765,6 +1831,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [Part 1](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25337)
+
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 1 [subpart 3](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962138)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -1778,10 +1846,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 Marriage Amendment Act 2010 (2010 No 71)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
-
-[Marriage Amendment Act 2005](../2005/15-marriage-amendment-act-2005.md#DLM336306) (2005 No 15)
-
-Care of Children Act 2004 (2004 No 90): [section 151](../2004/90-care-of-children-act-2004.md#DLM317988)
 
 Human Rights Amendment Act 2001 (2001 No 96): [sections 59–61](../2001/96-human-rights-amendment-act-2001.md#DLM122550)
 
@@ -1803,8 +1867,6 @@ Marriage Amendment Act 1985 (1985 No 27)
 
 Family Courts Act 1980 (1980 No 161): [section 17(1)](../1980/161-family-courts-act-1980.md#DLM43501)
 
-District Courts Amendment Act 1979 (1979 No 125): [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md)
-
 Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
 [Marriage Amendment Act 1976](../1976/8-marriage-amendment-act-1976.md#DLM437919) (1976 No 8)
@@ -1812,8 +1874,6 @@ Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/jos
 Age of Majority Act 1970 (1970 No 137): [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805)
 
 Marriage Amendment Act 1970 (1970 No 84)
-
-Status of Children Act 1969 (1969 No 18): [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030)
 
 Marriage Amendment Act 1959 (1959 No 11)
 
