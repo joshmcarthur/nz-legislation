@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 14 August 2018
 
 **Former title:** Family Courts Rules 2002
 
@@ -36,7 +36,7 @@ These rules are administered by the Ministry of Justice.
 
 </details>
 
-Pursuant to [section 16A](../../../act/public/1980/161-family-courts-act-1980.md#DLM42296) of the Family Courts Act 1980, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
+Pursuant to [section 16A](../../../act/public/1980/161-family-courts-act-1980.md#DLM42296) of the [Family Courts Act 1980](../../../act/public/1980/161-family-courts-act-1980.md#DLM42253), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
 
 **Rules**
 
@@ -253,7 +253,7 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 
 **judgment** has the meaning given to it in [rule 196](#DLM146741)
 
-**jurat** has the meaning given to it in [rule 158(3)](#DLM144103)
+**jurat** has the meaning given to it in [rule 158(3)](#DLM145691)
 
 **lawyer** has the meaning given to it by [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
@@ -262,7 +262,7 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 - (a) a person who is appointed under [rule 90C](#DLM5972532), [90D](#DLM5972533), or [90F](#DLM5972535) to conduct a proceeding; and
 - (b) has the same meaning as the expression “guardian *ad litem*”
 
-**manager** means a manager of the kind specified in [rule 91(1)](#DLM142998)
+**manager** means a manager of the kind specified in [rule 91(1)](#DLM144787)
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the [Family Courts Act 1980](../../../act/public/1980/161-family-courts-act-1980.md#DLM42253)
 
@@ -530,13 +530,13 @@ For the purposes of these rules, proceedings are commenced when a person makes a
 (1) An application is made by filing the following documents:
 
 - (a) the application form (set out in [Schedules 2 to 9](#DLM150820)) for the particular order or declaration sought or, if there is no application form for that order or declaration, the general application form (set out in [Schedule 1](#DLM150160)), which form must, if practicable, list the names and addresses of the persons on whom the application is required or intended to be served (*see* [rule 36](#DLM144700)):
-- (b) an information sheet (which contains particulars about the parties) on yellow paper and in [form G 7](#DLM150160) (set out in Schedule 1) or (as the case requires) in [form CYPF 4](#DLM151262) (in Schedule 4) or in [form DV 4A](#DLM6278366) (in Schedule 5) or in [form PPPR 14](#DLM152589) (in Schedule 9):
+- (b) an information sheet (which contains particulars about the parties) on yellow paper and in [form G 7](#DLM2512085) (set out in Schedule 1) or (as the case requires) in [form CYPF 4](#DLM2512558) (in Schedule 4) or in [form DV 4A](#DLM6278366) (in Schedule 5) or in [form PPPR 14](#DLM2512678) (in Schedule 9):
 - (c) any affidavit required or permitted by special rules in [Part 5](#DLM147518) to be filed with the documents to be filed to make the application (*see* [rule 21](#DLM144175)):
 - (d) any other documents required or permitted by a family law Act or these rules to be filed with the documents to be filed to make the application (for examples, *see* [rule 22](#DLM144178)):
 - (e) if the applicant is acting in a representative capacity, a statement setting out the capacity in which the applicant is acting, as required by [rule 94](#DLM144790):
 - (f) if an order or agreement is to be used in support of the application, a copy of that order or agreement (unless the Registrar directs otherwise).
 
-(2) If the application is on notice, then, together with the documents referred to in subclause (1), there must also be filed the same number of copies of the documents specified in [rule 32(3)](#DLM144103) (except paragraph (c)) as there are persons on whom documents relating to the application are required or intended to be served.
+(2) If the application is on notice, then, together with the documents referred to in subclause (1), there must also be filed the same number of copies of the documents specified in [rule 32(3)](#DLM144194) (except paragraph (c)) as there are persons on whom documents relating to the application are required or intended to be served.
 
 <details><summary>Amendment history</summary>
 
@@ -673,7 +673,7 @@ An application must be made on notice unless [rule 24(1) or (2)](#DLM144181) app
 
 Every document or form to be filed must comply with applicable requirements stated or referred to in [rules 63 to 74](#DLM144750) (shape, etc, of documents to be filed), for example,—
 
-- (a) if the document is not a document referred to in [rule 72(4)](#DLM144760), it must have a front page in [form G 1](#DLM150160) (of Schedule 1) stating an address for service; and
+- (a) if the document is not a document referred to in [rule 72(4)](#DLM144760), it must have a front page in [form G 1](#DLM2512079) (of Schedule 1) stating an address for service; and
 - (b) if the document is the first document filed by, or on behalf of, a party, it must have on that front page the memorandum required by [rule 82](#DLM144775) (memorandum to be on front page with first document filed).
 
 ### Where applications to be made
@@ -840,7 +840,7 @@ However, [rule 36](#DLM144700) is modified by special rules in [Part 5](#DLM1475
 - (b) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) (*see*, for example, [rule 266](#DLM147562)):
 - (c) [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see*, for example, [rules 280](#DLM147584), [281](#DLM147585), and [284](#DLM147588)):
 - (d) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) (*see*, for example, [rule 342](#DLM148283) – restriction on service of application for separation order):
-- (e) [Family Protection Act 1955, Law Reform (Testamentary Promises) Act 1949](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) (*see*, for example, [rule 382](#DLM149166) – order for directions as to service or for representation):
+- (e) [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745), [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) (*see*, for example, [rule 382](#DLM149166) – order for directions as to service or for representation):
 - (f) [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944) (*see*, for example, [rule 394](#DLM149197) – who must be given notice of applications under Act):
 - (g) [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (*see*, for example, [rule 411](#DLM150116) – who must be served with copy of applications under Act, and [rule 412](#DLM150117) – service on persons other than parties).
 
@@ -864,15 +864,16 @@ However, [rule 36](#DLM144700) is modified by special rules in [Part 5](#DLM1475
 If an application is made under one of the following family law Acts, [rule 36](#DLM144700) is subject to provisions in that Act that affect who must be served with the application:
 
 - (a) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (*see*, for example, [sections 15A(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [18(7)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [85(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of that Act):
-- (ab) [Civil Union Act 2004](../../../act/public/2004/102-civil-union-act-2004.md#DLM323384) (*see*, for example, [section 20(2)](../../../act/public/2004/102-civil-union-act-2004.md#DLM323432) of that Act):
+- (ab) *\[Revoked\]*
 - (b) [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM434467) (*see*, for example, [section 10(1)](../../../act/public/1975/53-domestic-actions-act-1975.md#DLM435301) of that Act):
-- (c) [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md#DLM292027) (*see*, for example, [section 19(2)](../../../act/public/1955/92-marriage-act-1955.md#DLM292302) of that Act).
+- (c) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Rule 38(a): amended, on 27 May 2010, by [rule 12](../2010/97-family-courts-amendment-rules-2010.md#DLM2912062) of the Family Courts Amendment Rules 2010 (SR 2010/97).
 - Rule 38(a): amended, on 24 January 2009, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Rule 38(ab): inserted, on 26 April 2005, by [section 46](../../../act/public/2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
+- Rule 38(ab): revoked, on 14 August 2018, by [section 40](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26402) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
+- Rule 38(c): revoked, on 14 August 2018, by [section 40](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26402) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 
 </details>
 
@@ -900,8 +901,8 @@ If an application is made under one of the following family law Acts, [rule 36](
 
 A person served under [rule 35](#DLM144199) with an application may, if permitted to do so by the family law Act under which the proceedings are brought or by special rules in [Part 5](#DLM147518) that apply to them, file in court and serve on every other party to the proceedings—
 
-- (a) a notice of defence to the application in [form G 12](#DLM150160):
-- (b) a notice of intention to appear and be heard in relation to the application in [form G 13](#DLM150160).
+- (a) a notice of defence to the application in [form G 12](#DLM2512090):
+- (b) a notice of intention to appear and be heard in relation to the application in [form G 13](#DLM2512091).
 
 <a id="DLM144708"></a>
 
@@ -1049,7 +1050,7 @@ SR 1992/109 [r 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A party to an application may get more information, or get an admission, from another party to the proceedings, or a person who is not a party to the proceedings, by—
 
-- (a) filing and serving on the other party interrogatories, under the provisions of the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) specified in [rule 137(2)](#DLM144101):
+- (a) filing and serving on the other party interrogatories, under the provisions of the [District Courts Rules 2014](../2014/179-district-courts-rules-2014.md#DLM6129566) specified in [rule 137(2)](#DLM145668):
 - (b) issuing to the other party, under [rule 138](#DLM145669), a notice to admit facts:
 - (c) issuing to the other party, under [rule 139](#DLM145670), a notice requiring the other party to file in court and serve on each person served with the proceedings further particulars:
 - (d) applying to the Judge (*see* [rules 140 to 152](#DLM145672)) for an order for discovery of documents that—
@@ -1099,7 +1100,7 @@ The following rules apply in respect of affidavits:
 
 #### 50 Witness summons
 
-(1) A party to proceedings may ask a Registrar to issue a witness summons in [form G 18](#DLM150160) for a person if the party wants the person to attend any hearing of the application and—
+(1) A party to proceedings may ask a Registrar to issue a witness summons in [form G 18](#DLM2512096) for a person if the party wants the person to attend any hearing of the application and—
 
 - (a) give oral evidence in accordance with a Judge's direction under [rule 48](#DLM144725):
 - (b) produce any document relating to a matter in question in the proceedings in the person's possession or power.
@@ -1305,7 +1306,7 @@ If a court is required, or considers it necessary or desirable, to ascertain the
 
 (4) Subclause (3) does not apply to a person to whom [rule 42](#DLM144709) applies.
 
-[SR 1992/109](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) [rr 485–487](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
+SR 1992/109 [rr 485–487](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
 <details><summary>Amendment history</summary>
 
@@ -1610,7 +1611,7 @@ SR 1992/109 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (1) A document (other than a document specified in subclause (4)) to be filed by a party to proceedings must have a front page—
 
 - (a) in the form prescribed for those particular proceedings, as set out in [Schedules 2 to 9](#DLM150820); or
-- (b) if no form is prescribed for those particular proceedings, in [form G 1](#DLM150160) (as set out in Schedule 1).
+- (b) if no form is prescribed for those particular proceedings, in [form G 1](#DLM2512079) (as set out in Schedule 1).
 
 (2) If 1 or more of the parties to the proceedings resides in a country other than New Zealand, the words “New Zealand” must appear on the front page after the location of the court where the proceedings have been filed.
 
@@ -1619,7 +1620,7 @@ SR 1992/109 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (4) The following documents do not need a front page:
 
 - (a) a document tendered in evidence, a certificate, or a report:
-- (b) an information sheet (for example, [form G 7](#DLM2512085), [form CYPF 4](#DLM2512558), [form DV 4A](#DLM6278366), and [form PPPR 14](#DLM2512678)):
+- (b) an information sheet (for example, [form G 7](#DLM2512085), [form CYPF 4](#DLM2512558), [form DV 4A](#DLM6278366) and [form PPPR 14](#DLM2512678)):
 - (c) [form DV 6](#DLM2512575) (information for Police if application made for protection order):
 - (d) an approved form filed in [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) proceedings under [Part 5A](#DLM6024533).
 
@@ -1641,7 +1642,7 @@ SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
 (1) A document to be issued by a court or Registrar must have a heading—
 
 - (a) in the form prescribed for those particular proceedings, as set out in [Schedules 2 to 10](#DLM150820); or
-- (b) if no form is prescribed for those particular proceedings, in [form G 2](#DLM150160) (as set out in Schedule 1).
+- (b) if no form is prescribed for those particular proceedings, in [form G 2](#DLM2512080) (as set out in Schedule 1).
 
 (2) If 1 or more of the parties to the proceedings resides in a country other than New Zealand, the words “New Zealand” must appear on the heading after the location of the court where the proceedings have been filed.
 
@@ -1793,7 +1794,7 @@ SR 1992/109 [r 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 82 Memorandum to be on front page with first document filed
 
-(1) If a document is the first document filed by, or on behalf of, a party, in any particular proceedings or intended proceedings, there must, at the end of any front page required by [rule 72](#DLM144760) to be with the document, be a memorandum in [form G 4](#DLM150160) stating—
+(1) If a document is the first document filed by, or on behalf of, a party, in any particular proceedings or intended proceedings, there must, at the end of any front page required by [rule 72](#DLM144760) to be with the document, be a memorandum in [form G 4](#DLM2512082) stating—
 
 - (a) that the document is filed by the party or the party's lawyer; and
 - (b) if the document is filed by the party's lawyer,—
@@ -1906,7 +1907,7 @@ SR 1992/109 [r 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (4) For the purposes of the proceedings, the change of representation takes effect on the filing of an affidavit proving compliance with subclause (1) and exhibiting and verifying a copy of the notice served.
 
-(5) [Form G 3](#DLM150160) may be used for a notice under this rule.
+(5) [Form G 3](#DLM2512081) may be used for a notice under this rule.
 
 SR 1992/109 [r 44(1)–(4), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -2460,7 +2461,7 @@ A document must not be served on a Sunday, Christmas Day, New Year's Day, Good F
 - (e) it is an order or warrant to prevent the removal of a child or young person from New Zealand (for example, an order made or issued—
   - (i) under [section 205](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151666) of the Oranga Tamariki Act 1989; or
   - (ii) under [section 77](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317665), or under [sections 77](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317665) and [118](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317943), of the Care of Children Act 2004); or
-- (f) service of it is authorised under [rule 419(4)](#DLM144105) (sittings when court office closed).
+- (f) service of it is authorised under [rule 419(4)](#DLM150128) (sittings when court office closed).
 
 SR 1992/109 [r 234](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -2691,7 +2692,7 @@ SR 1992/109 [r 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A party's address for service is,—
 
-- (a) if the party is the applicant, the address of the party stated on the front page required by [rule 72](#DLM144762); or
+- (a) if the party is the applicant, the address of the party stated on the front page required by [rule 72](#DLM144760); or
 - (b) if the party is not the applicant, the address given by the party under [rule 39(2)](#DLM144706); or
 - (c) the address that the party has changed to under [rule 117](#DLM145632) (change of address for service); or
 - (d) the address by which the party’s lawyer will accept service that is given under [rule 82(1A)](#DLM144775); or
@@ -2721,7 +2722,7 @@ SR 1992/109 [r 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (2) A change of address for service may be combined with a notice under [rule 87(1)](#DLM144780). A notice of change of address for service need not be filed under subclause (1)(a) if an affidavit is filed under rule 87(4).
 
-(3) [Form G 3](#DLM150160) may be used for giving a notice under this rule.
+(3) [Form G 3](#DLM2512081) may be used for giving a notice under this rule.
 
 SR 1992/109 [r 44(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -2971,7 +2972,7 @@ SR 1992/109 [r 239](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (1) Proof that a document has been served personally on a person may be given—
 
 - (a) by oral evidence given on oath before the court; or
-- (b) by an affidavit of service in [form G 8](#DLM150160).
+- (b) by an affidavit of service in [form G 8](#DLM2512086).
 
 (2) If the person on whom the document was served is personally known to the person who makes the affidavit of service, that affidavit must set out the circumstances that enable the deponent to state the deponent's personal knowledge of the person served.
 
@@ -3005,7 +3006,7 @@ SR 1981/261 [r 44(2), (3)](../1981/261-family-proceedings-rules-1981.md#DLM76356
 
 #### 128 Proof of substituted service
 
-(1) Proof that a document has been served (by substituted service) through publishing an advertisement in 1 or more newspapers may be given by an affidavit in [form G 11](#DLM150160) that—
+(1) Proof that a document has been served (by substituted service) through publishing an advertisement in 1 or more newspapers may be given by an affidavit in [form G 11](#DLM2512089) that—
 
 - (a) sets out the name of each newspaper in which the advertisement was published, and the respective dates of publication; and
 - (b) has attached to it, as exhibits, extracts taken from the 1 or more newspapers that include the advertisement.
@@ -3296,7 +3297,7 @@ The following DCRs apply, so far as applicable and with all necessary modificati
 
 #### 138 Notice to admit facts
 
-(1) A party who has made an application, or filed a notice of intention to appear or a notice of defence, may serve on another party to the proceedings a notice in [form G 14](#DLM150160) (notice to admit facts) requiring the party on whom the notice is served to admit the facts set out in the notice.
+(1) A party who has made an application, or filed a notice of intention to appear or a notice of defence, may serve on another party to the proceedings a notice in [form G 14](#DLM2512092) (notice to admit facts) requiring the party on whom the notice is served to admit the facts set out in the notice.
 
 (2) An admission made in compliance with a notice under this rule—
 
@@ -3321,8 +3322,8 @@ SR 1992/109 [r 313](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (3) Whether or not a notice has been given under subclause (1), a Judge may, at any time, order a party to file and serve—
 
 - (a) a statement of any particulars that may be necessary to ensure that the Judge hearing the proceedings and the parties to the proceedings are fully and fairly informed of the matters relied on by the party who is the subject of the order:
-- (b) if the proceedings include an application for maintenance under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), an affidavit in [form FP 18](#DLM151819) (affidavit of financial means and their sources):
-- (c) if the proceedings are under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), an affidavit in [form CS 28](#DLM150850) (affidavit of financial means and their sources).
+- (b) if the proceedings include an application for maintenance under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), an affidavit in [form FP 18](#DLM2512617) (affidavit of financial means and their sources):
+- (c) if the proceedings are under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), an affidavit in [form CS 28](#DLM2512543) (affidavit of financial means and their sources).
 
 (4) If the applicant in the proceedings fails to comply with a notice given under subclause (1) or an order made under subclause (3), the court may order that the proceedings—
 
@@ -3387,12 +3388,12 @@ SR 1992/58 [r 38](../1992/58-child-support-rules-1992.md#DLM153266)
 
 (3) An order for discovery—
 
-- (a) must be in [form G 15](#DLM150160) (order for discovery of documents); and
+- (a) must be in [form G 15](#DLM2512093) (order for discovery of documents); and
 - (b) must be served by the applicant on the party against whom the order is made.
 
 (4) A party against whom an order for discovery is made must, within 10 working days after the service of the order or any further time the court may allow on an interlocutory application for the purpose,—
 
-- (a) file an affidavit of documents in [form G 16](#DLM150160) (affidavit of documents); and
+- (a) file an affidavit of documents in [form G 16](#DLM2512094) (affidavit of documents); and
 - (b) serve a copy of the affidavit of documents on every other party to the proceeding who has filed an address for service.
 
 (5) If the proceedings are under the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), nothing in this rule limits the application of the secrecy provisions of that Act or the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342).
@@ -3413,7 +3414,7 @@ SR 1992/58 [r 39](../1992/58-child-support-rules-1992.md#DLM153267)
 
 (1) Unless the court orders otherwise, an affidavit of documents must—
 
-- (a) be in [form G 16](#DLM150160) (affidavit of documents):
+- (a) be in [form G 16](#DLM2512094) (affidavit of documents):
 - (b) list, in a convenient sequence, and as briefly as possible, all documents relating to the proceedings that are, or have been, in the possession, custody, or power of the party or person making the affidavit:
 - (c) describe each document, or group of documents of the same nature, to enable the document or group to be identified:
 - (d) distinguish those documents that are in the possession, custody, or power of the party or person making the affidavit from those that have been, but are no longer, in the party's or person's possession, custody, or power:
@@ -3931,7 +3932,7 @@ In [rules 173A to 173E](#DLM2524725), unless the context otherwise requires, ter
 
 <details><summary>Amendment history</summary>
 
-- Rule 173A: replaced, on 11 October 2013, by [rule 13](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499153) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
+- Rule 173A: replaced, on 11 October 2013, by [rule 13](../2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5499151) of the Family Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/347).
 - Rule 173A heading: amended, on 1 July 2014, by [rule 18(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095333) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 173A: amended, on 1 July 2014, by [rule 18(2)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095333) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 
@@ -4715,7 +4716,7 @@ SR 1992/109 [r 539](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (6) In proceedings under the [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722), this rule is subject to [rule 360](#DLM149126) (sealing and service of order dissolving marriage or civil union: order made by Judge in defended proceedings).
 
-SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362); SR 1988/213 r 36; SR 1989/295 [r 45](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132461); SR 1992/58 [r 35(1)–(3)](../1992/58-child-support-rules-1992.md#DLM152697); SR 1996/148 [r 53(1), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+SR 1981/261 [r 45](../1981/261-family-proceedings-rules-1981.md#DLM76362); SR 1988/213 r 36; SR 1989/295 [r 45](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132461); SR 1992/58 [r 35(1)–(3)](../1992/58-child-support-rules-1992.md#DLM153262); SR 1996/148 [r 53(1), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4773,7 +4774,7 @@ A document (including an order or direction) that is to be transmitted electroni
 - (f) [14.7](../2014/179-district-courts-rules-2014.md#DLM4908711)—refusal of, or reduction in, costs:
 - (g) [14.8](../2014/179-district-courts-rules-2014.md#DLM4908713)—costs in interlocutory applications:
 - (h) [14.9](../2014/179-district-courts-rules-2014.md#DLM4908714)—costs may be determined by different Judge:
-- (i) [14.1](../2014/179-district-courts-rules-2014.md#DLM4908715)0—written offers without prejudice except as to costs:
+- (i) [14.10](../2014/179-district-courts-rules-2014.md#DLM4908715)—written offers without prejudice except as to costs:
 - (j) [14.11](../2014/179-district-courts-rules-2014.md#DLM4908716)—effect on costs:
 - (k) [14.12](../2014/179-district-courts-rules-2014.md#DLM4908719)—disbursements.
 
@@ -5120,9 +5121,9 @@ An application must be made to a Judge if—
 
 #### 223 Form of applications
 
-(1) An application made on notice must be in [form G 20](#DLM150160).
+(1) An application made on notice must be in [form G 20](#DLM2512098).
 
-(2) An application made without notice must be in [form G 21](#DLM150160) unless, on a request by, or on behalf of, the applicant, the Judge or Registrar permits the application to be made in another form (for example, orally at a hearing).
+(2) An application made without notice must be in [form G 21](#DLM2512099) unless, on a request by, or on behalf of, the applicant, the Judge or Registrar permits the application to be made in another form (for example, orally at a hearing).
 
 SR 1992/109 [r 257](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)
 
@@ -5409,7 +5410,7 @@ In [rules 241 to 253](#DLM147527), unless the context otherwise requires,—
 
 (1) The forms set out in [Schedule 2](#DLM150820) must be used in proceedings under the Act.
 
-(2) Subclause (1) is subject to [rule 246(2)](#DLM144101).
+(2) Subclause (1) is subject to [rule 246(2)](#DLM147533).
 
 <a id="DLM147528"></a>
 
@@ -5477,9 +5478,9 @@ SR 1959/109 [rr 8(2)](../1959/109-adoption-regulations-1959.md#DLM13668), [13(2)
 
 #### 246 Form of consent to adoption
 
-(1) Every consent to the adoption of a child given by a parent or guardian of the child must be in [form A 4](#DLM150820) (consent to adoption order) or form A 5 (consent to adoption order \[*if identity of applicants is not known*\]).
+(1) Every consent to the adoption of a child given by a parent or guardian of the child must be in [form A 4](#DLM2512503) (consent to adoption order) or form A 5 (consent to adoption order \[*if identity of applicants is not known*\]).
 
-(2) However, a consent to the adoption of a child given by the chief executive, under [section 7(4)](../../../act/public/1955/93-adoption-act-1955.md#DLM293138) or [(5)](../../../act/public/1955/93-adoption-act-1955.md#DLM293138) of the Act, need not be in [form A 4](#DLM150820) or [form A 5](#DLM150820).
+(2) However, a consent to the adoption of a child given by the chief executive, under [section 7(4) or (5)](../../../act/public/1955/93-adoption-act-1955.md#DLM293138) of the Act, need not be in [form A 4](#DLM2512503) or [form A 5](#DLM2512504).
 
 SR 1959/109 [r 9(1)](../1959/109-adoption-regulations-1959.md#DLM13669)
 
@@ -5487,7 +5488,7 @@ SR 1959/109 [r 9(1)](../1959/109-adoption-regulations-1959.md#DLM13669)
 
 #### 247 If applicants' identity not disclosed, social worker to give evidence that consent to adoption relates to applicants
 
-If a person's consent to an adoption order in respect of a child is in [form A 5](#DLM150820) (consent to adoption order \[*if identity of applicants is not known*\]) and does not give the file number of the application for the order, evidence identifying the applicants for the order as the people to whose adoption of the child the person consented must be furnished at or before the hearing of the application.
+If a person's consent to an adoption order in respect of a child is in [form A 5](#DLM2512504) (consent to adoption order \[*if identity of applicants is not known*\]) and does not give the file number of the application for the order, evidence identifying the applicants for the order as the people to whose adoption of the child the person consented must be furnished at or before the hearing of the application.
 
 SR 1959/109 [r 9(1)](../1959/109-adoption-regulations-1959.md#DLM13669)
 
@@ -5513,7 +5514,7 @@ SR 1959/109 [r 10](../1959/109-adoption-regulations-1959.md#DLM13670)
 
 If, on an application for an adoption order, the court makes an interim order in favour of the applicants, then, promptly after the making of the order, the Registrar must—
 
-- (a) send the applicants a notice of the making of the order in [form A 6](#DLM150820) (notice of interim order); and
+- (a) send the applicants a notice of the making of the order in [form A 6](#DLM2512505) (notice of interim order); and
 - (b) give the social worker a written notice setting out the particulars of the order.
 
 SR 1959/109 [r 11](../1959/109-adoption-regulations-1959.md#DLM13671)
@@ -5522,7 +5523,7 @@ SR 1959/109 [r 11](../1959/109-adoption-regulations-1959.md#DLM13671)
 
 #### 251 Form of application for issue of adoption order
 
-An application for the issue of an adoption order must be in [form A 7](#DLM150820) (application for issue of adoption order after interim order has been made).
+An application for the issue of an adoption order must be in [form A 7](#DLM2512506) (application for issue of adoption order after interim order has been made).
 
 SR 1959/109 [r 12](../1959/109-adoption-regulations-1959.md#DLM13672)
 
@@ -5530,12 +5531,12 @@ SR 1959/109 [r 12](../1959/109-adoption-regulations-1959.md#DLM13672)
 
 #### 252 Adoption order
 
-(1) If an adoption order is issued or made, then, promptly after the issue or making of the order, the Registrar must send notice in [form A 8](#DLM150820) of the issue or making of the order to—
+(1) If an adoption order is issued or made, then, promptly after the issue or making of the order, the Registrar must send notice in [form A 8](#DLM2512507) of the issue or making of the order to—
 
 - (a) the applicants or the lawyer acting for them:
 - (b) the social worker.
 
-(2) An adoption order in [form A 9](#DLM150820) (adoption order \[*if issued by Registrar*\]) or [form A 10](#DLM2512509) (adoption order \[*if dealt with finally by the court*\]) must be drawn up and filed in the court, but no copy of an adoption order may issue out of the court except—
+(2) An adoption order in [form A 9](#DLM2512508) (adoption order \[*if issued by Registrar*\]) or [form A 10](#DLM2512509) (adoption order \[*if dealt with finally by the court*\]) must be drawn up and filed in the court, but no copy of an adoption order may issue out of the court except—
 
 - (a) by order of the court made on special grounds; or
 - (b) by order of the High Court made on special grounds.
@@ -5589,9 +5590,9 @@ The forms in [Schedule 3](#DLM150850) must be used in proceedings under the Act.
 
 (3) Nothing in subclause (1) or subclause (2) prevents other applications being made without notice, if that is authorised by the Act or another of these rules.
 
-(4) If an order is made against a person on an application without notice, under [rule 24(2)](#DLM144101) or subclause (1) or subclause (2), the person may apply under [rule 34(c)](#DLM144197) to vary or rescind the order.
+(4) If an order is made against a person on an application without notice, under [rule 24(2)](#DLM144181) or subclause (1) or subclause (2), the person may apply under [rule 34(c)](#DLM144197) to vary or rescind the order.
 
-SR 1992/58 [r 16(1)](../1992/58-child-support-rules-1992.md#DLM152697)
+SR 1992/58 [r 16(1)](../1992/58-child-support-rules-1992.md#DLM153239)
 
 <a id="DLM147553"></a>
 
@@ -5599,7 +5600,7 @@ SR 1992/58 [r 16(1)](../1992/58-child-support-rules-1992.md#DLM152697)
 
 Applicants under the Act who make an application without notice under [rule 24(2)(b)](#DLM144181) or [rule 256(1)](#DLM147552) (except paragraph (e)) must file with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit made by the applicant or some other person deposing to the matters on which the application is based.
 
-SR 1992/58 [r 16(5)](../1992/58-child-support-rules-1992.md#DLM153226)
+SR 1992/58 [r 16(5)](../1992/58-child-support-rules-1992.md#DLM153239)
 
 <a id="DLM147554"></a>
 
@@ -5607,7 +5608,7 @@ SR 1992/58 [r 16(5)](../1992/58-child-support-rules-1992.md#DLM153226)
 
 Applicants under the Act who make an application on notice (except an application for an urgent maintenance order under [section 116](../../../act/public/1991/142-child-support-act-1991.md#DLM255381) of the Act) must file with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit made by the applicant or some other person deposing to the matters on which the application is based.
 
-SR 1992/58 [r 13(1)](../1992/58-child-support-rules-1992.md#DLM152697)
+SR 1992/58 [r 13(1)](../1992/58-child-support-rules-1992.md#DLM153236)
 
 <a id="DLM147555"></a>
 
@@ -5618,13 +5619,13 @@ If the application is a notice of appeal under [section 100](../../../act/public
 - (a) a copy of the appellant's notice of objection to the Commissioner; and
 - (b) a copy of the Commissioner's notice of disallowance.
 
-SR 1992/58 [r 13(2)](../1992/58-child-support-rules-1992.md#DLM152698)
+SR 1992/58 [r 13(2)](../1992/58-child-support-rules-1992.md#DLM153236)
 
 <a id="DLM147556"></a>
 
 #### 260 Affidavit of financial means and their sources to be filed to make application under section 116 of Act
 
-Applicants for an urgent maintenance order must file with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit in [form CS 28](#DLM150850) (affidavit of financial means and their sources).
+Applicants for an urgent maintenance order must file with the other documents to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit in [form CS 28](#DLM2512543) (affidavit of financial means and their sources).
 
 SR 1992/58 [r 19](../1992/58-child-support-rules-1992.md#DLM153242)
 
@@ -5634,7 +5635,7 @@ SR 1992/58 [r 19](../1992/58-child-support-rules-1992.md#DLM153242)
 
 If the Commissioner is the applicant or respondent in proceedings under the Act, the application must be filed in the court nearest to where the other party resides.
 
-SR 1992/58 [r 18(2)](../1992/58-child-support-rules-1992.md#DLM152698)
+SR 1992/58 [r 18(2)](../1992/58-child-support-rules-1992.md#DLM153241)
 
 <a id="DLM147558"></a>
 
@@ -5661,13 +5662,13 @@ SR 1992/58 [r 18(2)](../1992/58-child-support-rules-1992.md#DLM152698)
 
 #### 263 Notice by advertisement by order under section 224 of Act
 
-(1) If the court makes an order under [section 224](../../../act/public/1991/142-child-support-act-1991.md#DLM257336) of the Act to bring the proceedings to the knowledge of the person to be served by advertisement, the advertisement must be in [form G 10](#DLM150160) (which applies with all necessary modifications).
+(1) If the court makes an order under [section 224](../../../act/public/1991/142-child-support-act-1991.md#DLM257336) of the Act to bring the proceedings to the knowledge of the person to be served by advertisement, the advertisement must be in [form G 10](#DLM2512088) (which applies with all necessary modifications).
 
-(2) In a case of that kind, the names of the newspapers in which the advertisement is published and the respective dates of publication must be shown in an affidavit in [form G 11](#DLM150160) (which applies with all necessary modifications).
+(2) In a case of that kind, the names of the newspapers in which the advertisement is published and the respective dates of publication must be shown in an affidavit in [form G 11](#DLM2512089) (which applies with all necessary modifications).
 
 (3) The affidavit must be filed in proof of the due publication of the advertisement, and extracts showing those advertisements and taken from those newspapers must be attached to the affidavit as exhibits.
 
-SR 1992/58 [r 33(3)](../1992/58-child-support-rules-1992.md#DLM153200)
+SR 1992/58 [r 33(3)](../1992/58-child-support-rules-1992.md#DLM153260)
 
 <a id="DLM147560"></a>
 
@@ -5697,7 +5698,7 @@ SR 1992/58 [r 23](../1992/58-child-support-rules-1992.md#DLM153246)
 
 (1) All parties to proceedings under the Act (other than the Commissioner) must, at least 10 working days before the hearing of the application,—
 
-- (a) file in the court an affidavit in [form CS 28](#DLM150850) (affidavit of financial means and their sources); and
+- (a) file in the court an affidavit in [form CS 28](#DLM2512543) (affidavit of financial means and their sources); and
 - (b) serve a copy of the affidavit on all other parties.
 
 (2) A liable person who is a party to the proceedings must, at least 10 working days before the hearing of the application, file in the court, and serve on all other parties to the proceedings, the latest notice of assessment given by the Commissioner to the liable person.
@@ -5708,7 +5709,7 @@ SR 1992/58 [r 23](../1992/58-child-support-rules-1992.md#DLM153246)
 
 (1) Unless a Judge in a particular case orders otherwise, no date and time may be fixed for the hearing of an application under the Act before the time for filing a notice of defence, specified in or under [rule 41](#DLM144708), has expired.
 
-(2) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture for the hearing in [form G 17](#DLM150160) signed by, or on behalf of, all parties to the proceedings.
+(2) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture for the hearing in [form G 17](#DLM2512095) signed by, or on behalf of, all parties to the proceedings.
 
 (3) However, the Registrar may fix a date and time for the hearing,—
 
@@ -5735,7 +5736,7 @@ SR 1992/58 [r 25](../1992/58-child-support-rules-1992.md#DLM153248)
 
 (1) If a party is added as a respondent to proceedings under the Act, under [rule 133(1)(b)](#DLM145661), the court may adjourn the hearing for a period and on any terms that the court considers appropriate to enable the party added to be served with—
 
-- (a) a notice in [form CS 25](#DLM150850) (notice of application to respondent); and
+- (a) a notice in [form CS 25](#DLM2512540) (notice of application to respondent); and
 - (b) a copy of the documents issued for service in relation to the application concerned.
 
 (2) However, service of the documents referred to in subclause (1) may be dispensed with if—
@@ -5751,7 +5752,7 @@ SR 1992/58 [r 45](../1992/58-child-support-rules-1992.md#DLM153274)
 
 A person who wishes, under [section 125](../../../act/public/1991/142-child-support-act-1991.md#DLM256006) of the Act, to intervene in, and contest and argue any question arising in, proceedings under the Act to which he or she is not otherwise a party must—
 
-- (a) file a notice of intervention in [form CS 27](#DLM150850) (notice of intervention); and
+- (a) file a notice of intervention in [form CS 27](#DLM2512542) (notice of intervention); and
 - (b) serve a copy of the notice on every party to the proceedings.
 
 SR 1992/58 [r 44](../1992/58-child-support-rules-1992.md#DLM153273)
@@ -5843,7 +5844,7 @@ SR 1981/261 [r 74](../1981/261-family-proceedings-rules-1981.md#DLM76518); SR 19
 
 Where the court makes an order under the Act, the Registrar or other responsible officer of the court must, within 14 days after the day on which the order is made, send a certified or sealed copy of the order to the Commissioner in accordance with [section 126](../../../act/public/1991/142-child-support-act-1991.md#DLM256007) of the Act.
 
-SR 1992/58 [r 35(4)](../1992/58-child-support-rules-1992.md#DLM153225)
+SR 1992/58 [r 35(4)](../1992/58-child-support-rules-1992.md#DLM153262)
 
 ### Oranga Tamariki Act 1989
 
@@ -5891,9 +5892,9 @@ The forms set out in [Schedule 4](#DLM151262) must be used in proceedings under 
 
 (2) Nothing in subclause (1) prevents other applications being made without notice, if that is authorised by the Act or another of these rules.
 
-(3) If an order is made against a person on an application without notice, under [rule 24(2)](#DLM144101) or subclause (1), the person may apply under [rule 34(c)](#DLM144197) to vary or rescind the order.
+(3) If an order is made against a person on an application without notice, under [rule 24(2)](#DLM144181) or subclause (1), the person may apply under [rule 34(c)](#DLM144197) to vary or rescind the order.
 
-SR 1989/295 [rr 54(2)–(6)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM131870), [55A(1), (2)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM131869)
+SR 1989/295 [rr 54(2)–(6)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132476), [55A(1), (2)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132485)
 
 <a id="DLM147580"></a>
 
@@ -5901,7 +5902,7 @@ SR 1989/295 [rr 54(2)–(6)](../1989/295-children-young-persons-and-their-famili
 
 Every application under the Act must be filed in the court nearest by the most practicable route to the place where the child or young person in respect of whom the application is made resides.
 
-SR 1989/295 [r 17(1)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM131869)
+SR 1989/295 [r 17(1)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132415)
 
 <a id="DLM147581"></a>
 
@@ -5932,7 +5933,7 @@ SR 1989/295 [r 17(1)](../1989/295-children-young-persons-and-their-families-rule
 - (b) a date to which the hearing is adjourned under subclause (4)(d):
 - (c) a date to which the date for the hearing is enlarged under subclause (4)(e).
 
-SR 1989/295 [rr 55A(3)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM131873), [55B](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132488)
+SR 1989/295 [rr 55A(3)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132485), [55B](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132488)
 
 <a id="DLM147583"></a>
 
@@ -5940,12 +5941,12 @@ SR 1989/295 [rr 55A(3)](../1989/295-children-young-persons-and-their-families-ru
 
 (1) For every application for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act, the documents required to be filed to make the application (*see* [rule 20(1)(d)](#DLM144174)) include—
 
-- (a) a duly completed certificate in [form CYPF 3](#DLM151262) (certificate as to holding of family group conference), certifying that a family group conference has been held; and
+- (a) a duly completed certificate in [form CYPF 3](#DLM2512557) (certificate as to holding of family group conference), certifying that a family group conference has been held; and
 - (b) if a family group conference has been held in relation to the matter that forms the ground on which the application is made, a copy of the written record made under [section 29(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149489) of the Act in relation to that conference.
 
 (2) However, subclause (1) does not apply if, under [section 70(2)(a) or (b) or (ba)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150054) of the Act, the application may be made without a family group conference having been held.
 
-SR 1989/295 [r 15(1), (2)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM131869)
+SR 1989/295 [r 15(1), (2)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132410)
 
 <a id="DLM147584"></a>
 
@@ -6103,10 +6104,10 @@ SR 1989/295 [r 73](../1989/295-children-young-persons-and-their-families-rules-1
 
 If a family group conference was held in respect of a child or young person who is the subject of proceedings in a court under the Act, the following documents must be filed in the court (*see* [rule 20(1)(d)](#DLM144174)):
 
-- (a) a duly completed certificate in [form CYPF 3](#DLM151262), certifying that the family group conference has been held; and
+- (a) a duly completed certificate in [form CYPF 3](#DLM2512557), certifying that the family group conference has been held; and
 - (b) a copy of the written record made under [section 29(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149489) of the Act in relation to the conference.
 
-SR 1989/295 [r 15(3)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM131873)
+SR 1989/295 [r 15(3)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132410)
 
 <a id="DLM147595"></a>
 
@@ -6130,7 +6131,7 @@ SR 1989/295 [r 22](../1989/295-children-young-persons-and-their-families-rules-1
 
 (2) For the purposes of [rule 41(a)](#DLM144708), the period within which the party must serve a notice of intention to appear is 7 days after receiving service of the application.
 
-SR 1989/295 [r 20(1)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM131869)
+SR 1989/295 [r 20(1)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132420)
 
 <a id="DLM147597"></a>
 
@@ -6279,7 +6280,7 @@ SR 1989/295 [r 26(1), (2), (4)](../1989/295-children-young-persons-and-their-fam
 
 (2) However, subclause (1)(a) is subject to [section 200](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151656) of the Act (which requires a court to ensure that an application for a declaration that a child or young person is in need of care or protection is dealt with promptly), and [rule 295](#DLM148200).
 
-(3) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture for the hearing in [form G 17](#DLM150160) signed by, or on behalf of,—
+(3) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture for the hearing in [form G 17](#DLM2512095) signed by, or on behalf of,—
 
 - (a) the applicant; and
 - (b) the lawyer representing the child or young person in respect of whom the application is made; and
@@ -6328,11 +6329,11 @@ SR 1989/295 [r 56](../1989/295-children-young-persons-and-their-families-rules-1
 (1) An application under the Act (not being an interlocutory application) may not be heard unless, in respect of each party on whom service is not altogether dispensed with, either—
 
 - (a) the court is satisfied that the party has taken some steps in the proceedings; or
-- (b) an affidavit in [form G 8](#DLM150160) has been filed showing that the party has been personally served with the documents issued for service in relation to the application (*see* [rule 127](#DLM145648)), or an affidavit has been filed showing that the party has been otherwise duly served in accordance with the directions of the court or a Judge.
+- (b) an affidavit in [form G 8](#DLM2512086) has been filed showing that the party has been personally served with the documents issued for service in relation to the application (*see* [rule 127](#DLM145648)), or an affidavit has been filed showing that the party has been otherwise duly served in accordance with the directions of the court or a Judge.
 
-(2) If an order in [form G 9](#DLM150160) is made under [rule 126](#DLM145646) for substituted service by advertisement (for example, in [form G 10](#DLM150160)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM150160).
+(2) If an order in [form G 9](#DLM2512087) is made under [rule 126](#DLM145646) for substituted service by advertisement (for example, in [form G 10](#DLM2512088)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM2512089).
 
-SR 1989/295 [r 43(1), (4)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM131869)
+SR 1989/295 [r 43(1), (4)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132459)
 
 <a id="DLM148204"></a>
 
@@ -6366,7 +6367,7 @@ SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1
 - (a) the making of an order, or the imposing of a condition, under [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) or [Part 3](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151052) of the Act requires the consent of any person or organisation; or
 - (b) in proceedings under [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Act, the court is empowered to make an order by the consent of all the parties to the proceedings.
 
-(2) When this subclause applies, a statement of consent, in [form CYPF 6](#DLM151262), duly completed and filed in the court is sufficient evidence that the person by whom, or the organisation by which, that statement is signed or executed consents to the making of the order or, as the case requires, the imposing of the condition.
+(2) When this subclause applies, a statement of consent, in [form CYPF 6](#DLM2512560), duly completed and filed in the court is sufficient evidence that the person by whom, or the organisation by which, that statement is signed or executed consents to the making of the order or, as the case requires, the imposing of the condition.
 
 (3) Subclause (4) applies when—
 
@@ -6376,7 +6377,7 @@ SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1
   - (ii) that order may not be made unless a particular person or organisation has been informed of the proposal or intention to make the order and has been given an opportunity to make representations to the court or to appear and be heard by the court; and
 - (c) that person or organisation has not consented to the making of the order.
 
-(4) When this subclause applies, the Registrar must give notice in [form CYPF 7](#DLM151262) to the person or organisation specifying the order that the court proposes to make and the time and place at which the person or organisation may make representations to the court.
+(4) When this subclause applies, the Registrar must give notice in [form CYPF 7](#DLM2512561) to the person or organisation specifying the order that the court proposes to make and the time and place at which the person or organisation may make representations to the court.
 
 SR 1989/295 [r 29](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132435)
 
@@ -6582,8 +6583,8 @@ SR 1996/148 [r 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) The documents required to be filed to make an application for a protection order or a property order under the Act (*see* [rule 20(1)(c) and (d)](#DLM144174)) include—
 
-- (a) an affidavit in [form DV 4](#DLM151500) (affidavit in support of application for protection order/property orders) deposing to the matters on which the application is based; and
-- (b) if the application is one for a protection order, a notice in [form DV 6](#DLM151500) (information for Police if application made for protection order) setting out information about firearms licences and weapons.
+- (a) an affidavit in [form DV 4](#DLM2512573) (affidavit in support of application for protection order/property orders) deposing to the matters on which the application is based; and
+- (b) if the application is one for a protection order, a notice in [form DV 6](#DLM2512575) (information for Police if application made for protection order) setting out information about firearms licences and weapons.
 
 (2) If a protection order or property order is to be used in support of an application, then, unless the Registrar directs otherwise, the documents to be filed to make the application (*see* [rule 20(1)(f)](#DLM144174)) include either a copy of the order, or a copy of a copy of the order.
 
@@ -6611,7 +6612,7 @@ SR 1996/148 [r 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 311 Applicant for protection order may request that residential address be kept confidential
 
-(1) An applicant for a protection order who wants his or her residential address not to be disclosed to a respondent or associated respondent must include, in the documents required to be filed to make the application, a notice in [form DV 5](#DLM151500) (notice of residential address and request for confidentiality)—
+(1) An applicant for a protection order who wants his or her residential address not to be disclosed to a respondent or associated respondent must include, in the documents required to be filed to make the application, a notice in [form DV 5](#DLM2512574) (notice of residential address and request for confidentiality)—
 
 - (a) stating the applicant's residential address; and
 - (b) requesting that the address be kept confidential.
@@ -6653,7 +6654,7 @@ SR 1996/148 [r 29(1)(b), (2)](https://github.com/joshmcarthur/nz-legislation/blo
 
 (1) A person served with documents relating to an application under the Act and who intends to defend the application may file in the court and serve on the applicant, under [rule 40](#DLM144707),—
 
-- (a) a notice of defence in [form DV 10](#DLM151500) (notice of defence); and
+- (a) a notice of defence in [form DV 10](#DLM2512579) (notice of defence); and
 - (b) if the application is for a protection order, property order, or both, an affidavit—
   - (i) setting out sufficient particulars to indicate the grounds on which the defence is based; and
   - (ii) containing sufficient information to inform the court of the facts relied on in support of the defence.
@@ -6678,7 +6679,7 @@ SR 1996/148 [r 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) an associated respondent in proceedings under the Act:
 - (c) a person of the kind referred to in [section 79(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
-(2) A person to whom this rule applies may file in court and serve on the other party to the proceedings, under [rule 40](#DLM144707), a notice of intention to appear in [form DV 11](#DLM151500) (notice of intention to appear).
+(2) A person to whom this rule applies may file in court and serve on the other party to the proceedings, under [rule 40](#DLM144707), a notice of intention to appear in [form DV 11](#DLM2512580) (notice of intention to appear).
 
 (3) For the purposes of [rule 41(a)](#DLM144708), the notice of intention to appear must be filed and served before the day on which the temporary protection order or temporary property order relating to that person becomes final under [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
@@ -6768,7 +6769,7 @@ SR 1996/148 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 319 Notice of objection to direction to undertake assessment and attend non-violence programme
 
-(1) A notice of objection, under [section 51E(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, must be in [form DV 24](#DLM151500).
+(1) A notice of objection, under [section 51E(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, must be in [form DV 24](#DLM2512595).
 
 (2) If a notice of objection is filed, a Registrar must—
 
@@ -6925,7 +6926,7 @@ SR 1996/148 [r 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (2) On the making of the order, a Registrar must immediately send to the District Commander at the appropriate Police district headquarters—
 
 - (a) a copy of the order; and
-- (b) in the case of a protection order made available to the District Commander under [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a copy of the notice in [form DV 6](#DLM151500) (information for Police if application made for protection order) filed with the application.
+- (b) in the case of a protection order made available to the District Commander under [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, a copy of the notice in [form DV 6](#DLM2512575) (information for Police if application made for protection order) filed with the application.
 
 (3) A copy of the order may be made available by ordinary post or in one of the ways specified in [section 88(3)(a), (b), or (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act.
 
@@ -6962,7 +6963,7 @@ SR 1996/148 [r 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 331 Notice of registration of foreign protection orders
 
-(1) If an order is registered in a court under [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Registrar of the court must cause to be served on the respondent notice of the registration in [form DV 27](#DLM151500) (notice of registration of foreign protection order).
+(1) If an order is registered in a court under [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act, the Registrar of the court must cause to be served on the respondent notice of the registration in [form DV 27](#DLM2512598) (notice of registration of foreign protection order).
 
 (2) Failure to serve a notice of that kind does not affect the validity of the registration or any proceedings relating to the order.
 
@@ -7017,7 +7018,7 @@ In [rules 334 to 376](#DLM148261), unless the context otherwise requires,—
 
 (1) The forms set out in [Schedule 6](#DLM151819) must be used in proceedings under the Acts.
 
-(2) [Form FP 15A](#DLM151819) in [Schedule 6](#DLM151819) must be used for an application to the court for a declaration of paternity under [section 10(2)](../../../act/public/1969/18-status-of-children-act-1969.md#DLM391022) of the Status of Children Act 1969.
+(2) [Form FP 15A](#DLM2512614) in [Schedule 6](#DLM151819) must be used for an application to the court for a declaration of paternity under [section 10(2)](../../../act/public/1969/18-status-of-children-act-1969.md#DLM391022) of the Status of Children Act 1969.
 
 <details><summary>Amendment history</summary>
 
@@ -7039,9 +7040,9 @@ In [rules 334 to 376](#DLM148261), unless the context otherwise requires,—
 - (f) [section 147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act (provisional maintenance order):
 - (g) [section 174(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41865) of the Family Proceedings Act (order dispensing with security for appeal):
 - (h) [section 183](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41898) of the Family Proceedings Act (order restraining disposition):
-- (i) an application that relates to the enforcement of maintenance under [section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991 and that is made under a section of the [Family Proceedings Act](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) referred to in [rule 373(1)](#DLM149150).
+- (i) an application that relates to the enforcement of maintenance under [section 259](../../../act/public/1991/142-child-support-act-1991.md#DLM257735) of the Child Support Act 1991 and that is made under a section of the Family Proceedings Act referred to in [rule 373(1)](#DLM149150).
 
-(2) An application under the [Family Proceedings Act](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) may also be made without notice when [section 157](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41827) of that Act applies.
+(2) An application under the Family Proceedings Act may also be made without notice when [section 157](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41827) of that Act applies.
 
 (3) Nothing in subclauses (1) and (2) prevents other applications being made without notice, if that is authorised by either of the Acts or these rules.
 
@@ -7065,7 +7066,7 @@ SR 1981/261 [rr 16(1)(2)(b), (6)](../1981/261-family-proceedings-rules-1981.md#D
 
 Applicants under either of the Acts who make an application without notice under [rule 24(2)(b)](#DLM144181) or [rule 335(1)](#DLM148263) (except paragraph (i)) must file with the other documents required to be filed to make the application (*see* [rule 20(1)(c)](#DLM144174)) an affidavit made by the applicant or some other person deposing to the matters on which the application is based.
 
-SR 1981/261 [r 16(5)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
+SR 1981/261 [r 16(5)](../1981/261-family-proceedings-rules-1981.md#DLM76064)
 
 <a id="DLM148266"></a>
 
@@ -7111,8 +7112,8 @@ SR 1981/261 [r 16(5)](../1981/261-family-proceedings-rules-1981.md#DLM76030)
 
 (2) That affidavit must be—
 
-- (a) in [form FP 12](#DLM151819), if the application is in [form FP 11](#DLM151819) (application by one party for order dissolving marriage or civil union):
-- (b) in [form FP 14](#DLM151819), if the application is in [form FP 13](#DLM151819) (joint application for order dissolving marriage or civil union).
+- (a) in [form FP 12](#DLM2512610), if the application is in [form FP 11](#DLM2512609) (application by one party for order dissolving marriage or civil union):
+- (b) in [form FP 14](#DLM2512612), if the application is in [form FP 13](#DLM2512611) (joint application for order dissolving marriage or civil union).
 
 SR 1981/261 [r 15(3A)](../1981/261-family-proceedings-rules-1981.md#DLM76051)
 
@@ -7131,12 +7132,12 @@ SR 1981/261 [r 15(3A)](../1981/261-family-proceedings-rules-1981.md#DLM76051)
 
 If a copy of a separation order or separation agreement is to be used in support of an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act for an order dissolving a marriage or civil union, a copy of that order or agreement must,—
 
-- (a) if the application is accompanied by an affidavit in [form FP 12](#DLM151819) or [form FP 14](#DLM151819), as the case may require, be annexed to that affidavit; or
+- (a) if the application is accompanied by an affidavit in [form FP 12](#DLM2512610) or [form FP 14](#DLM2512612), as the case may require, be annexed to that affidavit; or
 - (b) in any other case, be lodged in the office of the court—
   - (i) at the time of the filing of the documents to be filed to make the application (*see* [rule 20(1)(f)](#DLM144174)); or
   - (ii) at another time the Registrar may direct.
 
-SR 1981/261 [r 15(4)](../1981/261-family-proceedings-rules-1981.md#DLM76029)
+SR 1981/261 [r 15(4)](../1981/261-family-proceedings-rules-1981.md#DLM76051)
 
 <details><summary>Amendment history</summary>
 
@@ -7150,7 +7151,7 @@ SR 1981/261 [r 15(4)](../1981/261-family-proceedings-rules-1981.md#DLM76029)
 
 (1) The original or a certified copy of the certificate of a marriage or civil union to which an application under [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) of the Family Proceedings Act relates must,—
 
-- (a) if the application is accompanied by an affidavit in [form FP 12](#DLM151819) (affidavit to accompany application by one party for order dissolving marriage or civil union) or [form FP 14](#DLM151819) (affidavit to accompany joint application for order dissolving marriage or civil union), as the case may require, be annexed to that affidavit; or
+- (a) if the application is accompanied by an affidavit in [form FP 12](#DLM2512610) (affidavit to accompany application by one party for order dissolving marriage or civil union) or [form FP 14](#DLM2512612) (affidavit to accompany joint application for order dissolving marriage or civil union), as the case may require, be annexed to that affidavit; or
 - (b) in any other case, be lodged in the office of the court—
   - (i) at the time of the filing of the documents required to be filed to make the application (*see* [rule 20(1)(d)](#DLM144174)); or
   - (ii) at another time the Registrar may direct.
@@ -7189,7 +7190,7 @@ SR 1981/261 [r 19](../1981/261-family-proceedings-rules-1981.md#DLM76083)
   - (ii) the court nearest to the place where the respondent resides; and
 - (b) the respondent has not consented in writing to the filing of the application in the court in which it is filed.
 
-SR 1981/261 [r 20(2)–(4)](../1981/261-family-proceedings-rules-1981.md#DLM75499)
+SR 1981/261 [r 20(2)–(4)](../1981/261-family-proceedings-rules-1981.md#DLM76086)
 
 <details><summary>Amendment history</summary>
 
@@ -7239,7 +7240,7 @@ SR 1981/261 [r 20(2)–(4)](../1981/261-family-proceedings-rules-1981.md#DLM7549
 
 (1) If an application for a maintenance order is made under any provision (except [Part 8](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41415)) of the Family Proceedings Act, both the applicant and the respondent must, before the hearing of the application,—
 
-- (a) file an affidavit in [form FP 18](#DLM151819) (affidavit of financial means and their sources), setting out his or her financial means and their sources; and
+- (a) file an affidavit in [form FP 18](#DLM2512617) (affidavit of financial means and their sources), setting out his or her financial means and their sources; and
 - (b) serve a copy of the affidavit on the other party.
 
 (2) If a party fails to comply with subclause (1), the court may treat the failure as a failure to comply with an order under [rule 139(3)](#DLM145670) (further particulars).
@@ -7264,9 +7265,9 @@ SR 1981/261 [r 27](../1981/261-family-proceedings-rules-1981.md#DLM76098)
 
 #### 346 Request by respondent for appearance on application for dissolution of marriage or civil union
 
-If a respondent to an application for a dissolution of marriage or civil union requests an appearance, under [section 38(2)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, the request must be in [form FP 19](#DLM151819) (request for an appearance) and must be filed and served on the applicant, or on the applicant's lawyer,—
+If a respondent to an application for a dissolution of marriage or civil union requests an appearance, under [section 38(2)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, the request must be in [form FP 19](#DLM2512618) (request for an appearance) and must be filed and served on the applicant, or on the applicant's lawyer,—
 
-- (a) within 21 days after the service on the respondent of the documents relating to the application (including the notice to respondent in [form FP 16](#DLM151819)); or
+- (a) within 21 days after the service on the respondent of the documents relating to the application (including the notice to respondent in [form FP 16](#DLM2512615)); or
 - (b) if the respondent resides outside New Zealand, or is the subject of an order for substituted service, within the time that the court or Registrar must fix on an interlocutory application made by the applicant for the purpose.
 
 SR 1981/261 [r 27C](../1981/261-family-proceedings-rules-1981.md#DLM76305)
@@ -7282,7 +7283,7 @@ SR 1981/261 [r 27C](../1981/261-family-proceedings-rules-1981.md#DLM76305)
 
 #### 347 Request for hearing before order dissolving marriage or civil union made
 
-A party who, after the filing of an application for an order dissolving the marriage or civil union but before the order is made, seeks a hearing, under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, must file in court a request for a hearing in [form FP 20](#DLM151819).
+A party who, after the filing of an application for an order dissolving the marriage or civil union but before the order is made, seeks a hearing, under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, must file in court a request for a hearing in [form FP 20](#DLM2512619).
 
 SR 1981/261 [r 27D](../1981/261-family-proceedings-rules-1981.md#DLM76308)
 
@@ -7299,9 +7300,9 @@ SR 1981/261 [r 27D](../1981/261-family-proceedings-rules-1981.md#DLM76308)
 
 (1) Subclause (2) applies to a respondent who is served with—
 
-- (a) an application for an order dissolving a marriage or civil union made by one party to the marriage or civil union in [form FP 11](#DLM151819), in which the applicant has indicated the applicant's consent to the order being made in his or her absence; and
-- (b) an affidavit to accompany the application, in [form FP 12](#DLM151819); and
-- (c) a notice to the respondent in [form FP 16](#DLM151819) or, if the respondent resides outside New Zealand, in [form FP 17](#DLM151819).
+- (a) an application for an order dissolving a marriage or civil union made by one party to the marriage or civil union in [form FP 11](#DLM2512609), in which the applicant has indicated the applicant's consent to the order being made in his or her absence; and
+- (b) an affidavit to accompany the application, in [form FP 12](#DLM2512610); and
+- (c) a notice to the respondent in [form FP 16](#DLM2512615) or, if the respondent resides outside New Zealand, in [form FP 17](#DLM2512616).
 
 (2) The respondent—
 
@@ -7461,22 +7462,22 @@ SR 1981/261 [r 32C](../1981/261-family-proceedings-rules-1981.md#DLM76328)
 
 - (a) in the case of a joint application,—
   - (i) both applicants consent to the order being made in their absence; and
-  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, namely an affidavit in [form FP 14](#DLM151819) (affidavit to accompany joint application for order dissolving marriage or civil union); or
+  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, namely an affidavit in [form FP 14](#DLM2512612) (affidavit to accompany joint application for order dissolving marriage or civil union); or
 - (b) in the case of an application other than a joint application,—
   - (i) the applicant consents to the order being made in his or her absence; and
-  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, namely an affidavit in [form FP 12](#DLM151819) (affidavit to accompany application by one party for order dissolving marriage or civil union).
+  - (ii) the application is accompanied by the affidavit required by [section 38(2)(d)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act, namely an affidavit in [form FP 12](#DLM2512610) (affidavit to accompany application by one party for order dissolving marriage or civil union).
 
 (2) The Registrar may make an order dissolving a marriage or civil union to which an application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications relates if—
 
 - (a) the respondent does not file a notice of defence to the application within the time specified in or under [rule 41](#DLM144708); and
 - (b) the respondent does not file a request for an appearance in relation to the application within the time specified by or under [rule 346](#DLM148289); and
-- (c) by the time at which the Registrar processes the list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications on which the application appears, the Registrar has not received a request for a hearing in [form FP 20](#DLM151819).
+- (c) by the time at which the Registrar processes the list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications on which the application appears, the Registrar has not received a request for a hearing in [form FP 20](#DLM2512619).
 
 (3) The Registrar must not make an order dissolving a marriage or civil union to which an application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications relates if—
 
 - (a) the respondent files a notice of defence to the application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications within the time specified in or under [rule 41](#DLM144708); or
 - (b) the respondent files a request for an appearance in relation to the application on the Registrar's list of [section 37](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40295) applications within the time specified by or under [rule 346](#DLM148289); or
-- (c) by the time at which the Registrar processes the list on which the application appears, the Registrar has received a request for a hearing in [form FP 20](#DLM151819).
+- (c) by the time at which the Registrar processes the list on which the application appears, the Registrar has received a request for a hearing in [form FP 20](#DLM2512619).
 
 (4) If subclause (3) applies, the Registrar must—
 
@@ -7501,7 +7502,7 @@ SR 1981/261 [r 32D](../1981/261-family-proceedings-rules-1981.md#DLM76331)
 
 #### 356 Request for hearing after order dissolving marriage or civil union made and before it takes effect as final order
 
-(1) A party who, after an order dissolving a marriage or civil union is made and before the order takes effect as a final order, seeks a hearing under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act must file in the court a request for a hearing in [form FP 20](#DLM151819).
+(1) A party who, after an order dissolving a marriage or civil union is made and before the order takes effect as a final order, seeks a hearing under [section 38(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40299) of the Family Proceedings Act must file in the court a request for a hearing in [form FP 20](#DLM2512619).
 
 (2) If subclause (1) applies, the Registrar must—
 
@@ -7537,10 +7538,10 @@ SR 1981/261 [r 32E](../1981/261-family-proceedings-rules-1981.md#DLM76334)
 - (a) the application is a joint application for an order dissolving the marriage or civil union; or
 - (b) service on the respondent has been altogether dispensed with; or
 - (c) the respondent has taken some step in the proceedings; or
-- (d) an affidavit in [form G 8](#DLM150160) (*see* [rule 127](#DLM145648)) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application; or
+- (d) an affidavit in [form G 8](#DLM2512086) (*see* [rule 127](#DLM145648)) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application; or
 - (e) an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the court.
 
-(3) If an order in [form G 9](#DLM150160) is made under [rule 126](#DLM145646) for substituted service of the application by advertisement (for example, in [form G 10](#DLM150160)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM150160).
+(3) If an order in [form G 9](#DLM2512087) is made under [rule 126](#DLM145646) for substituted service of the application by advertisement (for example, in [form G 10](#DLM2512088)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM2512089).
 
 SR 1981/261 [r 44](../1981/261-family-proceedings-rules-1981.md#DLM76356)
 
@@ -7563,7 +7564,7 @@ A Registrar must not make an order dissolving a marriage or civil union to which
 - (a) the application is a joint application; or
 - (b) service on the respondent has been altogether dispensed with; or
 - (c) the respondent has taken some step in the proceedings; or
-- (d) an affidavit in [form G 8](#DLM150160) (*see* [rule 127](#DLM145648)) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application; or
+- (d) an affidavit in [form G 8](#DLM2512086) (*see* [rule 127](#DLM145648)) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application; or
 - (e) an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the court or Judge.
 
 SR 1981/261 [r 44A](../1981/261-family-proceedings-rules-1981.md#DLM76359)
@@ -7599,9 +7600,9 @@ SR 1981/261 [r 57](../1981/261-family-proceedings-rules-1981.md#DLM76384)
 - (a) seal an order dissolving a marriage or civil union made in defended proceedings at the expiration of 1 month after the date on which the order was made; and
 - (b) take all reasonable steps to serve a copy of the order on the parties.
 
-(2) However, subclause (1) does not apply if [section 42(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40414) or [(3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40414) of the Family Proceedings Act requires that the order not take effect as a final order (for example, because an appeal against the order is pending).
+(2) However, subclause (1) does not apply if [section 42(2) or (3)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40414) of the Family Proceedings Act requires that the order not take effect as a final order (for example, because an appeal against the order is pending).
 
-SR 1981/261 [r 58(1)](../1981/261-family-proceedings-rules-1981.md#DLM75498)
+SR 1981/261 [r 58(1)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 
 <details><summary>Amendment history</summary>
 
@@ -7619,7 +7620,7 @@ The Registrar must—
 - (a) seal an order dissolving a marriage or civil union made by a Judge in undefended proceedings as soon as the order is made; and
 - (b) serve a copy of the order on the parties, whether or not the respondent has filed an address for service.
 
-SR 1981/261 [r 58(2)](../1981/261-family-proceedings-rules-1981.md#DLM75499)
+SR 1981/261 [r 58(2)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 
 <details><summary>Amendment history</summary>
 
@@ -7652,7 +7653,7 @@ SR 1981/261 [r 58(2)](../1981/261-family-proceedings-rules-1981.md#DLM75499)
 
 (5) However, subclause (4) does not apply if [section 42(4)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM40414) of the Family Proceedings Act requires that the order not take effect as a final order.
 
-SR 1981/261 [r 58(3)](../1981/261-family-proceedings-rules-1981.md#DLM76003)
+SR 1981/261 [r 58(3)](../1981/261-family-proceedings-rules-1981.md#DLM76386)
 
 <details><summary>Amendment history</summary>
 
@@ -7690,7 +7691,7 @@ SR 1981/261 [r 60](../1981/261-family-proceedings-rules-1981.md#DLM76395)
 
 #### 364 Notice of registration of orders made in Commonwealth or designated countries
 
-(1) The Registrar of the court in which an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act must cause notice of the registration in [form FP 21](#DLM151819) to be served on the respondent.
+(1) The Registrar of the court in which an order is registered under [section 136](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41419) of the Family Proceedings Act must cause notice of the registration in [form FP 21](#DLM2512620) to be served on the respondent.
 
 (2) However, a failure to serve a notice of the registration does not affect—
 
@@ -7732,7 +7733,7 @@ SR 1981/261 [r 67](../1981/261-family-proceedings-rules-1981.md#DLM76504)
 
 (1) If, on the application of one parent or on the court's own initiative, another parent is joined as a respondent under [section 145H](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41487) of the Family Proceedings Act (which relates to maintenance orders in respect of children in Convention countries), the court may adjourn the hearing for a time, and on any terms, the court considers appropriate to enable the party who has been joined to be served with—
 
-- (a) a notice to respondent in [form FP 16](#DLM151819), which applies with all necessary modifications; and
+- (a) a notice to respondent in [form FP 16](#DLM2512615), which applies with all necessary modifications; and
 - (b) a copy of the application under [section 145E](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41477) of the Family Proceedings Act (that is, for a maintenance order in respect of a child in a Convention country).
 
 (2) However, the court may dispense with service of the notice and of a copy of the application if—
@@ -7747,7 +7748,7 @@ SR 1981/261 [r 54](../1981/261-family-proceedings-rules-1981.md#DLM76376)
 
 #### 368 Provisional orders for confirmation overseas
 
-(1) A provisional maintenance order under [section 147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act must be in [form FP 22](#DLM151819).
+(1) A provisional maintenance order under [section 147](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act must be in [form FP 22](#DLM2512621).
 
 (2) Subclause (3) applies to a statement under [section 147(6)(c)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41803) of the Family Proceedings Act of the grounds on which the making of the provisional maintenance order might have been opposed if the respondent had been duly served with notice of the application for the order and had appeared at the hearing.
 
@@ -7773,11 +7774,11 @@ SR 1981/261 [r 62](../1981/261-family-proceedings-rules-1981.md#DLM76397)
 
 (3) Any such adjournment, bail, or remand may be extended or renewed from time to time by the court until the proceedings in respect of which the warrant was issued are finally disposed of by the court.
 
-(4) If a respondent is remanded in custody without bail being granted, or if the respondent is granted bail but the bond is not entered into immediately, the Registrar must issue a warrant in [form FP 29](#DLM151819). If bail has been granted, the Registrar must certify on a warrant of that kind the terms of the bail.
+(4) If a respondent is remanded in custody without bail being granted, or if the respondent is granted bail but the bond is not entered into immediately, the Registrar must issue a warrant in [form FP 29](#DLM2512628). If bail has been granted, the Registrar must certify on a warrant of that kind the terms of the bail.
 
-(5) A bond to be taken under subclause (2) must be in [form FP 30](#DLM151819) and may be entered into before a Judge or Registrar. It is not necessary for all parties to be present at the same time or at the same place, and more than 1 form of bond may be signed. The Registrar of the court must give the parties entering into a bond of that kind notice of its terms.
+(5) A bond to be taken under subclause (2) must be in [form FP 30](#DLM2512629) and may be entered into before a Judge or Registrar. It is not necessary for all parties to be present at the same time or at the same place, and more than 1 form of bond may be signed. The Registrar of the court must give the parties entering into a bond of that kind notice of its terms.
 
-(6) If all the parties to a bond have entered into it, then, if a warrant has been issued under subclause (4), a warrant of deliverance in [form FP 31](#DLM151819) may be issued by a Judge or Registrar who knows that all the parties to the bond have entered into it and the warrant may be sent to the manager of the prison in which the respondent is detained.
+(6) If all the parties to a bond have entered into it, then, if a warrant has been issued under subclause (4), a warrant of deliverance in [form FP 31](#DLM2512630) may be issued by a Judge or Registrar who knows that all the parties to the bond have entered into it and the warrant may be sent to the manager of the prison in which the respondent is detained.
 
 (7) A Judge may issue a warrant to arrest the respondent and bring the respondent before a court if—
 
@@ -7832,7 +7833,7 @@ SR 1981/261 [r 81](../1981/261-family-proceedings-rules-1981.md#DLM76535)
 
 #### 373 Applications without notice
 
-(1) Applications under the following sections of the [Family Proceedings Act](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) may, under [rule 335(1)(i)](#DLM148263), be made and granted without notice:
+(1) Applications under the following sections of the Family Proceedings Act may, under [rule 335(1)(i)](#DLM148263), be made and granted without notice:
 
 - (a) [section 109](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41261) (variation, suspension, or discharge of attachment order):
 - (b) [section 114](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41273) (variation or discharge of deduction notice):
@@ -7840,7 +7841,7 @@ SR 1981/261 [r 81](../1981/261-family-proceedings-rules-1981.md#DLM76535)
 - (d) [section 121](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41287) (receiving order, where a copy of the charging order has been served on the respondent):
 - (e) [section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413) (arrest of absconding respondent).
 
-(2) An application without notice under [section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413) of the Family Proceedings Act must be in [form FP 41](#DLM151819).
+(2) An application without notice under [section 134](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41413) of the Family Proceedings Act must be in [form FP 41](#DLM2512643).
 
 (3) [Rule 335(4)](#DLM148263) (which relates to applications to vary or rescind an order made on an application without notice) applies to an order made on an application referred to in subclause (1).
 
@@ -7862,7 +7863,7 @@ SR 1981/261 [r 83](../1981/261-family-proceedings-rules-1981.md#DLM76539); SR 19
 
 <details><summary>Amendment history</summary>
 
-- Rule 374 heading: replaced, on 14 April 2014, by rule 7(1) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
+- Rule 374 heading: replaced, on 14 April 2014, by [rule 7(1)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 374(1): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 374(2): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
 - Rule 374(3): amended, on 14 April 2014, by [rule 7(2)](../2013/414-family-courts-amendment-rules-no-3-2013.md#DLM5646213) of the Family Courts Amendment Rules (No 3) 2013 (SR 2013/414).
@@ -7905,7 +7906,7 @@ SR 1981/261 [r 85](../1981/261-family-proceedings-rules-1981.md#DLM76543); SR 19
 
 In this rule and [rules 378 to 387](#DLM149162), unless the context otherwise requires,—
 
-**Acts** means the [Family Protection Act](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and [Testamentary Promises Act](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703)
+**Acts** means the Family Protection Act and Testamentary Promises Act
 
 **Family Protection Act** means the [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745)
 
@@ -8051,9 +8052,9 @@ SR 1992/109 [r 446](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 385 Joinder of claims and consolidation
 
-(1) Claims under the [Family Protection Act](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) and the [Testamentary Promises Act](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) may be joined in 1 application, whether or not the claims are made in the alternative, and [rule 25(3)](#DLM144183) applies accordingly.
+(1) Claims under the Family Protection Act and the Testamentary Promises Act may be joined in 1 application, whether or not the claims are made in the alternative, and [rule 25(3)](#DLM144183) applies accordingly.
 
-(2) A surviving spouse or partner (the **survivor**) may, under [rule 391(1)](#DLM142998), include a claim under the Property (Relationships) Act 1976 against the estate of the deceased spouse or partner in any proceedings against that estate under either or both of the Acts.
+(2) A surviving spouse or partner (the **survivor**) may, under [rule 391(1)](#DLM149190), include a claim under the Property (Relationships) Act 1976 against the estate of the deceased spouse or partner in any proceedings against that estate under either or both of the Acts.
 
 (3) [Rules 135](#DLM145665) and [136](#DLM145666) (consolidation of proceedings) may be applied if separate proceedings are pending against the estate of a deceased person under any of the Acts and the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944).
 
@@ -8350,7 +8351,7 @@ If party A is the applicant in the proceedings, and he or she fails to file an a
 
 #### 402 Power to summon witness
 
-(1) A Judge or Registrar may issue a summons in [form P(R) 5](#DLM152563), requiring a person (other than party A) to appear before the court as a witness at the time and place appointed in the summons, if the Judge or Registrar believes, in relation to an examination to be held under [rule 400](#DLM150103), that the person—
+(1) A Judge or Registrar may issue a summons in [form P(R) 5](#DLM2512663), requiring a person (other than party A) to appear before the court as a witness at the time and place appointed in the summons, if the Judge or Registrar believes, in relation to an examination to be held under [rule 400](#DLM150103), that the person—
 
 - (a) has possession of a book, paper, or document relating to the affairs or property of party A; or
 - (b) is capable of giving information concerning party A's property, or liabilities, or both.
@@ -8359,7 +8360,7 @@ If party A is the applicant in the proceedings, and he or she fails to file an a
 
 (3) A person who is required by a summons issued under subclause (1) to travel more than 20 kilometres to attend the examination is not bound to attend unless expenses in accordance with the scale prescribed by the [Witnesses and Interpreters Fees Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/124-witnesses-and-interpreters-fees-regulations-1974.md) are tendered to that person.
 
-(4) On the failure of a person to appear before the court in answer to a summons under subclause (1), a Judge may issue a warrant in [form P(R) 6](#DLM152563) to arrest the person and bring the person before the court as soon as possible.
+(4) On the failure of a person to appear before the court in answer to a summons under subclause (1), a Judge may issue a warrant in [form P(R) 6](#DLM2512664) to arrest the person and bring the person before the court as soon as possible.
 
 SR 2001/380 r 18
 
@@ -8471,9 +8472,9 @@ SR 1988/213 r 17
 
 #### 410 Consent to appointment as welfare guardian or as manager
 
-(1) The filing in the court of a duly completed statement of consent in [form PPPR 16](#DLM152589) is sufficient evidence that the person who signed the statement consents to that person's appointment as a welfare guardian under [section 12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) of the Act.
+(1) The filing in the court of a duly completed statement of consent in [form PPPR 16](#DLM2512680) is sufficient evidence that the person who signed the statement consents to that person's appointment as a welfare guardian under [section 12](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126587) of the Act.
 
-(2) The filing in the court of a duly completed statement of consent in [form PPPR 17](#DLM152589) is sufficient evidence that the person who signed the statement consents to that person's appointment as a manager under [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Act.
+(2) The filing in the court of a duly completed statement of consent in [form PPPR 17](#DLM2512681) is sufficient evidence that the person who signed the statement consents to that person's appointment as a manager under [section 31](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Act.
 
 SR 1988/213 r 24
 
@@ -8528,7 +8529,7 @@ SR 1988/213 r 20
 - (a) before a request for the convening of a pre-hearing conference in respect of the application has been disposed of; or
 - (b) before the time for the filing of a notice of intention to appear has expired.
 
-(2) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture in [form G 17](#DLM150160) signed by, or on behalf of,—
+(2) The Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture in [form G 17](#DLM2512095) signed by, or on behalf of,—
 
 - (a) the applicant; and
 - (b) the lawyer representing the person in respect of whom the application is made; and
@@ -8554,9 +8555,9 @@ SR 1988/213 r 22
 (1) An application under the Act (not being an interlocutory application) may not be heard unless, in respect of each respondent on whom service is not altogether dispensed with, either—
 
 - (a) the court is satisfied that the respondent has taken some steps in the proceedings; or
-- (b) an affidavit in [form G 8](#DLM150160) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application (*see* [rule 127](#DLM145648)), or an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the court or a Judge.
+- (b) an affidavit in [form G 8](#DLM2512086) has been filed showing that the respondent has been personally served with the documents issued for service in relation to the application (*see* [rule 127](#DLM145648)), or an affidavit has been filed showing that the respondent has been otherwise duly served in accordance with the directions of the court or a Judge.
 
-(2) If an order in [form G 9](#DLM150160) is made under [rule 126](#DLM145646) for substituted service by advertisement (for example, in [form G 10](#DLM150160)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM150160).
+(2) If an order in [form G 9](#DLM2512087) is made under [rule 126](#DLM145646) for substituted service by advertisement (for example, in [form G 10](#DLM2512088)), the affidavit of advertising (*see* [rule 128](#DLM145649)) must be in [form G 11](#DLM2512089).
 
 SR 1988/213 r 34(1), (4)
 
@@ -11219,7 +11220,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 ## Schedule 2 Forms for proceedings under Adoption Act 1955
 
-rr [62(2)](#DLM144748), [241(1)](#DLM147527)
+[r 241(1)](#DLM147527)
 
 <a id="DLM2512500"></a>
 
@@ -11542,7 +11543,7 @@ On the application of \[*name, address, and occupation*\], \*and \[*name, addres
 
 ## Schedule 3 Forms for proceedings under Child Support Act 1991
 
-[rr 62(2)](#DLM144748), [255](#DLM147551)
+[r 255](#DLM147551)
 
 <a id="DLM2512510"></a>
 
@@ -11577,7 +11578,7 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 ### CS 2 Heading of certain documents issued by court or Registrar under Child Support Act 1991
 
-[rr 73(1)(a)](#DLM144760), [225](#DLM146798)
+[rr 73(1)(a)](#DLM144762), [225](#DLM146798)
 
 |  |  |
 | --- | --- |
@@ -12546,7 +12547,7 @@ The order applies for the period of time beginning on \[*date*\] and ending with
 
 ###### (Front page—Form G 1)
 
-A proceeding for \[*specify order sought*\] was instituted in the Family Court on \[*date*\] (*or* an objection was made by \[*full name of objector*\] under [Part 6](../../../act/public/1991/142-child-support-act-1991.md#DLM255138) of the Act on \[*date*\]).
+A proceeding for \[*specify order sought*\] was instituted in the Family Court on \[*date*\] (*or* an objection was made by \[*full name of objector*\] under [Part 6](../../../act/public/1991/142-child-support-act-1991.md#DLM255120) of the Act on \[*date*\]).
 
 **Take notice** that I intend to apply to the Family Court for an order suspending (*or* altering) the liability of \[*full name*\] to make payments under the Act pending the hearing and final determination of the proceeding.
 
@@ -13272,7 +13273,7 @@ I am satisfied that—
 
 ## Schedule 4 Forms for proceedings under Oranga Tamariki Act 1989
 
-[rr 62(2)](#DLM144748), [275](#DLM147578)
+[r 275](#DLM147578)
 
 <details><summary>Amendment history</summary>
 
@@ -14001,7 +14002,7 @@ At any hearing of the matter, you are entitled to appear and be heard as a party
 
 ## Schedule 5 Forms for proceedings under Domestic Violence Act 1995
 
-[rr 62(2)](#DLM144748), [305](#DLM148218)
+[r 305](#DLM148218)
 
 <a id="DLM2512570"></a>
 
@@ -15533,7 +15534,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 [r 305](#DLM148218)
 
-[Section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+Section 28B, Domestic Violence Act 1995
 
 ###### (General heading—Form G 2)
 
@@ -15598,7 +15599,7 @@ It is also an offence, without reasonable excuse and with the intention of preve
 
 [r 305](#DLM148218)
 
-[Sections 14, 77, and 124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
+[Sections 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), and [124N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), Domestic Violence Act 1995
 
 ###### (Heading—Form DV 2)
 
@@ -17065,7 +17066,7 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 ## Schedule 6 Forms for proceedings under Family Proceedings Act 1980 and subpart 4 of Part 2 of Care of Children Act 2004
 
-[rr 62(2)](#DLM144748), [334](#DLM148261)
+[r 334](#DLM148261)
 
 <details><summary>Amendment history</summary>
 
@@ -18500,7 +18501,7 @@ Unless you are notified to the contrary by the Commissioner of Inland Revenue, a
 
 **To** the Manager of \[*name of prison*\]
 
-The respondent was arrested on a warrant issued under [section 138(3)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) (*or* [section 145J(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41459)) of the Family Proceedings Act 1980 \[*or as the case may be*\]).
+The respondent was arrested on a warrant issued under [section 138(3)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) (*or* [section 145J(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41492)) of the Family Proceedings Act 1980 \[*or as the case may be*\]).
 
 The further hearing of the application between the above-named parties has been adjourned, and the respondent has been remanded in custody for the period of the adjournment (*or* granted bail in terms certified on the back of this warrant) but has not yet entered into a bail bond.
 
@@ -18532,7 +18533,7 @@ I certify that the respondent named in this warrant may be released on bail bond
 
 ###### (General heading—Form G 2)
 
-The respondent was arrested on a warrant issued under [section 138(3)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) (*or* [section 145J(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41459)) of the Family Proceedings Act 1980 \[*or as the case may be*\]).
+The respondent was arrested on a warrant issued under [section 138(3)(b)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41421) (*or* [section 145J(2)](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41492)) of the Family Proceedings Act 1980 \[*or as the case may be*\]).
 
 The further hearing of the application between the above-named parties has been adjourned, and the court has directed that the respondent be released on bail during the period of the adjournment.
 
@@ -19408,7 +19409,7 @@ Subject to the provisions of the [Family Proceedings Act 1980](../../../act/publ
 
 ## Schedule 7 Forms for proceedings under Family Protection Act 1955 and Law Reform (Testamentary Promises) Act 1949
 
-[rr 62(2)](#DLM144748), [378](#DLM149162)
+[r 378](#DLM149162)
 
 <a id="DLM2512657"></a>
 
@@ -19552,7 +19553,7 @@ If you are served in Australia and under [section 13](../../../act/public/2010/1
 
 ## Schedule 8 Forms for proceedings under Property (Relationships) Act 1976
 
-[rr 62(2)](#DLM144748), [389](#DLM149188)
+[r 389](#DLM149188)
 
 <a id="DLM2512659"></a>
 
@@ -20361,7 +20362,7 @@ This warrant ceases to have effect if a sufficient affidavit of assets and liabi
 
 ## Schedule 9 Forms for proceedings under Protection of Personal and Property Rights Act 1988
 
-[rr 62(2)](#DLM144748), [406](#DLM150111)
+[r 406](#DLM150111)
 
 <a id="DLM2512665"></a>
 
@@ -22247,7 +22248,7 @@ When filing this application you must, if possible, lodge in the office of the c
 
 ## Schedule 10 Forms for proceedings under Care of Children Act 2004
 
-[rr 62(2)](#DLM144748), [416E](#DLM6024561)
+[r 416E](#DLM6024561)
 
 <details><summary>Amendment history</summary>
 
@@ -22839,21 +22840,31 @@ Pursuant to section 16A of the Family Courts Act 1980, His Excellency the Govern
 
 **Rules**
 
+<a id="LMS74201"></a>
+
 #### 1 Title
 
 These rules are the [Family Courts Amendment Rules (No 2) 2014](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884201).
+
+<a id="LMS74202"></a>
 
 #### 2 Commencement
 
 These rules come into force on 31 March 2014.
 
+<a id="LMS74203"></a>
+
 #### 3 Principal rules
 
 These rules amend the Family Courts Rules 2002 (the **principal rules**).
 
+<a id="LMS74207"></a>
+
 ## Part 3 Other amendments and transitional provisions
 
 ### Transitional provision
+
+<a id="LMS74206"></a>
 
 #### 47 Proceedings commenced before these rules come into force
 
@@ -22891,6 +22902,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [section 40](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26402)
 
 [Family Court Amendment Rules 2017](../2017/189-family-court-amendment-rules-2017.md#DLM7377200) (LI 2017/189)
 
