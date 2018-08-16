@@ -10,9 +10,9 @@ gazetted: "2001-10-18"
 
 # Fisheries (Infringement Offences) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/316/en/2018-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 16 August 2018
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -191,7 +191,7 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 | [r 11(3)(c)(i)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Providing the relevant landing report information within a period starting on the 15th day after the date on which it was due and ending on the 30th day after that date | 750 |
 | [r 11(3)(c)(ii)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Providing the relevant landing report information late, but before the close of the 14th day after the date on which the information was due | 400 |
 | [r 11(3)(c)(ii)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Providing the relevant landing report information within a period starting on the 15th day after the date on which it was due and ending on the 30th day after that date | 750 |
-| [r 14(1)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324152) | Providing a monthly harvest return late, but before the close of the 20th day of the month in which it was due | 400 |
+| [r 14(1)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324157) | Providing a monthly harvest return late, but before the close of the 20th day of the month in which it was due | 400 |
 | [r 14(1)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324157) | Providing a monthly harvest return within a period starting on the 21st day of the month in which it was due and ending on the 15th day of the following month | 750 |
 | [r 20(1)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324164) | Providing a licensed fish receiver return late, but before the close of the 20th day of the month in which it was due | 400 |
 | [r 20(1)(b)](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324164) | Providing a licensed fish receiver return within a period starting on the 21st day of the month in which it was due and ending on the 15th day of the following month | 750 |
@@ -204,9 +204,59 @@ Every infringement offence reminder notice issued under [section 260B](../../../
 | [r 36](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324193) | Failing to record identifying information in a report | 400 |
 | [r 39](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324196) | Failing to retain a report for at least 7 years | 400 |
 
+<a id="LMS74840"></a>
+
+##### Fisheries (Reporting) Regulations 2017
+
+In the period on and from 16 August 2018 to the close of 31 July 2020, the following infringement offences and infringement fees apply:
+
+| **Provisions of Schedule 1** | **Description of offence** | **Fee ($)** |
+| --- | --- | --- |
+| [cl 6(2)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74996) | Failing to complete a catch, effort, and landing return as required | 400 |
+| [cl 6(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74996) | In the case of a catch, effort, and landing return due not later than the 15th day of a month, providing the return between the 16th and 20th days of that month (both days inclusive) | 400 |
+| [cl 6(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74996) | In the case of a catch, effort, and landing return due not later than the 15th day of a month, providing the return between the 21st day of that month and the 15th day of the following month (both dates inclusive) | 750 |
+| [cl 6(6)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74996) | Failing to provide a nil catch, effort, and landing return by the due date | 400 |
+| [cl 7(2)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74997) | Failing to complete a catch landing return as required | 400 |
+| [cl 7(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74997) | In the case of a catch landing return due not later than the 15th day after the last day of the fishing trip, providing the return between the 16th and 20th days after the last day of the fishing trip (both days inclusive) | 400 |
+| [cl 7(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74997) | In the case of a catch landing return due not later than the 15th day after the last day of the fishing trip, providing the return between 6 days and 1 calendar month after the date it was due (both dates inclusive) | 750 |
+| [cl 7(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74997) | In the case of a catch landing return due not later than 15 days after the last day of the calendar month, providing the return between the 16th and the 20th days after the last day of the calendar month (both days inclusive) | 400 |
+| [cl 7(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74997) | In the case of a catch landing return due not later than 15 days after the last day of the calendar month, providing the return between the 21st day of that month and the 15th day of the following month (both days inclusive) | 750 |
+| [cl 7(6)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74997) | Failing to provide a nil catch landing return by the due date | 400 |
+| [cl 8(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74998) | In the case of a monthly harvest return due not later than the 15th day of a month, providing the return between the 16th and 20th days of that month (both days inclusive) | 400 |
+| [cl 8(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74998) | In the case of a monthly harvest return due not later than the 15th day of a month, providing the return between the 21st day of that month and the 15th day of the following month (both days inclusive) | 750 |
+| [cl 8(8)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74998) | Failing to provide a nil monthly harvest return by the due date | 400 |
+| [cl 9(2)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74999) | Failing to complete a freshwater eel catch effort return as required | 400 |
+| [cl 9(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74999) | In the case of a freshwater eel catch effort return due not later than the 15th day of a month, providing the return between 16th and 20th days of that month (both days inclusive) | 400 |
+| [cl 9(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS74999) | In the case of a freshwater eel catch effort return due not later than the 15th day of a month, providing the return between the 21st day of that month and the 15th day of the following month (both days inclusive) | 750 |
+| [cl 10(2)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75000) | Failing to complete freshwater eel catch landing return as required | 400 |
+| [cl 10(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75000) | In the case of a freshwater eel catch landing return due not later than the 15th day of a month, providing the return between the 16th and the 20th days of that month (both days inclusive) | 400 |
+| [cl 10(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75000) | In the case of a freshwater eel catch landing return due not later than the 15th day of a month, providing the return between the 21st day of that month and the 15th day of the following month (both days inclusive) | 750 |
+| [cl 10(6)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75000) | Failing to provide a nil catch, effort, and landing return by the due date | 400 |
+| [cl 10(7)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75000) | Failing to provide a nil freshwater eel catch landing return by the due date | 400 |
+| [cl 11(2)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75001) | Failing to complete a paua catch effort landing return as required | 400 |
+| [cl 11(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75001) | In the case of a paua catch effort landing return due not later than the 15th day of a month, providing the return between the 16th and the 20th days of that month (both days inclusive) | 400 |
+| [cl 11(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75001) | In the case of a paua catch effort landing return due not later than the 15th day of a month, providing the return between the 21st day of that month and the 15th day of the following month (both days inclusive) | 750 |
+| [cl 11(6)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75001) | Failing to provide a nil paua catch, effort landing return by the due date | 400 |
+| [cl 12(3)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75002) | In the case of a trawl catch, effort, and processing return due not later than the 15th day after the last day of the fishing trip, providing the return between the 16th and 20th days after the last day of the fishing trip (both days inclusive) | 400 |
+| [cl 12(3)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75002) | In the case of a trawl catch, effort, and processing return due not later than the 15th day after the last day of the fishing trip, providing the return between 6 days and 1 calendar month after the date it was due (both dates inclusive) | 750 |
+| [cl 15(2)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75007) | Failing to complete a lining trip catch effort return as required | 400 |
+| [cl 15(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75007) | In the case of a lining trip catch effort return due not later than the 15th day of the month, providing the return between the 16th day and the 20th day of that month (both days inclusive) | 400 |
+| [cl 15(4)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75007) | In the case of a lining trip catch effort return due not later than the 15th day of the month, providing the return between the 21st of that month and the 15th day of the following month (both days inclusive) | 750 |
+| [cl 16(2)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75008) | Failing to complete a trawl catch effort return | 400 |
+| [cl 16(3)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75008) | In the case of a trawl catch effort return due not later than the 15th day of the month, providing the return between the 16th day and the 20th day of that month (both days inclusive) | 400 |
+| [cl 16(3)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75008) | In the case of a trawl catch effort return due not later than the 15th day of the month, providing the return between the 21st of that month and the 15th day of the following month (both days inclusive) | 750 |
+| [cl 18(3)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75010) | In the case of a squid jigging catch effort return due not later than the 15th day after the last day of the fishing trip, providing the return between the 16th and 20th days after the last day of the fishing trip (both days inclusive) | 400 |
+| [cl 18(3)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75010) | In the case of a squid jigging catch effort return due not later than the 15th day after the last day of the fishing trip, providing the return between 6 days and 1 calendar month after the date it was due (both dates inclusive) | 750 |
+| [cl 19(3)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75011) | In the case of a tuna longlining catch effort return due not later than 15 days after the last day of the calendar month, providing the return between the 16th and 20th days after the last day of the calendar month (both days inclusive) | 400 |
+| [cl 19(3)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75011) | In the case of a tuna longlining catch effort return due not later than 15 days after the last day of the calendar month, providing the return between the 21st day of that month and the 15th day of the following month (both days inclusive) | 750 |
+| [cl 20(1)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75012) | Failing to provide a client details annual update form by the due date | 400 |
+| [cl 20(3)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75012) | Failing to advise of updated client details by the due date | 400 |
+| [cl 24(1)](../2017/154-fisheries-reporting-regulations-2017.md#LMS75017) | Failing to retain a return book in accordance with the regulations | 400 |
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Fisheries (Reporting) Regulations 2017: inserted, on 1 October 2017, by [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211) of the Fisheries (Reporting) Regulations 2017 (LI 2017/154).
+- Schedule 1 Fisheries (Reporting) Regulations 2017: amended, on 16 August 2018, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md) of the Fisheries (Transitional Reporting) Amendment Regulations 2018 (LI 2018/140).
 
 </details>
 
@@ -450,6 +500,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Transitional Reporting) Amendment Regulations 2018 (LI 2018/140): [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/140-fisheries-transitional-reporting-amendment-regulations-2018.md)
 
 Fisheries (Reporting) Regulations 2017 (LI 2017/154): [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211)
 
