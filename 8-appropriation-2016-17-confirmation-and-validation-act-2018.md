@@ -9,11 +9,25 @@ assent: "2018-05-07"
 
 # Appropriation (2016/17 Confirmation and Validation) Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/8-appropriation-2016-17-confirmation-and-validation-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/8-appropriation-2016-17-confirmation-and-validation-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/8-appropriation-2016-17-confirmation-and-validation-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/8/en/2018-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/8-appropriation-2016-17-confirmation-and-validation-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/8-appropriation-2016-17-confirmation-and-validation-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/8-appropriation-2016-17-confirmation-and-validation-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/8/en/2018-08-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 August 2018
 
 **Assent:** 7 May 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2016/17 Confirmation and Validation) Act 2018: repealed, on 21 August 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/23-appropriation-2018-19-estimates-act-2018.md) of the Appropriation (2018/19 Estimates) Act 2018 (2018 No 23).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -202,16 +216,20 @@ s 7
 | **Business, Innovation and Employment, Ministry of** | Building and Housing |  | **Non-Departmental Output Expenses** |  |  |
 |  |  | Canterbury Earthquakes: Emergency and Temporary Accommodation |  | 245 |  |
 
-**Legislative history**
+**Reprints notes**
 
-2018-02-16 Introduction (Bill 24–1)
+### 1 General
 
-2018-02-27 First reading
+This is a reprint of the Appropriation (2016/17 Confirmation and Validation) Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2018-03-27 Second reading
+### 2 Legal status
 
-2018-05-01 Committee of the whole House, third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2018-05-07 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Treasury.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Appropriation (2018/19 Estimates) Act 2018 (2018 No 23): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/23-appropriation-2018-19-estimates-act-2018.md)
