@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2018-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 23 August 2018
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 69](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430563) of the National Animal Identification and Tracing Act 2012, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 69](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430563) of the [National Animal Identification and Tracing Act 2012](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -140,7 +140,7 @@ The radius of the circle referred to in [section 5(2)(c)](../../../act/public/20
 
 (5A) The organiser of an event (such as an agricultural show or rodeo) involving any NAIT animals who is required to notify the NAIT organisation of the event and register its location (if it is not currently registered) under [section 29(3)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430340) must, at least 72 hours before the event, notify the NAIT organisation of the date of the event and the address of the location of the event and register the location of the event with the NAIT organisation.
 
-(5B) The owner of a place where NAIT animals will be temporarily held during transport or droving between 2 NAIT locations who is required to register the place (if it is not currently registered) under [section 29(4)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430340) must, at least 24 hours before temporarily holding animals at the place, register the place as a transit stop NAIT location with the NAIT organisation.
+(5B) The owner of a place where NAIT animals will be temporarily held during any animal movement who is required to register the place (if it is not currently registered) under [section 29(4)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430340) must, at least 24 hours before temporarily holding animals at the place, register the place as a transit stop NAIT location with the NAIT organisation.
 
 (6) When the NAIT organisation has received the information it requires under this regulation from a PICA or PICA delegate, it must assign a number to the PICA and provide the number to the PICA.
 
@@ -150,6 +150,7 @@ The radius of the circle referred to in [section 5(2)(c)](../../../act/public/20
 
 - Regulation 5(5A): inserted, on 10 January 2013, by [regulation 4](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923808) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
 - Regulation 5(5B): inserted, on 10 January 2013, by [regulation 4](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923808) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 5(5B): amended, on 23 August 2018, by [section 11(2)](../../../act/public/2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72293) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
 
 </details>
 
@@ -662,6 +663,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+National Animal Identification and Tracing Amendment Act 2018 (2018 No 26): [section 11](../../../act/public/2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72293)
 
 [National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2016](../2016/98-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM6830623) (LI 2016/98)
 
