@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2018-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 23 August 2018
 
 **Assent:** 20 February 2012
 
@@ -103,7 +103,7 @@ In this Act, unless the context otherwise requires,—
 
 **animal identifier** means the unique identifier that applies to an individual NAIT animal or a single identifier that commonly applies to all NAIT animals within a herd, flock, or other grouping of animals and is unique to that grouping
 
-**animal movement** means the movement of 1 or more NAIT animals between 2 NAIT locations
+**animal movement** means the movement of 1 or more NAIT animals between 2 locations, either of which is, or both of which are, a NAIT location or other location
 
 **animal movement declaration** means the declaration provided to the NAIT organisation by a PICA about an animal movement containing prescribed information
 
@@ -162,6 +162,8 @@ In this Act, unless the context otherwise requires,—
 
 **other identification system** means an animal identification system other than an animal identification system approved under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) or [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501)
 
+**other location** means a place, other than a NAIT location, where 1 or more NAIT animals are kept or held
+
 **personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
 
 **PICA** means a natural person in day-to-day charge of a NAIT animal
@@ -185,6 +187,13 @@ In this Act, unless the context otherwise requires,—
 
 - (a) is not correctly identified by a NAIT device; or
 - (b) has not been registered with the NAIT organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **animal movement**: replaced, on 23 August 2018, by [section 4(1)](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72281) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+- Section 4 **other location**: inserted, on 23 August 2018, by [section 4(2)](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72281) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+
+</details>
 
 <a id="DLM3732682"></a>
 
@@ -722,7 +731,7 @@ An information provider may, on behalf of a PICA, perform 1 or more of the follo
 - (a) register as a PICA with the NAIT organisation; and
 - (b) register with the NAIT organisation, as a NAIT location, any location where NAIT animals are to be kept or held; and
 - (c) identify a NAIT animal with a NAIT device and register the animal with the NAIT organisation; and
-- (d) declare the movement of NAIT animals from 1 NAIT location to another; and
+- (d) declare the movement of NAIT animals from 1 NAIT location or other location to another; and
 - (e) declare the death, loss, or intended export of NAIT animals; and
 - (f) provide correct and up-to-date information to the NAIT organisation as required by or under this Act.
 
@@ -730,6 +739,12 @@ An information provider may, on behalf of a PICA, perform 1 or more of the follo
 
 - (a) to the extent that they are applicable in particular circumstances; and
 - (b) unless a matter qualifies for an exemption under regulations made for that purpose under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2)(d): amended, on 23 August 2018, by [section 5](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72282) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+
+</details>
 
 <a id="DLM3430332"></a>
 
@@ -830,7 +845,13 @@ An information provider may, on behalf of a PICA, perform 1 or more of the follo
 - (a) correctly fitted at all times with the NAIT device required for those animals in accordance with standards issued under [section 14](#DLM3732694) or regulations made under this Act; and
 - (b) registered with the NAIT organisation.
 
-(2) A PICA must not move NAIT animals from the NAIT location which that PICA controls unless those animals are fitted with the prescribed NAIT device.
+(2) A PICA must not move NAIT animals from the NAIT location or other location which that PICA controls unless those animals are fitted with the prescribed NAIT device.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): amended, on 23 August 2018, by [section 6](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72283) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+
+</details>
 
 ### Movement and compliance
 
@@ -838,12 +859,18 @@ An information provider may, on behalf of a PICA, perform 1 or more of the follo
 
 #### 31 Obligation to declare movement of NAIT animals
 
-(1) Every PICA must declare every movement of NAIT animals between 2 NAIT locations to the NAIT organisation.
+(1) Every PICA must declare every animal movement to the NAIT organisation.
 
 (2) A declaration must be made both by—
 
 - (a) the PICA at the location from which the animals are moved (**point of origin**); and
 - (b) the PICA at the location to which they are moved (**destination**).
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1): replaced, on 23 August 2018, by [section 7](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72284) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+
+</details>
 
 <a id="DLM3430349"></a>
 
@@ -1788,7 +1815,10 @@ The enactments specified in [Schedule 4](#DLM3430575) are amended in the manner 
 
 **remote access search** means a search of a thing such as an Internet data storage facility that does not have a physical address that a person can enter and search
 
-**search power**, in relation to any provision in this schedule, means every search warrant issued under this Act
+**search power**, in relation to any provision in this schedule, means—
+
+- (a) every search warrant issued under this Act; and
+- (b) every power conferred by or under this Act to enter and inspect (without warrant) any place, vehicle, or other thing
 
 **search warrant** means a search warrant within the meaning of [clause 29(2)](#DLM3748479).
 
@@ -1802,6 +1832,7 @@ The enactments specified in [Schedule 4](#DLM3430575) are amended in the manner 
 
 - Schedule 2 clause 1(1) **call associated data**: amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
 - Schedule 2 clause 1(1) **network operator**: amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+- Schedule 2 clause 1(1) **search power**: replaced, on 23 August 2018, by [section 8(1)](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72288) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
 
 </details>
 
@@ -2327,7 +2358,7 @@ An application for a search warrant must contain or be accompanied by a statemen
 
 #### 35 Form and content of search warrant
 
-(1) Every search warrant issued must be in the prescribed form.
+(1) Every search warrant issued must be in the prescribed form, if any.
 
 (2) Every search warrant issued must be directed to a NAIT officer who has authority to execute the warrant.
 
@@ -2364,6 +2395,12 @@ An application for a search warrant must contain or be accompanied by a statemen
 (6) An issuing officer may not issue a search warrant authorising the remote access search of a thing unless he or she is satisfied that the thing is not located at a physical address that a person can enter and search.
 
 (7) A person is not required, as a consequence of a condition imposed under subclause (3)(b)(ii), to give any information tending to incriminate the person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 35(1): amended, on 23 August 2018, by [section 8(2)](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72288) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+
+</details>
 
 <a id="DLM3748487"></a>
 
@@ -3152,10 +3189,10 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 - (a) is, or has been determined to be, a PICA for a NAIT location by a NAIT officer; and
 - (b) in breach of [section 26](#DLM3430335) or [27](#DLM3430337), fails to register as a PICA in accordance with this Act.
 
-(2) A PICA for a NAIT location commits an offence who fails, unless an exemption applies,—
+(2) A PICA for a NAIT location or other location commits an offence who fails, unless an exemption applies,—
 
 - (a) to register a NAIT animal at that location in accordance with this Act:
-- (b) to comply with [section 31](#DLM3430345) in relation to a NAIT animal consigned for transport or droving from a NAIT location registered by the PICA:
+- (b) to comply with [section 31](#DLM3430345) in relation to animal movements:
 - (c) to comply with [section 32](#DLM3430351) in relation to a NAIT animal that dies, is lost, or is exported live.
 
 (3) Every person who commits an offence against subclause (1) is liable on conviction,—
@@ -3174,6 +3211,8 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 82(2): amended, on 23 August 2018, by [section 8(3)](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72288) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+- Schedule 2 clause 82(2)(b): replaced, on 23 August 2018, by [section 8(4)](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72288) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
 - Schedule 2 clause 82(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Schedule 2 clause 82(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
@@ -3577,6 +3616,42 @@ Part 2 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204): insert the fo
 
 [Section 12B(4)](../1977/111-wild-animal-control-act-1977.md#DLM17235): omit “registered under section 3 of the Animal Identification Act 1993” and substitute “approved under the National Animal Identification and Tracing Act 2012”.
 
+**National Animal Identification and Tracing Amendment Act 2018**
+
+2018-08-22
+
+see section 2
+
+<a id="LMS76344"></a>
+
+#### 1 Title
+
+This Act is the [National Animal Identification and Tracing Amendment Act 2018](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72266).
+
+<a id="LMS76345"></a>
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS76347"></a>
+
+#### 3 Principal Act
+
+This Act amends the National Animal Identification and Tracing Act 2012 (the **principal Act**).
+
+<a id="LMS76348"></a>
+
+## Part 1 Amendments to principal Act
+
+<a id="LMS76353"></a>
+
+#### 9 Review
+
+(1) The Minister must, 12 months after the commencement of this Act, initiate a review of the amendments set out in section 8.
+
+(2) The Minister must present a report on the review to the House of Representatives within 3 months of the initiation of the review under subsection (1).
+
 **Reprints notes**
 
 ### 1 General
@@ -3592,6 +3667,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[National Animal Identification and Tracing Amendment Act 2018](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72266) (2018 No 26)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
