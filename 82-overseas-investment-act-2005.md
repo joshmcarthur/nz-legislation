@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2018-09-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 5 September 2018
 
 **Assent:** 21 June 2005
 
@@ -1293,7 +1293,7 @@ Unless the context otherwise requires, every reference to the Commission in any 
 
 #### 74 Amendment to Te Ture Whenua Maori Act 1993
 
-*Amendment(s) incorporated in the [Act(s)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291543)*.
+*Amendment(s) incorporated in the Act(s)*.
 
 ### Consequential amendments
 
@@ -1356,6 +1356,18 @@ The enactments specified in [Schedule 2](#DLM358557) are consequentially amended
 (2) Those permissions and conditions must be treated as if they were consents granted and conditions applied under this Act.
 
 (3) However, regulation 14(2) of the Regulations, as in force immediately before the commencement of [section 76](#DLM358542), continues to apply to those permissions and conditions of those permissions.
+
+<a id="LMS79532"></a>
+
+#### 80 Transitional provision relating to clause 6 of Schedule 1AA (Exemption relating to dwellings in large apartment developments where sales of dwellings have begun before assent date)
+
+A person may apply for an exemption certificate, and the application may be dealt with, before the commencement of clause 6 of Schedule 1AA as if that clause and the relevant fee prescribed in the regulations were in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 80: inserted, on 5 September 2018, by [section 48](../2018/25-overseas-investment-amendment-act-2018.md#LMS74001) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+
+</details>
 
 <a id="DLM358552"></a>
 
@@ -1549,6 +1561,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Overseas Investment Amendment Act 2018 (2018 No 25): [section 48](../2018/25-overseas-investment-amendment-act-2018.md#LMS74001)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
