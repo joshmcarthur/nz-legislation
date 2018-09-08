@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 August 2018
+**Version as at:** 8 September 2018
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -25,7 +25,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Oranga Tamariki—Ministry for Children.
+This Act is administered by Oranga Tamariki—Ministry for Children.
 
 <details><summary>Amendment history</summary>
 
@@ -454,7 +454,7 @@ In all matters relating to the administration or application of this Act (other 
 - (ba) in relation to child abuse,—
   - (i) promote, by education and publicity, among members of the public (including children and young persons) and members of professional and occupational groups, awareness of child abuse, the unacceptability of child abuse, the ways in which child abuse may be prevented, the need to report cases of child abuse, and the ways in which child abuse may be reported; and
   - (ii) develop and implement protocols for agencies (both governmental and non-governmental) and professional and occupational groups in relation to the reporting of child abuse, and monitor the effectiveness of such protocols:
-- (bb) ensure that services are available to children and young persons who are subject to any action or receiving any service under [Parts 2 to 7](#DLM147094) (with particular consideration to be given to the needs of those in care) that provide them with an opportunity and support to express their views about—
+- (bb) ensure that services are available to children and young persons who are subject to any action or receiving any service under [Parts 2 to 7](#DLM149452) (with particular consideration to be given to the needs of those in care) that provide them with an opportunity and support to express their views about—
   - (i) matters that are important to them in relation to that action or service; and
   - (ii) the operation and effectiveness of processes and services under this Act, for the purpose of contributing to the improvement of these:
 - (c) ensure, wherever possible, that all policies adopted by the department, and all services provided by the department,—
@@ -4256,10 +4256,10 @@ In any proceedings in the Family Court under [Part 2](#DLM149452) or [3A](#DLM15
 
 (1) The fees and expenses of any lawyer appointed under [section 159](#DLM151084) or [160](#DLM151086) must—
 
-- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by a Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
-(2) An invoice rendered by a lawyer appointed under [section 159](#DLM151084) or [160](#DLM151086) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+(2) An invoice for fees and expenses submitted for payment by a lawyer appointed under [section 159](#DLM151084) or [160](#DLM151086) must be given to a Registrar of the court, and the Registrar processing the invoice may decide to adjust the amount of the invoice.
 
 (3) A lawyer who is dissatisfied with the decision of the Registrar as to the amount of the invoice may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision, and the Judge may on the application make any order varying or confirming the decision that the Judge considers fair and reasonable.
 
@@ -4268,7 +4268,9 @@ In any proceedings in the Family Court under [Part 2](#DLM149452) or [3A](#DLM15
 <details><summary>Amendment history</summary>
 
 - Section 162: replaced, on 31 March 2014, by [section 7](../2013/76-children-young-persons-and-their-families-amendment-act-2013.md#DLM5616412) of the Children, Young Persons, and Their Families Amendment Act 2013 (2013 No 76).
+- Section 162(1)(a): amended, on 8 September 2018, by [section 66(1)](../2018/27-statutes-amendment-act-2018.md#LMS9319) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 162(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 162(2): replaced, on 8 September 2018, by [section 66(2)](../2018/27-statutes-amendment-act-2018.md#LMS9319) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 162(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -4326,7 +4328,7 @@ for such purpose as the court may specify.
 
 <details><summary>Amendment history</summary>
 
-- Section 165(1): amended, on 25 January 2005, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163176) of the Public Finance Act 1989 (1989 No 44).
+- Section 165(1): amended, on 25 January 2005, pursuant to [section 83(7)](44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
 
@@ -10167,7 +10169,7 @@ Except where the court making the order appealed from otherwise directs, the ope
 Any parent or guardian or other person having the care of a young person may appeal to the High Court against—
 
 - (a) any order made by the Youth Court under [section 283(k) or (m) or (n)](#DLM153436) in respect of that young person:
-- (ab) an order made under [section 297B(5)](#DLM153476) placing that young person in the custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service to enable the provision to that young person of a programme that that young person is required by an order under [section 283(jc)](#DLM153436) to attend:
+- (ab) an order made under [section 297B(5)](#DLM3276660) placing that young person in the custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service to enable the provision to that young person of a programme that that young person is required by an order under [section 283(jc)](#DLM153436) to attend:
 - (ac) an order made under [section 307(4)](#DLM153497) placing that young person in the custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service to enable the provision to that young person of a programme or activity that that young person is required by a condition of an order under section 307(1) to take part in or undertake:
 - (ad) an intensive supervision order made under [section 296G](#DLM3275488) in respect of that young person:
 - (b) any order made under [section 283(e)](#DLM153436) requiring that parent or guardian to pay a sum towards the cost of the prosecution:
@@ -13329,7 +13331,7 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 #### 2 Adjournment date of pre-commencement supervision with residence orders
 
-Section 314 as amended by the [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002) applies to an order specified in [clause (1)(a)](#DLM5801133) as if the adjournment date under [section 311(2A)(a)](#DLM154005) (as in force before that Act's commencement) were the adjournment date under section 311(2A)(a) (as in force after that commencement).
+[Section 314](#DLM154012) as amended by the [Children, Young Persons, and Their Families Amendment Act (No 2) 2013](../2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md#DLM5621002) applies to an order specified in [clause (1)(a)](#DLM5801133) as if the adjournment date under [section 311(2A)(a)](#DLM154005) (as in force before that Act's commencement) were the adjournment date under section 311(2A)(a) (as in force after that commencement).
 
 <details><summary>Amendment history</summary>
 
@@ -13823,7 +13825,7 @@ This Act comes into force on the day that is 2 years after the date on which thi
 
 <details><summary>Amendment history</summary>
 
-- Section 2: this Act brought into force, on 1 July 2013, by the [Children, Young Persons, and Their Families Amendment Act (No 2) 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/158-children-young-persons-and-their-families-amendment-act-no-2-2011-commencement.md#DLM5193536) (SR 2013/158).
+- Section 2: this Act brought into force, on 1 July 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/158-children-young-persons-and-their-families-amendment-act-no-2-2011-commencement.md#DLM5193541) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 Commencement Order 2013 (SR 2013/158).
 
 </details>
 
@@ -13854,6 +13856,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 21](../2018/27-statutes-amendment-act-2018.md#LMS9316)
 
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [section 36](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25416)
 
@@ -13969,7 +13973,7 @@ Accident Insurance Amendment Act 2000 (2000 No 6): section 9(1)
 
 Children's Health Camps Board Dissolution Act 1999 (1999 No 141): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/141-childrens-health-camps-board-dissolution-act-1999.md)
 
-[Children, Young Persons, and Their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43453) (1999 No 116)
+[Children, Young Persons, and their Families (Trans-Tasman Transfer of Protection Orders and Proceedings) Amendment Act 1999](../1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md#DLM43453) (1999 No 116)
 
 Department of Child, Youth, and Family Services Act 1999 (1999 No 82): [sections 11(3)](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413), [13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416)
 
