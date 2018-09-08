@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 13 August 1996
 
@@ -9764,7 +9764,7 @@ The production by a fishery officer, honorary fishery officer, or examiner of a 
 
 #### 222 Examiners
 
-(1) The chief executive may appoint any person to be an examiner to assist in the enforcement and administration of [Part 10](#DLM394191), and of regulations referred to in that Part, by examining and verifying the keeping and contents of accounts, records, returns, and information required to be kept, or made, under that Part or regulations.
+(1) The chief executive may appoint any person to be an examiner to assist in the enforcement and administration of [Part 10](#DLM398370), and of regulations referred to in that Part, by examining and verifying the keeping and contents of accounts, records, returns, and information required to be kept, or made, under that Part or regulations.
 
 (2) Any appointment under subsection (1) may, but is not required to, be made under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
@@ -10592,11 +10592,14 @@ and those interests, rights, powers, or privileges may be determined without reg
 
 (6) No quota owned by any bank registered under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) is to be regarded as associated quota merely because the bank has in the ordinary course of its business as a financier become the owner of that quota.
 
+(7) No quota owned by any licensed NBDT (within the meaning of [section 4(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013) is to be regarded as associated quota merely because the licensed NBDT has in the ordinary course of its business as a financier become the owner of that quota.
+
 <details><summary>Amendment history</summary>
 
 - Section 255: substituted, on 1 October 2001, by [section 24](../2001/65-fisheries-amendment-act-2001.md#DLM112723) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 255(4): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 255(5): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Section 255(7): inserted, on 8 September 2018, by [section 55](../2018/27-statutes-amendment-act-2018.md#DLM7227129) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -18999,6 +19002,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27): [section 55](../2018/27-statutes-amendment-act-2018.md#DLM7227129)
+
 Statutes Repeal Act 2017 (2017 No 23): [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 12](../2016/104-statutes-amendment-act-2016.md#DLM6623803)
@@ -19111,7 +19116,7 @@ Maori Fisheries Act 2004 (2004 No 78): [section 214](../2004/78-maori-fisheries-
 
 [Fisheries Amendment Act 2004](../2004/6-fisheries-amendment-act-2004.md#DLM238658) (2004 No 6)
 
-[Fisheries (Sixth Schedule) Order 2004](../../../secondary-legislation/pco-drafted/2004/67-fisheries-schedule-6-order-2004.md#DLM249179) (SR 2004/67)
+[Fisheries (Schedule 6) Order 2004](../../../secondary-legislation/pco-drafted/2004/67-fisheries-schedule-6-order-2004.md#DLM249179) (SR 2004/67)
 
 Gambling Act 2003 (2003 No 51): [section 374](../2003/51-gambling-act-2003.md#DLM210735)
 
@@ -19155,7 +19160,7 @@ Hauraki Gulf Marine Park Act 2000 (2000 No 1): [section 12](../2000/1-hauraki-gu
 
 [Fisheries Act 1996 Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/380-fisheries-act-1996-commencement-order-1999.md#DLM302381) (SR 1999/380)
 
-[Fisheries Act 1996 Amendment Act (No 2) 1999](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41064) (1999 No 103)
+[Fisheries Act 1996 Amendment (No 2) 1999](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41064) (1999 No 103)
 
 [Fisheries Act 1996 Amendment Act 1999](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39248) (1999 No 101)
 
@@ -19171,7 +19176,7 @@ District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/
 
 [Fisheries (Remedial Issues) Amendment Act 1998](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427229) (1998 No 67)
 
-[Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424408) (1998 No 6)
+[Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424408) (1998 No 6)
 
 [Fisheries Act Commencement Order (No 2) 1997](../../../secondary-legislation/pco-drafted/1997/171-fisheries-act-commencement-order-no-2-1997.md#DLM238091) (SR 1997/171)
 
