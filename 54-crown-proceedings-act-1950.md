@@ -9,9 +9,9 @@ assent: "1950-11-22"
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 23 November 1950
 
@@ -462,49 +462,41 @@ Crown Proceedings Act 1947 s 24 (UK)
 
 #### 21 Recovery of debts due upon recognisance
 
-(1) Notwithstanding the foregoing provisions of this Act, where any person has entered into a recognisance to the Sovereign, and the recognisance is forfeited, and no other procedure is provided by any Act or rule of court for the estreat thereof, a Judge or District Court Judge of the court before which, or the Justice or Community Magistrate before whom, the same was forfeited may cause the recognisance to be estreated as hereinafter provided.
-
-(2) The Judge, District Court Judge, Justice, or Community Magistrate shall, by writing under his or her hand in [form 3](#DLM262424) of Schedule 3, or to the like effect, certify that the forfeiture has taken place, and shall deliver or send by post the said recognisance and writing to the Attorney-General, who, upon receipt thereof, shall cause a final judgment to be signed in the High Court for the amount of the recognisance, and a sum not exceeding $10 for costs.
-
-(3) Every such judgment may be in [form 4](#DLM262426) of Schedule 3, or to the like effect, and no appeal shall lie therefrom.
-
-1908 No 34 s 5
-
 <details><summary>Amendment history</summary>
 
-- Section 21(1): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 21(1): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 21(2): amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Section 21(2): amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 21(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 21: repealed, on 8 September 2018, by [section 33](../2018/27-statutes-amendment-act-2018.md#DLM7227094) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM261968"></a>
 
 #### 22 Barristers or solicitors may be appointed to act for Attorney-General in each district
 
-(1) The Governor-General may from time to time appoint for a district a person, being a barrister or solicitor of the High Court, to act in the district for which the person is appointed in the name and on behalf of the Attorney-General in all such matters as by [sections 20](#DLM261958) and [21](#DLM261962) of this Act are to be done by the Attorney-General.
+(1) The Governor-General may from time to time appoint for a district a person, being a barrister or solicitor of the High Court, to act in the district for which the person is appointed in the name and on behalf of the Attorney-General in all such matters as by [section 20](#DLM261958) of this Act are to be done by the Attorney-General.
 
-(2) On any such appointment being made and published in the *Gazette* and while the appointment remains in force—
+(2) On the appointment of a person being made and published in the *Gazette*, and while the appointment is in force,—
 
-- (a) all certificates under [section 20](#DLM261958) of fines imposed within the district for which the person is appointed shall be sent to him or her instead of to the Attorney-General, and he or she shall cause final judgment to be signed thereon in the form mentioned in that section:
-- (b) all recognisances forfeited within the district for which the person is appointed shall, together with the certificate mentioned in [section 21](#DLM261962), be sent to him or her, and he or she shall cause final judgment to be signed thereon on behalf of the Attorney-General in the form mentioned in that section.
+- (a) certificates under [section 20](#DLM261958) of fines imposed within the person’s district must be sent to the person instead of to the Attorney-General; and
+- (b) the person must cause final judgment to be signed in accordance with [section 20](#DLM261958).
 
 1908 No 34 s 6
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1): amended, on 8 September 2018, by [section 34(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227095) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 22(1): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 22(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 22(2): replaced, on 8 September 2018, by [section 34(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227095) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
 <a id="DLM261970"></a>
 
-#### 23 Judgments for fines and on recognisances may be vacated by High Court
+#### 23 Judgments for fines may be vacated by High Court
 
-Where final judgment has been signed under the provisions of [section 20](#DLM261958) or [section 21](#DLM261962), the High Court may order satisfaction to be entered upon the judgment, whether execution has been issued thereon or not:
+Where final judgment has been signed under the provisions of [section 20](#DLM261958), the High Court may order satisfaction to be entered upon the judgment, whether execution has been issued thereon or not:
 
 provided that such an order shall not be made except upon notice calling upon the Attorney-General to show cause; nor unless it is proved by affidavit to the satisfaction of the High Court either that the judgment has been satisfied, or that, according to equity and good conscience and the real merits and justice of the case, the defendant ought not to be required to satisfy the same.
 
@@ -512,7 +504,9 @@ provided that such an order shall not be made except upon notice calling upon th
 
 <details><summary>Amendment history</summary>
 
+- Section 23 heading: amended, on 8 September 2018, by [section 35(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227096) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 23 heading: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 23: amended, on 8 September 2018, by [section 35(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227096) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 23: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 23 proviso: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
@@ -532,15 +526,16 @@ provided that such an order shall not be made except upon notice calling upon th
 
 provided that, if the order provides for the payment of money, the court by which the order is made or any court to which an appeal against the order lies may direct that, pending an appeal or otherwise, payment of the money so payable, or any part thereof, shall be suspended, and (if the certificate has not been issued) may order any such directions to be inserted therein.
 
-(3) On receipt of any such certificate the Governor-General, without further appropriation than this section, may cause to be paid to the person therein named the amount payable by the Crown under the order, together with any costs allowed him or her by the court and the interest, if any, lawfully due thereon, and may also perform or give effect to the terms of the order so far as it is to be satisfied by the Crown.
+(3) On receipt of any such certificate the Governor-General may cause to be paid to the person therein named the amount payable by the Crown under the order, together with any costs allowed him or her by the court and the interest, if any, lawfully due thereon, and may also perform or give effect to the terms of the order so far as it is to be satisfied by the Crown.
 
-(4) The Minister of Finance shall, forthwith after the end of each financial year, cause to be prepared, in such form as he or she approves or directs, a statement showing all amounts paid under this section without appropriation other than this section; and shall, as soon as practicable, cause the statement (duly audited by the Auditor-General) to be laid before Parliament.
+(4) A department that has paid money under this section must include in its annual financial statements a statement showing the total of all amounts paid under this section in the relevant financial year.
 
 1908 No 34 ss 31, 32; Crown Proceedings Act 1947 s 25 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 24(4): amended, on 1 July 2001, pursuant to [section 52](../2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
+- Section 24(3): amended, on 8 September 2018, by [section 36(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227097) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24(4): replaced, on 8 September 2018, by [section 36(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227097) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -640,22 +635,21 @@ Crown Proceedings Act 1947 s 31 (UK)
 
 <a id="DLM261988"></a>
 
-#### 30 Rules of court
+#### 30 Rules about the Crown’s participation in civil proceedings, etc
 
-(1) Any power to make, alter, or revoke rules touching or regulating the practice and procedure of any court shall include power to make, alter, or revoke rules for the purpose of giving effect to the provisions of this Act, and any such rules may contain provisions to have effect in relation to any proceedings by or against the Crown in substitution for or by way of addition to any of the provisions of the rules applying to proceedings between subjects.
+A provision in another Act that empowers the making of rules about civil proceedings also empowers the making of rules for 1 or more of the following purposes:
 
-(2) Without prejudice to the generality of the foregoing provisions of this section, rules may be made with respect to the following matters:
+- (a) providing for the Crown’s participation in civil proceedings:
+- (b) in civil proceedings by the Crown for the recovery of taxes, duties, or penalties, providing that the defendant is not entitled to a set-off or counterclaim:
+- (c) in other civil proceedings by the Crown, providing that the defendant is not entitled to a set-off or counterclaim arising out of a right or claim to repayment in respect of any taxes, duties, or penalties:
+- (d) in civil proceedings by or against the Crown, providing that the defendant is not entitled, without the court’s leave, to a set-off or counterclaim if the subject matter of the set-off or counterclaim does not relate to the subject matter of the proceedings:
+- (e) providing that the Crown is not entitled to a set-off or counterclaim without the court’s leave.
 
-- (a) for providing for service outside New Zealand of process or notice thereof, in the case of proceedings by the Crown against persons, whether British subjects or not;
-- (b) for securing that where any civil proceedings are brought against the Crown in accordance with the provisions of this Act the plaintiff shall, before the Crown is required to take any steps in the proceedings, provide the Crown with such information as the Crown may reasonably require as to the circumstances in which it is alleged that the liability of the Crown has arisen and as to the departments and officers of the Crown concerned;
-- (c) for providing that in the case of proceedings against the Crown the plaintiff shall not enter judgment in default of appearance or pleading without the leave of the court to be obtained on an application of which notice has been given to the Crown;
-- (d) for excepting proceedings brought against the Crown from the operation of any rule of court providing for summary judgment without trial;
-- (e) for providing that a person shall not be entitled to avail himself or herself of any set-off or counterclaim in any proceedings by the Crown for the recovery of taxes, duties, or penalties, or to avail himself or herself in proceedings of any other nature by the Crown of any set-off or counterclaim arising out of a right or claim to repayment in respect of any taxes, duties, or penalties;
-- (f) for providing that a person shall not be entitled, without the leave of the court, to avail himself or herself of any set-off or counterclaim in any proceedings by the Crown if either the subject matter of the set-off or counterclaim does not relate to the government department or officer of the Crown in whose name the proceedings are brought, or the proceedings are brought in the name of the Attorney-General;
-- (g) for providing that the Crown, when sued in the name of a government department or of an officer of the Crown, shall not, without the leave of the court, be entitled to avail itself of any set-off or counterclaim if the subject matter thereof does not relate to that department or officer; and
-- (h) for providing that the Crown, when sued in the name of the Attorney-General, shall not be entitled to avail itself of any set-off or counterclaim without the leave of the court.
+<details><summary>Amendment history</summary>
 
-Crown Proceedings Act 1947 s 35 (UK)
+- Section 30: replaced, on 8 September 2018, by [section 37](../2018/27-statutes-amendment-act-2018.md#DLM7227098) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
 
 <a id="DLM261989"></a>
 
@@ -897,14 +891,9 @@ Dated at: \[*place, date*\]<br>Signature:<br>(Registrar)
 
 [s 21(2)](#DLM261962)
 
-This is to certify to the Attorney-General that, at the \[*specify*\] this day held at \[*place*\] the recognisances hereunto annexed were forfeited, and were there and then caused to be estreated.
-
-Given under my hand:<br>Date:<br>Signature:<br>(Judge, District Court Judge, Justice, *or* Community Magistrate)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form 3: amended, on 30 June 1998, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md) of the District Courts Amendment Act 1998 (1998 No 76).
-- Schedule 3 form 3: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
+- Schedule 3 form 3: repealed, on 8 September 2018, by [section 38](../2018/27-statutes-amendment-act-2018.md#DLM7227100) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -914,16 +903,9 @@ Given under my hand:<br>Date:<br>Signature:<br>(Judge, District Court Judge, Jus
 
 [s 21(3)](#DLM261962)
 
-In the High Court of New Zealand at \[*place*\].
-
-Be it remembered that the Attorney- (*or* Solicitor-) General has informed the court that at the \[*specify*\] held at \[*place*\] on \[*date*\], before \[*specify*\], the recognisance of one \[*specify*\], by which he or she acknowledged to owe to the Crown the sum of $\[*amount*\], was forfeited and estreated as by the said recognisance and the certificate of the said \[*specify*\] now filed of record appears. Therefore, on \[*date*\], it is adjudged by the court here that the Crown do recover against the said \[*name*\] the said sum of $\[*amount*\], and also the sum of $\[*amount*\] for costs, making together the sum of $\[*amount*\].
-
-Dated at: \[*place, date*\]<br>Signature:<br>(Registrar)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 form 4: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Schedule 3 form 4: amended, on 1 April 1973, by [section 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 (1972 No 130).
+- Schedule 3 form 4: repealed, on 8 September 2018, by [section 38](../2018/27-statutes-amendment-act-2018.md#DLM7227100) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -995,6 +977,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27): [Part 9](../2018/27-statutes-amendment-act-2018.md#DLM7227090)
+
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98): [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733)
@@ -1026,8 +1010,6 @@ Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcar
 Trade Marks Act 2002 (2002 No 49): [section 201](../2002/49-trade-marks-act-2002.md#DLM165256)
 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
-
-Public Audit Act 2001 (2001 No 10): [section 52](../2001/10-public-audit-act-2001.md#DLM88956)
 
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
 
