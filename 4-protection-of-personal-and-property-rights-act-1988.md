@@ -9,9 +9,9 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 12 March 1988
 
@@ -1303,7 +1303,7 @@ shall be a charge upon the property, but so that no right of sale during the lif
 - (a) may be determined in accordance with regulations made under this Act; and
 - (b) are payable out of public money appropriated by Parliament for the purpose.
 
-(6) An invoice rendered by a lawyer appointed under this section for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+(6) An invoice for fees and expenses submitted for payment by a lawyer appointed under this section must be given to a Registrar of the court, and the Registrar processing the invoice may decide to adjust the amount of the invoice.
 
 (7) If the lawyer is dissatisfied with the decision of the Registrar as to the amount of the invoice, the lawyer may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision; and the Judge may make such order varying or confirming the decision as the Judge considers fair and reasonable.
 
@@ -1322,7 +1322,7 @@ shall be a charge upon the property, but so that no right of sale during the lif
 - Section 65(5): substituted, on 1 July 1994, by section 7 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
 - Section 65(5): amended, on 31 March 2014, by [section 4(4)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(5)(b): substituted, on 3 June 1998, by [section 2](../1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md#DLM426829) of the Protection of Personal and Property Rights Amendment Act 1998 (1998 No 58).
-- Section 65(6): replaced, on 31 March 2014, by [section 4(5)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 65(6): replaced, on 8 September 2018, by [section 78](../2018/27-statutes-amendment-act-2018.md#DLM7227169) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 65(7): amended, on 31 March 2014, by [section 4(2)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 - Section 65(7): amended, on 31 March 2014, by [section 4(6)](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617508) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
 
@@ -1349,10 +1349,10 @@ In any proceedings under this Act, a court may—
 
 (1) The fees and expenses of any lawyer appointed under [section 65A](#DLM6027518) must—
 
-- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by a Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
-(2) An invoice rendered by a lawyer appointed under [section 65A](#DLM6027518) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+(2) An invoice for fees and expenses submitted for payment by a lawyer appointed under [section 65A](#DLM6027518) must be given to a Registrar of the court, and the Registrar processing the invoice may decide to adjust the amount of the invoice.
 
 (3) A lawyer who is dissatisfied with the decision of the Registrar as to the amount of the invoice may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision, and the Judge may on the application make any order varying or confirming the decision that the Judge considers fair and reasonable.
 
@@ -1361,7 +1361,9 @@ In any proceedings under this Act, a court may—
 <details><summary>Amendment history</summary>
 
 - Section 65B: inserted, on 31 March 2014, by [section 5](../2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md#DLM5617509) of the Protection of Personal and Property Rights Amendment Act 2013 (2013 No 83).
+- Section 65B(1)(a): amended, on 8 September 2018, by [section 79(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227170) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 65B(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 65B(2): replaced, on 8 September 2018, by [section 79(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227170) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 65B(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -3293,11 +3295,15 @@ Pursuant to section 91(1) of the Protection of Personal and Property Rights Act 
 
 **Order**
 
+<a id="LMS84089"></a>
+
 #### 1 Title and commencement
 
 (1) This order may be cited as the [Protection of Personal and Property Rights (Incapacitated Person in Australia or Great Britain) Order 1989](../../../secondary-legislation/pco-drafted/1989/378-protection-of-personal-and-property-rights-incapacitated-person-in-australia-or.md#DLM133968).
 
 (2) This order shall come into force on 1 January 1990.
+
+<a id="LMS84090"></a>
 
 #### 2 Powers of Public Trust as to property in New Zealand of incapacitated person in Australia or Great Britain
 
@@ -3331,6 +3337,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 25](../2018/27-statutes-amendment-act-2018.md#DLM7227166)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
