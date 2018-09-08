@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 8 September 2018
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -49,7 +49,7 @@ Title
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): this Act brought into force, on 14 February 1978, by the [Higher Salaries Commission Act Commencement Order 1978](../../../secondary-legislation/pco-drafted/1978/18-higher-salaries-commission-act-commencement-order-1978.md#DLM60004) (SR 1978/18).
+- Section 1(2): this Act brought into force, on 14 February 1978, by [clause 2](../../../secondary-legislation/pco-drafted/1978/18-higher-salaries-commission-act-commencement-order-1978.md#DLM60009) of the Higher Salaries Commission Act Commencement Order 1978 (SR 1978/18).
 - Section 1(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 </details>
@@ -424,7 +424,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 - (c) the Chief Judge of the Employment Court and the other Judges of the Employment Court; and
 - (d) the Chief Judge and the Deputy Chief Judge of the Maori Land Court and the other Judges of the Maori Land Court; and
 - (e) the Associate Judges of the High Court; and
-- (f) the chief coroner and the other coroners (other than a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge).
+- (f) the chief coroner, the deputy chief coroner, and the other coroners (other than a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge).
 
 (2) The Authority shall have the function of considering and making determinations with respect to—
 
@@ -458,6 +458,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 - Section 12B(1)(b): amended, on 2 September 1996, pursuant to [section 6(2)(b)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 12B(1)(ba): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
 - Section 12B(1)(e): replaced, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 12B(1)(f): amended, on 8 September 2018, by [section 29(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227085) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 12B(1)(f): inserted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 12B(1)(f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 12B(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
@@ -1379,6 +1380,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [section 29](../2018/27-statutes-amendment-act-2018.md#DLM7227085)
 
 Intelligence and Security Act 2017 (2017 No 10): [sections 326](../2017/10-intelligence-and-security-act-2017.md#DLM7119093), [335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
