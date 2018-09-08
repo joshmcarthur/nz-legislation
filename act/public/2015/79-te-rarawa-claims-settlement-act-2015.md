@@ -9,9 +9,9 @@ assent: "2015-09-22"
 
 # Te Rarawa Claims Settlement Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/79/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/79-te-rarawa-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/79/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 8 September 2018
 
 **Former title:** Te Hiku Claims Settlement Bill
 
@@ -1113,7 +1113,7 @@ The fee simple estate in 12 Waiotehue Road vests in the trustees.
 
 #### 48 Mai i Ngāpae ki Waimoho
 
-(1) Any part of Beach site C that is a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609)ceases to be a conservation area under that Act.
+(1) Any part of Beach site C that is a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) ceases to be a conservation area under that Act.
 
 (2) Any part of Beach site C that is Crown forest land under the [Crown Forest Assets Act 1989](../1989/99-crown-forest-assets-act-1989.md#DLM191768) ceases to be Crown forest land under that Act.
 
@@ -2905,17 +2905,17 @@ In this subpart,—
 
 (1) The Minister must, not later than the settlement date, appoint the trustees to be an advisory committee under [section 21(1)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366868) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995.
 
-(2) The purpose of the Te Rarawa fisheries advisory committee is to advise the Minister on the utilisation of fish, aquatic life, and seaweed managed under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), while also ensuring the sustainability of those resources in—
-
-- (a) the fisheries protocol area; and
-- (b) the fisheries protocol areas provided for by—
-  - (i) [section 128](76-ngati-kuri-claims-settlement-act-2015.md#DLM6056321) of the Ngāti Kuri Claims Settlement Act 2015; and
-  - (ii) [section 130](77-te-aupouri-claims-settlement-act-2015.md#DLM6576748) of the Te Aupouri Claims Settlement Act 2015; and
-  - (iii) [section 125](78-ngaitakoto-claims-settlement-act-2015.md#DLM6578744) of the NgāiTakoto Claims Settlement Act 2015.
+(2) The purpose of the Te Rarawa fisheries advisory committee is to advise the Minister on the utilisation of fish, aquatic life, and seaweed managed under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), while also ensuring the sustainability of those resources in the fisheries protocol area.
 
 (3) The Minister must consider any advice given by the Te Rarawa fisheries advisory committee.
 
 (4) In considering any advice, the Minister must recognise and provide for the customary, non-commercial interests of Te Rarawa.
+
+<details><summary>Amendment history</summary>
+
+- Section 143(2): replaced, on 8 September 2018, by [section 95](../2018/27-statutes-amendment-act-2018.md#DLM7227227) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
 
 ### Joint fisheries advisory committee
 
@@ -2927,7 +2927,13 @@ In this subpart,—
 
 (2) Each Te Hiku o Te Ika iwi governance entity must appoint 1 person to be a member of the committee.
 
-(3) The purpose of the joint fisheries advisory committee is to advise the Minister on the utilisation of fish, aquatic life, and seaweed managed under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), while also ensuring the sustainability of those resources in the fisheries protocol area.
+(3) The purpose of the joint fisheries advisory committee is to advise the Minister on the utilisation of fish, aquatic life, and seaweed managed under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), while also ensuring the sustainability of those resources in—
+
+- (a) the fisheries protocol area; and
+- (b) the fisheries protocol areas provided for by—
+  - (i) [section 128](76-ngati-kuri-claims-settlement-act-2015.md#DLM6056321) of the Ngāti Kuri Claims Settlement Act 2015; and
+  - (ii) [section 130](77-te-aupouri-claims-settlement-act-2015.md#DLM6576748) of the Te Aupouri Claims Settlement Act 2015; and
+  - (iii) [section 125](78-ngaitakoto-claims-settlement-act-2015.md#DLM6578744) of the NgāiTakoto Claims Settlement Act 2015.
 
 (4) The Minister must consider any advice given by the joint fisheries advisory committee.
 
@@ -2940,6 +2946,12 @@ In this subpart,—
 **exclusive economic zone** has the meaning given in [section 4(1)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955436) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
 **quota management area** has the meaning given in [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Section 144(3): replaced, on 8 September 2018, by [section 96](../2018/27-statutes-amendment-act-2018.md#DLM7227228) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
 
 <a id="DLM6577881"></a>
 
@@ -5436,6 +5448,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 29](../2018/27-statutes-amendment-act-2018.md#DLM7227224)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
