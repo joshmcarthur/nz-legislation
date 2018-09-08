@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 26 August 1993
 
@@ -2435,7 +2435,7 @@ An issuing officer (within the meaning of [section 3](../2012/24-search-and-surv
 
 #### 109A Search warrants from District Court Judges for offences against sections 126 and 131A
 
-(1) An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, issue a search warrant if satisfied—
+(1) A District Court Judge may, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012, issue a search warrant if satisfied—
 
 - (a) that there are reasonable grounds for believing that there is in or on any place or thing—
   - (i) a publication that there are reasonable grounds to believe is being so dealt with as to constitute an offence against [section 126](#DLM314154) (offences involving knowledge in relation to restricted publications); or
@@ -2453,7 +2453,7 @@ An issuing officer (within the meaning of [section 3](../2012/24-search-and-surv
 <details><summary>Amendment history</summary>
 
 - Section 109A: inserted, on 22 February 2005, by [section 23(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Section 109A(1): amended, on 1 October 2012, by [section 242(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136976) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 109A(1): amended, on 8 September 2018, by [section 52](../2018/27-statutes-amendment-act-2018.md#DLM7227124) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -2461,7 +2461,7 @@ An issuing officer (within the meaning of [section 3](../2012/24-search-and-surv
 
 #### 109B Search warrants from Registrars, etc, for offences against section 126 or section 131A
 
-An issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, issue a search warrant if satisfied—
+A person who is authorised to act as an issuing officer under [section 108](../2012/24-search-and-surveillance-act-2012.md#DLM2136800) of the Search and Surveillance Act 2012 may, on an application made in the manner provided in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of that Act, issue a search warrant if satisfied—
 
 - (a) that, in the particular case,—
   - (i) that all reasonable efforts have been made to obtain a warrant under [section 109A](#DLM313899); but
@@ -2476,6 +2476,7 @@ An issuing officer (within the meaning of [section 3](../2012/24-search-and-surv
 <details><summary>Amendment history</summary>
 
 - Section 109B: inserted, on 22 February 2005, by [section 23(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333288) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 109B: amended, on 8 September 2018, by [section 53](../2018/27-statutes-amendment-act-2018.md#DLM7227125) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 109B: amended, on 1 October 2012, by [section 242(3)](../2012/24-search-and-surveillance-act-2012.md#DLM2136976) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
@@ -4489,6 +4490,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27): [Part 15](../2018/27-statutes-amendment-act-2018.md#DLM7227121)
+
 [Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7029800) (2017 No 43)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -4525,7 +4528,7 @@ Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmca
 
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
 
-[Films, Videos, and Publications Classifications Amendment Act 1998](../1998/45-films-videos-and-publications-classification-amendment-act-1998.md#DLM426601) (1998 No 45)
+[Films, Videos, and Publications Classification Amendment Act 1998](../1998/45-films-videos-and-publications-classification-amendment-act-1998.md#DLM426601) (1998 No 45)
 
 Crimes Amendment Act (No 2) 1997 (1997 No 93): [section 25](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418033)
 
