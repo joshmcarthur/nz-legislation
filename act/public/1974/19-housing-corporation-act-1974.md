@@ -9,9 +9,9 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2016
+**Version as at:** 8 September 2018
 
 **Assent:** 29 June 1974
 
@@ -96,8 +96,6 @@ In this Act, unless the context otherwise requires,—
 
 **solicitor** means a person who is duly enrolled as a barrister and solicitor under or by virtue of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) and who holds a current practising certificate as a barrister and solicitor under that Act
 
-**State Services Commissioner** means the State Services Commissioner appointed under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
-
 **statement of intent** means a statement of intent under [section 139](../2004/115-crown-entities-act-2004.md#DLM330540) of the Crown Entities Act 2004
 
 **statement of performance expectations** means a statement of performance expectations under [section 149C](../2004/115-crown-entities-act-2004.md#DLM6176675) of the Crown Entities Act 2004
@@ -129,7 +127,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **property**: amended, on 8 August 1991, by section 2(2) of the Housing Corporation Amendment Act 1991 (1991 No 91).
 - Section 2 **security**: inserted, on 8 August 1991, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) of the Housing Corporation Amendment Act 1991 (1991 No 91).
 - Section 2 **solicitor**: replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 2 **State Services Commissioner**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 2 **State Services Commissioner**: repealed, on 8 September 2018, by [section 59](../2018/27-statutes-amendment-act-2018.md#DLM7227137) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 2 **statement of intent**: inserted, on 1 July 2001, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2 **statement of intent**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **statement of performance expectations**: inserted, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
@@ -2991,6 +2989,8 @@ A transferred employee is not entitled to receive compensation for redundancy, o
 
 see section 1
 
+<a id="LMS83914"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Housing Corporation Amendment Act 1992, and shall be read together with and deemed part of the Housing Corporation Act 1974 (hereinafter referred to as the “principal Act”).
@@ -3003,17 +3003,23 @@ see section 1
 
 (5) Section 16 shall be deemed to have come into force on 1 July 1992.
 
+<a id="LMS83915"></a>
+
 #### 9 Section empowering Corporation to make loans for industry and other purposes repealed
 
 (1) *Amendment(s) incorporated in the Act(s)*.
 
 (2) Notwithstanding its repeal by subsection (1), section 22 of the principal Act shall continue to apply in relation to any loan made by the Corporation before the commencement of this section.
 
+<a id="LMS83916"></a>
+
 #### 10 Section empowering Corporation to give guarantees and indemnities repealed
 
 (1) *Amendment(s) incorporated in the Act(s)*.
 
 (2) Notwithstanding its repeal by subsection (1), section 23 of the principal Act shall continue to apply in relation to any guarantee or indemnity given by the Corporation before the commencement of this section.
+
+<a id="LMS83917"></a>
 
 #### 11 Section relating to guarantees and indemnities under Residential Tenancies Act 1986 repealed
 
@@ -3036,6 +3042,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [section 59](../2018/27-statutes-amendment-act-2018.md#DLM7227137)
 
 [Housing Corporation (Social Housing Reform) Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) (2016 No 4)
 
