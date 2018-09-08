@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2018
+**Version as at:** 8 September 2018
 
 **Assent:** 29 August 2006
 
@@ -363,12 +363,14 @@ In this Act, unless the context otherwise requires,—
 (1) In this Act, **coroner** means a person appointed under [section 103](#DLM377850) and, except as provided in this section, includes—
 
 - (a) the chief coroner; and
+- (ab) the deputy chief coroner; and
 - (b) a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge; and
 - (c) a relief coroner.
 
 (2) In the following sections, **coroner** does not include the chief coroner:
 
 - (a) [section 105(2)](#DLM377856) (appointment of chief coroner):
+- (ab) [section 105A(1)](#DLM6907534) (deputy chief coroner):
 - (b) [section 106](#DLM377857) (acting chief coroner):
 - (c) *\[Repealed\]*
 - (d) [sections 105(5)](#DLM377856) and [110(4)](#DLM377862) (resignation as chief coroner but not as coroner):
@@ -391,7 +393,9 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1)(ab): inserted, on 8 September 2018, by [section 27(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227082) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 10(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 10(2)(ab): inserted, on 8 September 2018, by [section 27(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227082) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 10(2)(c): repealed, on 21 July 2016, by [section 8](../2016/29-coroners-amendment-act-2016.md#DLM6223451) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 10(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(4)(c): repealed, on 21 July 2016, by [section 8](../2016/29-coroners-amendment-act-2016.md#DLM6223451) of the Coroners Amendment Act 2016 (2016 No 29).
@@ -2542,7 +2546,7 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 #### 110 Salaries and allowances
 
-(1) There must be paid to coroners (including the chief coroner and any relief coroners), out of public money, without further authority than this section,—
+(1) There must be paid to coroners (including the chief coroner, the deputy chief coroner, and any relief coroners), out of public money, without further authority than this section,—
 
 - (a) salaries at the rates from time to time determined by the Remuneration Authority; and
 - (b) the allowances from time to time determined by the Remuneration Authority; and
@@ -2554,7 +2558,9 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 (4) If the chief coroner ceases to hold that office but continues to hold office as a coroner, his or her salary and allowances may be reduced by the amount of any salary or allowances he or she received solely because of being the chief coroner.
 
-(5) For the purposes of subsection (2), the payment of salary and allowances on a pro-rata basis under subsection (3) or the payment of reduced salary and allowances under subsection (4) is not a diminution in salary.
+(4A) If the deputy chief coroner ceases to hold that office but continues to hold office as a coroner, his or her salary and allowances may be reduced by the amount of any salary or allowances he or she received solely because of being the deputy chief coroner.
+
+(5) For the purposes of subsection (2), the payment of salary and allowances on a pro-rata basis under subsection (3) or the payment of reduced salary and allowances under subsection (4) or (4A) is not a diminution in salary.
 
 (6) Nothing in this section applies to a person who (under [section 22(a)](../2016/49-district-court-act-2016.md#DLM6942299) of the District Court Act 2016) is a coroner by virtue of holding office as a District Court Judge.
 
@@ -2562,6 +2568,9 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 <details><summary>Amendment history</summary>
 
+- Section 110(1): amended, on 8 September 2018, by [section 28(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227083) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 110(4A): inserted, on 8 September 2018, by [section 28(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227083) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 110(5): amended, on 8 September 2018, by [section 28(3)](../2018/27-statutes-amendment-act-2018.md#DLM7227083) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 110(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -3526,7 +3535,7 @@ The references in [sections 103(2)](#DLM377850) and [104(2)](#DLM377853) to peop
 
 2007-07-01
 
-Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004
+[Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552)
 
 <a id="DLM1434210"></a>
 
@@ -3768,6 +3777,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 7](../2018/27-statutes-amendment-act-2018.md#DLM7227078)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
