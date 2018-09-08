@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2018-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 August 2018
+**Version as at:** 8 September 2018
 
 **Assent:** 21 January 1981
 
@@ -3927,7 +3927,7 @@ A minor may bring and continue or defend any proceedings under this Act, and an 
 
 <details><summary>Amendment history</summary>
 
-- Section 160(1): amended, on 1 March 2017, by [section 261](161-family-courts-act-1980.md#DLM42253) of the District Court Act 2016 (2016 No 49).
+- Section 160(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 160(1): amended, on 31 March 2014, by [section 7](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617022) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 160(1): amended, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
 - Section 160(1): amended, on 1 February 2002, by [section 15](../2001/7-family-proceedings-amendment-act-2001.md#DLM88181) of the Family Proceedings Amendment Act 2001 (2001 No 7).
@@ -3982,10 +3982,10 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 (1) The fees and expenses of a lawyer appointed under [section 162](#DLM41840) or [162A](#DLM6029205) must—
 
-- (a) be determined in accordance with regulations made under [section 16D](161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under [section 16D](161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by a Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
-(2) An invoice rendered by a lawyer appointed under [section 162](#DLM41840) or [162A](#DLM6029205) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+(2) An invoice for fees and expenses submitted for payment by a lawyer appointed under [section 162](#DLM41840) or [162A](#DLM6029205) must be given to a Registrar of the court, and the Registrar processing the invoice may decide to adjust the amount of the invoice.
 
 (3) A lawyer who is dissatisfied with the decision of the Registrar as to the amount of the invoice may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision, and the Judge may on the application make any order varying or confirming the decision that the Judge considers fair and reasonable.
 
@@ -3999,7 +3999,9 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 162B: inserted, on 31 March 2014, by [section 8](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617023) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
-- Section 162B(1)(a): amended, on 1 March 2017, by [section 261](161-family-courts-act-1980.md#DLM42253) of the District Court Act 2016 (2016 No 49).
+- Section 162B(1)(a): amended, on 8 September 2018, by [section 50(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227120) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 162B(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 162B(2): replaced, on 8 September 2018, by [section 50(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227120) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -4946,6 +4948,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27): [section 50](../2018/27-statutes-amendment-act-2018.md#DLM7227120)
+
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [section 34](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS26389)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
@@ -4976,9 +4980,9 @@ District Courts Amendment Act 2002 (2002 No 63): [section 4](https://github.com/
 
 Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529)
 
-Family Proceedings Amendment Act 2001 (2001 No 7)
+[Family Proceedings Amendment Act 2001](../2001/7-family-proceedings-amendment-act-2001.md#DLM88142) (2001 No 7)
 
-Family Proceedings Amendment Act 2000 (2000 No 66)
+[Family Proceedings Amendment Act 2000](../2000/66-family-proceedings-amendment-act-2000.md#DLM76855) (2000 No 66)
 
 Family Courts Amendment Act 2000 (2000 No 65): [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831)
 
@@ -4990,7 +4994,7 @@ Employment Services and Income Support (Integrated Administration) Act 1998 (199
 
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
 
-Family Proceedings Amendment Act 1997 (1997 No 66)
+[Family Proceedings Amendment Act 1997](../1997/66-family-proceedings-amendment-act-1997.md#DLM411750) (1997 No 66)
 
 Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
@@ -5010,7 +5014,7 @@ Protection of Personal and Property Rights Act 1988 (1988 No 4): [section 113](.
 
 Family Proceedings Amendment Act 1986 (1986 No 88)
 
-Family Proceedings Act (United Nations Convention) Commencement Order 1986 (SR 1986/9)
+[Family Proceedings Act (United Nations Convention) Commencement Order 1986](../../../secondary-legislation/pco-drafted/1986/9-family-proceedings-act-united-nations-convention-commencement-order-1986.md#DLM103979) (SR 1986/9)
 
 Family Proceedings Amendment Act (No 2) 1985 (1985 No 85)
 
