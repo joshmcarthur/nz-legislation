@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 5 May 2002
 
@@ -39,7 +39,7 @@ This Act is the Parole Act 2002.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act (except section 99) brought into force, on 30 June 2002, by the [Parole Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131762) (SR 2002/177).
+- Section 2(1): this Act (except section 99) brought into force, on 30 June 2002, by [clause 2](../../../secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md#DLM131767) of the Parole Act Commencement Order 2002 (SR 2002/177).
 
 </details>
 
@@ -113,6 +113,8 @@ The purpose of this Act is to reform the law relating to the release from detent
 **intensive monitoring condition** means the special condition described in [section 107IAC(2)](#DLM6366607)
 
 **interim recall order** means an interim recall order made under [section 62](#DLM138885)
+
+**interim supervision order** means an order made under [section 107FA](#DLM6366464)
 
 **key date**, in relation to a sentence of imprisonment, means the start date, sentence expiry date, and release date of the sentence
 
@@ -209,6 +211,7 @@ The purpose of this Act is to reform the law relating to the release from detent
 - Section 4(1) **extended supervision order**: inserted, on 7 July 2004, by [section 3](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304067) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 4(1) **home detention**: repealed, on 1 October 2007, by [section 4(4)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) **intensive monitoring condition**: inserted, on 12 December 2014, by [section 4](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323700) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 4(1) **interim supervision order**: inserted, on 8 September 2018, by [section 68](../2018/27-statutes-amendment-act-2018.md#DLM7227151) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 4(1) **medical laboratory technologist**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **medical officer**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **medical practitioner**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
@@ -796,7 +799,7 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 (6) Only a medical practitioner or medical officer may collect a blood sample from an offender under this section.
 
-(7) In this section and in [sections 16C to 16E](#DLM7254357) and [71A](#DLM7255732), **authorised person** means a person who is—
+(7) In this section and in [sections 16C to 16E](#DLM7254357) and [71A](#DLM7255770), **authorised person** means a person who is—
 
 - (a) a constable; or
 - (b) an employee of the Department of Corrections authorised by the chief executive of that department to require offenders to undergo testing, or submit to continuous monitoring, under this section.
@@ -2696,13 +2699,14 @@ If no interim recall order is made following a recall application, the Board mus
 
 (1) Any constable may arrest, without a warrant, an offender whom the constable has reasonable grounds to believe is unlawfully at large.
 
-(2) Any constable or any probation officer may arrest, without a warrant, an offender whom the constable or officer has reasonable grounds to believe has breached any of his or her release condition or conditions of an extended supervision order.
+(2) Any constable or any probation officer may arrest, without a warrant, an offender whom the constable or officer has reasonable grounds to believe has breached any of his or her release condition or conditions of an extended supervision order or interim supervision order.
 
 1985 No 120 [s 107H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 73(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 73(2): amended, on 8 September 2018, by [section 69](../2018/27-statutes-amendment-act-2018.md#LMS39023) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 73(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 73(2): amended, on 1 October 2007, by [section 47](../2007/28-parole-amendment-act-2007.md#DLM411414) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 73(2): amended, on 7 July 2004, by [section 9](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304076) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
@@ -3461,7 +3465,7 @@ This Part—
 
 (2) In this Part, an offence against any of the following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) is a **relevant sexual offence**:
 
-- (a) [section 128B(1)](../1961/43-crimes-act-1961.md#DLM329051) (sexual violation):
+- (a) [section 128B(1)](../1961/43-crimes-act-1961.md#DLM329064) (sexual violation):
 - (b) [section 129(1)](../1961/43-crimes-act-1961.md#DLM329070) (attempted sexual violation):
 - (c) [section 129(2)](../1961/43-crimes-act-1961.md#DLM329070) (assault with intent to commit sexual violation):
 - (d) [section 129A(1](../1961/43-crimes-act-1961.md#DLM329075)) (sexual connection with consent induced by certain threats):
@@ -3480,10 +3484,10 @@ This Part—
 - (q) [section 144C(1)](../1961/43-crimes-act-1961.md#DLM329270) (organising or promoting child sex tours):
 - (r) [section 208](../1961/43-crimes-act-1961.md#DLM329771) (abduction for purposes of marriage or sexual connection).
 
-(2A) In this Part, an offence against any of the following sections of the [Crimes Act 196](../1961/43-crimes-act-1961.md#DLM327381)1 is a **relevant violent offence**:
+(2A) In this Part, an offence against any of the following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) is a **relevant violent offence**:
 
 - (a) [section 172(1)](../1961/43-crimes-act-1961.md#DLM329320) (murder):
-- (b) [section 17](../1961/43-crimes-act-1961.md#DLM329322)3 (attempt to murder):
+- (b) [section 173](../1961/43-crimes-act-1961.md#DLM329322)(attempt to murder):
 - (c) [section 174](../1961/43-crimes-act-1961.md#DLM329325) (counselling or attempting to procure murder):
 - (d) [section 176](../1961/43-crimes-act-1961.md#DLM329328) (accessory after the fact to murder):
 - (e) [section 177](../1961/43-crimes-act-1961.md#DLM329329) (manslaughter):
@@ -3641,7 +3645,7 @@ In this Part, **sentencing court**, in relation to an offender, means the High C
 
 (2) The sentencing court may, on application by the chief executive, order that, until the application for an extended supervision order is finally determined, the offender is subject to the supervision conditions specified in the order.
 
-(3) When the court makes an order under subsection (2) (an **interim supervision order**), it may impose any of the standard conditions that are (under [section 107JA](#DLM139637)), or special conditions that may be (under [section 107K](#DLM139638)), imposed under an extended supervision order.
+(3) When the court makes an interim supervision order, it may impose any of the standard conditions that are (under [section 107JA](#DLM139637)), or special conditions that may be (under [section 107K](#DLM139638)), imposed under an extended supervision order.
 
 (4) If, under an interim supervision order, the court imposes an intensive monitoring condition or residential restrictions, the period for which the interim supervision order is in force is not to be taken into account for the purpose of the limits specified in [section 107K(3)(b) and (ba)](#DLM139638).
 
@@ -3652,6 +3656,7 @@ In this Part, **sentencing court**, in relation to an offender, means the High C
 <details><summary>Amendment history</summary>
 
 - Section 107FA: inserted, on 12 December 2014, by [section 12](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323703) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107FA(3): amended, on 8 September 2018, by [section 70](../2018/27-statutes-amendment-act-2018.md#DLM7227154) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -4249,7 +4254,7 @@ Biometric information collected under [section 107JA(1)(eb)](#DLM139637) may onl
 
 #### 107R Appeals against decisions of sentencing court
 
-(1) An appeal against a decision or order made by the sentencing court under [section 107I,](#DLM139630) [107IAC](#DLM6366607), [107M](#DLM139644), or [107RA](#DLM139657) may be made by the offender to whom the decision or order relates or by the chief executive.
+(1) An appeal against a decision or order made by the sentencing court under [section 107I,](#DLM139630) [107IAC](#DLM6366607), [107M](#DLM139644), or [107RA](#DLM6366651) may be made by the offender to whom the decision or order relates or by the chief executive.
 
 (2) Every appeal must be to the Court of Appeal, and [Part 6](../2011/81-criminal-procedure-act-2011.md#DLM3360366) of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications, and subject to [section 107H](#DLM139628) of this Act, as if the appeal were an appeal against sentence.
 
@@ -4355,13 +4360,15 @@ Biometric information collected under [section 107JA(1)(eb)](#DLM139637) may onl
 
 <a id="DLM139663"></a>
 
-#### 107T Offence to breach extended supervision order
+#### 107T Offence to breach extended supervision order or interim supervision order
 
-An offender who is subject to an extended supervision order and who breaches, without reasonable excuse, any conditions attaching to that order commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years.
+An offender who is subject to an extended supervision order or interim supervision order and who breaches, without reasonable excuse, any conditions attaching to that order commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years.
 
 <details><summary>Amendment history</summary>
 
 - Section 107T: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107T heading: amended, on 8 September 2018, by [section 71(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227156) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 107T: amended, on 8 September 2018, by [section 71(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227156) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 107T: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4410,7 +4417,7 @@ The Governor-General may from time to time, by Order in Council, make rules regu
 
 #### 107V Additional victim notification
 
-The chief executive must notify every victim of an offender who is subject to an extended supervision order if any of the following occurs:
+The chief executive must notify every victim of an offender who is subject to an extended supervision order or interim supervision order if any of the following occurs:
 
 - (a) the offender is convicted of an offence against [section 107T](#DLM139663):
 - (b) the offender's extended supervision order expires:
@@ -4419,6 +4426,7 @@ The chief executive must notify every victim of an offender who is subject to an
 <details><summary>Amendment history</summary>
 
 - Section 107V: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 107V: amended, on 8 September 2018, by [section 72](../2018/27-statutes-amendment-act-2018.md#DLM7227157) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -4581,7 +4589,7 @@ For the purposes of [section 6(a)](https://github.com/joshmcarthur/nz-legislatio
 - Section 109(1)(e)(i): amended, on 1 October 2007, by [section 66(3)](../2007/28-parole-amendment-act-2007.md#DLM411438) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 109(1)(e)(ia): inserted, on 7 July 2004, by [section 12(1)](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304522) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 109(1)(e)(ii): amended, on 1 October 2007, by [section 66(4)](../2007/28-parole-amendment-act-2007.md#DLM411438) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 109(1)(ga): inserted, on 7 July 2004, by section [12(2)](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304522) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 109(1)(ga): inserted, on 7 July 2004, by [section 12(2)](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304522) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 109(2)(d): amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 
 </details>
@@ -5095,9 +5103,13 @@ In this schedule,—
 
 see section 2
 
+<a id="LMS84210"></a>
+
 #### 1 Title
 
 This Act is the [Parole Amendment Act 2007](../2007/28-parole-amendment-act-2007.md#DLM411030).
+
+<a id="LMS84211"></a>
 
 #### 2 Commencement
 
@@ -5105,9 +5117,11 @@ This Act comes into force on a day to be appointed by the Governor-General by Or
 
 <details><summary>Amendment history</summary>
 
-- Section 2: this Act (except sections 4(1), (3), (7), 16, 48, 49, and 67) brought into force, on 1 October 2007, by the [Parole Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/256-parole-amendment-act-2007-commencement-order-2007.md#DLM972250) (SR 2007/256).
+- Section 2: this Act (except sections 4(1), (3), (7), 16, 48, 49, and 67) brought into force, on 1 October 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/256-parole-amendment-act-2007-commencement-order-2007.md#DLM972257) of the Parole Amendment Act 2007 Commencement Order 2007 (SR 2007/256).
 
 </details>
+
+<a id="LMS84212"></a>
 
 #### 72 Transitional provisions relating to home detention
 
@@ -5137,9 +5151,13 @@ This Act comes into force on a day to be appointed by the Governor-General by Or
 
 (4) To avoid doubt, nothing in this section prevents the application, in respect of a specified application or a specified offender, of sections 7(2)(b), 13(5A), 13AA to 13AE, 60(2A), 61(c), 67(2), 117(3), and 118A to 118D of the principal Act as amended or inserted by this Act.
 
+<a id="LMS84213"></a>
+
 #### 73 Transitional provisions relating to hearings
 
 Sections 44, 47, and 49 of the principal Act, as in force immediately before the commencement of this section, continue to apply to any matter that relates to a hearing in respect of which the Board has, before that commencement, given 1 or more notices under section 43(2) of the principal Act.
+
+<a id="LMS84214"></a>
 
 #### 74 Transitional provision relating to extended supervision order
 
@@ -5162,6 +5180,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 22](../2018/27-statutes-amendment-act-2018.md#DLM7227148)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [sections 50–54](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887964)
 
