@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 8 September 2018
 
 **Assent:** 17 October 2016
 
@@ -3427,14 +3427,21 @@ If a person expects to be sued by 2 or more persons making adverse claims to the
 
 (2) If this section applies,—
 
-- (a) any constable or officer of the court, with or without the assistance of any other person, may, by order of a Judge, take the person into custody and detain him or her until the rising of the court; and
-- (b) a Judge may, if he or she thinks fit, sentence the person to—
+- (a) any constable or officer of the court, with or without the assistance of any other person, may, by order of a judicial officer, take the person into custody and detain him or her until the rising of the court; and
+- (b) a judicial officer may, if he or she thinks fit, sentence the person to—
   - (i) imprisonment for a period not exceeding 3 months; or
   - (ii) a fine not exceeding $1,000 for each offence.
 
 (3) Nothing in this section limits or affects any power or authority of the court to punish any person for contempt of court in any case to which this section does not apply.
 
 2011 No 81 [s 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580)
+
+<details><summary>Amendment history</summary>
+
+- Section 212(2)(a): amended, on 8 September 2018, by [section 44](../2018/27-statutes-amendment-act-2018.md#DLM7227108) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 212(2)(b): amended, on 8 September 2018, by [section 44](../2018/27-statutes-amendment-act-2018.md#DLM7227108) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
 
 ### Restriction on commencing or continuing civil proceedings
 
@@ -4158,7 +4165,7 @@ The transitional, savings, and related provisions set out in [Schedule 3](#DLM69
 
 <a id="DLM6942695"></a>
 
-#### [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+#### Accident Compensation Act 2001 (2001 No 49)
 
 In [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **Registrar**, replace “a District Court” with “the District Court”.
 
@@ -4202,7 +4209,7 @@ In Schedule 1, [clause 73(1)(b)](../2001/49-injury-prevention-rehabilitation-and
 
 <a id="DLM6942699"></a>
 
-#### [Admiralty Act 1973](../1973/119-admiralty-act-1973.md#DLM411612) (1973 No 119)
+#### Admiralty Act 1973 (1973 No 119)
 
 In the Long Title, replace “**District Courts**” with “**the District Court**”.
 
@@ -4226,7 +4233,7 @@ Replace [section 13(1A)](../1973/119-admiralty-act-1973.md#DLM411670) with:
 
 <a id="DLM6942700"></a>
 
-#### [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) (1955 No 93)
+#### Adoption Act 1955 (1955 No 93)
 
 In [section 2](../1955/93-adoption-act-1955.md#DLM292666), definition of **court**, replace “a Family Court or a District Court of civil jurisdiction” with “the Family Court or the District Court in its civil jurisdiction”.
 
@@ -4257,7 +4264,7 @@ Replace [section 28A(b) and (c)](../1955/93-adoption-act-1955.md#DLM293340) with
 
 <a id="DLM6942702"></a>
 
-#### [Adoption (Intercountry) Act 1997](../1997/109-adoption-intercountry-act-1997.md#DLM422493) (1997 No 109)
+#### Adoption (Intercountry) Act 1997 (1997 No 109)
 
 In [section 20(1)](../1997/109-adoption-intercountry-act-1997.md#DLM423046), replace “a District Court” with “the District Court”.
 
@@ -4269,19 +4276,19 @@ In [section 20(8)](../1997/109-adoption-intercountry-act-1997.md#DLM423046), rep
 
 <a id="DLM6942703"></a>
 
-#### [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) (1997 No 87)
+#### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
 
 In [section 68(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415148), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942704"></a>
 
-#### [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) (1966 No 51)
+#### Airport Authorities Act 1966 (1966 No 51)
 
 In [section 9(9)](../1966/51-airport-authorities-act-1966.md#DLM380054), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942705"></a>
 
-#### [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) (1966 No 97)
+#### Alcoholism and Drug Addiction Act 1966 (1966 No 97)
 
 In [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), replace “the Registrar or Deputy Registrar of a District Court” with “a Registrar or Deputy Registrar of the District Court”.
 
@@ -4289,7 +4296,7 @@ In [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <a id="DLM6942706"></a>
 
-#### [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) (1999 No 93)
+#### Animal Products Act 1999 (1999 No 93)
 
 In [section 91A(2)](../1999/93-animal-products-act-1999.md#DLM4828744), replace “a District Court” with “the District Court”.
 
@@ -4319,7 +4326,7 @@ In [section 157(a)](../1999/93-animal-products-act-1999.md#DLM35789), replace �
 
 <a id="DLM6942707"></a>
 
-#### [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) (1999 No 142)
+#### Animal Welfare Act 1999 (1999 No 142)
 
 In [section 136A(2)](../1999/142-animal-welfare-act-1999.md#DLM4840118), replace “a District Court” with “the District Court”.
 
@@ -4361,13 +4368,13 @@ In [section 185(6)](../1999/142-animal-welfare-act-1999.md#DLM51950), replace �
 
 <a id="DLM6942708"></a>
 
-#### [Antarctica (Environmental Protection) Act 1994](../1994/119-antarctica-environmental-protection-act-1994.md#DLM342782) (1994 No 119)
+#### Antarctica (Environmental Protection) Act 1994 (1994 No 119)
 
 In [section 45(6)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343606), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942709"></a>
 
-#### [Arbitration Act 1996](../1996/99-arbitration-act-1996.md#DLM403276) (1996 No 99)
+#### Arbitration Act 1996 (1996 No 99)
 
 In [section 10(2)](../1996/99-arbitration-act-1996.md#DLM405700), replace “a District Court” with “the District Court”.
 
@@ -4391,7 +4398,7 @@ In Schedule 2, [article 7(1)](../1996/99-arbitration-act-1996.md#DLM405769), rep
 
 <a id="DLM6942710"></a>
 
-#### [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) (1971 No 53)
+#### Armed Forces Discipline Act 1971 (1971 No 53)
 
 In [section 150F(3)(b)](../1971/53-armed-forces-discipline-act-1971.md#DLM2098923), after “nearest”, insert “office of the”.
 
@@ -4401,7 +4408,7 @@ In [section 185(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM403868), r
 
 <a id="DLM6942711"></a>
 
-#### [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (1983 No 44)
+#### Arms Act 1983 (1983 No 44)
 
 In [section 72A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), replace “a District Court” with “the District Court”.
 
@@ -4409,7 +4416,7 @@ In [section 72A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 <a id="DLM6942712"></a>
 
-#### [Auctioneers Act 2013](../2013/148-auctioneers-act-2013.md#DLM5788503) (2013 No 148)
+#### Auctioneers Act 2013 (2013 No 148)
 
 In [section 11(2)](../2013/148-auctioneers-act-2013.md#DLM5788533), replace “a District Court” with “the District Court”.
 
@@ -4425,7 +4432,7 @@ In [section 23(3)](../2013/148-auctioneers-act-2013.md#DLM5788549), replace “a
 
 <a id="DLM6942713"></a>
 
-#### [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554) (2011 No 21)
+#### Auditor Regulation Act 2011 (2011 No 21)
 
 In [section 24(1)](../2011/21-auditor-regulation-act-2011.md#DLM3231464), replace “a District Court” with “the District Court”.
 
@@ -4439,7 +4446,7 @@ In [section 31(2)](../2011/21-auditor-regulation-act-2011.md#DLM3616762), replac
 
 <a id="DLM6942714"></a>
 
-#### [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) (2000 No 38)
+#### Bail Act 2000 (2000 No 38)
 
 In [section 3](../2000/38-bail-act-2000.md#DLM68385), definition of **District Court**, replace “a District Court” with “the District Court”.
 
@@ -4503,7 +4510,7 @@ In [section 56](../2000/38-bail-act-2000.md#DLM68998), replace “a District Cou
 
 <a id="DLM6942717"></a>
 
-#### [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (1993 No 95)
+#### Biosecurity Act 1993 (1993 No 95)
 
 In [section 154E(1)](../1993/95-biosecurity-act-1993.md#DLM4759446), replace “a District Court” with “the District Court”.
 
@@ -4515,7 +4522,7 @@ In [section 154F(2)(a)](../1993/95-biosecurity-act-1993.md#DLM4759447), replace 
 
 <a id="DLM6942718"></a>
 
-#### [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (1995 No 16)
+#### Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16)
 
 In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), replace the definition of **Family Court** with:
 
@@ -4559,7 +4566,7 @@ In [section 85(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 <a id="DLM6942722"></a>
 
-#### [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) (2004 No 72)
+#### Building Act 2004 (2004 No 72)
 
 In [section 126(1)](../2004/72-building-act-2004.md#DLM307302), replace “a District Court” with “the District Court”.
 
@@ -4601,7 +4608,7 @@ In [section 381(1)](../2004/72-building-act-2004.md#DLM309033), replace “a Dis
 
 <a id="DLM6942723"></a>
 
-#### [Building (Earthquake-prone Buildings) Amendment Act 2016](22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616100) (2016 No 22)
+#### Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22)
 
 In new [section 133AS(2)](22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616151), replace “a District Court” with “the District Court”.
 
@@ -4609,7 +4616,7 @@ In new [section 133AS(3)](22-building-earthquake-prone-buildings-amendment-act-2
 
 <a id="DLM6942724"></a>
 
-#### [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) (1965 No 22)
+#### Building Societies Act 1965 (1965 No 22)
 
 In [section 2(1)](../1965/22-building-societies-act-1965.md#DLM367774), replace the definition of **court** with:
 
@@ -4619,7 +4626,7 @@ In [section 113(1)](../1965/22-building-societies-act-1965.md#DLM372304), replac
 
 <a id="DLM6942728"></a>
 
-#### [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) (2004 No 90)
+#### Care of Children Act 2004 (2004 No 90)
 
 In [section 7A(1)](../2004/90-care-of-children-act-2004.md#DLM6027320), replace “a Family Court” with “the Family Court”.
 
@@ -4747,7 +4754,7 @@ In [section 146(4)(a)](../2004/90-care-of-children-act-2004.md#DLM317980), repla
 
 <a id="DLM6942730"></a>
 
-#### [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) (2002 No 17)
+#### Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17)
 
 In [section 35(2)](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144865), replace “a District Court” with “the District Court”.
 
@@ -4759,7 +4766,7 @@ In [section 38(1)](../2002/17-chartered-professional-engineers-of-new-zealand-ac
 
 <a id="DLM6942731"></a>
 
-#### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+#### Child Support Act 1991 (1991 No 142)
 
 In [section 2(1)](../1991/142-child-support-act-1991.md#DLM253157), replace the definition of **Family Court** with:
 
@@ -4955,7 +4962,7 @@ In [section 234(2)](../1991/142-child-support-act-1991.md#DLM257348), replace �
 
 <a id="DLM6942736"></a>
 
-#### [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (1989 No 24)
+#### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
 In [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094), definition of **court**, replace “a Family Court, and in relation to Parts 4 and 5, means a Youth Court” with “the Family Court, and in relation to Parts 4 and 5, means the Youth Court”.
 
@@ -5316,13 +5323,13 @@ In Schedule 1, [clause 3A(j)](../1989/24-children-young-persons-and-their-famili
 
 <a id="DLM6942741"></a>
 
-#### [Christchurch District Drainage Act 1951](../../local/1951/21-christchurch-district-drainage-act-1951.md#DLM54088) (1951 No 21 (L))
+#### Christchurch District Drainage Act 1951 (1951 No 21 (L))
 
 In [section 43A(5)](../../local/1951/21-christchurch-district-drainage-act-1951.md#DLM54775), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942742"></a>
 
-#### [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (1990 No 98)
+#### Civil Aviation Act 1990 (1990 No 98)
 
 In [section 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), replace “a District Court” with “the District Court”.
 
@@ -5356,7 +5363,7 @@ Replace [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM6942743"></a>
 
-#### [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) (2002 No 33)
+#### Civil Defence Emergency Management Act 2002 (2002 No 33)
 
 In [section 77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), replace “a District Court” with “the District Court”.
 
@@ -5364,7 +5371,7 @@ In [section 77(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 <a id="DLM6942744"></a>
 
-#### [Civil Union Act 2004](../2004/102-civil-union-act-2004.md#DLM323384) (2004 No 102)
+#### Civil Union Act 2004 (2004 No 102)
 
 In [section 36(1)](../2004/102-civil-union-act-2004.md#DLM323455), replace “Family Courts Act 1980” with “Family Court Act 1980”.
 
@@ -5376,7 +5383,7 @@ In [section 36(2)(b)](../2004/102-civil-union-act-2004.md#DLM323455), replace �
 
 <a id="DLM6942745"></a>
 
-#### [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) (2002 No 40)
+#### Climate Change Response Act 2002 (2002 No 40)
 
 In [section 115(1)](../2002/40-climate-change-response-act-2002.md#DLM1662682), replace “a District Court” with “the District Court”.
 
@@ -5384,13 +5391,13 @@ In [section 145(1)](../2002/40-climate-change-response-act-2002.md#DLM1662717), 
 
 <a id="DLM6942746"></a>
 
-#### [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) (1908 No 25)
+#### Commissions of Inquiry Act 1908 (1908 No 25)
 
 In [section 4(1)](../1908/25-commissions-of-inquiry-act-1908.md#DLM139145), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942747"></a>
 
-#### [Commonwealth Countries Act 1977](../1977/31-commonwealth-countries-act-1977.md#DLM442760) (1977 No 31)
+#### Commonwealth Countries Act 1977 (1977 No 31)
 
 In [section 2(5)](../1977/31-commonwealth-countries-act-1977.md#DLM442766), definition of **court**, replace “any District Court” with “the District Court”.
 
@@ -5403,7 +5410,7 @@ In [section 2(5)](../1977/31-commonwealth-countries-act-1977.md#DLM442766), repl
 
 <a id="DLM6942752"></a>
 
-#### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
+#### Companies Act 1993 (1993 No 105)
 
 Replace [section 185A](../1993/105-companies-act-1993.md#DLM320855) with:
 
@@ -5419,7 +5426,7 @@ Replace [section 185A](../1993/105-companies-act-1993.md#DLM320855) with:
 
 <a id="DLM6942754"></a>
 
-#### [Construction Contracts Act 2002](../2002/46-construction-contracts-act-2002.md#DLM163058) (2002 No 46)
+#### Construction Contracts Act 2002 (2002 No 46)
 
 In [section 5](../2002/46-construction-contracts-act-2002.md#DLM163070), definition of **court**, paragraph (b), replace “a District Court” with “the District Court”.
 
@@ -5453,7 +5460,7 @@ In [section 81(3)](../2002/46-construction-contracts-act-2002.md#DLM163488), rep
 
 <a id="DLM6942757"></a>
 
-#### [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052) (1993 No 91)
+#### Consumer Guarantees Act 1993 (1993 No 91)
 
 In [section 23A(2)](../1993/91-consumer-guarantees-act-1993.md#DLM5840604), replace “a Disputes Tribunal” with “the Disputes Tribunal”.
 
@@ -5491,7 +5498,7 @@ In [section 47(6)](../1993/91-consumer-guarantees-act-1993.md#DLM312870), replac
 
 <a id="DLM6942758"></a>
 
-#### [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) (1979 No 11)
+#### Contractual Remedies Act 1979 (1979 No 11)
 
 In [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), replace “a Disputes Tribunal” with “the Disputes Tribunal”.
 
@@ -5499,7 +5506,7 @@ In [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 <a id="DLM6942759"></a>
 
-#### [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) (1994 No 143)
+#### Copyright Act 1994 (1994 No 143)
 
 In [section 122B(4)(b)](../1994/143-copyright-act-1994.md#DLM3976082), replace “a District Court” with “the District Court”.
 
@@ -5527,7 +5534,7 @@ In [section 222(2)](../1994/143-copyright-act-1994.md#DLM346893), replace “a D
 
 <a id="DLM6942760"></a>
 
-#### [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) (2006 No 38)
+#### Coroners Act 2006 (2006 No 38)
 
 In [section 10(1)(b)](../2006/38-coroners-act-2006.md#DLM377526), replace “section 8(d) of the District Courts Act 1947” with “section 22(a) of the District Court Act 2016”.
 
@@ -5547,7 +5554,7 @@ In Schedule 3, [clause 13](../2006/38-coroners-act-2006.md#DLM378321), replace �
 
 <a id="DLM6942761"></a>
 
-#### [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) (2004 No 50)
+#### Corrections Act 2004 (2004 No 50)
 
 In [section 185(2)](../2004/50-corrections-act-2004.md#DLM296596), replace “any District Court” with “the District Court”.
 
@@ -5555,13 +5562,13 @@ In [section 189(4)](../2004/50-corrections-act-2004.md#DLM297101), replace “a 
 
 <a id="DLM6942762"></a>
 
-#### [Costs in Criminal Cases Act 1967](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385031) (1967 No 129)
+#### Costs in Criminal Cases Act 1967 (1967 No 129)
 
 In [section 7(1)(b)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385054), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942763"></a>
 
-#### [Courts (Remote Participation) Act 2010](../2010/94-courts-remote-participation-act-2010.md#DLM2600700) (2010 No 94)
+#### Courts (Remote Participation) Act 2010 (2010 No 94)
 
 In [section 3](../2010/94-courts-remote-participation-act-2010.md#DLM2600715), replace the definition of **Community Magistrate** with:
 
@@ -5578,7 +5585,7 @@ In [section 3](../2010/94-courts-remote-participation-act-2010.md#DLM2600715), d
 
 <a id="DLM6942771"></a>
 
-#### [Courts Security Act 1999](../1999/115-courts-security-act-1999.md#DLM43063) (1999 No 115)
+#### Courts Security Act 1999 (1999 No 115)
 
 In [section 2](../1999/115-courts-security-act-1999.md#DLM43069), definition of **presiding judicial officer**, paragraph (f), replace “Disputes Tribunals Act 1988” with “Disputes Tribunal Act 1988”.
 
@@ -5596,7 +5603,7 @@ In [section 33(1)](../1999/115-courts-security-act-1999.md#DLM43448), replace �
 
 <a id="DLM6942773"></a>
 
-#### [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) (2003 No 52)
+#### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
 
 In [section 9A(2)(d)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501302), replace “a District Court” with “the District Court”.
 
@@ -5655,7 +5662,7 @@ In [section 143(2)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md
 
 <a id="DLM6942777"></a>
 
-#### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43)
+#### Crimes Act 1961 (1961 No 43)
 
 In [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394), replace the definition of **Judge** with:
 
@@ -5675,7 +5682,7 @@ In [section 406(1)(a)](../1961/43-crimes-act-1961.md#DLM332183), replace “a Di
 
 <a id="DLM6942783"></a>
 
-#### [Criminal Disclosure Act 2008](../2008/38-criminal-disclosure-act-2008.md#DLM1378802) (2008 No 38)
+#### Criminal Disclosure Act 2008 (2008 No 38)
 
 In [section 6(1)](../2008/38-criminal-disclosure-act-2008.md#DLM1378813), definition of **criminal proceedings**, paragraph (a)(ii), replace “a Youth Court” with “the Youth Court”.
 
@@ -5691,7 +5698,7 @@ In [section 33(3)(a)(ii)](../2008/38-criminal-disclosure-act-2008.md#DLM1378891)
 
 <a id="DLM6942785"></a>
 
-#### [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) (1995 No 55)
+#### Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55)
 
 In [section 2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913), definition of **charged**, replace “a District Court” with “the District Court”.
 
@@ -5730,7 +5737,7 @@ In [section 26B(1)(a)(ii)](../1995/55-criminal-investigations-blood-samples-act-
 
 <a id="DLM6942790"></a>
 
-#### [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) (2011 No 81)
+#### Criminal Procedure Act 2011 (2011 No 81)
 
 In [section 4(1)(c)](../2011/81-criminal-procedure-act-2011.md#DLM3359969), replace “a District Court” with “the District Court”.
 
@@ -5992,7 +5999,7 @@ In [section 386(5)](../2011/81-criminal-procedure-act-2011.md#DLM3360605), repla
 
 <a id="DLM6942795"></a>
 
-#### [Criminal Records (Clean Slate) Act 2004](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280839) (2004 No 36)
+#### Criminal Records (Clean Slate) Act 2004 (2004 No 36)
 
 In [section 4](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280848), definition of **registrar**, replace “a District Court” with “the District Court” in each place.
 
@@ -6020,7 +6027,7 @@ In [section 22(3)](../2004/36-criminal-records-clean-slate-act-2004.md#DLM293522
 
 <a id="DLM6942797"></a>
 
-#### [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) (1991 No 70)
+#### Crown Minerals Act 1991 (1991 No 70)
 
 In [section 52](../1991/70-crown-minerals-act-1991.md#DLM246701), replace “a District Court” with “the District Court”.
 
@@ -6034,7 +6041,7 @@ In [section 99L(4)](../1991/70-crown-minerals-act-1991.md#DLM5237055), replace �
 
 <a id="DLM6942798"></a>
 
-#### [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) (1998 No 65)
+#### Crown Pastoral Land Act 1998 (1998 No 65)
 
 In [section 19(1)](../1998/65-crown-pastoral-land-act-1998.md#DLM427008), replace “a District Court” with “the District Court”.
 
@@ -6046,7 +6053,7 @@ In [section 23Q(6)](../1998/65-crown-pastoral-land-act-1998.md#DLM4594270), repl
 
 <a id="DLM6942799"></a>
 
-#### [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) (1950 No 54)
+#### Crown Proceedings Act 1950 (1950 No 54)
 
 In [section 2(1)](../1950/54-crown-proceedings-act-1950.md#DLM261472), definition of **court**, replace “a District Court constituted under the District Courts Act 1947, a Disputes Tribunal constituted under the Disputes Tribunals Act 1988” with “the District Court constituted under the District Court Act 2016, the Disputes Tribunal constituted under the Disputes Tribunal Act 1988”.
 
@@ -6063,13 +6070,13 @@ In [Schedule 1](../1950/54-crown-proceedings-act-1950.md#DLM262405), replace the
 
 <a id="DLM6942801"></a>
 
-#### [Cultural Property (Protection in Armed Conflict) Act 2012](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559800) (2012 No 118)
+#### Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118)
 
 In [section 14](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559856), definition of **Registrar**, paragraph (a), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942803"></a>
 
-#### [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (1996 No 27)
+#### Customs and Excise Act 1996 (1996 No 27)
 
 In [section 110(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), replace “Section 109 of the District Courts Act 1947” with “Section 210 of the District Court Act 2016”.
 
@@ -6077,7 +6084,7 @@ In [section 259](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 <a id="DLM6942804"></a>
 
-#### [Defamation Act 1992](../1992/105-defamation-act-1992.md#DLM280686) (1992 No 105)
+#### Defamation Act 1992 (1992 No 105)
 
 In [section 2(1)](../1992/105-defamation-act-1992.md#DLM280692), definition of **Judge**, paragraph (b), replace “a District Court” with “the District Court”.
 
@@ -6089,13 +6096,13 @@ In Schedule 1, [Part 1](../1992/105-defamation-act-1992.md#DLM2730120), item 5(b
 
 <a id="DLM6942806"></a>
 
-#### [Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404000) (2008 No 64)
+#### Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64)
 
 In [section 7(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404037), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942807"></a>
 
-#### [Disputes Tribunals Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) (1988 No 110)
+#### Disputes Tribunals Act 1988 (1988 No 110)
 
 In [section 2](../1988/110-disputes-tribunals-act-1988.md#DLM133287), replace “a Tribunal” with “the Tribunal” in each place.
 
@@ -6432,7 +6439,7 @@ In Schedule 1, in the [Part 2](../1988/110-disputes-tribunals-act-1988.md#DLM134
 
 <a id="DLM6942814"></a>
 
-#### [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) (1996 No 13)
+#### Dog Control Act 1996 (1996 No 13)
 
 In [section 27(1)](../1996/13-dog-control-act-1996.md#DLM374859), replace “a District Court” with “the District Court”.
 
@@ -6448,7 +6455,7 @@ In [section 71(6)](../1996/13-dog-control-act-1996.md#DLM375452), replace “a D
 
 <a id="DLM6942815"></a>
 
-#### [Domestic Actions Act 1975](../1975/53-domestic-actions-act-1975.md#DLM434467) (1975 No 53)
+#### Domestic Actions Act 1975 (1975 No 53)
 
 In [section 8(7)](../1975/53-domestic-actions-act-1975.md#DLM434495), replace “a District Court” with “the District Court” in each place.
 
@@ -6462,7 +6469,7 @@ Replace [section 9A(b)](../1975/53-domestic-actions-act-1975.md#DLM434499) with:
 
 <a id="DLM6942816"></a>
 
-#### [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (1995 No 86)
+#### Domestic Violence Act 1995 (1995 No 86)
 
 In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), definition of **court**, replace “a Family Court or a” with “the Family Court or the”.
 
@@ -6520,7 +6527,7 @@ In [section 126(2)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <a id="DLM6942820"></a>
 
-#### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+#### Education Act 1989 (1989 No 80)
 
 In [section 409(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “a District Court” with “the District Court”.
 
@@ -6528,7 +6535,7 @@ In [section 409(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 <a id="DLM6942821"></a>
 
-#### [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) (1993 No 87)
+#### Electoral Act 1993 (1993 No 87)
 
 In [section 95A(2)](../1993/87-electoral-act-1993.md#DLM309108), replace “District Courts Rules 1992” with “District Court Rules 2014”.
 
@@ -6548,7 +6555,7 @@ In [section 206ZA(1)](../1993/87-electoral-act-1993.md#DLM3489726), replace “a
 
 <a id="DLM6942822"></a>
 
-#### [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) (1992 No 122)
+#### Electricity Act 1992 (1992 No 122)
 
 In [section 9(2)](../1992/122-electricity-act-1992.md#DLM282427), replace “the District Court” with “the office of the District Court”.
 
@@ -6598,7 +6605,7 @@ In [section 147ZF(1)](../1992/122-electricity-act-1992.md#DLM2860300), replace �
 
 <a id="DLM6942823"></a>
 
-#### [Electricity Industry Act 2010](../2010/116-electricity-industry-act-2010.md#DLM2634200) (2010 No 116)
+#### Electricity Industry Act 2010 (2010 No 116)
 
 In [section 97(2)](../2010/116-electricity-industry-act-2010.md#DLM2634498), replace “a District Court” with “the District Court”.
 
@@ -6610,7 +6617,7 @@ In [section 98(2)](../2010/116-electricity-industry-act-2010.md#DLM2634499), rep
 
 <a id="DLM6942824"></a>
 
-#### [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) (2002 No 35)
+#### Electronic Transactions Act 2002 (2002 No 35)
 
 In the Schedule, [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), replace items (2) to (5) with:
 
@@ -6621,7 +6628,7 @@ In the Schedule, [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <a id="DLM6942825"></a>
 
-#### [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) (2000 No 24)
+#### Employment Relations Act 2000 (2000 No 24)
 
 In [section 141(1)](../2000/24-employment-relations-act-2000.md#DLM60901), replace “any District Court” with “the District Court”.
 
@@ -6651,29 +6658,29 @@ In Schedule 3, [clause 13(2)](../2000/24-employment-relations-act-2000.md#DLM622
 
 <a id="DLM6942826"></a>
 
-#### [Employment Relations Amendment Act 2016](9-employment-relations-amendment-act-2016.md#DLM6774102)
+#### Employment Relations Amendment Act 2016
 
 In new [section 135A](9-employment-relations-amendment-act-2016.md#DLM6774146), replace “a District Court” with “the District Court”.
 
-In new [section 142H](9-employment-relations-amendment-act-2016.md#DLM6774152), replace “a District Court” with “the District Court”.
+In new section 142H, replace “a District Court” with “the District Court”.
 
 In new [section 142R](9-employment-relations-amendment-act-2016.md#DLM6774152), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942827"></a>
 
-#### [Energy (Fuels, Levies, and References) Act 1989](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753) (1989 No 140)
+#### Energy (Fuels, Levies, and References) Act 1989 (1989 No 140)
 
 In [section 37A](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM1661056), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942828"></a>
 
-#### [Engineering Associates Act 1961](../1961/70-engineering-associates-act-1961.md#DLM336843) (1961 No 70)
+#### Engineering Associates Act 1961 (1961 No 70)
 
 In [section 23(9)](../1961/70-engineering-associates-act-1961.md#DLM337500), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942829"></a>
 
-#### [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) (2006 No 69)
+#### Evidence Act 2006 (2006 No 69)
 
 In [section 4(1)](../2006/69-evidence-act-2006.md#DLM393471), definition of **court**, replace “any” with “the”.
 
@@ -6700,7 +6707,7 @@ In [section 200(1)](../2006/69-evidence-act-2006.md#DLM394529), replace “the D
 
 <a id="DLM6942835"></a>
 
-#### [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) (1999 No 55)
+#### Extradition Act 1999 (1999 No 55)
 
 In [section 22(2)](../1999/55-extradition-act-1999.md#DLM26219), replace “a District Court” with “the District Court”.
 
@@ -6726,7 +6733,7 @@ In [section 102(1)(e)](../1999/55-extradition-act-1999.md#DLM27318), replace “
 
 <a id="DLM6942836"></a>
 
-#### [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) (1986 No 121)
+#### Fair Trading Act 1986 (1986 No 121)
 
 In [section 36B(2)](../1986/121-fair-trading-act-1986.md#DLM6156621), replace “Disputes Tribunals Act 1988” with “Disputes Tribunal Act 1988”.
 
@@ -6782,7 +6789,7 @@ In [section 46I(1)](../1986/121-fair-trading-act-1986.md#DLM6410738), replace �
 
 <a id="DLM6942837"></a>
 
-#### [Family Courts Act 1980](../1980/161-family-courts-act-1980.md#DLM42253) (1980 No 161)
+#### Family Courts Act 1980 (1980 No 161)
 
 In [section 2](../1980/161-family-courts-act-1980.md#DLM42259), replace the definition of **District Courts Rules** with:
 
@@ -6899,7 +6906,7 @@ In [section 16B(1)(d)](../1980/161-family-courts-act-1980.md#DLM2061227), replac
 
 <a id="DLM6942844"></a>
 
-#### [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) (1980 No 94)
+#### Family Proceedings Act 1980 (1980 No 94)
 
 In [section 2](../1980/94-family-proceedings-act-1980.md#DLM39728), replace the definition of **Family Court** with:
 
@@ -7051,7 +7058,7 @@ In [section 188(2)](../1980/94-family-proceedings-act-1980.md#DLM42209), replace
 
 <a id="DLM6942849"></a>
 
-#### [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745) (1955 No 88)
+#### Family Protection Act 1955 (1955 No 88)
 
 In [section 3A(1)](../1955/88-family-protection-act-1955.md#DLM291787), replace “a Family Court” with “the Family Court”.
 
@@ -7069,7 +7076,7 @@ In [section 15(2)](../1955/88-family-protection-act-1955.md#DLM292017), replace 
 
 <a id="DLM6942850"></a>
 
-#### [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806) (1978 No 50)
+#### Fencing Act 1978 (1978 No 50)
 
 In [section 2](../1978/50-fencing-act-1978.md#DLM21813), replace the definition of **court** with:
 
@@ -7102,13 +7109,13 @@ In Schedule 1, [form 2](../1978/50-fencing-act-1978.md#DLM21891), replace “a D
 
 <a id="DLM6942853"></a>
 
-#### [Fencing of Swimming Pools Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md) (1987 No 178)
+#### Fencing of Swimming Pools Act 1987 (1987 No 178)
 
 In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/178-fencing-of-swimming-pools-act-1987.md), definition of **judicial officer**, replace “a District Court” with “the District Court”.
 
 <a id="DLM6942855"></a>
 
-#### [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) (1993 No 94)
+#### Films, Videos, and Publications Classification Act 1993 (1993 No 94)
 
 In [section 115(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314113), replace “before a District Court” with “before the District Court”.
 
@@ -7116,13 +7123,13 @@ In [section 115(2)](../1993/94-films-videos-and-publications-classification-act-
 
 <a id="DLM6942856"></a>
 
-#### [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (2008 No 91)
+#### Financial Advisers Act 2008 (2008 No 91)
 
 In [section 138(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942857"></a>
 
-#### [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802) (2013 No 101)
+#### Financial Reporting Act 2013 (2013 No 101)
 
 In [section 36P(1)](../2013/101-financial-reporting-act-2013.md#DLM6521606), replace “a District Court” with “the District Court”.
 
@@ -7132,7 +7139,7 @@ In [section 36P(5)](../2013/101-financial-reporting-act-2013.md#DLM6521606), rep
 
 <a id="DLM6942858"></a>
 
-#### [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (2008 No 97)
+#### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
 
 In [section 49F(2)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM3080336), replace “a District Court” with “the District Court”.
 
@@ -7144,7 +7151,7 @@ In [section 49G(2)](../2008/97-financial-service-providers-registration-and-disp
 
 <a id="DLM6942859"></a>
 
-#### [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) (1996 No 88)
+#### Fisheries Act 1996 (1996 No 88)
 
 In [section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199), definition of **court**, replace “a District Court” with “the District Court”.
 
@@ -7182,7 +7189,7 @@ In [section 296V(2)](../1996/88-fisheries-act-1996.md#DLM399560), replace “a D
 
 <a id="DLM6942862"></a>
 
-#### [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) (2014 No 32)
+#### Food Act 2014 (2014 No 32)
 
 In [section 219(2)(b)](../2014/32-food-act-2014.md#DLM2996333), replace “a District Court” with “the District Court”.
 
@@ -7230,13 +7237,13 @@ Replace [section 364(2)](../2014/32-food-act-2014.md#DLM3400903) with:
 
 <a id="DLM6942863"></a>
 
-#### [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) (1977 No 52)
+#### Forest and Rural Fires Act 1977 (1977 No 52)
 
 In [section 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), replace “to a District Court” with “to the District Court”.
 
 <a id="DLM6942864"></a>
 
-#### [Freedom Camping Act 2011](../2011/61-freedom-camping-act-2011.md#DLM3742803) (2011 No 61)
+#### Freedom Camping Act 2011 (2011 No 61)
 
 In [section 24(2)](../2011/61-freedom-camping-act-2011.md#DLM3742882), replace “a District Court” with “the District Court”.
 
@@ -7248,7 +7255,7 @@ In Schedule 2, [form 3](../2011/61-freedom-camping-act-2011.md#DLM3742920), para
 
 <a id="DLM6942865"></a>
 
-#### [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) (1982 No 118)
+#### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
 
 Replace [section 78(3)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60240) with:
 
@@ -7260,7 +7267,7 @@ In [section 93(4)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#
 
 <a id="DLM6942866"></a>
 
-#### [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) (2003 No 51)
+#### Gambling Act 2003 (2003 No 51)
 
 In [section 112(2)(a)](../2003/51-gambling-act-2003.md#DLM208679), replace “200,000” with “350,000”.
 
@@ -7268,7 +7275,7 @@ In [section 112(2)(b)](../2003/51-gambling-act-2003.md#DLM208679), replace “20
 
 <a id="DLM6942867"></a>
 
-#### [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) (1992 No 124)
+#### Gas Act 1992 (1992 No 124)
 
 In [section 10(2)](../1992/124-gas-act-1992.md#DLM285752), replace “the District Court” with “the office of the District Court”.
 
@@ -7302,7 +7309,7 @@ In [section 43EC(2)](../1992/124-gas-act-1992.md#DLM3372710), replace “a Distr
 
 <a id="DLM6942868"></a>
 
-#### [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368) (1989 No 75)
+#### Government Roading Powers Act 1989 (1989 No 75)
 
 In [section 48(6)](../1989/75-transit-new-zealand-act-1989.md#DLM175274), replace “the District Court” with “the office of the District Court”.
 
@@ -7330,7 +7337,7 @@ In [section 109(2)](../1989/75-transit-new-zealand-act-1989.md#DLM175919), repla
 
 <a id="DLM6942869"></a>
 
-#### [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) (1956 No 47)
+#### Government Superannuation Fund Act 1956 (1956 No 47)
 
 In [section 72](../1956/47-superannuation-act-1956.md#DLM447252), definition of **Judge**, paragraph (e), replace “section 5A of the District Courts Act 1947” with “section 24 of the District Court Act 2016”.
 
@@ -7344,7 +7351,7 @@ In [section 81A](../1956/47-superannuation-act-1956.md#DLM447401), definition of
 
 <a id="DLM6942875"></a>
 
-#### [Governor-General Act 2010](../2010/122-governor-general-act-2010.md#DLM2999100) (2010 No 122)
+#### Governor-General Act 2010 (2010 No 122)
 
 Replace [section 17(2)](../2010/122-governor-general-act-2010.md#DLM2999138) with:
 
@@ -7352,7 +7359,7 @@ Replace [section 17(2)](../2010/122-governor-general-act-2010.md#DLM2999138) wit
 
 <a id="DLM6942876"></a>
 
-#### [Greytown District Trust Lands Act 1979](../../local/1979/4-greytown-trust-lands-act-1979.md#DLM73524) (1979 No 4 (L))
+#### Greytown District Trust Lands Act 1979 (1979 No 4 (L))
 
 In [section 11(4)](../../local/1979/4-greytown-trust-lands-act-1979.md#DLM73587), replace “a District Court” with “the District Court”.
 
@@ -7360,7 +7367,7 @@ In [section 11(5)](../../local/1979/4-greytown-trust-lands-act-1979.md#DLM73587)
 
 <a id="DLM6942877"></a>
 
-#### [Habeas Corpus Act 2001](../2001/31-habeas-corpus-act-2001.md#DLM91754) (2001 No 31)
+#### Habeas Corpus Act 2001 (2001 No 31)
 
 In [section 13(1)](../2001/31-habeas-corpus-act-2001.md#DLM91789), replace “a Family Court” with “the Family Court”.
 
@@ -7368,7 +7375,7 @@ In [section 13(2)](../2001/31-habeas-corpus-act-2001.md#DLM91789), replace “a 
 
 <a id="DLM6942878"></a>
 
-#### [Harassment Act 1997](../1997/92-harassment-act-1997.md#DLM417077) (1997 No 92)
+#### Harassment Act 1997 (1997 No 92)
 
 In [section 2(1)](../1997/92-harassment-act-1997.md#DLM417085), definition of **court**, replace “a District Court;” with “the District Court;”.
 
@@ -7392,7 +7399,7 @@ In [section 42(3)](../1997/92-harassment-act-1997.md#DLM417794), replace “Dist
 
 <a id="DLM6942880"></a>
 
-#### [Harmful Digital Communications Act 2015](../2015/63-harmful-digital-communications-act-2015.md#DLM5711800) (2015 No 63)
+#### Harmful Digital Communications Act 2015 (2015 No 63)
 
 In [section 4](../2015/63-harmful-digital-communications-act-2015.md#DLM5711818), definition of **application**, replace “a District Court” with “the District Court”.
 
@@ -7416,7 +7423,7 @@ In [section 27(1)](../2015/63-harmful-digital-communications-act-2015.md#DLM5711
 
 <a id="DLM6942882"></a>
 
-#### [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) (1956 No 65)
+#### Health Act 1956 (1956 No 65)
 
 In [section 33(1)](../1956/65-health-act-1956.md#DLM306947), replace “a District Court presided” with “the District Court presided”.
 
@@ -7436,7 +7443,7 @@ In [section 132(a)](../1956/65-health-act-1956.md#DLM308711), replace “a Distr
 
 <a id="DLM6942883"></a>
 
-#### [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) (1994 No 88)
+#### Health and Disability Commissioner Act 1994 (1994 No 88)
 
 Replace [section 55(1)(b)(i)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334118) with:
 
@@ -7444,7 +7451,7 @@ Replace [section 55(1)(b)(i)](../1994/88-health-and-disability-commissioner-act-
 
 <a id="DLM6942884"></a>
 
-#### [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) (2001 No 93)
+#### Health and Disability Services (Safety) Act 2001 (2001 No 93)
 
 In [section 48(2)(c)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120588), replace “a District Court” with “the District Court”.
 
@@ -7458,7 +7465,7 @@ In [section 51(3)](../2001/93-health-and-disability-services-safety-act-2001.md#
 
 <a id="DLM6942885"></a>
 
-#### [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) (2015 No 70)
+#### Health and Safety at Work Act 2015 (2015 No 70)
 
 In [section 95(1)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977038), replace “a District Court” with “the District Court”.
 
@@ -7476,7 +7483,7 @@ In Schedule 2, [clause 19(4)](../2015/70-health-and-safety-at-work-act-2015.md#D
 
 <a id="DLM6942886"></a>
 
-#### [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) (2003 No 48)
+#### Health Practitioners Competence Assurance Act 2003 (2003 No 48)
 
 In [section 4(5)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203320), replace “a District Court” with “the District Court”.
 
@@ -7488,13 +7495,13 @@ In Schedule 1, [clause 11(2)](../2003/48-health-practitioners-competence-assuran
 
 <a id="DLM6942887"></a>
 
-#### [Holidays Amendment Act 2016](10-holidays-amendment-act-2016.md#DLM6773804) (2016 No 10)
+#### Holidays Amendment Act 2016 (2016 No 10)
 
 In new [section 76B](10-holidays-amendment-act-2016.md#DLM6773818), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942888"></a>
 
-#### [Hotel Association of New Zealand Act 1969](../1969/139-hotel-association-of-new-zealand-act-1969.md#DLM394327) (1969 No 139)
+#### Hotel Association of New Zealand Act 1969 (1969 No 139)
 
 In [section 13(1)](../1969/139-hotel-association-of-new-zealand-act-1969.md#DLM394379), replace “a District Court” with “the District Court”.
 
@@ -7504,7 +7511,7 @@ In [section 16(1)](../1969/139-hotel-association-of-new-zealand-act-1969.md#DLM3
 
 <a id="DLM6942889"></a>
 
-#### [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) (1992 No 76)
+#### Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76)
 
 In [section 135](../1992/76-housing-restructuring-act-1992.md#DLM6091030), replace “a District Court” with “the District Court”.
 
@@ -7520,13 +7527,13 @@ In [section 187(1)(b)](../1992/76-housing-restructuring-act-1992.md#DLM5772945),
 
 <a id="DLM6942890"></a>
 
-#### [Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240) (2004 No 92)
+#### Human Assisted Reproductive Technology Act 2004 (2004 No 92)
 
 In [section 65(4)](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319392), replace “Family Courts Act 1980 relating to the practice and procedure of Family Courts” with “Family Court Act 1980 relating to the practice and procedure of the Family Court”.
 
 <a id="DLM6942891"></a>
 
-#### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
+#### Human Rights Act 1993 (1993 No 82)
 
 In [section 92G(1)(b)(i)](../1993/82-human-rights-act-1993.md#DLM304933), replace “a District Court” with “the District Court”.
 
@@ -7542,13 +7549,13 @@ In [section 114(2)](../1993/82-human-rights-act-1993.md#DLM305426), replace “a
 
 <a id="DLM6942892"></a>
 
-#### [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935) (2008 No 28)
+#### Human Tissue Act 2008 (2008 No 28)
 
 In [section 6](../2008/28-human-tissue-act-2008.md#DLM1152949), definition of **Registrar**, replace “a District Court” with “the District Court”.
 
 <a id="DLM6942894"></a>
 
-#### [Hutt Valley Drainage Act 1967](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM64669) (1967 No 3 (L))
+#### Hutt Valley Drainage Act 1967 (1967 No 3 (L))
 
 In [section 12(1)](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM65051), replace “any District Court” with “any office of the District Court”.
 
@@ -7562,7 +7569,7 @@ In [section 84(10)(a)](../../local/1967/3-hutt-valley-drainage-act-1967.md#DLM65
 
 <a id="DLM6942895"></a>
 
-#### [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944) (2007 No 15)
+#### Immigration Advisers Licensing Act 2007 (2007 No 15)
 
 In [section 81(1)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407394), replace “a District Court” with “the District Court”.
 
@@ -7576,7 +7583,7 @@ In [section 84(1)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM4073
 
 <a id="DLM6942896"></a>
 
-#### [Impounding Act 1955](../1955/108-impounding-act-1955.md#DLM293863) (1955 No 108)
+#### Impounding Act 1955 (1955 No 108)
 
 In [section 17](../1955/108-impounding-act-1955.md#DLM294155), replace “a District Court” with “the District Court”.
 
@@ -7590,19 +7597,19 @@ In [section 55(4)](../1955/108-impounding-act-1955.md#DLM294223), replace “a D
 
 <a id="DLM6942897"></a>
 
-#### [Imprisonment for Debt Limitation Act 1908](../1908/80-imprisonment-for-debt-limitation-act-1908.md#DLM143557) (1908 No 80)
+#### Imprisonment for Debt Limitation Act 1908 (1908 No 80)
 
 In [section 3(2)(b)](../1908/80-imprisonment-for-debt-limitation-act-1908.md#DLM143567), replace “a District Court under the Summary Proceedings Act 1957, or otherwise than under the District Courts Act 1947” with “the District Court under the Summary Proceedings Act 1957, or otherwise than under the District Court Act 2016”.
 
 <a id="DLM6942898"></a>
 
-#### [Independent Police Conduct Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221) (1988 No 2)
+#### Independent Police Conduct Authority Act 1988 (1988 No 2)
 
 In [section 14(3)](../1988/2-police-complaints-authority-act-1988.md#DLM126285), replace “the Registrar or Deputy Registrar of any District Court” with “a Registrar or Deputy Registrar of the District Court”.
 
 <a id="DLM6942899"></a>
 
-#### [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) (1908 No 81)
+#### Industrial and Provident Societies Act 1908 (1908 No 81)
 
 In section 12, replace “a District Court” with “the District Court”.
 
@@ -7618,7 +7625,7 @@ In [section 18(3)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM
 
 <a id="DLM6942900"></a>
 
-#### [Industry Training and Apprenticeships Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) (1992 No 55)
+#### Industry Training and Apprenticeships Act 1992 (1992 No 55)
 
 In [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), replace “a District Court” with “the District Court”.
 
@@ -7626,7 +7633,7 @@ In [section 50(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 <a id="DLM6942901"></a>
 
-#### [Inferior Courts Procedure Act 1909](../1909/13-inferior-courts-procedure-act-1909.md#DLM176584) (1909 No 13)
+#### Inferior Courts Procedure Act 1909 (1909 No 13)
 
 Replace [section 2(a) and (b)](../1909/13-inferior-courts-procedure-act-1909.md#DLM176590) with:
 
@@ -7639,7 +7646,7 @@ In [section 12(1A)](../1909/13-inferior-courts-procedure-act-1909.md#DLM176906),
 
 <a id="DLM6942902"></a>
 
-#### [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) (2006 No 55)
+#### Insolvency Act 2006 (2006 No 55)
 
 In [section 35(b)](../2006/55-insolvency-act-2006.md#DLM385911), replace “rule 638 of the District Courts Rules 1992” with “rule 19.78 of the District Court Rules 2014”.
 
@@ -7659,7 +7666,7 @@ In [section 359(2)](../2006/55-insolvency-act-2006.md#DLM387704), replace “a D
 
 <a id="DLM6942903"></a>
 
-#### [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) (2010 No 111)
+#### Insurance (Prudential Supervision) Act 2010 (2010 No 111)
 
 In [section 222(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1886301), replace “A District Court” with “The District Court”.
 
@@ -7669,7 +7676,7 @@ In [section 224(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM
 
 <a id="DLM6942904"></a>
 
-#### [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577) (2003 No 116)
+#### Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 (2003 No 116)
 
 In [section 35(1)(c)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225424), replace “a Family Court” with “the Family Court”.
 
@@ -7695,7 +7702,7 @@ In [section 149](../2003/116-intellectual-disability-compulsory-care-and-rehabil
 
 <a id="DLM6942905"></a>
 
-#### [International Crimes and International Criminal Court Act 2000](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63090) (2000 No 26)
+#### International Crimes and International Criminal Court Act 2000 (2000 No 26)
 
 In [section 39(1)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64403), replace “a District Court” with “the District Court”.
 
@@ -7723,7 +7730,7 @@ In [section 137(5)](../2000/26-international-crimes-and-international-criminal-c
 
 <a id="DLM6942906"></a>
 
-#### [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254) (1964 No 45)
+#### Joint Family Homes Act 1964 (1964 No 45)
 
 In [section 10(3)(b)](../1964/45-joint-family-homes-act-1964.md#DLM353044), replace “a District Court” with “the District Court”.
 
@@ -7733,7 +7740,7 @@ In [section 10(5)](../1964/45-joint-family-homes-act-1964.md#DLM353044), replace
 
 <a id="DLM6942907"></a>
 
-#### [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552) (2004 No 38)
+#### Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38)
 
 In [section 5](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293561), definition of **District Court Judge**, paragraph (a), replace “section 8(d) of the District Courts Act 1947” with “section 22(a) of the District Court Act 2016”.
 
@@ -7741,7 +7748,7 @@ In [section 5](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-pan
 
 <a id="DLM6942910"></a>
 
-#### [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098) (1981 No 23)
+#### Juries Act 1981 (1981 No 23)
 
 In [section 2](../1981/23-juries-act-1981.md#DLM44604), definition of **Registrar**, replace “the District Court” with “the office of the District Court”.
 
@@ -7755,7 +7762,7 @@ In [section 8(h)(iv)](../1981/23-juries-act-1981.md#DLM44673), replace “a Dist
 
 <a id="DLM6942912"></a>
 
-#### [Justices of the Peace Act 1957](../1957/89-justices-of-the-peace-act-1957.md#DLM316191) (1957 No 89)
+#### Justices of the Peace Act 1957 (1957 No 89)
 
 In [section 4C](../1957/89-justices-of-the-peace-act-1957.md#DLM5344704), replace “a District Court” with “the District Court”.
 
@@ -7769,7 +7776,7 @@ In [section 8(1)](../1957/89-justices-of-the-peace-act-1957.md#DLM316545), repla
 
 <a id="DLM6942913"></a>
 
-#### [Lakes District Waterways Authority (Shotover River) Empowering Act 1985](../../local/1985/2-lakes-district-waterways-authority-shotover-river-empowering-act-1985.md#DLM76199) (1985 No 2 (L))
+#### Lakes District Waterways Authority (Shotover River) Empowering Act 1985 (1985 No 2 (L))
 
 In [section 5(1)](../../local/1985/2-lakes-district-waterways-authority-shotover-river-empowering-act-1985.md#DLM76718), replace “the District Court” with “the office of the District Court”.
 
@@ -7777,7 +7784,7 @@ In [section 5(4)](../../local/1985/2-lakes-district-waterways-authority-shotover
 
 <a id="DLM6942914"></a>
 
-#### [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) (1948 No 64)
+#### Land Act 1948 (1948 No 64)
 
 In [section 25(1)](../1948/64-land-act-1948.md#DLM251186), replace “any District” with “the office of the District”.
 
@@ -7787,7 +7794,7 @@ In [section 25(1)](../1948/64-land-act-1948.md#DLM251186), replace “any Distri
 
 <a id="DLM6942915"></a>
 
-#### [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976) (1908 No 96)
+#### Land Drainage Act 1908 (1908 No 96)
 
 In [section 53(2)](../1908/96-land-drainage-act-1908.md#DLM167084), replace “any District Court” with “the District Court”.
 
@@ -7795,7 +7802,7 @@ In [section 63(1)(a)](../1908/96-land-drainage-act-1908.md#DLM167317), replace �
 
 <a id="DLM6942918"></a>
 
-#### [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (1998 No 110)
+#### Land Transport Act 1998 (1998 No 110)
 
 In [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619), definition of **court**, replace “a” with “the”.
 
@@ -7845,7 +7852,7 @@ In [section 267(1)](../1998/110-land-transport-act-1998.md#DLM3701910), replace 
 
 <a id="DLM6942921"></a>
 
-#### [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (2003 No 118)
+#### Land Transport Management Act 2003 (2003 No 118)
 
 In [section 141(1)](../2003/118-land-transport-management-act-2003.md#DLM5285448), replace “a District Court” with “the District Court”.
 
@@ -7861,7 +7868,7 @@ Replace [section 144(2)](../2003/118-land-transport-management-act-2003.md#DLM52
 
 <a id="DLM6942922"></a>
 
-#### [Land Valuation Proceedings Act 1948](../1948/50-land-valuation-court-act-1948.md#DLM249212) (1948 No 50)
+#### Land Valuation Proceedings Act 1948 (1948 No 50)
 
 In [section 21(2)](../1948/50-land-valuation-court-act-1948.md#DLM249290), replace “a District Court” with “the District Court”.
 
@@ -7869,7 +7876,7 @@ In [section 38](../1948/50-land-valuation-court-act-1948.md#DLM249651), replace 
 
 <a id="DLM6942924"></a>
 
-#### [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) (1949 No 33)
+#### Law Reform (Testamentary Promises) Act 1949 (1949 No 33)
 
 In [section 5(1)](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258727), replace “a Family Court” with “the Family Court”.
 
@@ -7887,7 +7894,7 @@ In [section 5A(1B)](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM2
 
 <a id="DLM6942925"></a>
 
-#### [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) (2006 No 1)
+#### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
 In [section 43](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM365757), replace “a District Court” with “the District Court”.
 
@@ -7899,7 +7906,7 @@ In [section 335(d)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367825), r
 
 <a id="DLM6942926"></a>
 
-#### [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) (2011 No 4)
+#### Legal Services Act 2011 (2011 No 4)
 
 In [section 4(1)](../2011/4-legal-services-act-2011.md#DLM3142733), definition of **criminal proceedings**, paragraph (c), replace “section 84O of the District Courts Act 1947” with “section 163 of the District Court Act 2016”.
 
@@ -7915,7 +7922,7 @@ In [section 8(5)](../2011/4-legal-services-act-2011.md#DLM3142818), replace “a
 
 <a id="DLM6942928"></a>
 
-#### [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) (1908 No 105)
+#### Life Insurance Act 1908 (1908 No 105)
 
 In [section 66A](../1908/105-life-insurance-act-1908.md#DLM170344), replace “a District Court” with “the District Court”.
 
@@ -7925,7 +7932,7 @@ In [section 67(1)(c)](../1908/105-life-insurance-act-1908.md#DLM170353), replace
 
 <a id="DLM6942929"></a>
 
-#### [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) (2010 No 110)
+#### Limitation Act 2010 (2010 No 110)
 
 In [section 4](../2010/110-limitation-act-2010.md#DLM2033127), definition of **Disputes Tribunal**, replace paragraph (a) with:
 
@@ -7939,13 +7946,13 @@ In [section 4](../2010/110-limitation-act-2010.md#DLM2033127), definition of **s
 
 <a id="DLM6942933"></a>
 
-#### [Litter Act 1979](../1979/41-litter-act-1979.md#DLM33081) (1979 No 41)
+#### Litter Act 1979 (1979 No 41)
 
 In [section 10(7)](../1979/41-litter-act-1979.md#DLM33442), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942934"></a>
 
-#### [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) (2001 No 35)
+#### Local Electoral Act 2001 (2001 No 35)
 
 In [section 93(3)](../2001/35-local-electoral-act-2001.md#DLM94731), replace “a District Court, the Registrar” with “the District Court, a Registrar”.
 
@@ -7955,7 +7962,7 @@ In [section 107(1)](../2001/35-local-electoral-act-2001.md#DLM94757), replace �
 
 <a id="DLM6942935"></a>
 
-#### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
+#### Local Government Act 1974 (1974 No 66)
 
 In [section 192(1)](../1974/66-local-government-act-1974.md#DLM419294), replace “a District Court” with “the District Court”.
 
@@ -7989,7 +7996,7 @@ In Schedule 14, [clause 2](../1974/66-local-government-act-1974.md#DLM425753), r
 
 <a id="DLM6942936"></a>
 
-#### [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (2002 No 84)
+#### Local Government Act 2002 (2002 No 84)
 
 In [section 162(1)](../2002/84-local-government-act-2002.md#DLM173422), replace “A District Court” with “The District Court”.
 
@@ -8049,7 +8056,7 @@ In Schedule 14, [clause 7(1)(a)](../2002/84-local-government-act-2002.md#DLM1764
 
 <a id="DLM6942938"></a>
 
-#### [Local Government (Auckland Council) Act 2009](../2009/32-local-government-auckland-council-act-2009.md#DLM2044900) (2009 No 32)
+#### Local Government (Auckland Council) Act 2009 (2009 No 32)
 
 In [section 70(1)](../2009/32-local-government-auckland-council-act-2009.md#DLM3338646), replace “a District Court” with “the District Court”.
 
@@ -8059,37 +8066,37 @@ In [section 70(4)](../2009/32-local-government-auckland-council-act-2009.md#DLM3
 
 <a id="DLM6942939"></a>
 
-#### [Local Government (Auckland Transitional Provisions) Act 2010](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016606) (2010 No 37)
+#### Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37)
 
 In [section 26(4)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016670), replace “A District Court” with “The District Court”.
 
 <a id="DLM6942940"></a>
 
-#### [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) (2002 No 6)
+#### Local Government (Rating) Act 2002 (2002 No 6)
 
 In [section 63(3)](../2002/6-local-government-rating-act-2002.md#DLM132722), replace “the District Courts Act 1947” with “the District Court Act 2016”.
 
 <a id="DLM6942941"></a>
 
-#### [Loyal Orange Institution of New Zealand (Incorporated) Trust Act 1954](../../private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md#DLM101653) (1954 No 3 (P))
+#### Loyal Orange Institution of New Zealand (Incorporated) Trust Act 1954 (1954 No 3 (P))
 
 In [section 17(6)](../../private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md#DLM101685), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942942"></a>
 
-#### [Major Events Management Act 2007](../2007/35-major-events-management-act-2007.md#DLM411986) (2007 No 35)
+#### Major Events Management Act 2007 (2007 No 35)
 
 In [section 33(1)](../2007/35-major-events-management-act-2007.md#DLM413089), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942943"></a>
 
-#### [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837) (1971 No 15)
+#### Marine Reserves Act 1971 (1971 No 15)
 
 In [section 18H(3)](../1971/15-marine-reserves-act-1971.md#DLM398188), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942944"></a>
 
-#### [Maritime Security Act 2004](../2004/16-maritime-security-act-2004.md#DLM241098) (2004 No 16)
+#### Maritime Security Act 2004 (2004 No 16)
 
 In [section 25(3)](../2004/16-maritime-security-act-2004.md#DLM241818), replace “a District Court” with “the District Court”.
 
@@ -8099,7 +8106,7 @@ In [section 64(1)](../2004/16-maritime-security-act-2004.md#DLM241864), replace 
 
 <a id="DLM6942945"></a>
 
-#### [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) (1994 No 104)
+#### Maritime Transport Act 1994 (1994 No 104)
 
 In [section 33F(7)](../1994/104-maritime-transport-act-1994.md#DLM5689793), replace “a District Court” with “the District Court”.
 
@@ -8153,7 +8160,7 @@ In [section 425(4)](../1994/104-maritime-transport-act-1994.md#DLM338390), repla
 
 <a id="DLM6942948"></a>
 
-#### [Marriage Act 1955](../1955/92-marriage-act-1955.md#DLM292027) (1955 No 92)
+#### Marriage Act 1955 (1955 No 92)
 
 In [section 64A(1)](../1955/92-marriage-act-1955.md#DLM292627), replace “Family Courts Act 1980 regulating the practice and procedure of Family Courts” with “Family Court Act 1980 regulating the practice and procedure of the Family Court”.
 
@@ -8161,7 +8168,7 @@ In [section 64A(2)(b)](../1955/92-marriage-act-1955.md#DLM292627), replace “Di
 
 <a id="DLM6942949"></a>
 
-#### [Masterton Trust Lands Act 2003](../../local/2003/1-masterton-trust-lands-act-2003.md#DLM86633) (2003 No 1 (L))
+#### Masterton Trust Lands Act 2003 (2003 No 1 (L))
 
 In [section 28(4)](../../local/2003/1-masterton-trust-lands-act-2003.md#DLM86695), replace “a District Court” with “the District Court”.
 
@@ -8169,7 +8176,7 @@ In [section 28(5)](../../local/2003/1-masterton-trust-lands-act-2003.md#DLM86695
 
 <a id="DLM6942950"></a>
 
-#### [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) (1981 No 118)
+#### Medicines Act 1981 (1981 No 118)
 
 In [section 65(1)](../1981/118-medicines-act-1981.md#DLM56056), replace “a District Court” with “the District Court”.
 
@@ -8179,7 +8186,7 @@ In the heading to [section 77](../1981/118-medicines-act-1981.md#DLM56077), repl
 
 <a id="DLM6942951"></a>
 
-#### [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) (2013 No 93)
+#### Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93)
 
 Replace [section 46(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) with:
 
@@ -8187,7 +8194,7 @@ Replace [section 46(6)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM6942952"></a>
 
-#### [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) (1992 No 46)
+#### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
 
 In [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181), definition of **court**, replace paragraph (a) with:
 
@@ -8203,7 +8210,7 @@ Replace [section 25(a)](../1992/46-mental-health-compulsory-assessment-and-treat
 
 <a id="DLM6942955"></a>
 
-#### [Minors’ Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) (1969 No 41)
+#### Minors’ Contracts Act 1969 (1969 No 41)
 
 In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), replace the definition of **court** with:
 
@@ -8253,7 +8260,7 @@ In [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 <a id="DLM6942959"></a>
 
-#### [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069) (1978 No 65)
+#### Misuse of Drugs Amendment Act 1978 (1978 No 65)
 
 In [section 40(2)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24020), replace “any District Court” with “the District Court”.
 
@@ -8263,7 +8270,7 @@ In [section 45](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM24040), repl
 
 <a id="DLM6942960"></a>
 
-#### [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) (2003 No 12)
+#### Motor Vehicle Sales Act 2003 (2003 No 12)
 
 In [section 64(1)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188829), replace “a District Court” with “the District Court”.
 
@@ -8291,7 +8298,7 @@ In Schedule 1, [clause 15(4)](../2003/12-motor-vehicle-sales-act-2003.md#DLM1889
 
 <a id="DLM6942961"></a>
 
-#### [Music Teachers Act 1981](../1981/3-music-teachers-act-1981.md#DLM43512) (1981 No 3)
+#### Music Teachers Act 1981 (1981 No 3)
 
 In [section 18(2)(c)](../1981/3-music-teachers-act-1981.md#DLM43555), replace “a District Court” with “the District Court”.
 
@@ -8299,13 +8306,13 @@ In [section 26(1)](../1981/3-music-teachers-act-1981.md#DLM43564), replace “a 
 
 <a id="DLM6942962"></a>
 
-#### [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) (1981 No 119)
+#### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
 In [section 31(3)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57656), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942963"></a>
 
-#### [New Zealand Sign Language Act 2006](../2006/18-new-zealand-sign-language-act-2006.md#DLM372753) (2006 No 18)
+#### New Zealand Sign Language Act 2006 (2006 No 18)
 
 In the [Schedule](../2006/18-new-zealand-sign-language-act-2006.md#DLM372793), replace the item relating to District courts with:
 
@@ -8325,7 +8332,7 @@ In the [Schedule](../2006/18-new-zealand-sign-language-act-2006.md#DLM372793), r
 
 <a id="DLM6942964"></a>
 
-#### [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) (1957 No 88)
+#### Oaths and Declarations Act 1957 (1957 No 88)
 
 In [section 9(1)(e)](../1957/88-oaths-and-declarations-act-1957.md#DLM314584), replace “a District Court” with “the District Court”.
 
@@ -8333,7 +8340,7 @@ In [Schedule 2](../1957/88-oaths-and-declarations-act-1957.md#DLM316168), replac
 
 <a id="DLM6942965"></a>
 
-#### [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) (1987 No 129)
+#### Parental Leave and Employment Protection Act 1987 (1987 No 129)
 
 In [section 70(1)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121074), replace “any District Court” with “the District Court”.
 
@@ -8341,7 +8348,7 @@ In [section 70(1)](../1987/129-parental-leave-and-employment-protection-act-1987
 
 <a id="DLM6942966"></a>
 
-#### [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) (2014 No 58)
+#### Parliamentary Privilege Act 2014 (2014 No 58)
 
 In [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md), definition of **court**, paragraph (a), replace “a District” with “the District”.
 
@@ -8354,7 +8361,7 @@ In [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 <a id="DLM6942971"></a>
 
-#### [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) (2002 No 10)
+#### Parole Act 2002 (2002 No 10)
 
 In [section 69(4A)(a)](../2002/10-parole-act-2002.md#DLM139304), replace “a District Court” with “the District Court”.
 
@@ -8362,13 +8369,13 @@ In [section 107D](../2002/10-parole-act-2002.md#DLM139614), replace “a Distric
 
 <a id="DLM6942972"></a>
 
-#### [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md) (1908 No 139)
+#### Partnership Act 1908 (1908 No 139)
 
 In [section 26(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942973"></a>
 
-#### [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) (1999 No 126)
+#### Personal Property Securities Act 1999 (1999 No 126)
 
 Replace [section 167A(1)(b)(i)](../1999/126-personal-property-securities-act-1999.md#DLM4303401) with:
 
@@ -8380,7 +8387,7 @@ In [section 167A(8)(b)](../1999/126-personal-property-securities-act-1999.md#DLM
 
 <a id="DLM6942974"></a>
 
-#### [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) (1987 No 5)
+#### Plant Variety Rights Act 1987 (1987 No 5)
 
 In [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md), replace “a District Court” with “the District Court”.
 
@@ -8409,7 +8416,7 @@ In [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 <a id="DLM6942979"></a>
 
-#### [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) (2006 No 74)
+#### Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74)
 
 In [section 41(2)(b)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397123), replace “a District Court” with “the District Court”.
 
@@ -8433,7 +8440,7 @@ In [section 167(1)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#D
 
 <a id="DLM6942980"></a>
 
-#### [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100) (2008 No 72)
+#### Policing Act 2008 (2008 No 72)
 
 In [section 4](../../../secondary-legislation/pco-drafted/2008/72-energy-efficiency-energy-using-products-amendment-regulations-2008.md#DLM1212207), definition of **criminal court process**, replace “the Registrar of a District Court of criminal jurisdiction” with “a Registrar of the District Court in its criminal jurisdiction”.
 
@@ -8449,7 +8456,7 @@ In [section 45(a)](../2008/72-policing-act-2008.md#DLM1102247), replace “a Dis
 
 <a id="DLM6942983"></a>
 
-#### [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257) (1998 No 2)
+#### Postal Services Act 1998 (1998 No 2)
 
 In [section 37(1)](../1998/2-postal-services-act-1998.md#DLM423747), replace “a District Court” with “the District Court”.
 
@@ -8463,7 +8470,7 @@ In [section 44(1)](../1998/2-postal-services-act-1998.md#DLM423757), replace “
 
 <a id="DLM6942984"></a>
 
-#### [Prisoners' and Victims' Claims Act 2005](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM350820) (2005 No 74)
+#### Prisoners' and Victims' Claims Act 2005 (2005 No 74)
 
 In [section 28(1)(c)(ii)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351457), replace “a District Court” with “the District Court”.
 
@@ -8477,13 +8484,13 @@ In [section 48(6)](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351481
 
 <a id="DLM6942985"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 In [section 86(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942986"></a>
 
-#### [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400) (2010 No 115)
+#### Private Security Personnel and Private Investigators Act 2010 (2010 No 115)
 
 In [section 102(1)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594636), replace “a District Court” with “the District Court”.
 
@@ -8491,7 +8498,7 @@ In [section 102(3)(a)](../2010/115-private-security-personnel-and-private-invest
 
 <a id="DLM6942987"></a>
 
-#### [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) (2007 No 91)
+#### Property Law Act 2007 (2007 No 91)
 
 In the cross-heading above [section 362](../2007/91-property-law-act-2007.md#DLM969642), replace “*Courts*'” with “*Court's*”.
 
@@ -8509,7 +8516,7 @@ In [section 362(4)](../2007/91-property-law-act-2007.md#DLM969642), replace “a
 
 <a id="DLM6942988"></a>
 
-#### [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) (1976 No 166)
+#### Property (Relationships) Act 1976 (1976 No 166)
 
 In [section 2](../1976/166-matrimonial-property-act-1976.md#DLM441012), definition of **court**, replace paragraph (a) with:
 
@@ -8565,7 +8572,7 @@ In [section 53(3A)](../1976/166-matrimonial-property-act-1976.md#DLM441924), rep
 
 <a id="DLM6942990"></a>
 
-#### [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) (2003 No 28)
+#### Prostitution Reform Act 2003 (2003 No 28)
 
 In [section 27(2)](../2003/28-prostitution-reform-act-2003.md#DLM197881), replace “Registrar of a District Court” with “Registrar of the District Court”.
 
@@ -8579,7 +8586,7 @@ In [section 47(e)](../2003/28-prostitution-reform-act-2003.md#DLM198307), after 
 
 <a id="DLM6942991"></a>
 
-#### [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (1988 No 4)
+#### Protection of Personal and Property Rights Act 1988 (1988 No 4)
 
 In [section 2](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533), definition of **court**, paragraph (b), replace “a Family Court” with “the Family Court”.
 
@@ -8630,13 +8637,13 @@ In [section 111A(3)](../1988/4-protection-of-personal-and-property-rights-act-19
 
 <a id="DLM6942993"></a>
 
-#### [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) (2005 No 40)
+#### Public Records Act 2005 (2005 No 40)
 
 In [section 6(b)](../2005/40-public-records-act-2005.md#DLM345712), replace “District Courts” with “the District Court”.
 
 <a id="DLM6942994"></a>
 
-#### [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (1981 No 35)
+#### Public Works Act 1981 (1981 No 35)
 
 In [section 81(1)](../1981/35-public-works-act-1981.md#DLM46922), replace “a District Court” with “the District Court”.
 
@@ -8644,13 +8651,13 @@ In [section 240(4)](../1981/35-public-works-act-1981.md#DLM48381), replace “se
 
 <a id="DLM6942995"></a>
 
-#### [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) (2003 No 3)
+#### Racing Act 2003 (2003 No 3)
 
 In Schedule 3, [clause 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942996"></a>
 
-#### [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) (2005 No 37)
+#### Railways Act 2005 (2005 No 37)
 
 In [section 68(1)](../2005/37-railways-act-2005.md#DLM342650), replace “a District Court” with “the District Court”.
 
@@ -8680,19 +8687,19 @@ Replace [section 90(2)](../2005/37-railways-act-2005.md#DLM342683) with:
 
 <a id="DLM6942997"></a>
 
-#### [Registered Architects Act 2005](../2005/38-registered-architects-act-2005.md#DLM343165) (2005 No 38)
+#### Registered Architects Act 2005 (2005 No 38)
 
 In [section 38(1)](../2005/38-registered-architects-act-2005.md#DLM344038), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942998"></a>
 
-#### [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) (1977 No 110)
+#### Remuneration Authority Act 1977 (1977 No 110)
 
 In [section 12B(1)(f)](../1977/110-higher-salaries-commission-act-1977.md#DLM16119), replace “section 8(d) of the District Courts Act 1947” with “section 22(a) of the District Court Act 2016”.
 
 <a id="DLM6942999"></a>
 
-#### [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) (1986 No 120)
+#### Residential Tenancies Act 1986 (1986 No 120)
 
 In [section 5A(6)](../1986/120-residential-tenancies-act-1986.md#DLM1130100), replace “a District Court” with “the District Court”.
 
@@ -8762,7 +8769,7 @@ In [section 117(4)](../1986/120-residential-tenancies-act-1986.md#DLM95954), rep
 
 <a id="DLM6943002"></a>
 
-#### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
+#### Resource Management Act 1991 (1991 No 69)
 
 In [section 261(2)](../1991/69-resource-management-act-1991.md#DLM237706), replace “section 119 of the District Courts Act 1947” with “section 23 of the District Court Act 2016”.
 
@@ -8790,7 +8797,7 @@ In [section 352A(4)](../1991/69-resource-management-act-1991.md#DLM239303), defi
 
 <a id="DLM6943004"></a>
 
-#### [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) (2003 No 112)
+#### Retirement Villages Act 2003 (2003 No 112)
 
 In [section 66(3)](../2003/112-retirement-villages-act-2003.md#DLM220925), after “nearest”, insert “office of the”.
 
@@ -8832,7 +8839,7 @@ In [section 86](../2003/112-retirement-villages-act-2003.md#DLM220950), replace 
 
 <a id="DLM6943005"></a>
 
-#### [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) (2012 No 1)
+#### Road User Charges Act 2012 (2012 No 1)
 
 In [section 68(1)](../2012/1-road-user-charges-act-2012.md#DLM3758327), replace “a District Court” with “the District Court”.
 
@@ -8846,13 +8853,13 @@ Replace [section 70(2)](../2012/1-road-user-charges-act-2012.md#DLM3395041) with
 
 <a id="DLM6943006"></a>
 
-#### [Royal Antediluvian Order of Buffaloes Trust Act 1966](../../private/1966/2-royal-antediluvian-order-of-buffaloes-trust-act-1966.md#DLM105065) (1966 No 2 (P))
+#### Royal Antediluvian Order of Buffaloes Trust Act 1966 (1966 No 2 (P))
 
 In [section 22(6)](../../private/1966/2-royal-antediluvian-order-of-buffaloes-trust-act-1966.md#DLM105804), replace “a District Court” with “the District Court”.
 
 <a id="DLM6943007"></a>
 
-#### [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) (2012 No 120)
+#### Sale and Supply of Alcohol Act 2012 (2012 No 120)
 
 In [section 327(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339864), replace “A District Court” with “The office of the District Court”.
 
@@ -8860,7 +8867,7 @@ In [section 328(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM333986
 
 <a id="DLM6943008"></a>
 
-#### [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) (2012 No 24)
+#### Search and Surveillance Act 2012 (2012 No 24)
 
 In [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542), definition of **District Court Judge**, replace “the District Courts Act 1947” with “the District Court Act 2016”.
 
@@ -8876,7 +8883,7 @@ In [section 163(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136876), 
 
 <a id="DLM6943010"></a>
 
-#### [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) (2004 No 70)
+#### Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70)
 
 In [section 34(1)](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305602), replace “a District Court” with “the District Court”.
 
@@ -8886,7 +8893,7 @@ In [section 35(1)](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM
 
 <a id="DLM6943011"></a>
 
-#### [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9)
+#### Sentencing Act 2002 (2002 No 9)
 
 In [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350), definition of **District Court**, replace “a Youth Court” with “the Youth Court”.
 
@@ -8930,19 +8937,19 @@ In [section 143(3)(c)](../2002/9-sentencing-act-2002.md#DLM136875), replace “a
 
 <a id="DLM6943015"></a>
 
-#### [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026) (1992 No 89)
+#### Ship Registration Act 1992 (1992 No 89)
 
 In [section 17(1)](../1992/89-ship-registration-act-1992.md#DLM275964), replace “a District Court” with “the District Court”.
 
 <a id="DLM6943016"></a>
 
-#### [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) (2011 No 98)
+#### Sleepover Wages (Settlement) Act 2011 (2011 No 98)
 
 In [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md), replace “any District Court” with “the District Court”.
 
 <a id="DLM6943017"></a>
 
-#### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
 In [section 12O(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), replace “a District Court” with “the District Court”.
 
@@ -8954,7 +8961,7 @@ In [section 86H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 <a id="DLM6943018"></a>
 
-#### [Social Workers Registration Act 2003](../2003/17-social-workers-registration-act-2003.md#DLM189914) (2003 No 17)
+#### Social Workers Registration Act 2003 (2003 No 17)
 
 In [section 88(1)](../2003/17-social-workers-registration-act-2003.md#DLM190272), replace “a District Court” with “the District Court”.
 
@@ -8974,7 +8981,7 @@ In [Schedule 2](../2003/17-social-workers-registration-act-2003.md#DLM190997), c
 
 <a id="DLM6943019"></a>
 
-#### [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364) (1941 No 12)
+#### Soil Conservation and Rivers Control Act 1941 (1941 No 12)
 
 In [section 57(1)](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM231656), replace “any District Court” with “any office of the District Court”.
 
@@ -8984,7 +8991,7 @@ In [section 159](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM
 
 <a id="DLM6943020"></a>
 
-#### [Sports Anti-Doping Act 2006](../2006/58-sports-anti-doping-act-2006.md#DLM390106) (2006 No 58)
+#### Sports Anti-Doping Act 2006 (2006 No 58)
 
 In [section 44(1)](../2006/58-sports-anti-doping-act-2006.md#DLM390179), replace “a District Court” with “the District Court”.
 
@@ -8994,7 +9001,7 @@ In [section 47(2)](../2006/58-sports-anti-doping-act-2006.md#DLM390182), replace
 
 <a id="DLM6943021"></a>
 
-#### [Status of Children Act 1969](../1969/18-status-of-children-act-1969.md#DLM390653) (1969 No 18)
+#### Status of Children Act 1969 (1969 No 18)
 
 In [section 6C(1)(a)](../1969/18-status-of-children-act-1969.md#DLM390689), replace “a Family Court” with “the Family Court”.
 
@@ -9010,7 +9017,7 @@ In [section 10(5)(a)](../1969/18-status-of-children-act-1969.md#DLM391022), repl
 
 <a id="DLM6943022"></a>
 
-#### [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) (2011 No 62)
+#### Student Loan Scheme Act 2011 (2011 No 62)
 
 In [section 162B(2)](../2011/62-student-loan-scheme-act-2011.md#DLM5991316), replace “a District Court” with “the District Court”.
 
@@ -9030,7 +9037,7 @@ In [section 201(a)(iii)](../2011/62-student-loan-scheme-act-2011.md#DLM3180410),
 
 <a id="DLM6943023"></a>
 
-#### [Submarine Cables and Pipelines Protection Act 1996](../1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375802) (1996 No 22)
+#### Submarine Cables and Pipelines Protection Act 1996 (1996 No 22)
 
 In [section 10(1)](../1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375860), replace “a District Court” with “the District Court”.
 
@@ -9052,7 +9059,7 @@ In [section 32(5)](../1996/22-submarine-cables-and-pipelines-protection-act-1996
 
 <a id="DLM6943024"></a>
 
-#### [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347) (1981 No 113)
+#### Summary Offences Act 1981 (1981 No 113)
 
 In [section 40(1)](../1981/113-summary-offences-act-1981.md#DLM53732), replace “a District Court” with “the District Court”.
 
@@ -9060,7 +9067,7 @@ In [section 40(2)](../1981/113-summary-offences-act-1981.md#DLM53732), replace �
 
 <a id="DLM6943025"></a>
 
-#### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
 In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), replace the definition of **court** with:
 
@@ -9080,7 +9087,7 @@ In [section 204](../1957/87-summary-proceedings-act-1957.md#DLM314078), replace 
 
 <a id="DLM6943029"></a>
 
-#### [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767) (1988 No 155)
+#### Tariff Act 1988 (1988 No 155)
 
 In [section 7B(3)](../1988/155-tariff-act-1988.md#DLM2680736), definition of **court**, replace “any District Court” with “the District Court”.
 
@@ -9093,7 +9100,7 @@ In [section 7B(3)](../1988/155-tariff-act-1988.md#DLM2680736), replace the defin
 
 <a id="DLM6943034"></a>
 
-#### [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (1994 No 166)
+#### Tax Administration Act 1994 (1994 No 166)
 
 In [section 85K(3)(a)(ii)](../1994/166-tax-administration-act-1994.md#DLM352885), replace “a Youth Court” with “the Youth Court”.
 
@@ -9109,13 +9116,13 @@ In [section 160](../1994/166-tax-administration-act-1994.md#DLM357425), replace 
 
 <a id="DLM6943035"></a>
 
-#### [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443) (1994 No 165)
+#### Taxation Review Authorities Act 1994 (1994 No 165)
 
 In [section 22(3)](../1994/165-taxation-review-authorities-act-1994.md#DLM348314), replace “a District Court” with “the District Court”.
 
 <a id="DLM6943036"></a>
 
-#### [Te Ture mō Te Reo Māori 2016 Māori Language Act 2016](17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) (2016 No 17)
+#### Te Ture mō Te Reo Māori 2016 Māori Language Act 2016 (2016 No 17)
 
 In [Schedule 2](17-te-ture-mo-te-reo-maori-2016.md#DLM6174626), Part A, replace “District Courts” with “The District Court”.
 
@@ -9127,7 +9134,7 @@ In [Schedule 2](17-te-ture-mo-te-reo-maori-2016.md#DLM6174626), Part B, replace 
 
 <a id="DLM6943037"></a>
 
-#### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 In [section 20](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290551), replace “the District Courts Act 1947” with “the District Court Act 2016”.
 
@@ -9135,7 +9142,7 @@ In [section 81(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290974), replac
 
 <a id="DLM6943038"></a>
 
-#### [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960) (2001 No 103)
+#### Telecommunications Act 2001 (2001 No 103)
 
 In [section 120(1)](../2001/103-telecommunications-act-2001.md#DLM127425), replace “a District Court” with “the District Court”.
 
@@ -9167,7 +9174,7 @@ In [section 156J(1)](../2001/103-telecommunications-act-2001.md#DLM127490), repl
 
 <a id="DLM6943039"></a>
 
-#### [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) (2002 No 49)
+#### Trade Marks Act 2002 (2002 No 49)
 
 In [section 5(1)](../2002/49-trade-marks-act-2002.md#DLM164249), definition of **court**, paragraph (b), replace “a District Court” with “the District Court”.
 
@@ -9181,7 +9188,7 @@ In [section 155G(2)](../2002/49-trade-marks-act-2002.md#DLM4124779), replace “
 
 <a id="DLM6943041"></a>
 
-#### [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) (1997 No 60)
+#### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
 In [section 67(1)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411356), replace “a District Court” with “the District Court”.
 
@@ -9191,7 +9198,7 @@ In [section 70(2)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411
 
 <a id="DLM6943042"></a>
 
-#### [Trans-Tasman Proceedings Act 2010](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200) (2010 No 108)
+#### Trans-Tasman Proceedings Act 2010 (2010 No 108)
 
 In [section 42(3)(a)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576372), replace “a District Court” with “the District Court”.
 
@@ -9199,7 +9206,7 @@ In [section 42(3)(b)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM257637
 
 <a id="DLM6943043"></a>
 
-#### [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710) (1990 No 99)
+#### Transport Accident Investigation Commission Act 1990 (1990 No 99)
 
 In [section 14E(1)](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221865), replace “District Courts under the District Courts Act 1947” with “the District Court under the District Court Act 2016”.
 
@@ -9207,13 +9214,13 @@ In [section 14F(1)](../1990/99-transport-accident-investigation-commission-act-1
 
 <a id="DLM6943044"></a>
 
-#### [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) (1971 No 28)
+#### Unclaimed Money Act 1971 (1971 No 28)
 
 In [section 6(1)(a)](../1971/28-unclaimed-money-act-1971.md#DLM398455), replace “the District Court” with “the office of the District Court”.
 
 <a id="DLM6943045"></a>
 
-#### [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) (2010 No 22)
+#### Unit Titles Act 2010 (2010 No 22)
 
 In the heading to [section 172](../2010/22-unit-titles-act-2010.md#DLM1160797), replace “**Courts**” with “**Court**”.
 
@@ -9229,13 +9236,13 @@ In [section 173(1)(a)](../2010/22-unit-titles-act-2010.md#DLM1160798), replace �
 
 <a id="DLM6943046"></a>
 
-#### [United Nations Convention on the Law of the Sea Act 1996](../1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md#DLM393752) (1996 No 69)
+#### United Nations Convention on the Law of the Sea Act 1996 (1996 No 69)
 
 In [section 3(5)](../1996/69-united-nations-convention-on-the-law-of-the-sea-act-1996.md#DLM393778), definition of **court**, replace “any District Court” with “the District Court”.
 
 <a id="DLM6943048"></a>
 
-#### [Unsolicited Electronic Messages Act 2007](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM405133) (2007 No 7)
+#### Unsolicited Electronic Messages Act 2007 (2007 No 7)
 
 In [section 31(2)](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM405237), replace “a District Court” with “the District Court”.
 
@@ -9257,13 +9264,13 @@ In [section 37(2)(c)](../2007/7-unsolicited-electronic-messages-act-2007.md#DLM4
 
 <a id="DLM6943049"></a>
 
-#### [Utilities Access Act 2010](../2010/98-utilities-access-act-2010.md#DLM2248900) (2010 No 98)
+#### Utilities Access Act 2010 (2010 No 98)
 
 In [section 7(1)](../2010/98-utilities-access-act-2010.md#DLM2248951), replace “a District Court” with “the District Court”.
 
 <a id="DLM6943050"></a>
 
-#### [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) (2014 No 56)
+#### Veterans’ Support Act 2014 (2014 No 56)
 
 Replace [section 207(2)(c)](../2014/56-veterans-support-act-2014.md#DLM5596800) with:
 
@@ -9271,7 +9278,7 @@ Replace [section 207(2)(c)](../2014/56-veterans-support-act-2014.md#DLM5596800) 
 
 <a id="DLM6943051"></a>
 
-#### [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858) (2005 No 126)
+#### Veterinarians Act 2005 (2005 No 126)
 
 In [section 64(1)](../2005/126-veterinarians-act-2005.md#DLM364620), replace “a District Court” with “the District Court”.
 
@@ -9281,7 +9288,7 @@ In [section 64(3)](../2005/126-veterinarians-act-2005.md#DLM364620), replace “
 
 <a id="DLM6943052"></a>
 
-#### [Victims' Orders Against Violent Offenders Act 2014](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228047) (2014 No 45)
+#### Victims' Orders Against Violent Offenders Act 2014 (2014 No 45)
 
 In [section 4](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228058), definition of **court**, replace “a District Court” with “the District Court”.
 
@@ -9295,7 +9302,7 @@ In [section 28(3)](../2014/45-victims-orders-against-violent-offenders-act-2014.
 
 <a id="DLM6943054"></a>
 
-#### [Volunteers Employment Protection Act 1973](../1973/25-volunteers-employment-protection-act-1973.md#DLM409765) (1973 No 25)
+#### Volunteers Employment Protection Act 1973 (1973 No 25)
 
 In [section 14ZN(1)](../1973/25-volunteers-employment-protection-act-1973.md#DLM410448), replace “any District Court” with “the District Court”.
 
@@ -9303,13 +9310,13 @@ In [section 14ZN(1)](../1973/25-volunteers-employment-protection-act-1973.md#DLM
 
 <a id="DLM6943055"></a>
 
-#### [Wages Protection and Contractors’ Liens Act Repeal Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) (1987 No 188)
+#### Wages Protection and Contractors’ Liens Act Repeal Act 1987 (1987 No 188)
 
 In [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md), replace “the District Court” with “the office of the District Court”.
 
 <a id="DLM6943056"></a>
 
-#### [Waste Minimisation Act 2008](../2008/89-waste-minimisation-act-2008.md#DLM999800) (2008 No 89)
+#### Waste Minimisation Act 2008 (2008 No 89)
 
 In [section 72(1)](../2008/89-waste-minimisation-act-2008.md#DLM1235839), replace “A District Court” with “The District Court”.
 
@@ -9317,7 +9324,7 @@ In [section 84(3)](../2008/89-waste-minimisation-act-2008.md#DLM1154675), replac
 
 <a id="DLM6943057"></a>
 
-#### [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529) (2006 No 84)
+#### Weathertight Homes Resolution Services Act 2006 (2006 No 84)
 
 In [section 8](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403542), definition of **court of competent jurisdiction**, paragraph (b), replace “a District Court” with “the District Court”.
 
@@ -9361,7 +9368,7 @@ In Schedule 3, [clause 15(2)](../2006/84-weathertight-homes-resolution-services-
 
 <a id="DLM6943060"></a>
 
-#### [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241) (1987 No 15)
+#### Weights and Measures Act 1987 (1987 No 15)
 
 In [section 30F(1)](../1987/15-weights-and-measures-act-1987.md#DLM102926), replace “a District Court” with “the District Court”.
 
@@ -9369,7 +9376,7 @@ In [section 40A(1)(c)](../1987/15-weights-and-measures-act-1987.md#DLM102966), r
 
 <a id="DLM6943061"></a>
 
-#### [Wellington Regional Water Board Act 1972](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70016) (1972 No 3 (L))
+#### Wellington Regional Water Board Act 1972 (1972 No 3 (L))
 
 In [section 13(1)](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70068), replace “any District Court” with “any office of the District Court”.
 
@@ -9391,13 +9398,13 @@ In [section 117(9)(a)](../../local/1972/3-wellington-regional-water-board-act-19
 
 <a id="DLM6943062"></a>
 
-#### [Wellington Waterworks Act 1871](../../private/1871/3-wellington-waterworks-act-1871.md#DLM89227) (1871 No 3 (P))
+#### Wellington Waterworks Act 1871 (1871 No 3 (P))
 
 In [section 61](../../private/1871/3-wellington-waterworks-act-1871.md#DLM89735), replace “the District Courts Act 1947” with “the District Court Act 2016”.
 
 <a id="DLM6943063"></a>
 
-#### [Wills Act 2007](../2007/36-wills-act-2007.md#DLM413272) (2007 No 36)
+#### Wills Act 2007 (2007 No 36)
 
 In [section 9(3)(d)](../2007/36-wills-act-2007.md#DLM413516), replace “a Family Court” with “the Family Court”.
 
@@ -9480,6 +9487,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [section 44](../2018/27-statutes-amendment-act-2018.md#DLM7227108)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
