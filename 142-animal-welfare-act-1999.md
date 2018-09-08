@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 8 September 2018
 
 **Assent:** 14 October 1999
 
@@ -1249,7 +1249,12 @@ A person commits an offence who, without reasonable excuse and for the purpose o
 
 #### 36 Obligations relating to traps
 
-(1) A person who, for the purpose of capturing alive a mammal, bird, reptile, or amphibian, sets a trap or causes a trap to be set must inspect that trap, or cause a competent person to inspect that trap, within 12 hours after sunrise on each day the trap remains set, beginning on the day immediately after the day on which the trap is set.
+(1) A person who, for the purpose of capturing alive a mammal, bird, reptile, or amphibian, sets a trap or causes a trap to be set must—
+
+- (a) manually inspect that trap, or cause a competent person to manually inspect that trap, within 12 hours after sunrise on each day the trap remains set, beginning on the day immediately after the day on which the trap is set; or
+- (b) manually inspect that trap, or cause a competent person to manually inspect that trap, within 24 hours after the capture of an animal in the trap, but this paragraph applies only if—
+  - (i) the person monitors the trap with an electronic monitoring system (such as a system of capture sensors and a wireless communication network) that is maintained by the person and that is reliable; and
+  - (ii) the monitoring system operates in such a way that it promptly communicates the fact that an animal has been captured in the trap and enables the person to meet the person’s obligations under subsection (2) within that 24-hour period.
 
 (2) A person who, for the purpose of capturing alive a mammal, bird, reptile, or amphibian, sets a trap or causes a trap to be set must—
 
@@ -1266,6 +1271,7 @@ A person commits an offence who, without reasonable excuse and for the purpose o
 <details><summary>Amendment history</summary>
 
 - Section 36: replaced, on 10 May 2015, by [section 21](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165706) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 36(1): replaced, on 8 September 2018, by [section 4](../2018/27-statutes-amendment-act-2018.md#DLM7227049) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -5443,6 +5449,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27): [Part 1](../2018/27-statutes-amendment-act-2018.md#DLM7227046)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
@@ -5473,8 +5481,8 @@ Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-governmen
 
 District Courts Amendment Act 2002 (2002 No 63): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md)
 
-[Animal Welfare Amendment Act 2002 (2002 No 53)](../2002/53-animal-welfare-amendment-act-2002.md#DLM167407)
+[Animal Welfare Amendment Act 2002](../2002/53-animal-welfare-amendment-act-2002.md#DLM167407) (2002 No 53)
 
-[Animal Welfare Amendment Act 2001 (2001 No 52)](../2001/52-animal-welfare-amendment-act-2001.md#DLM110920)
+[Animal Welfare Amendment Act 2001](../2001/52-animal-welfare-amendment-act-2001.md#DLM110920) (2001 No 52)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
