@@ -9,9 +9,9 @@ assent: "1995-12-15"
 
 # Domestic Violence Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 15 December 1995
 
@@ -2559,15 +2559,15 @@ as if the minor were of full age.
 
 (2A) The fees and expenses of a lawyer appointed under subsection (1)(a) or (b) must—
 
-- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by a Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
 (3) The fees and expenses of a lawyer appointed under subsection (1)(c) must—
 
-- (a) be determined in accordance with regulations made under this Act or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under this Act or, if no such regulations are made, by a Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
-(4) An invoice rendered by a lawyer appointed under this section for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+(4) An invoice for fees and expenses submitted for payment by a lawyer appointed under this section must be given to a Registrar of the court, and the Registrar processing the invoice may decide to adjust the amount of the invoice.
 
 (5) If the lawyer is dissatisfied with the decision of the Registrar as to the amount of the invoice, the lawyer may, within 14 days after the date of the decision, apply to a Judge of the court to review the decision; and the Judge may make such order varying or confirming the decision as the Judge considers fair and reasonable.
 
@@ -2577,9 +2577,11 @@ as if the minor were of full age.
 
 - Section 81(2): amended, on 31 March 2014, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 - Section 81(2A): inserted, on 31 March 2014, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 81(2A)(a): amended, on 8 September 2018, by [section 46(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227112) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 81(2A)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 81(3): replaced, on 31 March 2014, by [section 16(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
-- Section 81(4): replaced, on 31 March 2014, by [section 16(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
+- Section 81(3)(a): amended, on 8 September 2018, by [section 46(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227112) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 81(4): replaced, on 8 September 2018, by [section 46(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227112) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 81(5): amended, on 31 March 2014, by [section 16(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 
 </details>
@@ -2612,7 +2614,7 @@ as if the minor were of full age.
 - (a) in accordance with the scale of witnesses’ expenses prescribed by regulations made under this Act; and
 - (b) in the first instance, out of public money appropriated by Parliament for the purpose.
 
-[1980 No 94](../1980/94-family-proceedings-act-1980.md#DLM39722) s [165](../1980/94-family-proceedings-act-1980.md#DLM41848)
+1980 No 94 [s 165](../1980/94-family-proceedings-act-1980.md#DLM41848)
 
 <details><summary>Amendment history</summary>
 
@@ -4052,6 +4054,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 12](../2018/27-statutes-amendment-act-2018.md#DLM7227109)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
