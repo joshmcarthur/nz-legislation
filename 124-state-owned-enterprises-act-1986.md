@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2017-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 18 December 1986
 
@@ -357,6 +357,32 @@ and any board to whom such a notice is given shall comply with the notice.
 
 (2) Each report required by this section shall include the information required by the statement of corporate intent to be included therein.
 
+<a id="LMS84748"></a>
+
+#### 16A Information to be published by boards
+
+(1) The board of a State enterprise must publish the following documents on an Internet site maintained by or on behalf of the State enterprise:
+
+- (a) the completed statement of corporate intent of the State enterprise:
+- (b) the annual report and audited financial statements of the State enterprise:
+- (c) the auditor’s report on those financial statements:
+- (d) the half-yearly report:
+- (e) the rules of the State enterprise:
+- (f) any change to those rules:
+- (g) any notice making a modification to the statement of corporate intent of the State enterprise, and a document that consolidates all modifications into the statement of corporate intent.
+
+(2) Each document referred to in subsection (1)(a) to (d) must be published as soon as practicable after the board delivers that document to the shareholding Ministers.
+
+(3) The rules of the State enterprise and any change to those rules must be published as soon as practicable after the date of those rules or that change or the date on which the State enterprise became a State enterprise, whichever is the later.
+
+(4) The documents referred to in subsection (1)(g) must be published as soon as practicable after the board delivers to the shareholding Ministers the notice making the modification.
+
+<details><summary>Amendment history</summary>
+
+- Section 16A: inserted, on 8 September 2018, by [section 90](../2018/27-statutes-amendment-act-2018.md#DLM7227219) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
+
 <a id="DLM98054"></a>
 
 #### 17 Information to be laid before House of Representatives
@@ -369,10 +395,7 @@ and any board to whom such a notice is given shall comply with the notice.
 - (b) the annual report and audited financial statements of the State enterprise for the preceding financial year; and
 - (c) the auditor's report on those financial statements.
 
-(2A) Where any documents (being documents prepared in respect of a financial year of a State enterprise) that are required by subsection (2) to be laid before the House of Representatives have not been so laid within 5 weeks of the responsible Minister's receiving all of them, the Minister shall—
-
-- (a) cause those of them referred to in paragraphs (b) and (c) of that subsection to be published not later than 5 weeks after that day; and
-- (b) arrange for the publication in the *Gazette* of a notice indicating that they have been published.
+(2A) *\[Repealed\]*
 
 (3) Where a statement of corporate intent for a State enterprise has been modified pursuant to [section 14(5)](#DLM98050), the responsible Minister shall lay before the House of Representatives a copy of the notice making the modification within 12 sitting days after the date on which the Minister receives the notice.
 
@@ -380,7 +403,7 @@ and any board to whom such a notice is given shall comply with the notice.
 
 <details><summary>Amendment history</summary>
 
-- Section 17(2A): inserted, on 9 December 1994, by section 2 of the State-Owned Enterprises Amendment Act 1994 (1994 No 140).
+- Section 17(2A): repealed, on 8 September 2018, by [section 91](../2018/27-statutes-amendment-act-2018.md#DLM7227221) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 17(3): amended, on 10 April 1992, by [section 3(2)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261067) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 
 </details>
@@ -585,7 +608,7 @@ shall be transferred to a State enterprise pursuant to [section 23(1)(a)](#DLM98
 
 (1A) The powers conferred by subsection (1) may be exercised in respect of an estate or interest that is incorporated in the register by virtue of a lease or licence that has expired or has been determined.
 
-(2) A District Land Registrar shall, on written application by any person authorised by a Minister and on payment of the prescribed fee, issue a certificate of title for land vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act in [form 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Schedule 1 of the Land Transfer Act 1952, amended as appropriate.
+(2) A District Land Registrar shall, on written application by any person authorised by a Minister and on payment of the prescribed fee, issue a certificate of title for land vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act in form 1 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, amended as appropriate.
 
 (3) As soon as registration is accomplished in accordance with subsection (1) or a certificate of title is issued in accordance with subsection (2), the State enterprise shall, except where the interest acquired is either an easement in gross or an estate as lessee or mortgagee, be deemed to be seised of an estate in fee simple in possession in respect of that land.
 
@@ -943,8 +966,6 @@ Kordia Group Limited
 
 Landcorp Farming Limited
 
-Learning Media Limited
-
 Meteorological Service of New Zealand Limited
 
 New Zealand Post Limited
@@ -980,7 +1001,7 @@ Transpower New Zealand Limited
 - Schedule 1 Kordia Group Limited: inserted, on 22 March 2007, by [clause 5(2)(b)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426136) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
 - Schedule 1 Land Corporation Limited: repealed, on 12 April 2001, by [clause 3](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21619) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Schedule 1 Landcorp Farming Limited: inserted, on 12 April 2001, by [clause 3](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21619) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
-- Schedule 1 Learning Media Limited: inserted, on 25 January 2005, by [section 4](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333209) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- Schedule 1 Learning Media Limited: repealed, on 8 September 2018, by [section 92](../2018/27-statutes-amendment-act-2018.md#DLM7227222) of the Statutes Amendment Act 2018 (2018 No 27).
 - Schedule 1 MCS Limited: repealed, on 1 July 2010, by [section 16(1)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261085) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Schedule 1 Meridian Energy Limited: repealed, on 30 August 2013, by [section 4(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326320) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by [clause 2](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165476) of the State-Owned Enterprises Order 1992 (SR 1992/181).
@@ -1030,8 +1051,6 @@ Kordia Group Limited
 
 Landcorp Farming Limited
 
-Learning Media Limited
-
 Meteorological Service of New Zealand Limited
 
 New Zealand Post Limited
@@ -1064,7 +1083,7 @@ Transpower New Zealand Limited
 - Schedule 2 Kordia Group Limited: inserted, on 22 March 2007, by [clause 5(3)(b)](../../../secondary-legislation/pco-drafted/2007/17-state-owned-enterprises-kordia-group-limited-order-2007.md#DLM426136) of the State-Owned Enterprises (Kordia Group Limited) Order 2007 (SR 2007/17).
 - Schedule 2 Land Corporation Limited: repealed, on 12 April 2001, by [clause 3](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21619) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Schedule 2 Landcorp Farming Limited: inserted, on 12 April 2001, by [clause 3](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21619) of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
-- Schedule 2 Learning Media Limited: inserted, on 25 January 2005, by [section 4](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333209) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- Schedule 2 Learning Media Limited: repealed, on 8 September 2018, by [section 93](../2018/27-statutes-amendment-act-2018.md#DLM7227223) of the Statutes Amendment Act 2018 (2018 No 27).
 - Schedule 2 MCS Limited: repealed, on 1 July 2010, by [section 16(3)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261085) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Schedule 2 Meridian Energy Limited: repealed, on 30 August 2013, by [section 5(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326321) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 2 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by [clause 2](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165476) of the State-Owned Enterprises Order 1992 (SR 1992/181).
@@ -1861,17 +1880,25 @@ Section 245A of the Post Office Act 1959 (as inserted by section 11 of the Post 
 
 see section 1(2)
 
+<a id="LMS84287"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Treaty of Waitangi (State Enterprises) Act 1988](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132560).
 
 (2) This Act shall be deemed to have come into force on 9 December 1987.
 
+<a id="LMS84290"></a>
+
 ## Part 2 Amendments to State-Owned Enterprises Act 1986
+
+<a id="LMS84288"></a>
 
 #### 9 This Part to be read with State-Owned Enterprises Act 1986
 
 This Part and the Schedule shall be read together with and deemed part of the State-Owned Enterprises Act 1986 (in this Part referred to as “the principal Act”).
+
+<a id="LMS84289"></a>
 
 #### 10 New sections substituted
 
@@ -1885,13 +1912,19 @@ This Part and the Schedule shall be read together with and deemed part of the St
 
 see section 1(2)
 
+<a id="LMS84291"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Finance Act (No 2) 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md).
 
 (2) Except as provided in section 6, this Act shall come into force on the date on which it receives the Royal assent.
 
+<a id="LMS84295"></a>
+
 ## Part 2 Other substantive provisions
+
+<a id="LMS84292"></a>
 
 #### 6 Commencement
 
@@ -1909,17 +1942,19 @@ see section 1(2)
 
 - Section 6(1): section 19 (other than subsections (2)–(4)) brought into force, on 1 December 1988, by [clause 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/282-finance-act-commencement-order-1988.md) of the Finance Act Commencement Order 1988 (SR 1988/282).
 - Section 6(1): section 19(2)–(4) brought into force, on 1 January 1989, by [clause 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/282-finance-act-commencement-order-1988.md) of the Finance Act Commencement Order 1988 (SR 1988/282).
-- Section 6(1): sections 25 and 26 brought into force, on 12 May 1989, by the [Finance Act Commencement Order 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/89-finance-act-commencement-order-1989.md) (SR 1989/89).
-- Section 6(1): sections 27 and 28 brought into force, on 12 September 1990, by the [Finance Act Commencement Order (No 2) 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/193-finance-act-commencement-order-no-2-1990.md) (SR 1990/193).
-- Section 6(1): section 13 brought into force, on 15 May 1998, by the [Finance Act (No 2) 1988 Commencement Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/88-finance-act-no-2-1988-commencement-order-1998.md) (SR 1998/88).
-- Section 6(1): section 20 brought into force, on 28 May 2001, by the [Finance Act (No 2) 1988 Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/76-finance-act-no-2-1988-commencement-order-2001.md) (SR 2001/76).
-- Section 6(1): sections 15, 16, 21 and 22 brought into force, on 1 January 2003, by the [Finance Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) (SR 2002/386).
+- Section 6(1): sections 25 and 26 brought into force, on 12 May 1989, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/89-finance-act-commencement-order-1989.md) of the Finance Act Commencement Order 1989 (SR 1989/89).
+- Section 6(1): sections 27 and 28 brought into force, on 12 September 1990, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/193-finance-act-commencement-order-no-2-1990.md) of the Finance Act Commencement Order (No 2) 1990 (SR 1990/193).
+- Section 6(1): section 13 brought into force, on 15 May 1998, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/88-finance-act-no-2-1988-commencement-order-1998.md) of the Finance Act (No 2) 1988 Commencement Order 1998 (SR 1998/88).
+- Section 6(1): section 20 brought into force, on 28 May 2001, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/76-finance-act-no-2-1988-commencement-order-2001.md) of the Finance Act (No 2) 1988 Commencement Order 2001 (SR 2001/76).
+- Section 6(1): sections 15, 16, 21 and 22 brought into force, on 1 January 2003, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) of the Finance Act Commencement Order 2002 (SR 2002/386).
 - Section 6(2): amended, on 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 - Section 6(4): amended, on 31 May 1996, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 
 </details>
 
 ### Government Property Services Limited
+
+<a id="LMS84294"></a>
 
 #### 13 Amendment to State-Owned Enterprises Act 1986
 
@@ -1940,6 +1975,8 @@ see section 1(2)
 
 see section 1
 
+<a id="LMS84296"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Post Office Bank Amendment Act 1988](../1988/173-post-office-bank-amendment-act-1988.md#DLM139222), and shall be read together with and deemed part of the Post Office Bank Act 1987 (hereinafter referred to as “the principal Act”).
@@ -1950,9 +1987,11 @@ see section 1
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): section 2 brought into force, on 28 February 1989, by the [Post Office Bank Amendment Act Commencement Order 1989](../../../secondary-legislation/pco-drafted/1989/35-post-office-bank-amendment-act-commencement-order-1989.md#DLM129343) (SR 1989/35).
+- Section 1(2): section 2 brought into force, on 28 February 1989, by [clause 2](../../../secondary-legislation/pco-drafted/1989/35-post-office-bank-amendment-act-commencement-order-1989.md#DLM129348) of the Post Office Bank Amendment Act Commencement Order 1989 (SR 1989/35).
 
 </details>
+
+<a id="LMS84297"></a>
 
 #### 2 Amendment to State-Owned Enterprises Act 1986
 
@@ -1973,13 +2012,19 @@ see section 1
 
 see section 1(2)
 
+<a id="LMS84298"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Finance Act 1990](../1990/20-finance-act-1990.md#DLM203558).
 
 (2) Except as provided in Part 1 and Part 2, this Act shall come into force on the date on which it receives the Royal assent.
 
+<a id="LMS84302"></a>
+
 ## Part 1 Application of State-Owned Enterprises Act 1986 and other Acts to Telecom Corporation of New Zealand Limited
+
+<a id="LMS84299"></a>
 
 #### 3 Commencement of this Part
 
@@ -1987,10 +2032,12 @@ This Part shall come into force on a date to be appointed by the Governor-Genera
 
 <details><summary>Amendment history</summary>
 
-- Section 3: section 4(3) and (4) brought into force, on 14 June 1990, by the [Finance Act Commencement Order 1990](../../../secondary-legislation/pco-drafted/1990/138-finance-act-commencement-order-1990.md#DLM138177) (SR 1990/138).
-- Section 3: sections 4(1), (2), and (5), 5, 6, 7, and 8 brought into force, on 12 September 1990, by the [Finance Act Commencement Order (No 3) 1990](../../../secondary-legislation/pco-drafted/1990/194-finance-act-commencement-order-no-3-1990.md#DLM139458) (SR 1990/194).
+- Section 3: section 4(3) and (4) brought into force, on 14 June 1990, by [clause 2](../../../secondary-legislation/pco-drafted/1990/138-finance-act-commencement-order-1990.md#DLM138182) of the Finance Act Commencement Order 1990 (SR 1990/138).
+- Section 3: sections 4(1), (2), and (5), 5, 6, 7, and 8 brought into force, on 12 September 1990, by [clause 2](../../../secondary-legislation/pco-drafted/1990/194-finance-act-commencement-order-no-3-1990.md#DLM139463) of the Finance Act Commencement Order (No 3) 1990 (SR 1990/194).
 
 </details>
+
+<a id="LMS84301"></a>
 
 #### 4 Amendment to State-Owned Enterprises Act 1986
 
@@ -2016,6 +2063,8 @@ This Part shall come into force on a date to be appointed by the Governor-Genera
 
 see section 1
 
+<a id="LMS84303"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [State-Owned Enterprises Amendment Act (No 2) 1990](../1990/49-state-owned-enterprises-amendment-act-no-2-1990.md#DLM210979) and shall be read together with and deemed part of the State-Owned Enterprises Act 1986 (hereinafter referred to as “the principal Act”).
@@ -2028,9 +2077,11 @@ see section 1
 
 <details><summary>Amendment history</summary>
 
-- Section 1(3): section 4 brought into force, on 20 July 1990, by the [State-Owned Enterprises Amendment Act (No 2) Commencement Order 1990](../../../secondary-legislation/pco-drafted/1990/166-state-owned-enterprises-amendment-act-no-2-commencement-order-1990.md#DLM138984) (SR 1990/166).
+- Section 1(3): section 4 brought into force, on 20 July 1990, by [clause 2](../../../secondary-legislation/pco-drafted/1990/166-state-owned-enterprises-amendment-act-no-2-commencement-order-1990.md#DLM138989) of the State-Owned Enterprises Amendment Act (No 2) Commencement Order 1990 (SR 1990/166).
 
 </details>
+
+<a id="LMS84304"></a>
 
 #### 2 Provision for New Zealand Liquid Fuels Investment Limited to cease to be State enterprise
 
@@ -2053,9 +2104,13 @@ see section 1
 
 1 August 1990
 
+<a id="LMS84305"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [State-Owned Enterprises Amendment Act (No 3) 1990](../1990/83-state-owned-enterprises-amendment-act-no-3-1990.md#DLM214643), and shall be read together with and deemed part of the State-Owned Enterprises Act 1986 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS84306"></a>
 
 #### 3 Transfer of Crown assets and liabilities to New Zealand Liquid Fuels Investment Limited
 
@@ -2067,6 +2122,8 @@ This Act may be cited as the [State-Owned Enterprises Amendment Act (No 3) 1990]
 - (b) exercising, in relation to that company, a power conferred by section 23 of that Act at or about the same time as those Ministers transfer or dispose of shares in that company held by those Ministers.
 
 (2) This section shall be deemed to have come into force on 4 July 1990.
+
+<a id="LMS84307"></a>
 
 #### 4 Transfer of Crown assets and liabilities to New Zealand Timberlands (Bay of Plenty) Limited
 
@@ -2090,6 +2147,8 @@ This Act may be cited as the [State-Owned Enterprises Amendment Act (No 3) 1990]
 1991-08-08
 
 see section 1
+
+<a id="LMS84308"></a>
 
 #### 1 Short Title and commencement
 
@@ -2119,21 +2178,25 @@ see section 1
 
 - Section 1(3): sections 15, 17(3), (4), and (5) brought into force, on 10 December 1991, by [clause 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/267-finance-act-commencement-order-1991.md) of the Finance Act Commencement Order 1991 (SR 1991/267).
 - Section 1(3): sections 2, 3, 21, and 22 brought into force, on 13 December 1991, by [clause 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/267-finance-act-commencement-order-1991.md) of the Finance Act Commencement Order 1991 (SR 1991/267).
-- Section 1(3): section 10(3), (4), and (5) brought into force, on 22 January 1992, by the [Finance Act Commencement Order 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/1-finance-act-commencement-order-1992.md) (SR 1992/1).
-- Section 1(3): sections 10(1), (2), (6), 11, 12, and 13 brought into force, on 17 March 1992, by the [Finance Act Commencement Order (No 2) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/20-finance-act-commencement-order-no-2-1992.md) (SR 1992/20).
-- Section 1(3): sections 16, 17(1), (2), 18, 19, and 20 brought into force, on 17 April 1992, by the [Finance Act Commencement Order (No 3) 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) (SR 1992/79).
-- Section 1(3): section 4 brought into force, on 21 August 1996, by the [Finance Act Commencement Order 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/225-finance-act-commencement-order-1996.md) (SR 1996/225).
-- Section 1(3): sections 5, 6, and 7 brought into force, on 1 October 1996, by the [Finance Act Commencement Order (No 2) 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/290-finance-act-commencement-order-no-2-1996.md) (SR 1996/290).
-- Section 1(3): section 23 brought into force, on 1 May 2011, by the [Finance Act 1991 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/102-finance-act-1991-commencement-order-2011.md#DLM3650800) (SR 2011/102).
+- Section 1(3): section 10(3), (4), and (5) brought into force, on 22 January 1992, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/1-finance-act-commencement-order-1992.md) of the Finance Act Commencement Order 1992 (SR 1992/1).
+- Section 1(3): sections 10(1), (2), (6), 11, 12, and 13 brought into force, on 17 March 1992, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/20-finance-act-commencement-order-no-2-1992.md) of the Finance Act Commencement Order (No 2) 1992 (SR 1992/20).
+- Section 1(3): sections 16, 17(1), (2), 18, 19, and 20 brought into force, on 17 April 1992, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) of the Finance Act Commencement Order (No 3) 1992 (SR 1992/79).
+- Section 1(3): section 4 brought into force, on 21 August 1996, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/225-finance-act-commencement-order-1996.md) of the Finance Act Commencement Order 1996 (SR 1996/225).
+- Section 1(3): sections 5, 6, and 7 brought into force, on 1 October 1996, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/290-finance-act-commencement-order-no-2-1996.md) of the Finance Act Commencement Order (No 2) 1996 (SR 1996/290).
+- Section 1(3): section 23 brought into force, on 1 May 2011, by [clause 2](../../../secondary-legislation/pco-drafted/2011/102-finance-act-1991-commencement-order-2011.md#DLM3650805) of the Finance Act 1991 Commencement Order 2011 (SR 2011/102).
 - Section 1(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 1(5): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 1(9): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
+<a id="LMS84312"></a>
+
 ## Part 1 State-owned enterprises
 
 ### Timberlands West Coast Limited
+
+<a id="LMS84311"></a>
 
 #### 23 Provision for Timberlands West Coast Limited to cease to be State enterprise
 
@@ -2159,6 +2222,8 @@ see section 1
 
 see section 1
 
+<a id="LMS84313"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [State-Owned Enterprises Amendment Act 1992](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261058), and shall be read together with and deemed part of the State-Owned Enterprises Act 1986 (hereinafter referred to as “the principal Act”).
@@ -2173,13 +2238,15 @@ see section 1
 
 <details><summary>Amendment history</summary>
 
-- Section 1(3): section 16 brought into force, on 1 July 2010, by the [State-Owned Enterprises Amendment Act 1992 (MCS Limited) Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/91-state-owned-enterprises-amendment-act-1992-mcs-limited-commencement-order-2010.md#DLM2897706) (SR 2010/91).
+- Section 1(3): section 16 brought into force, on 1 July 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/91-state-owned-enterprises-amendment-act-1992-mcs-limited-commencement-order-2010.md#DLM2897711) of the State-Owned Enterprises Amendment Act 1992 (MCS Limited) Commencement Order 2010 (SR 2010/91).
 - Section 1(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 1(5): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
 ### New State enterprise
+
+<a id="LMS84316"></a>
 
 #### 16 Provision for MCS Limited to cease to be State enterprise
 
@@ -2205,6 +2272,8 @@ see section 1
 
 see section 1
 
+<a id="LMS84317"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Finance Act 1994.
@@ -2219,14 +2288,16 @@ see section 1
 
 <details><summary>Amendment history</summary>
 
-- Section 1(3): section 5 brought into force, on 18 November 1994, by the [Finance Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/253-finance-act-commencement-order-1994.md#DLM197220) (SR 1994/253).
-- Section 1(3): sections 6 and 7 brought into force, on 29 December 1994, by the [Finance Act Commencement Order (No 2) 1994](../../../secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md#DLM197228) (SR 1994/266).
+- Section 1(3): section 5 brought into force, on 18 November 1994, by [clause 2](../../../secondary-legislation/pco-drafted/1994/253-finance-act-commencement-order-1994.md#DLM197225) of the Finance Act Commencement Order 1994 (SR 1994/253).
+- Section 1(3): sections 6 and 7 brought into force, on 29 December 1994, by [clause 2](../../../secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md#DLM197233) of the Finance Act Commencement Order (No 2) 1994 (SR 1994/266).
 - Section 1(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 1(5): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
 ### GCS Limited
+
+<a id="LMS84320"></a>
 
 #### 5 Amendment to State-Owned Enterprises Act 1986
 
@@ -2249,6 +2320,8 @@ see section 1
 
 see section 1
 
+<a id="LMS84321"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [State-Owned Enterprises Amendment Act 1996](../1996/82-state-owned-enterprises-amendment-act-1996.md#DLM394107) and shall be read together with and deemed part of the State-Owned Enterprises Act 1986 (hereinafter referred to as “the principal Act”).
@@ -2261,13 +2334,17 @@ see section 1
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): section 3 brought into force, on 27 August 1996, by the [State-Owned Enterprises Amendment Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/236-state-owned-enterprises-amendment-act-commencement-order-1996.md#DLM223372) (SR 1996/236).
+- Section 1(2): section 3 brought into force, on 27 August 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/236-state-owned-enterprises-amendment-act-commencement-order-1996.md#DLM223377) of the State-Owned Enterprises Amendment Act Commencement Order 1996 (SR 1996/236).
 
 </details>
+
+<a id="LMS84322"></a>
 
 #### 2 Expiry
 
 This Act shall expire and be deemed to have been repealed on the close of the day that is 2 years after the date on which this Act receives the Royal assent unless an Order in Council is made under section 1(2) bringing the provisions of this Act into force before the close of that day.
+
+<a id="LMS84324"></a>
 
 #### 3 Provision for Works and Development Services Corporation (NZ) Limited to cease to be State enterprise
 
@@ -2295,6 +2372,8 @@ This Act shall expire and be deemed to have been repealed on the close of the da
 
 see section 1
 
+<a id="LMS84325"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act 1999](../1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM30514), and is part of the State-Owned Enterprises Act 1986 (“the principal Act”).
@@ -2311,15 +2390,19 @@ see section 1
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): section 4 (other than subsections (7)–(9)) brought into force, on 6 September 1999, by the [State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/272-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM291438) (SR 1999/272).
-- Section 1(2): section 4(7)–(9) brought into force, on 6 October 1999, by the [State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act Commencement Order (No 2) 1999](../../../secondary-legislation/pco-drafted/1999/329-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM295927) (SR 1999/329).
+- Section 1(2): section 4 (other than subsections (7)–(9)) brought into force, on 6 September 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/272-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM291443) of the State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act Commencement Order 1999 (SR 1999/272).
+- Section 1(2): section 4(7)–(9) brought into force, on 6 October 1999, by [clause 2](../../../secondary-legislation/pco-drafted/1999/329-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md#DLM295932) of the State-Owned Enterprises (Meteorological Service of New Zealand Limited and Vehicle Testing New Zealand Limited) Amendment Act Commencement Order (No 2) 1999 (SR 1999/329).
 - Section 1(6): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
 
+<a id="LMS84326"></a>
+
 #### 2 Expiry
 
 This Act expires and is deemed to have been repealed on the close of the day that is 2 years after the date on which this Act receives the Royal assent unless an Order in Council is made under section 1(2) bringing all or any of the provisions of this Act into force before the close of that day.
+
+<a id="LMS84328"></a>
 
 #### 3 Provision for Meteorological Service of New Zealand Limited to cease to be State enterprise
 
@@ -2351,17 +2434,27 @@ This Act expires and is deemed to have been repealed on the close of the day tha
 
 see section 2
 
+<a id="LMS84329"></a>
+
 #### 1 Title
 
 This Act is the [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994).
 
+<a id="LMS84331"></a>
+
 ## Part 1 Preliminary provisions
+
+<a id="LMS84330"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 June 2002.
 
+<a id="LMS84333"></a>
+
 ## Part 8 Miscellaneous
+
+<a id="LMS84332"></a>
 
 #### 69 References in other enactments
 
@@ -2391,6 +2484,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 28](../2018/27-statutes-amendment-act-2018.md#DLM7227216)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
@@ -2426,7 +2521,7 @@ Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-governmen
 
 Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-2001.md#DLM88957)
 
-State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23): [clause 3](../2000/24-employment-relations-act-2000.md#DLM61487)
+State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23): [clause 3](../../../secondary-legislation/pco-drafted/2001/23-state-owned-enterprises-landcorp-farming-limited-order-2001.md#DLM21619)
 
 Employment Relations Act 2000 (2000 No 24): [section 240](../2000/24-employment-relations-act-2000.md#DLM61487)
 
