@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 8 September 2018
 
 **Former title:** Superannuation Act 1956
 
@@ -86,7 +86,7 @@ An Act to consolidate and amend the law relating to superannuation
 **controlling authority**, in relation to,—
 
 - (a) a contributor employed in the Public Service, means the chief executive of the department concerned:
-- (b) a contributor employed in the education service, means the employer as defined in [section 2](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426046) of the State Sector Act 1988:
+- (b) a contributor employed in the education service, means the employer as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
 - (c) *\[Repealed\]*
 - (ca) a contributor employed by the New Zealand Qualifications Authority established under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, means the chief executive of that Authority:
 - (cb) *\[Repealed\]*
@@ -674,7 +674,7 @@ The provisions set out in [Schedule 3](#DLM448040) shall apply in respect of the
 
 The Fund consists of—
 
-- (a) the property and liabilities vested in the Authority by [section 21A](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98880) of the Government Superannuation Fund Amendment Act 2001; and
+- (a) the property and liabilities vested in the Authority by section 21A of the Government Superannuation Fund Amendment Act 2001; and
 - (b) money payable into the Fund under [section 14](#DLM446272).
 
 <details><summary>Amendment history</summary>
@@ -963,7 +963,7 @@ The following must from time to time be paid out of the Fund:
 - (b) the Fund controls the entity within the meaning of any relevant financial reporting standard (within the meaning of [section 5](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013); or
 - (c) the Fund can control directly or indirectly the composition of the board of the entity within the meaning of [sections 7](../1993/105-companies-act-1993.md#DLM320102) and [8](../1993/105-companies-act-1993.md#DLM320104) of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
-(4) This section limits [section 15B(5)(b)](#DLM446287), but does not limit [section 15B(5)(a)](#DLM446287) or [(c)](#DLM446287).
+(4) This section limits [section 15B(5)(b)](#DLM446287), but does not limit [section 15B(5)(a) or (c)](#DLM446287).
 
 (5) In this section, **Fund** means the Authority acting in respect of the Fund.
 
@@ -2689,8 +2689,8 @@ provided also that the provisions of [section 36](#DLM446553) shall not apply du
 - Section 52B(1): amended, on 25 October 1960, by section 3(1)(a) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
 - Section 52B(2): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 52B(2): amended, on 25 October 1960, by section 3(1)(b) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
-- Section 52B(2)(a): replaced, on 29 March 1985, by [section 12(1)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75902) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
-- Section 52B(2)(b): replaced, on 29 March 1985, by [section 12(1)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75902) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
+- Section 52B(2)(a): replaced, on 29 March 1985, by [section 12(1)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75685) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
+- Section 52B(2)(b): replaced, on 29 March 1985, by [section 12(1)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75685) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 52B(3): amended, on 29 March 1985, by [section 12(2)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75685) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 52B(3): amended, on 1 January 1962, pursuant to section 59(2) of the Universities Act 1961 (1961 No 54).
 - Section 52B(3): amended, on 25 October 1960, by section 3(1)(b) of the Government Superannuation Fund Amendment Act 1960 (1960 No 90).
@@ -4144,12 +4144,12 @@ provided that, with the consent of the Chief of Defence Force, this subsection s
 <details><summary>Amendment history</summary>
 
 - Section 71(3): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 71(3): amended, on 1 April 1990, pursuant to s[ection 102(5)](../1990/28-defence-act-1990.md#DLM206942) of the Defence Act 1990 (1990 No 28).
+- Section 71(3): amended, on 1 April 1990, pursuant to [section 102(5)](../1990/28-defence-act-1990.md#DLM206942) of the Defence Act 1990 (1990 No 28).
 - Section 71(4): inserted, on 14 December 1962, by [section 13](../1962/130-superannuation-amendment-act-1962.md#DLM340789) of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
 - Section 71(4): amended, on 26 April 2005, by [section 9](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335538) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 - Section 71(4): amended, on 29 March 1985, by [section 22(1)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75902) of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 71(4): amended, on 1 November 1976, by [section 29](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439032) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Section 71(4) proviso: amended, on 1 April 1990, pursuant to s[ection 102(5)](../1990/28-defence-act-1990.md#DLM206942) of the Defence Act 1990 (1990 No 28).
+- Section 71(4) proviso: amended, on 1 April 1990, pursuant to [section 102(5)](../1990/28-defence-act-1990.md#DLM206942) of the Defence Act 1990 (1990 No 28).
 - Section 71(4) proviso: amended, on 1 November 1976, by [section 29](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439032) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
 </details>
@@ -4639,7 +4639,7 @@ C × (0.7 + (0.014 × t))
 
 where—
 
-*C* is the retiring allowance that would have been payable—<br>- (a) had the contributor not elected to defer the retiring allowance, but after allowing for the effect of any election under [section 40](#DLM446670) or [section 48](#DLM446670) or [section 71M](#DLM447205); and<br>- (b) had neither [Part 1](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207531) nor [Part 3](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207587) of the Government Superannuation Fund Amendment Act 1990 been enacted:
+*C* is the retiring allowance that would have been payable—<br>- (a) had the contributor not elected to defer the retiring allowance, but after allowing for the effect of any election under [section 40](#DLM446582) or [section 48](#DLM446670) or [section 71M](#DLM447205); and<br>- (b) had neither [Part 1](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207531) nor [Part 3](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207587) of the Government Superannuation Fund Amendment Act 1990 been enacted:
 
 *t* is the number, if any, of years (including fractions of a year) by which the date to which the contributor elected to defer the retiring allowance precedes 1 October 1999.
 
@@ -5059,7 +5059,7 @@ Notwithstanding [section 74E(3)](#DLM447294), the retiring allowance of every Ju
 <details><summary>Amendment history</summary>
 
 - Section 74H: inserted, on 1 January 1981, by section 2 of the Government Superannuation Fund Amendment Act 1980 (1980 No 163).
-- Section 74H(3): amended (with effect on 1 May 1985), on 25 December 1986, by [section 18(2)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75902) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 74H(3): amended (with effect on 1 May 1985), on 25 December 1986, by [section 18(2)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100519) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 
 </details>
 
@@ -5074,7 +5074,7 @@ Notwithstanding [section 74E(3)](#DLM447294), the retiring allowance of every Ju
 <details><summary>Amendment history</summary>
 
 - Section 74I: inserted, on 1 January 1981, by section 2 of the Government Superannuation Fund Amendment Act 1980 (1980 No 163).
-- Section 74I(2): amended (with effect on 1 May 1985), on 25 December 1986, by [section 18(3)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75902) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 74I(2): amended (with effect on 1 May 1985), on 25 December 1986, by [section 18(3)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100519) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 
 </details>
 
@@ -5091,7 +5091,7 @@ Notwithstanding [section 74E(3)](#DLM447294), the retiring allowance of every Ju
 
 <details><summary>Amendment history</summary>
 
-- Section 74IA: inserted (with effect on 1 May 1985), on 25 December 1986, by [section 18(1)](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75902) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 74IA: inserted (with effect on 1 May 1985), on 25 December 1986, by [section 18(1)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100519) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 
 </details>
 
@@ -7476,7 +7476,7 @@ Where any contributory service as a contributor under this Part is computed unde
 
 (1) Except as provided in this section, nothing in [Part 2](#DLM446395) or [Part 2A](#DLM446842) shall apply to contributors or contributions under this Part.
 
-(2) Subject in the case of [section 23A](#DLM446438) to [section 88K](#DLM447776), sections 23A, [27](#DLM446464), [32](#DLM446505), [33](#DLM446508), [40](#DLM446582), [42](#DLM446601) (except subsection (2)), [43](#DLM446609), [48](#DLM446670), [51](#DLM446733), [55](#DLM446791), [58](#DLM446799), and [60](#DLM446822) shall apply to contributors and contributions under this Part as if those sections were also included in this Part.
+(2) Subject in the case of [section 23A](#DLM446438) to [section 88K](#DLM447776), [sections 23A](#DLM446438), [27](#DLM446464), [32](#DLM446505), [33](#DLM446508), [40](#DLM446582), [42](#DLM446601) (except subsection (2)), [43](#DLM446609), [48](#DLM446670), [51](#DLM446733), [55](#DLM446791), [58](#DLM446799), and [60](#DLM446822) shall apply to contributors and contributions under this Part as if those sections were also included in this Part.
 
 (3) [Sections 61M](#DLM446925), [61N](#DLM446932), [61O](#DLM446940), [61Q](#DLM446947), [61R](#DLM446956), and [61S](#DLM446976) shall apply in respect of contributors and contributions under this Part in the manner indicated in [sections 88H](#DLM447763) and [88I](#DLM447768).
 
@@ -8552,7 +8552,7 @@ Notwithstanding anything to the contrary in [Part 2](#DLM446395) or [Part 3](#DL
 
 <a id="DLM447993"></a>
 
-#### 95 Annual subsidies up to 1 July 1991 from Government and from funds or accounts out of which contributors' salaries are paid
+#### 95 Annual subsidies from Government and from funds or accounts out of which contributors' salaries are paid
 
 (1) During each financial year the Minister of Finance shall pay into the Fund out of public money, without further appropriation than this Act, the amount by which the amounts of the benefits estimated to be payable out of the Fund during that year in respect of contributors who are—
 
@@ -8583,6 +8583,7 @@ Self-expiry – see subsection (4)
 <details><summary>Amendment history</summary>
 
 - Section 95: replaced, on 1 August 1990, by [section 11(1)](../1990/77-government-superannuation-fund-amendment-act-no-2-1990.md#DLM214622) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
+- Section 95 heading: amended, on 8 September 2018, by [section 57](../2018/27-statutes-amendment-act-2018.md#DLM7227133) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 95(1): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 95(1)(a): amended, on 21 December 1992, by [section 42](../1992/142-public-finance-amendment-act-1992.md#DLM289849) of the Public Finance Amendment Act 1992 (1992 No 142).
 - Section 95(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -9802,6 +9803,8 @@ The board may delegate any of the functions or powers of the board or the Author
 
 4 October 1957
 
+<a id="LMS80998"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the Government Superannuation Fund Amendment Act 1957, and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”) .
@@ -9814,6 +9817,8 @@ This Act may be cited as the Government Superannuation Fund Amendment Act 1957, 
 
 ### Parliamentary superannuation
 
+<a id="LMS81000"></a>
+
 #### 6 Contributions and retiring allowances of members who retired before 1955
 
 Notwithstanding anything in sections 83 and 84 of the principal Act, the contributions and retiring allowances of contributors who ceased to be members before 1 January 1955 shall be computed in accordance with sections 76 and 77 of the Superannuation Act 1947 as if the Superannuation Amendment Act 1955 and the principal Act had not been passed
@@ -9823,6 +9828,8 @@ Notwithstanding anything in sections 83 and 84 of the principal Act, the contrib
 1961-12-01
 
 see section 1
+
+<a id="LMS81001"></a>
 
 #### 1 Short Title and commencement
 
@@ -9840,6 +9847,8 @@ see section 1
 
 ### Western Samoan Public Service
 
+<a id="LMS81003"></a>
+
 #### 4 Contributors with service in Samoa
 
 (1) All persons who, at the termination on 1 January 1962 of the Trusteeship Agreement for the Territory of Western Samoa, are contributors in respect of their service in the Western Samoan Public Service or the Western Samoa Trust Estates Corporation shall thereupon cease to be contributors to the Fund:
@@ -9856,6 +9865,8 @@ provided that, where the service of any person is then deemed under subsection (
 - (b) out of the Consolidated Fund, without further appropriation than this section, the amount certified by the Government Actuary as being the present value of the amounts which would have become payable from time to time under subsection (1) of section 95 of the principal Act in respect of service before the termination, on 1 January 1962, of the Trusteeship Agreement for the Territory of Western Samoa of those persons who cease under subsection (1) of this section to be contributors to the Fund.
 
 ### Parliamentary superannuation
+
+<a id="LMS81005"></a>
 
 #### 12 Saving of existing rights
 
@@ -9878,6 +9889,8 @@ is less than would be payable if this Act had not been passed, the annual retiri
 
 14 December 1962
 
+<a id="LMS81006"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Government Superannuation Fund Amendment Act 1962](../1962/130-superannuation-amendment-act-1962.md#DLM340765), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
@@ -9888,17 +9901,27 @@ This Act may be cited as the [Government Superannuation Fund Amendment Act 1962]
 
 </details>
 
+<a id="LMS81008"></a>
+
 ## Part 1 Miscellaneous provisions
+
+<a id="LMS81007"></a>
 
 #### 15 Saving
 
 Nothing in this Act shall affect any retiring allowance or annuity or refund which became payable under the principal Act before the commencement of this Act, and the principal Act shall apply to all such allowances and annuities and refunds as if this Act had not been passed.
 
+<a id="LMS81027"></a>
+
 ## Part 2 Police and prisons service
+
+<a id="LMS81009"></a>
 
 #### 16 Commencement
 
 This Part shall come into force on 21 March 1963.
+
+<a id="LMS81015"></a>
 
 #### 17 Interpretation
 
@@ -9915,6 +9938,8 @@ In this Part, unless the context otherwise requires,—
 
 </details>
 
+<a id="LMS81016"></a>
+
 #### 17A Restricted application of this Part to certain members of Police
 
 Notwithstanding anything in this Part applying to members of the Police, nothing in this Part shall apply in respect of any person who is a member of the Police on 1 May 1985 or any person who becomes a member of the Police after that date.
@@ -9925,6 +9950,8 @@ Notwithstanding anything in this Part applying to members of the Police, nothing
 
 </details>
 
+<a id="LMS81017"></a>
+
 #### 17B Restricted application of Act to prisons service
 
 Notwithstanding anything in this Part applying to members of the prisons service, nothing in this Part shall apply in respect of any person who is a member of the prisons service on 11 December 1986 (unless that person has made an election under section 88O(3) of the principal Act), or any person who becomes a member of the prisons service after that date.
@@ -9934,6 +9961,8 @@ Notwithstanding anything in this Part applying to members of the prisons service
 - Section 17B: inserted, on 25 December 1986, by [section 32](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100534) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 
 </details>
+
+<a id="LMS81018"></a>
 
 #### 18 Contributors
 
@@ -9955,17 +9984,23 @@ provided that any temporary employee who has obtained the approval of the releva
 
 </details>
 
+<a id="LMS81019"></a>
+
 #### 19 Rate of contribution
 
 The contribution to be made by a member of the Police or of the prisons service shall be in accordance with the scale set out in the Schedule and shall be deducted from his salary as the salary becomes payable from time to time.
 
 1958 No 109 s 19
 
+<a id="LMS81020"></a>
+
 #### 20 Rates of contribution by existing contributors
 
 The rate of contribution payable in respect of future service in the Police or the prisons service by any member of the Police or of the prisons service who is a contributor to the Fund at the commencement of this Part shall be the appropriate rate payable under this Part having regard to his age at the date of the commencement of his contributory service.
 
 1958 No 109 s 20
+
+<a id="LMS81021"></a>
 
 #### 21 Computation of contributory service
 
@@ -9983,6 +10018,8 @@ provided also that every fraction of a year of contributory service in the Polic
 
 1958 No 109 s 21
 
+<a id="LMS81022"></a>
+
 #### 22 Transfer to or from other branches of Government Service
 
 (1) Where a contributing member of the Police or of the prisons service transfers from the Police or the prisons service to another branch of the Government service, the rate of contribution payable in respect of his service in that branch shall be the appropriate rate payable under the principal Act having regard to his age at the date of the commencement of his contributory service. In any such case any period of service in the Police or the prisons service shall be computed as if that service were ordinary contributory service in the branch to which the contributor transfers and he shall be entitled to a refund of an amount equal to the difference between his actual contributions and the contributions he would have paid if he had been employed in that branch during his service in the Police or the prisons service.
@@ -9990,6 +10027,8 @@ provided also that every fraction of a year of contributory service in the Polic
 (2) Where a contributor transfers from another branch of the Government service to the Police or the prisons service, the rate of contribution payable by him in respect of his service in the Police or the prisons service shall be the appropriate rate payable under this Part, having regard to his age at the date of the commencement of his contributory service.
 
 1958 No 109 s 22
+
+<a id="LMS81023"></a>
 
 #### 23 Reimbursement of Fund
 
@@ -10000,6 +10039,8 @@ provided also that every fraction of a year of contributory service in the Polic
 (3) The annual instalments that would have been payable to the Fund pursuant to section 23 of the Police Act 1958 had that section not been repealed shall continue to be payable as if that section were still in force.
 
 1958 No 109 s 23
+
+<a id="LMS81024"></a>
 
 #### 24 No election to contribute in respect of certain employment
 
@@ -10014,17 +10055,23 @@ A member of the Police or of the prisons service contributing to the Fund under 
 
 </details>
 
+<a id="LMS81025"></a>
+
 #### 25 Special provisions as to service in island territories
 
 Where any period of contributory service by a member of the Police or of the prisons service is computed in accordance with section 51 of the principal Act, the provisions of this Part shall not, without the consent of the relevant controlling authority and except on such terms and conditions as may be prescribed by the Minister of Finance, apply to that member in respect of that period.
 
 1958 No 109 s 25
 
+<a id="LMS81026"></a>
+
 #### 26 Application of principal Act
 
 Except as otherwise provided in this Part, all the provisions of the principal Act, as far as they are applicable and with any necessary modifications, shall apply to members of the Police or of the prisons service as they apply to other persons in the Government service.
 
 1958 No 109 s 26(2)
+
+<a id="LMS81030"></a>
 
 ## Schedule Rates of contribution to Superannuation Fund by members of the Police or of the prisons service
 
@@ -10035,6 +10082,8 @@ s 19
 - Schedule: replaced (with effect on 15 June 1969), on 18 September 1969, by [section 2(2)](../1969/38-superannuation-amendment-act-1969.md#DLM392068) of the Government Superannuation Fund Amendment Act 1969 (1969 No 38).
 
 </details>
+
+<a id="LMS81028"></a>
 
 ### Part 1 Members who have not duly elected (in accordance with subsection (4) of section 2 of the Government Superannuation Fund Amendment Act 1969) to contribute under Part 2 of this schedule
 
@@ -10057,6 +10106,8 @@ s 19
 | Exceeding 40 years but not exceeding 45 years | 10.6 |
 | Exceeding 45 years but not exceeding 50 years | 11.8 |
 | Exceeding 50 years | 13.0 |
+
+<a id="LMS81029"></a>
 
 ### Part 2 Members who have duly elected (in accordance with subsection (4) of section 2 of the Government Superannuation Fund Amendment Act 1969) to contribute under this Part
 
@@ -10086,6 +10137,8 @@ s 19
 
 see section 1(2)
 
+<a id="LMS81031"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may cited as the [Government Superannuation Fund Amendment Act 1969](../1969/38-superannuation-amendment-act-1969.md#DLM392060), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
@@ -10097,6 +10150,8 @@ see section 1(2)
 - Section 1(1): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
 </details>
+
+<a id="LMS81033"></a>
 
 #### 2 Rates of contribution to Fund
 
@@ -10157,6 +10212,8 @@ provided that the additional contribution of 1% shall be proportionately adjuste
 
 </details>
 
+<a id="LMS81034"></a>
+
 #### 3 Adjustable retiring allowances, annual allowances, and annuities
 
 Every retiring allowance, annual allowance, and annuity payable under the principal Act shall be adjustable in accordance with the provisions of this Act.
@@ -10166,6 +10223,8 @@ Every retiring allowance, annual allowance, and annuity payable under the princi
 - Section 3: replaced, on 25 December 1986, by [section 34](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100537) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 
 </details>
+
+<a id="LMS81035"></a>
 
 #### 3A Additional payments for period 1 October 2010 to 27 April 2011
 
@@ -10183,11 +10242,15 @@ Every retiring allowance, annual allowance, and annuity payable under the princi
 
 </details>
 
+<a id="LMS81036"></a>
+
 #### 4 Provision for annual adjustment
 
 Subject to the provisions of this Act, every retiring allowance, annual allowance, and annuity specified in section 3 shall be adjusted annually where appropriate on and after the date of the first 4-weekly payment of the retiring allowance, annual allowance, or annuity under section 89 of the principal Act in each financial year commencing on 1 April and ending with 31 March:
 
 provided that the adjustment in the year 1969 shall be made on and after the commencement of this Act.
+
+<a id="LMS81038"></a>
 
 #### 5 Percentage of annual adjustment
 
@@ -10246,6 +10309,8 @@ where—
 
 </details>
 
+<a id="LMS81039"></a>
+
 #### 6 Amount of annual adjustment
 
 (1) For the purposes of this section the term **basic allowance** means the annual amount of the retiring allowance, annual allowance, or annuity as initially payable under the principal Act, after the effect of any election made under section 48 or section 91 of that Act or under the corresponding provisions of any former Act, but disregarding the effect of any election made under section 40 or section 91B of that Act or under the corresponding provisions of any former Act; and (subject as aforesaid) includes any increases provided under the principal Act and any other Act except this Act, and any cost of living bonus granted and still payable.
@@ -10260,6 +10325,8 @@ provided that the annual amount of any retiring allowance as so determined, to b
 - Section 6(2) proviso: amended, on 25 December 1986, by [section 28(2)](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100530) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 
 </details>
+
+<a id="LMS81044"></a>
 
 #### 7 Initial adjustments
 
@@ -10303,6 +10370,8 @@ provided that no increased payment shall be made in respect of any period before
 
 </details>
 
+<a id="LMS81045"></a>
+
 #### 8 Limit to amount of annual adjustment
 
 (1) Notwithstanding anything to the contrary in this Act, the amount to be added to any basic allowance pursuant to subsection (2) of section 6 shall not exceed—
@@ -10328,6 +10397,8 @@ provided that no increased payment shall be made in respect of any period before
 
 </details>
 
+<a id="LMS81046"></a>
+
 #### 9 Adjustments to annuities
 
 Where any annuity payable to a spouse or partner under section 45, section 79, or section 87 of the principal Act has ceased to be payable because of the marriage of that spouse or partner and has again become payable, any adjustments to the annuity shall be made as if it had been payable throughout the period during which it was not payable; but nothing in this section shall be construed so as to enable the payment of any adjustment in respect of any period during which the annuity was not payable under section 45, section 79, or section 87 of the principal Act.
@@ -10338,6 +10409,8 @@ Where any annuity payable to a spouse or partner under section 45, section 79, o
 - Section 9: amended, on 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 
 </details>
+
+<a id="LMS81047"></a>
 
 #### 10 Application of principal Act to Schedule 2
 
@@ -10352,6 +10425,8 @@ For the purposes of Schedule 2—
 
 </details>
 
+<a id="LMS81048"></a>
+
 #### 11 Authority may make certain adjustments
 
 Notwithstanding anything in this Act, if at any time it appears to the Authority that for an extended period there has been no significant increase in the cost of living, the Authority may make such increases to the retiring allowance of any contributor or to the annual allowance of any approved dependant of any contributor or to the annuity of the spouse or partner of any contributor as the Authority considers warranted.
@@ -10365,6 +10440,8 @@ Notwithstanding anything in this Act, if at any time it appears to the Authority
 - Section 11: amended, on 1 November 1976, by [section 16](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439019) of the Government Superannuation Fund Amendment Act 1976 (1976 No 130).
 
 </details>
+
+<a id="LMS81050"></a>
 
 ## Schedule 2 Proportion of percentage to be applied to any retiring allowance, annual allowance, or annuity
 
@@ -10381,6 +10458,8 @@ s 5
 | 1 | Where the contributory service terminated before 15 June 1969. | 90% |
 | 2 | Where the contributory service commenced before 15 June 1969 and has not terminated by that date, and the case is not one to which clause 3 of this schedule applies. | The higher of—<br>- (a) 90%; and<br>- (b) 80% plus a percentage calculated in accordance with the following formula:<br>(a ÷ b) × 20%<br>where—<br>*a* is the period of contributory service after 14 June 1969; and<br>*b* is the total period of contributory service,—<br>the calculation to be to the nearest whole number percent unless the application of the formula gives a figure exactly 0.5% below a whole number percent, in which case the calculation must be to the nearest whole number percent above. |
 | 3 | Where—<br>- (a) the contributory service commences on or after 15 June 1969; or<br>- (b) the retiring allowance, annual allowance, or annuity is payable under Part 2A, Part 3A, Part 4, Part 5A, Part 6A, or Part 6B of the principal Act; or<br>- (ba) the annual retiring allowance, annual allowance, or annuity is payable under Part 6 of the principal Act as a result of a person ceasing to be a member after 30 June 1992; or<br>- (c) the retiring allowance, annual allowance, or annuity is payable to or in respect of any person in respect of whom an election has been made under section 16 or section 17 of the Government Superannuation Fund Amendment Act 1986. | 100%. |
+
+<a id="LMS81051"></a>
 
 ## Schedule 3 Date of qualification
 
@@ -10418,6 +10497,8 @@ s 7
 
 27 November 1970
 
+<a id="LMS81052"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Government Superannuation Fund Amendment Act 1970](../1970/116-superannuation-amendment-act-1970.md#DLM395723), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
@@ -10428,7 +10509,11 @@ This Act may be cited as the [Government Superannuation Fund Amendment Act 1970]
 
 </details>
 
+<a id="LMS81056"></a>
+
 ## Part 1 Miscellaneous provisions
+
+<a id="LMS81053"></a>
 
 #### 5 Superannuation of District Court Judges, Maori Land Court Judges, and the Solicitor-General
 
@@ -10459,6 +10544,8 @@ This Act may be cited as the [Government Superannuation Fund Amendment Act 1970]
 - Section 5(6): repealed, on 1 January 1981, by section 6(4) of the Government Superannuation Fund Amendment Act 1980 (1980 No 163).
 
 </details>
+
+<a id="LMS81054"></a>
 
 #### 6 Superannuation of Judges
 
@@ -10500,6 +10587,8 @@ This Act may be cited as the [Government Superannuation Fund Amendment Act 1970]
 
 </details>
 
+<a id="LMS81055"></a>
+
 #### 7 Parliamentary superannuation
 
 (1) *\[Repealed\]*
@@ -10531,11 +10620,17 @@ This Act may be cited as the [Government Superannuation Fund Amendment Act 1970]
 
 </details>
 
+<a id="LMS81067"></a>
+
 ## Part 2 Superannuation of members of Calibration Flight of Ministry of Transport
+
+<a id="LMS81057"></a>
 
 #### 10 Commencement
 
 This Part shall be deemed to have come into force on 11 September 1969.
+
+<a id="LMS81059"></a>
 
 #### 11 Contributors who are members of Calibration Flight
 
@@ -10549,6 +10644,8 @@ provided that any member of the said Occupational Class who immediately before t
 - Section 11 proviso: amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 
 </details>
+
+<a id="LMS81060"></a>
 
 #### 12 Retiring allowances of members of Calibration Flight
 
@@ -10570,6 +10667,8 @@ provided that any member of the said Occupational Class who immediately before t
 
 provided that percentages for ages intermediate between any of the ages specified in the foregoing table shall be graduated progressively in accordance with the percentages set out in that table.
 
+<a id="LMS81061"></a>
+
 #### 13 Contributions by members of Calibration Flight
 
 Notwithstanding anything to the contrary in section 29 of the principal Act, the contribution to be made by a contributor who is subject to this Part shall as from the commencement of this Part be the following percentage of his salary as the salary becomes payable from time to time, that is to say:
@@ -10588,9 +10687,13 @@ provided that where the contributor has made an election under subsection (4) of
 
 </details>
 
+<a id="LMS81062"></a>
+
 #### 14 Election to surrender portion of retiring allowance and receive cash payment
 
 Where any contributor who is subject to this Part elects under section 91 of the principal Act to surrender his right to a proportion of his retiring allowance, he shall receive instead thereof payment out of the Fund of a sum equal to 15 times the amount by which his annual retiring allowance is reduced pursuant to the surrender.
+
+<a id="LMS81063"></a>
 
 #### 15 Computing length of contributory service
 
@@ -10604,9 +10707,13 @@ provided that this section shall not apply in respect of any period during which
 
 </details>
 
+<a id="LMS81064"></a>
+
 #### 16 Contributor transferring from Calibration Flight to another branch of Government service
 
 Where any contributor who is subject to this Part transfers from the said Occupational Class to another branch of the Government service before becoming entitled to a retiring allowance under section 35 of the principal Act (as modified by this Part), the rate of his contribution to the Fund shall be the appropriate rate payable under the principal Act, having regard to his age at the date of the commencement of his contributory service. In every such case, any reduction of the length of his contributory service under section 15 shall be disregarded, and he shall be entitled to a refund, without interest, of an amount equal to the difference between his actual contributions and the contributions he would have paid if he had been employed in that branch during his service in the said Occupational Class.
+
+<a id="LMS81065"></a>
 
 #### 17 Contributor entitled to retiring allowance continuing in Government employment
 
@@ -10639,6 +10746,8 @@ Where any contributor who is subject to this Part transfers from the said Occupa
 
 </details>
 
+<a id="LMS81066"></a>
+
 #### 18 Application of principal Act
 
 Except as otherwise provided in this Part, all the provisions of the principal Act, as far as they are applicable and with any necessary modifications, shall apply to contributors who are subject to this Part as they apply to other persons in the Government service.
@@ -10648,6 +10757,8 @@ Except as otherwise provided in this Part, all the provisions of the principal A
 1972-10-20
 
 see section 1
+
+<a id="LMS81068"></a>
 
 #### 1 Short Title and commencement
 
@@ -10663,7 +10774,11 @@ see section 1
 
 </details>
 
+<a id="LMS81070"></a>
+
 ## Part 2 Miscellaneous amendments
+
+<a id="LMS81069"></a>
 
 #### 6 Rates of annuities payable to surviving spouses and partners
 
@@ -10705,6 +10820,8 @@ provided that the annual amount of any such annuity, as determined under the pro
 
 21 November 1973
 
+<a id="LMS81071"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Government Superannuation Fund Amendment Act 1973](../1973/94-superannuation-amendment-act-1973.md#DLM410874), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
@@ -10714,6 +10831,8 @@ This Act may be cited as the [Government Superannuation Fund Amendment Act 1973]
 - Section 1: amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
 </details>
+
+<a id="LMS81072"></a>
 
 #### 3 Contributors who are members of Calibration Flight of Ministry of Transport
 
@@ -10742,6 +10861,8 @@ provided that where any such person does not so elect,—
 
 see section 1(2)
 
+<a id="LMS81073"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act 1974](../1974/138-superannuation-amendment-act-1974.md#DLM425988), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956.
@@ -10753,6 +10874,8 @@ see section 1(2)
 - Section 1(1): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
 </details>
+
+<a id="LMS81074"></a>
 
 #### 4 Application of this Act
 
@@ -10766,11 +10889,15 @@ provided that no increased payment shall be made in respect of any period before
 
 see section 1(2)
 
+<a id="LMS81075"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act 1976](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM438794), and shall be read together with and deemed part of the Act heretofore known as the Superannuation Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) Sections 2(1), 5, 6, 8, 9, 10, 11, 20, 21, 27, 31, 33, 35, and 37 and Schedule 3 shall be deemed to have come into force on 1 April 1975; sections 12 and 13 shall be deemed to have come into force on 15 April 1976; and the remaining provisions of this Act shall come into force on the date on which this Act receives the Governor-General's assent.
+
+<a id="LMS81076"></a>
 
 #### 12 Percentage of annual adjustment
 
@@ -10788,11 +10915,15 @@ see section 1(2)
 
 </details>
 
+<a id="LMS81077"></a>
+
 #### 17 Adjustments to allowances, etc, payable before commencement of this Act
 
 The adjustments to any retiring allowance, annual allowance, or annuity payable before the commencement of this section shall be made as if this Act had commenced on 31 March 1956:
 
 provided that no increased payment shall be made in respect of any period before 15 April 1976.
+
+<a id="LMS81082"></a>
 
 #### 35 Employers' contributions in respect of prescribed period to be added to refunds and transfer values
 
@@ -10818,17 +10949,25 @@ provided that no increased payment shall be made in respect of any period before
 
 see section 1(2)
 
+<a id="LMS81083"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act 1979](../1979/46-government-superannuation-fund-amendment-act-1979.md#DLM34095), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided by sections 2, 12(3), 13(3), 18(2), and 19(2), this Act shall come into force on the day on which it receives the Governor-General's assent.
 
+<a id="LMS81104"></a>
+
 ## Part 1 Annual adjustments to allowances payable to contributors under the age of 60 years
+
+<a id="LMS81084"></a>
 
 #### 2 Commencement
 
 This Part shall be deemed to have come into force on 12 April 1979.
+
+<a id="LMS81093"></a>
 
 #### 3 Interpretation
 
@@ -10850,6 +10989,8 @@ For the purposes of this Part—
 - (b) includes contributory service as so defined; but
 - (c) does not include any service that is subject to any Act that excludes such service from the provisions of the principal Act or any corresponding former Act.
 
+<a id="LMS81094"></a>
+
 #### 4 Application of this Part
 
 This Part shall apply to every contributor under Part 2 of the principal Act who is less than 60 years of age, being—
@@ -10862,15 +11003,21 @@ This Part shall apply to every contributor under Part 2 of the principal Act who
 - (f) a contributor who, without having completed 40 years or more of contributory service but after having completed 40 years or more of Government service, retires from the Government service after 31 March 1979, and who qualifies for a retiring allowance pursuant to section 35(3)(g) of the principal Act; or
 - (g) a contributor who, without having completed 40 years or more of contributory service or 40 years or more of Government service, retires from the Government service after 31 March 1979, but who survives for such period that he would have completed 40 years of Government service had he not retired from the Government service.
 
+<a id="LMS81095"></a>
+
 #### 5 Provision for annual adjustment
 
 Subject to section 6, every retiring allowance payable pursuant to Part 2 of the principal Act to a contributor to whom this Part applies shall be adjusted annually with effect on and after the first 4-weekly payment of the retiring allowance under section 89 of the principal Act in each financial year.
+
+<a id="LMS81096"></a>
 
 #### 6 Initial adjustments
 
 (1) Subject to subsection (2), the initial adjustment to be made to any retiring allowance shall be made with effect on and after the first annual adjustment date in the financial year commencing after the contributor's date of qualification.
 
 (2) Where the date of qualification of a contributor is before 1 April 1979, the initial adjustment shall be made with effect on and after 12 April 1979.
+
+<a id="LMS81099"></a>
 
 #### 7 Percentage of annual adjustment
 
@@ -10889,11 +11036,15 @@ Subject to section 6, every retiring allowance payable pursuant to Part 2 of the
 
 </details>
 
+<a id="LMS81100"></a>
+
 #### 8 Amount of annual adjustment
 
 (1) Subject to subsection (2), the annual amount of the retiring allowance to be paid on and after the date of any annual adjustment until the next adjustment shall be determined by adding to the basic allowance an amount calculated by applying the aggregate percentage of increase to the basic allowance.
 
 (2) The annual amount of any retiring allowance as so determined, to be paid on and after the date of any annual adjustment, shall be increased or reduced, as the case may be, in accordance with any election by the contributor under section 40 of the principal Act or under the corresponding provisions of any former Act.
+
+<a id="LMS81101"></a>
 
 #### 9 Rights of surviving spouses or partners
 
@@ -10907,9 +11058,13 @@ If a surviving spouse or partner elects pursuant to section 45 of the principal 
 
 </details>
 
+<a id="LMS81102"></a>
+
 #### 10 Cessation of adjustments
 
 Notwithstanding any of the foregoing provisions of this Part, no adjustments to any retiring allowance pursuant to this Part shall be made with respect to any period on or after the annual adjustment date next following the 60th anniversary of the contributor's birth.
+
+<a id="LMS81103"></a>
 
 #### 11 Application of Government Superannuation Fund Amendment Act 1969 to retiring allowances of contributors and annuities of surviving spouses or partners
 
@@ -10943,11 +11098,15 @@ the annuity of any surviving spouse or partner shall not include any amount by w
 
 see section 1(2)
 
+<a id="LMS81105"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Government Superannuation Fund Amendment Act 1980, and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 January 1981.
+
+<a id="LMS81106"></a>
 
 #### 7 Savings
 
@@ -10959,9 +11118,13 @@ Notwithstanding the repeal of Part 4 of the principal Act by section 2, the prov
 
 29 March 1985
 
+<a id="LMS81107"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Government Superannuation Fund Amendment Act 1985](../1985/62-government-superannuation-fund-amendment-act-1985.md#DLM75669), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS81108"></a>
 
 #### 14 Special provision in respect of contributors under Part 2 of principal Act who retire between 1 December 1984 and 1 May 1985 or die between 1 December 1984 and 1 November 1985
 
@@ -10987,9 +11150,13 @@ This Act may be cited as the [Government Superannuation Fund Amendment Act 1985]
 
 29 March 1985
 
+<a id="LMS81109"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Government Superannuation Fund Amendment Act (No 2) 1985](../1985/63-government-superannuation-fund-amendment-act-no-2-1985.md#DLM75906), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS81110"></a>
 
 #### 3 Special provisions in respect of contributors who retire or die between 1 December 1984 and 1 May 1985
 
@@ -11009,11 +11176,15 @@ This Act may be cited as the [Government Superannuation Fund Amendment Act (No 2
 
 see section 1(2)
 
+<a id="LMS81111"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act 1986](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM99993), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided in sections 18(4) and 19(2), this Act shall come into force on the day after the date on which it receives the Governor-General's assent.
+
+<a id="LMS81112"></a>
 
 #### 16 Special provisions in respect of certain contributors who retire between 1 December 1984 and 5 December 1986
 
@@ -11033,6 +11204,8 @@ see section 1(2)
 - Section 16(2): amended, on 26 April 2005, by [section 4(1)](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335529) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 
 </details>
+
+<a id="LMS81113"></a>
 
 #### 17 Special provisions in respect of certain contributors who die between 1 December 1984 and 5 December 1986 and before retiring
 
@@ -11055,6 +11228,8 @@ see section 1(2)
 
 ### Judicial superannuation
 
+<a id="LMS81115"></a>
+
 #### 24 Special provision in respect of certain contributors who retire or die between 1 May 1985 and 10 December 1986 or die between 1 December 1984 and 10 December 1986
 
 (1) Every member of the prisons service to whom Part 2 of the Government Superannuation Fund Amendment Act 1962 applies who first became entitled to receive a retiring allowance on or after 1 May 1985 may elect, before 1 July 1987, or such later date as the Board may allow, that Part 6B of the principal Act shall apply in respect of that person.
@@ -11067,11 +11242,15 @@ see section 1(2)
 
 </details>
 
+<a id="LMS81116"></a>
+
 #### 27 Capitalisation of part of annuity
 
 (1), (2) *Amendment(s) incorporated in the Act(s)*.
 
 (3) Section 91A(2) of the principal Act (as substituted by subsection (1)) shall apply in respect of contributors to the Fund under Part 4 or Part 5 of this Act as if it had come into force on 1 December 1984.
+
+<a id="LMS81117"></a>
 
 #### 33 Amendments to Government Superannuation Fund Amendment Act 1969 and repeals
 
@@ -11102,6 +11281,8 @@ see section 1(2)
 
 see section 1(2)
 
+<a id="LMS81118"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act 1987](../1987/187-government-superannuation-fund-amendment-act-1987.md#DLM125341), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
@@ -11110,11 +11291,15 @@ see section 1(2)
 
 ### Transitional provisions
 
+<a id="LMS81120"></a>
+
 #### 10 Extended time within which to make elections
 
 (1) Notwithstanding anything in Part 6 of the principal Act (as substituted by section 2), any person who ceased to be a member of the House of Representatives in the period beginning on 1 April 1987 and ending with the passing of this Act and who was entitled at any time in that period to make an election under Part 6 of the principal Act (as so substituted) may make that election at any time in the period beginning with the date of the passing of this Act and ending with the close of 31 March 1988.
 
 (2) Nothing in this section limits any right conferred on any person by any provision of Part 6 of the principal Act (as so substituted) to make an election under that Part at any time after 31 March 1988.
+
+<a id="LMS81121"></a>
 
 #### 11 Limited right to revoke or amend elections or to make new elections
 
@@ -11140,11 +11325,15 @@ is made under subsection (1), that revocation, amendment, or election shall be m
 
 shall be deemed, for the purposes of section 85(3) of the principal Act, not to have received that payment or refund.
 
+<a id="LMS81122"></a>
+
 #### 12 Contributions
 
 The substitution in the principal Act by section 2 of a new section 83 does not entitle any person to a refund of any superannuation contributions deducted from the salary of that person before 1 April 1987.
 
 ### Saving
+
+<a id="LMS81124"></a>
 
 #### 13 Saving
 
@@ -11160,19 +11349,27 @@ The substitution in the principal Act by section 2 of a new section 83 does not 
 
 see section 1(2)
 
+<a id="LMS81125"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act 1988](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128780), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 April 1988.
 
+<a id="LMS81129"></a>
+
 ## Part 1 Adjustments
+
+<a id="LMS81126"></a>
 
 #### 2 Beneficiary's date of qualification for adjustments
 
 (1), (2) *Amendment(s) incorporated in the Act(s)*.
 
 (3) No person shall be entitled, by reason of the enactment of this section, to any increased payment in respect of any retiring allowance that was paid or is payable in respect of any period before 28 April 1988.
+
+<a id="LMS81127"></a>
 
 #### 3 Limit on increased retiring allowance payable
 
@@ -11193,6 +11390,8 @@ see section 1(2)
 
 </details>
 
+<a id="LMS81128"></a>
+
 #### 4 Special provision in relation to annuities
 
 (1) For the purpose of calculating any annuity payable under section 45(2) or (3) of the principal Act, the rate of the retiring allowance to which the contributor was entitled at the date of the contributor's death shall be deemed to include any adjustments that would have been payable if section 2 of this Act had been enacted before the date of the contributor's death and if (except in the case of a contributor entitled to a retiring allowance under section 36 or section 69 of the principal Act) section 3 of this Act had applied to that contributor.
@@ -11205,11 +11404,15 @@ see section 1(2)
 
 see section 1(2)
 
+<a id="LMS81130"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act 1989](../1989/23-government-superannuation-fund-amendment-act-1989.md#DLM147074), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall be deemed to have come into force on 1 April 1988.
+
+<a id="LMS81131"></a>
 
 #### 7 Transitional provisions
 
@@ -11222,6 +11425,8 @@ see section 1(2)
 
 (3) Any amount payable under subsection (1) or subsection (2) shall be paid without interest.
 
+<a id="LMS81132"></a>
+
 #### 8 Savings
 
 Notwithstanding the repeal of Part 5 of the principal Act by section 3, any retiring allowances, annuities, other allowances, and payments that are payable under that Part immediately before the commencement of this Act shall continue to be payable as if this Act had not been passed.
@@ -11232,13 +11437,19 @@ Notwithstanding the repeal of Part 5 of the principal Act by section 3, any reti
 
 see section 1(2)
 
+<a id="LMS81133"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act 1990](../1990/30-government-superannuation-fund-amendment-act-1990.md#DLM207525), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 April 1990.
 
+<a id="LMS81144"></a>
+
 ## Part 1 Reduction of existing allowances and annuities
+
+<a id="LMS81134"></a>
 
 #### 2 Application of this Part
 
@@ -11248,9 +11459,13 @@ This Part applies to every retiring allowance, annual allowance, and annuity tha
 - (b) any allowance or annuity payable in respect of any contributor to the Fund under section 22B or section 22BA or section 50 or section 50A of the principal Act; or
 - (c) any allowance or annuity to which section 9 applies.
 
+<a id="LMS81135"></a>
+
 #### 3 Existing retiring allowances, annual allowances, and annuities to be reduced
 
 Every instalment payable under section 89 of the principal Act after 31 March 1990 of every retiring allowance, annual allowance, and annuity to which this Part applies shall be reduced in accordance with the provisions of this Part.
+
+<a id="LMS81137"></a>
 
 #### 4 Amount of reduction
 
@@ -11270,9 +11485,13 @@ where—
 
 </details>
 
+<a id="LMS81138"></a>
+
 #### 5 Amount of retiring allowance, etc, to include amount of any cost of living bonus or other adjustment
 
 For the purpose of calculating the amount of any reduction to be made on any date in accordance with this Part, the amount of any retiring allowance, annual allowance, or annuity shall be taken to include any adjustments as at that date in accordance with the Government Superannuation Fund Amendment Act 1969 or the Government Superannuation Fund Amendment Act 1979 or the principal Act.
+
+<a id="LMS81139"></a>
 
 #### 6 Suspended allowances, etc
 
@@ -11281,9 +11500,13 @@ Where any retiring allowance, annual allowance, or annuity that is, before 1 Apr
 - (a) the allowance or annuity had been payable at 31 March 1990; and
 - (b) a full instalment had been payable on the first payment date for allowances and annuities after 31 March 1990.
 
+<a id="LMS81140"></a>
+
 #### 7 Date on which allowance or annuity becomes payable under section 71N
 
 For the purposes of determining whether any retiring allowance, annual allowance, or annuity is payable as at 31 March 1990, no account shall be taken of section 71N(6) of the principal Act (which provides that certain contributors under Part 3A shall be deemed to have been receiving an annual retiring allowance from the date of retirement).
+
+<a id="LMS81141"></a>
 
 #### 8 Amount of annuity payable to spouse or partner
 
@@ -11310,9 +11533,13 @@ For the purposes of determining whether any retiring allowance, annual allowance
 
 </details>
 
+<a id="LMS81142"></a>
+
 #### 9 Part not to apply to pensioners and annuitants who are resident overseas as at 31 March 1990
 
 This Part does not apply to any retiring allowance, annual allowance, or annuity that is, as at 31 March 1990, being paid by the Board to an address outside New Zealand in respect of a person whom the Board is satisfied is not resident in New Zealand within the meaning of the Income Tax Act 1976.
+
+<a id="LMS81143"></a>
 
 #### 10 Reduction of pensions on return to New Zealand
 
@@ -11341,7 +11568,11 @@ shall be reduced, as from the date on which the person becomes so resident, in a
 
 </details>
 
+<a id="LMS81148"></a>
+
 ## Part 2 Amendments to principal Act in respect of allowances, annuities, and payments commencing on and after 1 April 1990
+
+<a id="LMS81145"></a>
 
 #### 31 Savings in respect of certain overseas staff
 
@@ -11352,6 +11583,8 @@ For the purpose of calculating any retiring allowance, annual allowance, annuity
 - Section 31: amended, on 1 August 1990, by [section 15(1)](../1990/77-government-superannuation-fund-amendment-act-no-2-1990.md#DLM214627) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
 
 </details>
+
+<a id="LMS81146"></a>
 
 #### 32 Savings in respect of pensions that become payable before 1 October 1990 to overseas residents
 
@@ -11371,6 +11604,8 @@ For the purpose of calculating any retiring allowance, annual allowance, annuity
 - Section 32(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
+
+<a id="LMS81147"></a>
 
 #### 33 Reduction of pensions on return to New Zealand
 
@@ -11399,7 +11634,11 @@ shall be reduced, as from the date on which the person becomes so resident, in a
 
 </details>
 
+<a id="LMS81170"></a>
+
 ## Part 3 Further variation of allowances and annuities commencing between 1 April 1990 and 31 March 1996
+
+<a id="LMS81149"></a>
 
 #### 34 Application of this Part
 
@@ -11416,9 +11655,13 @@ This Part applies to every retiring allowance, annual allowance, and annuity tha
 
 </details>
 
+<a id="LMS81150"></a>
+
 #### 35 Retiring allowances, annual allowances, and annuities to be varied
 
 Every instalment payable under section 89 of the principal Act of every retiring allowance, annual allowance, and annuity to which this Part applies shall be varied in accordance with this Part, but such variation shall be ignored for the purposes of determining any lump sum benefit payable under the principal Act.
+
+<a id="LMS81167"></a>
 
 #### 36 Amount of varied retiring allowance, etc
 
@@ -11461,9 +11704,13 @@ Every instalment payable under section 89 of the principal Act of every retiring
 
 </details>
 
+<a id="LMS81168"></a>
+
 #### 37 Amount of retiring allowance, etc, to include amount of any cost of living bonus or other adjustment
 
 For the purpose of calculating the amount of any variation of a retiring allowance, annual allowance, or annuity to be made on any date in accordance with this Part, the amount of any retiring allowance, annual allowance, or annuity shall be taken to include any adjustments as at that date in accordance with the Government Superannuation Fund Amendment Act 1969 or the Government Superannuation Fund Amendment Act 1979 or the principal Act.
+
+<a id="LMS81169"></a>
 
 #### 38 Amount of retiring allowance, etc, to mean amount as reduced under Part 2
 
@@ -11475,11 +11722,15 @@ For the avoidance of doubt, it is hereby declared that any reference in section 
 
 see section 1(2)
 
+<a id="LMS81171"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act (No 2) 1990](../1990/77-government-superannuation-fund-amendment-act-no-2-1990.md#DLM214605), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided in sections 4(3), 5(2), 7(2), 8(2), 9(6), and 12(2), this Act shall come into force on the day on which it receives the Royal assent.
+
+<a id="LMS81172"></a>
 
 #### 4 Position after 31 July 1990 of locally engaged staff of New Zealand High Commission in United Kingdom
 
@@ -11499,11 +11750,15 @@ see section 1(2)
 
 see section 1(2)
 
+<a id="LMS81173"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act 1992](../1992/40-government-superannuation-fund-amendment-act-1992.md#DLM261609), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on the day on which this Act receives the Royal assent.
+
+<a id="LMS81174"></a>
 
 #### 12 Saving
 
@@ -11515,11 +11770,15 @@ Nothing in this Act shall apply in relation to any person who has ceased to be a
 
 see section 1(2)
 
+<a id="LMS81175"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act (No 2) 1992](../1992/61-government-superannuation-fund-amendment-act-no-2-1992.md#DLM268507), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided in section 11(3), this Act shall come into force on 1 July 1992.
+
+<a id="LMS81176"></a>
 
 #### 2 Interpretation
 
@@ -11535,11 +11794,15 @@ see section 1(2)
 
 </details>
 
+<a id="LMS81177"></a>
+
 #### 20 Members of prisons service who may contribute to Fund under Part 6B of principal Act
 
 (1) *Amendment(s) incorporated in the Act(s)*.
 
 (2) The repeal by subsection (1) of section 88O of the principal Act (as inserted by section 23 of the Government Superannuation Fund Amendment Act 1986) shall not affect any election made, before 1 July 1992, under subsection (3) of section 88O of the principal Act (as so inserted).
+
+<a id="LMS81178"></a>
 
 #### 24 Transitional provisions
 
@@ -11553,13 +11816,19 @@ see section 1(2)
 
 see section 1(2)
 
+<a id="LMS81179"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Government Superannuation Fund Amendment Act 1995](../1995/28-government-superannuation-fund-amendment-act-1995.md#DLM366224), and shall be read together with and deemed part of the Government Superannuation Fund Act 1956 (hereinafter referred to as “the principal Act”).
 
 (2) Except as otherwise provided in sections 2, 6, 7, 8, 19, and 20, this Act shall come into force on 1 October 1995.
 
+<a id="LMS81181"></a>
+
 ## Part 1 Amendments to principal Act
+
+<a id="LMS81180"></a>
 
 #### 8 Members of Niue Public Service and Tokelau Public Service may elect to become contributors under Part 2A
 
@@ -11577,9 +11846,13 @@ see section 1(2)
 
 (3) This section shall come into force on the day on which this Act receives the Royal assent.
 
+<a id="LMS81200"></a>
+
 ## Part 2 General provisions
 
 ### Transitional provisions relating to restructuring of Board and management of Fund and schemes
+
+<a id="LMS81191"></a>
 
 #### 21 Interpretation
 
@@ -11602,6 +11875,8 @@ In this Part, unless the context otherwise requires,—
 
 1986 No 129 s 2; 1990 No 126 s 2
 
+<a id="LMS81192"></a>
+
 #### 22 Interim management of schemes
 
 The Authority shall be deemed to have been appointed by the Minister under section 19 of the principal Act to manage the administration of the schemes until the Minister terminates that appointment by 3 months' notice in writing or until 30 June 1996, whichever is the earlier.
@@ -11611,6 +11886,8 @@ The Authority shall be deemed to have been appointed by the Minister under secti
 - Section 22: amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 
 </details>
+
+<a id="LMS81193"></a>
 
 #### 23 Interim management of investment of Fund
 
@@ -11622,6 +11899,8 @@ The Authority shall be deemed to have been appointed by the Minister under secti
 
 </details>
 
+<a id="LMS81194"></a>
+
 #### 24 Interim custodian of assets of Fund
 
 The Authority shall be deemed to have been appointed by the Minister under section 19A of the principal Act to act as custodian of the Fund until the Minister terminates that appointment by 3 months' notice in writing or until 30 June 1996, whichever is the earlier.
@@ -11631,6 +11910,8 @@ The Authority shall be deemed to have been appointed by the Minister under secti
 - Section 24: amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 
 </details>
+
+<a id="LMS81195"></a>
 
 #### 25 Vesting of property and liabilities of Board
 
@@ -11643,6 +11924,8 @@ The Authority shall be deemed to have been appointed by the Minister under secti
 - Section 25(1): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 
 </details>
+
+<a id="LMS81196"></a>
 
 #### 26 Registers
 
@@ -11667,6 +11950,8 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 
 </details>
 
+<a id="LMS81197"></a>
+
 #### 27 Assets held in Authority's name
 
 All assets of the Fund held by the Authority shall be held in the name “The Government Superannuation Fund Authority”.
@@ -11677,6 +11962,8 @@ All assets of the Fund held by the Authority shall be held in the name “The Go
 - Section 27: amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 
 </details>
+
+<a id="LMS81198"></a>
 
 #### 28 Certain matters not affected by restructuring
 
@@ -11693,6 +11980,8 @@ Nothing effected or authorised by any provision of this Act in relation to the r
 - (f) shall invalidate or discharge any contract or security.
 
 1990 No 126 s 23
+
+<a id="LMS81199"></a>
 
 #### 29 Taxes and duties
 
@@ -11713,11 +12002,15 @@ For the purposes of the Acts specified in the Schedule of the Tax Administration
 
 see section 2
 
+<a id="LMS81201"></a>
+
 #### 1 Title
 
 (1) This Act is the [Government Superannuation Fund Amendment Act 2001](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98387).
 
 (2) In this Act, the Government Superannuation Fund Act 1956 is called “the principal Act”.
+
+<a id="LMS81203"></a>
 
 #### 2 Commencement
 
@@ -11734,6 +12027,8 @@ see section 2
 
 (5) Subsection (3) does not limit section 11 of the Interpretation Act 1999.
 
+<a id="LMS81204"></a>
+
 #### 3 Purpose
 
 The purpose of this Act is—
@@ -11741,9 +12036,13 @@ The purpose of this Act is—
 - (a) to establish a Crown entity to manage and administer the Fund and the schemes:
 - (b) to make other miscellaneous changes in respect of the Fund and the schemes.
 
+<a id="LMS81223"></a>
+
 ## Part 2 Miscellaneous provisions
 
 ### Transitional provisions relating to restructuring
+
+<a id="LMS81206"></a>
 
 #### 22 Vesting of property and liabilities
 
@@ -11756,6 +12055,8 @@ The purpose of this Act is—
 
 (2) This section does not apply to any contract referred to in section 23.
 
+<a id="LMS81207"></a>
+
 #### 23 Transitional provision relating to existing schemes administration contract
 
 (1) Any contract entered into under section 19 of the principal Act by the Minister in relation to the administration of the schemes before the commencement of this Act continues in force according to its terms.
@@ -11763,6 +12064,8 @@ The purpose of this Act is—
 (2) The Authority is appointed to act as the Minister's agent in relation to the contract.
 
 (3) Expenses incurred by the Crown under the contract are to be treated as if they were expenses incurred by the Authority for the purposes of section 15E of the principal Act.
+
+<a id="LMS81208"></a>
 
 #### 24 Records and registers
 
@@ -11773,6 +12076,8 @@ The purpose of this Act is—
 - (a) executed or purporting to be executed by the Authority; and
 - (b) relating to any property or liability held, immediately before the commencement of this Act, by the custodian or the Superintendent or any other person; and
 - (c) containing a recital that the property or liability has vested in the Authority by virtue of the provisions of this Act.
+
+<a id="LMS81209"></a>
 
 #### 25 Taxes and duties
 
@@ -11788,6 +12093,8 @@ The purpose of this Act is—
 - (a) on and from the date on which section 22 comes into force; and
 - (b) for the purposes of the application in relation to the Fund of the Acts specified in the Schedule of the Tax Administration Act 1994 and any other enactment that imposes or provides for the collection of a tax, duty, levy, or other charge.
 
+<a id="LMS81210"></a>
+
 #### 26 Certain matters not affected by restructuring
 
 Nothing effected or authorised by this Act—
@@ -11802,6 +12109,8 @@ Nothing effected or authorised by this Act—
 - (e) releases any surety wholly or in part from all or any obligation; or
 - (f) invalidates or discharges any contract or security.
 
+<a id="LMS81211"></a>
+
 #### 27 Property or liabilities vested in Authority
 
 The following applies in respect of any property or liabilities vested in the Authority under this Act:
@@ -11812,6 +12121,8 @@ The following applies in respect of any property or liabilities vested in the Au
 
 1986 No 124 s 23(5)(d)–(f)
 
+<a id="LMS81212"></a>
+
 #### 28 Minister may enter transitional agreements
 
 (1) The Minister may, before the operative date, enter into any contract, on behalf of the Authority, for the purpose of facilitating the new governance arrangements for the Fund and the schemes under this Act.
@@ -11820,6 +12131,8 @@ The following applies in respect of any property or liabilities vested in the Au
 
 - (a) the Authority had entered into the contract instead of the Minister; and
 - (b) any other party to the contract, and the Authority, were bound by the contract in all respects.
+
+<a id="LMS81213"></a>
 
 #### 29 Final report and accounts
 
@@ -11831,11 +12144,15 @@ The following applies in respect of any property or liabilities vested in the Au
 
 ### Employees
 
+<a id="LMS81216"></a>
+
 #### 30 Transfer of employees
 
 (1) The chief executive of the Ministry of Economic Development and the Authority may, after consulting the employee concerned, agree to the transfer of an employee from the government superannuation fund unit of that Ministry to the Authority.
 
 (2) Sections 31 to 33 apply to the employee (referred to in those sections as the **transferred employee**).
+
+<a id="LMS81217"></a>
 
 #### 31 Terms and conditions of employment for transferred employee
 
@@ -11846,6 +12163,8 @@ The following applies in respect of any property or liabilities vested in the Au
 - (a) continues to apply to the terms and conditions of employment of a transferred employee until those terms and conditions are varied by agreement between the transferred employee and the Authority; but
 - (b) does not apply to a transferred employee who receives any subsequent appointment with the Authority.
 
+<a id="LMS81218"></a>
+
 #### 32 Continuity of employment
 
 (1) Every transferred employee becomes an employee of the Authority on the date of transfer.
@@ -11855,12 +12174,16 @@ The following applies in respect of any property or liabilities vested in the Au
 - (a) the contract of employment of that employee is deemed to have been unbroken; and
 - (b) the employee's period of service with the Ministry, and every other period of service of that employee that is recognised by the Ministry as continuous service, is deemed to have been a period of service with the Authority.
 
+<a id="LMS81219"></a>
+
 #### 33 No compensation for technical redundancy
 
 A transferred employee is not entitled to receive any payment or any other benefit solely on the ground that—
 
 - (a) the position held by the person in the Ministry has ceased to exist; or
 - (b) the person has ceased (as a result of the transfer to the new employer) to be an employee of the Ministry.
+
+<a id="LMS81220"></a>
 
 #### 34 Employees who choose to transfer to subsidiary or joint venture company
 
@@ -11870,6 +12193,8 @@ An employee of the Ministry of Economic Development who chooses to transfer to a
 - (b) the person has ceased (as a result of the transfer to the new employer) to be an employee of the Ministry.
 
 ### Past decisions
+
+<a id="LMS81222"></a>
 
 #### 35 Past decisions
 
@@ -11885,15 +12210,21 @@ An employee of the Ministry of Economic Development who chooses to transfer to a
 
 see section 2
 
+<a id="LMS81224"></a>
+
 #### 1 Title
 
 (1) This Act is the [Government Superannuation Fund Amendment Act 2005](../2005/10-government-superannuation-fund-amendment-act-2005.md#DLM335520).
 
 (2) In this Act, the Government Superannuation Fund Act 1956 is called “the principal Act”.
 
+<a id="LMS81225"></a>
+
 #### 2 Commencement
 
 This Act comes into force on 26 April 2005.
+
+<a id="LMS81226"></a>
 
 #### 11 Past decisions
 
@@ -11920,6 +12251,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 17](../2018/27-statutes-amendment-act-2018.md#DLM7227130)
 
 Education (Update) Amendment Act 2017 (2017 No 20): [section 161(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
 
