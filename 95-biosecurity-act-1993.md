@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 26 August 1993
 
@@ -334,10 +334,13 @@ and includes an acting chief executive
 
 **unauthorised goods** means any goods that are—
 
-- (a) uncleared goods in a place that is not a transitional facility or a biosecurity control area (other than goods that, in accordance with the authority of an inspector, are—
-  - (i) proceeding from a transitional facility or a biosecurity control area to a transitional facility, biosecurity control area, or a containment facility; or
+- (a) uncleared goods in a place that is not a transitional facility, biosecurity control area, or containment facility (other than goods that, in accordance with the authority of an inspector, are—
+  - (i) proceeding from a transitional facility, biosecurity control area, or containment facility to a transitional facility, biosecurity control area, or containment facility; or
   - (ii) being exported from New Zealand); or
-- (b) uncleared goods that are in a transitional facility or a biosecurity control area to which those goods proceeded, other than in accordance with the authority of an inspector, from some other transitional facility, or biosecurity control area, and have not later received the authority of an inspector to remain there; or
+- (b) uncleared goods that—
+  - (i) are in a transitional facility, biosecurity control area, or containment facility; and
+  - (ii) have proceeded there, other than in accordance with the authority of an inspector, from a transitional facility, biosecurity control area, or containment facility; and
+  - (iii) have not received the authority of an inspector to remain there; or
 - (c) goods which have been given a biosecurity clearance by an inspector following receipt by that inspector of false, incomplete, or misleading information concerning the goods; or
 - (ca) goods that—
   - (i) are subject to post-clearance requirements in an import health standard; and
@@ -455,6 +458,8 @@ and includes an acting chief executive
 - Section 2(1) **transitional facility**: replaced, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **treatment**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **unauthorised goods**: replaced, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) **unauthorised goods** paragraph (a): replaced, on 8 September 2018, by [section 12](../2018/27-statutes-amendment-act-2018.md#DLM7227053) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 2(1) **unauthorised goods** paragraph (b): replaced, on 8 September 2018, by [section 12](../2018/27-statutes-amendment-act-2018.md#DLM7227053) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 2(1) **unauthorised goods** paragraph (ca): inserted, on 18 September 2012, by [section 4(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **unauthorised goods** paragraph (cb): inserted, on 18 September 2012, by [section 4(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **unauthorised goods** paragraph (cc): inserted, on 18 September 2012, by [section 4(15)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -595,7 +600,7 @@ A provision in this Act that applies in the territorial sea must be interpreted 
 - (a) to the extent provided in subsections (1), (5), and (6), and [sections 7A to 7D](#DLM315235); and
 - (b) to the extent that those enactments are expressly amended by [section 168(1)](#DLM316769),—
 
-this Act must not be construed so as to affect or derogate in any way from the provisions of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600), the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
+this Act must not be construed so as to affect or derogate in any way from the provisions of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600), the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
 
 (3) This Act must not be construed so as to affect or derogate in any way from the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and, in particular, the provisions of this Act do not affect the obligations of any person under the Customs and Excise Act 1996 in relation to goods.
 
@@ -616,6 +621,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 <details><summary>Amendment history</summary>
 
 - Section 7: replaced, on 26 November 1997, by [section 4](../1997/89-biosecurity-amendment-act-1997.md#DLM415921) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 7(2): amended, on 8 September 2018, by [section 13](../2018/27-statutes-amendment-act-2018.md#DLM7227055) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 7(2): amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Section 7(2): amended, on 28 June 2013, by [section 169(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
@@ -1560,7 +1566,7 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 (2) However, if a chief technical officer considers that the standard needs to be amended or revoked urgently or that a proposed amendment is minor, the officer is not required to comply with [section 23(3)](#DLM315284).
 
-**Suspension**
+**General suspension**
 
 (3) Subsections (4) and (5) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in an import health standard to no longer enable the purposes of this Part to be achieved.
 
@@ -1568,7 +1574,24 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 (5) After receiving the officer's recommendation, the Director-General may suspend the standard.
 
-**Reinstatement**
+**Partial suspension**
+
+(5A) Subsections (5B) to (5D) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in an import health standard to no longer enable the purposes of this Part to be achieved in relation to 1 or more goods covered by the standard.
+
+(5B) The officer may, in accordance with subsection (5D), recommend to the Director-General the suspension of the standard in relation to—
+
+- (a) goods of a specified class or description; or
+- (b) goods of a specified class or description imported from—
+  - (i) a specified country or countries; or
+  - (ii) countries of a specified class or description; or
+  - (iii) a specified location or locations; or
+  - (iv) all countries.
+
+(5C) After receiving the officer’s recommendation, the Director-General may suspend the standard in relation to those goods.
+
+(5D) The officer must not recommend the suspension of the standard in relation to all goods covered by the standard.
+
+**Reinstatement after general suspension**
 
 (6) Subsections (7) and (8) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in a suspended import health standard to again enable the purposes of this Part to be achieved.
 
@@ -1576,9 +1599,28 @@ and every person disembarking from the craft shall, on request by an inspector, 
 
 (8) After receiving the officer's recommendation, the Director-General may reinstate the standard.
 
+**Reinstatement after partial suspension**
+
+(9) Subsections (10) and (11) apply if a chief technical officer believes on reasonable grounds that circumstances or knowledge have changed in such a way as to cause the requirements in an import health standard to again enable the purposes of this Part to be achieved in relation to 1 or more goods in respect of which the standard is suspended.
+
+(10) The officer may recommend to the Director-General the reinstatement of the standard in relation to those goods.
+
+(11) After receiving the officer’s recommendation, the Director-General may reinstate the standard in relation to those goods.
+
 <details><summary>Amendment history</summary>
 
 - Section 24B: inserted, on 18 September 2012, by [section 20](../2012/73-biosecurity-law-reform-act-2012.md#DLM3774813) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 24B(3) heading: replaced, on 8 September 2018, by [section 14(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(5A) heading: inserted, on 8 September 2018, by [section 14(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(5A): inserted, on 8 September 2018, by [section 14(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(5B): inserted, on 8 September 2018, by [section 14(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(5C): inserted, on 8 September 2018, by [section 14(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(5D): inserted, on 8 September 2018, by [section 14(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(6) heading: replaced, on 8 September 2018, by [section 14(3)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(9) heading: inserted, on 8 September 2018, by [section 14(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(9): inserted, on 8 September 2018, by [section 14(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(10): inserted, on 8 September 2018, by [section 14(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 24B(11): inserted, on 8 September 2018, by [section 14(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227056) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -1853,11 +1895,11 @@ An operator, or the person in charge, of a craft to which a craft risk managemen
 
 (1) No person may cause or permit any uncleared goods imported on any craft to leave that craft, except to proceed to a transitional facility or a biosecurity control area.
 
-(2) A person may cause or permit uncleared goods that are in a transitional facility or biosecurity control area to leave the facility or area only if subsection (3) or (4) applies.
+(2) A person may cause or permit uncleared goods that are in a transitional facility, biosecurity control area, or containment facility to leave the facility or area only if subsection (3) or (4) applies.
 
-(3) Uncleared goods that are in a transitional facility or biosecurity control area may leave the facility or area to be exported from New Zealand, if an inspector authorises their export.
+(3) Uncleared goods that are in a transitional facility, biosecurity control area, or containment facility may leave the facility or area to be exported from New Zealand, if an inspector authorises their export.
 
-(4) Uncleared goods that are in a transitional facility or biosecurity control area may leave the facility or area if an inspector authorises their movement to another transitional facility or biosecurity control area or a containment facility.
+(4) Uncleared goods that are in a transitional facility, biosecurity control area, or containment facility may leave the facility or area if an inspector authorises their movement to a transitional facility, biosecurity control area, or containment facility.
 
 (5) An authorisation may—
 
@@ -1878,22 +1920,26 @@ An operator, or the person in charge, of a craft to which a craft risk managemen
 (8) A person to whom an inspector gives an authorisation must—
 
 - (a) act within its terms; and
-- (b) take all reasonable steps to communicate its terms to all other persons who come into possession or control of the goods before they are given a biosecurity clearance; and
+- (b) take all reasonable steps to communicate its terms to all other persons who come into possession or control of the uncleared goods to which the authorisation relates; and
 - (c) take all other reasonable steps to ensure that other persons act within its terms.
 
-(9) A person who comes into possession or control of the goods before they are given a biosecurity clearance and has had the terms of the authorisation communicated under subsection (8)(b) must act within the terms.
+(9) A person who comes into possession or control of the uncleared goods to which an authorisation relates and has had the terms of the authorisation communicated under subsection (8)(b) must act within the terms.
 
 <details><summary>Amendment history</summary>
 
 - Section 25: replaced, on 26 November 1997, by [section 14](../1997/89-biosecurity-amendment-act-1997.md#DLM415942) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 25(2): replaced, on 18 September 2012, by [section 21](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388225) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 25(2): amended, on 8 September 2018, by [section 15(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227057) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 25(3): replaced, on 18 September 2012, by [section 21](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388225) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 25(4): inserted, on 18 September 2012, by [section 21](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388225) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 25(3): amended, on 8 September 2018, by [section 15(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227057) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 25(4): replaced, on 8 September 2018, by [section 15(3)](../2018/27-statutes-amendment-act-2018.md#DLM7227057) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 25(5): inserted, on 18 September 2012, by [section 21](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388225) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 25(6): inserted, on 18 September 2012, by [section 21](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388225) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 25(7): inserted, on 18 September 2012, by [section 21](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388225) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 25(8): inserted, on 18 September 2012, by [section 21](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388225) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 25(8)(b): amended, on 8 September 2018, by [section 15(4)](../2018/27-statutes-amendment-act-2018.md#DLM7227057) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 25(9): inserted, on 18 September 2012, by [section 21](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388225) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 25(9): amended, on 8 September 2018, by [section 15(5)](../2018/27-statutes-amendment-act-2018.md#DLM7227057) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -2380,9 +2426,15 @@ Any person who moves risk goods within a biosecurity control area shall comply w
 
 (9) Where a decision under this section is made by a person acting under the delegated authority of the Director-General, the port operator is entitled to have the decision reviewed by the Director-General.
 
+(10) The Director-General—
+
+- (a) may, for the purpose of subsection (1), approve standards relating to the operation of arrangements, facilities, and systems at a port to be approved as a place of first arrival; and
+- (b) must, before approving the standard, consult the persons that the Director-General considers representative of the classes of persons likely to have an interest in a proposed standard.
+
 <details><summary>Amendment history</summary>
 
 - Section 37: replaced, on 26 November 1997, by [section 19](../1997/89-biosecurity-amendment-act-1997.md#DLM415950) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 37(10): inserted, on 8 September 2018, by [section 16](../2018/27-statutes-amendment-act-2018.md#DLM7227058) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -2517,7 +2569,7 @@ the Director-General may approve the place as a containment facility.
 
 the Director-General may approve the place as a transitional facility for the purpose specified in the approval.
 
-(3A) The Director-General may approve the place as a transitional facility on conditions that the Director-General considers necessary or desirable.
+(3A) The Director-General may approve the place as a transitional facility or a containment facility on conditions that the Director-General considers necessary or desirable.
 
 (3B) The Director-General may amend conditions in an approval, remove conditions from an approval, or add conditions to an approval when he or she considers it necessary or desirable to do so.
 
@@ -2547,6 +2599,7 @@ the Director-General may approve the place as a transitional facility for the pu
 - Section 39(3): amended, on 29 July 1998, by [section 131(1)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39(3): amended, on 29 July 1998, by [section 131(1)(c)](../1997/89-biosecurity-amendment-act-1997.md#DLM417048) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 39(3A): inserted, on 18 September 2012, by [section 33(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 39(3A): amended, on 8 September 2018, by [section 17](../2018/27-statutes-amendment-act-2018.md#DLM7227059) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 39(3B): inserted, on 18 September 2012, by [section 33(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 39(7): amended, on 18 September 2012, by [section 33(5)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388240) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
@@ -6368,7 +6421,7 @@ but may not accredit a person for a particular function unless satisfied that th
 
 #### 105A Call in of powers or functions
 
-(1) This section applies to the powers or functions in [sections 19(2)(a)](#DLM315275), [26](#DLM315292), [32](#DLM315310), [33](#DLM315312), [43](#DLM315339), [122](#DLM316331), [125](#DLM316335), and [130](#DLM316351) that an inspector or authorised person may exercise or carry out.
+(1) This section applies to the powers or functions in [sections 19(2)(a)](#DLM315275), [25](#DLM315289), [26](#DLM315292), [27A](#DLM4757527), [32](#DLM315310), [33](#DLM315312), [43](#DLM315339), [122](#DLM316331), [125](#DLM316335), and [130](#DLM316351) that an inspector or authorised person may exercise or carry out.
 
 (2) A chief technical officer may decide that the power must be exercised or the function carried out by the chief technical officer instead of by the inspector or authorised person.
 
@@ -6407,6 +6460,7 @@ but may not accredit a person for a particular function unless satisfied that th
 <details><summary>Amendment history</summary>
 
 - Section 105A: inserted, on 18 September 2012, by [section 41](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388402) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 105A(1): amended, on 8 September 2018, by [section 18](../2018/27-statutes-amendment-act-2018.md#DLM7227060) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -10880,7 +10934,7 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 
 <details><summary>Amendment history</summary>
 
-- Section 184A: inserted, on 13 December 2005, by section [4](../2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md#DLM363800) of the Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).
+- Section 184A: inserted, on 13 December 2005, by [section 4](../2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md#DLM363800) of the Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).
 
 </details>
 
@@ -11137,7 +11191,7 @@ Notwithstanding the repeal of section 13A of the Animals Act 1967, every notice 
 
 #### Environment Act 1986 (1986 No 127)
 
-*Amendment(s) incorporated in the[Act(s)](../1986/127-environment-act-1986.md#DLM98974).*
+*Amendment(s) incorporated in the [Act(s)](../1986/127-environment-act-1986.md#DLM98974).*
 
 <a id="DLM2482437"></a>
 
@@ -11712,6 +11766,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Statutes Amendment Act 2018 (2018 No 27): [Part 3](../2018/27-statutes-amendment-act-2018.md#DLM7227050)
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 244](../2017/10-intelligence-and-security-act-2017.md#DLM7119056)
@@ -11770,7 +11826,7 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-200
 
 Summary Proceedings Amendment Act 2006 (2006 No 13): [section 31](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372294)
 
-[Biosecurity (Status of Specified Ports) Amendment Act 2005](../2005/91-biosecurity-amendment-act-2005.md#DLM361107) (2005 No 124)
+[Biosecurity (Status of Specified Ports) Amendment Act 2005](../2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md#DLM363493) (2005 No 124)
 
 [Biosecurity Amendment Act 2005](../2005/91-biosecurity-amendment-act-2005.md#DLM361107) (2005 No 91)
 
