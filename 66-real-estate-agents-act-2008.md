@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 16 September 2008
 
@@ -175,7 +175,7 @@ This Act binds the Crown.
   - (i) as a lawyer within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938); or
   - (ii) as a person acting under the supervision of a lawyer within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938); or
   - (iii) as a conveyancing practitioner within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938); or
-  - (iv) as a person acting under the supervision of a conveyancing practitioner within the meaning of the [Lawyer and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938); or
+  - (iv) as a person acting under the supervision of a conveyancing practitioner within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938); or
   - (v) as an incorporated firm within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938); and
 - (d) is subject accordingly to the provisions of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
 
@@ -657,7 +657,7 @@ An application for a licence under this Part must—
 - (b) be accompanied by a declaration made in the form prescribed in the [Oaths and Declarations Act 1957](../1957/88-oaths-and-declarations-act-1957.md#DLM314552) that the person is eligible to obtain a licence by virtue of [section 36](#DLM1152008) and is not prohibited from being licensed under [section 37](#DLM1152009); and
 - (c) be accompanied by the prescribed fee (if any).
 
-1976 No 9 [s18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)
+1976 No 9 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)
 
 <a id="DLM1152011"></a>
 
@@ -817,7 +817,7 @@ A licence may not be transferred and may not vest by operation of law in any per
 
 (2) An agent's licence authorises the licensee to sell or offer to sell land by auction, and operates as an exemption from the requirement in the [Auctioneers Act 2013](../2013/148-auctioneers-act-2013.md#DLM5788503) to be registered as an auctioneer.
 
-(3) However, every licensee who conducts an auction of land must comply with the rules about the conduct of auctions set out in sections 36Y to 36ZE (but not the rule in section 36ZF) of the Fair Trading Act 1986.
+(3) However, every licensee who conducts an auction of land must comply with the rules about the conduct of auctions set out in [sections 36Y to 36ZE](../1986/121-fair-trading-act-1986.md#DLM6156666) (but not the rule in [section 36ZF](../1986/121-fair-trading-act-1986.md#DLM6156674)) of the Fair Trading Act 1986.
 
 <details><summary>Amendment history</summary>
 
@@ -832,7 +832,16 @@ A licence may not be transferred and may not vest by operation of law in any per
 
 (1) A branch manager's licence or a salesperson's licence authorises the licensee to carry out real estate agency work for or on behalf of an agent.
 
-(2) The licence also authorises the licensee to sell or to offer to sell, on behalf of the agent, any land by auction without having to be licensed under the [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md).
+(2) The licence also authorises the licensee to sell or to offer to sell, on behalf of the agent, any land by auction, and operates as an exemption from the requirement in the [Auctioneers Act 2013](../2013/148-auctioneers-act-2013.md#DLM5788503) to be registered as an auctioneer.
+
+(3) However, every licensee who conducts an auction of land must comply with the rules about the conduct of auctions set out in [sections 36Y to 36ZE](../1986/121-fair-trading-act-1986.md#DLM6156666) (but not the rule in [section 36ZF](../1986/121-fair-trading-act-1986.md#DLM6156674)) of the Fair Trading Act 1986.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2): amended, on 8 September 2018, by [section 86(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227212) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 49(3): inserted, on 8 September 2018, by [section 86(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227212) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
 
 <a id="DLM1152024"></a>
 
@@ -2705,25 +2714,25 @@ The Tribunal must have a seal, which must be judicially noticed in all courts an
 
 <a id="DLM1152201"></a>
 
-#### [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) (1928 No 29)
+#### Auctioneers Act 1928 (1928 No 29)
 
 Section 13: repeal.
 
 <a id="DLM1152202"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 Part 1 of Schedule 1: insert in its appropriate alphabetical order: “Real Estate Agents Authority”.
 
 <a id="DLM1152203"></a>
 
-#### [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) (2000 No 24)
+#### Employment Relations Act 2000 (2000 No 24)
 
 Section 6(4): omit “Real Estate Agents Act 1976” and substitute “Real Estate Agents Act 2008”.
 
 <a id="DLM1152204"></a>
 
-#### [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) (1996 No 9)
+#### Financial Transactions Reporting Act 1996 (1996 No 9)
 
 The definition of **real estate agent** in section 2(1): repeal and substitute:
 
@@ -2733,7 +2742,7 @@ Paragraph (b) of the definition of **real estate transaction** in section 2(1): 
 
 <a id="DLM1152209"></a>
 
-#### [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) (2006 No 1)
+#### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
 Section 36(2): omit “real estate agent who holds a licence in force under the Real Estate Agents Act 1976” and substitute “person who holds a current licence under the Real Estate Agents Act 2008”.
 
@@ -2743,7 +2752,7 @@ Section 36: insert the following subsection after subsection (2):
 
 <a id="DLM1152210"></a>
 
-#### [Maori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) (1953 No 95)
+#### Maori Trustee Act 1953 (1953 No 95)
 
 Section 45A(1): omit “as a real estate agent under the Real Estate Agents Act 1976” and substitute “as an agent under the Real Estate Agents Act 2008”.
 
@@ -2751,7 +2760,7 @@ Section 45A(7): omit “the Real Estate Agents Act 1976” and substitute “the
 
 <a id="DLM1152211"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 Part 1 of Schedule 2: insert the following item in its appropriate alphabetical order:
 
@@ -2761,13 +2770,13 @@ Part 1 of Schedule 2: insert the following item in its appropriate alphabetical 
 
 <a id="DLM1152213"></a>
 
-#### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
 Part 2 of Schedule 1: omit the item relating to the Real Estate Agents Act 1976.
 
 <a id="DLM1152214"></a>
 
-#### [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) (1971 No 28)
+#### Unclaimed Money Act 1971 (1971 No 28)
 
 Section 5(1)(h): omit “any real estate agent within the meaning of the Real Estate Agents Act 1976” and substitute “any agent within the meaning of the Real Estate Agents Act 2008”.
 
@@ -2786,6 +2795,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [section 86](../2018/27-statutes-amendment-act-2018.md#DLM7227212)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
