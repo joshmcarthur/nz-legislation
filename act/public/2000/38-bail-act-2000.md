@@ -9,9 +9,9 @@ assent: "2000-10-10"
 
 # Bail Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/38-bail-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/38-bail-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/38-bail-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/38/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 10 October 2000
 
@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 **drug dealing offence** means—
 
-- (a) any offence against [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) or [12C(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436276) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug or a Class B controlled drug; or
+- (a) any offence against [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) or [12C(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436404) of the Misuse of Drugs Act 1975 in relation to a Class A controlled drug or a Class B controlled drug; or
 - (b) an attempt to commit an offence referred to in paragraph (a)
 
 **drug or alcohol condition** means a condition of bail—
@@ -1761,6 +1761,22 @@ A defendant commits an offence and is liable on conviction to imprisonment for a
 
 </details>
 
+<a id="LMS84158"></a>
+
+#### 39A Court must order bail money to be paid to the Crown unless justice, etc, requires money to be returned to surety
+
+(1) If a defendant’s failure to comply with a condition of bail has been entered in the court record under [section 39(3)](#DLM68964), any money paid by a surety under a bail bond is forfeited.
+
+(2) The court must order money forfeited under a bail bond to be paid to the Crown, unless the court considers that equity and good conscience and the real merits and justice of the case require the money to be returned to the surety.
+
+1950 No 54 [s 21](../1950/54-crown-proceedings-act-1950.md#DLM261962)
+
+<details><summary>Amendment history</summary>
+
+- Section 39A: inserted, on 8 September 2018, by [section 39(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227102) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
+
 <a id="DLM5346231"></a>
 
 ### Subpart 2 Bail on deferment of sentence
@@ -2778,19 +2794,29 @@ In this schedule,—
 
 see section 2
 
+<a id="LMS83566"></a>
+
 #### 1 Title
 
 This Act is the [Crimes Amendment Act (No 3) 2011](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650002).
+
+<a id="LMS83567"></a>
 
 #### 2 Commencement
 
 This Act comes into force 6 months after the date on which it receives the Royal assent.
 
+<a id="LMS83568"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Crimes Act 1961.
 
+<a id="LMS83570"></a>
+
 ## Part 2 Amendments to other enactments and transitional provision
+
+<a id="LMS83569"></a>
 
 #### 12 Transitional provision
 
@@ -2804,9 +2830,13 @@ This Act amends the Crimes Act 1961.
 
 see section 2
 
+<a id="LMS83571"></a>
+
 #### 1 Title
 
 This Act is the [Bail Amendment Act 2011](../2011/82-bail-amendment-act-2011.md#DLM4057400).
+
+<a id="LMS83572"></a>
 
 #### 2 Commencement
 
@@ -2818,19 +2848,25 @@ This Act is the [Bail Amendment Act 2011](../2011/82-bail-amendment-act-2011.md#
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 4, 5, and 7–14 brought into force, on 5 March 2012, by the [Bail Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/411-bail-amendment-act-2011-commencement-order-2011.md#DLM4153507) (SR 2011/411).
+- Section 2(1): sections 4, 5, and 7–14 brought into force, on 5 March 2012, by [section 2](../../../secondary-legislation/pco-drafted/2011/411-bail-amendment-act-2011-commencement-order-2011.md#DLM4153512) of the Bail Amendment Act 2011 Commencement Order 2011 (SR 2011/411).
 
 </details>
+
+<a id="LMS83573"></a>
 
 #### 3 Principal Act amended
 
 This Act amends the Bail Act 2000.
+
+<a id="LMS83574"></a>
 
 #### 10 Transitional provision regarding offence provision under new section 19 of principal Act
 
 (1) This section applies if an Order in Council is made under section 2(1) bringing section 5 into force before the date appointed under section 2(2) or provided by section 2(3).
 
 (2) Until the date appointed under section 2(2) or provided by section 2(3), section 19 of the principal Act must be read as if the offence prescribed in that section were punishable on summary conviction.
+
+<a id="LMS83575"></a>
 
 #### 11 Transitional provision regarding section 5
 
@@ -2840,6 +2876,8 @@ This Act amends the Bail Act 2000.
 
 (3) Section 397(3) of the Criminal Procedure Act 2011 (which sets out when a proceeding has commenced) applies for the purpose of this section whether or not section 397(3) has itself been brought into force.
 
+<a id="LMS83576"></a>
+
 #### 12 Transitional provision regarding sections 4 and 7
 
 (1) This section applies to any decision regarding the granting of bail if the proceedings for the offence with which the defendant is charged were commenced before the date on which sections 4 and 7 came into force.
@@ -2847,6 +2885,8 @@ This Act amends the Bail Act 2000.
 (2) Sections 13 and 31 of the principal Act, as they were before sections 4 and 7 came into force, apply.
 
 (3) Section 397(3) of the Criminal Procedure Act 2011 (which sets out when a proceeding has commenced) applies for the purpose of this section whether or not section 397(3) has itself been brought into force.
+
+<a id="LMS83577"></a>
 
 #### 13 Transitional provision regarding sections 8 and 9
 
@@ -2873,6 +2913,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [section 39](../2018/27-statutes-amendment-act-2018.md#DLM7227102)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151050)
 
