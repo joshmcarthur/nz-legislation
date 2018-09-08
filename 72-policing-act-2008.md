@@ -9,15 +9,15 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 16 September 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -695,7 +695,7 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 
 **road** has the meaning given in [section 315(1)](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974 except that it includes—
 
-- (a) a motorway within the meaning of [section 2](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Transit New Zealand Act 1989; and
+- (a) a motorway within the meaning of section 2 of the Transit New Zealand Act 1989; and
 - (b) a private road within the meaning of [section 315(1)](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974; and
 - (c) a private way within the meaning of [section 315(1)](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974
 
@@ -822,7 +822,7 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 
 #### 41 Unclaimed property
 
-(1) Except as provided in subsections (4) and (5), property that has come into the possession of a Police employee as a consequence of being lost or found, and is not claimed after being held for 3 months or more, must, by the direction of the Commissioner, be sold by auction.
+(1) Except as provided in subsections (4) and (5), property that has come into the possession of a Police employee as a consequence of being lost or found, and is not claimed after being held for 6 weeks or more, may, by the direction of the Commissioner, be sold by auction.
 
 (2) The auction may be held—
 
@@ -834,7 +834,10 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 
 (4) Perishable property may be sold at any time and in any manner the Commissioner directs.
 
-(5) Property (whether perishable or not) that has no monetary value, or only negligible monetary value, may be destroyed.
+(5) The following types of property (whether perishable or not) may be destroyed or given away:
+
+- (a) property that has no monetary value or only negligible monetary value:
+- (b) property that it is not appropriate or practicable to sell.
 
 (6) *\[Repealed\]*
 
@@ -842,6 +845,8 @@ The outcomes mentioned in [section 34(2)(b)](#DLM1351207) are as follows:
 
 <details><summary>Amendment history</summary>
 
+- Section 41(1): amended, on 8 September 2018, by [section 76(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227165) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 41(5): replaced, on 8 September 2018, by [section 76(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227165) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 41(6): repealed, on 18 December 2013, by [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557) of the Auctioneers Act 2013 (2013 No 148).
 
 </details>
@@ -1247,7 +1252,7 @@ The Commissioner must notify Police employees of every appointment (other than t
 
 (2) A dispute concerning any terms and conditions of employment referred to in subsection (1) must be dealt with in accordance with the procedure set out in [Schedule 2](#DLM1102397) if—
 
-- (a) the Authority recommends under s[ection 50H](../2000/24-employment-relations-act-2000.md#DLM59103) of the Employment Relations Act 2000 that that process be followed; or
+- (a) the Authority recommends under [section 50H](../2000/24-employment-relations-act-2000.md#DLM59103) of the Employment Relations Act 2000 that that process be followed; or
 - (b) a mediator appointed by the chief executive of the Department of Labour or by agreement of the parties to the bargaining is satisfied that no action short of that process will settle the dispute.
 
 ### Superannuation schemes
@@ -2466,7 +2471,7 @@ The Schedule 1C set out in [Schedule 3](#DLM1102407) of this Act is inserted aft
 
 (1) The Acts specified in [Schedule 4](#DLM1102438) are amended in the manner set out in that schedule.
 
-(2) [Section 46F(2)(b)(i)](../1964/75-burial-and-cremation-act-1964.md#DLM355078) of the Burial and Cremation Act 1964 is amended by omitting “member of the police” and substituting “constable”.
+(2) [Section 46F(2)(b)(i)](../1964/75-burial-and-cremation-act-1964.md#DLM1806652) of the Burial and Cremation Act 1964 is amended by omitting “member of the police” and substituting “constable”.
 
 (3) The regulations specified in [Schedule 5](#DLM1102486) are amended in the manner set out in that schedule.
 
@@ -2613,7 +2618,7 @@ A Police employee warranted as a Police transport enforcement officer has the fo
 
 - (a) *\[Repealed\]*
 - (b) the powers of a constable under [sections 113(2)(a)](../1998/110-land-transport-act-1998.md#DLM435099), (c), and (d), 113(3), and [114(1), (2), and (3)](../1998/110-land-transport-act-1998.md#DLM435105) of the Land Transport Act 1998:
-- (c) the powers of a constable under [section 32](#DLM1351201), [33](#DLM1351206), [35](#DLM1102226), and [36](#DLM1102226) of this Act:
+- (c) the powers of a constable under [section 32](#DLM1351201), [33](#DLM1351206), [35](#DLM1102226), and 36 of this Act:
 - (d) the powers of a constable to execute any unexecuted process for the arrest of any person without having the process in his or her possession:
 - (e) the powers of a constable under [sections 12](../1972/137-aviation-crimes-act-1972.md#DLM409204), [13](../1972/137-aviation-crimes-act-1972.md#DLM409207), and [15](../1972/137-aviation-crimes-act-1972.md#DLM409213) of the Aviation Crimes Act 1972:
 - (f) the powers of a constable under [sections 144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [148B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [172(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [226](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
@@ -2924,480 +2929,480 @@ The arbitrating body in its discretion may waive any technical irregularity or o
 
 <a id="DLM1102439"></a>
 
-#### [Alcoholism and Drug Addiction Act 1966](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) (1966 No 97)
+#### Alcoholism and Drug Addiction Act 1966 (1966 No 97)
 
-Section 37A: repeal.
+[Section 37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md): repeal.
 
 <a id="DLM1351227"></a>
 
-#### [Anti-Personnel Mines Prohibition Act 1998](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17800) (1998 No 111)
+#### Anti-Personnel Mines Prohibition Act 1998 (1998 No 111)
 
-Section 4(1)(a): omit “member of the police” and substitute “Police employee”.
+[Section 4(1)(a)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17837): omit “member of the police” and substitute “Police employee”.
 
 <a id="DLM1102440"></a>
 
-#### [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (1983 No 44)
+#### Arms Act 1983 (1983 No 44)
 
-Definition of **member of the Police** in section 2: repeal and substitute:
+Definition of **member of the Police** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md): repeal and substitute:
 
 > **member of the Police** means a Police employee within the meaning of section 4 of the Policing Act 2008
 
-Section 72(1): omit “rank” and substitute “level of position”.
+[Section 72(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md): omit “rank” and substitute “level of position”.
 
-Section 72(3): omit “rank” and substitute “level of position”.
+[Section 72(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md): omit “rank” and substitute “level of position”.
 
 <a id="DLM1351228"></a>
 
-#### [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) (2000 No 38)
+#### Bail Act 2000 (2000 No 38)
 
-Heading to section 21: omit “**member of police**” and substitute “**Police employee**”.
+Heading to [section 21](../2000/38-bail-act-2000.md#DLM68931): omit “**member of police**” and substitute “**Police employee**”.
 
-Section 21: omit “member of the police” in each place it appears and substitute in each case “Police employee”.
+[Section 21](../2000/38-bail-act-2000.md#DLM68931): omit “member of the police” in each place it appears and substitute in each case “Police employee”.
 
-Heading to section 22: omit “**member of police**” and substitute “**Police employee**”.
+Heading to [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md): omit “**member of police**” and substitute “**Police employee**”.
 
-Section 22: omit “member of the police” in each place it appears and substitute in each case “Police employee”.
+[Section 22](../2000/38-bail-act-2000.md#DLM68933): omit “member of the police” in each place it appears and substitute in each case “Police employee”.
 
-Section 23: omit “member of the police” in each place it appears and substitute in each case “Police employee”.
+[Section 23](../2000/38-bail-act-2000.md#DLM68934): omit “member of the police” in each place it appears and substitute in each case “Police employee”.
 
 <a id="DLM1102444"></a>
 
-#### [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (1995 No 16)
+#### Births, Deaths, and Marriages Registration Act 1995 (1995 No 16)
 
-Section 7(1): omit “member of the Police” and substitute “Police employee”.
+[Section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md): omit “member of the Police” and substitute “Police employee”.
 
-Section 40(2)(b)(i): omit “member of the Police” and substitute “Police employee”.
+[Section 40(2)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md): omit “member of the Police” and substitute “Police employee”.
 
-Section 50(1)(b): omit “unit of the Police of New Zealand forming part of a United Nations force” and substitute “United Nations activity within the meaning of sections 91 to 95 of the Policing Act 2008”.
+[Section 50(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md): omit “unit of the Police of New Zealand forming part of a United Nations force” and substitute “United Nations activity within the meaning of sections 91 to 95 of the Policing Act 2008”.
 
-Section 50(2)(b): insert “or level of position” after “rank”.
+[Section 50(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md): insert “or level of position” after “rank”.
 
 <a id="DLM1102445"></a>
 
-#### [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) (2004 No 90)
+#### Care of Children Act 2004 (2004 No 90)
 
-Section 76(6): omit “section 39 of the Police Act 1958 (which relates to protection of members of the police” and substitute “section 44 of the Policing Act 2008 (which relates to protection of Police employees”.
+[Section 76(6)](../2004/90-care-of-children-act-2004.md#DLM317664): omit “section 39 of the Police Act 1958 (which relates to protection of members of the police” and substitute “section 44 of the Policing Act 2008 (which relates to protection of Police employees”.
 
 <a id="DLM1351229"></a>
 
-#### [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) (1991 No 142)
+#### Child Support Act 1991 (1991 No 142)
 
-Section 240(2)(dc): omit “member of the New Zealand Police” and substitute “Police employee”.
+[Section 240(2)(dc)](../1991/142-child-support-act-1991.md#DLM257366): omit “member of the New Zealand Police” and substitute “Police employee”.
 
 <a id="DLM1102446"></a>
 
-#### [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (1989 No 24)
+#### Children, Young Persons, and Their Families Act 1989 (1989 No 24)
 
-Section 211(2)(b): omit “rank” and substitute “level of position”.
+[Section 211(2)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152197): omit “rank” and substitute “level of position”.
 
-Section 211(2)(b): omit “highest ranking” and substitute “most senior”.
+[Section 211(2)(b)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152197): omit “highest ranking” and substitute “most senior”.
 
-Section 384D(2): omit “member of the police” and substitute “Police employee”.
+[Section 384D(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154397): omit “member of the police” and substitute “Police employee”.
 
-Section 445B(6): omit “section 39 of the Police Act 1958 (which relates to the protection of members of the Police” and substitute “section 44 of the Policing Act 2008 (which relates to protection of Police employees”.
+[Section 445B(6)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155066): omit “section 39 of the Police Act 1958 (which relates to the protection of members of the Police” and substitute “section 44 of the Policing Act 2008 (which relates to protection of Police employees”.
 
 <a id="DLM1351230"></a>
 
-#### [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) (2002 No 33)
+#### Civil Defence Emergency Management Act 2002 (2002 No 33)
 
-Section 20(1)(b): omit “member of the police” and substitute “Police employee”.
+[Section 20(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md): omit “member of the police” and substitute “Police employee”.
 
 <a id="DLM1351231"></a>
 
-#### [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (1987 No 65)
+#### Conservation Act 1987 (1987 No 65)
 
-Section 26ZZK(1)(a): omit “member of the Police” and substitute “Police employee”.
+[Section 26ZZK(1)(a)](../1987/65-conservation-act-1987.md#DLM106081): omit “member of the Police” and substitute “Police employee”.
 
 <a id="DLM1102447"></a>
 
-#### [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) (2006 No 38)
+#### Coroners Act 2006 (2006 No 38)
 
-Section 115: omit “members of the police” and substitute “Police employees”.
+[Section 115](../2006/38-coroners-act-2006.md#DLM377868): omit “members of the police” and substitute “Police employees”.
 
-Section 43(2): omit “rank” and substitute “level of position”.
+[Section 43(2)](../2006/38-coroners-act-2006.md#DLM377577): omit “rank” and substitute “level of position”.
 
 <a id="DLM1351232"></a>
 
-#### [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) (2004 No 50)
+#### Corrections Act 2004 (2004 No 50)
 
-Section 38(2)(b): omit “member of the police or an officer of a police jail” and substitute “Police employee”.
+[Section 38(2)(b)](../2004/50-corrections-act-2004.md#DLM295445): omit “member of the police or an officer of a police jail” and substitute “Police employee”.
 
-Section 38(4): omit “an officer of a police jail or a member of the police” and substitute “a Police employee”.
+[Section 38(4)](../2004/50-corrections-act-2004.md#DLM295445): omit “an officer of a police jail or a member of the police” and substitute “a Police employee”.
 
-Section 38(4)(b): omit “officer of a police jail or member of the police” and substitute “Police employee”.
+[Section 38(4)(b)](../2004/50-corrections-act-2004.md#DLM295445): omit “officer of a police jail or member of the police” and substitute “Police employee”.
 
-Section 38(8): omit “member of the police” and substitute “Police employee”.
+[Section 38(8)](../2004/50-corrections-act-2004.md#DLM295445): omit “member of the police” and substitute “Police employee”.
 
 <a id="DLM1351233"></a>
 
-#### [Criminal Justice Act 1985](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) (1985 No 120)
+#### Criminal Justice Act 1985 (1985 No 120)
 
-Section 138(2)(c): omit “member of the Police” and substitute “Police employee”.
+[Section 138(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md): omit “member of the Police” and substitute “Police employee”.
 
-Section 141: omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
+[Section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md): omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
 
 <a id="DLM1351234"></a>
 
-#### [Criminal Records (Clean Slate) Act 2004](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280839) (2004 No 36)
+#### Criminal Records (Clean Slate) Act 2004 (2004 No 36)
 
-Section 19(3)(c): omit “member of the police” and substitute “Police employee”.
+[Section 19(3)(c)](../2004/36-criminal-records-clean-slate-act-2004.md#DLM293515): omit “member of the police” and substitute “Police employee”.
 
 <a id="DLM1102448"></a>
 
-#### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43)
+#### Crimes Act 1961 (1961 No 43)
 
-Definition of **constable** in section 2: repeal and substitute:
+Definition of **constable** in [section 2](../1961/43-crimes-act-1961.md#DLM327394): repeal and substitute:
 
 > **constable** has the meaning given in section 4 of the Policing Act 2008
 
-Section 312Q: omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
+[Section 312Q](../1961/43-crimes-act-1961.md#DLM331209): omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
 
-Section 312Q: insert after paragraph (g):
+[Section 312Q](../1961/43-crimes-act-1961.md#DLM331209): insert after paragraph (g):
 
 > - (ga) the number of occasions on which the police used an interception device in reliance on section 216B(3)(b):
 
-Section 312Q: insert after paragraph (k):
+[Section 312Q](../1961/43-crimes-act-1961.md#DLM331209): insert after paragraph (k):
 
 > - (ka) in relation to road blocks authorised under section 317B,—
 >   - (i) the number of road blocks authorised; and
 >   - (ii) the reason for each authorisation; and
 >   - (iii) the number of persons (if any) arrested as a result of that authorisation; and
 
-Section 317B(1): omit “rank” and substitute “level of position”.
+[Section 317B(1)](../1961/43-crimes-act-1961.md#DLM331245): omit “rank” and substitute “level of position”.
 
 <a id="DLM1102452"></a>
 
-#### [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) (1995 No 55)
+#### Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55)
 
-Section 44(1): omit “rank” and substitute “level of position”.
+[Section 44(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369520): omit “rank” and substitute “level of position”.
 
-Section 44B(2): omit “rank” and substitute “level of position”.
+[Section 44B(2)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369525): omit “rank” and substitute “level of position”.
 
-Section 45(2): omit “rank” and substitute “level of position”.
+[Section 45(2)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369533): omit “rank” and substitute “level of position”.
 
-Section 47(1): omit “rank” and substitute “level of position”.
+[Section 47(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369547): omit “rank” and substitute “level of position”.
 
-Section 76: omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
+[Section 76](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369844): omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
 
 <a id="DLM1351235"></a>
 
-#### [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (1995 No 86)
+#### Domestic Violence Act 1995 (1995 No 86)
 
-Section 23(6): omit “member of the Police” and substitute “Police employee”.
+[Section 23(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md): omit “member of the Police” and substitute “Police employee”.
 
 <a id="DLM1102453"></a>
 
-#### [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) (1993 No 87)
+#### Electoral Act 1993 (1993 No 87)
 
-Section 52(1)(b): omit “members” and substitute “employees”.
+[Section 52(1)(b)](../1993/87-electoral-act-1993.md#DLM308524): omit “members” and substitute “employees”.
 
 <a id="DLM1102454"></a>
 
-#### [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769) (1972 No 118)
+#### Equal Pay Act 1972 (1972 No 118)
 
 Paragraph (b) of the definition of **Employee** in section 2: repeal.
 
 <a id="DLM1102456"></a>
 
-#### [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) (2006 No 69)
+#### Evidence Act 2006 (2006 No 69)
 
-Section 108(2): repeal paragraph (c) and substitute the following paragraph:
+[Section 108(2)](../2006/69-evidence-act-2006.md#DLM393943): repeal paragraph (c) and substitute the following paragraph:
 
 > - (c) that the witness has not been found guilty of a breach of the code of conduct prescribed under section 20 of the Policing Act 2008, or (as the case may require) that the witness has not been found guilty of any breach of that kind, other than a breach described in the certificate.
 
 <a id="DLM1102457"></a>
 
-#### [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) (1999 No 55)
+#### Extradition Act 1999 (1999 No 55)
 
-Section 82(3): omit “section 57A of the Police Act 1958” and substitute “section 37 of the Policing Act 2008”.
+[Section 82(3)](../1999/55-extradition-act-1999.md#DLM26769): omit “section 57A of the Police Act 1958” and substitute “section 37 of the Policing Act 2008”.
 
 <a id="DLM1102458"></a>
 
-#### [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) (1993 No 94)
+#### Films, Videos, and Publications Classification Act 1993 (1993 No 94)
 
-Section 145(1): omit “rank” and substitute “level of position”.
+[Section 145(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314195): omit “rank” and substitute “level of position”.
 
-Section 145(3): omit “rank” and substitute “level of position”.
+[Section 145(3)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314195): omit “rank” and substitute “level of position”.
 
 <a id="DLM1102459"></a>
 
-#### [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) (1996 No 9)
+#### Financial Transactions Reporting Act 1996 (1996 No 9)
 
-Section 15(3): omit “member of the Police” and substitute “Police employee”.
+[Section 15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): omit “member of the Police” and substitute “Police employee”.
 
-Section 15(4): repeal and substitute the following subsection:
+[Section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): repeal and substitute the following subsection:
 
 > (4) The Commissioner may confer the authority to receive a suspicious transaction report under subsection (3) on any specified Police employee or on Police employees of any level of position, or on any Police employees for the time being holding any specified office or specified class of offices.
 
-Section 16: omit “member of the Police” and substitute “Police employee”.
+[Section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): omit “member of the Police” and substitute “Police employee”.
 
-Section 20(1)(a): omit “member of the Police” and substitute “Police employee”.
+[Section 20(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): omit “member of the Police” and substitute “Police employee”.
 
-Section 21(2): omit “member of the Police” and substitute “Police employee”.
+[Section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md): omit “member of the Police” and substitute “Police employee”.
 
 <a id="DLM1351236"></a>
 
-#### [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51357) (1981 No 47)
+#### Flags, Emblems, and Names Protection Act 1981 (1981 No 47)
 
-Schedule 3: omit item relating to Police Regulations 1949 (Reprinted with amendments Nos 1-24: SR 1985/259): Regulation 93B.
+[Schedule 3](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52294): omit item relating to Police Regulations 1949 (Reprinted with amendments Nos 1-24: SR 1985/259): Regulation 93B.
 
 <a id="DLM1351237"></a>
 
-#### [Government Communications Security Bureau Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md) (2003 No 9)
+#### Government Communications Security Bureau Act 2003 (2003 No 9)
 
-Section 25: omit “members” and substitute “employees”.
+[Section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md): omit “members” and substitute “employees”.
 
 <a id="DLM1351238"></a>
 
-#### [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) (1956 No 47)
+#### Government Superannuation Fund Act 1956 (1956 No 47)
 
-Section 88F(1): Repeal paragraphs (a) and (b) and substitute:
+[Section 88F(1)](../1956/47-superannuation-act-1956.md#DLM447742): Repeal paragraphs (a) and (b) and substitute:
 
 > - (a) who elected or was required to retire from the police under section 27 or 28 of the Police Act 1958; or
 > - (b) who elected or was required to retire from the police under section 28C or 28D of the Police Act 1958 on or after attaining the age of 50 years; or
 > - (c) who elects or is required to leave the police under section 74 or 76 of the Policing Act 2008 on or after attaining the age of 50 years—
 
-Section 88G(1): omit “leaves the police under section 28C or section 28D of the Police Act 1958” and substitute “left the police under section 28C or 28D of the Police Act 1958, or leaves the police under section 74 or 76 of the Policing Act 2008” after “Police Act 1958”.
+[Section 88G(1)](../1956/47-superannuation-act-1956.md#DLM447757): omit “leaves the police under section 28C or section 28D of the Police Act 1958” and substitute “left the police under section 28C or 28D of the Police Act 1958, or leaves the police under section 74 or 76 of the Policing Act 2008” after “Police Act 1958”.
 
 <a id="DLM1102460"></a>
 
-#### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
+#### Human Rights Act 1993 (1993 No 82)
 
-Heading to section 34: omit “**and Police**”.
+Heading to [section 34](../1993/82-human-rights-act-1993.md#DLM304603): omit “**and Police**”.
 
 Section 34(2): repeal.
 
 <a id="DLM1102461"></a>
 
-#### [Independent Police Conduct Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221) (1988 No 2)
+#### Independent Police Conduct Authority Act 1988 (1988 No 2)
 
-Definition of **Commissioner** in section 2: omit “Police Act 1958” and substitute “Policing Act 2008”.
+Definition of **Commissioner** in [section 2](../1988/2-police-complaints-authority-act-1988.md#DLM126227): omit “Police Act 1958” and substitute “Policing Act 2008”.
 
-Section 12: omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
+[Section 12](../1988/2-police-complaints-authority-act-1988.md#DLM126283): omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
 
-Section 13: omit “member of the Police” and substitute “Police employee”.
+[Section 13](../1988/2-police-complaints-authority-act-1988.md#DLM126284): omit “member of the Police” and substitute “Police employee”.
 
-Section 14(3): omit “member of the Police” and substitute “Police employee”.
+[Section 14(3)](../1988/2-police-complaints-authority-act-1988.md#DLM126285): omit “member of the Police” and substitute “Police employee”.
 
-Section 17(3): omit “in accordance with any conciliation procedure established by or under the Police Act 1958”.
+[Section 17(3)](../1988/2-police-complaints-authority-act-1988.md#DLM126288): omit “in accordance with any conciliation procedure established by or under the Police Act 1958”.
 
-Section 27(2): omit “member of the Police” and substitute “Police employee”.
+[Section 27(2)](../1988/2-police-complaints-authority-act-1988.md#DLM126502): omit “member of the Police” and substitute “Police employee”.
 
-Section 28(2)(b): omit “member of the Police” and substitute “Police employee”.
+[Section 28(2)(b)](../1988/2-police-complaints-authority-act-1988.md#DLM126503): omit “member of the Police” and substitute “Police employee”.
 
 <a id="DLM1351239"></a>
 
-#### [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) (1996 No 47)
+#### Inspector-General of Intelligence and Security Act 1996 (1996 No 47)
 
-Section 15(2): omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
+[Section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md): omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
 
 <a id="DLM1102463"></a>
 
-#### [International Crimes and International Criminal Court Act 2000](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63090) (2000 No 26)
+#### International Crimes and International Criminal Court Act 2000 (2000 No 26)
 
-Section 29(3)(c): omit “member of the police” and substitute “Police employee”.
+[Section 29(3)(c)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64186): omit “member of the police” and substitute “Police employee”.
 
-Section 53(b): omit “member of the police” in each place it appears and substitute in each case “Police employee”.
+[Section 53(b)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64427): omit “member of the police” in each place it appears and substitute in each case “Police employee”.
 
-Section 53(c): omit “police officer” and substitute “Police employee”.
+[Section 53(c)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64427): omit “police officer” and substitute “Police employee”.
 
-Section 77(3): omit “section 57A of the Police Act 1958” and substitute “section 37 of the Policing Act 2008”.
+[Section 77(3)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64458): omit “section 57A of the Police Act 1958” and substitute “section 37 of the Policing Act 2008”.
 
-Section 97(2)(b)(i): omit “member of the police” and substitute “Police employee”.
+[Section 97(2)(b)(i)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64490): omit “member of the police” and substitute “Police employee”.
 
-Section 141(1)(a): omit “member of the police” and substitute “Police employee”.
+[Section 141(1)(a)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64959): omit “member of the police” and substitute “Police employee”.
 
-Section 144(4)(a): omit “member of the police” and substitute “Police employee”.
+[Section 144(4)(a)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64966): omit “member of the police” and substitute “Police employee”.
 
-Section 146(a): omit “member of the police” and substitute “Police employee”.
+[Section 146(a)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64968): omit “member of the police” and substitute “Police employee”.
 
-Section 153(1): omit “member of the police” in each place it appears and substitute in each case “Police employee”.
+[Section 153(1)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM64978): omit “member of the police” in each place it appears and substitute in each case “Police employee”.
 
 <a id="DLM1102464"></a>
 
-#### [International Terrorism (Emergency Powers) Act 1987](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124822) (1987 No 179)
+#### International Terrorism (Emergency Powers) Act 1987 (1987 No 179)
 
-Section 17(2): omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
+[Section 17(2)](../1987/179-international-terrorism-emergency-powers-act-1987.md#DLM124861): omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
 
 <a id="DLM1102465"></a>
 
-#### [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) (1999 No 85)
+#### Interpretation Act 1999 (1999 No 85)
 
-Definition of **constable** in section 30: repeal.
+Definition of **constable** in [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md): repeal.
 
 <a id="DLM1102467"></a>
 
-#### [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098) (1981 No 23)
+#### Juries Act 1981 (1981 No 23)
 
-Section 8(g): omit “members” and substitute “employees”.
+[Section 8(g)](../1981/23-juries-act-1981.md#DLM44673): omit “members” and substitute “employees”.
 
 <a id="DLM1102468"></a>
 
-#### [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (1998 No 110)
+#### Land Transport Act 1998 (1998 No 110)
 
-Section 5(5)(c): omit “member of the Police” and substitute “Police employee”.
+[Section 5(5)(c)](../1998/110-land-transport-act-1998.md#DLM434509): omit “member of the Police” and substitute “Police employee”.
 
-Section 15(2): omit “section 51 of the Police Act 1958” and substitute “section 48 of the Policing Act 2008”.
+[Section 15(2)](../1998/110-land-transport-act-1998.md#DLM434531): omit “section 51 of the Police Act 1958” and substitute “section 48 of the Policing Act 2008”.
 
-Section 54(3): omit “section 51 of the Police Act 1958” and substitute “section 48 of the Policing Act 2008”.
+[Section 54(3)](../1998/110-land-transport-act-1998.md#DLM434688): omit “section 51 of the Police Act 1958” and substitute “section 48 of the Policing Act 2008”.
 
-Section 211(4): omit “sworn or non-sworn member of the Police” and substitute “Police employee”.
+[Section 211(4)](../1998/110-land-transport-act-1998.md#DLM435645): omit “sworn or non-sworn member of the Police” and substitute “Police employee”.
 
 <a id="DLM1351240"></a>
 
-#### [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) (2006 No 1)
+#### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
-Section 150(g): omit “member of the New Zealand Police or” and substitute “Police employee or member of”.
+[Section 150(g)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366189): omit “member of the New Zealand Police or” and substitute “Police employee or member of”.
 
-Section 188(2)(e): omit “member of the New Zealand Police or” and substitute “Police employee or member of”.
+[Section 188(2)(e)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366734): omit “member of the New Zealand Police or” and substitute “Police employee or member of”.
 
 <a id="DLM1102469"></a>
 
-#### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
+#### Local Government Act 1974 (1974 No 66)
 
-Section 342A: repeal.
+[Section 342A](../1974/66-local-government-act-1974.md#DLM420611): repeal.
 
 <a id="DLM1351241"></a>
 
-#### [Maritime Crimes Act 1999](../1999/56-maritime-crimes-act-1999.md#DLM28200) (1999 No 56)
+#### Maritime Crimes Act 1999 (1999 No 56)
 
-Section 12(4)(b): omit “member of the police” and substitute “Police employee”.
+[Section 12(4)(b)](../1999/56-maritime-crimes-act-1999.md#DLM28243): omit “member of the police” and substitute “Police employee”.
 
 <a id="DLM1351242"></a>
 
-#### [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) (1981 No 118)
+#### Medicines Act 1981 (1981 No 118)
 
-Section 49A(3)(h): omit “Members of the Police” and substitute “Police employees”.
+[Section 49A(3)(h)](../1981/118-medicines-act-1981.md#DLM55484): omit “Members of the Police” and substitute “Police employees”.
 
 <a id="DLM1102470"></a>
 
-#### [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) (1975 No 116)
+#### Misuse of Drugs Act 1975 (1975 No 116)
 
-Section 5AA(3)(c): omit “member of the police” and substitute “Police employee”.
+[Section 5AA(3)(c)](../1975/116-misuse-of-drugs-act-1975.md#DLM436213): omit “member of the police” and substitute “Police employee”.
 
-Section 18A(1): omit “section 57A of the Police Act 1958” and substitute “section 37 of the Policing Act 2008”.
+[Section 18A(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436435): omit “section 57A of the Police Act 1958” and substitute “section 37 of the Policing Act 2008”.
 
-Section 20(3)(g): omit “members of the Police” and substitute “Police employees”.
+[Section 20(3)(g)](../1975/116-misuse-of-drugs-act-1975.md#DLM436441): omit “members of the Police” and substitute “Police employees”.
 
 <a id="DLM1102471"></a>
 
-#### [Misuse of Drugs Amendment Act 1978](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23069) (1978 No 65)
+#### Misuse of Drugs Amendment Act 1978 (1978 No 65)
 
-Section 15A(1): omit “member of the Police” and substitute “Police employee”.
+[Section 15A(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23627): omit “member of the Police” and substitute “Police employee”.
 
-Section 16(1)(c): omit “member of the Police” and substitute “Police employee”.
+[Section 16(1)(c)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23635): omit “member of the Police” and substitute “Police employee”.
 
-Section 13M: omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
+[Section 13M](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23613): omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
 
-Section 20(7): omit “member of the Police” and substitute “Police employee”.
+[Section 20(7)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23655): omit “member of the Police” and substitute “Police employee”.
 
-Section 29: omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
+[Section 29](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23686): omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
 
 <a id="DLM1351243"></a>
 
-#### [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) (1980 No 66)
+#### National Parks Act 1980 (1980 No 66)
 
-Section 56E(1)(a): omit “member of the Police” and substitute “Police employee”.
+[Section 56E(1)(a)](../1980/66-national-parks-act-1980.md#DLM38258): omit “member of the Police” and substitute “Police employee”.
 
 <a id="DLM1351244"></a>
 
-#### [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) (1969 No 24)
+#### New Zealand Security Intelligence Service Act 1969 (1969 No 24)
 
-Section 4H(1): omit “members” and substitute “employees”.
+[Section 4H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md): omit “members” and substitute “employees”.
 
 <a id="DLM1102472"></a>
 
-#### [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) (2002 No 10)
+#### Parole Act 2002 (2002 No 10)
 
-Section 55: omit “member of the police” in each place it appears and substitute in each case “Police employee”.
+[Section 55](../2002/10-parole-act-2002.md#DLM138868): omit “member of the police” in each place it appears and substitute in each case “Police employee”.
 
-Section 66A: omit “Section 39 of the Police Act 1958” and substitute “section 44 of the Policing Act 2008”.
+[Section 66A](../2002/10-parole-act-2002.md#DLM138899): omit “Section 39 of the Police Act 1958” and substitute “section 44 of the Policing Act 2008”.
 
 <a id="DLM1351245"></a>
 
-#### [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) (1991 No 120)
+#### Proceeds of Crime Act 1991 (1991 No 120)
 
-Section 69: omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
+[Section 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md): omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
 
-Section 70: omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
+[Section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md): omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
 
-Heading to section 71: omit “police officers” and substitute “Police employees”.
+Heading to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md): omit “police officers” and substitute “Police employees”.
 
-Section 71: omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
+[Section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md): omit “member of the Police” in each place it appears and substitute in each case “Police employee”.
 
 <a id="DLM1351246"></a>
 
-#### [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md) (1976 No 9)
+#### Real Estate Agents Act 1976 (1976 No 9)
 
-Section 91(5): omit “member of the Police” and substitute “Police employee”.
+[Section 91(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md): omit “member of the Police” and substitute “Police employee”.
 
 <a id="DLM1102473"></a>
 
-#### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
+#### Resource Management Act 1991 (1991 No 69)
 
-Definition of **constable** in section 2: repeal and substitute:
+Definition of **constable** in [section 2](../1991/69-resource-management-act-1991.md#DLM230272): repeal and substitute:
 
 > **constable** has the meaning given in section 4 of the Policing Act 2008
 
 <a id="DLM1351247"></a>
 
-#### [Sports Anti-Doping Act 2006](../2006/58-sports-anti-doping-act-2006.md#DLM390106) (2006 No 58)
+#### Sports Anti-Doping Act 2006 (2006 No 58)
 
-Section 28: omit “member of the Police” and substitute “Police employee”.
+[Section 28](../2006/58-sports-anti-doping-act-2006.md#DLM390160): omit “member of the Police” and substitute “Police employee”.
 
 <a id="DLM1102477"></a>
 
-#### [Summary Offences Act 1981](../1981/113-summary-offences-act-1981.md#DLM53347) (1981 No 113)
+#### Summary Offences Act 1981 (1981 No 113)
 
-Section 24(a): omit “constable” and substitute “Police employee”.
+[Section 24(a)](../1981/113-summary-offences-act-1981.md#DLM53580): omit “constable” and substitute “Police employee”.
 
 <a id="DLM1102478"></a>
 
-#### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
-Definition of **constable** in section 2: repeal and substitute:
+Definition of **constable** in [section 2](../1957/87-summary-proceedings-act-1957.md#DLM310749): repeal and substitute:
 
 > **constable** has the meaning given in section 4 of the Policing Act 2008
 
-Section 192: repeal.
+[Section 192](../1957/87-summary-proceedings-act-1957.md#DLM313771): repeal.
 
 <a id="DLM1351248"></a>
 
-#### [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (1994 No 166)
+#### Tax Administration Act 1994 (1994 No 166)
 
-Section 85K(5): omit “member of the New Zealand Police” and substitute “Police employee”.
+[Section 85K(5)](../1994/166-tax-administration-act-1994.md#DLM352885): omit “member of the New Zealand Police” and substitute “Police employee”.
 
 <a id="DLM1102482"></a>
 
-#### [Telecommunications (Residual Provisions) Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) (1987 No 116)
+#### Telecommunications (Residual Provisions) Act 1987 (1987 No 116)
 
-Section 10N(2)(a): omit “member of the Police” and substitute “Police employee”.
+[Section 10N(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md): omit “member of the Police” and substitute “Police employee”.
 
-Section 10O(2): omit “member of the Police” and substitute “Police employee”.
+[Section 10O(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md): omit “member of the Police” and substitute “Police employee”.
 
-Section 10O(3)(b): omit “member of the Police” and substitute “Police employee”.
+[Section 10O(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md): omit “member of the Police” and substitute “Police employee”.
 
-Section 10R(1): omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
+[Section 10R(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md): omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
 
 <a id="DLM1102483"></a>
 
-#### [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) (2002 No 34)
+#### Terrorism Suppression Act 2002 (2002 No 34)
 
-Section 44(3): omit “rank” and substitute “level of position”.
+[Section 44(3)](../2002/34-terrorism-suppression-act-2002.md#DLM152784): omit “rank” and substitute “level of position”.
 
 <a id="DLM1351249"></a>
 
-#### [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812) (2002 No 39)
+#### Victims' Rights Act 2002 (2002 No 39)
 
-Section 7: omit “member of the police” and substitute “Police employee”.
+[Section 7](../2002/39-victims-rights-act-2002.md#DLM157859): omit “member of the police” and substitute “Police employee”.
 
-Section 24(3)(a): omit “member of the police” and substitute “Police employee”.
+[Section 24(3)(a)](../2002/39-victims-rights-act-2002.md#DLM157884): omit “member of the police” and substitute “Police employee”.
 
 <a id="DLM1102484"></a>
 
-#### [Volunteers Employment Protection Act 1973](../1973/25-volunteers-employment-protection-act-1973.md#DLM409765) (1973 No 25)
+#### Volunteers Employment Protection Act 1973 (1973 No 25)
 
-Paragraph (b) of the definition of **state employee** in section 2: omit “sections 67, 67A, 75, and 76 of the Police Act 1958” and substitute “Part 4 of the Policing Act 2008”.
+Paragraph (b) of the definition of **state employee** in [section 2](../1973/25-volunteers-employment-protection-act-1973.md#DLM409771): omit “sections 67, 67A, 75, and 76 of the Police Act 1958” and substitute “Part 4 of the Policing Act 2008”.
 
 <a id="DLM1102486"></a>
 
@@ -3407,67 +3412,67 @@ Paragraph (b) of the definition of **state employee** in section 2: omit “sect
 
 <a id="DLM1102487"></a>
 
-#### [Children, Young Persons, and Their Families (Forms) Regulations 1989](../../../secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md#DLM132881) (SR 1989/296)
+#### Children, Young Persons, and Their Families (Forms) Regulations 1989 (SR 1989/296)
 
-Form 5 in Schedule 1: omit “rank” and substitute “level of position”.
+Form 5 in [Schedule 1](../../../secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md#DLM132895): omit “rank” and substitute “level of position”.
 
-Form 6 in Schedule 1: omit “**Senior Sergeant (or Commissioned Officer) of Police**” and substitute “**(level of position in Police)**”.
+Form 6 in [Schedule 1](../../../secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md#DLM132895): omit “**Senior Sergeant (or Commissioned Officer) of Police**” and substitute “**(level of position in Police)**”.
 
 <a id="DLM1102488"></a>
 
-#### [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md#DLM315416) (SR 2005/53)
+#### Corrections Regulations 2005 (SR 2005/53)
 
-Regulation 27(v): omit “section 57 of the Police Act 1958 in connection with the laying of charges” and substitute “section 32 or 33 of the Policing Act 2008”.
+[Regulation 27(v)](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md#DLM315823): omit “section 57 of the Police Act 1958 in connection with the laying of charges” and substitute “section 32 or 33 of the Policing Act 2008”.
 
 <a id="DLM1102489"></a>
 
-#### [Cremation Regulations 1973](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md#DLM39375) (SR 1973/154)
+#### Cremation Regulations 1973 (SR 1973/154)
 
-Regulation 7(1)(c): omit “rank” and substitute “level of position”.
+[Regulation 7(1)(c)](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md#DLM39806): omit “rank” and substitute “level of position”.
 
-Form D in Schedule 1: omit “Rank” and substitute “Level of position”.
+Form D in [Schedule 1](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md#DLM39815): omit “Rank” and substitute “Level of position”.
 
 <a id="DLM1102490"></a>
 
-#### [Evidence Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md) (SR 2007/204)
+#### Evidence Regulations 2007 (SR 2007/204)
 
-Form in the Schedule: omit “Designation/rank” and substitute “Designation/level of position”.
+Form in the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/204-evidence-regulations-2007.md): omit “Designation/rank” and substitute “Designation/level of position”.
 
 <a id="DLM1351250"></a>
 
-#### [Government Superannuation Fund (Ceasing Contributions) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md#DLM203168) (SR 1995/172)
+#### Government Superannuation Fund (Ceasing Contributions) Regulations 1995 (SR 1995/172)
 
-Regulation 24: Insert the following subclause:
+[Regulation 24](../../../secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md#DLM203740): Insert the following subclause:
 
 > (2A) Any person who has made a cessation election and later leaves the Police under section 74 or 76 of the Policing Act 2008 may, before attaining the age of 50 years, elect to revoke the cessation election and instead exercise an option conferred by Part 6A of the Act.
 
 <a id="DLM1102491"></a>
 
-#### [New Zealand Operational Service Medal Regulations 2002](../../../secondary-legislation/pco-drafted/2002/234-new-zealand-operational-service-medal-regulations-2002.md#DLM141523) (SR 2002/234)
+#### New Zealand Operational Service Medal Regulations 2002 (SR 2002/234)
 
-Regulation 4(d)(iii): omit “:” and substitute “; or”.
+[Regulation 4(d)(iii)](../../../secondary-legislation/pco-drafted/2002/234-new-zealand-operational-service-medal-regulations-2002.md#DLM141530): omit “:” and substitute “; or”.
 
-Regulation 4(d): add the following subparagraph:
+[Regulation 4(d)](../../../secondary-legislation/pco-drafted/2002/234-new-zealand-operational-service-medal-regulations-2002.md#DLM141530): add the following subparagraph:
 
 > - (iv) the New Zealand Police (within the meaning of the Policing Act 2008):
 
 <a id="DLM1102492"></a>
 
-#### [Sale of Liquor Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) (SR 1990/61)
+#### Sale of Liquor Regulations 1990 (SR 1990/61)
 
-Form 25 in Schedule 1: omit “rank” and substitute “level of position”.
+Form 25 in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md): omit “rank” and substitute “level of position”.
 
 <a id="DLM1351251"></a>
 
-#### [Summary Proceedings Regulations 1958](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11295) (SR 1958/38)
+#### Summary Proceedings Regulations 1958 (SR 1958/38)
 
-Form 49 in Schedule 1: revoke.
+Form 49 in [Schedule 1](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md#DLM11647): revoke.
 
 <a id="DLM1102493"></a>
 
-#### [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037) (SR 1976/227)
+#### Traffic Regulations 1976 (SR 1976/227)
 
-Definition of **police officer** in regulation 2: omit “rank,” and substitute “level of position,”.
+Definition of **police officer** in [regulation 2](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50043): omit “rank,” and substitute “level of position,”.
 
 <a id="DLM1102495"></a>
 
@@ -3481,15 +3486,15 @@ Definition of **police officer** in regulation 2: omit “rank,” and substitut
 
 <a id="DLM1102497"></a>
 
-#### [Crimes and Misconduct (Overseas Operations) Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/17-crimes-and-misconduct-overseas-operations-act-2004.md) (2004 No 17)
+#### Crimes and Misconduct (Overseas Operations) Act 2004 (2004 No 17)
 
 <a id="DLM1102498"></a>
 
-#### [Police Act 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) (1958 No 109)
+#### Police Act 1958 (1958 No 109)
 
 <a id="DLM1102499"></a>
 
-#### [United Nations (Police) Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/1-united-nations-police-act-1964.md) (1964 No 1)
+#### United Nations (Police) Act 1964 (1964 No 1)
 
 <a id="DLM1102500"></a>
 
@@ -3497,11 +3502,11 @@ Definition of **police officer** in regulation 2: omit “rank,” and substitut
 
 <a id="DLM1102501"></a>
 
-#### [Police Regulations 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/14-police-regulations-1992.md) (SR 1992/14)
+#### Police Regulations 1992 (SR 1992/14)
 
 <a id="DLM1102502"></a>
 
-#### [Police (United Nations) Regulations 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1964/124-police-united-nations-regulations-1964.md) (SR 1964/124)
+#### Police (United Nations) Regulations 1964 (SR 1964/124)
 
 **Reprints notes**
 
@@ -3518,6 +3523,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 24](../2018/27-statutes-amendment-act-2018.md#DLM7227162)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
