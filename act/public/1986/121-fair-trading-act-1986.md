@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 17 December 1986
 
@@ -2449,13 +2449,14 @@ Any bid at an auction may be withdrawn before the end of the auction.
   - (ii) is selling goods other than goods of a kind ordinarily acquired for personal, domestic, or household use or consumption; and
 - (b) the vendor agrees (expressly or impliedly) that subsection (1) need not apply.
 
-(4) This section does not apply to a sale by auction of land or an interest in land conducted by a licensed real estate agent, and the provisions of the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) apply instead.
+(4) This section does not apply to a sale by auction of land or an interest in land conducted by an agent, a branch manager, or a salesperson, licensed under the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900), and the provisions of that Act apply instead.
 
 1928 No 29 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 36ZF: inserted, on 17 June 2014, by [section 23](../2013/143-fair-trading-amendment-act-2013.md#DLM3672994) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 36ZF(4): amended, on 8 September 2018, by [section 88(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227215) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -3666,10 +3667,10 @@ In [sections 48B to 48O](#DLM4854605), unless the context otherwise requires,—
 
 **compulsorily acquired information** means information that—
 
-- (a) is acquired by the Commission, whether before or after this section comes into force, as a result of, or in relation to, the exercise by the Commission of any of its powers under [section 47](#DLM97320) or [47G](#DLM4854620), or any power incidental to those powers; and
+- (a) is acquired by the Commission, whether before or after this section comes into force, as a result of, or in relation to, the exercise by the Commission of any of its powers under [section 47](#DLM97320) or [47G](#DLM97337), or any power incidental to those powers; and
 - (b) is not in the public domain
 
-**investigative assistance** includes providing assistance by way of exercising any power of the Commission under, or in relation to, [section 47](#DLM97320) or [47G](#DLM4854620), and any powers incidental to those powers
+**investigative assistance** includes providing assistance by way of exercising any power of the Commission under, or in relation to, [section 47](#DLM97320) or [47G](#DLM97337), and any powers incidental to those powers
 
 **overseas regulator** means an overseas body that has fair trading law functions corresponding to those of the Commission under this Act
 
@@ -3728,7 +3729,7 @@ The Commission must not provide compulsorily acquired information or investigati
 (2) The Minister may not give approval to a co-operation arrangement under this section unless the Minister—
 
 - (a) has had regard to the matters specified in [section 48E(2)(a) and (b)](#DLM4854618) and has consulted as specified in section 48E(2)(c); and
-- (b) is satisfied of the matter specified in [section 48E(3)](#DLM5838507).
+- (b) is satisfied of the matter specified in [section 48E(3)](#DLM4854618).
 
 <details><summary>Amendment history</summary>
 
@@ -3880,7 +3881,7 @@ The Commission’s annual report must report on the use and operation of co-oper
 
 Except to the extent that non-compulsorily acquired information is dealt with in a co-operation arrangement, the ability of the Commission to provide non-compulsorily acquired information to an overseas regulator is not affected by—
 
-- (a) [sections 48B to 48L](#DLM97327); or
+- (a) [sections 48B to 48L](#DLM4854605); or
 - (b) whether or not the overseas regulator is a recognised overseas regulator.
 
 <details><summary>Amendment history</summary>
@@ -3893,7 +3894,7 @@ Except to the extent that non-compulsorily acquired information is dealt with in
 
 #### 48N Information provided by consent
 
-Nothing in [sections 48B to 48L](#DLM97327) or any co-operation arrangement prevents the Commission providing any information to an overseas regulator with the consent of the person who is the subject of the information.
+Nothing in [sections 48B to 48L](#DLM4854605) or any co-operation arrangement prevents the Commission providing any information to an overseas regulator with the consent of the person who is the subject of the information.
 
 <details><summary>Amendment history</summary>
 
@@ -4174,9 +4175,13 @@ Nothing in [sections 48B to 48L](#DLM97327) or any co-operation arrangement prev
 
 see section 2
 
+<a id="LMS84109"></a>
+
 #### 1 Title
 
 This Act is the [Financial Markets (Repeals and Amendments) Act 2013](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561103).
+
+<a id="LMS84110"></a>
 
 #### 2 Commencement
 
@@ -4195,6 +4200,8 @@ This Act is the [Financial Markets (Repeals and Amendments) Act 2013](../2013/70
 </details>
 
 ### Amendments to Fair Trading Act 1986
+
+<a id="LMS84112"></a>
 
 #### 9 Transitional provision for existing offences and contraventions
 
@@ -4221,6 +4228,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [section 88](../2018/27-statutes-amendment-act-2018.md#DLM7227215)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 6](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962210)
 
