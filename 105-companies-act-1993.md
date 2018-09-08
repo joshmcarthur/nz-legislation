@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 8 September 2018
 
 **Assent:** 28 September 1993
 
@@ -3051,12 +3051,12 @@ are,—
 (1) In this Act, **director**, in relation to a company, includes—
 
 - (a) a person occupying the position of director of the company by whatever name called; and
-- (b) for the purposes of [sections 131 to 141](#DLM320657), [145 to 149](#DLM320680), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [318(1)(bb)](#DLM322827), [383](#DLM323252), [385](#DLM323259), [385AA](#DLM6463614), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323545) of Schedule 7,—
+- (b) for the purposes of [sections 131 to 141](#DLM320657), [145 to 149](#DLM320680), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [318(1)(bb)](#DLM322827), [383](#DLM323252), [385](#DLM323259), [385AA](#DLM6463614), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7,—
   - (i) a person in accordance with whose directions or instructions a person referred to in paragraph (a) may be required or is accustomed to act; and
   - (ii) a person in accordance with whose directions or instructions the board of the company may be required or is accustomed to act; and
   - (iii) a person who exercises or who is entitled to exercise or who controls or who is entitled to control the exercise of powers which, apart from the constitution of the company, would fall to be exercised by the board; and
-- (c) for the purposes of [sections 131 to 149](#DLM320657), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [318(1)(bb)](#DLM322827), [383](#DLM323252), [385](#DLM323259), [385AA](#DLM6463614), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323545) of Schedule 7, a person to whom a power or duty of the board has been directly delegated by the board with that person's consent or acquiescence, or who exercises the power or duty with the consent or acquiescence of the board; and
-- (d) for the purposes of [sections 145 to 149](#DLM320680), and [clause 3(4)(b)](#DLM323545) of Schedule 7, a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (c) may be required or is accustomed to act in respect of his or her duties and powers as a director.
+- (c) for the purposes of [sections 131 to 149](#DLM320657), [298](#DLM322314), [299](#DLM322321), [301](#DLM322323), [318(1)(bb)](#DLM322827), [383](#DLM323252), [385](#DLM323259), [385AA](#DLM6463614), [386A to 386F](#DLM323263), and [clause 3(4)(b)](#DLM323554) of Schedule 7, a person to whom a power or duty of the board has been directly delegated by the board with that person's consent or acquiescence, or who exercises the power or duty with the consent or acquiescence of the board; and
+- (d) for the purposes of [sections 145 to 149](#DLM320680), and [clause 3(4)(b)](#DLM323554) of Schedule 7, a person in accordance with whose directions or instructions a person referred to in paragraphs (a) to (c) may be required or is accustomed to act in respect of his or her duties and powers as a director.
 
 (1A) In this Act, **director**, in relation to a company, does not include a receiver.
 
@@ -11462,11 +11462,12 @@ and all persons who in any such case would be entitled to make claims and receiv
 
 (1) Subject to subsection (2), a debt or liability, present or future, certain or contingent, whether it is an ascertained debt or a liability for damages, may be admitted as a claim against a company in liquidation.
 
-(2) Fines, monetary penalties, and costs to which [section 308](#DLM322334) applies are not claims that may be admitted against a company in liquidation.
+(2) Fines, monetary penalties, sentences of reparation, orders, and costs to which [section 308](#DLM322334) applies are not claims that may be admitted against a company in liquidation.
 
 <details><summary>Amendment history</summary>
 
 - Section 303: replaced, on 1 July 1994, by section 34 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 303(2): amended, on 8 September 2018, by [section 24](../2018/27-statutes-amendment-act-2018.md#DLM7227076) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -11590,9 +11591,15 @@ commits an offence, and is liable on conviction to the penalties set out in [sec
 
 Nothing in this Part limits or affects the recovery of—
 
-- (a) a fine imposed on a company, whether before or after the commencement of the liquidation of the company, for the commission of an offence; or
+- (a) a fine, monetary penalty, sentence of reparation, or other order for the payment of money imposed on a company, whether before or after the commencement of the liquidation of the company, for the commission of an offence; or
 - (b) a monetary penalty payable to the Crown imposed on a company by a court, whether before or after the commencement of the liquidation of the company, for the breach of any enactment; or
 - (c) costs ordered to be paid by the company in relation to proceedings for the offence or breach.
+
+<details><summary>Amendment history</summary>
+
+- Section 308(a): amended, on 8 September 2018, by [section 25](../2018/27-statutes-amendment-act-2018.md#DLM7227077) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
 
 <a id="DLM322335"></a>
 
@@ -11988,7 +11995,7 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 
 (1) The liquidator must pay out of the assets of the company the expenses, fees, and claims set out in [Schedule 7](#DLM323545) to the extent and in the order of priority specified in that schedule and that schedule applies to the payment of those expenses, fees, and claims according to its tenor.
 
-(2) Without limiting [clause 2(1)(b)](#DLM323545) of Schedule 7, the term **assets** in subsection (1) does not include assets subject to a charge unless the charge is surrendered or taken to be surrendered or redeemed under [section 305](#DLM322329).
+(2) Without limiting [clause 2(1)(b)](#DLM323547) of Schedule 7, the term **assets** in subsection (1) does not include assets subject to a charge unless the charge is surrendered or taken to be surrendered or redeemed under [section 305](#DLM322329).
 
 <details><summary>Amendment history</summary>
 
@@ -13997,7 +14004,7 @@ Notwithstanding any other Act or rule of law, a report prepared by a person in r
 - (q) [section 339(2)(a)](#DLM322872) (which relates to changes in the constitution of an overseas company):
 - (r) [section 340(6)(a)](#DLM322876) (which relates to the filing of annual returns by overseas companies):
 - (s) [section 365(5)](#DLM323213) (which relates to the Registrar's powers of inspection):
-- (sa) [section 365F(7)](#DLM323268) (which relates to the Registrar's powers to require disclosure in relation to control interests):
+- (sa) [section 365F(7)](#DLM6462562) (which relates to the Registrar's powers to require disclosure in relation to control interests):
 - (t) [section 366(4)](#DLM323220) (which relates to the disclosure of information and reports obtained during an investigation):
 - (u) [section 381](#DLM323248) (which relates to improper use of the word “Limited”).
 
@@ -14998,7 +15005,7 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 (5) Nothing in subsection (1) applies in relation to section 290 of the Companies Act 1955.
 
-(6) In this section and section 400, **company** and **register** have the same meanings as those terms had under the Companies Act 1955 immediately before its repeal.
+(6) In this section and [section 400](#DLM5800115), **company** and **register** have the same meanings as those terms had under the Companies Act 1955 immediately before its repeal.
 
 1993 No 126 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/126-companies-act-repeal-act-1993.md)
 
@@ -15167,12 +15174,12 @@ A meeting of shareholders may be held by a quorum of the shareholders—
 
 #### 5 Voting
 
-(1) In the case of a meeting of shareholders held under [clause 3(a)](#DLM323293), unless a poll is demanded, voting at the meeting shall be by whichever of the following methods is determined by the chairperson of the meeting:
+(1) In the case of a meeting of shareholders held under [clause 3(a)](#DLM323292), unless a poll is demanded, voting at the meeting shall be by whichever of the following methods is determined by the chairperson of the meeting:
 
 - (a) voting by voice; or
 - (b) voting by show of hands.
 
-(2) In the case of a meeting of shareholders held under [clause 3(b)](#DLM323293) or (c), unless a poll is demanded, voting at the meeting shall be by any method permitted by the chairperson of the meeting.
+(2) In the case of a meeting of shareholders held under [clause 3(b)](#DLM323292) or (c), unless a poll is demanded, voting at the meeting shall be by any method permitted by the chairperson of the meeting.
 
 (3) A declaration by the chairperson of the meeting that a resolution is carried by the requisite majority is conclusive evidence of that fact unless a poll is demanded in accordance with subclause (4).
 
@@ -15690,7 +15697,7 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
 
 (3) If no person has been authorised to receive and count postal votes in relation to a meeting, or if no person is named as being so authorised in the notice of the meeting, every director, or if the company is in liquidation, the liquidator, is deemed to be so authorised.
 
-(4) A creditor may cast a postal vote on all or any of the matters to be voted on at the meeting by sending a marked voting paper to a person authorised to receive and count postal votes in relation to that meeting, so as to reach that person not less than 2 working days before the start of the meeting or, if the meeting is held under [clause 1(c)](#DLM323525), not later than the date named for the return of the voting paper.
+(4) A creditor may cast a postal vote on all or any of the matters to be voted on at the meeting by sending a marked voting paper to a person authorised to receive and count postal votes in relation to that meeting, so as to reach that person not less than 2 working days before the start of the meeting or, if the meeting is held under [clause 1(c)](#DLM323524), not later than the date named for the return of the voting paper.
 
 (5) It is the duty of a person authorised to receive and count postal votes in relation to a meeting—
 
@@ -15718,7 +15725,7 @@ must be sent to every creditor entitled to attend the meeting, and to any liquid
 
 #### 8 Minutes
 
-(1) The person chairing a meeting of creditors, or in the case of a meeting held under [clause 1(c)](#DLM323525), the person convening the meeting, must ensure that minutes are kept of all proceedings.
+(1) The person chairing a meeting of creditors, or in the case of a meeting held under [clause 1(c)](#DLM323524), the person convening the meeting, must ensure that minutes are kept of all proceedings.
 
 (2) Minutes which have been signed correct by the person chairing or convening the meeting are prima facie evidence of the proceedings.
 
@@ -16152,7 +16159,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: this Act brought into force, on 1 November 2007, by the [Companies Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973483) (SR 2007/297).
+- Section 2: this Act brought into force, on 1 November 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md#DLM973490) of the Companies Amendment Act 2006 Commencement Order 2007 (SR 2007/297).
 
 </details>
 
@@ -16215,8 +16222,8 @@ This Act is the [Companies Amendment Act (No 2) 2006](../2006/62-companies-amend
 <details><summary>Amendment history</summary>
 
 - Section 2(1): sections 4(3), 5–10, 13, 16(1), (2), and 17, and the Schedule brought into force, on 18 June 2007, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) of the Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
-- Section 2(1): sections 11 and 12 brought into force, on 1 September 2007, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435265) of the Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
-- Section 2(1): section 16(3) brought into force, on 29 February 2008, by the [Companies Amendment Act (No 2) 2006 Commencement Order (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/370-companies-amendment-act-no-2-2006-commencement-order-no-2-2007.md#DLM1061143) (SR 2007/370).
+- Section 2(1): sections 11 and 12 brought into force, on 1 September 2007, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2007/108-companies-amendment-act-no-2-2006-commencement-order-2007.md#DLM435272) of the Companies Amendment Act (No 2) 2006 Commencement Order 2007 (SR 2007/108).
+- Section 2(1): section 16(3) brought into force, on 29 February 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2007/370-companies-amendment-act-no-2-2006-commencement-order-no-2-2007.md#DLM1061150) of the Companies Amendment Act (No 2) 2006 Commencement Order (No 2) 2007 (SR 2007/370).
 
 </details>
 
@@ -16258,7 +16265,8 @@ This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by the [Financial Reporting Legislation Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927500) (LI 2014/52).
+- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
+- Section 2(1): sections 18–22 brought into force, on 1 April 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
 
 </details>
 
@@ -16407,6 +16415,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 6](../2018/27-statutes-amendment-act-2018.md#DLM7227073)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962186)
 
