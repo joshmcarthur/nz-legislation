@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 26 July 1989
 
@@ -70,7 +70,7 @@ Title
 - (c) specifies the principles for responsible fiscal management in the conduct of fiscal policy and requires regular reporting on the extent to which the Government's fiscal policy is consistent with those principles; and
 - (d) specifies the minimum financial and non-financial reporting obligations of Ministers, departments, departmental agencies, Offices of Parliament, Schedule 4 organisations, and Schedule 4A companies; and
 - (e) provides for the application of financial management incentives and for the accountability of Schedule 4 organisations and Schedule 4A companies; and
-- (ea) places limits on the ownership of the companies named in [Schedule 5](#DLM161261); and
+- (ea) places limits on the ownership of the companies named in [Schedule 5](#DLM163652); and
 - (f) safeguards public assets by providing statutory authority and control for the—
   - (i) borrowing of money; and
   - (ii) issuing of securities; and
@@ -1055,13 +1055,15 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 - (a) for a multi-category appropriation, by the appropriation administrator; and
 - (b) for an appropriation described in subsection (3), by the appropriation Minister; and
-- (c) for any other appropriation, by a department, a departmental agency, an Office of Parliament, or a Crown entity.
+- (c) for any other appropriation, by a department, a departmental agency, an Office of Parliament, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
 
-(3) Subsection (2)(b) applies in respect of an appropriation for non-departmental expenses, or non-departmental capital expenditure, from which resources will be provided to a person or an entity other than a department, a departmental agency, an Office of Parliament, or a Crown entity.
+(3) Subsection (2)(b) applies in respect of an appropriation for non-departmental expenses, or non-departmental capital expenditure, from which resources will be provided to a person or an entity other than a department, a departmental agency, an Office of Parliament, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
 
 <details><summary>Amendment history</summary>
 
 - Section 15C: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 15C(2)(c): amended, on 8 September 2018, by [section 81](../2018/27-statutes-amendment-act-2018.md#DLM7227174) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 15C(3): amended, on 8 September 2018, by [section 81](../2018/27-statutes-amendment-act-2018.md#DLM7227174) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -1300,7 +1302,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 
 #### 19A Provision of end-of-year performance information other than by Ministers
 
-(1) This section applies to the department, departmental agency, Office of Parliament, or Crown entity (**performance reporter**) most recently identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for a financial year.
+(1) This section applies to the department, departmental agency, Office of Parliament, Crown entity, Schedule 4 organisation, or Schedule 4A company (**performance reporter**) most recently identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for a financial year.
 
 (2) As soon as practicable after the end of each financial year, the performance reporter must prepare the information that is required by [section 19C](#DLM6184290).
 
@@ -1317,6 +1319,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 1 July 2014, by [section 69](../2013/50-public-finance-amendment-act-2013.md#DLM5328606) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19A(1): amended, on 8 September 2018, by [section 82](../2018/27-statutes-amendment-act-2018.md#DLM7227175) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -1535,9 +1538,15 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 
 (3) Subsection (2) does not limit the validity of an Order in Council made under subsection (1) or the validity of any transfer made under that Order in Council.
 
+(4) In this section, **output expense appropriation** means—
+
+- (a) an appropriation for 1 category of output expenses:
+- (b) a multi-category appropriation that includes only categories of output expenses.
+
 <details><summary>Amendment history</summary>
 
 - Section 26A: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26A(4): inserted, on 8 September 2018, by [section 83](../2018/27-statutes-amendment-act-2018.md#DLM7227176) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -1903,7 +1912,7 @@ All financial statements and forecast financial statements included in reports a
 
 - (a) if the long-term objectives referred to in [section 26J(1)(a)](#DLM161675) have changed from those stated in the most recent fiscal strategy report, indicate those amended long-term objectives and explain how they accord with the principles of responsible fiscal management; and
 - (b) if the short-term intentions referred to in [section 26K(1)](#DLM161677) have changed from those indicated in the most recent fiscal strategy report, indicate those amended short-term intentions and explain how they accord with the principles of responsible fiscal management and the long-term objectives in the most recent fiscal strategy report or the amended long-term objectives under paragraph (a); and
-- (c) if the details of the Government's strategy for managing expenditure, assets, and liabilities (*see* [section 26KA](#DLM161677)) have changed from those stated in the most recent fiscal strategy report, indicate those amended details.
+- (c) if the details of the Government's strategy for managing expenditure, assets, and liabilities (*see* [section 26KA](#DLM5602005)) have changed from those stated in the most recent fiscal strategy report, indicate those amended details.
 
 <details><summary>Amendment history</summary>
 
@@ -2753,7 +2762,7 @@ The chief executive of a department is responsible for—
 - (a) in the period of 3 months before the Minister delivers the Budget for the first full financial year to which the information relates; or
 - (b) if the Minister gives less than 3 months' notice of the day on which he or she will deliver that Budget, in the period commencing on the day on which the Minister gives that notice and ending when the Minister delivers the Budget.
 
-(3) In the case of information provided by an intelligence and security department, the responsible Minister must forward a copy of the information, as soon as practicable after receiving it, to the members of the Intelligence and Security Committee continued under [section 192](../2017/10-intelligence-and-security-act-2017.md#DLM6921150) of the Intelligence and Security Act 2017.
+(3) In the case of information provided by an intelligence and security department, the responsible Minister must forward a copy of the information, as soon as practicable after receiving it, to the members of the Intelligence and Security Committee continued under [section 192](../2017/10-intelligence-and-security-act-2017.md#DLM6921216) of the Intelligence and Security Act 2017.
 
 (4) In the case of information provided by any other department, the responsible Minister (or the Minister referred to in subsection (6), if applicable) must present the information to the House of Representatives—
 
@@ -3109,6 +3118,7 @@ The chief executive of a department is responsible for—
 - (a) an assessment of the departmental agency's operations; and
 - (b) an assessment of the departmental agency's progress in relation to any of the host department's strategic intentions that are relevant to the departmental agency; and
 - (c) information about the departmental agency's management of its organisational health and capability; and
+- (ca) a statement of responsibility that complies with [section 45C](#DLM162495); and
 - (d) any other matters that relate to or affect the departmental agency's operations that the departmental agency is required, has undertaken, or wishes to report on in its annual report.
 
 (2) The annual report of a departmental agency must identify the departmental agency's host department.
@@ -3119,6 +3129,7 @@ The chief executive of a department is responsible for—
 
 - Section 45AA: inserted, on 18 July 2013, by [section 27](../2013/50-public-finance-amendment-act-2013.md#DLM5326089) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45AA(1)(b): amended, on 1 July 2014, by [section 83](../2013/50-public-finance-amendment-act-2013.md#DLM5328636) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45AA(1)(c): inserted, on 8 September 2018, by [section 84](../2018/27-statutes-amendment-act-2018.md#DLM7227178) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -4983,7 +4994,7 @@ Except as expressly authorised by any Act, it is not lawful for any person to gi
 
 #### 65ZF Recovery of money paid under guarantee
 
-(1) Any money paid by the Crown under a guarantee given under [section 65ZD](#DLM162971) or [section 65ZE](#DLM162906) constitutes a debt due to the Crown from the person, organisation, or government for whom the guarantee was given.
+(1) Any money paid by the Crown under a guarantee given under [section 65ZD](#DLM162971) or [section 65ZE](#DLM162973) constitutes a debt due to the Crown from the person, organisation, or government for whom the guarantee was given.
 
 (2) A debt referred to in subsection (1)—
 
@@ -6008,7 +6019,7 @@ This Part is repealed 4 years after the commencement date.
 - Schedule 4: amended, on 1 July 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2010/133-public-finance-learning-state-limited-order-2010.md#DLM2967302) of the Public Finance (Learning State Limited) Order 2010 (SR 2010/133).
 - Schedule 4: amended, on 14 January 2010, by [clause 3](../../../secondary-legislation/pco-drafted/2009/400-public-finance-crown-fibre-holdings-limited-order-2009.md#DLM2615817) of the Public Finance (Crown Fibre Holdings Limited) Order 2009 (SR 2009/400).
 - Schedule 4: amended, on 24 December 2009, by [clause 3](../../../secondary-legislation/pco-drafted/2009/355-public-finance-new-zealand-fast-forward-limited-order-2009.md#DLM2539550) of the Public Finance (New Zealand Fast Forward Limited) Order 2009 (SR 2009/355).
-- Schedule 4: amended, on 1 July 2009, by [section 30(1)](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374406) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Schedule 4: amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Schedule 4: amended, on 4 June 2009, by [section 93(3)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375859) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 - Schedule 4: amended, on 1 July 2008, by [clause 3](../../../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md#DLM1374406) of the Public Finance (National Pacific Radio Trust) Order 2008 (SR 2008/167).
 - Schedule 4: amended, on 1 November 2007, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/25-sentencing-council-act-2007.md) of the Sentencing Council Act 2007 (2007 No 25).
@@ -6115,17 +6126,23 @@ Meridian Energy Limited
 
 see section 2
 
+<a id="LMS6168"></a>
+
 #### 1 Title
 
 (1) This Act is the [Public Finance Amendment Act 2004](../2004/113-public-finance-amendment-act-2004.md#DLM327268).
 
 (2) In this Act, the Public Finance Act 1989 is called “the principal Act”.
 
+<a id="LMS6169"></a>
+
 #### 2 Commencement
 
 This Act comes into force on 25 January 2005.
 
 ### Transitional provisions
+
+<a id="LMS6172"></a>
 
 #### 32 Application of provisions relating to financial year
 
@@ -6147,6 +6164,8 @@ This Act comes into force on 25 January 2005.
 
 (4) In this section, **existing provisions of the principal Act** means the provisions of the principal Act that were in force immediately before the commencement of this Act.
 
+<a id="LMS6173"></a>
+
 #### 33 Reporting obligations in respect of financial year
 
 (1) The reporting requirements and provisions that would have applied if this Act had not been enacted continue to apply, in respect of the financial year specified in subsection (3), to a department and an Office of Parliament, rather than the reporting requirements and provisions enacted by this Act or any other Act.
@@ -6162,6 +6181,8 @@ This Act comes into force on 25 January 2005.
 
 (5) Section 198 of the Crown Entities Act 2004 applies to an organisation named or described in Schedule 4.
 
+<a id="LMS6174"></a>
+
 #### 34 Existing bank accounts, investments, borrowing, guarantees, and derivatives
 
 (1) This section applies to any bank account, investment, borrowing, guarantee, or derivative transaction of an organisation that is named or described in Schedule 4 of the principal Act at the date of commencement of this Act that the organisation would be restricted from acquiring, giving, or entering into under this Act.
@@ -6170,11 +6191,15 @@ This Act comes into force on 25 January 2005.
 
 (3) However, the terms of the investment, borrowing, guarantee, or derivative transaction may be amended, or any options resulting from the investment, borrowing, or derivative transaction, may be taken up, only if permitted by the Minister of Finance.
 
+<a id="LMS6175"></a>
+
 #### 35 Regulations for transitional and savings purposes
 
 (1) The Governor-General may, by Order in Council, make regulations prescribing transitional or savings provisions relating to the coming into force of this Act.
 
 (2) Any transitional or savings provisions prescribed in regulations made under subsection (1) may be in addition to or in place of any of the provisions of sections 32 to 34.
+
+<a id="LMS6176"></a>
 
 #### 36 References in trust deeds to section 25 of principal Act
 
@@ -6195,6 +6220,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 26](../2018/27-statutes-amendment-act-2018.md#DLM7227171)
 
 [Public Finance (Fairway Resolution Limited) Order 2017](../../../secondary-legislation/pco-drafted/2017/183-public-finance-fairway-resolution-limited-order-2017.md#DLM7355600) (LI 2017/183)
 
