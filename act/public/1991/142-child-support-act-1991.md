@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2018
+**Version as at:** 8 September 2018
 
 **Assent:** 18 December 1991
 
@@ -8771,10 +8771,10 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 
 (1) The fees and expenses of a lawyer appointed under [section 226](#DLM257338) or [226A](#DLM6026506) must—
 
-- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by the Registrar of the court; and
+- (a) be determined in accordance with regulations made under [section 16D](../1980/161-family-courts-act-1980.md#DLM6025512) of the Family Court Act 1980 or, if no such regulations are made, by a Registrar of the court; and
 - (b) be paid in accordance with that determination out of public money appropriated by Parliament for the purpose.
 
-(2) An invoice rendered by a lawyer appointed under [section 226](#DLM257338) or [226A](#DLM6026506) for fees and expenses must be given to the Registrar of the court in which the proceedings were heard, and the Registrar may decide to adjust the amount of the invoice.
+(2) An invoice for fees and expenses submitted for payment by a lawyer appointed under [section 226](#DLM257338) or [226A](#DLM6026506) must be given to a Registrar of the court, and the Registrar processing the invoice may decide to adjust the amount of the invoice.
 
 (3) A lawyer who is dissatisfied with the decision of the Registrar as to the amount of the invoice may, within 14 days after the date of the decision, apply to a Family Court Judge to review the decision, and the Judge may on the application make any order varying or confirming the decision that the Judge considers fair and reasonable.
 
@@ -8788,7 +8788,9 @@ In any proceedings under this Act (other than criminal proceedings), a court may
 <details><summary>Amendment history</summary>
 
 - Section 226B: inserted, on 31 March 2014, by [section 5](../2013/75-child-support-amendment-act-no-3-2013.md#DLM5615610) of the Child Support Amendment Act (No 3) 2013 (2013 No 75).
+- Section 226B(1)(a): amended, on 8 September 2018, by [section 22(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227068) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 226B(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 226B(2): replaced, on 8 September 2018, by [section 22(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227068) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -10664,6 +10666,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 5](../2018/27-statutes-amendment-act-2018.md#DLM7227065)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 404](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175874), [405](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175875)
 
