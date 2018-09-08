@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 13 October 2003
 
@@ -798,11 +798,12 @@ This Act binds the Crown.
 
 </details>
 
-### Publication of standard form contract terms and disclosure of costs of borrowing
+### Publication of standard form contract terms and costs of borrowing
 
 <details><summary>Amendment history</summary>
 
 - Heading: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Heading: amended, on 8 September 2018, by [section 31](../2018/27-statutes-amendment-act-2018.md#DLM7227089) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -2808,7 +2809,7 @@ This Part sets out—
 - (a) giving a repossession warning notice:
 - (b) repossessing, or entering premises for the purpose of repossessing, consumer goods over which there is a security interest:
 - (c) selling, offering for sale, or disposing of the consumer goods that have been repossessed:
-- (d) any action to recover any amount owing by the debtor to the creditor under the credit contract after the consumer goods are sold under [subpart 5](#DLM6501380) (*see* [sections 83ZI(1)(d)](#DLM6501387) and [83ZM](#DLM6501406)).
+- (d) any action to recover any amount owing by the debtor to the creditor under the credit contract after the consumer goods are sold under [subpart 5](#DLM6501380) (*see* [sections 83ZI(1)(d)](#DLM6501402) and [83ZM](#DLM6501406)).
 
 (7) In this section, an application under section 55 is decided when the creditor gives written notice of the creditor's decision under [section 57A(1)(c)(ii)](#DLM6502097).
 
@@ -3194,13 +3195,13 @@ In this subpart, unless the context otherwise requires, **auction** means a proc
 
 - (a) the debtor has made a written complaint in relation to any enforcement action (in which case [section 83J](#DLM6501350) applies); or
 - (b) the debtor reinstates the credit contract under [section 83ZB](#DLM6501389); or
-- (c) the debtor introduces a buyer under [section 83ZD](#DLM6501395) and the buyer completes the purchase of the consumer goods; or
+- (c) the debtor introduces a buyer under  [section 83ZD](#DLM6501395) and the buyer completes the purchase of the consumer goods; or
 - (d) the debtor settles the credit contract under [section 83ZE](#DLM6501396).
 
 (3) Despite subsection (2)(a),—
 
-- (a) after the complaint referred to in that paragraph has been resolved (as referred to in [section 83J(5)](#DLM6501403)), the creditor is subject to the duty in subsection (1); but
-- (b) any period during which the creditor is prevented from taking or continuing any enforcement action under [section 83J](#DLM6501403) must be excluded when determining the number of days from the date of service of the post-repossession notice on the debtor.
+- (a) after the complaint referred to in that paragraph has been resolved (as referred to in [section 83J(5)](#DLM6501350)), the creditor is subject to the duty in subsection (1); but
+- (b) any period during which the creditor is prevented from taking or continuing any enforcement action under [section 83J](#DLM6501350) must be excluded when determining the number of days from the date of service of the post-repossession notice on the debtor.
 
 1997 No 85 [s 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/85-credit-repossession-act-1997.md)
 
@@ -4619,7 +4620,7 @@ The following provisions of the [Commerce Act 1986](../1986/5-commerce-act-1986.
 - (a) [sections 15 to 17](../1986/5-commerce-act-1986.md#DLM88206) (proceedings of the Commission):
 - (b) [section 90](../1986/5-commerce-act-1986.md#DLM89496) (conduct by servants or agents):
 - (c) [section 98](../1986/5-commerce-act-1986.md#DLM89917) (Commission may require person to supply information or documents or give evidence):
-- (d) [sections 98A](../1986/5-commerce-act-1986.md#DLM89919) and [98G](../1986/5-commerce-act-1986.md#DLM89932) (Commission's powers of search and seizure):
+- (d) [sections 98A](../1986/5-commerce-act-1986.md#DLM89919)  and [98G](../1986/5-commerce-act-1986.md#DLM89932) (Commission's powers of search and seizure):
 - (e) [section 99](../1986/5-commerce-act-1986.md#DLM89937) (powers of Commission to take evidence):
 - (ea) [sections 99B to 99P](../1986/5-commerce-act-1986.md#DLM4854102) (assistance to overseas regulators), as if—
   - (i) references in those sections to competition law were references to consumer credit law; and
@@ -5732,6 +5733,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 8](../2018/27-statutes-amendment-act-2018.md#DLM7227086)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
