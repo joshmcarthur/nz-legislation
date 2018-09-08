@@ -9,9 +9,13 @@ assent: "1966-09-16"
 
 # International Finance Agreements Amendment Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/25-international-finance-agreements-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/25-international-finance-agreements-amendment-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/25-international-finance-agreements-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/25/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/25-international-finance-agreements-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/25-international-finance-agreements-amendment-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1966/25-international-finance-agreements-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/25/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 September 2018
 
 **Assent:** 16 September 1966
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered in the Treasury.
 
@@ -51,9 +55,9 @@ In this Act, unless the context otherwise requires,—
 
 (1) The Reserve Bank of New Zealand is hereby designated as the depository in New Zealand for all the holdings of New Zealand currency and of other assets of the Asian Bank.
 
-(2) There shall be paid out of such account of the Public Account as the Minister may direct, without further appropriation than this section, all payments required to be made from time to time to the Asian Bank, under the provisions of the Asian Bank Agreement, by reason of New Zealand's membership of the Asian Bank.
+(2) There shall be paid out of public money, without further appropriation than this section, all payments required to be made from time to time to the Asian Bank, under the provisions of the Asian Bank Agreement, by reason of New Zealand's membership of the Asian Bank. Expenses or capital expenditure may be incurred without further appropriation than this section for the purpose of these payments (*see* [sections 4](../1989/44-public-finance-act-1989.md#DLM161256) and [11](../1989/44-public-finance-act-1989.md#DLM161296) of the Public Finance Act 1989).
 
-(3) The Minister may from time to time borrow on the security of and charged upon the public revenues of New Zealand such sums of money as are required to be paid by the Government of New Zealand under subsection [(2)](#DLM374523) of this section. The provisions of subsections [(2)](../1961/3-international-finance-agreements-act-1961.md#DLM326530) and [(3)](../1961/3-international-finance-agreements-act-1961.md#DLM326530) of section 6 of the principal Act shall extend and apply to all money borrowed under the authority of this subsection.
+(3) The Minister may from time to time borrow on the security of and charged upon the public revenues of New Zealand such sums of money as are required to be paid by the Government of New Zealand under subsection (2) of this section. The provisions of subsections (2) and (3) of [section 6](../1961/3-international-finance-agreements-act-1961.md#DLM326530) of the principal Act shall extend and apply to all money borrowed under the authority of this subsection.
 
 (4) The Minister is hereby authorised to create and issue securities, notes, or obligations, which shall be non-negotiable, non-interest bearing, and payable on demand, to the Asian Bank in conformity with paragraph 3 of Article 6 of the Asian Bank Agreement.
 
@@ -61,8 +65,10 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) to (4) were amended, as from 25 June 1997, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) Treasurer (Statutory References) Act 1997 (1997 No 20) by substituting the word “Minister” for the words “Minister of Finance”.
-- The word “Tokelau” in subsection (5) was substituted, as from 9 December 1976, for the words “the Tokelau Islands” pursuant to section [3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) Tokelau Amendment Act 1976 (1976 No 122).
+- Section 3(2): amended, on 8 September 2018, by [section 61(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227142) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 3(2): amended, on 8 September 2018, by [section 61(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227142) of the Statutes Amendment Act 2018 (2018 No 27).
+- Subsections (3) and (4) were amended, as from 25 June 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) Treasurer (Statutory References) Act 1997 (1997 No 20) by substituting the word “Minister” for the words “Minister of Finance”.
+- The word “Tokelau” in subsection (5) was substituted, as from 9 December 1976, for the words “the Tokelau Islands” pursuant to [section 3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) Tokelau Amendment Act 1976 (1976 No 122).
 
 </details>
 
@@ -74,9 +80,9 @@ In this Act, unless the context otherwise requires,—
 
 (2) The Reserve Bank of New Zealand is hereby designated as the depository in New Zealand for all the holdings of New Zealand currency and of other assets of the Association.
 
-(3) There shall be paid out of such account of the Crown Bank Account as the Minister may direct, without further appropriation than this section, all payments required to be made from time to time to the Association under the terms approved by the Association, in accordance with the Association Agreement, for the admission of the Government of New Zealand to membership, and under the provisions of the Association Agreement by reason of New Zealand's membership.
+(3) There shall be paid out of public money, without further appropriation than this section, all payments required to be made from time to time to the Association under the terms approved by the Association, in accordance with the Association Agreement, for the admission of the Government of New Zealand to membership, and under the provisions of the Association Agreement by reason of New Zealand's membership. Expenses or capital expenditure may be incurred without further appropriation than this section for the purpose of these payments (*see* [sections 4](../1989/44-public-finance-act-1989.md#DLM161256) and [11](../1989/44-public-finance-act-1989.md#DLM161296) of the Public Finance Act 1989).
 
-(4) The Minister may from time to time borrow on the security of and charged upon the public revenues of New Zealand such sums of money as are required to be paid by the Government of New Zealand under subsection [(3)](#DLM374526) of this section. The provisions of subsections [(2)](../1961/3-international-finance-agreements-act-1961.md#DLM326530) and [(3)](../1961/3-international-finance-agreements-act-1961.md#DLM326530) of section 6 of the principal Act shall extend and apply to all money borrowed under the authority of this subsection.
+(4) The Minister may from time to time borrow on the security of and charged upon the public revenues of New Zealand such sums of money as are required to be paid by the Government of New Zealand under subsection (3) of this section. The provisions of subsections (2) and (3) of [section 6](../1961/3-international-finance-agreements-act-1961.md#DLM326530) of the principal Act shall extend and apply to all money borrowed under the authority of this subsection.
 
 (5) The Minister is hereby authorised to create and issue securities, notes, or obligations, which shall be non-negotiable, non-interest bearing, and payable on demand, to the Association in conformity with subsection (e) of Section 2 of Article II of the Association Agreement.
 
@@ -84,9 +90,10 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- The words “Crown Bank Account” in subsection (3) were substituted, as from 1 July 1989, for the words “Public Account” by section [83(1)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44).
-- Subsections (3) to (5) were amended, as from 25 June 1997, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) Treasurer (Statutory References) Act 1997 (1997 No 20) by substituting the word “Minister” for the words “Minister of Finance”.
-- The word “Tokelau” in subsection (6) was substituted, as from 9 December 1976, for the words “the Tokelau Islands” pursuant to section [3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) Tokelau Amendment Act 1976 (1976 No 122).
+- Section 4(3): amended, on 8 September 2018, by [section 62(1)](../2018/27-statutes-amendment-act-2018.md#DLM7227143) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 4(3): amended, on 8 September 2018, by [section 62(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227143) of the Statutes Amendment Act 2018 (2018 No 27).
+- Subsections (4) and (5) were amended, as from 25 June 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/20-treasurer-statutory-references-act-1997.md) Treasurer (Statutory References) Act 1997 (1997 No 20) by substituting the word “Minister” for the words “Minister of Finance”.
+- The word “Tokelau” in subsection (6) was substituted, as from 9 December 1976, for the words “the Tokelau Islands” pursuant to [section 3(8)](../1976/122-tokelau-amendment-act-1976.md#DLM439964) Tokelau Amendment Act 1976 (1976 No 122).
 
 </details>
 
@@ -94,9 +101,9 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Application of certain provisions to Cook Islands
 
-Whereas in accordance with Article 46 of the Constitution of the Cook Islands (as set out in Schedule 2 to the Cook Islands Constitution Amendment Act 1965) the Government of the Cook Islands has requested and consented to the enactment of a provision extending the provisions of subsection [(5)](#DLM374523) of section 3 and, in the event of the Government of New Zealand becoming a member of the Association, subsection [(6)](#DLM374526) of section 4 of this Act to the Cook Islands as part of the law of the Cook Islands: Be it therefore enacted as follows:
+Whereas in accordance with Article 46 of the Constitution of the Cook Islands (as set out in Schedule 2 to the Cook Islands Constitution Amendment Act 1965) the Government of the Cook Islands has requested and consented to the enactment of a provision extending the provisions of subsection (5) of [section 3](#DLM374523) and, in the event of the Government of New Zealand becoming a member of the Association, subsection (6) of [section 4](#DLM374526) of this Act to the Cook Islands as part of the law of the Cook Islands: Be it therefore enacted as follows:
 
-Subsection [(5)](#DLM374523) of section 3 of this Act, and, in the event of the Government of New Zealand becoming a member of the Association, subsection [(6)](#DLM374526) of section 4 of this Act, shall extend to and be in force in the Cook Islands as if in each of those subsections the words “the Cook Islands” appeared after the words “New Zealand”.
+Subsection (5) of [section 3](#DLM374523) of this Act, and, in the event of the Government of New Zealand becoming a member of the Association, subsection (6) of [section 4](#DLM374526) of this Act, shall extend to and be in force in the Cook Islands as if in each of those subsections the words “the Cook Islands” appeared after the words “New Zealand”.
 
 <a id="DLM374531"></a>
 
@@ -104,7 +111,7 @@ Subsection [(5)](#DLM374523) of section 3 of this Act, and, in the event of the 
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was repealed, as from 8 October 1975, by section [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/54-international-finance-agreements-amendment-act-1975.md) International Finance Agreements Amendment Act 1975 (1975 No 54).
+- Section 6 was repealed, as from 8 October 1975, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/54-international-finance-agreements-amendment-act-1975.md) International Finance Agreements Amendment Act 1975 (1975 No 54).
 
 </details>
 
@@ -572,7 +579,7 @@ The Board of Directors shall be responsible for the direction of the general ope
 
 (1.) The Board of Governors, by a vote of a majority of the total number of Governors, representing not less than a majority of the total voting power of the members, shall elect a President of the Bank. He shall be a national of a regional member country. The President, while holding office, shall not be a Governor or a Director or an Alternate for either.
 
-(2.) The term of office of the President shall be five (5) years. He may be re-elected. He shall, however, cease to hold office when the Board of Governors so decides by a vote of two-thirds of the total number of Governors, representing not less than two-thirds of the total voting power of the members. If the office of the President for any reason becomes vacant more than one hundred and eighty (180) days before the end of his term, a successor shall be elected for the unexpired portion of such term by the Board of Governors in accordance with the provisions of paragraph [1](#DLM374584) of this Article. If such office for any reason becomes vacant one hundred and eighty (180) days or less before the end of the term, a successor may similarly be elected for the unexpired portion of such term by the Board of Governors.
+(2.) The term of office of the President shall be five (5) years. He may be re-elected. He shall, however, cease to hold office when the Board of Governors so decides by a vote of two-thirds of the total number of Governors, representing not less than two-thirds of the total voting power of the members. If the office of the President for any reason becomes vacant more than one hundred and eighty (180) days before the end of his term, a successor shall be elected for the unexpired portion of such term by the Board of Governors in accordance with the provisions of paragraph 1 of this Article. If such office for any reason becomes vacant one hundred and eighty (180) days or less before the end of the term, a successor may similarly be elected for the unexpired portion of such term by the Board of Governors.
 
 (3.) The President shall be Chairman of the Board of Directors but shall have no vote, except a deciding vote in case of an equal division. He may participate in meetings of the Board of Governors but shall not vote.
 
@@ -666,7 +673,7 @@ The Board of Directors shall be responsible for the direction of the general ope
 
 (1.) After the date on which a country ceases to be a member, it shall remain liable for its direct obligations to the Bank and for its contingent liabilities to the Bank so long as any part of the loans or guarantees contracted before it ceased to be a member is outstanding; but it shall not incur liabilities with respect to loans and guarantees entered into thereafter by the Bank nor share either in the income or the expenses of the Bank.
 
-(2.) At the time a country ceases to be a member, the Bank shall arrange for the repurchase of such country's shares by the Bank as a part of the settlement of accounts with such country in accordance with the provisions of paragraphs [3](#DLM374594) and [4](#DLM374594) of this Article. For this purpose, the repurchase price of the shares shall be the value shown by the books of the Bank on the date the country ceases to be a member.
+(2.) At the time a country ceases to be a member, the Bank shall arrange for the repurchase of such country's shares by the Bank as a part of the settlement of accounts with such country in accordance with the provisions of paragraphs 3 and 4 of this Article. For this purpose, the repurchase price of the shares shall be the value shown by the books of the Bank on the date the country ceases to be a member.
 
 (3.) The payment for shares repurchased by the Bank under this Article shall be governed by the following conditions:
 
@@ -880,11 +887,11 @@ This Agreement shall enter into force when instruments of ratification or accept
 
 (3.) The Bank shall notify its members of the date of the commencement of its operations.
 
-Done at the City of Manila, Philippines, on 4 December 1965, in a single copy in the English language which shall be brought to the United Nations Economic Commission for Asia and the Far East, Bangkok, and thereafter deposited with the Secretary-General of the United Nations, New York, in accordance with Article [63](#DLM374717) of this Agreement.
+Done at the City of Manila, Philippines, on 4 December 1965, in a single copy in the English language which shall be brought to the United Nations Economic Commission for Asia and the Far East, Bangkok, and thereafter deposited with the Secretary-General of the United Nations, New York, in accordance with Article 63 of this Agreement.
 
 <a id="DLM374722"></a>
 
-## Schedule A Initial Subscriptions to the Authorised Capital Stock for Countries Which May Become Members in Accordance With Article [64](#DLM374719)
+## Schedule A Initial Subscriptions to the Authorised Capital Stock for Countries Which May Become Members in Accordance With Article 64
 
 <a id="DLM374723"></a>
 
@@ -1293,7 +1300,7 @@ The Association shall be guided in all its decisions by the provisions of this A
 - (a) The Association may permanently suspend its operations by vote of a majority of the Governors exercising a majority of the total voting power. After such suspension of operations the Association shall forthwith cease all activities, except those incident to the orderly realisation, conservation and preservation of its assets and settlement of its obligations. Until final settlement of such obligations and distribution of such assets, the Association shall remain in existence and all mutual rights and obligations of the Association and its members under this Agreement shall continue unimpaired, except that no member shall be suspended or shall withdraw and that no distribution shall be made to members except as in this Section provided.
 - (b) No distribution shall be made to members on account of their subscriptions until all liabilities to creditors shall have been discharged or provided for and until the Board of Governors, by vote of a majority of the Governors exercising a majority of the total voting power, shall have decided to make such distribution.
 - (c) Subject to the foregoing, and to any special arrangements for the disposition of supplementary resources agreed upon in connection with the provision of such resources to the Association, the Association shall distribute its assets to members *pro rata* in proportion to amounts paid in by them on account of their subscriptions. Any distribution pursuant to the foregoing provision of this paragraph (c) shall be subject, in the case of any member, to prior settlement of all outstanding claims by the Association against such member. Such distribution shall be made at such times, in such currencies, and in cash or other assets as the Association shall deem fair and equitable. Distribution to the several members need not be uniform in respect of the type of assets distributed or of the currencies in which they are expressed.
-- (d) Any member receiving assets distributed by the Association pursuant to this Section or Section [4](#DLM374744) shall enjoy the same rights with respect to such assets as the Association enjoyed prior to their distribution.
+- (d) Any member receiving assets distributed by the Association pursuant to this Section or Section 4 shall enjoy the same rights with respect to such assets as the Association enjoyed prior to their distribution.
 
 <a id="DLM374746"></a>
 
@@ -1465,3 +1472,17 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 | Ireland | 3.03 |  |  |
 |  |  |  | 236.93 |
 |  |  | TOTAL | 1000.00 |
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the International Finance Agreements Amendment Act 1966 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 19](../2018/27-statutes-amendment-act-2018.md#DLM7227139)
