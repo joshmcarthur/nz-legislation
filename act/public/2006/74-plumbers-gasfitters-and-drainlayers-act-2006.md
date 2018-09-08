@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 4 December 2006
 
@@ -39,7 +39,7 @@ This Act is the Plumbers, Gasfitters, and Drainlayers Act 2006.
 
 OIC (SR 2010/46) 2010-04-01
 
-[Plumbers, Gasfitters, and Drainlayers Act 2006: sections 3–27, 36–141, 146–171, 173–187, Schedule 1 & 2](#DLM396777)
+[Plumbers, Gasfitters, and Drainlayers Act 2006](#DLM396777): sections 3–27, 36–141, 146–171, 173–187, Schedule 1 & 2
 
 <details><summary>Amendment history</summary>
 
@@ -2602,6 +2602,7 @@ The Board has all of the powers that are reasonably necessary or expedient to en
 - (c) an addition or alteration to the register:
 - (d) the issue of any certificate, or a copy of any certificate:
 - (e) an application for an exemption under [Part 1](#DLM396783) or [Part 2](#DLM397105):
+- (ea) the notification, by a person who holds a current practising licence that authorises that person to supervise work done under [section 19](#DLM397093), [21](#DLM397096), or [25](#DLM397101), of the supervision of a person doing that work (if notification is required as part of the terms and conditions, imposed by notice published under [section 30(1)(c)](#DLM397111), that apply in respect of that licence):
 - (f) the supply of a copy of any entry in the register:
 - (g) inspection of the register, or of any other documents kept by the Board that are open for inspection:
 - (h) the supply to any registered person of any documents, other than a certificate of registration or a licence, required by him or her for the purpose of seeking registration or a licence overseas:
@@ -2616,6 +2617,12 @@ The Board has all of the powers that are reasonably necessary or expedient to en
 (5) Until the prescribed fee has been paid, the Registrar or any other officer or employee of the Board may decline to do any act, or permit any act to be done, or to receive any document, in respect of which that fee is payable.
 
 1976 No 69 [ss 14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md), [15(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 142(1)(ea): inserted, on 8 September 2018, by [section 74](../2018/27-statutes-amendment-act-2018.md#DLM7227161) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
 
 <a id="DLM397749"></a>
 
@@ -3711,6 +3718,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 23](../2018/27-statutes-amendment-act-2018.md#DLM7227158)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
