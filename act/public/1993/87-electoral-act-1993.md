@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 8 September 2018
 
 **Assent:** 17 August 1993
 
@@ -12476,7 +12476,15 @@ provided that—
 
 (2) If a petitioner fails for 6 months after demand to pay to any person summoned as a witness on the petitioner’s behalf, or to the respondent, any sum certified to be due to that person for costs, and the failure is within 1 year after the demand proved to the satisfaction of the High Court, every person who has under this Act entered into a recognisance relating to the petition shall be held to have made default in the recognisance, and it shall be dealt with in the manner provided by [section 21](../1950/54-crown-proceedings-act-1950.md#DLM261962) of the Crown Proceedings Act 1950.
 
+(3) For the purposes of subsection (2), [sections 21](../1950/54-crown-proceedings-act-1950.md#DLM261962) and [23](../1950/54-crown-proceedings-act-1950.md#DLM261970) and [Schedule 3](../1950/54-crown-proceedings-act-1950.md#DLM262419) of the Crown Proceedings Act 1950 continue to apply as if they had not been amended by [Part 9](../2018/27-statutes-amendment-act-2018.md#DLM7227090) of the Statutes Amendment Act 2018.
+
 1956 No 107 s 176
+
+<details><summary>Amendment history</summary>
+
+- Section 250(3): inserted, on 8 September 2018, by [section 40(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227104) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
 
 <a id="DLM310456"></a>
 
@@ -14488,6 +14496,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [section 40](../2018/27-statutes-amendment-act-2018.md#DLM7227104)
 
 [Electoral (Expenditure Limit) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/77-electoral-expenditure-limit-order-2018.md) (LI 2018/77)
 
