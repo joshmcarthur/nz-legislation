@@ -9,9 +9,9 @@ assent: "2013-12-17"
 
 # Auctioneers Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/148-auctioneers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/148-auctioneers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/148-auctioneers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/148/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/148-auctioneers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/148-auctioneers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/148-auctioneers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/148/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 17 December 2013
 
@@ -81,11 +81,17 @@ This Act provides for the registration of auctioneers and for related matters, a
 
 (2) Subsection (1) is subject to the exceptions provided in—
 
-- (a) [section 48](../2008/66-real-estate-agents-act-2008.md#DLM1152022) of the Real Estate Agents Act 2008; and
+- (a) [sections 48](../2008/66-real-estate-agents-act-2008.md#DLM1152022) and [49](../2008/66-real-estate-agents-act-2008.md#DLM1152023) of the Real Estate Agents Act 2008; and
 - (b) [section 141](../2003/12-motor-vehicle-sales-act-2003.md#DLM188937) of the Motor Vehicle Sales Act 2003; and
 - (c) any other enactment.
 
 (3) A person **carries on business as an auctioneer** if the person, in trade, charges a fee or commission for, or requires the payment of any part of the proceeds of, a sale by auction, other than as an employee or agent of a registered auctioneer.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2)(a): amended, on 8 September 2018, by [section 87(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227214) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
 
 <a id="DLM5788526"></a>
 
@@ -99,7 +105,7 @@ This Act provides for the registration of auctioneers and for related matters, a
 - (d) prohibited from being a director of, or being concerned or taking part in the management of, an incorporated or unincorporated body under any enactment or order made under any enactment; or
 - (e) a person who has been convicted of a crime involving dishonesty within the preceding 5 years; or
 - (f) a person who has been convicted, within the preceding 5 years, of—
-  - (i) an offence against [section 40](../1986/121-fair-trading-act-1986.md#DLM96990) of the Fair Trading Act 1986 for contravention of any provision of [Part 1](../1986/121-fair-trading-act-1986.md#DLM96901) or subpart 4 of Part 4A of that Act; or
+  - (i) an offence against [section 40](../1986/121-fair-trading-act-1986.md#DLM96990) of the Fair Trading Act 1986 for contravention of any provision of [Part 1](../1986/121-fair-trading-act-1986.md#DLM96901) or [subpart 4](../1986/121-fair-trading-act-1986.md#DLM6156658) of Part 4A of that Act; or
   - (ii) an offence against [section 24](#DLM5788551) of this Act; or
 - (g) subject to an order suspending or cancelling a licence under [section 110](../2008/66-real-estate-agents-act-2008.md#DLM1152096) of the Real Estate Agents Act 2008; or
 - (h) banned, or subject to a banning order, under [section 68](../2003/12-motor-vehicle-sales-act-2003.md#DLM188836) or [69](../2003/12-motor-vehicle-sales-act-2003.md#DLM188839) of the Motor Vehicle Sales Act 2003; or
@@ -110,7 +116,7 @@ This Act provides for the registration of auctioneers and for related matters, a
 - (a) a person concerned in the management of the company is disqualified from registration under subsection (1); or
 - (b) the company's registration under this Act has been cancelled within the preceding 5 years; or
 - (c) the company has been convicted, within the preceding 5 years, of—
-  - (i) an offence against [section 40](../1986/121-fair-trading-act-1986.md#DLM96990) of the Fair Trading Act 1986 for a contravention of any provision of [Part 1](../1986/121-fair-trading-act-1986.md#DLM96901) or subpart 4 of Part 4A of that Act; or
+  - (i) an offence against [section 40](../1986/121-fair-trading-act-1986.md#DLM96990) of the Fair Trading Act 1986 for a contravention of any provision of [Part 1](../1986/121-fair-trading-act-1986.md#DLM96901) or [subpart 4](../1986/121-fair-trading-act-1986.md#DLM6156658) of Part 4A of that Act; or
   - (ii) an offence against [section 24](#DLM5788551) of this Act; or
 - (d) the company is subject to an order suspending or cancelling a licence under [section 110](../2008/66-real-estate-agents-act-2008.md#DLM1152096) of the Real Estate Agents Act 2008; or
 - (e) the company is banned, or subject to a banning order, under [section 68](../2003/12-motor-vehicle-sales-act-2003.md#DLM188836) or [69](../2003/12-motor-vehicle-sales-act-2003.md#DLM188839) of the Motor Vehicle Sales Act 2003; or
@@ -517,7 +523,7 @@ The enactments set out in [Part 1](#DLM5788560) of the Schedule are amended as s
 
 2013-12-18
 
-[Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) [Auctioneers Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/25-auctioneers-regulations-1958.md) [Impounding Act 1955](../1955/108-impounding-act-1955.md#DLM293863) [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) [Property Law Act 200](../2007/91-property-law-act-2007.md#DLM968961) [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) [Wellington Regional Water Board Act 1972](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70016)
+[Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md) [Auctioneers Regulations 1958](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1958/25-auctioneers-regulations-1958.md) [Impounding Act 1955](../1955/108-impounding-act-1955.md#DLM293863) [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) [Wellington Regional Water Board Act 1972](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70016)
 
 <a id="DLM5788559"></a>
 
@@ -561,13 +567,13 @@ Section 137(2): repeal.
 
 <a id="DLM5788566"></a>
 
-#### [Impounding Act 1955](../1955/108-impounding-act-1955.md#DLM293863) (1955 No 108)
+#### Impounding Act 1955 (1955 No 108)
 
 [Section 50(2)](../1955/108-impounding-act-1955.md#DLM294216): omit “but in respect of the sale shall not be required to take out an auctioneer's licence” and substitute “and any such auctioneer is not required to be an auctioneer registered under the Auctioneers Act 2013”.
 
 <a id="DLM5788568"></a>
 
-#### [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) (2003 No 12)
+#### Motor Vehicle Sales Act 2003 (2003 No 12)
 
 [Section 6(1)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188116): insert in its appropriate alphabetical order:
 
@@ -592,13 +598,13 @@ Heading above [section 141](../2003/12-motor-vehicle-sales-act-2003.md#DLM188937
 
 <a id="DLM5788574"></a>
 
-#### [Property Law Act 200](../2007/91-property-law-act-2007.md#DLM968961)7 (2007 No 91)
+#### Property Law Act 2007 (2007 No 91)
 
 [Section 42](../2007/91-property-law-act-2007.md#DLM969166): repeal.
 
 <a id="DLM5788575"></a>
 
-#### [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) (1975 No 41)
+#### Protected Objects Act 1975 (1975 No 41)
 
 Definition of **auctioneer** in [section 2(1)](../1975/41-antiquities-act-1975.md#DLM432125): repeal and substitute:
 
@@ -606,7 +612,7 @@ Definition of **auctioneer** in [section 2(1)](../1975/41-antiquities-act-1975.m
 
 <a id="DLM5788579"></a>
 
-#### [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) (2008 No 66)
+#### Real Estate Agents Act 2008 (2008 No 66)
 
 [Section 8](../2008/66-real-estate-agents-act-2008.md#DLM1151971): replace “licensed as an auctioneer under the Auctioneers Act 1928” with “registered as an auctioneer under the Auctioneers Act 2013”.
 
@@ -618,19 +624,19 @@ Definition of **auctioneer** in [section 2(1)](../1975/41-antiquities-act-1975.m
 
 <a id="DLM5788580"></a>
 
-#### [Sale of Goods Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) (1908 No 168)
+#### Sale of Goods Act 1908 (1908 No 168)
 
 [Section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md): repeal.
 
 <a id="DLM5788502"></a>
 
-#### [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) (2012 No 120)
+#### Sale and Supply of Alcohol Act 2012 (2012 No 120)
 
 [Section 39(1)(b)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339509): omit “holds an auctioneer's licence under the Auctioneers Act 1928” and substitute “is registered as an auctioneer under the Auctioneers Act 2013”.
 
 <a id="DLM5788582"></a>
 
-#### [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) (2004 No 70)
+#### Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70)
 
 Definition of **public auction** in [section 4](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305119): repeal and substitute:
 
@@ -648,7 +654,7 @@ Definition of **public auction** in [section 4](../2004/70-secondhand-dealers-an
 
 <a id="DLM5788590"></a>
 
-#### [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179) (1967 No 35)
+#### Trustee Companies Act 1967 (1967 No 35)
 
 [Section 27](../1967/35-trustee-companies-act-1967.md#DLM381487): omit “licensed auctioneer” and substitute “registered auctioneer”.
 
@@ -656,7 +662,7 @@ Definition of **public auction** in [section 4](../2004/70-secondhand-dealers-an
 
 <a id="DLM5788591"></a>
 
-#### [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) (1971 No 28)
+#### Unclaimed Money Act 1971 (1971 No 28)
 
 [Section 5(1)(g)](../1971/28-unclaimed-money-act-1971.md#DLM398449): repeal and substitute:
 
@@ -664,7 +670,7 @@ Definition of **public auction** in [section 4](../2004/70-secondhand-dealers-an
 
 <a id="DLM5788592"></a>
 
-#### [Wellington Regional Water Board Act 1972](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70016) (1972 No 3 (L))
+#### Wellington Regional Water Board Act 1972 (1972 No 3 (L))
 
 [Section 46(2)](../../local/1972/3-wellington-regional-water-board-act-1972.md#DLM70421): omit “without being the holder of a licence under the Auctioneers Act 1928” and substitute “whether or not the forest officer is registered as an auctioneer under the Auctioneers Act 2013”.
 
@@ -683,5 +689,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [section 87(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227214)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
