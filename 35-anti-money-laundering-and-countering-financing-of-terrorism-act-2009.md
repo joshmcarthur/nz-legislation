@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 8 September 2018
 
 **Assent:** 16 October 2009
 
@@ -1909,6 +1909,17 @@ Nothing in this subpart limits or affects any other enactment that requires any 
 
 (4) The AML/CFT compliance officer must report to a senior manager of the reporting entity.
 
+(5) Despite subsections (2) to (4), if a reporting entity is a partnership,—
+
+- (a) the partnership may designate one of the partners as an AML/CFT compliance officer to administer and maintain its AML/CFT programme, irrespective of whether the partnership has or does not have employees; and
+- (b) the partner so designated must report to another partner designated for the purpose of receiving those reports by the partnership.
+
+<details><summary>Amendment history</summary>
+
+- Section 56(5): inserted, on 8 September 2018, by [section 6](../2018/27-statutes-amendment-act-2018.md#LMS15910) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
+
 <a id="DLM2140914"></a>
 
 #### 57 Minimum requirements for AML/CFT programmes
@@ -2486,12 +2497,12 @@ The powers in [sections 85](#DLM2140962) to [89](#DLM2140966) are in addition to
 (2) For a civil liability act specified in [section 78(b), (c), (d), or (g)](#DLM2140950), the maximum amount of a pecuniary penalty under this Act is,—
 
 - (a) in the case of an individual, $100,000; and
-- (b) in the case of a body corporate, $1 million.
+- (b) in the case of a body corporate or partnership, $1 million.
 
 (3) For a civil liability act specified in [section 78(a), (da), (e), or (f)](#DLM2140950), the maximum amount of a pecuniary penalty under this Act is,—
 
 - (a) in the case of an individual, $200,000; and
-- (b) in the case of a body corporate, $2 million.
+- (b) in the case of a body corporate or partnership, $2 million.
 
 (4) In determining an appropriate pecuniary penalty, the court must have regard to all relevant matters, including—
 
@@ -2502,7 +2513,9 @@ The powers in [sections 85](#DLM2140962) to [89](#DLM2140966) are in addition to
 
 <details><summary>Amendment history</summary>
 
+- Section 90(2)(b): amended, on 8 September 2018, by [section 7(1)](../2018/27-statutes-amendment-act-2018.md#LMS15913) of the Statutes Amendment Act 2018 (2018 No 27).
 - Section 90(3): amended, on 1 July 2017, by [section 12](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602229) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
+- Section 90(3)(b): amended, on 8 September 2018, by [section 7(2)](../2018/27-statutes-amendment-act-2018.md#LMS15913) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -2705,7 +2718,13 @@ A reporting entity or person who commits an offence under any of [sections 91 to
 - (a) in the case of an individual, either or both of the following:
   - (i) a term of imprisonment of not more than 2 years:
   - (ii) a fine of up to $300,000; and
-- (b) in the case of a body corporate, a fine of up to $5 million.
+- (b) in the case of a body corporate or partnership, a fine of up to $5 million.
+
+<details><summary>Amendment history</summary>
+
+- Section 100(b): amended, on 8 September 2018, by [section 8](../2018/27-statutes-amendment-act-2018.md#LMS15920) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
 
 ### Other offences relating to non-compliance with AML/CFT requirements
 
@@ -2762,14 +2781,21 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - (a) in the case of an individual, either or both of the following:
   - (i) a term of imprisonment of not more than 2 years:
   - (ii) a fine of up to $300,000; and
-- (b) in the case of a body corporate, a fine of up to $5 million.
+- (b) in the case of a body corporate or partnership, a fine of up to $5 million.
 
 (2) A person who commits an offence under either of [sections 102](#DLM2140984) and [103](#DLM2140985) is liable, on conviction, to,—
 
 - (a) in the case of an individual, either or both of the following:
   - (i) a term of imprisonment of not more than 3 months:
   - (ii) a fine of up to $10,000; and
-- (b) in the case of a body corporate, a fine of up to $50,000.
+- (b) in the case of a body corporate or partnership, a fine of up to $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 105(1)(b): amended, on 8 September 2018, by [section 9(1)](../2018/27-statutes-amendment-act-2018.md#LMS15921) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 105(2)(b): amended, on 8 September 2018, by [section 9(2)](../2018/27-statutes-amendment-act-2018.md#LMS15921) of the Statutes Amendment Act 2018 (2018 No 27).
+
+</details>
 
 ### Offences relating to cross-border transportation of cash
 
@@ -2849,11 +2875,12 @@ A person who commits an offence under any of [sections 106](#DLM2140989), [107](
 - (a) in the case of an individual, either or both of the following:
   - (i) a term of imprisonment of not more than 3 months:
   - (ii) a fine of up to $10,000; and
-- (b) in the case of a body corporate, a fine of up to $50,000.
+- (b) in the case of a body corporate or partnership, a fine of up to $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 112: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 112(b): amended, on 8 September 2018, by [section 10](../2018/27-statutes-amendment-act-2018.md#LMS15922) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
 
@@ -4343,6 +4370,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Statutes Amendment Act 2018 (2018 No 27): [Part 2](../2018/27-statutes-amendment-act-2018.md#LMS11629)
 
 [Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161200) (2017 No 35)
 
