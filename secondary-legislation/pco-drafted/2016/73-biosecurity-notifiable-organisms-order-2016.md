@@ -10,7 +10,9 @@ gazetted: "2016-04-07"
 
 # Biosecurity (Notifiable Organisms) Order 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/73/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/73/en/2018-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 September 2018
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 4th day of April 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-This order is made under [section 45(2)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315346) of the Biosecurity Act 1993 on the advice and with the consent of the Executive Council.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for Primary Industries.
+
+This order is made under [section 45(2)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315346) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622) on the advice and with the consent of the Executive Council.
 
 **Order**
 
@@ -218,6 +226,7 @@ The [Biosecurity (Notifiable Organisms) Order 2010](https://github.com/joshmcart
 | *Campylobacter fetus* subsp *venerealis* | Bovine genital campylobacteriosis or bovine venereal campylobacteriosis |
 | *Cysticercus bovis* (synonym *Taenia saginata*) | Bovine cysticercosis |
 | Lumpy skin disease virus | Lumpy skin disease |
+| *Mycoplasma bovis* |  |
 | *Mycoplasma mycoides* subsp *mycoides* SC | Contagious bovine pleuropneumonia |
 | *Pasteurella multocida* B:2 and E:2 | Haemorrhagic septicaemia |
 | Rinderpest virus | Rinderpest |
@@ -457,20 +466,32 @@ The [Biosecurity (Notifiable Organisms) Order 2010](https://github.com/joshmcart
 | *Spilopsyllus cuniculi* | European rabbit flea |
 | *Wasmannia auropunctata* | Little fire ant |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 10 September 2018, by [clause 4](../2018/131-biosecurity-notifiable-organisms-amendment-order-2018.md#LMS69371) of the Biosecurity (Notifiable Organisms) Amendment Order 2018 (LI 2018/131).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6792250"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 5 May 2016, declares certain organisms to be notifiable organisms for the purposes of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622).
-
-The organisms specified in this order differ from those specified in the [Biosecurity (Notifiable Organisms) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/265-biosecurity-notifiable-organisms-order-2010.md), which is revoked.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 April 2016.
 
-This order is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Biosecurity (Notifiable Organisms) Order 2016 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Biosecurity (Notifiable Organisms) Amendment Order 2018](../2018/131-biosecurity-notifiable-organisms-amendment-order-2018.md#LMS69363) (LI 2018/131)
