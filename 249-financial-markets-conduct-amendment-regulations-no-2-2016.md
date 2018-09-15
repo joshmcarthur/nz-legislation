@@ -10,7 +10,9 @@ gazetted: "2016-10-27"
 
 # Financial Markets Conduct Amendment Regulations (No 2) 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/249/en/2016-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/249/en/2018-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 September 2018
 
 Patsy Reddy, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 25th day of October 2016
 
 Present:<br>Her Excellency the Governor-General in Council
 
-These regulations are made under [subpart 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091803) of Part 9 and [clause 29](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of the Financial Markets Conduct Act 2013—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+These regulations are made under [subpart 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091803) of Part 9 and [clause 29](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister of Commerce and Consumer Affairs made in accordance with [sections 547(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808), [549](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702294), and [550](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091811) and [clause 29(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of that Act.
@@ -248,16 +256,13 @@ After [regulation 211(2)(e)](../2014/326-financial-markets-conduct-regulations-2
 
 #### 13 Schedule 1 amended
 
-In Schedule 1, replace [clause 29(5)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6301802) with:
+<details><summary>Amendment history</summary>
 
-> (5) In this clause,—
->
-> **2-year date** has the same meaning as in clause 4(2) of Schedule 4 of the Act
->
-> **former enactments**—
->
-> - (a) has the same meaning as in clause 4(2) of Schedule 4 of the Act; and
-> - (b) includes the Securities Act (Banks’ Regulatory Capital) Exemption Notice 2014 and the Securities Act (Heartland Bank Regulatory Capital) Exemption Notice (No 3) 2016 as in force on 30 November 2016 (whether or not those notices have been revoked and as if those notices continued in force after that revocation).
+- Regulation 13: revoked, on the close of 14 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6984871"></a>
 
@@ -578,28 +583,24 @@ In Schedule 11, replace [clause 5(2)(a)](../2014/326-financial-markets-conduct-r
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6985003"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations amend the [Financial Markets Conduct Regulations 2014](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900) (the **principal regulations**). The principal regulations prescribe matters for the purposes of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (the **Act**). The regulations mainly come into force on 28 October 2016. However, *[regulations 11](#DLM6984846) and [13](#DLM6984848)* come into force on 1 December 2016 and *[regulation 12](#DLM6984850)* comes into force on 1 April 2017.
-
-The regulations make mainly minor or technical changes, including—
-
-- removing the requirement for employer-specific supplements to be uploaded to the register of offers of financial products (*see [regulations 5](#DLM6984855) and [16(4) to (6)](#DLM6984857)*). These supplements relate to multiple-participant superannuation schemes:
-- clarifying the provisions relating to offers of convertible debt securities that are issued by banks (*see [regulations 6 to 8](#DLM6984859)*). The amendments reflect the position that these offers involve an offer of debt securities that does not require disclosure under [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act (because of [clause 21](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act) and an offer of equity securities that does require disclosure under Part 3 of the Act. The disclosure document is both a product disclosure statement (for the offer of the equity securities) and a limited disclosure document (for the offer of the debt securities):
-- allowing fund updates for superannuation schemes that are closed to new members and closed sections of superannuation schemes to be made available annually, rather than quarterly (*see [regulations 9](#DLM6984861) and [16(7) to (12)](#DLM6984857)*). This is consistent with the position for restricted schemes:
-- clarifying the requirements for certain offers of Crown debt securities (*see [regulations 10](#DLM6984866) and [17](#DLM6984864)*). This includes clarifying which exclusion in [Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092365) of the Act applies (namely, the exclusion for the Crown in [clause 22](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092425) rather than the wholesale investor exclusion in [clause 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092370)). This means that requirements in [clauses 30](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6294653) and [31](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6294654) of Schedule 8 of the principal regulations apply to certain offers made by the Crown by way of issue. However, if the securities are on-sold by a wholesale investor (**W**) to a retail investor (**R**), those requirements do not apply if W provides R with a limited disclosure document that was prepared by the Crown:
-- exempting certain conduct from being insider conduct (*see [regulation 11](#DLM6984846)*). The conduct involves acquiring a debt security, an equity security, or a managed investment product by way of issue. It does not apply to secondary sales. The exemption will remain in force until 30 November 2017 (but may be replaced with a more targeted exemption):
-- clarifying the financial information that must be included in a product disclosure statement for an offer of debt or equity securities relating to a business, subsidiary, or body corporate that has or will be acquired (*see [regulations 14](#DLM6984871) and [15](#DLM6984869)*). The amendments clarify the accounting periods for which information is required and clarify when interim financial information must be included:
-- clarifying when New Zealand may be treated as the country of a fixed-interest asset when preparing information under [Schedule 4](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6294143) (managed funds) or [Schedule 21](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6294851) (discretionary investment management services) of the principal regulations. *See [regulations 16(2)](#DLM6984857) and [20(1)](#DLM6984873)*:
-- allowing more flexibility in relation to the quorum requirements for meetings of investors who hold debt securities issued by a credit union or a building society (*see [regulation 18](#DLM6984876)*). For example, the amendments allow the governing document to set a quorum based on a specified number of members:
-- modifying the superannuation scheme rules in [Schedule 12](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6294787) of the principal regulations (*see [regulation 19](#DLM6984878)*). The amendments make it easier for superannuation schemes to become a recognised overseas pension scheme (a **ROPS**) for the purposes of United Kingdom legislation (and to allow money from United Kingdom pension funds to be invested in those schemes). The amendments prevent certain withdrawals for a ROPS where the withdrawal is inconsistent with the requirements for a ROPS. The amendments also allow certain withdrawals that are permitted under those requirements.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 October 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct Amendment Regulations (No 2) 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets Conduct Act 2013 (2013 No 69): [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808)
