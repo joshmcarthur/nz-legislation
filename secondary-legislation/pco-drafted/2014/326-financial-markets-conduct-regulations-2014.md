@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2018-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2018-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 June 2018
+**Version as at:** 15 September 2018
 
 Jerry Mateparae, Governor-General
 
@@ -6785,714 +6785,411 @@ This schedule provides for transitional, savings, and related provisions relatin
 
 ## Part 1 Transitional provisions relating to enactment of Act
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
+
 <a id="DLM6293764"></a>
 
 #### 2 Interpretation
 
-(1) In this Part, unless the context otherwise requires,—
+<details><summary>Amendment history</summary>
 
-**1978 Act** means the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+- Schedule 1 Part 1 clause 2: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-**commencement** means the commencement of these regulations on 1 December 2014
+</details>
 
-**FAA** means the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
-
-**FMSA** means the [Financial Markets Supervisors Act 2011](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) (or, before commencement, the Securities Trustees and Statutory Supervisors Act 2011)
-
-**KSA** means the [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378371)
-
-**pre-transition KiwiSaver schemes** means KiwiSaver schemes that continue to be registered in the KiwiSaver schemes register under [clause 18(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702396) of Schedule 4 of the Act
-
-**pre-transition superannuation schemes** means superannuation schemes that continue to be registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) under [clause 18(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702396) of Schedule 4 of the Act
-
-**specified enactments** means—
-
-- (a) the Act; and
-- (b) the [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561103)
-
-**transitional period** means the period starting on the commencement of these regulations and ending on the close of 30 November 2016.
-
-(2) Any term or expression that is defined in [clause 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702351) or [16](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702373) of Schedule 4 of the Act and used, but not defined, in this Part has the same meaning as in those clauses.
+*\[Revoked\]*
 
 ### Financial advisers
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
 
 <a id="DLM6293784"></a>
 
 #### 3 Various aspects of former law continue to apply
 
-(1) During the transitional period,—
+<details><summary>Amendment history</summary>
 
-- (a) the definition of **category 1 product** in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA must be treated as including a reference to a security as defined in that section immediately before commencement (other than a security that is a category 2 product):
-- (b) the definition of **issuer** in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA must be treated as including a reference to an issuer as defined in that section immediately before commencement:
-- (c) the definition of **product provider** in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA must be treated as including a reference to a product provider as defined in that section immediately before commencement:
-- (d) the definition of **promoter** in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA must be treated as including a reference to a promoter as defined in that section immediately before commencement.
+- Schedule 1 Part 1 clause 3: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-(2) During the transitional period, [section 5C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA must be treated as continuing to include a paragraph in the same terms as section 5C(1)(g) of the FAA as in force immediately before commencement (and, for that purpose, section 5C(3) of the FAA as in force immediately before commencement continues to apply).
+</details>
 
-(3) Until the close of 31 May 2015, [section 5C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA must be treated as continuing to include a paragraph in the same terms as section 5C(1)(c) of the FAA as in force immediately before commencement.
-
-(4) A certification given under [section 5D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA that is in effect immediately before commencement remains in effect after commencement (subject to any revocation under [section 5F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA).
-
-(5) Subclause (4) ceases to apply on the close of the 5-year date (as defined in [section 547(6)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Act).
-
-(6) During the transitional period, [section 14(1)(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA must be treated as continuing to include a subparagraph in the same terms as section 14(1)(o)(i) of the FAA (as in force immediately before commencement).
-
-(7) On and after commencement until the close of 31 May 2015, [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA must be treated as including a paragraph that refers to a licensed derivatives issuer providing a relevant service in the course of carrying on a business of dealing in derivatives under the licence.
-
-(8) During the transitional period, in [section 18(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA, the reference to an FMCA financial product must be treated as including a reference to a security as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA immediately before commencement.
-
-(9) During the transitional period and without limiting [sections 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) and [77O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA as in force after commencement, sections 38 and 77O of the FAA, as in force immediately before commencement, continue to apply (and, for that purpose, [sections 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) and [134B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA also continue to apply).
-
-(10) During the transitional period, [section 137M(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA must be treated as including a reference to persistently contravening the 1978 Act.
+*\[Revoked\]*
 
 <a id="DLM6293789"></a>
 
 #### 4 Broker must pay client money into separate trust account and hold client property on trust
 
-(1) On and after commencement until the close of 30 November 2015, [section 77P(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA, as in force after commencement, does not apply to an existing broker.
+<details><summary>Amendment history</summary>
 
-(2) An **existing broker** is a person who, immediately before commencement, is registered for a broking service under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400).
+- Schedule 1 Part 1 clause 4: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293791"></a>
 
 #### 5 Existing DIMS providers not subject to licensing until either 31 May 2015 or 1 December 2015
 
-(1) This clause applies to a person (**A**) who, immediately before commencement, is permitted to provide a DIMS under [sections 17 to 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA.
+<details><summary>Amendment history</summary>
 
-(2) [Section 388(c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the Act does not apply to A on and after commencement until the close of 31 May 2015 in respect of the DIMS that A was permitted to provide as referred to in subclause (1).
+- Schedule 1 Part 1 clause 5: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-(3) [Section 388(c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the Act does not apply to A on and after 1 June 2015 until the close of 30 November 2015 in respect of the DIMS that A was permitted to provide as referred to in subclause (1) if,—
+</details>
 
-- (a) before 1 June 2015, an application is made under [section 395](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091573) of the Act for a licence that would, if issued, cover the DIMS provided by A; and
-- (b) investor money and investor property held on behalf of an investor under the service provided by A is held by a body corporate—
-  - (i) that A believes, on reasonable grounds, to be appropriate to hold, and safeguard, the money or property; and
-  - (ii) that is an associated person of A (other than by virtue of the custodianship) only if the application referred to in paragraph (a) also applies for a condition under [regulation 200(b)(i)](#DLM6293571) for the custodian to be permitted to be an associated person of A.
-
-(4) Subclause (3) ceases to apply to A if—
-
-- (a) the FMA declines to issue a licence on the application referred to in subclause (3)(a); or
-- (b) in a case where there is an application for a condition referred to in subclause (3)(b)(ii), the FMA gives written notice to A that the FMA will not impose that condition.
-
-(5) If [section 388(c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the Act does not apply to A under subclause (2) or (3), the FAA and regulations made under that Act, as in force immediately before commencement, continue to apply to a DIMS provided by A during the period in which section 388(c) of the Act does not apply.
-
-(6) Subclause (5) ceases to apply on a licence being issued that covers the DIMS provided by A.
+*\[Revoked\]*
 
 <a id="DLM6293793"></a>
 
 #### 6 How service disclosure statement for existing DIMS is made available to existing clients
 
-(1) This clause applies if—
+<details><summary>Amendment history</summary>
 
-- (a) a person (**A**)—
-  - (i) is, immediately before commencement, permitted to provide a DIMS under [sections 17 to 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA; and
-  - (ii) provides a DIMS under a licence (whether as the licensee or as an authorised body); and
-- (b) A is providing a DIMS to an investor (**B**) under an investment authority that was granted before the licence is issued.
+- Schedule 1 Part 1 clause 6: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-(2) The requirement in [sections 423](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091612) and [424](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091613) of the Act to provide an SDS relating to the DIMS to B does not apply.
+</details>
 
-(3) However, subclause (2) ceases to apply on the specified date unless A, before the specified date, has sent a written notice that contains, or is accompanied by, the following information to B at B's last known address:
-
-- (a) a statement to the effect that the requirements of the Act apply to the DIMS on and after a date that is referred to in the statement (being the date on which the licence is issued):
-- (b) the names and addresses of A and the custodian (if any):
-- (c) either—
-  - (i) a copy of the SDS relating to the DIMS (being an SDS that complies with [regulation 205](#DLM6293579) but subject to subclause (4)(b)); or
-  - (ii) a statement to the effect that B may obtain a copy of that SDS on request to the provider and also by electronic means, and a statement as to how B may obtain a copy of that SDS by electronic means (for example, from a specified Internet site address).
-
-(4) If subclause (2) applies,—
-
-- (a) [regulation 206](#DLM6293580) (investment proposal must be provided to investors) does not apply in relation to the DIMS provided by A to B; and
-- (b) the SDS that is made available to B under subclause (3)(c)—
-  - (i) is not required to refer to the investment proposal; but
-  - (ii) must state that information about the investment strategy applying to the investor, and about the returns, fees, and expenses of that strategy, will be made available to the investor by way of regular reports made available to the investor; and
-- (c) [regulation 226(1)(a)](#DLM6293630) does not apply to the client agreement in respect of the DIMS provided to B.
-
-(5) However, subclause (4)(c) ceases to apply on the specified date unless the SDS that is made available to B under subclause (3)(c) provides adequately for the matters in [regulation 226(1)(a)(i) to (iv)](#DLM6293630).
-
-(6) [Section 437(2) to (4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091641) of the Act does not apply to an investment authority referred to in subclause (1)(b).
-
-(7) However,—
-
-- (a) subclause (6) ceases to apply on the specified date unless A, before the specified date, has sent a written notice that discloses the scope of the investment authority to B at B's last known address, including the matters referred to in [section 437(2)(a) to (c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091641) of the Act; and
-- (b) if there are no limits on the investment authority on a matter referred to in [section 437(2)(a) or (b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091641) of the Act or if the matter is capable of change without the prior written consent of B, the written notice under paragraph (a) must clearly disclose that fact.
-
-(8) This clause does not apply to an investment authority granted after the licence referred to in subclause (1) is issued.
-
-(9) This clause ceases to apply on the close of the 5-year date (as defined in [section 547(6)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Act).
-
-(10) In this clause, **specified date** means the later of—
-
-- (a) 1 December 2015; and
-- (b) the date that is 3 months after the licence is issued to A.
+*\[Revoked\]*
 
 ### Financial markets supervisors
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
 
 <a id="DLM6293798"></a>
 
 #### 7 Definitions extended to cover former law concepts
 
-During the transitional period,—
+<details><summary>Amendment history</summary>
 
-- (a) the definition of **debt security** in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the FMSA must be treated as including a reference to a debt security as defined in the 1978 Act immediately before commencement:
-- (b) the definition of **governing document** in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the FMSA must be treated as including a reference to a governing document as defined in that section immediately before commencement:
-- (c) the definition of **issuer** in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the FMSA must be treated as including a reference to an issuer as defined in that section immediately before commencement:
-- (d) the definition of **issuer obligation** in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the FMSA must be treated as including a reference to an issuer obligation as defined in that section immediately before commencement:
-- (e) the definition of **licensee obligation** in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the FMSA must be treated as including a reference to a licensee obligation as defined in that section immediately before commencement:
-- (f) the definition of **registered scheme** in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the FMSA must be treated as including a reference to the following:
-  - (i) a scheme in respect of a participatory security as defined in the 1978 Act immediately before commencement:
-  - (ii) a unit trust as defined in the 1978 Act immediately before commencement:
-  - (iii) a KiwiSaver scheme as defined in the [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the FMSA immediately before commencement:
-- (g) the definition of **supervised interest** in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the FMSA must be treated as including a reference to a supervised interest as defined in that section immediately before commencement:
-- (h) the definition of **supervised issuer** in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the FMSA must be treated as including a reference to a supervised issuer as defined in that section immediately before commencement:
-- (i) the definition of **supervisor** or **statutory supervisor** in [section 4(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the FMSA must be treated as including a reference to a trustee or statutory supervisor as defined in that section immediately before commencement.
+- Schedule 1 Part 1 clause 7: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293809"></a>
 
 #### 8 Existing licences continue and cover supervision
 
-(1) Every licence granted, before commencement, under [section 10](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651172) of the FMSA that is in effect immediately before commencement continues in effect on and after commencement.
+<details><summary>Amendment history</summary>
 
-(2) If the licence—
+- Schedule 1 Part 1 clause 8: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-- (a) covers a security that is a managed investment product, the licence must also be treated as covering supervision of the scheme to which the product relates:
-- (b) covers a security (other than a managed investment product), the licence must also be treated as covering supervision of the security:
-- (c) covers a retirement village, the licence must also be treated as covering supervision of the retirement village.
+</details>
 
-(3) Nothing in this clause affects the duration of the licence under [section 12](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651174) of the FMSA or prevents the FMA from exercising any power in relation to the licence.
-
-(4) This clause ceases to apply on the close of the 5-year date (as defined in [section 547(6)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Act).
+*\[Revoked\]*
 
 <a id="DLM6293810"></a>
 
 #### 9 Extension of licences to cover substantially similar matters under new law
 
-(1) This clause applies to every licence granted, before commencement, under [section 10](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651172) of the FMSA that is in effect immediately before commencement.
+<details><summary>Amendment history</summary>
 
-(2) However, this clause does not apply to a licence if—
+- Schedule 1 Part 1 clause 9: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-- (a) its coverage, in respect of securities, is limited to securities issued by reference to 1 or more particular issuers or classes of issuer; or
-- (b) it applies only in respect of retirement villages.
+</details>
 
-(3) The licence must be treated as having been varied with the effect that—
-
-- (a) a trustee in respect of debt securities (before commencement) is also licensed to be a supervisor in respect of all debt securities (after commencement):
-- (b) a statutory supervisor in respect of participatory securities (before commencement) is also licensed to be a supervisor in respect of all non-fund schemes (after commencement):
-- (c) a trustee in respect of units in unit trusts (before commencement) is also licensed to be a supervisor in respect of all specified managed funds (after commencement):
-- (d) a KiwiSaver trustee (before commencement) is also licensed to be a supervisor in respect of all KiwiSaver schemes (after commencement).
-
-(4) The licence continues to be subject to the conditions, limitations, or restrictions that, immediately before commencement, were imposed by or under the FMSA on the licence (except to the extent that those conditions, limitations, or restrictions are inconsistent with subclause (3)).
-
-(5) Nothing in this clause limits the continuing coverage of the licence after commencement.
-
-(6) However, this clause is subject to [sections 148](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561596) and [149](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561601) of the Financial Markets (Repeals and Amendments) Act 2013 (which allow the FMA to vary licences).
-
-(7) This clause ceases to apply on the close of the 5-year date (as defined in [section 547(6)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Act).
-
-(8) In this clause,—
-
-**non-fund schemes** means registered schemes other than managed funds
-
-**specified managed funds** means managed funds other than KiwiSaver schemes, superannuation schemes, or workplace savings schemes.
+*\[Revoked\]*
 
 ### KiwiSaver
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
 
 <a id="DLM6293816"></a>
 
 #### 10 KiwiSaver definitions and references
 
-(1) During the transitional period,—
-
-- (a) the definition of **administration manager** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must, in respect of pre-transition KiwiSaver schemes, be treated as including a reference to an administration manager as defined in that section immediately before commencement:
-- (b) the definition of **complying superannuation fund** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must be treated as including a reference to a complying superannuation fund as defined in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 immediately before commencement:
-- (c) the reference to a superannuation scheme in the definition of **defined benefit scheme member** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must be treated as including a reference to a registered superannuation scheme as defined in that section immediately before commencement:
-- (d) the definitions of **defined contribution scheme**, **independent trustee**, **investment manager**, **investment statement**, **KiwiSaver schemes register**, **nominated person**, **nominee**, **promoter**, **registered superannuation scheme**, **related company**, **trustee corporation**, **trustees**, and **umbrella trust** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA as in force immediately before commencement continue to apply in respect of pre-transition KiwiSaver schemes:
-- (e) paragraph (d) of the definition of **fee** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must be treated as including a reference to a fee referred to in [section 200](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379437) of the KSA (as in force immediately before commencement) or charged under regulations made under [section 228(c)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379479) of the KSA (as in force immediately before commencement):
-- (f) the definition of **KiwiSaver scheme** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must be treated as including a reference to a pre-transition KiwiSaver scheme:
-- (g) the definition of **manager** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must, in relation to a pre-transition KiwiSaver scheme—
-  - (i) that is a restricted scheme (as defined in that section immediately before commencement), be treated as including a reference to the trustees as defined in that section immediately before commencement:
-  - (ii) that is not such a restricted scheme, be treated as including a reference to the person designated or appointed under the trust deed as manager of the scheme:
-- (h) the definition of **member's accumulation** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must be treated as including a reference to a member's accumulation as defined in that section immediately before commencement:
-- (i) the definition of **member's interest** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must be treated as including a reference to a member's interest as defined in that section immediately before commencement:
-- (j) the definition of **restricted scheme** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must be treated as including a reference to a restricted scheme as defined in that section immediately before commencement:
-- (k) the definition of **supervisor** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must, in relation to a pre-transition KiwiSaver scheme (other than a restricted scheme referred to in paragraph (g)(i)), be treated as including a reference to the person who is designated or appointed as trustee of the scheme under the trust deed or the successor of that person:
-- (l) the definition of **trust deed** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must be treated as including a reference to a trust deed as defined in that section immediately before commencement.
-
-(2) Until the close of 30 November 2016, in relation to a pre-transition KiwiSaver scheme,—
-
-- (a) the following references in the KiwiSaver Regulations 2006 must be treated as references to the trustees of the scheme:
-  - (i) the reference to the manager in [regulation 8(1)](../2006/358-kiwisaver-regulations-2006.md#DLM418399):
-  - (ii) the references to the supervisor in [regulation 9(2)(c)(ii) and (iii)](../2006/358-kiwisaver-regulations-2006.md#DLM418800):
-- (b) the references in [Schedule 1](../2006/358-kiwisaver-regulations-2006.md#DLM418844) of the KiwiSaver Regulations 2006 to supervisor fees must be treated as references to trustee fees.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 10 heading: replaced, on 31 July 2015, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
-- Schedule 1 clause 10(2): inserted, on 31 July 2015, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
+- Schedule 1 Part 1 clause 10: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6293841"></a>
 
 #### 11 Former provisions of KiwiSaver Act 2006 and of regulations continue to apply in certain circumstances
 
-(1) During the transitional period,—
-
-- (a) in [sections 18](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378849), [43](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378885), [50](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378898), [133](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379150), and [161](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379185) of the KSA (as in force after commencement), each reference to a product disclosure statement must be treated as including a reference to an investment statement:
-- (b) in [subpart 4](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379179) of Part 4 of the KSA (as in force after commencement), the references to a superannuation scheme must be treated as including references to a pre-transition superannuation scheme:
-- (c) if an employer’s choice of KiwiSaver scheme referred to in [section 48(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378895) of the KSA (as in force after commencement) is a pre-transition KiwiSaver scheme, section 48(2) to (6) of the KSA as in force immediately before commencement continues to apply (instead of section 48(2) to (5) of the KSA as in force after commencement):
-- (d) [section 49(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378896) of the KSA (as in force after commencement) does not limit [section 119G](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3718011) of the KSA as in force immediately before commencement (to the extent that section 119G continues to apply):
-- (e) [sections 50(4)(b) to (c)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378898), [52](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379001), and [57(1)(b) to (c)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379023) of the KSA as in force immediately before commencement continue to apply to pre-transition KiwiSaver schemes (instead of sections 50(4)(b) to (c), 52, and 57(1)(b) to (c) of the KSA as in force after commencement):
-- (f) if the old scheme referred to in [section 56(5)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379018) of the KSA (as in force after commencement) is a pre-transition KiwiSaver scheme, section 56(6) of the KSA as in force immediately before commencement continues to apply (instead of section 56(6) of the KSA as in force after commencement):
-- (g) [section 57](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379023) of the KSA does not apply in respect of a pre-transition KiwiSaver scheme if [section 119G](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3718011) of the KSA (as in force immediately before commencement) applies:
-- (h) [sections 115 to 119A](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379124), [119J to 124](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3718016), [125A](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM1145368), [128E](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3718089), [129](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379144), [129A to 130](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3720107), [201](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379438), [205A](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM1236428), [209](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379451), [210](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379453), and [220](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379468) of the KSA as in force immediately before commencement continue to apply to pre-transition KiwiSaver schemes (and [sections 126](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379138), 129, [130](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379145), [131](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379148), and 220 of the KSA (as in force after commencement) do not apply to pre-transition KiwiSaver schemes):
-- (i) [sections 119B to 119I](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3718005) of the KSA as in force immediately before commencement apply to the following (unless [subpart 3](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379004) of Part 2 of the KSA applies to the transfer):
-  - (i) a transfer or proposed transfer from a pre-transition KiwiSaver scheme to another pre-transition KiwiSaver scheme:
-  - (ii) a transfer or proposed transfer from a pre-transition KiwiSaver scheme to a KiwiSaver scheme within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Act (and, in this case, the provisions apply with any necessary modifications (for example, a reference to a trustee of a scheme (other than a restricted scheme) may be treated as a reference to the supervisor)):
-- (j) [section 124](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379135) of the KSA (as in force after commencement) does not apply to a complying superannuation fund:
-- (k) in [sections 134](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379151) and [135](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379153) of the KSA (as in force after commencement), the reference to the register of managed investment schemes must, in relation to a pre-transition KiwiSaver scheme, be treated as being a reference to the KiwiSaver schemes register that the scheme continues to be registered on:
-- (l) [section 156](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379180) of the KSA (as in force after commencement) must, in respect of pre-transition KiwiSaver schemes, be treated as including a reference to a decision of the FMA under any of [sections 30](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378868), [31](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378869), [134](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379151), [168](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379195), and [169](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379196) of the KSA as in force immediately before commencement:
-- (m) [sections 156 to 176](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379180), [191](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379427), [192](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379429), and [200 to 202](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379437) of the KSA as in force immediately before commencement continue to apply to pre-transition KiwiSaver schemes:
-- (n) [sections 197 to 199](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379434) of the KSA as in force immediately before commencement continue to apply to the extent that provisions or requirements referred to in those provisions continue to apply:
-- (o) [sections 178 to 182](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091179) of the Financial Markets Conduct Act 2013 apply to a transfer or proposed transfer to a pre-transition KiwiSaver scheme (unless [subpart 3](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379004) of Part 2 of the KSA applies to the transfer) as if that pre-transition KiwiSaver scheme were a registered scheme (and, in this case, the provisions apply with any necessary modifications (for example, a reference to a supervisor of a scheme (other than a restricted scheme) may be treated as a reference to the trustee)):
-- (p) in [section 211](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379454) of the KSA as in force after commencement, the reference to section 131(1) must be treated as a reference to section 210(2) of the KSA in respect of pre-transition KiwiSaver schemes:
-- (q) [clauses 1](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379488) and [1A to 1E](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3725013) of Schedule 1 of the KSA as in force immediately before commencement continue to apply to pre-transition KiwiSaver schemes (instead of clause 1 of Schedule 1 of the KSA as in force after commencement).
-
-(1A) [Regulation 19](../2006/358-kiwisaver-regulations-2006.md#DLM418818) and [Schedule 2](../2006/358-kiwisaver-regulations-2006.md#DLM418847) of the KiwiSaver Regulations 2006 (other than the item in Schedule 2 relating to [section 131](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379148) of the KSA), as in force immediately before commencement, apply in respect of pre-transition KiwiSaver schemes until the close of 30 November 2016.
-
-(2) [Section 123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the KSA and [regulations 5A](../2006/358-kiwisaver-regulations-2006.md#DLM4376400) and [5B](../2006/358-kiwisaver-regulations-2006.md#DLM4376401) and [Schedule 1A](../2006/358-kiwisaver-regulations-2006.md#DLM4376402) of the KiwiSaver Regulations 2006, in each case as in force immediately before commencement, apply, as if the specified enactments had not been enacted, to a relevant scheme in respect of financial years that ended on or before the effective date.
-
-(2A) However, for the purposes of subclause (2), in [clause 5(1)(b)](../2006/358-kiwisaver-regulations-2006.md#DLM4376407) of Schedule 1A of the KiwiSaver Regulations 2006—
-
-- (a) the reference to matters prescribed under [section 228(1)(p)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379479) of the KSA must be treated as a reference to matters prescribed under section 228(1)(j) of the KSA (including matters that continue in force as if made under that section); and
-- (b) the reference to guidelines published by the FMA under [section 127](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379139) of the KSA must be treated as including any guidance published by the FMA that relates to the matters in [section 118](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379129) of the KSA.
-
-(3) In subclause (2) and this subclause,—
-
-**effective date**, in relation to a scheme, means the effective date of an interest in that scheme under [clause 16(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702373) of Schedule 4 of the Act
-
-**relevant scheme** means a scheme that was, immediately before the effective date, registered as a KiwiSaver scheme under the KiwiSaver schemes register.
-
-(4) If a provision of the KSA as in force before commencement (**provision A**) continues to apply, then, unless the context otherwise requires,—
-
-- (a) a term used in provision A has the same meaning as it had immediately before commencement; and
-- (b) provision A applies as if the specified enactments had not been enacted; and
-- (c) a cross-reference in the KSA as in force after commencement to a provision that, with or without modification, replaces, or that corresponds to, provision A includes a cross-reference to provision A.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 11 heading: amended, on 31 July 2015, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
-- Schedule 1 clause 11(1A): inserted, on 31 July 2015, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
-- Schedule 1 clause 11(2): replaced, on 31 July 2015, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
-- Schedule 1 clause 11(2A): inserted, on 31 July 2015, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
-- Schedule 1 clause 11(3) **relevant regulations**: revoked, on 31 July 2015, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
+- Schedule 1 Part 1 clause 11: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
 </details>
 
+*\[Revoked\]*
+
 ### Continuing application of former enactments
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
 
 <a id="DLM6293850"></a>
 
 #### 12 Securities Act 1978 and related enactments continue to apply to previously allotted securities until effective date
 
-(1) This clause applies for the purposes of [clause 17](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM5155445) of Schedule 4 of the Act.
+<details><summary>Amendment history</summary>
 
-(2) To the extent that the former securities legislation would otherwise apply to a security to which [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702371) of Schedule 4 of the Act applies (or to any scheme to which the security relates), that legislation continues to apply during the transition period as if the specified enactments had not been enacted.
+- Schedule 1 Part 1 clause 12: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-(3) For the purposes of the [KiwiSaver (Periodic Disclosure) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md), which continue to apply under subclause (2) (as former securities legislation),—
+</details>
 
-- (a) the definition of **generally accepted accounting practice** in [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md) of those regulations must be treated as including a reference to generally accepted accounting practice as defined in [section 8](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013 (as an alternative to generally accepted accounting practice as defined in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993); and
-- (b) the definition of **manager** in [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md) of those regulations must be treated as referring to the person designated or appointed under the trust deed as manager of a KiwiSaver scheme.
-
-(4) In this clause, **former securities legislation** means the 1978 Act, the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md), exemptions granted under the 1978 Act, and any other enactments made under the 1978 Act.
+*\[Revoked\]*
 
 <a id="DLM6293854"></a>
 
 #### 13 Superannuation Act 1989 continues to apply to superannuation schemes until effective date
 
-(1) Subclauses (2) and (3) apply for the purposes of [clause 17](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM5155445) of Schedule 4 of the Act.
+<details><summary>Amendment history</summary>
 
-(2) To the extent that the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) would otherwise apply to an interest in a superannuation scheme to which [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702371) of Schedule 4 of the Act applies (or to the scheme to which the interest relates), that Act continues to apply during the transition period as if the specified enactments had not been enacted.
+- Schedule 1 Part 1 clause 13: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-(3) However,—
+</details>
 
-- (a) [sections 9B to 9BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 apply with all necessary modifications as if references to a scheme to which members or beneficiaries are proposed to be transferred, or are to be transferred, include references to a superannuation scheme, or workplace savings scheme, that is registered on the register of managed investment schemes (and, for that purpose, references to trustees of a scheme include references to the supervisor of a scheme):
-- (b) [sections 34 to 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 do not apply.
-
-(4) During the transitional period, unless the context otherwise requires, [section 2A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 as in force immediately before commencement continues to apply in respect of enactments that refer, or are treated as referring, to superannuation schemes (including as a result of a transitional provision in [Schedule 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702346) of the Act or in this schedule).
-
-(5) The [Superannuation Schemes (Fees) Regulations 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/284-superannuation-schemes-fees-regulations-1992.md) continue to apply for the purposes of the continuing application of the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) under this clause.
-
-(6) [Section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) and [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 continue to apply, as if the specified enactments had not been enacted, to a relevant scheme in respect of financial years that ended on or before the effective date.
-
-(7) In subclause (6) and this subclause,—
-
-**effective date**, in relation to a scheme, means the effective date of an interest in that scheme under [clause 16(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702373) of Schedule 4 of the Act
-
-**relevant scheme** means a scheme that was, immediately before the effective date, registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+*\[Revoked\]*
 
 <a id="DLM6293859"></a>
 
 #### 14 Unit Trusts Act 1960 continues to apply to unit trusts until effective date
 
-(1) Subclause (2) applies for the purposes of [clause 17](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM5155445) of Schedule 4 of the Act.
+<details><summary>Amendment history</summary>
 
-(2) To the extent that the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) would otherwise apply to a unit in a unit trust to which [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702371) of Schedule 4 of the Act applies (or to the unit trust to which the unit relates), that Act continues to apply during the transition period as if the specified enactments had not been enacted.
+- Schedule 1 Part 1 clause 14: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-(3) Subclause (4) applies if, in accordance with [Part 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702350) of Schedule 4 of the Act, an offer of units in a unit trust is made under the former enactments (as defined in [clause 4(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702351) of that schedule).
+</details>
 
-(4) For the purposes of the offer, the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) applies during the transitional period in respect of the offer, the units, and the unit trust as if the specified enactments had not been enacted.
-
-(5) Despite subclauses (2) and (4), during the transitional period,—
-
-- (a) [section 4(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960 applies as if the manager of the unit trust may be a company that is an FMC reporting entity; and
-- (b) [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960 does not prevent units in a unit trust from being offered under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (in which case, the former enactments (as defined in [clause 4(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702351) of Schedule 4 of the Act) do not apply to the offer); and
-- (c) in [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960,—
-  - (i) the reference to an issuer must be treated as including a reference to an FMC reporting entity; and
-  - (ii) in the case of an FMC reporting entity, the reference to financial statements registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) in respect of the trust must be treated as a reference to financial statements lodged under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) in respect of the trust; and
-- (d) if the manager is an FMC reporting entity,—
-  - (i) [section 20(2) and (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960 does not apply; and
-  - (ii) the manager, in relation to each unit trust, must attach to the financial statements to be lodged under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) a summary of purchases and sales of property under the unit trust, a list of all the investments of the unit trust as at the end of the period to which the financial statements relate, and particulars of the cost and the estimated market value as at that date of the investments and other property; and
-- (e) a failure to comply with the duty under paragraph (d)(ii) must be treated as a failure to comply with [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) of the Unit Trusts Act 1960 for the purposes of [section 25(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM5155245) of that Act.
+*\[Revoked\]*
 
 ### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
 
 <a id="DLM6293861"></a>
 
 #### 15 Information to be supplied to Registrar and FMA before effective date for managed investment scheme
 
-For the purposes of [clause 22(1)(c)(iii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402) of Schedule 4 of the Act, the following information is prescribed in relation to a managed investment scheme:
+<details><summary>Amendment history</summary>
 
-- (a) the name of the scheme and the number or numbers for the scheme on the register or registers referred to in paragraph (c) (if any):
-- (b) an identification of the type or types of scheme:
-- (c) the name of the register or registers (if any) on which the scheme was registered, or on which other information on the scheme may be found, before the effective date:
-- (d) if the scheme is a default KiwiSaver scheme, confirmation of that fact:
-- (e) the name of each of the following (as selected from another register kept by the Registrar) or, if the person does not have an entry on such a register, the unique identifying information of the person:
-  - (i) the manager:
-  - (ii) the supervisor:
-  - (iii) a custodian that is not the supervisor (other than a sub-custodian):
-  - (iv) an independent trustee (in the case of a restricted scheme):
-- (f) the financial service provider number (if any) for each person referred to in paragraph (e):
-- (g) the address for communications from the Registrar to the manager:
-- (h) the address for communications from the Registrar to the supervisor:
-- (i) if the manager is relying, or intends to rely, on an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act in relation to the registration of the scheme, confirmation of that fact and the name of the exemption notice:
-- (j) the balance date of the scheme:
-- (k) a copy of the SIPO or a notice referred to in [regulation 93(2)(b)](#DLM6293263).
+- Schedule 1 Part 1 clause 15: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293862"></a>
 
 #### 16 Transitional disclosure exclusion
 
-The prescribed date for the purposes of [clause 57(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM5566410) of Schedule 4 of the Act is 1 June 2015.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 16: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293863"></a>
 
 #### 17 Offers of derivatives
 
-(1) [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act does not apply to an offer of derivatives if—
-
-- (a) the offer is made by a person referred to in [clause 45(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702451) of Schedule 4 of the Act; and
-- (b) at the time of the offer, the licence that the person is treated as holding under [clause 45(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702451) of Schedule 4 of the Act is subject to conditions relating to the disclosure that must be made to investors in relation to that offer; and
-- (c) the derivatives offered under the offer are issued before the close of 30 November 2015.
-
-(2) Subclause (1) ceases to apply on the close of 30 November 2015.
-
-(3) Until the close of 31 May 2015, [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act does not apply to an offer of derivatives made by a licensed derivatives issuer (being an offer other than an offer to which subclause (1) applies) if the derivatives offered under the offer are issued before the close of 31 May 2015.
-
-(4) Subclause (3) ceases to apply to an offer made by a person if the person, by written notice to the FMA, elects to comply with [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act.
-
-(5) If [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act does not apply to an offer of derivatives under subclause (1) or (3), the offer—
-
-- (a) is a regulated offer for the purposes of [section 388(d)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the Act; but
-- (b) is not a regulated offer for all other purposes of the Act.
-
-(6) [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act does not apply to an offer of derivatives if—
-
-- (a) the offer is made by a person who has made an application for a licence, or to vary a licence, to cover the service referred to in [section 388(d)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the Act; and
-- (b) that application has not been decided.
-
-(7) Subclause (6) ceases to apply on the close of 28 February 2015.
-
-(8) If [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act does not apply to an offer of derivatives under subclause (6), the offer is not a regulated offer.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 17(1): ceased to apply, on 1 December 2015, by clause 17(2).
-- Schedule 1 clause 17(6): ceased to apply, on 1 March 2015, by clause 17(7).
+- Schedule 1 Part 1 clause 17: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6293864"></a>
 
 #### 18 Handling of derivatives investor money and property
 
-(1) [Regulations 238 to 250](#DLM6293646) do not apply,—
+<details><summary>Amendment history</summary>
 
-- (a) at any time before 1 December 2015, to a person who was, immediately before commencement, a dealer (within the meaning of the [Futures Industry (Client Funds) Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md)):
-- (b) at any time before 1 June 2015, to any other derivatives issuer.
+- Schedule 1 Part 1 clause 18: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-(2) Subclause (1) ceases to apply to a person if the person, by written notice to the FMA, elects to comply with [regulations 238 to 250](#DLM6293646).
+</details>
 
-(3) The [Futures Industry (Client Funds) Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) (as in force immediately before commencement) and the [Futures Industry (Client Funds) Notice 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/43-futures-industry-client-funds-notice-1991.md) (as in force immediately before commencement) continue to apply to a person referred to in subclause (1)(a) (unless [regulations 238 to 250](#DLM6293646) apply to the person).
+*\[Revoked\]*
 
 <a id="DLM6293865"></a>
 
 #### 19 Governance requirements for PIE call fund units, PIE term fund units, and bank notice products that are specified units
 
-(1) This clause applies to a security to which [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702371) of Schedule 4 of the Act applies if, on the effective date, the security is—
+<details><summary>Amendment history</summary>
 
-- (a) a PIE call fund unit; or
-- (b) a PIE term fund unit; or
-- (c) a bank notice product that is a specified unit.
+- Schedule 1 Part 1 clause 19: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-(2) [Clauses 20(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702400), [21](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702401), [22](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402), and [30](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702411) of Schedule 4 of the Act do not apply to a security to which this clause applies if [clause 28](#DLM6294648) of Schedule 8 of these regulations applies in respect of the managed investment scheme to which the security relates.
+</details>
 
-(3) This clause ceases to apply on the close of the 5-year date (as defined in [section 547(6)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Act).
-
-(4) In this clause,—
-
-- (a) **effective date** has the meaning set out in [clause 16(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702373) of Schedule 4 of the Act:
-- (b) **PIE call fund unit**, **PIE term fund unit**, and **specified unit** have the same meanings as in [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011:
-- (c) **bank notice product** has the same meaning as in [regulation 7B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011.
+*\[Revoked\]*
 
 <a id="DLM6293871"></a>
 
 #### 20 Insider trading
 
-(1) During the transitional period, [sections 241 to 243](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091310) of the Act do not apply to a trade of a financial product if the trade is an acquisition of the financial product by way of issue.
+<details><summary>Amendment history</summary>
 
-(2) Subclause (1) does not apply to an acquisition of financial products under an offer made in reliance on [clause 19](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702326) of Schedule 1 of the Act.
+- Schedule 1 Part 1 clause 20: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293872"></a>
 
 #### 21 Transfer of securities by securities transfer under Securities Transfer Act 1991
 
-(1) During the transitional period, securities may continue to be transferred in accordance with [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991 (and, for that purpose, that Act continues to apply as if it had not been repealed).
+<details><summary>Amendment history</summary>
 
-(2) In this clause, **securities** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) of the Securities Transfer Act 1991.
+- Schedule 1 Part 1 clause 21: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293874"></a>
 
 #### 22 Financial markets participants
 
-During the transitional period,—
+<details><summary>Amendment history</summary>
 
-- (a) the definition of **financial markets participant** in [section 4](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231030) of the Financial Markets Authority Act 2011 must be treated as including a reference to the persons specified in paragraph (b)(i) to (iii) of that definition as in force immediately before commencement:
-- (b) [section 34(3)(c)](../../../act/public/2011/5-financial-markets-authority-act-2011.md#DLM3231712) of the Financial Markets Authority Act 2011 applies as if the reference to product holders includes security holders within the meaning of the 1978 Act as in force immediately before commencement.
+- Schedule 1 Part 1 clause 22: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293876"></a>
 
 #### 23 Wholesale clients under Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-(1) During the transitional period, [section 49(2)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1633910) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 must be treated as including a paragraph that refers to a person who falls within 1 or more of the categories listed in [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [5(2CB)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), or 5(2CBA) of the 1978 Act if the service relates to securities that have been subscribed for by that person in a private offer of securities.
+<details><summary>Amendment history</summary>
 
-(2) Until the close of 31 May 2015, [section 49(2)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1633910) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 must be treated as continuing to include a paragraph in the same terms as section 49(2)(b) of that Act as in force immediately before commencement.
+- Schedule 1 Part 1 clause 23: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-(3) In this clause, **private offer of securities** has the same meaning as in [section 49(4)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1633910) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 as in force immediately before commencement.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293878"></a>
 
 #### 24 Employee share purchase schemes and small offer exclusion calculations take into account offers under former law
 
-During the transitional period, [clauses 8(3)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092389) and [14(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092413) of Schedule 1 of the Act must be treated as including references to—
+<details><summary>Amendment history</summary>
 
-- (a) an offer of securities to the public in New Zealand for which, under the 1978 Act or an exemption granted under that Act, no registered prospectus is required (being an offer that is made before commencement or made under the 1978 Act in accordance with [Part 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702350) of Schedule 4 of the Act):
-- (b) an offer of securities made before commencement that, under an exclusion in [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act, is not an offer of securities to the public in New Zealand.
+- Schedule 1 Part 1 clause 24: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293879"></a>
 
 #### 25 FMA order power includes equivalent reference under former law
 
-During the transitional period, in [section 474(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702258) of the Act, the reference to a continuous disclosure obligation must be treated as including a reference to a continuous disclosure obligation within the meaning of the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md).
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 25: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293880"></a>
 
 #### 26 Exemptions under 1978 Act continue in force
 
-(1) During the transitional period, an exemption granted under [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or [70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act, and that is in force immediately before 1 December 2014, continues in force on and after that date.
+<details><summary>Amendment history</summary>
 
-(2) An exemption that continues in force may be amended or revoked under [clause 11](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702369) of Schedule 4 of the Act.
+- Schedule 1 Part 1 clause 26: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-(3) Subclause (1) is subject to the terms of an exemption that provide for the expiry or revocation of the exemption.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6293881"></a>
 
 #### 27 Exemptions under Securities Markets Act 1988 continue in force
 
-(1) During the transitional period, an exemption granted under [section 48(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, and that is in force immediately before 1 December 2014, continues in force on and after that date.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of subclause (1), a reference in an exemption referred to in subclause (1) to—
+- Schedule 1 Part 1 clause 27: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-- (a) a futures contract must be treated as including a reference to a derivative:
-- (b) a futures dealer must be treated as including a reference to a derivatives issuer:
-- (c) an authorised futures dealer must be treated as including a reference to a licensed derivatives issuer.
+</details>
 
-(3) Subclause (1) is subject to the terms of an exemption that provide for the expiry or revocation of the exemption.
+*\[Revoked\]*
 
 <a id="DLM6293882"></a>
 
 #### 28 Miscellaneous transitional provisions relating to continuing application of 1978 Act
 
-(1) This clause applies to the extent that the 1978 Act continues to apply under [Schedule 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702346) of the Act or these regulations during the transitional period.
+<details><summary>Amendment history</summary>
 
-(2) [Section 34(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [54B(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act apply as if the references to financial statements registered under the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) include—
+- Schedule 1 Part 1 clause 28: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-- (a) financial statements that are registered under that Act in accordance with [section 55](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632981) of the Financial Reporting Act 2013; and
-- (b) financial statements that are lodged under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
+</details>
 
-(3) [Section 53(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act applies as if the reference to the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) were a reference to generally accepted accounting practice.
-
-(4) A prospectus that is registered under the 1978 Act before commencement that complies with [regulation 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009 (as in force at the time of that registration), must be treated as complying with that regulation as amended by the [Securities Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md).
+*\[Revoked\]*
 
 <a id="DLM6301802"></a>
 
 #### 29 Banks’ regulatory capital
 
-(1) This clause applies in respect of convertible securities offered and allotted before the close of the 2-year date (unless the issuer makes an election as referred to in [clause 7(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702365) of Schedule 4 of the Act).
-
-(2) Despite [clauses 7](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702365) and [10](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702368) of Schedule 4 of the Act,—
-
-- (a) the former enactments apply, as if the specified enactments had not been enacted, to any offer and allotment of the convertible securities and the specified equity securities to which the convertible securities relate; and
-- (b) an allotment of those specified equity securities may be made before, on, or after the 2-year date; and
-- (c) in the case of a specified equity security that is allotted after the 2-year date, [clause 20](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702400) of Schedule 4 of the Act applies to the security on and after its allotment.
-
-(3) This clause ceases to apply on the close of the 5-year date (as defined in [section 547(6)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Act).
-
-(4) In this clause, **convertible security** and **specified equity securities** have the same meanings as in the [Securities Act (Banks’ Regulatory Capital) Exemption Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md).
-
-(5) In this clause,—
-
-**2-year date** has the same meaning as in [clause 4(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702351) of Schedule 4 of the Act
-
-**former enactments**—
-
-- (a) has the same meaning as in [clause 4(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702351) of Schedule 4 of the Act; and
-- (b) includes the [Securities Act (Banks’ Regulatory Capital) Exemption Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/72-securities-act-banks-regulatory-capital-exemption-notice-2014.md) and the Securities Act (Heartland Bank Regulatory Capital) Exemption Notice (No 3) 2016 as in force on 30 November 2016 (whether or not those notices have been revoked and as if those notices continued in force after that revocation).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 29(5): replaced, on 1 December 2016, by [regulation 13](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984848) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 1 Part 1 clause 29: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6293883"></a>
 
 #### 30 Transitional provisions relating to consequential amendments in Financial Markets (Repeals and Amendments) Act 2013
 
-(1) During the transitional period, the following apply in respect of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009:
+<details><summary>Amendment history</summary>
 
-- (a) the definition of **facility** in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of that Act must be treated as continuing to include a subparagraph in paragraph (b) in the same terms as paragraph (b)(ii) of that definition as in force immediately before commencement:
-- (b) the definition of **facility holder** in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of that Act must be treated as continuing to include a paragraph in the same terms as paragraph (c) of that definition as in force immediately before commencement:
-- (c) the definition of **superannuation scheme** in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of that Act must be treated as including a pre-transition superannuation scheme and a pre-transition KiwiSaver scheme:
-- (d) [section 48(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140902) of that Act must be treated as continuing to include subparagraphs referring to the 1978 Act and the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
-- (e) [section 137(4) and (5)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141041) of that Act must be treated as continuing to include references to the 1978 Act and the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
-- (f) [section 140(2)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141044) of that Act must be treated as continuing to include paragraphs referring to the 1978 Act and the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md).
+- Schedule 1 Part 1 clause 30: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
-(2) During the transitional period, the following apply in respect of the Companies Act 1993:
+</details>
 
-- (a) the definition of **stock exchange** in [section 2(1)](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of that Act must be treated as including, in respect of any action, event, or circumstance that occurred before commencement, a registered market within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 as in force immediately before commencement:
-- (b) [section 95(6A)](../../../act/public/1993/105-companies-act-1993.md#DLM320457) of that Act must be treated as continuing to include a reference to [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act:
-- (c) [section 237(1)(b)](../../../act/public/1993/105-companies-act-1993.md#DLM321188) of that Act must be treated as continuing to include a reference to the issue of securities as defined in that Act immediately before commencement:
-- (d) [section 239AI(1)(b)](../../../act/public/1993/105-companies-act-1993.md#DLM321531) of that Act must be treated as continuing to include subparagraphs referring to the 1978 Act and the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
-- (e) [section 258A(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321916) of that Act must be treated as continuing to include paragraphs referring to the 1978 Act and the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
-- (f) [section 266(4)](../../../act/public/1993/105-companies-act-1993.md#DLM321929) of that Act must be treated as continuing to include a reference to proceedings under [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act or [section 43F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988:
-- (g) [section 383(4A)](../../../act/public/1993/105-companies-act-1993.md#DLM323252) of that Act must be treated as continuing to include a reference to [section 60A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act.
-
-(3) During the transitional period, the following apply in respect of the Financial Transactions Reporting Act 1996:
-
-- (a) paragraph (b) of the definition of **facility** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act must be treated as continuing to include a subparagraph in the same terms as paragraph (b)(ii) of that definition as in force immediately before commencement:
-- (b) the definition of **facility holder** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act must be treated as continuing to include a paragraph in the same terms as paragraph (d) of that definition as in force immediately before commencement:
-- (c) for the purposes of paragraphs (a) and (b), the definition of **superannuation scheme** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of that Act as in force immediately before commencement continues to apply.
-
-(4) During the transitional period, the following apply in respect of the Friendly Societies and Credit Unions Act 1982:
-
-- (a) the references to a supervisor in [section 78(2)(a) and (b)](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60240) of that Act must be treated as including a reference to a trustee appointed under [section 33(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act:
-- (b) [section 98](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60282) of that Act does not apply to any unit trust within the meaning of the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md):
-- (c) [section 109A](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60809) of that Act as in force immediately before commencement continues to apply for the purposes of the continuing application of the 1978 Act under [Schedule 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702346) of the Act or these regulations:
-- (d) [section 112](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60815) of that Act must be treated as continuing to include a subsection in the same terms as subsection (1A) of that section as in force immediately before commencement.
-
-(5) During the transitional period, the following apply in respect of the Income Tax Act 2007:
-
-- (a) for the purposes of [section EY 11(3)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1515797) of that Act, registration of a fund under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) must be treated as continuing to satisfy the registration requirement in that subsection:
-- (b) in [section HM 18(1)(c)](../../../act/public/2007/97-income-tax-act-2007.md#DLM2888741) of that Act, the reference to a product disclosure statement must be treated as including a reference to a prospectus:
-- (c) the definition of **complying superannuation fund** in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of that Act must be treated as including a complying superannuation fund as defined in section YA 1 of that Act immediately before commencement:
-- (d) the definition of **defined benefit fund** in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of that Act must be treated as including a defined benefit fund as defined in section YA 1 of that Act immediately before commencement:
-- (e) the definition of **KiwiSaver scheme** in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of that Act must be treated as including a pre-transition KiwiSaver scheme:
-- (f) in paragraphs (a) and (b)(vi) and (vii) of the definition of **public unit trust** in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of that Act, the reference to regulated offers made under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) must be treated as including a reference to an offer that would have been an offer of securities to the public under the 1978 Act (if the 1978 Act had not been repealed):
-- (g) paragraph (c) of the definition of **relative** in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of that Act as in force immediately before commencement continues to apply for the purposes of the 1978 Act.
-
-(6) During the transitional period, the following apply in respect of the Reserve Bank of New Zealand Act 1989:
-
-- (a) in [sections 39(b)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200028) and [173(f)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202409) of that Act, each reference to financial products must be treated as including a reference to securities:
-- (b) [section 64](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200082) of that Act must be treated as continuing to include a subsection in the same terms as subsection (3) of that section as in force immediately before commencement:
-- (c) [section 65(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200085) of that Act must be treated as continuing to include a paragraph in the same terms as paragraph (e) of that subsection as in force immediately before commencement.
-
-(7) During the transitional period, the following apply in respect of the Takeovers Act 1993:
-
-- (a) in [section 33C(1)(a)(ii)](../../../act/public/1993/107-takeovers-act-1993.md#DLM326300) of that Act, the reference to proceedings under the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503) must be treated as including a reference to proceedings under the 1978 Act or the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
-- (b) in [section 35(1)(b) and (3)(a)](../../../act/public/1993/107-takeovers-act-1993.md#DLM326349) of that Act, a reference to a licensed market must be treated as including a reference to a registered exchange’s securities market (and, in that case, the person who has become the licensed market operator in respect of that securities market may make an application to the court as referred to in section 35(1) or (3)):
-- (c) in [section 44V(c)](../../../act/public/1993/107-takeovers-act-1993.md#DLM326746) of that Act, a reference to a licensed market must be treated as including a reference to a registered exchange’s securities market (and, in that case, the person who has become the licensed market operator in respect of that securities market may appear and be heard as referred to in section 44V).
-
-(8) During the transitional period, the following apply:
-
-- (a) [section 29A](../../../act/public/1996/24-co-operative-companies-act-1996.md#DLM376866) of the Co-operative Companies Act 1996, as in force immediately before commencement, must be treated as continuing to apply to securities to which the 1978 Act continues to apply:
-- (b) [section 242(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM330285) of the Crimes Act 1961 must be treated as continuing to include a paragraph in the same terms as paragraph (a) of that subsection as in force immediately before commencement:
-- (c) in paragraph (c) of the definition of **financial product** in [section 136(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM330506) of the Crown Entities Act 2004, the reference to a managed investment product must be treated as not including an interest in a pre-transition superannuation scheme or a pre-transition KiwiSaver scheme:
-- (d) in [section 102(3)(a)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109187) of the Dairy Industry Restructuring Act 2001, the reference to a licensed market must be treated as including a reference to a registered exchange’s securities market (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988 as in force immediately before commencement):
-- (e) for the purposes of [section 102(3)(b)](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md#DLM109187) of the Dairy Industry Restructuring Act 2001, listing on a registered exchange’s securities market must be treated as being quotation on a licensed market:
-- (f) the definition of **group superannuation scheme** in [section 2(1)](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md#DLM385598) of the Estate and Gift Duties Act 1968 must be treated as continuing to include a paragraph in the same terms as paragraph (c) of that definition as in force immediately before commencement:
-- (g) a unit trust that was, immediately before commencement, an approved unit trust as defined in [section 3](../../../act/public/1990/73-finance-act-no-2-1990.md#DLM214131) of the Finance Act (No 2) 1990 must be treated as continuing to be an approved unit trust within the meaning of section 3 of that Act:
-- (h) [section 9A](../../../act/public/1990/73-finance-act-no-2-1990.md#DLM214146) of the Finance Act (No 2) 1990 (as in force immediately before commencement) must be treated as continuing to apply:
-- (i) [section 70(5)(d)](../../../act/public/1993/82-human-rights-act-1993.md#DLM304664) of the Human Rights Act 1993 continues to be subject to [section 9C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989 (to the extent that that section continues to apply):
-- (j) [section 24B(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 must be treated as continuing to include references to civil proceedings under the 1978 Act and the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
-- (k) [section 122](../../../act/public/2002/84-local-government-act-2002.md#DLM172907) of the Local Government Act 2002 (as in force immediately before commencement) continues to apply to any registered prospectus within the meaning of the 1978 Act:
-- (l) the 1978 Act continues to apply to the Funding Agency (within the meaning of the [Local Government Borrowing Act 2011](../../../act/public/2011/77-local-government-borrowing-act-2011.md#DLM3620700)) as if it were a local authority:
-- (m) [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2 of the Privacy Act 1993 must be treated as continuing to include an item relating to [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act:
-- (n) [section 167(1)(b)](../../../act/public/2007/91-property-law-act-2007.md#DLM969344) of the Property Law Act 2007 must be treated as continuing to include a paragraph referring to the 1978 Act:
-- (o) [section 28(1)](../../../act/public/1993/122-receiverships-act-1993.md#DLM327735) of the Receiverships Act 1993 must be treated as continuing to include a paragraph referring to the 1978 Act:
-- (p) [section 107](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220978) of the Retirement Villages Act 2003 as in force immediately before commencement continues to apply in respect of the 1978 Act:
-- (q) in the definition of **cash assets** in [section 61E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, each reference to a KiwiSaver scheme registered under the Financial Markets Conduct Act 2013 must be treated as continuing to include a pre-transition KiwiSaver scheme:
-- (r) in [section 12(2)(c)](../../../act/public/1986/124-state-owned-enterprises-act-1986.md#DLM98038) of the State-Owned Enterprises Act 1986, the reference to the Financial Markets Conduct Act 2013 must be treated as including a reference to the 1978 Act:
-- (s) in [section 10(3)](../../../act/public/1967/45-tarawera-forest-act-1967.md#DLM382312) of the Tarawera Forest Act 1967, the reference to the Financial Markets Conduct Act 2013 must be treated as including a reference to the 1978 Act:
-- (t) in [section 81(4)(r)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM352409) of the Tax Administration Act 1994,—
-  - (i) each reference to a KiwiSaver scheme must be treated as including a reference to a pre-transition KiwiSaver scheme; and
-  - (ii) each reference to a complying superannuation fund must be treated as including a reference to a complying superannuation fund as defined in the KSA immediately before commencement:
-- (u) in [section 42E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, the reference to the Financial Markets Conduct Act 2013 must be treated as including a reference to the Superannuation Schemes Act 1989.
-
-(9) During the transitional period, the following apply:
-
-- (a) in [regulation 28(j)(iv)](../2005/220-overseas-investment-regulations-2005.md#DLM341936) of the Overseas Investment Regulations 2005, a reference to a registered exchange that operates a securities market in New Zealand must be treated as including a reference to a licensed market operator:
-- (b) in [regulation 33(1)(l)](../2005/220-overseas-investment-regulations-2005.md#DLM341945) of the Overseas Investment Regulations 2005, the reference to a supervisor or manager of a retirement scheme must be treated as including a reference to a trustee of a pre-transition superannuation scheme or pre-transition KiwiSaver scheme:
-- (c) the definition of **non-KiwiSaver scheme** in [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) of the Social Security (Income and Cash Assets Exemptions) Regulations 2011 must be treated as including a reference to a pre-transition superannuation scheme:
-- (d) paragraph (a) of the definition of **specified non-KiwiSaver scheme** or **scheme** in [regulation 10(1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) of the Social Security (Long-term Residential Care) Regulations 2005 must be treated as including a reference to a pre-transition superannuation scheme:
-- (e) the definition of **non-KiwiSaver scheme** in [regulation 8B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) of the Social Security (Temporary Additional Support) Regulations 2005 must be treated as including a reference to a pre-transition superannuation scheme.
+*\[Revoked\]*
 
 <a id="DLM6889533"></a>
 
 #### 30A Certain superannuation schemes may elect to be treated as registered
 
-(1) This clause applies to a scheme and to the interests in the scheme if—
-
-- (a) the scheme is a superannuation scheme of the kind referred to in [clause 35](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702421) of Schedule 4 of the Act; and
-- (b) on or before 1 December 2016, the manager of the scheme elects for this clause to apply to the scheme in accordance with subclause (2); and
-- (c) immediately before the specified date, the scheme is neither registered as a registered scheme under the Act nor approved as a Schedule 3 scheme.
-
-(2) A manager elects for this clause to apply to a scheme by notifying the FMA and the Registrar of the specified date at least 20 working days before that date.
-
-(3) In this clause, **specified date**, in relation to a scheme, is the date on and after which this clause will apply to the scheme.
-
-(4) The specified date must be a date that is on or before 1 December 2016.
-
-(5) On and after the specified date, [clauses 20](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702400) and [22 to 32](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402) of Schedule 4 of the Act apply with all necessary modifications to the scheme and interests in the scheme as if—
-
-- (a) [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702371) of that schedule applied to those interests; and
-- (b) the specified date were the effective date for those interests.
-
-(6) [Clause 35](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702421) of Schedule 4 of the Act ceases to apply on the specified date.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 30A: inserted, on 30 June 2016, by [regulation 8](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848075) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+- Schedule 1 Part 1 clause 30A: revoked, on 15 September 2018, pursuant to [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808) of the Financial Markets Conduct Act 2013 (2013 No 69).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6681801"></a>
 
@@ -19595,6 +19292,6 @@ Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public
 
 [Financial Markets Conduct Amendment Regulations 2015](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649715) (LI 2015/276)
 
-[Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) (LI 2015/182)
-
 Financial Markets Conduct Regulations 2014 (LI 2014/326): Schedule 1 [clause 17(7)](#DLM6293863)
+
+Financial Markets Conduct Act 2013 (2013 No 69): [section 547(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808)
