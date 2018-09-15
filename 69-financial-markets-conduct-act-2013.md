@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2018-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2018-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2018
+**Version as at:** 15 September 2018
 
 **Assent:** 13 September 2013
 
@@ -9902,8 +9902,8 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 - (h) an order appointing,—
   - (i) if the relevant person is an individual, a receiver or trustee, having any powers that the court orders, of the property or of part of the property of that person; or
   - (ii) if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the court orders, of the property or of part of the property of that person:
-- (i) an order removing a person from being a manager of a managed investment scheme to which the investigation, prosecution, or civil proceedings referred to in section 522(1) relates or relate:
-- (j) an order appointing a person as the manager of a managed investment scheme to which the investigation, prosecution, or civil proceedings referred to in section 522(1) relates or relate (with any powers, rights, and obligations that the court orders):
+- (i) an order removing a person from being a manager of a managed investment scheme to which the investigation, prosecution, or civil proceedings referred to in [section 522(1)](#DLM4091757) relates or relate:
+- (j) an order appointing a person as the manager of a managed investment scheme to which the investigation, prosecution, or civil proceedings referred to in [section 522(1)](#DLM4091757) relates or relate (with any powers, rights, and obligations that the court orders):
 - (k) if the relevant person is an individual, an order requiring that person to deliver up to the court his or her passport and any other documents that the court thinks fit:
 - (l) if the relevant person is an individual, an order prohibiting that person from leaving New Zealand without the consent of the court.
 
@@ -10095,7 +10095,7 @@ Corporations Act 2001 s 79 (Aust)
 
 #### 534 Directors treated as having contravened in case of defective disclosure or financial reporting contravention
 
-(1) This section applies if, in a proceeding under subpart 3, the court is satisfied that—
+(1) This section applies if, in a proceeding under [subpart 3](#DLM4091700), the court is satisfied that—
 
 - (a) an offeror has contravened [section 82](#DLM4091033) (defective disclosure in PDS or register entry); or
 - (b) an issuer has contravened [section 99](#DLM4091069) (defective ongoing disclosure); or
@@ -10105,9 +10105,9 @@ Corporations Act 2001 s 79 (Aust)
 
 (2) However, this section does not apply in the prescribed circumstances.
 
-(3) For the purposes of subpart 3, every director of the offeror, issuer, licensee, authorised body, FMC reporting entity, or entity at the time of the contravention must be treated as also having contravened the provision referred to in subsection (1)(a), (b), (c), (ca), or (d) (as the case may be).
+(3) For the purposes of [subpart 3](#DLM4091700), every director of the offeror, issuer, licensee, authorised body, FMC reporting entity, or entity at the time of the contravention must be treated as also having contravened the provision referred to in subsection (1)(a), (b), (c), (ca), or (d) (as the case may be).
 
-(4) Every director that is treated as contravening a provision under this section may, under subpart 3, be ordered to pay to the Crown a pecuniary penalty, ordered to pay compensation under [section 495](#DLM4091718), or subject to any other order under subpart 3.
+(4) Every director that is treated as contravening a provision under this section may, under [subpart 3](#DLM4091700), be ordered to pay to the Crown a pecuniary penalty, ordered to pay compensation under [section 495](#DLM4091718), or subject to any other order under subpart 3.
 
 (5) Nothing in this section limits the liability of the offeror, issuer, licensee, authorised body, FMC reporting entity, or entity referred to in subsection (1).
 
@@ -10273,7 +10273,7 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 - (k) prescribing markets and persons for the purposes of [clause 20(4)](#DLM4092421) of Schedule 1:
 - (l) prescribing kinds of category 2 products or currency forwards for the purposes of [clause 21(c) or (d)](#DLM4092423) of Schedule 1:
 - (la) prescribing circumstances for the purposes of [section 453(b)(ii)](#DLM4702245):
-- (lb) prescribing circumstances for the purposes of clause 27A of Schedule 1:
+- (lb) prescribing circumstances for the purposes of [clause 27A](#DLM6028715) of Schedule 1:
 - (m) prescribing circumstances for the purposes of [clause 31(1)(c)(ii) or (2)(d)(ii)](#DLM4092442) or [34(1)(d)(ii)](#DLM4092449) of Schedule 1:
 - (n) prescribing matters for the purposes of the definitions of relevant person, relevant time, and prescribed transaction in [clause 49](#DLM4702334) of Schedule 1:
 - (o) prescribing forms and information for the purposes of [clause 46](#DLM4092491) of Schedule 1.
@@ -10477,7 +10477,7 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 - (i) prescribing requirements as to the form, layout, or method of presentation of those disclosure statements (including the length of the whole or any part of the statement, the size of type used, and when information may be incorporated by reference):
 - (j) determining when disclosure is required, and when minimum disclosure may be given, under that subpart (including by requiring disclosure only on request) and what minimum disclosure must be given:
 - (k) prohibiting or restricting the combining of disclosure statements:
-- (ka) prescribing the information that must be made available under section 426A, the times or events referred to in that section, the persons who may make a request, the persons to whom information must be made available, and the manner of making the information available (including prescribing the manner in which the information is to be presented, calculated, or prepared):
+- (ka) prescribing the information that must be made available under [section 426A](#LMS28995), the times or events referred to in that section, the persons who may make a request, the persons to whom information must be made available, and the manner of making the information available (including prescribing the manner in which the information is to be presented, calculated, or prepared):
 - (kb) prescribing circumstances for the purposes of [section 427(3)(a)](#DLM4091616):
 - (kc) prescribing conditions for the purposes of [section 427(3)(b)](#DLM4091616) (for example, requiring a corrective statement or a warning notice to be provided to an investor or requiring some other specified action to be taken to avoid or mitigate any actual or potential adverse effects of making the defective disclosure as referred to in section 427(1)):
 
@@ -10514,34 +10514,6 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 
 #### 547 Transitionals, savings, and orderly implementation of Act and related enactments
 
-(1) The Governor-General may, by Order in Council, on the recommendation of the Minister in accordance with [section 549](#DLM4702294), make regulations for any of the following purposes:
-
-- (a) providing that, subject to any conditions stated in the regulations, transitional or savings provisions prescribed by the regulations that relate to the implementation of the specified enactments (in addition to, or in substitution for, any other transitional provisions in the specified enactments) apply during the whole or any part of the transitional implementation period ending on the 5-year date:
-- (b) providing that, subject to any conditions stated in the regulations, specified provisions of the specified enactments (including definitions and any transitional provisions in the specified enactments), or provisions of other enactments amended, revoked, or repealed by the specified enactments, do not apply, or continue to apply or apply with modifications or additions, or both, during the whole or any part of the transitional implementation period ending on the 5-year date:
-- (c) prescribing circumstances for the purposes of [clause 7(2)(b)](#DLM4702365) of Schedule 4.
-
-(2) The Minister must not recommend the making of regulations under this section unless the Minister is satisfied that the regulations—
-
-- (a) are necessary or desirable for the orderly implementation of the specified enactments; and
-- (b) are consistent with the purposes of the specified enactments.
-
-(3) This section is repealed on the close of the 5-year date.
-
-(4) Any regulations made under this section that are in force on the 5-year date are revoked on the close of that day.
-
-(5) Nothing in [Schedule 4](#DLM4702346) limits this section.
-
-(6) In this section,—
-
-**5-year date** means the date that is 5 years after the date on which this section comes into force
-
-**specified enactments** means—
-
-- (a) this Act; and
-- (ab) the [Financial Reporting Act 2013](101-financial-reporting-act-2013.md#DLM4632802); and
-- (ac) the [Financial Reporting (Amendments to Other Enactments) Act 2013](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739901); and
-- (b) the [Financial Markets (Repeals and Amendments) Act 2013](70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561103).
-
 2018-09-15
 
 [Financial Markets Conduct Act 2013](#DLM4090503)
@@ -10574,12 +10546,11 @@ See s547(4).
 
 <details><summary>Amendment history</summary>
 
-- Section 547(1)(a): amended, on 1 April 2014, by [section 55(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740381) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 547(1)(b): amended, on 1 April 2014, by [section 55(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740381) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 547(6)(ab): inserted, on 1 April 2014, by [section 55(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740381) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 547(6)(ac): inserted, on 1 April 2014, by [section 55(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740381) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 547: repealed, on 15 September 2018, by section 547(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4091810"></a>
 
@@ -10613,7 +10584,7 @@ See s547(4).
 
 **Schedule 3 schemes**
 
-- (i) prescribing the information that must be prepared and provided under clause 6 of Schedule 3, the times or events referred to in that clause, and the manner of providing the information (including prescribing the manner in which the information is to be presented, calculated, or prepared):
+- (i) prescribing the information that must be prepared and provided under [clause 6](#DLM4092528) of Schedule 3, the times or events referred to in that clause, and the manner of providing the information (including prescribing the manner in which the information is to be presented, calculated, or prepared):
 - (j) prescribing provisions to be implied in a trust deed of a [Schedule 3](#DLM4092522) scheme (which may, without limitation, specify duties under the trust deed, including by supplementing, or adding to, any duties prescribed by this Act):
 
 **Registers**
@@ -11236,7 +11207,7 @@ If there is a contravention, in respect of a financial product, of a term or con
 
 A provision of this Act or the regulations applies to a financial product that is offered to a person outside New Zealand if—
 
-- (a) an application regime set out in regulations made under section 581 applies to the financial product; and
+- (a) an application regime set out in regulations made under [section 581](#DLM4091854) applies to the financial product; and
 - (b) the application regime applies that provision to the financial product; and
 - (c) any other preconditions of the application regime are met.
 
@@ -11293,7 +11264,7 @@ The purpose of this subpart is to enable application regimes to be implemented t
 
 This subpart applies to a judgment given by a court under a provision of the law of another country if—
 
-- (a) an application regime set out in regulations made under section 585 applies this subpart to that provision of the law of that country; and
+- (a) an application regime set out in regulations made under [section 585](#DLM4091859) applies this subpart to that provision of the law of that country; and
 - (b) the judgment requires payment of a penalty; and
 - (c) any other preconditions of the application regime are met.
 
@@ -11334,7 +11305,7 @@ In this subpart,—
 
 #### 587 Registration of judgment
 
-The High Court must register a judgment to which this subpart applies under section 584 as a civil judgment debt if an application is made to it in accordance with regulations made under [section 585](#DLM4091859).
+The High Court must register a judgment to which this subpart applies under [section 584](#DLM4091858) as a civil judgment debt if an application is made to it in accordance with regulations made under [section 585](#DLM4091859).
 
 1978 No 103 [s 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
@@ -11724,7 +11695,7 @@ If, under any of [clauses 3 to 8](#DLM4092370), an offer of financial products t
 
 #### 14 Matters relating to calculation
 
-(1) In calculating issues and sales of the financial products of an issuer, and the amount raised from issues and sales, for the purposes of clause 12, an issue or a sale to a person must be disregarded if the issue or sale results from an offer that—
+(1) In calculating issues and sales of the financial products of an issuer, and the amount raised from issues and sales, for the purposes of [clause 12](#DLM4092407), an issue or a sale to a person must be disregarded if the issue or sale results from an offer that—
 
 - (a) does not require disclosure under [Part 3](#DLM4090967) of this Act because of any other exclusion under this schedule; or
 - (b) is not received in New Zealand; or
@@ -11868,7 +11839,7 @@ An offer of financial products does not require disclosure under [Part 3](#DLM40
 - (b) the Board of Trustees of the National Provident Fund continued under the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563); or
 - (c) the Reserve Bank; or
 - (d) Housing New Zealand Corporation established by the [Housing Corporation Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md); or
-- (e) the Māori Trustee, but in relation only to money constituted in the common fund of the Māori Trustee that is entitled to the protection against deficiency afforded by section 27 of the Māori Trustee Act 1953; or
+- (e) the Māori Trustee, but in relation only to money constituted in the common fund of the Māori Trustee that is entitled to the protection against deficiency afforded by [section 27](../1953/95-maori-trustee-act-1953.md#DLM282746) of the Māori Trustee Act 1953; or
 - (f) Public Trust, but in relation only to money constituted in the common fund of Public Trust that is entitled to the protection against deficiency afforded by [section 52](../2001/100-public-trust-act-2001.md#DLM123766) of the Public Trust Act 2001.
 
 (2) An offer of an interest in the Government Superannuation Fund does not require disclosure under [Part 3](#DLM4090967) of this Act.
@@ -12074,13 +12045,13 @@ A person to whom [clause 26](#DLM4092435) applies is an FMC reporting entity in 
 
 (2) An offer of financial products for sale to a person outside New Zealand requires disclosure under [Part 3](#DLM4090967) of this Act if—
 
-- (a) section 50 (when PDS must be given) applies to the products under [section 580](#DLM4091853); and
+- (a) [section 50](#DLM4090985) (when PDS must be given) applies to the products under [section 580](#DLM4091853); and
 - (b) the issuer issued the financial products with a view to the financial products being offered for sale outside New Zealand in circumstances in which an application regime under [subpart 6](#DLM4091843) of Part 9 of this Act would have applied to the products; and
 - (c) the offer of the financial products for sale is made within 12 months after the date on which the financial products were issued; and
 - (d) the financial products have not previously been offered for issue or sale—
   - (i) under a regulated offer; or
-  - (ii) under an offer made, in the prescribed circumstances, in reliance upon clause 19; or
-  - (iii) under an offer outside New Zealand under an application regime under subpart 6 of Part 9 of this Act.
+  - (ii) under an offer made, in the prescribed circumstances, in reliance upon [clause 19](#DLM4702326); or
+  - (iii) under an offer outside New Zealand under an application regime under [subpart 6](#DLM4091843) of Part 9 of this Act.
 
 (3) Financial products must be taken to be issued with the view referred to in subclause (1)(a) or (2)(b) if there are reasonable grounds for concluding that the products were issued with the view (whether or not there may have been other reasons or purposes for the issue).
 
@@ -12531,7 +12502,7 @@ The purposes of the register of managed investment schemes are—
 The Registrar must make the appropriate entry in the register of managed investment schemes (or not enter a matter in the register) in accordance with any direction—
 
 - (a) made by the FMA that a scheme be registered or is not entitled to be registered, is or is not a particular type of registered scheme, or has or does not have any particular status; or
-- (b) otherwise made by the FMA in the exercise of any other discretion under Part 4 that relates to, or affects, the register.
+- (b) otherwise made by the FMA in the exercise of any other discretion under [Part 4](#DLM4091073) that relates to, or affects, the register.
 
 ### Keeping of registers under this schedule
 
@@ -12814,13 +12785,13 @@ In this schedule, **this Act** means the [Financial Markets Conduct Act 2013](#D
 
 **former enactments** means each of the following:
 
-- (a) the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (as in force immediately before the commencement of this clause):
-- (b) the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) and any other regulations made under the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (as in force immediately before the commencement of this clause):
-- (c) exemptions granted under the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (to the extent that those exemptions apply to the relevant offer of securities)—
-  - (i) as in force immediately before the commencement of this clause (but subject to any variation or revocation under clause 11); or
+- (a) the 1978 Act (as in force immediately before the commencement of this clause):
+- (b) the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) and any other regulations made under the 1978 Act (as in force immediately before the commencement of this clause):
+- (c) exemptions granted under the 1978 Act (to the extent that those exemptions apply to the relevant offer of securities)—
+  - (i) as in force immediately before the commencement of this clause (but subject to any variation or revocation under [clause 11](#DLM4702369)); or
   - (ii) as in force after being granted by the FMA under [clause 11](#DLM4702369).
 
-(3) In this Part, **issuer**, **prospectus**, **registered prospectus**, and **securities** have the same meanings as in the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md).
+(3) In this Part, **issuer**, **prospectus**, **registered prospectus**, and **securities** have the same meanings as in the 1978 Act.
 
 (4) In this Part, a reference to an offer of securities to the public has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act.
 
@@ -12828,13 +12799,13 @@ In this schedule, **this Act** means the [Financial Markets Conduct Act 2013](#D
 
 #### 5 Former enactments continue to apply if prospectus registered before commencement
 
-If securities are offered in a prospectus that is registered under the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) before the commencement of this clause, the former enactments continue to apply to the offer and allotment of those securities under that prospectus as if this Act had not been enacted.
+If securities are offered in a prospectus that is registered under the 1978 Act before the commencement of this clause, the former enactments continue to apply to the offer and allotment of those securities under that prospectus as if this Act had not been enacted.
 
 <a id="DLM4702363"></a>
 
 #### 6 Issuer may elect to comply with former enactments instead of this Act if prospectus registered within 12 months or 2 years of commencement
 
-(1) Despite the repeal of the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), an issuer of securities may register a prospectus in respect of the securities in accordance with the former enactments on or before—
+(1) Despite the repeal of the 1978 Act, an issuer of securities may register a prospectus in respect of the securities in accordance with the former enactments on or before—
 
 - (a) the 2-year date in the case of continuous issue securities; or
 - (b) the 12-month date in any other case.
@@ -12843,13 +12814,13 @@ If securities are offered in a prospectus that is registered under the [1978 Act
 
 (3) For the purposes of subclause (2), an issuer may elect for the former enactments to apply to an offer of securities by including a statement in the prospectus to the effect that the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) applies to the offer.
 
-(4) The statement referred to in subclause (3) may include additional information about an applicable exemption granted under the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) that is necessary to ensure that the statement is not misleading.
+(4) The statement referred to in subclause (3) may include additional information about an applicable exemption granted under the 1978 Act that is necessary to ensure that the statement is not misleading.
 
 <a id="DLM4702365"></a>
 
 #### 7 Former enactments apply if no prospectus required unless issuer elects otherwise
 
-(1) If, under the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or an exemption granted under that Act, no registered prospectus is required for an offer of securities to the public in New Zealand, the former enactments apply, as if this Act had not been enacted, to any offer and allotment of those securities that is made before the close of the 2-year date unless the issuer makes an election, under subclause (3), for this Act to apply.
+(1) If, under the 1978 Act or an exemption granted under that Act, no registered prospectus is required for an offer of securities to the public in New Zealand, the former enactments apply, as if this Act had not been enacted, to any offer and allotment of those securities that is made before the close of the 2-year date unless the issuer makes an election, under subclause (3), for this Act to apply.
 
 (2) However,—
 
@@ -12935,7 +12906,7 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 
 #### 14 Unsubstantiated representations prohibitions do not apply to prospectuses and investment statements
 
-(1) [Section 23](#DLM5155241) and the provision of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) that corresponds to section 23 do not apply to a representation made in a registered prospectus or an investment statement (within the meaning of the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)).
+(1) [Section 23](#DLM5155241) and the provision of the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) that corresponds to section 23 do not apply to a representation made in a registered prospectus or an investment statement (within the meaning of the 1978 Act).
 
 (2) Subclause (1) applies despite [clause 13(1)](#DLM5155444).
 
@@ -12947,11 +12918,11 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 
 #### 15 Part applies to securities allotted under Securities Act 1978
 
-(1) This Part applies to an allotted security offered pursuant to an offer for which, or for which but for an exemption granted by the FMA or the Securities Commission under the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), an investment statement or a registered prospectus, or both, is or was required under that Act.
+(1) This Part applies to an allotted security offered pursuant to an offer for which, or for which but for an exemption granted by the FMA or the Securities Commission under the 1978 Act, an investment statement or a registered prospectus, or both, is or was required under that Act.
 
 (2) However, this Part does not apply to a security if, before the commencement of this clause, the security was cancelled, redeemed, or forfeited, or all of the obligations owing under the security had been discharged.
 
-(3) A security referred to in subclause (1) includes a security allotted under an offer to which the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) applies under [Part 1](#DLM4702350) of this schedule.
+(3) A security referred to in subclause (1) includes a security allotted under an offer to which the 1978 Act applies under [Part 1](#DLM4702350) of this schedule.
 
 <a id="DLM4702373"></a>
 
@@ -12965,7 +12936,7 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 
 **former enactments**—
 
-- (a) means the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md), exemptions granted under the 1978 Act, and any other enactments made under the 1978 Act; and
+- (a) means the 1978 Act, the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md), exemptions granted under the 1978 Act, and any other enactments made under the 1978 Act; and
 - (b) includes,—
   - (i) in relation to an interest in a KiwiSaver scheme, the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371):
   - (ii) in relation to an interest in a superannuation scheme (other than a KiwiSaver scheme), the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md):
@@ -12974,14 +12945,14 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 
 **issuer**, in relation to a security, means,—
 
-- (a) before the effective date, the issuer within the meaning of the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
+- (a) before the effective date, the issuer within the meaning of the 1978 Act:
 - (b) on and after the effective date, the issuer within the meaning of [section 11](#DLM4090929)
 
 **KiwiSaver schemes register** means the KiwiSaver schemes register established under the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)
 
 **transition period** has the meaning set out in [clause 19(1)](#DLM4702397).
 
-(2) In this Part, **investment statement**, **registered prospectus**, and **securities** have the same meanings as in the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (as in force immediately before the commencement of this clause).
+(2) In this Part, **investment statement**, **registered prospectus**, and **securities** have the same meanings as in the 1978 Act (as in force immediately before the commencement of this clause).
 
 (3) In this clause and [clause 18](#DLM4702396), **KiwiSaver scheme**, **scheme**, **superannuation scheme**, **unit**, and **unit trust** have the same meanings as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act (as in force immediately before the commencement of this clause).
 
@@ -13044,8 +13015,8 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 
 - (a) before the effective date, the security is cancelled, redeemed, or forfeited, or all of the obligations owing under the security have been discharged; or
 - (b) on the effective date, the security is not a financial product within the meaning of [section 7](#DLM4090909) (but *see* [clause 33](#DLM4702415)); or
-- (c) under the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the security was a debt security but, as a result of [section 5(2C) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act, [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act did not apply to the security; or
-- (d) under the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the security was a participatory security but, as a result of [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act, [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act did not apply to the security.
+- (c) under the 1978 Act, the security was a debt security but, as a result of [section 5(2C) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act, [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act did not apply to the security; or
+- (d) under the 1978 Act, the security was a participatory security but, as a result of [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act, [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of that Act did not apply to the security.
 
 <details><summary>Amendment history</summary>
 
@@ -13210,7 +13181,7 @@ clause 28 bought into force on 1 December 2014 by OIC 2014/325 therefore expiry 
 
 (2) *See* [section 547](#DLM4091808), under which regulations may provide for an enactment that is amended by this Act to continue to apply (or to apply with modifications or additions), or for provisions of this Act or the [Financial Markets (Repeals and Amendments) Act 2013](70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561103) to apply with modifications or additions, as set out in the regulations.
 
-(3) Subclause (1) must be treated as applying to a security offered under the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in accordance with [Part 1](#DLM4702350) of this schedule.
+(3) Subclause (1) must be treated as applying to a security offered under the 1978 Act in accordance with [Part 1](#DLM4702350) of this schedule.
 
 (4) *See* [clause 36](#DLM4702423) (amended enactments continue to apply or have effect in connection with schemes).
 
@@ -13280,7 +13251,7 @@ If the former enactments continue to apply to securities or a scheme under this 
 
 - (a) [sections 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), and [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act:
 - (b) [regulations 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) and [Schedules 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) and [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) of the Securities Regulations 2009:
-- (c) any other provision of the [1978 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) or the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) relating to the enforcement, application, or effect of the provisions referred to in paragraph (a) or (b) or the making of regulations relating to, or the granting of exemptions from compliance with, those provisions:
+- (c) any other provision of the 1978 Act or the [Securities Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) relating to the enforcement, application, or effect of the provisions referred to in paragraph (a) or (b) or the making of regulations relating to, or the granting of exemptions from compliance with, those provisions:
 - (d) the [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100).
 
 (4) For the purposes of this clause, the Governor-General may, by Order in Council, make regulations under [section 70(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the 1978 Act (as if that Act continued in force) for the purpose of replacing any regulations made under that paragraph (and those regulations that are replaced then cease to apply under subclause (3)).
@@ -13540,7 +13511,7 @@ This ground must be treated as including a persistent failure to comply with the
 
 #### 51 Section 10A of Auditor Regulation Act 2011 also applies to exemptions granted under Securities Act 1978
 
-Section 10A of the Auditor Regulation Act 2011 (which provides that licence and registration requirements of that Act do not apply if an FMA exemption applies) also applies in relation to exemptions granted by the FMA under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) as if references to the [Financial Markets Conduct Act 2013](#DLM4090503) were references to that Act.
+[Section 10A](../2011/21-auditor-regulation-act-2011.md#DLM6040603) of the Auditor Regulation Act 2011 (which provides that licence and registration requirements of that Act do not apply if an FMA exemption applies) also applies in relation to exemptions granted by the FMA under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) as if references to the [Financial Markets Conduct Act 2013](#DLM4090503) were references to that Act.
 
 ### Offences and contraventions under repealed, revoked, or amended enactments
 
@@ -13570,7 +13541,7 @@ Section 10A of the Auditor Regulation Act 2011 (which provides that licence and 
 
 - (a) the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
 - (b) the [Securities Act (Contributory Mortgage) Regulations 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md):
-- (c) an exemption granted under the Securities Act 1978 from any of the provisions of those regulations that are in force immediately before the commencement of this clause.
+- (c) an exemption granted under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) from any of the provisions of those regulations that are in force immediately before the commencement of this clause.
 
 (4) For the purposes of an interest to which this clause applies, the Governor-General may, by Order in Council, make regulations under [section 70(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978 (as if that Act continued in force) for the purpose of replacing any regulations made under that paragraph (and those regulations that are replaced then cease to apply under subclause (3)).
 
@@ -13592,7 +13563,7 @@ Section 10A of the Auditor Regulation Act 2011 (which provides that licence and 
 
 (1) The definition of **financial service** in [section 5](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 must be treated as including the following services:
 
-- (a) participating in an offer of securities to the public under the Securities Act 1978 in either of the following capacities (within the meaning of those terms under [section 2(1)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109431) of that Act):
+- (a) participating in an offer of securities to the public under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) in either of the following capacities (within the meaning of those terms under [section 2(1)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109431) of that Act):
   - (i) as an issuer of the securities:
   - (ii) as a promoter:
 - (b) acting in any of the following capacities (within the meaning of those terms under [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) in respect of securities offered to the public under that Act:
@@ -13808,4 +13779,4 @@ Non-bank Deposit Takers Act 2013 (2013 No 104): [section 102](104-non-bank-depos
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [sections 46–61](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295)
 
-Financial Markets Conduct Act 2013 (2013 No 69): [section 548(3)](#DLM4091810), Schedule 4 [clauses 27(5)](#DLM4702408), [28(5)](#DLM4702409)
+Financial Markets Conduct Act 2013 (2013 No 69): [section 547(3)](#DLM4091808), [section 548(3)](#DLM4091810), Schedule 4 [clauses 27(5)](#DLM4702408), [28(5)](#DLM4702409)
