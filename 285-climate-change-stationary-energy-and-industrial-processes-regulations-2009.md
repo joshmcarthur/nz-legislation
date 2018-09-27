@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2018-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 27 September 2018
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [section 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) of the Climate Change Response Act 2002, His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues, makes the following regulations.
+Pursuant to [section 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues, makes the following regulations.
 
 **Regulations**
 
@@ -479,7 +479,7 @@ where—
 
 #### 11A Application of regulations 11B and 11C
 
-(1) Despite [regulation 9](#DLM2394278), a person must comply with [regulations 11B](#DLM4267518) and [11C](#DLM4267519) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846)of Schedule 3 of the Act of mining coal where—
+(1) Despite [regulation 9](#DLM2394278), a person must comply with [regulations 11B](#DLM4267518) and [11C](#DLM4267519) if the person, in any year, is a participant under [section 54(1)(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of the activity in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662846) of Schedule 3 of the Act of mining coal where—
 
 - (a) the volume of coal mined exceeds 2 000 tonnes in a year; and
 - (b) the coal is converted to gas via a UCG operation.
@@ -2736,13 +2736,14 @@ In this schedule—
 | R416A: 59% R134a, 39.5% R124, 1.5% R600 |  |  |  | 59% |  |  |  | 41% | 840 |
 | R417A: 46.6% R125, 50% R134a, 3.4% R600 |  |  | 46.6% | 50% |  |  |  | 3.4% | 2 350 |
 | R422A: 85.1% R125, 11.5% R134a, 3.4% R600a |  |  | 85.1% | 11.5% |  |  |  | 3.4% | 3 140 |
-| R448A |  | 26% | 26% | 21% |  |  |  | 27% | 1273 |
+| R448A |  | 26% | 26% | 21% |  |  |  | 27% | 1387 |
 | R449A |  | 24% | 25% | 26% |  |  |  | 25% | 1397 |
 | R507A: 50% R125, 50% R143a |  |  | 50% |  | 50% |  |  |  | 3 980 |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2A table 2: replaced, on 1 April 2013, by [regulation 5](../2012/401-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM4922613) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2012 (SR 2012/401).
+- Schedule 2A table 2: amended (with effect on 1 January 2018), on 27 September 2018, by [regulation 8](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87479) of the Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185).
 - Schedule 2A table 2: amended, on 1 January 2018, by [regulation 7(2)](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7404400) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017 (LI 2017/248).
 
 </details>
@@ -2843,6 +2844,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185): [regulation 8](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87479)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7404410) (LI 2017/248)
 
