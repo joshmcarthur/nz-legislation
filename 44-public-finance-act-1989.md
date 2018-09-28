@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2018-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 28 September 2018
 
 **Assent:** 26 July 1989
 
@@ -5988,7 +5988,6 @@ This Part is repealed 4 years after the commencement date.
 | Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
 | Asia New Zealand Foundation |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | Game Animal Council |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |
-| Leadership Development Centre Trust |  |  | ![tick](44-public-finance-act-1989/publicsch4tick0.jpg) |  |  |  |  |  |
 | the Māori Trustee |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
 | National Pacific Radio Trust |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
 | New Zealand Fish and Game Council and Fish and Game Councils |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
@@ -6003,6 +6002,7 @@ This Part is repealed 4 years after the commencement date.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 28 September 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/171-public-finance-leadership-development-centre-trust-order-2018.md#LMS87022) of the Public Finance (Leadership Development Centre Trust) Order 2018 (LI 2018/171).
 - Schedule 4: amended, on 30 June 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/129-public-finance-national-pacific-radio-trust-order-2017.md#DLM7298056) of the Public Finance (National Pacific Radio Trust) Order 2017 (LI 2017/129).
 - Schedule 4: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 - Schedule 4: amended, on 23 July 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md#DLM6503606) of the Public Finance (Road Safety Trust) Order 2015 (LI 2015/147).
@@ -6045,7 +6045,7 @@ This Part is repealed 4 years after the commencement date.
 | --- | --- | --- | --- | --- | --- |
 | City Rail Link Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Crown Asset Management Limited |  | ✓ | ✓ | ✓ |  |
-| Crown Fibre Holdings Limited |  |  |  |  |  |
+| Crown Infrastructure Partners Limited |  |  |  |  |  |
 | Education Payroll Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Health Benefits Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Ōtākaro Limited | ✓ | ✓ | ✓ | ✓ |  |
@@ -6057,6 +6057,7 @@ This Part is repealed 4 years after the commencement date.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4A: amended, on 28 September 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2018/170-public-finance-crown-infrastructure-partners-limited-order-2018.md#LMS87008) of the Public Finance (Crown Infrastructure Partners Limited) Order 2018 (LI 2018/170).
 - Schedule 4A: amended, on 11 August 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/183-public-finance-fairway-resolution-limited-order-2017.md#DLM7355606) of the Public Finance (Fairway Resolution Limited) Order 2017 (LI 2017/183).
 - Schedule 4A: amended, on 1 June 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/109-public-finance-city-rail-link-limited-order-2017.md#DLM7241721) of the Public Finance (City Rail Link Limited) Order 2017 (LI 2017/109).
 - Schedule 4A: amended, on 9 December 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md#DLM7042217) of the Public Finance (Predator Free 2050 Limited) Order 2016 (LI 2016/291).
@@ -6220,6 +6221,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Finance (Leadership Development Centre Trust) Order 2018](../../../secondary-legislation/pco-drafted/2018/171-public-finance-leadership-development-centre-trust-order-2018.md#LMS87017) (LI 2018/171)
+
+[Public Finance (Crown Infrastructure Partners Limited) Order 2018](../../../secondary-legislation/pco-drafted/2018/170-public-finance-crown-infrastructure-partners-limited-order-2018.md#LMS87003) (LI 2018/170)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 26](../2018/27-statutes-amendment-act-2018.md#DLM7227171)
 
