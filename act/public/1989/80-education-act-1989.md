@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2018
+**Version as at:** 29 September 2018
 
 **Assent:** 29 September 1989
 
@@ -5460,7 +5460,7 @@ A board must ensure that its annual report is available to the public on an Inte
 
 **employment-based trainee teaching position** means a position established by the Secretary under [section 91O(1)](#DLM7020927)
 
-**initial teacher education programme** means a training programme recognised by the Education Council as suitable for people who want to teach
+**initial teacher education programme** means a training programme recognised by the Teaching Council as suitable for people who want to teach
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
@@ -5490,6 +5490,7 @@ A board must ensure that its annual report is available to the public on an Inte
 - Section 91A(1) **employment-based trainee teacher**: inserted, on 29 October 2016, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 91A(1) **employment-based trainee teaching position**: inserted, on 29 October 2016, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 91A(1) **initial teacher education programme**: inserted, on 29 October 2016, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 91A(1) **initial teacher education programme**: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 91A(1) **regular teacher**: amended, on 29 October 2016, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 91A(2): repealed, on 15 July 1998, by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 
@@ -22298,8 +22299,6 @@ In this Part and [Schedule 21](#DLM6526388), unless the context otherwise requir
 
 **early childhood service** means a licensed early childhood service (as defined in [section 309](#DLM187091))
 
-**Education Council** means the Education Council of Aotearoa New Zealand established under [Part 32](#DLM6526290)
-
 **employer** means any one of the following who employs, or intends to employ, 1 or more teachers or authorised persons in a teaching position:
 
 - (a) the board of trustees of a State school:
@@ -22339,8 +22338,10 @@ In this Part and [Schedule 21](#DLM6526388), unless the context otherwise requir
 
 **satisfactory recent teaching experience**, in relation to any person at any time, means either of the following, satisfactorily completed by the person during the 5 years before that time:
 
-- (a) an uninterrupted period of employment of 2 years (or some shorter period or periods approved by the Education Council for the person) in a teaching position or teaching positions in the general education system; or
-- (b) a period of employment of 2 years (or some shorter period or periods approved by the Education Council for the person) in a position (or positions) that (or each of which) in the Education Council's opinion was equivalent to a teaching position, in an educational institution in New Zealand approved by the Education Council for the purposes of this Part
+- (a) an uninterrupted period of employment of 2 years (or some shorter period or periods approved by the Teaching Council for the person) in a teaching position or teaching positions in the general education system; or
+- (b) a period of employment of 2 years (or some shorter period or periods approved by the Teaching Council for the person) in a position (or positions) that (or each of which) in the Teaching Council's opinion was equivalent to a teaching position, in an educational institution in New Zealand approved by the Teaching Council for the purposes of this Part
+
+**Teaching Council** means the body continued and renamed the Teaching Council of Aotearoa New Zealand under [section 379(1)](#DLM6526300)
 
 **teaching position** means a position in the general education system that—
 
@@ -22353,7 +22354,11 @@ In this Part and [Schedule 21](#DLM6526388), unless the context otherwise requir
 <details><summary>Amendment history</summary>
 
 - Section 348: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 348 **Education Council**: repealed, on 29 September 2018, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 348 **half-day**: inserted, on 29 October 2016, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 348 **satisfactory recent teaching experience** paragraph (a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 348 **satisfactory recent teaching experience** paragraph (b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 348 **Teaching Council**: inserted, on 29 September 2018, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22413,13 +22418,14 @@ In this Part and [Schedule 21](#DLM6526388), unless the context otherwise requir
 - (b) any period or periods (of which the employer is aware) for which that person has already during that year been employed by any other employer in a teaching position or positions; and
 - (c) any period or periods (of which the employer is aware) for which that person has during that year been employed as a teacher by the employer at an early childhood education and care service.
 
-(4) The period referred to in subsection (3) is 20 half-days or any greater number of half-days the Education Council has allowed in any particular case, each being a half-day on which the school or early childhood education and care service at which the person was then employed was open for instruction.
+(4) The period referred to in subsection (3) is 20 half-days or any greater number of half-days the Teaching Council has allowed in any particular case, each being a half-day on which the school or early childhood education and care service at which the person was then employed was open for instruction.
 
 1989 No 80 [s 120B](#DLM181148)
 
 <details><summary>Amendment history</summary>
 
 - Section 350: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 350(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22473,13 +22479,14 @@ In this Part and [Schedule 21](#DLM6526388), unless the context otherwise requir
 
 #### 352 Applications for registration as teacher
 
-Any person may apply to the Education Council, on a form provided by the Education Council for the purpose and signed by the applicant, for registration as a teacher.
+Any person may apply to the Teaching Council, on a form provided by the Teaching Council for the purpose and signed by the applicant, for registration as a teacher.
 
 1989 No 80 [s 121](#DLM181157)
 
 <details><summary>Amendment history</summary>
 
 - Section 352: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 352: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22487,7 +22494,7 @@ Any person may apply to the Education Council, on a form provided by the Educati
 
 #### 353 Registration
 
-The Education Council must register an applicant under [section 352](#DLM6526238) if satisfied that the applicant—
+The Teaching Council must register an applicant under [section 352](#DLM6526238) if satisfied that the applicant—
 
 - (a) is of good character; and
 - (b) is fit to be a teacher; and
@@ -22502,6 +22509,7 @@ The Education Council must register an applicant under [section 352](#DLM6526238
 <details><summary>Amendment history</summary>
 
 - Section 353: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 353: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22509,12 +22517,12 @@ The Education Council must register an applicant under [section 352](#DLM6526238
 
 #### 354 Determining whether training satisfactory
 
-(1) In determining whether a person is satisfactorily trained to teach, the Education Council may take into account any relevant matters.
+(1) In determining whether a person is satisfactorily trained to teach, the Teaching Council may take into account any relevant matters.
 
-(2) In determining whether a person is satisfactorily trained to teach, the Education Council must take into account—
+(2) In determining whether a person is satisfactorily trained to teach, the Teaching Council must take into account—
 
 - (a) the person's qualifications; and
-- (b) whether the person has satisfactorily completed training recognised by the Education Council as suitable for people who want to teach.
+- (b) whether the person has satisfactorily completed training recognised by the Teaching Council as suitable for people who want to teach.
 
 (3) Subsection (2) does not affect the generality of subsection (1).
 
@@ -22523,6 +22531,9 @@ The Education Council must register an applicant under [section 352](#DLM6526238
 <details><summary>Amendment history</summary>
 
 - Section 354: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 354(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 354(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 354(2)(b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22530,39 +22541,48 @@ The Education Council must register an applicant under [section 352](#DLM6526238
 
 #### 355 Determining good character and fitness to be teacher
 
-(1) For the purpose of determining whether a person is of good character and fit to be a teacher, the Education Council must obtain a Police vet of the person.
+(1) For the purpose of determining whether a person is of good character and fit to be a teacher, the Teaching Council must obtain a Police vet of the person.
 
-(2) Subsection (1) does not limit any other matters that the Education Council may take into account in determining character and fitness to be a teacher.
+(2) Subsection (1) does not limit any other matters that the Teaching Council may take into account in determining character and fitness to be a teacher.
 
 1989 No 80 [s 124B](#DLM181177)
 
 <details><summary>Amendment history</summary>
 
 - Section 355: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 355(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 355(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526246"></a>
 
-#### 356 Appeals from decisions of Education Council
+#### 356 Appeals from decisions of Teaching Council
 
-(1) A person who is dissatisfied with all or any part of a decision of the Education Council under [section 353](#DLM6526240), [357](#DLM6526248), or [361](#DLM6526256) (whether a decision to act or a decision to refuse to act) may, within 28 days after receiving notice of the decision from the Education Council or any longer period the court, on application made before or after the end of the period, allows, appeal to the District Court against the decision.
+(1) A person who is dissatisfied with all or any part of a decision of the Teaching Council under [section 353](#DLM6526240), [357](#DLM6526248), or [361](#DLM6526256) (whether a decision to act or a decision to refuse to act) may, within 28 days after receiving notice of the decision from the Teaching Council or any longer period the court, on application made before or after the end of the period, allows, appeal to the District Court against the decision.
 
-(2) The court must hear the appeal as soon as practicable, and may confirm, reverse, or modify the decision concerned, or may refer the matter back to the Education Council in accordance with rules of court, or may give any decision that the Education Council could have given.
+(2) The court must hear the appeal as soon as practicable, and may confirm, reverse, or modify the decision concerned, or may refer the matter back to the Teaching Council in accordance with rules of court, or may give any decision that the Teaching Council could have given.
 
-(3) Nothing in this section gives the court power to review any part of the Education Council's decision that the appellant has not appealed against.
+(3) Nothing in this section gives the court power to review any part of the Teaching Council's decision that the appellant has not appealed against.
 
-(4) Subject to any order of the court, every decision of the Education Council continues in force and has effect pending the determination of an appeal against it.
+(4) Subject to any order of the court, every decision of the Teaching Council continues in force and has effect pending the determination of an appeal against it.
 
-(5) On any appeal under this section, the court may order the Education Council or the appellant to pay the costs incurred by the other party in respect of the appeal.
+(5) On any appeal under this section, the court may order the Teaching Council or the appellant to pay the costs incurred by the other party in respect of the appeal.
 
-(6) The Education Council or the appellant may, with the leave of the High Court or the Court of Appeal, appeal to the Court of Appeal on a question of law against any decision made by the District Court on an appeal under this section.
+(6) The Teaching Council or the appellant may, with the leave of the High Court or the Court of Appeal, appeal to the Court of Appeal on a question of law against any decision made by the District Court on an appeal under this section.
 
 1989 No 80 [s 126](#DLM181183)
 
 <details><summary>Amendment history</summary>
 
 - Section 356: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 356 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 356(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 356(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 356(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 356(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 356(5): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 356(6): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22570,29 +22590,34 @@ The Education Council must register an applicant under [section 352](#DLM6526238
 
 #### 357 Cancellation of registration as teacher
 
-(1) The Education Council must cancel a person's registration if—
+(1) The Teaching Council must cancel a person's registration if—
 
-- (a) the Education Council is satisfied on reasonable grounds that the person no longer satisfies the requirements for registration as a teacher (as set out in [section 353](#DLM6526240)); or
-- (b) the Education Council is satisfied on reasonable grounds that the registration was effected by mistake or obtained by fraud; or
+- (a) the Teaching Council is satisfied on reasonable grounds that the person no longer satisfies the requirements for registration as a teacher (as set out in [section 353](#DLM6526240)); or
+- (b) the Teaching Council is satisfied on reasonable grounds that the registration was effected by mistake or obtained by fraud; or
 - (c) the Disciplinary Tribunal has ordered, under[section 404(1)(g)](#DLM6526352), that the registration be cancelled; or
 - (d) the Competence Authority has ordered, under [section 412(b)](#DLM6526370), that the registration be cancelled.
 
-(2) The Education Council may not cancel a person's registration under subsection (1)(a) or (b) without first—
+(2) The Teaching Council may not cancel a person's registration under subsection (1)(a) or (b) without first—
 
 - (a) taking all reasonable steps to ensure that the person is given notice of the reasons for the proposed cancellation; and
 - (b) giving the person a reasonable opportunity to make submissions and be heard, either in person or by counsel or other representative, on the proposed cancellation.
 
 (3) The fact that a person's registration has been cancelled does not prevent the person from again being registered.
 
-(4) The Education Council must take all reasonable steps to ensure that employers are informed of, and may make public on its Internet site, the name of every person whose registration is cancelled under this section.
+(4) The Teaching Council must take all reasonable steps to ensure that employers are informed of, and may make public on its Internet site, the name of every person whose registration is cancelled under this section.
 
 1989 No 80 [s 129](#DLM181308)
 
 <details><summary>Amendment history</summary>
 
 - Section 357: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 357(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 357(1)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 357(1)(b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 357(1)(c): amended, on 19 May 2017, by [section 143(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 357(1)(d): inserted, on 19 May 2017, by [section 143(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 357(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 357(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22600,28 +22625,31 @@ The Education Council must register an applicant under [section 352](#DLM6526238
 
 #### 358 Voluntary deregistration
 
-The Education Council must deregister a person if—
+The Teaching Council must deregister a person if—
 
-- (a) the Education Council receives a written request from the person seeking deregistration; and
-- (b) the Education Council is satisfied that the person is not the subject of an investigation under [Part 32](#DLM6526290).
+- (a) the Teaching Council receives a written request from the person seeking deregistration; and
+- (b) the Teaching Council is satisfied that the person is not the subject of an investigation under [Part 32](#DLM6526290).
 
 1989 No 80 [s 127A](#DLM181303)
 
 <details><summary>Amendment history</summary>
 
 - Section 358: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 358: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 358(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 358(b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526252"></a>
 
-#### 359 Education Council to keep register of people registered as teachers
+#### 359 Teaching Council to keep register of people registered as teachers
 
-(1) For the purposes of this Part, the Education Council must keep a register of people who are registered as teachers.
+(1) For the purposes of this Part, the Teaching Council must keep a register of people who are registered as teachers.
 
-(2) If the Education Council is satisfied that any of the information contained in the register is incorrect, the Education Council must ensure that the information is corrected.
+(2) If the Teaching Council is satisfied that any of the information contained in the register is incorrect, the Teaching Council must ensure that the information is corrected.
 
-(3) The Education Council may annotate the register following—
+(3) The Teaching Council may annotate the register following—
 
 - (a) an interim suspension under [section 402(2)](#DLM6526348); or
 - (b) an action by a disciplinary body under [section 401](#DLM6526346) or [404](#DLM6526352); or
@@ -22634,6 +22662,10 @@ The Education Council must deregister a person if—
 <details><summary>Amendment history</summary>
 
 - Section 359: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 359 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 359(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 359(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 359(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 359(3)(b): replaced, on 19 May 2017, by [section 144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 359(3)(c): inserted, on 19 May 2017, by [section 144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
@@ -22643,15 +22675,15 @@ The Education Council must deregister a person if—
 
 #### 360 Matching of register information and information about payment of teacher salaries at payrolled schools
 
-(1) The purpose of this section is to facilitate the exchange of information between the Ministry and the Education Council for the purposes of enabling—
+(1) The purpose of this section is to facilitate the exchange of information between the Ministry and the Teaching Council for the purposes of enabling—
 
-- (a) the Education Council, in regard to any person employed in a teaching position, to identify—
+- (a) the Teaching Council, in regard to any person employed in a teaching position, to identify—
   - (i) the person's employer; and
   - (ii) the person's registration status; and
   - (iii) the status and currency of the person’s practising certificate; and
 - (b) the Ministry, in regard to regular teachers and relieving teachers in receipt of salaries at payrolled schools, to identify their salary entitlement or eligibility (if any) for an allowance on the basis of their registration or practising certificate (if any).
 
-(2) For the purpose set out in subsection (1)(a), the Education Council may, in accordance with arrangements under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) previously agreed between the Secretary and the Education Council,—
+(2) For the purpose set out in subsection (1)(a), the Teaching Council may, in accordance with arrangements under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) previously agreed between the Secretary and the Teaching Council,—
 
 - (a) require the Secretary to supply all or any of the following information about all or any regular teachers and relieving teachers in receipt of salaries at payrolled schools:
   - (i) surname:
@@ -22665,9 +22697,9 @@ The Education Council must deregister a person if—
   - (ix) number of half-days employed in a teaching position in any calendar year; and
 - (b) compare the information supplied under paragraph (a) with the information contained in the register.
 
-(3) For the purpose set out in subsection (1)(b), the Secretary may, in accordance with arrangements under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) previously agreed between the Secretary and the Education Council,—
+(3) For the purpose set out in subsection (1)(b), the Secretary may, in accordance with arrangements under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) previously agreed between the Secretary and the Teaching Council,—
 
-- (a) require the Education Council to supply all or any of the following information in regard to all or any people registered as teachers:
+- (a) require the Teaching Council to supply all or any of the following information in regard to all or any people registered as teachers:
   - (i) surname:
   - (ii) first name:
   - (iii) date of birth:
@@ -22686,6 +22718,11 @@ The Education Council must deregister a person if—
 <details><summary>Amendment history</summary>
 
 - Section 360: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 360(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 360(1)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 360(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 360(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 360(3)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22693,13 +22730,13 @@ The Education Council must deregister a person if—
 
 #### 361 Practising certificates
 
-(1) Any person may apply to the Education Council, on a form provided by the Education Council, for a practising certificate.
+(1) Any person may apply to the Teaching Council, on a form provided by the Teaching Council, for a practising certificate.
 
-(2) The Education Council must issue a practising certificate to every applicant who—
+(2) The Teaching Council must issue a practising certificate to every applicant who—
 
 - (a) is registered as a teacher; and
 - (b) has had a satisfactory Police vet within the past 3 years; and
-- (c) meets the standards and criteria for the issue of practising certificates maintained by the Education Council under [section 382(1)(h)](#DLM6526306).
+- (c) meets the standards and criteria for the issue of practising certificates maintained by the Teaching Council under [section 382(1)(h)](#DLM6526306).
 
 (3) A teacher's practising certificate must show clearly that the teacher is registered.
 
@@ -22707,14 +22744,14 @@ The Education Council must deregister a person if—
 
 - (a) a practising certificate issued to a teacher who already holds a current practising certificate expires—
   - (i) on the third anniversary of the day on which the certificate already held expires; or
-  - (ii) at any earlier time that the Education Council specifies, by notice in the *Gazette*, in respect of all or any kinds of practising certificate:
+  - (ii) at any earlier time that the Teaching Council specifies, by notice in the *Gazette*, in respect of all or any kinds of practising certificate:
 - (b) a practising certificate issued to a teacher who does not already hold a current practising certificate expires—
   - (i) on the third anniversary of the day it is issued; or
-  - (ii) at any earlier time that the Education Council decides in accordance with the standards and criteria maintained under [section 382(1)(h)](#DLM6526306).
+  - (ii) at any earlier time that the Teaching Council decides in accordance with the standards and criteria maintained under [section 382(1)(h)](#DLM6526306).
 
 (5) A practising certificate expires when its holder's registration is cancelled.
 
-(6) If a teacher applies to renew his or her practising certificate, the Education Council may issue a renewed practising certificate only if it is satisfied that the teacher—
+(6) If a teacher applies to renew his or her practising certificate, the Teaching Council may issue a renewed practising certificate only if it is satisfied that the teacher—
 
 - (a) has satisfactory recent teaching experience; and
 - (b) has had a satisfactory Police vet within the past 3 years; and
@@ -22735,6 +22772,12 @@ The Education Council must deregister a person if—
 <details><summary>Amendment history</summary>
 
 - Section 361: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 361(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 361(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 361(2)(c): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 361(4)(a)(ii): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 361(4)(b)(ii): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 361(6): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22742,28 +22785,33 @@ The Education Council must deregister a person if—
 
 #### 362 Cancellation of practising certificate
 
-(1) The Education Council must cancel a person's practising certificate if—
+(1) The Teaching Council must cancel a person's practising certificate if—
 
-- (a) the Education Council is satisfied on reasonable grounds that the person no longer satisfies the requirements for holding a practising certificate (as set out in [section 361(2)](#DLM6526256)); or
-- (b) the Education Council is satisfied on reasonable grounds that the practising certificate was issued by mistake or obtained by fraud; or
+- (a) the Teaching Council is satisfied on reasonable grounds that the person no longer satisfies the requirements for holding a practising certificate (as set out in [section 361(2)](#DLM6526256)); or
+- (b) the Teaching Council is satisfied on reasonable grounds that the practising certificate was issued by mistake or obtained by fraud; or
 - (c) the Disciplinary Tribunal has ordered, under[section 404(1)(g)](#DLM6526352), that the practising certificate be cancelled; or
 - (d) the Competence Authority has ordered, under [section 412(b)](#DLM6526370), that the practising certificate be cancelled.
 
-(2) The Education Council may not cancel a person's practising certificate under subsection (1)(a) or (b) without first—
+(2) The Teaching Council may not cancel a person's practising certificate under subsection (1)(a) or (b) without first—
 
 - (a) taking all reasonable steps to ensure that the person is given notice of the reasons for the proposed cancellation; and
 - (b) giving the person a reasonable opportunity to make submissions and be heard, either in person or by counsel or other representative, on the proposed cancellation.
 
 (3) The fact that a person's practising certificate has been cancelled does not prevent the person from again holding a practising certificate.
 
-(4) The Education Council must take all reasonable steps to ensure that employers are informed of, and may make public on its Internet site, the name of every person whose practising certificate is cancelled under this section.
+(4) The Teaching Council must take all reasonable steps to ensure that employers are informed of, and may make public on its Internet site, the name of every person whose practising certificate is cancelled under this section.
 
 1989 No 80 [s 129](#DLM181308)
 
 <details><summary>Amendment history</summary>
 
 - Section 362: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 362(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 362(1)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 362(1)(b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 362(1)(d): amended, on 19 May 2017, by [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 362(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 362(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22771,9 +22819,9 @@ The Education Council must deregister a person if—
 
 #### 363 Determining whether employment satisfactorily completed
 
-(1) In determining whether a period of employment was satisfactorily completed by a person, the Education Council may take into account any relevant matters.
+(1) In determining whether a period of employment was satisfactorily completed by a person, the Teaching Council may take into account any relevant matters.
 
-(2) In determining whether a period of employment at a school, early childhood service, or other educational institution in New Zealand was satisfactorily completed by a person, the Education Council may take into account—
+(2) In determining whether a period of employment at a school, early childhood service, or other educational institution in New Zealand was satisfactorily completed by a person, the Teaching Council may take into account—
 
 - (a) the views of the professional leader of the school, early childhood service, or other educational institution; or
 - (b) if the person was the professional leader of a school, early childhood service, or other educational institution, the views of his or her employer.
@@ -22785,6 +22833,8 @@ The Education Council must deregister a person if—
 <details><summary>Amendment history</summary>
 
 - Section 363: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 363(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 363(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22792,7 +22842,7 @@ The Education Council must deregister a person if—
 
 #### 364 Fees and costs for registration and practising certificates
 
-(1) The Education Council may, by notice in the *Gazette*, fix fees for registration as a teacher or for the issue of practising certificates, and different fees may be fixed—
+(1) The Teaching Council may, by notice in the *Gazette*, fix fees for registration as a teacher or for the issue of practising certificates, and different fees may be fixed—
 
 - (a) in respect of registration effected in different circumstances; and
 - (b) for practising certificates of different kinds.
@@ -22800,22 +22850,28 @@ The Education Council must deregister a person if—
 (2) A notice under subsection (1)—
 
 - (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be published on a website maintained by the Education Council; and
+- (b) must be published on a website maintained by the Teaching Council; and
 - (c) must state where printed copies of it are available free.
 
-(3) The Education Council must make printed copies of every notice under subsection (1) that is in force available free at the place stated in it.
+(3) The Teaching Council must make printed copies of every notice under subsection (1) that is in force available free at the place stated in it.
 
-(4) Despite anything in this Act, the Education Council may refuse to register a person as a teacher or issue a practising certificate until the appropriate fee has been paid.
+(4) Despite anything in this Act, the Teaching Council may refuse to register a person as a teacher or issue a practising certificate until the appropriate fee has been paid.
 
-(5) If the Education Council cancels a teacher's registration, it may, by written notice to the teacher, require the teacher to pay the Education Council any reasonable costs specified in the notice that were incurred by the Education Council in dealing with the proposal to cancel the registration or with the cancellation itself.
+(5) If the Teaching Council cancels a teacher's registration, it may, by written notice to the teacher, require the teacher to pay the Teaching Council any reasonable costs specified in the notice that were incurred by the Teaching Council in dealing with the proposal to cancel the registration or with the cancellation itself.
 
-(6) The Education Council may recover from a teacher as a debt due to it costs required under subsection (5) to be paid to the Education Council by the teacher.
+(6) The Teaching Council may recover from a teacher as a debt due to it costs required under subsection (5) to be paid to the Teaching Council by the teacher.
 
 1989 No 80 [s 136](#DLM181370)
 
 <details><summary>Amendment history</summary>
 
 - Section 364: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 364(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 364(2)(b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 364(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 364(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 364(5): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 364(6): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22845,9 +22901,9 @@ The purpose of granting a limited authority to teach is to enable employers to h
 
 #### 366 Limited authority to teach
 
-(1) Any person may apply to the Education Council, on a form provided by it for the purpose, for a limited authority to teach.
+(1) Any person may apply to the Teaching Council, on a form provided by it for the purpose, for a limited authority to teach.
 
-(2) The Education Council must grant a limited authority to teach if it considers that the applicant is of a suitable disposition and—
+(2) The Teaching Council must grant a limited authority to teach if it considers that the applicant is of a suitable disposition and—
 
 - (a) the applicant has the skills and experience appropriate to advance the learning of a student or group of students; or
 - (b) the applicant has the skills that are in short supply.
@@ -22866,6 +22922,8 @@ The purpose of granting a limited authority to teach is to enable employers to h
 <details><summary>Amendment history</summary>
 
 - Section 366: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 366(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 366(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22873,31 +22931,37 @@ The purpose of granting a limited authority to teach is to enable employers to h
 
 #### 367 Cancellation of limited authority to teach
 
-(1) The Education Council must cancel a person's limited authority to teach if—
+(1) The Teaching Council must cancel a person's limited authority to teach if—
 
-- (a) the Education Council is satisfied on reasonable grounds that the person no longer satisfies the requirements for holding a limited authority to teach (as set out in [section 366(2)](#DLM6526268)); or
-- (b) the Education Council is satisfied on reasonable grounds that the authorisation was granted by mistake or obtained by fraud; or
+- (a) the Teaching Council is satisfied on reasonable grounds that the person no longer satisfies the requirements for holding a limited authority to teach (as set out in [section 366(2)](#DLM6526268)); or
+- (b) the Teaching Council is satisfied on reasonable grounds that the authorisation was granted by mistake or obtained by fraud; or
 - (c) the Disciplinary Tribunal has ordered, under[section 404(1)(g)](#DLM6526352), that the limited authority to teach be cancelled; or
 - (d) the Competence Authority has ordered, under [section 412(b)](#DLM6526370), that the limited authority to teach be cancelled.
 
-(2) The Education Council may not cancel a person's limited authority to teach under subsection (1)(a) or (b) without first—
+(2) The Teaching Council may not cancel a person's limited authority to teach under subsection (1)(a) or (b) without first—
 
 - (a) taking all reasonable steps to ensure that the person is given notice of the reasons for the proposed cancellation; and
 - (b) giving the person a reasonable opportunity to make submissions and be heard, either in person or by counsel or other representative, on the proposed cancellation.
 
 (3) The fact that a person's limited authority to teach has been cancelled does not prevent the person from again being given a limited authority to teach.
 
-(4) The Education Council must take all reasonable steps to ensure that employers are informed of, and may make public on its Internet site, the name of every person whose limited authority to teach is cancelled—
+(4) The Teaching Council must take all reasonable steps to ensure that employers are informed of, and may make public on its Internet site, the name of every person whose limited authority to teach is cancelled—
 
 - (a) under this section; or
-- (b) as a result of the Education Council refusing to grant a limited authority to teach on the ground that the person is not of good character or is not fit to hold a limited authority to teach.
+- (b) as a result of the Teaching Council refusing to grant a limited authority to teach on the ground that the person is not of good character or is not fit to hold a limited authority to teach.
 
 1989 No 80 [s 130G](#DLM181345)
 
 <details><summary>Amendment history</summary>
 
 - Section 367: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 367(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 367(1)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 367(1)(b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 367(1)(d): amended, on 19 May 2017, by [section 146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 367(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 367(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 367(4)(b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22905,7 +22969,7 @@ The purpose of granting a limited authority to teach is to enable employers to h
 
 #### 368 Determining character or fitness to hold limited authority to teach
 
-(1) In determining whether a person is of good character or is fit to hold a limited authority to teach, the Education Council—
+(1) In determining whether a person is of good character or is fit to hold a limited authority to teach, the Teaching Council—
 
 - (a) must take into account and give due weight to—
   - (i) any relevant skills and experience of the applicant; and
@@ -22913,15 +22977,18 @@ The purpose of granting a limited authority to teach is to enable employers to h
 - (b) if the applicant is currently employed as the professional leader of a school, early childhood service, or other educational institution, must take into account and give due weight to the views of his or her employer; and
 - (c) if the applicant is currently employed at a school, early childhood service, or other educational institution, but not as its professional leader, must take into account and give due weight to the views of the professional leader of the school, service, or institution.
 
-(2) For the purpose of determining whether a person is of good character and fit to hold a limited authority to teach, the Education Council must obtain a Police vet of the person.
+(2) For the purpose of determining whether a person is of good character and fit to hold a limited authority to teach, the Teaching Council must obtain a Police vet of the person.
 
-(3) Subsection (1) does not limit any other matters that the Education Council may take into account in determining good character and fitness to hold a limited authority to teach.
+(3) Subsection (1) does not limit any other matters that the Teaching Council may take into account in determining good character and fitness to hold a limited authority to teach.
 
 1989 No 80 [s 130C](#DLM181329)
 
 <details><summary>Amendment history</summary>
 
 - Section 368: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 368(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 368(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 368(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22929,7 +22996,7 @@ The purpose of granting a limited authority to teach is to enable employers to h
 
 #### 369 Appeals from decisions
 
-(1) Any person who is dissatisfied with all or any part of a decision of the Education Council under [section 368](#DLM6526272) (whether a decision to act or a decision to refuse to act) may, within 28 days of receiving notice of the decision from the Education Council or any longer period the court (on application made before or after the end of the period) allows, appeal against the decision to the District Court.
+(1) Any person who is dissatisfied with all or any part of a decision of the Teaching Council under [section 368](#DLM6526272) (whether a decision to act or a decision to refuse to act) may, within 28 days of receiving notice of the decision from the Teaching Council or any longer period the court (on application made before or after the end of the period) allows, appeal against the decision to the District Court.
 
 (2) [Section 356(2) to (6)](#DLM6526246) applies to every appeal under subsection (1) of this section as if it were an appeal under section 356(1).
 
@@ -22938,6 +23005,7 @@ The purpose of granting a limited authority to teach is to enable employers to h
 <details><summary>Amendment history</summary>
 
 - Section 369: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 369(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -22947,25 +23015,26 @@ The purpose of granting a limited authority to teach is to enable employers to h
 
 (1) Subject to subsection (2), a person's authorisation expires after 3 years.
 
-(2) Notwithstanding subsection (1), the Education Council may grant the authorisation for a period of less than 3 years.
+(2) Notwithstanding subsection (1), the Teaching Council may grant the authorisation for a period of less than 3 years.
 
 1989 No 80 [s 130E](#DLM181338)
 
 <details><summary>Amendment history</summary>
 
 - Section 370: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 370(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526278"></a>
 
-#### 371 Education Council to keep list of persons who have limited authority to teach
+#### 371 Teaching Council to keep list of persons who have limited authority to teach
 
-(1) For the purposes of this Part, the Education Council must keep a list of persons who have a limited authority to teach.
+(1) For the purposes of this Part, the Teaching Council must keep a list of persons who have a limited authority to teach.
 
-(2) If the Education Council is satisfied that any of the information contained in the list is incorrect, the Education Council must ensure that the information is corrected.
+(2) If the Teaching Council is satisfied that any of the information contained in the list is incorrect, the Teaching Council must ensure that the information is corrected.
 
-(3) The Education Council may annotate the list following—
+(3) The Teaching Council may annotate the list following—
 
 - (a) an interim suspension under [section 402(2)](#DLM6526348); or
 - (b) an action by a disciplinary body under [section 401](#DLM6526346) or [404](#DLM6526352); or
@@ -22978,6 +23047,10 @@ The purpose of granting a limited authority to teach is to enable employers to h
 <details><summary>Amendment history</summary>
 
 - Section 371: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 371 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 371(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 371(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 371(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 371(3)(b): replaced, on 19 May 2017, by [section 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 371(3)(c): inserted, on 19 May 2017, by [section 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
@@ -22987,27 +23060,33 @@ The purpose of granting a limited authority to teach is to enable employers to h
 
 #### 372 Fees and costs for granting limited authority to teach
 
-(1) The Education Council may, by notice in the *Gazette*, fix fees for the granting of a limited authority to teach.
+(1) The Teaching Council may, by notice in the *Gazette*, fix fees for the granting of a limited authority to teach.
 
 (2) A notice under subsection (1)—
 
 - (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be published on a website maintained by the Education Council; and
+- (b) must be published on a website maintained by the Teaching Council; and
 - (c) must state where printed copies of it are available free.
 
-(3) The Education Council must make printed copies of every notice under subsection (1) that is in force available free at the place stated in it.
+(3) The Teaching Council must make printed copies of every notice under subsection (1) that is in force available free at the place stated in it.
 
-(4) Despite anything in this Act, the Education Council may refuse to grant any person a limited authority to teach until the appropriate fee has been paid.
+(4) Despite anything in this Act, the Teaching Council may refuse to grant any person a limited authority to teach until the appropriate fee has been paid.
 
-(5) If the Education Council cancels a limited authority to teach, it may, by written notice to the person concerned, require the person to pay the Education Council any reasonable costs specified in the notice that were incurred by the Education Council in dealing with the proposal to cancel the authorisation or with the cancellation itself.
+(5) If the Teaching Council cancels a limited authority to teach, it may, by written notice to the person concerned, require the person to pay the Teaching Council any reasonable costs specified in the notice that were incurred by the Teaching Council in dealing with the proposal to cancel the authorisation or with the cancellation itself.
 
-(6) The Education Council may recover from any person as a debt due to it costs required by subsection (5) to be paid to the Education Council by that person.
+(6) The Teaching Council may recover from any person as a debt due to it costs required by subsection (5) to be paid to the Teaching Council by that person.
 
 1989 No 80 [s 130H](#DLM181349)
 
 <details><summary>Amendment history</summary>
 
 - Section 372: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 372(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 372(2)(b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 372(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 372(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 372(5): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 372(6): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23021,9 +23100,9 @@ The purpose of granting a limited authority to teach is to enable employers to h
 
 <a id="DLM6526284"></a>
 
-#### 373 Education Council may disclose certain information
+#### 373 Teaching Council may disclose certain information
 
-If the management of any registered early childhood centre that is not an early childhood education and care service asks the Education Council for information about any person who is a prospective employee, the Education Council may—
+If the management of any registered early childhood centre that is not an early childhood education and care service asks the Teaching Council for information about any person who is a prospective employee, the Teaching Council may—
 
 - (a) make any inquiry about that person that it might have made if that person had applied for registration as a teacher; and
 - (b) disclose to the management any information it holds or has obtained about that person.
@@ -23033,6 +23112,8 @@ If the management of any registered early childhood centre that is not an early 
 <details><summary>Amendment history</summary>
 
 - Section 373: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 373 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 373: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23042,7 +23123,7 @@ If the management of any registered early childhood centre that is not an early 
 
 (1) Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who—
 
-- (a) makes to the Education Council any statement as to any person's qualifications or experience that would amount to perjury if made on oath in judicial proceedings; or
+- (a) makes to the Teaching Council any statement as to any person's qualifications or experience that would amount to perjury if made on oath in judicial proceedings; or
 - (b) not being a registered teacher, uses, or permits to be used, in connection with the person's name or business, the words “registered teacher”, or any words or initials intended or likely to make any other person believe that the person is a registered teacher; or
 - (c) wilfully makes, or causes to be made, a false entry in or falsification of the register or a practising certificate; or
 - (d) falsely represents a document that is not a practising certificate to be a practising certificate; or
@@ -23051,11 +23132,11 @@ If the management of any registered early childhood centre that is not an early 
 - (g) being the employer of a person to whom [section 351(1)](#DLM6526234) applies, fails or refuses to ensure that the person does not carry out any of the duties of the teaching position in which he or she is employed; or
 - (h) being the employer of a person to whom [section 351(1)](#DLM6526234) applies, fails or refuses to take all reasonably practicable steps to ensure that the person does not undertake any activities that might bring him or her into contact with students enrolled at the school or, as the case may be, children who attend the service; or
 - (i) being a person to whom [section 351(1)](#DLM6526234) applies, carries out any of the duties of the teaching position in which he or she is employed; or
-- (j) being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of an employer (other than a sponsor) in a teaching position after the sum of the following periods is 20 half-days, or any greater number of half-days the Education Council has allowed that person (each being a half-day on which a school or an early childhood education and care service at which the person was then employed was open for instruction):
+- (j) being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of an employer (other than a sponsor) in a teaching position after the sum of the following periods is 20 half-days, or any greater number of half-days the Teaching Council has allowed that person (each being a half-day on which a school or an early childhood education and care service at which the person was then employed was open for instruction):
   - (i) the period or periods for which that person has already during that year been employed by the employer in a teaching position or teaching positions; and
   - (ii) any period or periods for which that person has already during that year been employed by any other employer in a teaching position or teaching positions; and
   - (iii) any period or periods for which that person has during that year been employed as a teacher by the employer at an early childhood education and care service; or
-- (k) being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of the employer at an early childhood education and care service as a teacher after the sum of the following periods is 20 half-days, or any greater number of half-days the Education Council has allowed that person (each being a half-day on which an early childhood education and care service or a school at which the person was then employed was open for instruction):
+- (k) being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of the employer at an early childhood education and care service as a teacher after the sum of the following periods is 20 half-days, or any greater number of half-days the Teaching Council has allowed that person (each being a half-day on which an early childhood education and care service or a school at which the person was then employed was open for instruction):
   - (i) the period or periods for which that person has already during that year been employed by the employer as a teacher; and
   - (ii) any period or periods for which that person has already during that year been employed by an employer at any other early childhood education and care service as a teacher; and
   - (iii) any period or periods for which that person has during that year been employed in a teaching position by the employer at a State school.
@@ -23067,6 +23148,9 @@ If the management of any registered early childhood centre that is not an early 
 <details><summary>Amendment history</summary>
 
 - Section 374: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 374(1)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 374(1)(j): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 374(1)(k): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23084,11 +23168,12 @@ This Part applies to any period of registration as a teacher under the [Educatio
 
 <a id="DLM6526290"></a>
 
-## Part 32 Education Council
+## Part 32 Teaching Council
 
 <details><summary>Amendment history</summary>
 
 - Part 32: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Part 32 heading: replaced, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23096,27 +23181,30 @@ This Part applies to any period of registration as a teacher under the [Educatio
 
 #### 376 Purpose of Part
 
-The purpose of this Part is to establish an Education Council.
+The purpose of this Part is to establish an Teaching Council.
 
 1989 No 80 [s 139AA](#DLM181708)
 
 <details><summary>Amendment history</summary>
 
 - Section 376: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 376: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526294"></a>
 
-#### 377 Purpose of Education Council
+#### 377 Purpose of Teaching Council
 
-The purpose of the Education Council is to ensure safe and high quality leadership, teaching, and learning for children and young people in early childhood, primary, secondary, and senior secondary schooling in English medium and Māori medium settings through raising the status of the profession.
+The purpose of the Teaching Council is to ensure safe and high quality leadership, teaching, and learning for children and young people in early childhood, primary, secondary, and senior secondary schooling in English medium and Māori medium settings through raising the status of the profession.
 
 1989 No 80 [s 139AA](#DLM181708)
 
 <details><summary>Amendment history</summary>
 
 - Section 377: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 377 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 377: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23146,7 +23234,7 @@ The purpose of the Education Council is to ensure safe and high quality leadersh
   - (i) adversely affects, or is likely to adversely affect, the well-being or learning of 1 or more students; or
   - (ii) reflects adversely on the teacher's fitness to be a teacher; or
   - (iii) may bring the teaching profession into disrepute; and
-- (b) that is of a character or severity that meets the Education Council's criteria for reporting serious misconduct
+- (b) that is of a character or severity that meets the Teaching Council’s criteria for reporting serious misconduct
 
 **teacher** includes—
 
@@ -23163,85 +23251,150 @@ The purpose of the Education Council is to ensure safe and high quality leadersh
 
 - Section 378: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 378(1) **Competence Authority**: inserted, on 19 May 2017, by [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 378(1) **serious misconduct** paragraph (b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
-### Education Council
+### Teaching Council
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Heading: replaced, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526300"></a>
 
-#### 379 Education Council of Aotearoa New Zealand established
+#### 379 Continuation and renaming of Council
 
-(1) The Education Council of Aotearoa New Zealand (the **Education Council**) is established.
+(1) The body called the Education Council of Aotearoa New Zealand—
 
-(2) The Education Council is a body corporate with perpetual succession and is capable of—
+- (a) is continued; and
+- (b) is renamed the Teaching Council of Aotearoa New Zealand.
+
+(2) The Teaching Council is a body corporate with perpetual succession and is capable of—
 
 - (a) holding real and personal property; and
 - (b) suing and being sued; and
 - (c) otherwise doing and suffering all that bodies corporate may lawfully do and suffer.
 
-(3) [Schedule 21](#DLM6526388) applies to the Education Council.
+(3) [Schedule 21](#DLM6526388) applies to the Teaching Council.
 
 1989 No 80 [s 139AC](#DLM181727)
 
 <details><summary>Amendment history</summary>
 
 - Section 379: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 379 heading: replaced, on 29 September 2018, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 379(1): replaced, on 29 September 2018, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 379(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 379(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526302"></a>
 
-#### 380 Composition of Education Council
+#### 380 Composition of Teaching Council
 
-(1) The Education Council must have 9 members appointed in accordance with [clause 1](#DLM6526390) of Schedule 21.
+(1) The Teaching Council comprises 13 members as follows:
 
-(2) The Minister must appoint 1 of the members appointed under subsection (1) as chairperson, and that person holds office for the period specified in [clause 5](#DLM6526394) of Schedule 21.
+- (a) 6 members appointed by the Minister in accordance with [clause 1](#DLM6526390) of Schedule 21:
+- (b) 7 elected members, being—
+  - (i) 1 teacher representing the early childhood education sector, elected by teachers from that sector; and
+  - (ii) 1 teacher representing the primary education sector, elected by teachers from that sector; and
+  - (iii) 1 teacher representing the secondary education sector, elected by teachers from that sector; and
+  - (iv) 1 teacher educator, elected by registered teachers working in the fields of initial and ongoing teacher education; and
+  - (v) 1 principal representing the primary education sector, elected by principals from that sector; and
+  - (vi) 1 principal representing the secondary education sector, elected by principals from that sector; and
+  - (vii) 1 early childhood education service leader, representing leadership in the early childhood education sector, elected by leaders from that sector.
 
-(3) The term of office of every member is up to 3 years and members may be reappointed for 2 more terms of up to 3 years each.
+(2) Each of the elected members must be a registered teacher holding a current practising certificate, except the teacher educator, who need not hold a current practising certificate but must—
 
-(4) Despite subsection (3),—
+- (a) be a registered teacher; and
+- (b) have 5 or more years of experience in the field of initial teacher education or ongoing teacher education, or both; and
+- (c) be currently working in one of those fields.
 
-- (a) to provide for the staggered turnover of members, the Minister may specify, when appointing members to hold office, different terms of office for members:
-- (b) every member continues in office until his or her successor comes into office.
+(3) The Minister must appoint one of the members appointed or elected under this section as chairperson.
 
-1989 No 80 [s 139AD](#DLM181730)
+(4) The elected members of the Teaching Council must be nominated and elected in accordance with rules made under [section 388](#DLM6526318).
+
+(5) However,—
+
+- (a) elections must be held at least 4 months before members take office; and
+- (b) the Teaching Council must provide confirmation of the election results to the Minister at least 3 months before members take office.
+
+(6) The electors specified in subsection (1)(b)(i), (ii), (iii), (v), and (vi) must be—
+
+- (a) registered teachers with current practising certificates; or
+- (b) currently authorised persons.
+
+(7) The electors specified in subsection (1)(b)(vii) must be early childhood education service leaders who are registered teachers with current practising certificates.
 
 <details><summary>Amendment history</summary>
 
-- Section 380: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 380: replaced, on 29 September 2018, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
+
+<a id="LMS94080"></a>
+
+#### 380A Term of office
+
+(1) The term of office of every member is 3 years and—
+
+- (a) an appointed member may be reappointed for 2 more terms; and
+- (b) an elected member may be re-elected for 2 more terms.
+
+(2) The term of office of all members—
+
+- (a) begins at the same time (when the term of office of their immediate predecessors expires); and
+- (b) ends at the same time (when their term of office expires).
+
+<details><summary>Amendment history</summary>
+
+- Section 380A: inserted, on 29 September 2018, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
+
+<a id="LMS94083"></a>
+
+#### 380B Removal of members
+
+(1) The Minister may remove an appointed member of the Teaching Council under [clause 3(1)](#DLM6526392) of Schedule 21.
+
+(2) The Minister may remove an elected member of the Teaching Council under [clause 3(1A)](#DLM6526392) of Schedule 21.
+
+<details><summary>Amendment history</summary>
+
+- Section 380B: inserted, on 29 September 2018, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526304"></a>
 
-#### 381 Duties of members of Education Council
+#### 381 Duties of members of Teaching Council
 
-The collective and individual duties of members of the Education Council are set out in [clauses 7](#DLM6526396) and [8](#DLM6526397) of Schedule 21.
+The collective and individual duties of members of the Teaching Council are set out in [clauses 7](#DLM6526396) and [8](#DLM6526397) of Schedule 21.
 
 <details><summary>Amendment history</summary>
 
 - Section 381: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 381 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 381: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526306"></a>
 
-#### 382 Functions of Education Council
+#### 382 Functions of Teaching Council
 
-(1) The functions of the Education Council are as follows:
+(1) The functions of the Teaching Council are as follows:
 
 - (a) to provide leadership to teachers and direction for the education profession:
 - (b) to enhance the status of teachers and education leaders:
 - (c) to identify and disseminate best practice in teaching and leadership and foster the education profession’s continued development in light of research, and evidence of changes in society and technology:
 - (d) to carry out the functions under [Part 31](#DLM6526226) relating to teacher registration:
-- (e) to establish and maintain any criteria for teacher registration under [Part 31](#DLM6526226) that the Education Council considers necessary or desirable:
+- (e) to establish and maintain any criteria for teacher registration under [Part 31](#DLM6526226) that the Teaching Council considers necessary or desirable:
 - (f) to establish and maintain standards for qualifications that lead to teacher registration:
 - (g) to conduct, in conjunction with quality assurance agencies, approvals of teacher education programmes:
 - (h) to establish and maintain—
@@ -23258,46 +23411,50 @@ The collective and individual duties of members of the Education Council are set
 
 (2) The functions specified in subsection (1)(e) and (h) must be performed as soon as practicable but no later than 2 years after the date of commencement of this section.
 
-(3) When performing its functions and exercising its powers, the Education Council must act in accordance with the rules of natural justice.
+(3) When performing its functions and exercising its powers, the Teaching Council must act in accordance with the rules of natural justice.
 
 1989 No 80 [s 139AE](#DLM181735)
 
 <details><summary>Amendment history</summary>
 
 - Section 382: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 382 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 382(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 382(1)(e): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 382(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526308"></a>
 
-#### 383 Powers of Education Council
+#### 383 Powers of Teaching Council
 
-(1) The Education Council may, by notice in the *Gazette*, fix fees for all or any of the following:
+(1) The Teaching Council may, by notice in the *Gazette*, fix fees for all or any of the following:
 
 - (a) any addition or alteration to a person's registration as a teacher:
 - (b) any addition or alteration to a person's limited authority to teach:
 - (c) any addition or alteration to a person's practising certificate:
-- (d) inspection of the register of registered teachers or any other register or any other documents kept by the Education Council that are open to inspection:
+- (d) inspection of the register of registered teachers or any other register or any other documents kept by the Teaching Council that are open to inspection:
 - (e) the supply of a copy of any entry in a register or other document referred to in paragraph (d):
 - (f) the provision of professional leadership:
 - (g) costs relating to the performance of disciplinary functions:
-- (h) any other matter for which this Act provides that the Education Council may charge fees.
+- (h) any other matter for which this Act provides that the Teaching Council may charge fees.
 
 (2) A notice under subsection (1)—
 
 - (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
-- (b) must be published on a website maintained by the Education Council; and
+- (b) must be published on a website maintained by the Teaching Council; and
 - (c) must state where printed copies of it are available free.
 
-(3) The Education Council must make printed copies of every notice under subsection (1) that is in force available free at the place stated in it.
+(3) The Teaching Council must make printed copies of every notice under subsection (1) that is in force available free at the place stated in it.
 
-(4) The Education Council may charge a fee for anything that it has fixed a fee for under subsection (1).
+(4) The Teaching Council may charge a fee for anything that it has fixed a fee for under subsection (1).
 
-(5) The Education Council may also charge for any goods or services it provides in accordance with its functions.
+(5) The Teaching Council may also charge for any goods or services it provides in accordance with its functions.
 
-(6) The Education Council may, by written notice to a governing body, require the governing body to give the Education Council, within a time specified in the notice, any information specified in the notice, and the governing body must within that time give the Education Council in writing all information so required that is reasonably necessary or desirable for the Education Council to have for the proper administration of this Part and [Part 31](#DLM6526226).
+(6) The Teaching Council may, by written notice to a governing body, require the governing body to give the Teaching Council, within a time specified in the notice, any information specified in the notice, and the governing body must within that time give the Teaching Council in writing all information so required that is reasonably necessary or desirable for the Teaching Council to have for the proper administration of this Part and [Part 31](#DLM6526226).
 
-(7) The Education Council has all other powers conferred by this Act or reasonably necessary to enable it to perform its functions.
+(7) The Teaching Council has all other powers conferred by this Act or reasonably necessary to enable it to perform its functions.
 
 (8) For the purposes of subsection (6), **governing body** means the board of any State school or the sponsor of any partnership school kura hourua or a service provider who operates any licensed early childhood service (within the meaning of [section 309](#DLM187091)) or any certificated playgroup or managers of any school registered under [section 35A](#DLM178265).
 
@@ -23306,6 +23463,16 @@ The collective and individual duties of members of the Education Council are set
 <details><summary>Amendment history</summary>
 
 - Section 383: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 383 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 383(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 383(1)(d): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 383(1)(h): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 383(2)(b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 383(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 383(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 383(5): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 383(6): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 383(7): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23313,15 +23480,17 @@ The collective and individual duties of members of the Education Council are set
 
 #### 384 Ministerial powers
 
-(1) For the purpose of ascertaining whether the Education Council is complying, or has complied, with the provisions of this Part and [Part 31](#DLM6526226), the Minister may commission an independent audit of the conduct of the Education Council’s functions.
+(1) For the purpose of ascertaining whether the Teaching Council is complying, or has complied, with the provisions of this Part and [Part 31](#DLM6526226), the Minister may commission an independent audit of the conduct of the Teaching Council’s functions.
 
-(2) The Minister may, by written notice to the Education Council, require the Education Council to provide to the Minister any financial, statistical, or other information, including information relating to the performance of the functions of the Education Council or any of its committees.
+(2) The Minister may, by written notice to the Teaching Council, require the Teaching Council to provide to the Minister any financial, statistical, or other information, including information relating to the performance of the functions of the Teaching Council or any of its committees.
 
 1989 No 80 [s 139AG](#DLM181743)
 
 <details><summary>Amendment history</summary>
 
 - Section 384: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 384(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 384(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23329,13 +23498,15 @@ The collective and individual duties of members of the Education Council are set
 
 #### 385 Reports
 
-(1) At least every 3 years, following consultation with teachers, the Government, and the public, the Education Council must publish a report setting out its strategic direction for the next 5 years.
+(1) At least every 3 years, following consultation with teachers, the Government, and the public, the Teaching Council must publish a report setting out its strategic direction for the next 5 years.
 
-(2) The Education Council must present to the House of Representatives an annual report on its operations, including, but not limited to, the audited financial statements of the Education Council.
+(2) The Teaching Council must present to the House of Representatives an annual report on its operations, including, but not limited to, the audited financial statements of the Teaching Council.
 
 <details><summary>Amendment history</summary>
 
 - Section 385: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 385(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 385(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23343,11 +23514,12 @@ The collective and individual duties of members of the Education Council are set
 
 #### 386 Advisory boards
 
-The Education Council may establish advisory boards for specific aspects of its operation or for particular issues as it sees fit.
+The Teaching Council may establish advisory boards for specific aspects of its operation or for particular issues as it sees fit.
 
 <details><summary>Amendment history</summary>
 
 - Section 386: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 386: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23355,23 +23527,23 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 387 Code of conduct
 
-(1) The Education Council must, as soon as practicable but not later than 2 years after the date of commencement of this section, establish and maintain a code of conduct for teachers.
+(1) The Teaching Council must, as soon as practicable but not later than 2 years after the date of commencement of this section, establish and maintain a code of conduct for teachers.
 
-(2) When preparing the code of conduct (and any amendments to it), the Education Council—
+(2) When preparing the code of conduct (and any amendments to it), the Teaching Council—
 
 - (a) must take all reasonable steps—
   - (i) to consult those who will be bound by it; and
   - (ii) to consult the State Services Commissioner; and
 - (b) must have regard to any relevant minimum standards of integrity and conduct or code of conduct that the State Services Commissioner sets or issues under [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
 
-(3) The code of conduct must be signed by the chairperson of the Education Council, and—
+(3) The code of conduct must be signed by the chairperson of the Teaching Council, and—
 
 - (a) notice of it must be given in the *Gazette*; and
 - (b) the notice must say where copies of the code may be obtained free of charge; and
 - (c) the notice must give the date on which the code comes into force, which must be a date on or after the date of the *Gazette* notice; and
-- (d) the Education Council must take all reasonable steps to ensure that those bound by the code are aware of its existence and are able to obtain copies of it, including (but not limited to) publishing the code on its Internet site.
+- (d) the Teaching Council must take all reasonable steps to ensure that those bound by the code are aware of its existence and are able to obtain copies of it, including (but not limited to) publishing the code on its Internet site.
 
-(4) The Education Council may amend the code of conduct, and every amendment—
+(4) The Teaching Council may amend the code of conduct, and every amendment—
 
 - (a) must be notified in the *Gazette*; and
 - (b) forms part of the code on the date specified in the notice as the date on which it will come into force.
@@ -23387,34 +23559,40 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 387: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 387(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 387(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 387(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 387(3)(d): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 387(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526318"></a>
 
-#### 388 Education Council to make rules
+#### 388 Teaching Council to make rules
 
-(1) The Education Council must, as soon as practicable, make rules providing for—
+(1) The Teaching Council must, as soon as practicable, make rules providing for—
 
+- (aaa) the conduct of elections for electing members to the Teaching Council, including the election process; and
 - (a) a Complaints Assessment Committee to—
   - (i) investigate complaints of misconduct about, and reports of convictions of, teachers; and
-  - (ii) carry out any other function, and exercise any power, given under this Act or delegated to it by the Education Council; and
+  - (ii) carry out any other function, and exercise any power, given under this Act or delegated to it by the Teaching Council; and
 - (b) a Disciplinary Tribunal to conduct hearings relating to misconduct by, and convictions of, individual teachers, and to exercise the powers given under this Act; and
 - (ba) a Competence Authority to consider reports and complaints about teacher competence and to exercise the powers given under this Act; and
 - (c) the practices and procedures of the disciplinary bodies and the Competence Authority; and
-- (d) the procedures of the Education Council for dealing with reports received under the mandatory reporting provisions in [sections 392 to 395](#DLM6526328) and [397](#DLM6526338); and
+- (d) the procedures of the Teaching Council for dealing with reports received under the mandatory reporting provisions in [sections 392 to 395](#DLM6526328) and [397](#DLM6526338); and
 - (e) the procedures relating to Police vetting, and in particular the rights of persons who are vetted.
 
-(2) The Education Council may make rules for any other purpose relating to the performance of its functions.
+(2) The Teaching Council may make rules for any other purpose relating to the performance of its functions.
 
-(3) When preparing rules (and any amendments to them), the Education Council must take all reasonable steps to consult with those affected by the rules.
+(3) When preparing rules (and any amendments to them), the Teaching Council must take all reasonable steps to consult with those affected by the rules.
 
 (4) When rules are made under this section,—
 
 - (a) notice of them must be given in the *Gazette*; and
 - (b) the notice must say where copies of the rules may be obtained free of charge; and
 - (c) the notice must give the date on which the rules come into force, which must be a date on or after the date of the *Gazette* notice; and
-- (d) the Education Council must take all reasonable steps to ensure that those affected by the rules are aware of their existence and are able to obtain copies of them.
+- (d) the Teaching Council must take all reasonable steps to ensure that those affected by the rules are aware of their existence and are able to obtain copies of them.
 
 (5) Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
@@ -23423,9 +23601,17 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 388: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 388 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 388(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 388(1): amended, on 19 May 2017, by [section 149(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 388(1)(aaa): inserted, on 29 September 2018, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 388(1)(a)(ii): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 388(1)(ba): inserted, on 19 May 2017, by [section 149(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 388(1)(c): amended, on 19 May 2017, by [section 149(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 388(1)(d): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 388(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 388(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 388(4)(d): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23433,9 +23619,9 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 389 Delegations
 
-(1) The Education Council may delegate any of its powers (other than this power of delegation), either generally or specifically, as it sees fit.
+(1) The Teaching Council may delegate any of its powers (other than this power of delegation), either generally or specifically, as it sees fit.
 
-(2) Despite subsection (1), the Education Council may not delegate its powers—
+(2) Despite subsection (1), the Teaching Council may not delegate its powers—
 
 - (a) to appoint a chief executive:
 - (b) to make rules:
@@ -23448,6 +23634,8 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 389: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 389(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 389(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23455,15 +23643,17 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 390 Chief executive and employees
 
-(1) The Education Council may appoint a chief executive and any other employees it thinks necessary for the efficient performance of its functions.
+(1) The Teaching Council may appoint a chief executive and any other employees it thinks necessary for the efficient performance of its functions.
 
-(2) No person appointed under subsection (1) may be a member of the Education Council.
+(2) No person appointed under subsection (1) may be a member of the Teaching Council.
 
 1989 No 80 [s 139AJB](#DLM181755)
 
 <details><summary>Amendment history</summary>
 
 - Section 390: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 390(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 390(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23471,19 +23661,22 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 391 Superannuation
 
-(1) Any person who, immediately before becoming an employee of the Education Council, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 or to the State Sector Retirement Savings Scheme is for the purpose of that Act treated as being employed in the Government service so long as he or she continues to be an employee of the Education Council.
+(1) Any person who, immediately before becoming an employee of the Teaching Council, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 or to the State Sector Retirement Savings Scheme is for the purpose of that Act treated as being employed in the Government service so long as he or she continues to be an employee of the Teaching Council.
 
-(2) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person's service as an employee of the Education Council were government service.
+(2) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person's service as an employee of the Teaching Council were government service.
 
 (3) Nothing in subsection (1) entitles a person to become a contributor to the Government Superannuation Fund or to the State Sector Retirement Savings Scheme if the person has ceased to be a contributor.
 
-(4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of the Education Council is the controlling authority.
+(4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of the Teaching Council is the controlling authority.
 
 1989 No 80 [s 139AJC](#DLM181757)
 
 <details><summary>Amendment history</summary>
 
 - Section 391: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 391(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 391(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 391(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23499,9 +23692,9 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 392 Mandatory reporting of dismissals and resignations
 
-(1) When an employer dismisses a teacher for any reason, the employer must immediately report the dismissal to the Education Council.
+(1) When an employer dismisses a teacher for any reason, the employer must immediately report the dismissal to the Teaching Council.
 
-(2) If, within the 12 months before the resignation of a teacher from a teaching position (including a fixed-term position) or the expiry of the term of a teacher’s fixed-term position, the teacher’s employer had advised the teacher that it was dissatisfied with, or intended to investigate, any aspect of the teacher’s conduct, or the teacher’s competence, the employer must, immediately after the resignation or expiry, report it to the Education Council.
+(2) If, within the 12 months before the resignation of a teacher from a teaching position (including a fixed-term position) or the expiry of the term of a teacher’s fixed-term position, the teacher’s employer had advised the teacher that it was dissatisfied with, or intended to investigate, any aspect of the teacher’s conduct, or the teacher’s competence, the employer must, immediately after the resignation or expiry, report it to the Teaching Council.
 
 (3) Every report under this section must be in writing and must include,—
 
@@ -23515,6 +23708,8 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 392: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 392(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 392(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23522,7 +23717,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 393 Mandatory reporting of complaints received about former employees
 
-(1) The former employer of a teacher must immediately report to the Education Council if, within 12 months after a teacher ceases to be employed by the employer, the employer receives a complaint about the teacher's conduct or competence while he or she was an employee.
+(1) The former employer of a teacher must immediately report to the Teaching Council if, within 12 months after a teacher ceases to be employed by the employer, the employer receives a complaint about the teacher's conduct or competence while he or she was an employee.
 
 (2) Every report under this section must be in writing, and must include,—
 
@@ -23535,6 +23730,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 393: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 393(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23542,7 +23738,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 394 Mandatory reporting of possible serious misconduct
 
-(1) The employer of a teacher must immediately report to the Education Council if it has reason to believe that the teacher has engaged in serious misconduct.
+(1) The employer of a teacher must immediately report to the Teaching Council if it has reason to believe that the teacher has engaged in serious misconduct.
 
 (2) Every report under this section must—
 
@@ -23555,6 +23751,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 394: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 394(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23562,7 +23759,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 395 Mandatory reporting of failure to reach required level of competence
 
-(1) The employer of a teacher must immediately report to the Education Council if it is satisfied that, despite undertaking competency procedures with the teacher, the teacher has not reached the required level of competence.
+(1) The employer of a teacher must immediately report to the Teaching Council if it is satisfied that, despite undertaking competency procedures with the teacher, the teacher has not reached the required level of competence.
 
 (2) Every report under this section must—
 
@@ -23575,6 +23772,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 395: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 395(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23582,15 +23780,17 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 396 Offence of failing to report
 
-(1) An employer or a former employer commits an offence and is liable on conviction to a fine not exceeding $25,000 if it fails without reasonable justification to report to the Education Council in relation to any matter of conduct as required under [section 392](#DLM6526328), [393](#DLM6526330), or [394](#DLM6526332).
+(1) An employer or a former employer commits an offence and is liable on conviction to a fine not exceeding $25,000 if it fails without reasonable justification to report to the Teaching Council in relation to any matter of conduct as required under [section 392](#DLM6526328), [393](#DLM6526330), or [394](#DLM6526332).
 
-(2) An employer or a former employer commits an offence and is liable on conviction to a fine not exceeding $5,000 if it fails without reasonable justification to report to the Education Council in relation to any matter of competence as required under [section 392](#DLM6526328), [393](#DLM6526330), or [395](#DLM6526334).
+(2) An employer or a former employer commits an offence and is liable on conviction to a fine not exceeding $5,000 if it fails without reasonable justification to report to the Teaching Council in relation to any matter of competence as required under [section 392](#DLM6526328), [393](#DLM6526330), or [395](#DLM6526334).
 
 1989 No 80 [s 139AO](#DLM181768)
 
 <details><summary>Amendment history</summary>
 
 - Section 396: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 396(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 396(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23598,19 +23798,23 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 397 Mandatory reporting of convictions
 
-(1) Every holder of a practising certificate and every authorised person who is convicted of an offence punishable by imprisonment for 3 months or more must, within 7 days of conviction, report the conviction to the Education Council.
+(1) Every holder of a practising certificate and every authorised person who is convicted of an offence punishable by imprisonment for 3 months or more must, within 7 days of conviction, report the conviction to the Teaching Council.
 
-(2) Failure to report a conviction to the Education Council in accordance with subsection (1) is misconduct that may give rise to disciplinary proceedings.
+(2) Failure to report a conviction to the Teaching Council in accordance with subsection (1) is misconduct that may give rise to disciplinary proceedings.
 
-(3) The Registrar of every court must, unless the court expressly orders otherwise, report to the Education Council when a person whom the Registrar believes to be, or to have been, a teacher is convicted of an offence punishable by imprisonment for 3 months or more.
+(3) The Registrar of every court must, unless the court expressly orders otherwise, report to the Teaching Council when a person whom the Registrar believes to be, or to have been, a teacher is convicted of an offence punishable by imprisonment for 3 months or more.
 
-(4) If the Registrar has reported a conviction to the Education Council under subsection (3), then, if that conviction is subsequently quashed, the Registrar must notify the Education Council of that fact.
+(4) If the Registrar has reported a conviction to the Teaching Council under subsection (3), then, if that conviction is subsequently quashed, the Registrar must notify the Teaching Council of that fact.
 
 1989 No 80 [s 139AP](#DLM181770)
 
 <details><summary>Amendment history</summary>
 
 - Section 397: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 397(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 397(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 397(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 397(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23630,7 +23834,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 (2) Both disciplinary bodies may operate in panels, and more than 1 panel of each body may operate at any one time.
 
-(3) The Disciplinary Tribunal must include at least 1 person who is selected from a list, prepared by the Minister after consultation with the Education Council, of people who are not teachers, employers, or members of an employing body.
+(3) The Disciplinary Tribunal must include at least 1 person who is selected from a list, prepared by the Minister after consultation with the Teaching Council, of people who are not teachers, employers, or members of an employing body.
 
 (4) The majority of members on the Disciplinary Tribunal, and on every panel of the Disciplinary Tribunal, must be registered teachers.
 
@@ -23648,6 +23852,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 398: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 398(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23655,9 +23860,9 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 399 Complaints about conduct
 
-(1) A person who wishes to make a complaint about the conduct of a teacher, including complaints about possible breaches of the code of conduct prepared by the Education Council under [section 387](#DLM6526316), must first make the complaint to the teacher's employer, unless one of the circumstances in subsection (2)(a) to (d) applies.
+(1) A person who wishes to make a complaint about the conduct of a teacher, including complaints about possible breaches of the code of conduct prepared by the Teaching Council under [section 387](#DLM6526316), must first make the complaint to the teacher's employer, unless one of the circumstances in subsection (2)(a) to (d) applies.
 
-(2) Any person (including a parent, employer, or member of the Education Council) may, at any time, make a written complaint to the Education Council about the conduct of a teacher—
+(2) Any person (including a parent, employer, or member of the Teaching Council) may, at any time, make a written complaint to the Teaching Council about the conduct of a teacher—
 
 - (a) if the complaint is about a teacher who is not currently employed by an employer; or
 - (b) if the complainant considers, on reasonable grounds, that the employer will not be able to deal with the complaint effectively because of an actual or perceived conflict of interest; or
@@ -23671,6 +23876,8 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 399: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 399(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 399(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23678,12 +23885,12 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 400 Complaints and reports relating to teacher conduct
 
-(1) The Education Council may refer to the Complaints Assessment Committee—
+(1) The Teaching Council may refer to the Complaints Assessment Committee—
 
 - (a) any report received by it under any of [sections 392 to 394](#DLM6526328) and [397](#DLM6526338) that relates to teacher conduct; and
 - (b) any complaint received by it under [section 399](#DLM6526342).
 
-(2) The Education Council may refer to the Complaints Assessment Committee any matters that relate to teacher conduct of its own motion as it sees fit.
+(2) The Teaching Council may refer to the Complaints Assessment Committee any matters that relate to teacher conduct of its own motion as it sees fit.
 
 (3) In relation to a complaint received under [section 399](#DLM6526342) from a person other than the current employer of the teacher concerned,—
 
@@ -23697,6 +23904,8 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 400: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 400(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 400(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23718,7 +23927,7 @@ The Education Council may establish advisory boards for specific aspects of its 
   - (ii) impose conditions on the teacher's practising certificate or authority, such as (without limitation) requiring the teacher to undergo supervision or professional development:
   - (iii) suspend the teacher's practising certificate or authority for a specified period, or until specified conditions are met:
   - (iv) annotate the register or the list of authorised persons in a specified manner:
-  - (v) direct the Education Council to impose conditions on any subsequent practising certificate issued to the teacher.
+  - (v) direct the Teaching Council to impose conditions on any subsequent practising certificate issued to the teacher.
 
 (3) The Complaints Assessment Committee may, at any time, refer a matter to the Disciplinary Tribunal for a hearing.
 
@@ -23733,6 +23942,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 401: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 401(2)(d)(v): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23804,18 +24014,21 @@ The Education Council may establish advisory boards for specific aspects of its 
 - (f) impose a fine on the teacher not exceeding $3,000:
 - (g) order that the teacher's registration or authority or practising certificate be cancelled:
 - (h) require any party to the hearing to pay costs to any other party:
-- (i) require any party to pay a sum to the Education Council in respect of the costs of conducting the hearing:
-- (j) direct the Education Council to impose conditions on any subsequent practising certificate issued to the teacher.
+- (i) require any party to pay a sum to the Teaching Council in respect of the costs of conducting the hearing:
+- (j) direct the Teaching Council to impose conditions on any subsequent practising certificate issued to the teacher.
 
 (2) Despite subsection (1), following a hearing that arises out of a report under [section 397](#DLM6526338) of the conviction of a teacher, the Disciplinary Tribunal may not do any of the things specified in subsection (1)(f), (h), or (i).
 
-(3) A fine imposed on a teacher under subsection (1)(f), and a sum ordered to be paid to the Education Council under subsection (1)(i), are recoverable as debts due to the Education Council.
+(3) A fine imposed on a teacher under subsection (1)(f), and a sum ordered to be paid to the Teaching Council under subsection (1)(i), are recoverable as debts due to the Teaching Council.
 
 1989 No 80 [s 139AW](#DLM181796)
 
 <details><summary>Amendment history</summary>
 
 - Section 404: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 404(1)(i): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 404(1)(j): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 404(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23825,7 +24038,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 (1) The Disciplinary Tribunal may—
 
-- (a) receive evidence on oath (and for that purpose an officer or employee of the Education Council may administer an oath); and
+- (a) receive evidence on oath (and for that purpose an officer or employee of the Teaching Council may administer an oath); and
 - (b) permit a person appearing as a witness before it to give evidence by written statement and verify that statement by oath.
 
 (2) A hearing before the Disciplinary Tribunal is a judicial proceeding for the purposes of [section 109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961 (which relates to punishment for perjury).
@@ -23847,6 +24060,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 405: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 405(1)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23861,13 +24075,14 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 (2) A requirement under subsection (1) must be in writing and signed by the chairperson of the Disciplinary Tribunal.
 
-(3) A person required to attend a hearing is entitled to be paid, by the party calling the person (or, if called on the volition of the Disciplinary Tribunal itself, by the Education Council), witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
+(3) A person required to attend a hearing is entitled to be paid, by the party calling the person (or, if called on the volition of the Disciplinary Tribunal itself, by the Teaching Council), witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
 
 1989 No 80 [s 139AY](#DLM182001)
 
 <details><summary>Amendment history</summary>
 
 - Section 406: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 406(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23922,7 +24137,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 (1) The teacher who is the subject of a decision by the Disciplinary Tribunal made under [section 402(2)](#DLM6526348) or [404](#DLM6526352) may appeal against that decision to the District Court.
 
-(2) The Complaints Assessment Committee may, with the leave of the Education Council, appeal to the District Court against a decision of the Disciplinary Tribunal made under [section 402(2)](#DLM6526348) or [404](#DLM6526352).
+(2) The Complaints Assessment Committee may, with the leave of the Teaching Council, appeal to the District Court against a decision of the Disciplinary Tribunal made under [section 402(2)](#DLM6526348) or [404](#DLM6526352).
 
 (3) An appeal under this section must be made within 28 days after receipt of written notice of the decision, or any longer period that the court allows.
 
@@ -23936,6 +24151,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 - Section 409 heading: amended, on 19 May 2017, by [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 409(1): amended, on 19 May 2017, by [section 150(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 - Section 409(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 409(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 409(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -23956,7 +24172,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 (2) The Competence Authority may operate in panels, and more than 1 panel may operate at any one time.
 
-(3) The Competence Authority must include at least 1 person who is selected from a list, prepared by the Minister after consultation with the Education Council, of people who are not teachers, employers, or members of an employing body.
+(3) The Competence Authority must include at least 1 person who is selected from a list, prepared by the Minister after consultation with the Teaching Council, of people who are not teachers, employers, or members of an employing body.
 
 (4) The majority of members on the Competence Authority, and on every panel of the Competence Authority, must hold practising certificates.
 
@@ -23976,6 +24192,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 <details><summary>Amendment history</summary>
 
 - Section 410AA: inserted, on 19 May 2017, by [section 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 410AA(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -23985,48 +24202,55 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 (1) A person who wishes to make a complaint about a teacher's competence must first make the complaint to the teacher's employer, unless one of the circumstances in subsection (2)(a) to (d) applies.
 
-(2) Any person (including a parent, an employer, or a member of the Education Council) may, at any time, make a written complaint to the Education Council about the competence of a teacher—
+(2) Any person (including a parent, an employer, or a member of the Teaching Council) may, at any time, make a written complaint to the Teaching Council about the competence of a teacher—
 
 - (a) if the complaint is about a teacher who is not currently employed by an employer; or
 - (b) if the complainant considers, on reasonable grounds, that the employer will not be able to deal with the complaint effectively because of an actual or perceived conflict of interest; or
 - (c) if the complaint has been made to the employer, but the complainant is not satisfied with the way in which the complaint is being, or was, dealt with; or
 - (d) in any other exceptional circumstance.
 
-(3) The Education Council may investigate any matters that relate to teacher competence of its own motion as it sees fit.
+(3) The Teaching Council may investigate any matters that relate to teacher competence of its own motion as it sees fit.
 
-(3A) The Education Council may, after any investigation it decides to make, refer to the Competence Authority a complaint or other matter that relates to competence for a decision as to whether the required level of competence has been attained.
+(3A) The Teaching Council may, after any investigation it decides to make, refer to the Competence Authority a complaint or other matter that relates to competence for a decision as to whether the required level of competence has been attained.
 
 (4) A complaint under this section by an employer or former employer must include a description of the competence issues leading to the complaint and the actions (if any) that the employer or former employer has undertaken in relation to them.
 
-(5) If the Education Council considers that a complaint under this section should first have been sent to the teacher's employer, it must refer it to the employer; and, in any other case, it must notify the employer (if the teacher is currently employed by an employer) that—
+(5) If the Teaching Council considers that a complaint under this section should first have been sent to the teacher's employer, it must refer it to the employer; and, in any other case, it must notify the employer (if the teacher is currently employed by an employer) that—
 
 - (a) it has received a complaint about the teacher's competence; or (as the case may be)
 - (b) it is investigating the teacher's competence of its own motion.
 
-(6) When the Education Council refers a complaint to an employer, the employer must report as required by the Education Council.
+(6) When the Teaching Council refers a complaint to an employer, the employer must report as required by the Teaching Council.
 
-(7) If the Education Council is satisfied that the employer has not responded, or has not been able to respond, to the complaint in a satisfactory way, the Education Council may investigate the complaint.
+(7) If the Teaching Council is satisfied that the employer has not responded, or has not been able to respond, to the complaint in a satisfactory way, the Teaching Council may investigate the complaint.
 
-(8) When a complaint about competence is made by a member of the Education Council, that member may not be involved in any investigation of the complaint.
+(8) When a complaint about competence is made by a member of the Teaching Council, that member may not be involved in any investigation of the complaint.
 
 1989 No 80 [s 139AZC](#DLM182014)
 
 <details><summary>Amendment history</summary>
 
 - Section 410: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 410(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 410(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 410(3A): inserted, on 19 May 2017, by [section 152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 410(3A): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 410(5): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 410(6): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 410(7): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 410(8): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526368"></a>
 
-#### 411 Investigation by Education Council of mandatory reports relating to competence and referral to Competence Authority for decision
+#### 411 Investigation by Teaching Council of mandatory reports relating to competence and referral to Competence Authority for decision
 
-(1AA) The Education Council may, after any investigation it decides to make, refer to the Competence Authority a report received by it under [section 392](#DLM6526328), [393](#DLM6526330), or [395](#DLM6526334) that relates to competence.
+(1AA) The Teaching Council may, after any investigation it decides to make, refer to the Competence Authority a report received by it under [section 392](#DLM6526328), [393](#DLM6526330), or [395](#DLM6526334) that relates to competence.
 
-(1) When investigating a report that relates to competence under [section 392](#DLM6526328), [393](#DLM6526330), or [395](#DLM6526334), the Education Council may require the teacher's employer or former employer to supply information in addition to the information supplied in the report, and in that case, the employer or former employer must supply it.
+(1) When investigating a report that relates to competence under [section 392](#DLM6526328), [393](#DLM6526330), or [395](#DLM6526334), the Teaching Council may require the teacher's employer or former employer to supply information in addition to the information supplied in the report, and in that case, the employer or former employer must supply it.
 
-(2) When a report that relates to competence is made under [section 392](#DLM6526328),[393](#DLM6526330), or [395](#DLM6526334) by a member of the Education Council, that member must not be involved in any investigation of the report.
+(2) When a report that relates to competence is made under [section 392](#DLM6526328),[393](#DLM6526330), or [395](#DLM6526334) by a member of the Teaching Council, that member must not be involved in any investigation of the report.
 
 1989 No 80 [s 139AZCA](#DLM3487620)
 
@@ -24034,8 +24258,12 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 - Section 411: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 411 heading: replaced, on 19 May 2017, by [section 153(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 411 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 411(1AA): inserted, on 19 May 2017, by [section 153(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 411(1AA): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 411(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 411(1): amended, on 19 May 2017, by [section 153(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 411(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 411(2): amended, on 19 May 2017, by [section 153(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
 
 </details>
@@ -24044,7 +24272,7 @@ The Education Council may establish advisory boards for specific aspects of its 
 
 #### 412 Powers of Competence Authority after finding required level of competence not attained
 
-Following any investigation of a complaint or other matter by the Education Council under [section 410](#DLM6526366), or of a report by the Education Council under [section 411](#DLM6526368), and referral to the Competence Authority, the Competence Authority may, if satisfied that a teacher has not attained the required level of competence,—
+Following any investigation of a complaint or other matter by the Teaching Council under [section 410](#DLM6526366), or of a report by the Teaching Council under [section 411](#DLM6526368), and referral to the Competence Authority, the Competence Authority may, if satisfied that a teacher has not attained the required level of competence,—
 
 - (a) do any 1 or more of the following:
   - (i) impose conditions on the teacher’s practising certificate or authority:
@@ -24052,12 +24280,15 @@ Following any investigation of a complaint or other matter by the Education Coun
     - (A) assessment of an impairment:
     - (B) assistance with an impairment:
   - (iii) annotate the register or the list of authorised persons in a specified manner, in relation to any action taken under subparagraph (i):
-  - (iv) direct the Education Council to impose conditions on any subsequent practising certificate or authority issued to the teacher; or
-- (b) order the Education Council to cancel the teacher’s registration, practising certificate, or authority.
+  - (iv) direct the Teaching Council to impose conditions on any subsequent practising certificate or authority issued to the teacher; or
+- (b) order the Teaching Council to cancel the teacher’s registration, practising certificate, or authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 412: replaced, on 19 May 2017, by [section 154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 412: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 412(a)(iv): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 412(b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -24087,18 +24318,18 @@ Following any investigation of a complaint or other matter by the Education Coun
 
 <a id="DLM6526374"></a>
 
-#### 413 Education Council must co-ordinate Police vetting
+#### 413 Teaching Council must co-ordinate Police vetting
 
-(1) The Education Council must establish a system for co-ordinating Police vetting, in relation to—
+(1) The Teaching Council must establish a system for co-ordinating Police vetting, in relation to—
 
 - (a) teacher registration and the issue of practising certificates; and
 - (b) the granting of authorities to teach.
 
 (2) A copy of the result of the Police vet of a person must be given to the person or body that requested it and the person who is the subject of the vet.
 
-(3) The Education Council must establish internal procedures for dealing with the Police vet requested for its own purposes that must, in particular,—
+(3) The Teaching Council must establish internal procedures for dealing with the Police vet requested for its own purposes that must, in particular,—
 
-- (a) identify the person or office holder within the Education Council to whom the results of the Police vet must be sent; and
+- (a) identify the person or office holder within the Teaching Council to whom the results of the Police vet must be sent; and
 - (b) ensure that strict confidentiality is observed for the Police vet.
 
 1989 No 80 [s 139AZD](#DLM182018)
@@ -24106,6 +24337,10 @@ Following any investigation of a complaint or other matter by the Education Coun
 <details><summary>Amendment history</summary>
 
 - Section 413: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 413 heading: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 413(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 413(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Section 413(3)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -25625,6 +25860,35 @@ The first statement of service performance to which [section 220(2C)](#DLM184698
 #### 11G Refund entitlements of domestic students (section 235)
 
 [Section 235(1A)](#DLM185743) applies in relation to domestic students who enrol for a programme or training scheme on or after the date that is 6 months after the commencement date.
+
+<a id="LMS94087"></a>
+
+## Part 5B Provisions relating to changes from Education Council to Teaching Council
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5B: inserted, on 29 September 2018, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
+
+<a id="LMS94086"></a>
+
+#### 11H Commencement of Teaching Council
+
+(1) The Education Council continues, and its members continue in office, until the members of the Teaching Council first take office.
+
+(2) The Education Council must hold the first elections for the elected members of the Teaching Council as soon as reasonably practicable, but no later than 9 months, after the commencement of this clause.
+
+(3) The Education Council must notify the Minister of the successful candidates as soon as reasonably practicable after the election is held.
+
+(4) The Minister must appoint the appointed members of the Teaching Council as soon as reasonably practicable after being notified, but no later than 12 months after the commencement of this clause.
+
+(5) The appointed and elected members of the Teaching Council take office at the same time on the earlier of the following dates:
+
+- (a) a date specified by the Governor-General by Order in Council:
+- (b) the date that is 12 months after the commencement of this clause.
+
+(6) [Section 380(5)](#DLM6526302) (as in force immediately after the commencement of this clause) does not apply to the election of members under this clause.
 
 <a id="DLM187629"></a>
 
@@ -27294,50 +27558,48 @@ For the purposes of [section 363](#DLM6526260), employment before the commenceme
 
 <a id="DLM6526388"></a>
 
-## Schedule 21 Governance provisions of Education Council
+## Schedule 21 Governance provisions of Teaching Council
 
 [ss 348](#DLM6526228), [379](#DLM6526300), [380](#DLM6526302), [381](#DLM6526304)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 21: inserted, on 1 July 2015, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Schedule 21 heading: amended, on 29 September 2018, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
 <a id="DLM6526390"></a>
 
-#### 1 Appointment as member
+#### 1 Ministerial appointment as member
 
-(1) The Minister must appoint all 9 members of the Education Council.
+(1) The members of the Teaching Council appointed by the Minister must be persons nominated after notification of the Teaching Council vacancy in the *Gazette* and consultation by the Minister undertaken in accordance with subclause (3).
 
-(2) At least 5 of the members must be people who are registered under [section 353](#DLM6526240), and hold a practising certificate under [section 361](#DLM6526256).
+(2) A *Gazette* notice must specify the appointment process and must list the criteria for appointment specified in subclauses (3) and (4).
 
-(3) At least 5 members must be appointed by the Minister from nominations received following notification of the Education Council vacancy in the *Gazette*.
+(3) At least one of the appointed members must be appointed after the Minister consults, as the Minister thinks fit, representatives of parent and community interest groups in relation to schools and early childhood education services.
 
-(4) The *Gazette* notice must specify the appointment process and must list the criteria for appointment specified in subclause (5).
+(4) When considering whether to appoint a member of the Teaching Council, the Minister must—
 
-(5) In making an appointment, the Minister must—
-
-- (a) have regard to the collective skills, experience, and knowledge making up the overall composition of the Education Council; and
-- (b) take into account each candidate's ability to carry out the duties of a member of the Education Council, including (but not limited to) the candidate's—
-  - (i) knowledge of education; and
-  - (ii) experience of governance; and
-  - (iii) leadership experience and skills; and
-  - (iv) financial skills; and
+- (a) take into account each candidate’s ability to carry out the duties of a member of the Teaching Council and represent the public interest; and
+- (b) have regard to the collective skills, experience, and knowledge making up the overall composition of the Teaching Council, including (but not limited to) the candidate’s knowledge and experience in any of the following areas:
+  - (i) education:
+  - (ii) governance:
+  - (iii) leadership experience and skills:
+  - (iv) financial skills:
   - (v) understanding of the partnership principles of the Treaty of Waitangi.
 
-(6) The Minister must appoint each member by written notice to the member.
+<details><summary>Amendment history</summary>
 
-(7) The notice of appointment must state—
+- Schedule 21 clause 1: replaced, on 29 September 2018, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
-- (a) the date on which the appointment takes effect; and
-- (b) the term for which the member is appointed.
+</details>
 
 <a id="DLM6526391"></a>
 
 #### 2 Disqualification from office
 
-The following persons are disqualified from being members:
+(1) The following persons are disqualified from being members:
 
 - (a) a person who is an undischarged bankrupt:
 - (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under any enactment other than this Act:
@@ -27346,15 +27608,31 @@ The following persons are disqualified from being members:
   - (i) competence to manage his or her own affairs in relation to his or her property; or
   - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care and welfare:
 - (e) a person who has been convicted of an offence punishable by imprisonment for a term of 2 years or more, or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon, served the sentence, or otherwise suffered the penalty imposed on the person:
-- (f) a member of Parliament.
+- (f) a member of Parliament:
+- (g) an elected member of the Teaching Council—
+  - (i) who ceases to be registered as a teacher; or
+  - (ii) who ceases to hold a current practising certificate; or
+  - (iii) whose registration as a teacher is suspended; or
+  - (iv) whose practising certificate is suspended.
+
+(2) Subclause (1)(g)(ii) and (iv) do not apply to teacher educators.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 2(1)(g): inserted, on 29 September 2018, by [section 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 2(2): inserted, on 29 September 2018, by [section 9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
 
 <a id="DLM6526392"></a>
 
 #### 3 Removal from office
 
-(1) The Minister may revoke the appointment of a member of the Education Council at any time for just cause.
+(1) The Minister may revoke the appointment of a member of the Teaching Council at any time for just cause.
 
-(2) The revocation must be made by written notice to the member with a copy to the Education Council.
+(1A) The Minister may, after consulting the Teaching Council, remove an elected member of the Teaching Council for just cause.
+
+(2) The revocation or removal must be made by written notice to the member with a copy to the Teaching Council.
 
 (3) The written notice must state—
 
@@ -27373,25 +27651,75 @@ The following persons are disqualified from being members:
 - (a) the principles of natural justice; and
 - (b) a proper consideration of the matter.
 
-(6) A Judge may be removed as a member in accordance with the removal provisions of this Act for a breach of the Education Council’s collective duties, but only if all of the other members are being removed for the same breach at the same time (and the removal does not affect his or her tenure as a Judge).
+(6) A Judge may be removed as a member in accordance with the removal provisions of this Act for a breach of the Teaching Council’s collective duties, but only if all of the other members are being removed for the same breach at the same time (and the removal does not affect his or her tenure as a Judge).
 
-(7) A member of the Education Council is not entitled to any compensation or other payment or benefit relating to his or her ceasing, for any reason, to hold office as a member.
+(7) A member of the Teaching Council is not entitled to any compensation or other payment or benefit relating to his or her ceasing, for any reason, to hold office as a member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 3(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 3(1A): inserted, on 29 September 2018, by [section 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 3(2): amended, on 29 September 2018, by [section 9(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 3(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 3(6): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 3(7): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
 
 <a id="DLM6526393"></a>
 
 #### 4 Continuation in office
 
-(1) Each member of the Education Council continues in office (unless he or she ceases to hold office under subclause (4)) until a successor is appointed.
+(1) Each member of the Teaching Council continues in office (unless he or she ceases to hold office under subclause (4)) until a successor is appointed or elected.
 
-(2) A member may resign from office by written notice to the Minister (with a copy to the Education Council) signed by the member.
+(2) A member may resign from office by written notice to the Minister (with a copy to the Teaching Council) signed by the member.
 
 (3) The resignation is effective on receipt by the Minister of the notice or at any later time specified in the notice.
 
-(4) A member of the Education Council ceases to hold office if he or she—
+(4) A member of the Teaching Council ceases to hold office if he or she—
 
 - (a) resigns; or
 - (b) is removed from office; or
 - (c) becomes disqualified from being a member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 4(1): amended, on 29 September 2018, by [section 9(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 4(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 4(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 4(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
+
+<a id="LMS94325"></a>
+
+#### 4A Extraordinary vacancies
+
+(1) An extraordinary vacancy occurs when a member dies or ceases to hold office.
+
+(2) If an extraordinary vacancy occurs within 6 months of the expiry of the vacating member’s term,—
+
+- (a) the Minister, in the case of an appointed member, may—
+  - (i) appoint a replacement; or
+  - (ii) leave the vacancy open:
+- (b) the Teaching Council, in the case of an elected member, may—
+  - (i) appoint a replacement; or
+  - (ii) leave the vacancy open.
+
+(3) If an extraordinary vacancy occurs more than 6 months before the expiry of the vacating member’s term,—
+
+- (a) the Minister, in the case of an appointed member, must appoint a replacement:
+- (b) the Teaching Council, in the case of an elected member, must—
+  - (i) appoint a replacement; or
+  - (ii) hold an election for a replacement.
+
+(4) A person appointed or elected to fill an extraordinary vacancy holds office only for the remainder of the vacating member’s term.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 4A: inserted, on 29 September 2018, by [section 9(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
 
 <a id="DLM6526394"></a>
 
@@ -27408,63 +27736,104 @@ The following persons are disqualified from being members:
 
 (3) A person may be reappointed as chairperson for a further term.
 
-(4) The chairperson may, without resigning as a member, resign from that office by written notice to the Minister (with a copy to the Education Council).
+(4) The chairperson may, without resigning as a member, resign from that office by written notice to the Minister (with a copy to the Teaching Council).
 
 (5) The notice of resignation must state the date on which the resignation takes effect.
 
-(6) The Minister may, after consultation with the person concerned, remove a chairperson of the Education Council from that office by written notice to the person (with a copy to the Education Council).
+(6) The Minister may, after consultation with the person concerned, remove a chairperson of the Teaching Council from that office by written notice to the person (with a copy to the Teaching Council).
 
 (7) The notice of removal must state the date on which the removal takes effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 5(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 5(6): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
 
 <a id="DLM6526395"></a>
 
 #### 6 Administrative provisions
 
-(1) The powers of the Education Council are not affected by any vacancy in its members.
+(1) The powers of the Teaching Council are not affected by any vacancy in its members.
 
-(2) The Education Council may appoint committees to advise it on any matters relating to the Education Council’s functions and powers.
+(2) The Teaching Council may appoint committees to advise it on any matters relating to the Teaching Council’s functions and powers.
 
 (3) All questions arising at any meeting must be decided by a majority of those members present with the chairperson having a casting vote.
 
 (4) Except as otherwise provided under this or another Act, the members may regulate their own procedure.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 6(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 6(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
+
 <a id="DLM6526396"></a>
 
 #### 7 Collective duties
 
-(1) The Education Council must act in a manner consistent with its functions, duties, and powers.
+(1) The Teaching Council must act in a manner consistent with its functions, duties, and powers.
 
-(2) The Education Council must ensure that it performs or exercises its functions, duties, and powers efficiently and effectively.
+(2) The Teaching Council must ensure that it performs or exercises its functions, duties, and powers efficiently and effectively.
 
-(3) The Education Council must ensure that it operates in a financially responsible manner and, for this purpose, that it prudently manages its assets and liabilities.
+(3) The Teaching Council must ensure that it operates in a financially responsible manner and, for this purpose, that it prudently manages its assets and liabilities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 7(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 7(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 7(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
 
 <a id="DLM6526397"></a>
 
 #### 8 Individual duties
 
-(1) A member of the Education Council must not contravene, or cause the contravention of, or agree to the Education Council contravening, this Act.
+(1) A member of the Teaching Council must not contravene, or cause the contravention of, or agree to the Teaching Council contravening, this Act.
 
-(2) A member of the Education Council must, when acting as a member, act with honesty and integrity.
+(2) A member of the Teaching Council must, when acting as a member, act with honesty and integrity.
 
-(3) A member of the Education Council must, when acting as a member, act in good faith and not pursue his or her own interests at the expense of the Education Council's interests.
+(3) A member of the Teaching Council must, when acting as a member, act in good faith and not pursue his or her own interests at the expense of the Teaching Council’s interests.
 
-(4) A member of the Education Council must, when acting as a member, exercise the care, diligence, and skill that a reasonable person would exercise in the same circumstances, taking into account (without limitation)—
+(4) A member of the Teaching Council must, when acting as a member, exercise the care, diligence, and skill that a reasonable person would exercise in the same circumstances, taking into account (without limitation)—
 
-- (a) the nature of the Education Council; and
+- (a) the nature of the Teaching Council; and
 - (b) the nature of the action; and
 - (c) the position of the member and the nature of the responsibilities undertaken by him or her.
 
-(5) A member of the Education Council who has information in his or her capacity as a member that would not otherwise be available to him or her must not disclose that information to any person, or make use of, or act on, that information, except—
+(5) A member of the Teaching Council who has information in his or her capacity as a member that would not otherwise be available to him or her must not disclose that information to any person, or make use of, or act on, that information, except—
 
-- (a) in the performance of the Education Council's functions; or
+- (a) in the performance of the Teaching Council’s functions; or
 - (b) as required or permitted by law; or
-- (c) when the member is first authorised to do so by the Education Council and the disclosure, use, or act in question will not, or will be unlikely to, prejudice the Education Council.
+- (c) when the member is first authorised to do so by the Teaching Council and the disclosure, use, or act in question will not, or will be unlikely to, prejudice the Teaching Council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 8(1): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 8(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 8(3): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 8(4): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 8(4)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 8(5): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 8(5)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 8(5)(c): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
 
 <a id="DLM6526398"></a>
 
 #### 9 Members not personally liable
 
-No member of the Education Council is personally liable for any act done or omitted to be done by the body or any loss to the Education Council arising out of any act done or omitted to be done by the member if the act or omission was (so far as the member’s involvement is concerned) in good faith and in pursuance or intended pursuance of the functions of the Education Council.
+No member of the Teaching Council is personally liable for any act done or omitted to be done by the body or any loss to the Teaching Council arising out of any act done or omitted to be done by the member if the act or omission was (so far as the member’s involvement is concerned) in good faith and in pursuance or intended pursuance of the functions of the Teaching Council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 9: amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
 
 <a id="DLM6526399"></a>
 
@@ -27478,7 +27847,7 @@ No member of the Education Council is personally liable for any act done or omit
 - (d) is a partner, director, officer, board member, or trustee of a person who may have a financial interest in a person to whom the matter relates; or
 - (e) is otherwise directly or indirectly interested in the matter.
 
-(2) A member who is interested in a matter relating to the Education Council must disclose to the Education Council details of the interest as soon as practicable after the member becomes aware that he or she is interested.
+(2) A member who is interested in a matter relating to the Teaching Council must disclose to the Teaching Council details of the interest as soon as practicable after the member becomes aware that he or she is interested.
 
 (3) The details that must be disclosed are—
 
@@ -27487,13 +27856,22 @@ No member of the Education Council is personally liable for any act done or omit
 
 (4) A member who is interested in a matter—
 
-- (a) must not vote or take part in any discussion or decision of the board or any committee relating to the matter, or otherwise participate in any activity of the Education Council that relates to the matter; and
+- (a) must not vote or take part in any discussion or decision of the board or any committee relating to the matter, or otherwise participate in any activity of the Teaching Council that relates to the matter; and
 - (b) must not sign any document relating to the entry into a transaction or the initiation of the matter.
 
 (5) In this clause, **matter** means—
 
-- (a) the Education Council's performance of its functions or exercise of its powers; or
-- (b) an arrangement, agreement, or contract made or entered into, or proposed to be entered into, by the Education Council.
+- (a) the Teaching Council’s performance of its functions or exercise of its powers; or
+- (b) an arrangement, agreement, or contract made or entered into, or proposed to be entered into, by the Teaching Council.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 10(2): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 10(4)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 10(5)(a): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Schedule 21 clause 10(5)(b): amended, on 29 September 2018, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+
+</details>
 
 **Education Amendment Act (No 4) 1991**
 
@@ -28733,6 +29111,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) (2018 No 35)
 
 [Education (Tertiary Education and Other Matters) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) (2018 No 6)
 
