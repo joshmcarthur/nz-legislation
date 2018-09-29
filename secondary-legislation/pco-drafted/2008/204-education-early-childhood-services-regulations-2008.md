@@ -10,9 +10,9 @@ gazetted: "2008-07-10"
 
 # Education (Early Childhood Services) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/204/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 29 September 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Education.
 
-Pursuant to [section 317](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 317](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -110,7 +110,7 @@ In these regulations, unless the context otherwise requires,—
 
 **recognised qualification** means,—
 
-- (a) in relation to a licensed service that is teacher led, an early childhood teaching qualification recognised by the Education Council of Aotearoa New Zealand for registration purposes:
+- (a) in relation to a licensed service that is teacher led, an early childhood teaching qualification recognised by the Teaching Council of Aotearoa New Zealand for registration purposes:
 - (b) in relation to any other licensed service or any other licensed service of a kind specified by the Secretary, a qualification held by an adult providing education and care as part of that service which is recognised by the Secretary as a qualification for this purpose by notice in the *Gazette*
 
 **Secretary** has the same meaning as in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
@@ -128,7 +128,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **person responsible** paragraph (b): amended, on 1 July 2011, by [regulation 4(1)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 3 **person responsible** paragraph (b)(i): amended, on 1 July 2011, by [regulation 4(2)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
 - Regulation 3 **person responsible** paragraph (b)(ii): amended, on 1 July 2011, by [regulation 4(3)](../2011/198-education-early-childhood-services-amendment-regulations-2011.md#DLM3773552) of the Education (Early Childhood Services) Amendment Regulations 2011 (SR 2011/198).
-- Regulation 3 **recognised qualification** paragraph (a): amended, on 1 July 2015, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Regulation 3 **recognised qualification** paragraph (a): amended, on 29 September 2018, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Regulation 3 **supervisor**: revoked, on 1 February 2009, by [regulation 4(1)](../2009/5-education-early-childhood-services-amendment-regulations-2009.md#DLM1808307) of the Education (Early Childhood Services) Amendment Regulations 2009 (SR 2009/5).
 
 </details>
@@ -1524,11 +1524,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Education (Update) Amendment Act 2017 (2017 No 20): [section 160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
-
-Education Amendment Act 2015 (2015 No 1): [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
