@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Education (Registration of Early Childhood Services Teachers) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/236/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/236-education-registration-of-early-childhood-services-teachers-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/236/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 29 September 2018
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Education.
 
-Pursuant to [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001, Her Excellency the Governor-General, acting on the recommendation of the Minister of Education and on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the [Education Standards Act 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md), Her Excellency the Governor-General, acting on the recommendation of the Minister of Education and on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -151,7 +151,7 @@ In relation to a declared early childhood service (other than a declared early c
 
 - (a) was appointed to that position, whether before or after the commencement of these regulations, but not later than 31 December 2004; and
 - (b) held, on 4 December 2000, an early childhood teaching qualification that was recognised by the Ministry of Education or the New Zealand Qualifications Authority as equivalent to a Diploma of Teaching; and
-- (c) does not hold, as at the close of 31 December 2004, a qualification recognised by the Education Council of Aotearoa New Zealand for the purposes of registration under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+- (c) does not hold, as at the close of 31 December 2004, a qualification recognised by the Teaching Council of Aotearoa New Zealand for the purposes of registration under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 (2) The time at which this regulation ceases to apply to a declared early childhood service is the earlier of—
 
@@ -165,7 +165,7 @@ In relation to a declared early childhood service (other than a declared early c
 
 <details><summary>Amendment history</summary>
 
-- Regulation 9(1)(c): amended, on 1 July 2015, by [section 49(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Regulation 9(1)(c): amended, on 29 September 2018, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
 
@@ -206,6 +206,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Education Amendment Act 2015 (2015 No 1): [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md)
+Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
 
 Education Amendment Act 2006 (2006 No 19): [sections 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md), [60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
