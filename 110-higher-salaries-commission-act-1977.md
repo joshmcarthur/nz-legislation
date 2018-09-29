@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 29 September 2018
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -321,6 +321,11 @@ There shall from time to time be appointed by the chief executive of the Departm
 
 (2B) For the avoidance of doubt, it is hereby declared that the Crown's liability to any retirement scheme to which a member referred to in subsection (1)(ba) chooses to contribute shall be limited to payment of such subsidy as may be determined pursuant to subsection (2A).
 
+(2C) The Authority may not make a determination under subsection (1)(b) or (ba) on or after the commencement of the [Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75379) that changes—
+
+- (a) the maximum amount payable by way of superannuation subsidy in respect of a member of Parliament in the period from 1 July 2018 to 30 June 2019; or
+- (b) the contribution that the member must make to the retirement scheme in the period from 1 July 2018 to 30 June 2019 in order to be entitled to any of the subsidy.
+
 (2C) *\[Repealed\]*
 
 (3) Except as provided in this Act, where the remuneration due to any person is fixed under this Act, no amount in excess of the remuneration so fixed for the time being shall be granted to any person on account of that remuneration.
@@ -349,6 +354,7 @@ There shall from time to time be appointed by the chief executive of the Departm
 - Section 12(2AB): inserted, on 16 December 2013, by [section 60(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 12(2B): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
 - Section 12(2B): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 12(2C): inserted, on 29 September 2018, by [section 4](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75687) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37).
 - Section 12(2C): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -769,6 +775,8 @@ where—
 - (b) in the case of the allowances of members of Parliament, at intervals of not more than 3 years; and
 - (c) in any other case, at intervals of not more than 3 years.
 
+(6) Despite subsection (5), no determination may be issued in respect of the salaries or allowances of members of Parliament for the period from 1 July 2018 to 30 June 2019.
+
 <details><summary>Amendment history</summary>
 
 - Section 19: replaced, on 1 April 1988, by section 8(1) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
@@ -777,6 +785,7 @@ where—
 - Section 19(4): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4)(c): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(5): replaced, on 20 March 2015, by [section 8](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412223) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5).
+- Section 19(6): inserted, on 29 September 2018, by [section 5](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75388) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37).
 
 </details>
 
@@ -1076,6 +1085,22 @@ The Civil List Amendment Act (No 2) 1970 is hereby repealed.
 (3) For the purposes of [section 18B(2)](#DLM6417108), the salary rates for the previous 12-month period (as defined in that section) are those in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) of the Parliamentary Salaries and Allowances Determination 2013.
 
 (4) To avoid doubt, the determination required by subclause (1) may be made before or after 30 June 2015 and with effect for the period described in subclause (1), despite the expiry date specified in [clause 2(1)(b)](#DLM6417125) and the requirement in [section 19(2)](#DLM16167) that a determination must continue in force at least until the close of its expiry date.
+
+<a id="LMS94933"></a>
+
+## Part 2 Provisions relating to Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 29 September 2018, by [section 6](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75389) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37).
+
+</details>
+
+<a id="LMS94932"></a>
+
+#### 5 Parliamentary Salaries and Allowances Determination 2017 has effect for period 1 July 2018 to 30 June 2019
+
+The [Parliamentary Salaries and Allowances Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/262-parliamentary-salaries-and-allowances-determination-2017.md) continues to apply as if the expiry date specified in [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/262-parliamentary-salaries-and-allowances-determination-2017.md) of the determination were 30 June 2019.
 
 <a id="DLM16430"></a>
 
@@ -1380,6 +1405,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37): [Part 1](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75390)
 
 Statutes Amendment Act 2018 (2018 No 27): [section 29](../2018/27-statutes-amendment-act-2018.md#DLM7227085)
 
