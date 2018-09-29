@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 29 September 2018
 
 **Assent:** 20 December 1994
 
@@ -6363,9 +6363,9 @@ A person that uses the AIM method as described in [section RC 5(5B)](../2007/97-
 
 (6B) For the purposes of subsection (1), other emoluments—
 
-- (a) includes a benefit that an employee receives under [section CE 2(2) or (4)](../2007/97-income-tax-act-2007.md#DLM1512781) of the Income Tax Act 2007 in relation to which the employer has not made an election under [section RD 7B](../2007/97-income-tax-act-2007.md#DLM7269557) of that Act to withhold an amount of income tax:
+- (a) includes a benefit that an employee receives under [section CE 1(1)(d)](../2007/97-income-tax-act-2007.md#DLM1512779) of the Income Tax Act 2007 in relation to which the employer has not made an election under [section RD 7B](../2007/97-income-tax-act-2007.md#DLM7269557) of that Act to withhold an amount of income tax:
 - (b) does not include—
-  - (i) a benefit under a share purchase agreement received by a former employee:
+  - (i) a benefit under a employee share scheme received by a former employee:
   - (ii) a benefit arising under a share purchase scheme approved by the Commissioner on meeting the criteria set out in [sections DC 13](../2007/97-income-tax-act-2007.md#DLM1513791) and [DC 14](../2007/97-income-tax-act-2007.md#DLM1513793) of that Act.
 
 (7) In this section, **employee** includes any person who receives or is entitled to receive a payment that would, but for [section RD 3B](../2007/97-income-tax-act-2007.md#DLM7224992) or [RD 3C](../2007/97-income-tax-act-2007.md#DLM7224994) of the Income Tax Act 2007, be a PAYE income payment.
@@ -6396,6 +6396,8 @@ A person that uses the AIM method as described in [section RC 5(5B)](../2007/97-
 - Section 46(6): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(3)(a)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(6)(c): repealed, on 7 October 1998 (applying on and after 1 April 1999), by [section 19(3)(b)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431950) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(6B): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 114(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516162) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 46(6B)(a): amended, on 29 September 2018, by [section 310(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175759) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 46(6B)(b)(i): amended, on 29 September 2018, by [section 310(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175759) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 46(7): amended (with effect on 30 March 2017), on 29 March 2018, by [section 311](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12373) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 46(8): inserted, on 29 March 2018, by [section 312](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12374) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
