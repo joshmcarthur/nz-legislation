@@ -9,9 +9,9 @@ assent: "2013-11-18"
 
 # Members of Parliament (Remuneration and Services) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 29 September 2018
 
 **Assent:** 18 November 2013
 
@@ -186,7 +186,15 @@ This Act binds the Crown.
 
 (4) Expenses may be incurred, without further appropriation than this section, to meet the salaries and allowances determined under this section and payments under [section 45(2) and (3)](#DLM4034619).
 
+(5) The Remuneration Authority may not make a determination under this section in respect of the salaries and allowances to be paid to members of Parliament for the period from 1 July 2018 to 30 June 2019.
+
 1979 No 33 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 8(5): inserted, on 29 September 2018, by [section 8](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75408) of the Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37).
+
+</details>
 
 <a id="DLM4034271"></a>
 
@@ -1481,6 +1489,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2018 (2018 No 37): [Part 2](../2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md#LMS75394)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 18](../2016/104-statutes-amendment-act-2016.md#DLM6623836)
 
