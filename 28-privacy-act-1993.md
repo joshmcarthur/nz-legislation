@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2017-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2017
+**Version as at:** 29 September 2018
 
 **Assent:** 17 May 1993
 
@@ -294,6 +294,9 @@ The information privacy principles are as follows:
 |  |  | (ii) | will be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or |
 |  | (h) | that the collection of the information is in accordance with an authority granted under [section 54](#DLM297419). |  |
 |  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
 | Principle 3 |  |  |  |
 | *Collection of information from subject* |  |  |  |
 | (1) | Where an agency collects personal information directly from the individual concerned, the agency shall take such steps (if any) as are, in the circumstances, reasonable to ensure that the individual concerned is aware of— |  |  |
@@ -340,6 +343,8 @@ The information privacy principles are as follows:
 |  | (ii) | access, use, modification, or disclosure, except with the authority of the agency that holds the information; and |  |
 |  | (iii) | other misuse; and |  |
 | (b) | that if it is necessary for the information to be given to a person in connection with the provision of a service to the agency, everything reasonably within the power of the agency is done to prevent unauthorised use or unauthorised disclosure of the information. |  |  |
+|  |  |  |  |
+|  |  |  |  |
 |  |  |  |  |
 | Principle 6 |  |  |  |
 | *Access to personal information* |  |  |  |
@@ -3024,7 +3029,7 @@ In this Part, unless the context otherwise requires,—
 - (ia) WorkSafe New Zealand:
 - (j) any tertiary institution, secondary school, or private training establishment (as those terms are defined in the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)) to which [section 226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or section 238B of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (k) the Ministry of Education:
-- (l) the Education Council of Aotearoa New Zealand established under [Part 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (l) the Teaching Council of Aotearoa New Zealand continued under [Part 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
 - (m) the agency or agencies appointed under [section 100](../1992/76-housing-restructuring-act-1992.md#DLM5770797) of the Housing Restructuring and Tenancy Matters Act 1992.
 
 1991 No 126 s 2
@@ -3055,7 +3060,7 @@ In this Part, unless the context otherwise requires,—
 - Section 97 **specified agency** paragraph (ia): inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 97 **specified agency** paragraph (k): inserted, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 97 **specified agency** paragraph (l): inserted, on 20 May 2010, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 97 **specified agency** paragraph (l): amended, on 1 July 2015, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 97 **specified agency** paragraph (l): amended, on 29 September 2018, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Section 97 **specified agency** paragraph (m): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
@@ -5042,6 +5047,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
+
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [Part 1](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887829)
 
 Privacy (Information Sharing Agreement between Ministry of Justice and Crown Law Office) Order 2017 (LI 2017/218): [clause 14](../../../secondary-legislation/pco-drafted/2017/218-privacy-information-sharing-agreement-between-ministry-of-justice-and-crown-law.md#DLM7394724)
@@ -5073,8 +5080,6 @@ Harmful Digital Communications Act 2015 (2015 No 63): [sections 40](../2015/63-h
 Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015 (LI 2015/162): [clause 16](../../../secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md#DLM6513033)
 
 Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015 (LI 2015/62): [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md)
-
-Education Amendment Act 2015 (2015 No 1): [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md)
 
 Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): [section 30](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010251)
 
