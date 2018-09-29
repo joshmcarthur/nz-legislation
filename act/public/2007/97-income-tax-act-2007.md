@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 29 September 2018
 
 **Assent:** 1 November 2007
 
@@ -3406,7 +3406,7 @@ amount, available subscribed capital, company, dividend, imputation credit accou
 
 (1) An amount paid by a company in acquiring any of its shares is not a dividend if—
 
-- (a) the acquisition is treated as not resulting in the cancellation of the share, under [section 67A(1)](../1993/105-companies-act-1993.md#DLM320401) of the Companies Act 1993 or [section 24](../1996/24-co-operative-companies-act-1996.md#DLM376853) of the Co-operative Companies Act 1996 (each of which relates to treasury stock); and
+- (a) the shares acquired by the company are held by the company in itself, including shares acquired by the company as the result of the application of [section CE 6](#DLM1512795) (Trusts are nominees) and, in the case of shares acquired other than as the result of the application of section CE 6, [section 67A(1)](../1993/105-companies-act-1993.md#DLM320401) of the Companies Act 1993 or [section 24](../1996/24-co-operative-companies-act-1996.md#DLM376853) of the Co-operative Companies Act 1996 apply to provide that the shares are not deemed to be cancelled; and
 - (b) the acquisition is not part of a pro rata cancellation or something that is in substance a pro rata cancellation.
 
 **Reversion to on-market cancellation treatment**
@@ -3414,7 +3414,7 @@ amount, available subscribed capital, company, dividend, imputation credit accou
 (2) Subsections (4) to (6) apply in the case of an acquisition of a share to which subsection (1) or [section CD 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or section CF 3(1)(d) or (da) of the Income Tax Act 1994 applies if,—
 
 - (a) before the first anniversary of the acquisition, the company cancels the share; or
-- (b) at the first anniversary, the company has failed to transfer a share of the same class in an arm’s length transfer, except if the company is established under New Zealand co-operative company legislation; or
+- (b) at the first anniversary, the company has failed to transfer a share of the same class in an arm’s length transfer and has failed to allocate a share or right to a share, of the same class to an employee share scheme beneficiary under an employee share scheme, except if the company is established under New Zealand co-operative company legislation; or
 - (c) after the first anniversary, the company, which is established under New Zealand co-operative company legislation, cancels the share.
 
 **Requirement for arm’s length transfers**
@@ -3441,13 +3441,23 @@ amount, available subscribed capital, company, dividend, imputation credit accou
 
 (6) No imputation penalty tax is imposed under [section 140B](../1994/166-tax-administration-act-1994.md#DLM356183) of the Tax Administration Act 1994 (nor any late payment penalty imposed under that Act in relation to the imputation penalty tax) if it would not have arisen had subsection (5) applied only with effect from the date of cancellation or first anniversary, depending on which first causes subsection (2) to apply.
 
-agent, amount, arrangement, associated person, available subscribed capital, cancellation, company, co-operative company, dividend, imputation credit account, imputation penalty tax, New Zealand, on-market cancellation, ordering rule, pay, pro rata cancellation, recognised exchange, share, shareholder
+**Employee share schemes**
+
+(7) For the purposes of subsection (2), if the company has, before the first anniversary, allocated a share or right to a share to an employee share scheme beneficiary under an employee share scheme but subsequently the allocation is cancelled, the shares acquired under subsection (1) by the company are treated as acquired by the company on the date of cancellation for the amount the company paid for their acquisition under subsection (1).
+
+agent, amount, arrangement, associated person, available subscribed capital, cancellation, company, co-operative company, dividend, employee share scheme, employee share scheme beneficiary, imputation credit account, imputation penalty tax, New Zealand, on-market cancellation, ordering rule, pay, pro rata cancellation, recognised exchange, share, shareholder
 
 2004 No 35 s [CD 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CD 25(1)(a): replaced, on 29 September 2018, by [section 11(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175217) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 25(2)(b): replaced, on 29 September 2018, by [section 11(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175217) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 25(4): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 16(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178415) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 25(7) heading: inserted, on 29 September 2018, by [section 11(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175217) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 25(7): inserted, on 29 September 2018, by [section 11(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175217) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 25 list of defined terms **employee share scheme**: inserted, on 29 September 2018, by [section 11(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175217) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 25 list of defined terms **employee share scheme beneficiary**: inserted, on 29 September 2018, by [section 11(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175217) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -4234,6 +4244,55 @@ amount, company, dividend, pay
   - (i) the calculation company’s voting interests in the creditor’s debtor; or
   - (ii) the calculation company’s market value interest in the creditor’s debtor, if there is a market value circumstance.
 
+**Subscriptions amount increase: employee share scheme**
+
+(6E) Unless subsection (6F) applies, when the company is part of an employee share scheme, the subscriptions amount includes, in addition to any amount under subsection (2)(b), the following amounts:
+
+- (a) if the company has a deduction under [section DV 27(6)](#LMS93751) (Employee share schemes) (the **employer company**) for the employee share scheme and employee, then the subscriptions amount includes the positive amount calculated using the formula in subsection (6G), and the subscriptions amount is—
+  - (i) for shares of the same class as the shares issued under the employee share scheme by the employer company; or
+  - (ii) if the employer company does not issue shares under the employee share scheme, for shares of the class most similar to the shares issued under the employee share scheme:
+- (b) the subscriptions amount for shares of the same class as the shares issued by the company under the employee share scheme (the **issuer company**) includes the amount of the employer company’s deduction under [section DV 27(6)](#LMS93751) for the employee share scheme and employee, if,—
+  - (i) the issuer company is not the employer company; and
+  - (ii) the company is a member of a wholly-owned group of companies of which the employer company is a member; and
+  - (iii) before the application of [section YC 4](#DLM1523065) (Look-through rule for corporate shareholders), no member of the wholly-owned group has a voting interest in the issuer company.
+
+**Exception to subsection (6E) by election**
+
+(6F) Subsection (6E) does not apply if—
+
+- (a) the shares issued under the employee share scheme are issued for market value or a reasonable estimate of market value; and
+- (b) the company elects to apply this subsection.
+
+**Formula: employer companies**
+
+(6G) For the purposes of subsection (6E)(a), the amount is calculated using the formula—
+
+subscription amount − consideration paid.
+
+**Definition of items in formula**
+
+(6H) In the formula in subsection (6G),—
+
+- (a) **subscription amount** is the amount of the company’s deduction under [section DV 27(6)](#LMS93751) for the employee share scheme and employee:
+- (b) **consideration paid** is the amount of consideration paid by the company to another company that is a member of the same wholly-owned group of companies (the **payee company**) for the issue of the shares to the employee under the employee share scheme.
+
+**Employer companies’ negative amounts**
+
+(6I) If the amount calculated using the formula in subsection (6G) is negative, then the absolute value of the amount is subtracted from the company’s subscriptions amount for the issue of shares of the class most similar to the shares issued under the employee share scheme.
+
+**Formula: employer companies’ negative amounts**
+
+(6J) If the amount calculated using the formula in subsection (6G) is negative, then a positive amount calculated using the formula in this subsection is a dividend paid by the company to the payee company—
+
+formula amount − ASC.
+
+**Definition of items in formula**
+
+(6K) In the formula in subsection (6J),—
+
+- (a) **formula amount** is the absolute value of the amount calculated using the formula in subsection (6G):
+- (b) **ASC** is the amount of available subscribed capital under this section, before the application of subsection (6I), for shares of the class most similar to the shares issued under the employee share scheme.
+
 **Subscriptions amount: exclusions for bonus issues**
 
 (7) The subscriptions amount does not include—
@@ -4325,6 +4384,10 @@ amount, company, dividend, pay
 
 (20) The subscriptions amount of a company that is a group investment fund includes the value of the interest of a superannuation fund in the group investment fund at the end of 31 March 1999.
 
+**Subscriptions amount exclusion: employee share scheme**
+
+(20B) The subscriptions amount does not include an amount of consideration that the company received for the issue of shares, if the payer of the consideration for the issue of shares is a member of the same wholly-owned group of companies as the company, and the company has, before the application of [section YC 4](#DLM1523065) to the company, voting interests in the payer.
+
 **1 July 1994 and subscriptions amount: foreign currency conversions**
 
 (21) If an amount of consideration that a company receives for the issue of shares is payable in a foreign currency, the amount paid is treated, for the purposes of this section, as if it were converted into New Zealand currency at the calculation time.
@@ -4371,7 +4434,14 @@ dividend excluding credits × actual ratio ÷ maximum ratio.
 - (a) the amount was credited to a share premium account in the company’s books; and
 - (b) the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
-amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, market value circumstance, market value interest, Maori authority, New Zealand, non-attributing Australian CFC, non-resident company, on-market cancellation, pay, profit distribution plan, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income, voting interest
+**Subscriptions amount decrease: employee share scheme**
+
+(29) An amount equal to the amount of the company’s income under [section CV 20](#LMS92774) (Employee share schemes) or equal to the amount of income under section CV 20 for another company in the same wholly-owned group of companies, as the case may be, is subtracted from the subscriptions amount—
+
+- (a) for shares of the same class as the shares issued under the employee share scheme by the company; or
+- (b) if the company does not issue shares under the employee share scheme, for shares of the class most similar to the shares issued under the employee share scheme.
+
+amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, deduction, dividend, employee, employee share scheme, exempt income, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, market value circumstance, market value interest, Maori authority, New Zealand, non-attributing Australian CFC, non-resident company, on-market cancellation, pay, profit distribution plan, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income, voting interest, wholly-owned group of companies
 
 2004 No 35 s [CD 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -4390,6 +4460,20 @@ amalgamated company, amalgamating company, amalgamation, amount, associated pers
 - Section CD 43(6C): inserted (with effect on 1 April 2008), on 30 March 2017, by [section 22(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) (and see [section 22(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(6D) heading: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 22(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) (and see [section 22(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(6D): inserted (with effect on 1 April 2008), on 30 March 2017, by [section 22(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) (and see [section 22(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345)) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(6E) heading: inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6E): inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6F) heading: inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6F): inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6G) heading: inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6G): inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6H) heading: inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6H): inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6I) heading: inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6I): inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6J) heading: inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6J): inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6K) heading: inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(6K): inserted, on 29 September 2018, by [section 15(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 43(7) heading: replaced, on 30 March 2017, by [section 22(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(7)(a): amended, on 30 March 2017, by [section 22(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(7)(a): amended (with effect on 1 October 2012), on 2 November 2012, by [section 10(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985827) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -4398,9 +4482,16 @@ amalgamated company, amalgamating company, amalgamation, amount, associated pers
 - Section CD 43(8)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 20(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400136) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43(9)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 10(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955103) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 43(19) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 43(20B) heading: inserted, on 29 September 2018, by [section 15(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(20B): inserted, on 29 September 2018, by [section 15(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 43(27)(a): amended, on 1 April 2017, by [section 22(6)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43(27)(b): replaced, on 1 April 2017, by [section 22(7)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43(29) heading: inserted, on 29 September 2018, by [section 15(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43(29): inserted, on 29 September 2018, by [section 15(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 43 list of defined terms **consideration**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 20(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400136) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 43 list of defined terms **deduction**: inserted, on 29 September 2018, by [section 15(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43 list of defined terms **employee**: inserted, on 29 September 2018, by [section 15(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CD 43 list of defined terms **employee share scheme**: inserted, on 29 September 2018, by [section 15(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CD 43 list of defined terms **FDP**: repealed, on 1 April 2017, by [section 22(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms **FDP credit**: repealed, on 1 April 2017, by [section 22(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms **FDP ratio**: repealed, on 1 April 2017, by [section 22(8)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -4411,6 +4502,7 @@ amalgamated company, amalgamating company, amalgamation, amount, associated pers
 - Section CD 43 list of defined terms **non-resident company**: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 22(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section CD 43 list of defined terms **profit distribution plan**: inserted (with effect on 1 October 2012), on 2 November 2012, by [section 10(5)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985827) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CD 43 list of defined terms **voting interest**: inserted (with effect on 1 April 2008), on 30 March 2017, by [section 22(9)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832345) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CD 43 list of defined terms **wholly-owned group of companies**: inserted, on 29 September 2018, by [section 15(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175222) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -4842,7 +4934,7 @@ income, pay, replacement payment, returning share transfer
 - (b) expenditure on account of an employee that is expenditure on account of the person:
 - (bb) the value of accommodation referred to in [sections CE 1B to CE 1E](#DLM6439711):
 - (c) *\[Repealed\]*
-- (d) a benefit received under a share purchase agreement:
+- (d) a benefit received under an employee share scheme:
 - (e) directors’ fees:
 - (f) compensation for loss of employment or service:
 - (g) any other benefit in money.
@@ -4884,7 +4976,7 @@ income, pay, replacement payment, returning share transfer
 - (a) come into force on a date that is not earlier than 1 April 2015:
 - (b) apply for income years that do not precede the 2015–16 income year.
 
-accommodation, amount, expenditure on account of an employee, extra pay, income, salary or wages, share purchase agreement
+accommodation, amount, employee share scheme, expenditure on account of an employee, extra pay, income, salary or wages
 
 2004 No 35 s [CE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -4893,6 +4985,7 @@ accommodation, amount, expenditure on account of an employee, extra pay, income,
 - Section CE 1(1) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 24(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400139) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CE 1(1)(bb): inserted, on 1 April 2015, by [section 14(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(1)(c): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 30(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123484) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CE 1(1)(d): amended, on 29 September 2018, by [section 17(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CE 1(1B) heading: repealed, on 1 April 2015, pursuant to [section 14(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(1B): repealed, on 1 April 2015, by [section 14(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(2) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 24(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400139) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -4904,6 +4997,8 @@ accommodation, amount, expenditure on account of an employee, extra pay, income,
 - Section CE 1(5) heading: inserted, on 1 April 2015, by [section 14(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1(5): inserted, on 1 April 2015, by [section 14(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047307) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CE 1 list of defined terms **accommodation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 24(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400139) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CE 1 list of defined terms **employee share scheme**: inserted, on 29 September 2018, by [section 17(3)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 1 list of defined terms **share purchase agreement**: repealed, on 29 September 2018, by [section 17(3)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175225) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -5084,78 +5179,65 @@ accommodation, amount, business, income year, minister of religion
 
 <a id="DLM1512781"></a>
 
-#### CE 2 Value and timing of benefits under share purchase agreements
+#### CE 2 Benefits under employee share schemes
 
-**What this section does**
+**Benefit**
 
-(1) This section determines the value of a benefit that an employee receives under a share purchase agreement and the allocation of the benefit to a particular income year. If restrictions apply to the disposal of shares received under a share purchase agreement, [section CE 3](#DLM1512785) applies.
+(1) A person who is an employee share scheme beneficiary described in [section CE 7(a)(i) or (ii)](#DLM1512798) receives a benefit for the purposes of [section CE 1(1)(d)](#DLM1512779) in relation to shares or related rights under the employee share scheme equal to the positive amount calculated on the share scheme taxing date using the formula—
 
-**If employees acquire shares**
+share value − consideration paid + consideration received − previous income.
 
-(2) If an employee acquires shares under a share purchase agreement, the value of the benefit to the employee is the amount by which the value of the shares when they were acquired is more than the amount paid or payable for them. The employee receives the benefit in the income year in which they acquire the shares.
+**Definition of items in formula**
 
-**If employees dispose of rights to non-associates**
+(2) In the formula in subsection (1),—
 
-(3) If an employee disposes of their rights under a share purchase agreement to a person who is not associated with them, the value of the benefit is the consideration for the disposal of the rights. The employee receives the benefit in the income year in which they dispose of the rights.
+- (a) **share value** is the market value of the shares or related rights owned by an employee share scheme beneficiary on the share scheme taxing date, if the share scheme taxing date is not triggered by a transfer or cancellation of the shares or related rights:
+- (b) **consideration paid** is the amount of consideration paid or payable by an employee share scheme beneficiary in relation to the transfer of the shares or related rights under the employee share scheme:
+- (c) **consideration received** is the amount of consideration paid or payable to an employee share scheme beneficiary in relation to a transfer or cancellation of the shares or related rights under the employee share scheme, not including relevant shares or related rights under a replacement employee share scheme:
+- (d) **previous income** is the total amount of income under [section CE 1(1)(d)](#DLM1512779) that the employee share scheme beneficiary has in relation to the shares or related rights before the date that is 6 months after the date of Royal assent for the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175200).
 
-**If associates acquire shares**
+**Negative amount: deduction**
 
-(4) If, following 1 or more transactions between associated persons, an associated person acquires the shares under a share purchase agreement, the value of the benefit is the difference between the value of the shares on the date of acquisition by the associated person and the amount paid or payable for them. If the difference is negative, the value is zero. The employee receives the benefit in the income year in which the associated person acquires the shares.
+(3) A negative amount calculated using the formula in subsection (1) is a deduction of the person.
 
-**If associates dispose of rights to non-associates**
+**Positive and negative amount: cost of revenue account property**
 
-(5) If, following 1 or more transactions between associated persons, a person who is not an associated person acquires the rights under a share purchase agreement, the value of the benefit is the consideration paid for that disposal. The employee receives the benefit in the income year in which the last associated person disposes of the rights.
+(4) A positive or negative amount calculated using the formula in subsection (1) is added to the consideration paid by the person for acquiring the shares, for the purposes of [section DB 23](#DLM1513625) (Cost of revenue account property).
 
-**If shares transferred when employees end employment or die**
+**Apportionment**
 
-(6) The value of the benefit is zero if a share purchase agreement provides unconditionally that, when the employee ends their employment or service or dies, the shares must be transferred to the employer or to the person from whom they were acquired, either without consideration or for a consideration no more than that paid by the employee.
+(5) For the person’s benefit under subsection (1), the portion of that benefit calculated using the formula is treated as non-residents’ foreign-sourced income—
 
-**If benefits arise under approved schemes**
+benefit before reduction × offshore period ÷ earning period.
 
-(7) *\[Repealed\]*
+**Definition of items in formula**
 
-**Disposal of rights under share purchase option**
+(6) In the formula in subsection (5),—
 
-(8) For the purposes of subsection (3), a disposal of rights under a share purchase agreement includes the cancellation of a share option in return for a cash payment.
+- (a) **benefit before reduction** is the amount of the benefit under subsection (1):
+- (b) **offshore period** is the number of days in the item **earning period** on which—
+  - (i) the person is not resident in New Zealand; and
+  - (ii) any services the person performs for the relevant employer give rise to an amount of income that is a foreign-sourced amount:
+- (c) **earning period** is the period ending with the vesting of shares or relevant rights in the employee share scheme beneficiary and starting with the earlier of—
+  - (i) the first date used to measure the person’s right in relation to the vesting of shares or relevant rights:
+  - (ii) the first date that the person has a right in relation to the vesting of shares or relevant rights.
 
-**Reduction of value of benefit in circumstances relating to non-resident**
+**When subsection (8) applies**
 
-(9) The value of a benefit arising from a period of employment is reduced, from the value that the benefit would have in the absence of this subsection,—
+(7) Subsection (8) applies when an employer to whom [section RD 22(2B)](#DLM1519988) (Returns for amounts of tax paid to Commissioner) and [section 46(1)](../1994/166-tax-administration-act-1994.md#DLM351398) of the Tax Administration Act 1994 apply—
 
-- (a) if, when the employee acquires the shares under the share purchase agreement or disposes of the rights under the share purchase agreement, the employee is a transitional resident; and
-- (b) by an amount calculated using the formula—
-
-value before reduction × period employed as non-resident ÷ period employed.
-
-**When subsection (11) applies**
-
-(10) Subsection (11) applies when an employer to whom [section RD 22(2B)](#DLM1519988) (Returns for amounts of tax paid to Commissioner) and [section 46(1)](../1994/166-tax-administration-act-1994.md#DLM351398) of the Tax Administration Act 1994 apply—
-
-- (a) has made an election under [section RD 7B](#DLM7269557) (Treatment of certain benefits under employee share agreements) to withhold and pay an amount of tax in relation to a benefit received by an employee under subsection (2) or (4); or
-- (b) is required to furnish an employer monthly schedule under [section 46(6B)](../1994/166-tax-administration-act-1994.md#DLM351398) of that Act in relation to a benefit received by an employee under subsection (2) or (4).
+- (a) has made an election under [section RD 7B](#DLM7269557) (Treatment of certain benefits under employee share schemes) to withhold and pay an amount of tax in relation to a benefit received by an employee share scheme beneficiary under this section; or
+- (b) is required to furnish an employer monthly schedule under [section 46(6B)](../1994/166-tax-administration-act-1994.md#DLM351398) of the Tax Administration Act 1994 in relation to a benefit received by an employee share scheme beneficiary under this section.
 
 **Deferral of income recognition**
 
-(11) The employee is treated as deriving employment income in relation to the benefit in the PAYE income payment form period after the 1 in which they receive the benefit.
+(8) Despite [section CE 1(1)(d)](#DLM1512779), the employee share scheme beneficiary is treated as deriving employment income in relation to the benefit in the PAYE income payment form period after the 1 in which they receive the benefit.
 
-amount, amount of tax, associated person, employee, employer, employment income, income year, non-resident, pay, pay period, PAYE income payment form period, share, share purchase agreement, transitional resident
-
-2004 No 35 s [CE 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+amount, amount of tax, consideration, deduction, employee, employee share scheme, employee share scheme beneficiary, employer, employer monthly schedule, employment income, foreign-sourced amount, income, market value, non-residents’ foreign-sourced income, pay, PAYE income payment form period, replacement employee share scheme, resident in New Zealand, share, share scheme taxing date
 
 <details><summary>Amendment history</summary>
 
-- Section CE 2(7) heading: repealed, on 29 March 2018, pursuant to [section 18(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12279) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CE 2(7): repealed, on 29 March 2018, by [section 18(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12279) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section CE 2(10) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 8(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section CE 2(10): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 8(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section CE 2(11) heading: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 8(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section CE 2(11): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 8(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section CE 2(11): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 66(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912553) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section CE 2 list of defined terms **amount of tax**: inserted, on 1 April 2017, by [section 8(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section CE 2 list of defined terms **employment income**: inserted, on 1 April 2017, by [section 8(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section CE 2 list of defined terms **pay period**: inserted, on 1 April 2017, by [section 8(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786801) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section CE 2 list of defined terms **PAYE income payment form period**: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 66(2)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912553) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section CE 2 list of defined terms **share purchase scheme**: repealed, on 29 March 2018, by [section 18(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12279) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section CE 2: replaced, on 29 September 2018, by [section 19](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175226) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -5163,47 +5245,25 @@ amount, amount of tax, associated person, employee, employer, employment income,
 
 #### CE 3 Restrictions on disposal of shares under share purchase agreements
 
-**Effect of restrictions**
+<details><summary>Amendment history</summary>
 
-(1) When the benefit to an employee under a share purchase agreement is being valued, a restriction in the agreement on the disposal of the shares is taken into account only if the restriction is of a kind described in subsection (2) or (3).
+- Section CE 3: repealed, on 29 September 2018, by [section 19](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175226) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
-**First restriction**
+</details>
 
-(2) The first restriction is one that applies for a period that ends—
-
-- (a) at least 8 years after the end of the tax year in which the employee receives the benefit; or
-- (b) with the date of the employee’s death.
-
-**Second restriction**
-
-(3) The second restriction is one that—
-
-- (a) applies for a period that ends—
-  - (i) at least 8 years after the end of the tax year in which the employee receives the benefit; or
-  - (ii) with the date of the employee’s death; and
-- (b) provides that an employee who ends their employment or service before the end of the period must unconditionally transfer some or all of the shares to the employer or to the person from whom the employee acquired them, either without consideration or for a consideration that is no more than that paid by the employee.
-
-**Transfers of shares under relationship agreements**
-
-(4) If a share purchase agreement does not restrict an employee from transferring the shares under a relationship agreement, but the disposal of the shares by the person to whom the shares are transferred is restricted for a period that ends at least 8 years after the end of the tax year in which the employee would otherwise have received the benefit or after the death of the employee, then the restriction is treated as applying to the employee.
-
-employee, employer, pay, relationship agreement, share, share purchase agreement, tax year, year
-
-2004 No 35 s [CE 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1512787"></a>
 
 #### CE 4 Adjustments to value of benefits under share purchase agreements
 
-The Commissioner may at any time adjust the previously determined value of a benefit under a share purchase agreement if the value is reduced because—
+<details><summary>Amendment history</summary>
 
-- (a) a restriction on disposal exists when the employee disposes of the shares that was not taken into account in valuing the benefit; or
-- (b) further consideration is required for the shares; or
-- (c) the shares are reacquired either without consideration or for a consideration no more than that paid by the employee.
+- Section CE 4: repealed, on 29 September 2018, by [section 19](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175226) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
-Commissioner, employee, pay, share, share purchase agreement
+</details>
 
-2004 No 35 s [CE 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 ### Definitions
 
@@ -5274,42 +5334,115 @@ additional transport costs, amount, contribution, employee, employer, employer�
 
 <a id="DLM1512795"></a>
 
-#### CE 6 Meaning of share: when share acquired
+#### CE 6 Trusts are nominees
 
-**Meaning**
+A trustee is treated as the nominee of a company (**company A**) to the extent to which the trustee’s activities relate to an employee share scheme and—
 
-(1) In [sections CE 2 to CE 4](#DLM1512781) and [CE 7](#DLM1512798), **share** includes a convertible note.
+- (a) shares or related rights in company A are issued or transferred under the scheme:
+- (b) shares or related rights are issued or transferred to company A’s employees, shareholder-employees, or associates of them, under the scheme.
 
-**Use in sections CE 2 to CE 4 and CE 7**
-
-(2) For the purposes of [sections CE 2 to CE 4](#DLM1512781) and [CE 7](#DLM1512798),—
-
-- (a) shares are treated as having been acquired on the date on which the right or option to acquire them is exercised; and
-- (b) if shares or rights are acquired or transferred under an agreement by a trustee for the benefit of an employee to whom [section CE 2](#DLM1512781) applies, the employee is treated as having acquired or transferred the shares or rights.
-
-convertible note, employee, share, trustee
-
-2004 No 35 s [CE 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+associated person, company, employee, employee share scheme, share, shareholder-employee, trustee
 
 <details><summary>Amendment history</summary>
 
-- Section CE 6(2)(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CE 6: replaced, on 29 September 2018, by [section 22](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175233) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
 <a id="DLM1512798"></a>
 
-#### CE 7 Meaning of share purchase agreement
+#### CE 7 Meaning of employee share scheme
 
-In [sections CE 1 to CE 4](#DLM1512779), **share purchase agreement** means an agreement to dispose of or issue shares in a company to an employee that is entered into in connection with the employee’s employment or service, whether or not an employment relationship exists when the employee receives a benefit under the agreement.
+**Employee share scheme** means—
 
-company, employee, share, share purchase agreement
+- (a) an arrangement with a purpose or effect of issuing or transferring shares in a company (**company A**) to a person—
+  - (i) who will be, is, or has been an employee of company A or of another company that is a member of the same group of companies as company A, if the arrangement is connected to the person’s employment or service:
+  - (ii) who will be, is, or has been a shareholder-employee in relation to company A or in relation to another company that is a member of the same group of companies as company A, if the arrangement is connected to the person’s employment or service:
+  - (iii) who is an associate of a person described in subparagraph (i) or (ii) (**person A**), if the arrangement is connected to person A’s employment or service; but
+- (b) does not include an arrangement that—
+  - (i) is an exempt ESS:
+  - (ii) requires market value consideration to be paid by a person described in paragraph (a) for the transfer of shares in the company on the share scheme taxing date:
+  - (iii) requires a person described in paragraph (a) to put shares, acquired by them for market value consideration, at risk, if the arrangement provides no protection against a fall in the value of the shares and none of the consideration for acquiring the shares is provided to the person under an agreement that it is used for acquiring the shares.
 
-2004 No 35 s [CE 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+arrangement, associated person, company, consideration, employee, employment, exempt ESS, group of companies, market value, share, share scheme taxing date, shareholder-employee
 
 <details><summary>Amendment history</summary>
 
-- Section CE 7: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CE 7: replaced, on 29 September 2018, by [section 22](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175233) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS92763"></a>
+
+#### CE 7B Meaning of share scheme taxing date
+
+**Meaning**
+
+(1) **Share scheme taxing date** means, in relation to shares or related rights under an employee share scheme, the earlier of the following dates:
+
+- (a) the first date when the shares are held by or for the benefit of an employee share scheme beneficiary (**beneficial ownership**) and after which, under the provisions of the scheme,—
+  - (i) there is no material risk that beneficial ownership may change or that a right or requirement in relation to the transfer or cancellation of the shares may operate; and
+  - (ii) there is no benefit accruing to the employee share scheme beneficiary in relation to a fall in value of the shares; and
+  - (iii) there is no material risk that there will be a change in the terms of the shares affecting the value of the shares:
+- (b) the date when the shares or related rights of an employee share scheme beneficiary are cancelled or are transferred to a person who is not associated with a beneficiary described in [section CE 7(a)(i) or (ii)](#DLM1512798).
+
+**Exclusions**
+
+(2) For the purposes of applying subsection (1), the following requirements and rights are ignored:
+
+- (a) a right or requirement in relation to transfer by the employee share scheme beneficiary for market value consideration at the time of the transfer:
+- (b) a right or requirement that is not contemplated by the employee share scheme’s provisions:
+- (c) a right or requirement that, at the time it came into existence, had no material risk of operating or no material commercial significance:
+- (d) a right or requirement in relation to the transfer of shares, if the right or requirement is 1 that also applies to shares not under the employee share scheme.
+
+**Example**
+
+**Example 1 – Simple vesting period**
+
+Acme Limited transfers shares worth $10,000 to a trustee on trust for an employee, Alice, of Acme Limited. Under the terms of the trust, Alice forfeits, for no consideration, any contingent interest or beneficial ownership in the shares if she leaves the employ of Acme Limited within 3 years of the transfer of the shares to the trustee. Alice stays for 3 years, and, under the terms of the trust, the shares are transferred absolutely to her on her 3rd anniversary of employment. It is a material risk, for the 3 years after the transfer to the trustee, that the terms of the trust will operate to forfeit any contingent interest or beneficial ownership in the shares. Consequently, the share scheme taxing date for Alice’s shares is her 3rd anniversary of employment.
+
+**Example**
+
+**Example 2 – Vesting subject to misconduct**
+
+Acme Limited transfers shares worth $10,000 to a trustee on trust for an employee, Bob, of Acme Limited. Under the terms of the trust, Bob forfeits, for no consideration, any contingent interest or beneficial ownership in the shares if he leaves the employ of Acme Limited because he is dismissed for serious misconduct within 3 years of the transfer of the shares to the trustee. It is not a material risk that the terms of the trust will operate to forfeit any contingent interest or beneficial ownership in the shares. The risk that Bob will be dismissed for serious misconduct within 3 years is not material. Consequently, the share scheme taxing date for Bob’s shares is the date when the shares are transferred to the trustee.
+
+associated person, consideration, employee share scheme, employee share scheme beneficiary, market value, share
+
+<details><summary>Amendment history</summary>
+
+- Section CE 7B: inserted, on 29 September 2018, by [section 22](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175233) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS92766"></a>
+
+#### CE 7C Meaning of employee share scheme beneficiary
+
+**Employee share scheme beneficiary** means, for an employee share scheme,—
+
+- (a) a person (**person A**) who is described in [section CE 7(a)](#DLM1512798):
+- (b) a person who is an associate of person A.
+
+associated person, employee share scheme
+
+<details><summary>Amendment history</summary>
+
+- Section CE 7C: inserted, on 29 September 2018, by [section 22](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175233) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS94115"></a>
+
+#### CE 7D Meaning of replacement employee share scheme
+
+**Replacement employee share scheme** means, for an employee share scheme (the **old scheme**), another employee share scheme to which members of the old scheme are transferred.
+
+employee share scheme
+
+<details><summary>Amendment history</summary>
+
+- Section CE 7D: inserted, on 29 September 2018, by [section 22](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175233) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -6742,7 +6875,7 @@ FIF income, income
   - (v) the exemption in [section EX 35](#DLM1515530) (Exemption for interest in FIF resident in Australia):
   - (vi) the 10-year exemption for a venture capital company emigrating to a grey list country in [section EX 36](#DLM1515532) (Venture capital company emigrating to grey list country: 10-year exemption):
   - (vii) the 10-year exemption for a grey list company owning a New Zealand venture capital company in [section EX 37](#DLM1515534) (Grey list company owning New Zealand venture capital company: 10-year exemption):
-  - (viii) the exemption for an employee share purchase scheme of a grey list company in [section EX 38](#DLM1515537) (Exemption for employee share purchase scheme of grey list company):
+  - (viii) the exemption for an employee share purchase scheme of a grey list company in [section EX 38](#DLM1515537) (Exemptions for employee share schemes):
   - (ix) the terminating exemption for a grey list company with numerous New Zealand shareholders in [section EX 39](#DLM1515539) (Terminating exemption for grey list company with numerous New Zealand shareholders):
   - (x) the terminating exemption for a grey list company investing in Australasian equities in [section EZ 32](#DLM1516104) (Terminating exemption for grey list FIF investing in Australasian listed equities):
   - (xi) the foreign exchange control exemption in [section EX 40](#DLM1515542) (Foreign exchange control exemption):
@@ -6793,7 +6926,7 @@ FIF income, income
   - (ii) is required by a court order to settle on the trust the proceeds of damages or compensation for the beneficiaries of the trust:
 - (d) the settlor of the trust is the Accident Compensation Corporation.
 
-accounting period, amount, associated person, attributable FIF income method, attributing interest, calculation method, CFC, FIF, FIF income, foreign company, foreign superannuation scheme, grey list, grey list company, income, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing active FIFnon-attributing Australian CFC, non-resident, relative, settlor, shareholder, transitional resident, trustee, unit trust
+accounting period, amount, associated person, attributable FIF income method, attributing interest, calculation method, CFC, FIF, FIF income, foreign company, foreign superannuation scheme, grey list, grey list company, income, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing Australian CFC, non-resident, relative, settlor, shareholder, transitional resident, trustee, unit trust
 
 2004 No 35 s [CQ 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -6801,6 +6934,7 @@ accounting period, amount, associated person, attributable FIF income method, at
 
 - Section CQ 5(1)(c)(iii): replaced (with effect on 1 April 2014), on 24 February 2016, by [section 82(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391626) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CQ 5(1)(c)(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CQ 5(1)(c)(viii): amended, on 29 September 2018, by [section 24(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175244) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CQ 5(1)(c)(xiii): repealed, on 1 April 2014, by [section 9](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198132) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CQ 5(1)(c)(xiv): amended, on 24 February 2016, by [section 82(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391626) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section CQ 5(1)(c)(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 8(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -6819,7 +6953,7 @@ accounting period, amount, associated person, attributable FIF income method, at
 - Section CQ 5 list of defined terms **attributable FIF income method**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 8(5)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5 list of defined terms **branch equivalent method**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 8(5)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CQ 5 list of defined terms **loss**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 8(5)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324015) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
-- Section CQ 5 list of defined terms **non-attributing active FIF**: inserted (with effect on 1 July 2011), on 30 March 2017, by [section 29(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832354) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section CQ 5 list of defined terms **non-attributing active FIF**: repealed, on 29 September 2018, by [section 24(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175244) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section CQ 5 list of defined terms **non-attributing Australian CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 30(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400151) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CQ 5 list of defined terms **settlor**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
@@ -8437,6 +8571,20 @@ assessable income, comparative value method, deemed rate of return method, FIF i
 - Section CV 19 list of defined terms **deemed rate of return method**: inserted (with effect on 1 April 2014), on 30 June 2014, by [section 23(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047319) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CV 19 list of defined terms **FIF income**: inserted (with effect on 1 April 2014), on 30 June 2014, by [section 23(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047319) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CV 19 list of defined terms **FIF loss**: inserted (with effect on 1 April 2014), on 30 June 2014, by [section 23(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047319) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+<a id="LMS92774"></a>
+
+#### CV 20 Employee share schemes
+
+An amount of income that a person has under [section DV 27(9)](#LMS93751) (Employee share schemes) is income of the person.
+
+amount, employee share scheme, income
+
+<details><summary>Amendment history</summary>
+
+- Section CV 20: inserted, on 29 September 2018, by [section 32](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175256) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -13170,13 +13318,28 @@ amount, excluded income
 
 <a id="DLM1513493"></a>
 
-#### CZ 1 Share purchase agreement income before 19 July 1968
+#### CZ 1 Grandparented shares under employee share schemes
 
-In [sections CE 1 to CE 4](#DLM1512779) (which relate to employment income), **share purchase agreement** does not include any agreement entered into before 19 July 1968.
+**When this section applies**
 
-share purchase agreement
+(1) This section applies when, for shares under an employee share scheme,—
 
-2004 No 35 s [CZ 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+- (a) the shares were granted or acquired under the employee share scheme before the date that is 6 months after the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175200) receives the Royal assent, and—
+  - (i) the shares were granted or acquired for purposes not including the purpose of avoiding the future application of the employee share scheme provisions in that Act (the **new ESS provisions**); and
+  - (ii) the share scheme taxing date for the shares is before 1 April 2022:
+- (b) the shares were granted or acquired under the employee share scheme before 12 May 2016.
+
+**Grandparenting**
+
+(2) The new ESS provisions do not apply for the shares. Instead, the provisions of this Act that would apply ignoring the enactment of the new ESS provisions apply for the shares.
+
+employee share scheme, income, share, share scheme taxing date
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 1: replaced, on 29 September 2018, by [section 42](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175281) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
 
 <a id="DLM1513496"></a>
 
@@ -19994,7 +20157,7 @@ attributable FIF income method, calculation method, capital limitation, deductio
   - (v) the exemption in [section EX 35](#DLM1515530) (Exemption for interest in FIF resident in Australia):
   - (vi) the 10-year exemption for a venture capital company emigrating to a grey list country in [section EX 36](#DLM1515532) (Venture capital company emigrating to grey list country: 10-year exemption):
   - (vii) the 10-year exemption for a grey list company owning a New Zealand venture capital company in [section EX 37](#DLM1515534) (Grey list company owning New Zealand venture capital company: 10-year exemption):
-  - (viii) the exemption for an employee share purchase scheme of a grey list company in [section EX 38](#DLM1515537) (Exemption for employee share purchase scheme of grey list company):
+  - (viii) the exemption for an employee share purchase scheme of a grey list company in [section EX 38](#DLM1515537) (Exemptions for employee share schemes):
   - (ix) the terminating exemption for a grey list company with numerous New Zealand shareholders in [section EX 39](#DLM1515539) (Terminating exemption for grey list company with numerous New Zealand shareholders):
   - (x) the terminating exemption for a grey list company investing in Australasian equities in [section EZ 32](#DLM1516104) (Terminating exemption for grey list FIF investing in Australasian listed equities):
   - (xi) the foreign exchange control exemption in [section EX 40](#DLM1515542) (Foreign exchange control exemption):
@@ -20050,6 +20213,7 @@ accounting period, amount, attributable FIF income method, attributing interest,
 - Section DN 6(1)(c)(iii): replaced (with effect on 1 April 2014), on 24 February 2016, by [section 108(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391668) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DN 6(1)(c)(iv): amended, on 24 February 2016, by [section 108(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391668) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DN 6(1)(c)(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)(c)(viii): amended, on 29 September 2018, by [section 50](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175291) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section DN 6(1)(c)(xiii): repealed, on 1 April 2014, by [section 36](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198197) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section DN 6(1)(c)(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1)(c)(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 15(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324022) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -23667,6 +23831,76 @@ deduction, general limitation, general permission, income year, R&D repayment ta
 <details><summary>Amendment history</summary>
 
 - Section DV 26: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 111(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391675) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+### Employee share schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 September 2018, by [section 61](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175302) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS93751"></a>
+
+#### DV 27 Employee share schemes
+
+**When this section applies**
+
+(1) This section applies when a person is party to an employee share scheme.
+
+**No deduction except as provided by this section**
+
+(2) Except as provided by this section, the person is denied a deduction for an amount of expenditure or loss for an income year incurred in relation to the employee share scheme.
+
+**Interest, establishment and management**
+
+(3) Subsection (2) does not apply to an amount of expenditure or loss to the extent to which the amount relates to—
+
+- (a) a loan or interest:
+- (b) establishing or managing the employee share scheme.
+
+**Deduction under section CE 2(3)**
+
+(4) The person is allowed a deduction for the amount of the deduction they are allowed under [section CE 2(3)](#DLM1512781) (Benefits under employee share schemes) for the income year.
+
+**Employment income**
+
+(5) The person is allowed a deduction for an amount of expenditure or loss incurred on employment income other than under [section CE 1(1)(d)](#DLM1512779) (Amounts derived in connection with employment).
+
+**Deduction for benefit**
+
+(6) If the person is the employing or contracting company for an employee share scheme beneficiary described in [section CE 7(a)(i) or (ii)](#DLM1512798) (Meaning of employee share scheme) (the **employee**), the person has an amount of expenditure or loss calculated using the formula in subsection (7).
+
+**Formula**
+
+(7) For the purposes of subsection (6), the amount of the expenditure or loss is the positive amount calculated using the formula—
+
+employee amount − previous deductions.
+
+**Definition of items in formula**
+
+(8) In the formula,—
+
+- (a) **employee amount** is the amount for the employee calculated under the formula in [section CE 2(1)](#DLM1512781):
+- (b) **previous deductions** is the total amount of deductions that have been allowed to a party to the employee share scheme or an associate for expenditure or loss incurred—
+  - (i) in relation to the employee amount; and
+  - (ii) before the date that is 6 months after the date of Royal assent for the [Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175200).
+
+**Income**
+
+(9) A negative amount calculated using the formula in subsection (7) is an amount of income of the person.
+
+**Link with subpart DA**
+
+(10) Subsection (4) supplements the general permission. Subsection (4) overrides the employment limitation.
+
+amount, associated person, company, deduction, employee share scheme, employee share scheme beneficiary, employment income, employment limitation, general permission, income, income year, interest, loan, share
+
+<details><summary>Amendment history</summary>
+
+- Section DV 27: inserted, on 29 September 2018, by [section 61](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175302) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -41358,9 +41592,11 @@ attributing interest, company, FIF, grey list company, income year, share
 
 <a id="DLM1515537"></a>
 
-#### EX 38 Exemption for employee share purchase scheme of grey list company
+#### EX 38 Exemptions for employee share schemes
 
-A person’s rights in a FIF in an income year are not an attributing interest if—
+**Grey list companies**
+
+(1) A person’s rights in a FIF in an income year are not an attributing interest if—
 
 - (a) the person is a natural person; and
 - (b) the rights are a direct income interest; and
@@ -41369,19 +41605,37 @@ A person’s rights in a FIF in an income year are not an attributing interest i
 - (e) at the time the person acquires the shares, the FIF—
   - (i) employs the person:
   - (ii) owns, directly or indirectly, the person’s employer; and
-- (f) the person acquires the shares under a share purchase agreement; and
-- (g) the share purchase agreement includes a restriction on the disposal of the shares; and
+- (f) the person acquires the shares under a employee share scheme; and
+- (g) the employee share scheme includes a restriction on the disposal of the shares; and
 - (h) at the beginning of the year, the period of the restriction—
   - (i) has not expired:
   - (ii) has expired for a period of less than 6 months.
 
-attributing interest, company, direct income interest, employer, FIF, grey list company, share, share purchase agreement, year
+**Share scheme taxing date**
+
+(2) A person’s rights in a FIF in an income year are not an attributing interest to the extent to which—
+
+- (a) the rights are a direct income interest; and
+- (b) [section EX 30(1)(c)](#DLM1515512) does not apply; and
+- (c) the person acquires the shares or related interests under an employee share scheme; and
+- (d) at the beginning of the year, the share scheme taxing date for the shares or related interests has not passed.
+
+attributing interest, company, direct income interest, employee share scheme, employer, FIF, grey list company, share, share scheme taxing date, year
 
 2004 No 35 s [EX 33(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section EX 38(g): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 172](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400385) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 38 heading: amended, on 29 September 2018, by [section 87(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 38(1) heading: inserted, on 29 September 2018, by [section 87(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 38(1)(f): amended, on 29 September 2018, by [section 87(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 38(1)(g): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 172](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400385) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 38(1)(g): amended, on 29 September 2018, by [section 87(4)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 38(2) heading: inserted, on 29 September 2018, by [section 87(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 38(2): inserted, on 29 September 2018, by [section 87(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 38 list of defined terms **employee share scheme**: inserted, on 29 September 2018, by [section 87(6)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 38 list of defined terms **share purchase agreement**: repealed, on 29 September 2018, by [section 87(6)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section EX 38 list of defined terms **share scheme taxing date**: inserted, on 29 September 2018, by [section 87(6)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175338) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -59322,6 +59576,34 @@ arrangement, Commissioner, returning share transfer, share supplier, share user
 
 2004 No 35 s [GC 14G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+### Arrangements involving employee share schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 September 2018, by [section 109](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175348) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
+<a id="LMS94117"></a>
+
+#### GB 49B Employee share schemes
+
+**When this section applies**
+
+(1) This section applies when a person enters into an arrangement and the purpose or effect of the arrangement is to defeat the intent and application of the definition of **employee share scheme** or the definition of **share scheme taxing date** in relation to an employee share scheme.
+
+**Reconstruction**
+
+(2) The Commissioner may classify the arrangement or set a share scheme taxing date as the Commissioner considers appropriate to counteract a tax advantage obtained by the person from or under the agreement.
+
+arrangement, Commissioner, employee share scheme, share, share scheme taxing date
+
+<details><summary>Amendment history</summary>
+
+- Section GB 49B: inserted, on 29 September 2018, by [section 109](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175348) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+
+</details>
+
 ### Arrangements involving partners and owners
 
 <details><summary>Amendment history</summary>
@@ -63232,10 +63514,7 @@ Commissioner, exempt income, foreign-sourced amount, foreign trust, income year,
 
 **Employee share purchase agreements**
 
-(3B) Despite subsection (2), an employer is not a settlor for the purposes of the trust rules in relation to a payment made by them to the trustee of an employee share purchase agreement if—
-
-- (a) some or all of the payment is used by the trustee to acquire shares under the terms of the employee share purchase agreement; and
-- (b) an amount that is less than or equal to the payment used by the trustee would be income of an employee under [section CE 1(1)(d)](#DLM1512779) (Amounts derived in connection with employment).
+(3B) *\[Repealed\]*
 
 **Contributions to foreign superannuation scheme**
 
@@ -63249,7 +63528,7 @@ Commissioner, exempt income, foreign-sourced amount, foreign trust, income year,
 
 (5) The fact that a person is, or will become, a beneficiary of a trust does not constitute the giving or receiving of value.
 
-amount, assessable income, Commissioner, employee, employer, foreign superannuation scheme, income, pay, resident in New Zealand, settlor, share, share purchase agreement, superannuation fund, transfer of value, trust rules, trustee
+amount, assessable income, Commissioner, employee, employer, foreign superannuation scheme, income, pay, resident in New Zealand, settlor, share, superannuation fund, transfer of value, trust rules, trustee
 
 2004 No 35 [ss HH 1(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “settlor”
 
@@ -63258,9 +63537,8 @@ amount, assessable income, Commissioner, employee, employer, foreign superannuat
 - Section HC 27(1) heading: repealed (with effect on 1 April 2014), on 24 February 2016, pursuant to [section 186(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391776) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 27(1): repealed (with effect on 1 April 2014), on 24 February 2016, by [section 186(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391776) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 264(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400609) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HC 27(3B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 44(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226537) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HC 27(3B): inserted (with effect on 1 April 2008), on 7 December 2009, by [section 44(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226537) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HC 27(3B)(b): amended (with effect on 1 April 2008), on 30 June 2014, by [section 122](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736122) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section HC 27(3B) heading: repealed, on 29 September 2018, pursuant to [section 115(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section HC 27(3B): repealed, on 29 September 2018, by [section 115(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 27(3C) heading: inserted, on 1 April 2014, by [section 84](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198284) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 27(3C): inserted, on 1 April 2014, by [section 84](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198284) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section HC 27 list of defined terms **amount**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -63269,7 +63547,7 @@ amount, assessable income, Commissioner, employee, employer, foreign superannuat
 - Section HC 27 list of defined terms **consolidation rules**: repealed (with effect on 1 April 2014), on 24 February 2016, by [section 186(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391776) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HC 27 list of defined terms **income**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms **share**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HC 27 list of defined terms **share purchase agreement**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27 list of defined terms **share purchase agreement**: repealed, on 29 September 2018, by [section 115(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175355) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section HC 27 list of defined terms **trustee**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -93300,7 +93578,7 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
   - (ii) a pension:
   - (iii) a retiring or other allowance:
   - (iv) an annuity; or
-- (d) a benefit under [section CE 2(2) and (4)](#DLM1512781) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under [section RD 7B](#DLM7269557).
+- (d) a benefit under [section CE 1(1)(d)](#DLM1512779) (Amounts derived in connection with employment) in relation to which the employer has made an election under [section RD 7B](#DLM7269557).
 
 **Value or amount included in salary or wages**
 
@@ -93314,8 +93592,8 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
 (3) If the employee receives the benefit otherwise than in cash, the value is treated as paid—
 
 - (a) for a benefit referred to in subsection (1)(d),—
-  - (i) for an employer described in [section CE 2(10)](#DLM1512781) (Value and timing of benefits under share purchase agreements), on the first day of the PAYE income payment form period in which the employee derives the benefit under section CE 2(11) (Value and timing of benefits under share purchase agreements); or
-  - (ii) for employers not described in [section CE 2(10)](#DLM1512781), on the date the benefit vests in the employee:
+  - (i) for an employer described in section [CE 2(7)](#DLM1512781) (Benefits under employee share schemes), on the first day of the PAYE income payment form period in which the employee derives the benefit under [section CE 2(8)](#DLM1512781); or
+  - (ii) for employers not described in [section CE 2(7)](#DLM1512781), on the date the benefit vests in the employee:
 - (ab) *\[Repealed\]*
 - (b) for a benefit referred to in subsection (1)(a) to (c) that constitutes the only salary or wages of the employee, on the last day of the pay period:
 - (c) for a benefit that paragraphs (a) and (b) do not apply to, when the last amount of salary or wages for the pay period is paid.
@@ -93327,8 +93605,12 @@ accommodation, amount, employee, employer, employment, pay, pay period, PAYE inc
 <details><summary>Amendment history</summary>
 
 - Section RD 6(1)(d): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 6(1)(d): amended, on 29 September 2018, by [section 190(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175439) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 6(2): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 6(3)(a): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 6(3)(a)(i): amended, on 29 September 2018, by [section 190(2)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175439) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6(3)(a)(i): amended, on 29 September 2018, by [section 190(2)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175439) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 6(3)(a)(ii): amended, on 29 September 2018, by [section 190(2)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175439) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 6(3)(ab): inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 55(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516064) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 6(3)(ab): repealed, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section RD 6(3)(b): replaced, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 87(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912599) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
@@ -93359,7 +93641,7 @@ accommodation, amount, employee, employer, employment, pay, pay period, PAYE inc
   - (ii) as a redundancy payment; or
   - (iii) when the person retires from employment; or
   - (iv) as a result of a retrospective increase in salary or wages, but only to the extent to which it accrues from the start of the increase until the start of the first pay period in which the increase is included in salary or wages; and
-- (bb) includes a benefit under [section CE 2(2) or (4)](#DLM1512781) (Value and timing of benefits under share purchase agreements) in relation to which the employer has made an election under [section RD 7B](#DLM7269557) to withhold an amount of tax; and
+- (bb) includes a benefit under [section CE 1(1)(d)](#DLM1512779) (Amounts derived in connection with employment) in relation to which the employer has made an election under [section RD 7B](#DLM7269557) to withhold an amount of tax; and
 - (c) includes an amount of income that a person derives under [section CE 9](#DLM1512805) (Restrictive covenants) or [CE 10](#DLM1512809) (Exit inducements) if the income is derived in connection with an employment relationship between the person and the person who paid the amount; and
 - (d) does not include a payment of exempt income.
 
@@ -93394,6 +93676,7 @@ amount, amount of tax, employment, exempt income, income, pay, pay period, salar
 
 - Section RD 7(1)(b)(iv): replaced, on 1 April 2018, by [section 193(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175442) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(1)(bb): inserted, on 1 April 2017, by [section 56(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065) (and see [section 56(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516065)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7(1)(bb): amended, on 29 September 2018, by [section 192](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175441) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(2) heading: repealed, on 1 April 2018, pursuant to [section 193(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175442) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(2): repealed, on 1 April 2018, by [section 193(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175442) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7(3) heading: inserted, on 29 March 2018 (with effect on 1 April 2008), by [section 194(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) (and see [section 194(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12345) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -93408,33 +93691,38 @@ amount, amount of tax, employment, exempt income, income, pay, pay period, salar
 
 <a id="DLM7269557"></a>
 
-#### RD 7B Treatment of certain benefits under employee share agreements
+#### RD 7B Treatment of certain benefits under employee share schemes
 
 **When this section applies**
 
-(1) This section applies, for an employee or a former employee, when—
-
-- (a) an employer has a share purchase agreement that applies for a class of their employees; and
-- (b) the employee who is a member of the class receives a benefit described in [section CE 2(2) or (4)](#DLM1512781) (Value and timing of benefits under share purchase agreements) in relation to the agreement.
+(1) This section applies for an employee or a former employee who receives a benefit under [section CE 1(1)(d)](#DLM1512779) (Amounts derived in connection with employment) in relation to an employee share scheme.
 
 **What this section does not apply to**
 
-(2) This section does not apply to a benefit arising under a share purchase scheme approved by the Commissioner on meeting the criteria set out in [sections DC 13](#DLM1513791) and [DC 14](#DLM1513793) (which relate to loans to employees under share purchase schemes).
+(2) *\[Repealed\]*
 
 **Withholding amounts of tax**
 
-(3) The employer may choose, in relation to the share purchase agreement, to withhold and pay an amount of tax for the benefit. The employer makes the election by—
+(3) The employer may choose, in relation to the employee share scheme, to withhold and pay an amount of tax for the benefit. The employer makes the election by—
 
 - (a) calculating the amount of tax that must be withheld and paying the amount to the Commissioner as described in [section RD 4(1)](#DLM1519944); and
 - (b) including the amount of the benefit in their employer monthly schedule under [section RD 22(1)](#DLM1519988); and
 - (c) making the disclosure referred to in paragraph (b) within the time required under [section RD 6(3)(a)](#DLM1519950).
 
-amount, amount of tax, associated person, Commissioner, employee, employer, employer monthly schedule, employment income, extra pay, pay, share purchase agreement, share purchase scheme, tax
+amount, amount of tax, associated person, Commissioner, employee, employee share scheme, employer, employer monthly schedule, employment income, extra pay, pay, share purchase scheme, tax
 
 <details><summary>Amendment history</summary>
 
 - Section RD 7B: inserted, on 1 April 2017, by [section 57(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516066) (and see [section 57(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516066)) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 7B heading: amended, on 29 September 2018, by [section 195(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B(1) heading: replaced, on 29 September 2018, by [section 195(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B(1): replaced, on 29 September 2018, by [section 195(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B(2) heading: repealed, on 29 September 2018, by [section 195(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B(2): repealed, on 29 September 2018, by [section 195(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B(3): amended, on 29 September 2018, by [section 195(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section RD 7B(3)(c): amended, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 88(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912600) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section RD 7B list of defined terms **employee share scheme**: inserted, on 29 September 2018, by [section 195(4)(a)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section RD 7B list of defined terms **share purchase agreement**: repealed, on 29 September 2018, by [section 195(4)(b)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175443) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 
 </details>
 
@@ -102112,7 +102400,7 @@ In this Act, unless the context requires otherwise,—
 - (c) in [sections CB 29](#DLM1512489) (Disposal of minerals) and [DB 30](#DLM1513647) (Cost of certain minerals), includes—
   - (i) to grant a licence or easement:
   - (ii) to grant a right to take minerals from land:
-- (d) is defined in [section CE 2](#DLM1512781) (Value and timing of benefits under share purchase agreements) for the purposes of that section:
+- (d) *\[Repealed\]*
 - (e) in [sections CT 1](#DLM1512956), [DT 2 to DT 4](#DLM1514041), [DT 8 to DT 11](#DLM1514060), [DT 13](#DLM1514074), [DT 19](#DLM1514087), [DZ 6](#DLM1514223), [EJ 15](#DLM1515134), [EJ 16](#DLM1515136), [EJ 17](#DLM1515138), [EZ 3](#DLM1515984), and [GB 20](#DLM1516950) (which relate to mining),—
   - (i) means to sell or transfer an asset, voluntarily or involuntarily; and
   - (ii) includes to lose or destroy an asset:
@@ -102248,6 +102536,10 @@ In this Act, unless the context requires otherwise,—
 - (e) for an employer, means an employee of the employer
 
 **employee share loan** is defined in [section CX 35](#DLM1513409) (Meaning of employee share loan)
+
+**employee share scheme** is defined in [section CE 7](#DLM1512798) (Meaning of employee share scheme)
+
+**employee share scheme beneficiary** is defined in [section CE 7C](#LMS92766) (Meaning of employee share scheme beneficiary)
 
 **employee’s superannuation accumulation** means the total superannuation contributions, together with any return on them, to which the complying fund rules apply, and are—
 
@@ -105054,7 +105346,7 @@ In this Act, unless the context requires otherwise,—
 - (a) means a scheme comprising 1 or more steps undertaken by a company by which it—
   - (i) notifies some or all of its shareholders that shares are to be issued on a particular date; and
   - (ii) gives the notified shareholders an option to have some or all of the shares issued to them repurchased by the company:
-- (b) does not include an issue of shares under a share purchase agreement or a share purchase scheme
+- (b) does not include an issue of shares under a employee share scheme or a share purchase scheme
 
 **profit participation policy**—
 
@@ -105355,6 +105647,8 @@ In this Act, unless the context requires otherwise,—
 **repairs**, in [sections CC 2](#DLM1512509) (Non-compliance with covenant for repair) and [DB 21](#DLM1513620) (Amounts paid for non-compliance with covenant for repair), includes painting and general maintenance
 
 **replaced area fraction** is defined in [section DO 9](#DLM1513956) (Meaning of replaced area fraction and diminished value) for the purposes of [sections DO 5](#DLM1513926) and [DO 6](#DLM1513931) (which relate to horticultural plants)
+
+**replacement employee share scheme** is defined in [section CE 7D](#LMS94115) (Meaning of replacement employee share scheme)
 
 **replacement ETS unit**
 
@@ -105677,7 +105971,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) the interest does not result from an investment from a designated source; and
   - (iii) the investor’s interest does not result from an investment made in the fund on or before 22 June 1983, including an amount treated as invested at that date as **pre-1983 investments** under [section HR 3(8)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds):
 - (e) does not include a withdrawable share in a building society, except in the definitions of **investment society dividend** and **withdrawable share**:
-- (f) is further defined in [section CE 6](#DLM1512795) (Meaning of share: when share acquired) for the purposes of [sections CE 2 to CE 4](#DLM1512781) and [CE 7](#DLM1512798) (which relate to share purchase agreements):
+- (f) *\[Repealed\]*
 - (g) is further defined in [section CW 26F](#LMS32498) (Meaning of share) for the purposes of [section CW 26C](#LMS32492) (Meaning of exempt ESS)
 
 **share-lending arrangement** means an arrangement, entered into on or after 1 July 2006, that is a returning share transfer, and—
@@ -105699,11 +105993,13 @@ In this Act, unless the context requires otherwise,—
 
 **share-lending right** means, for a share supplier under a share-lending arrangement, a conditional or unconditional right to acquire the original share or an identical share under the share-lending arrangement
 
-**share purchase agreement** is defined in [sections CE 7](#DLM1512798) (Meaning of share purchase agreement) and [CZ 1](#DLM1513493) (Share purchase agreement income before 19 July 1968) for the purposes of [sections CE 1 to CE 4](#DLM1512779) (which relate to employment income), [EX 38](#DLM1515537) (Exemption for employee share purchase scheme of grey list company), HC 27B(3B) (Who is a settlor?), and the definition of **profit distribution plan**
+**share purchase agreement**
 
 **share purchase scheme**
 
 **share reorganisation**, in the FIF rules and for a person and an attributing interest in a FIF, means an action of the FIF that causes an increase or reduction, other than for consideration, of the attributing interests held by persons, including the person, who hold attributing interests in the FIF immediately before the action
+
+**share scheme taxing date** is defined in [section CE 7B](#LMS92763) (Meaning of share scheme taxing date)
 
 **share supplier** means a person, described as a share supplier, in the definition of **returning share transfer**, from whom a share user acquires an original share under a returning share transfer
 
@@ -105740,13 +106036,10 @@ In this Act, unless the context requires otherwise,—
 
 **shareholder dividend statement** means a statement required by [section 29](../1994/166-tax-administration-act-1994.md#DLM350771) of the Tax Administration Act 1994 to be given by a company to a shareholder to whom is paid a dividend referred to in that section
 
-**shareholder-employee**,—
+**shareholder-employee** means a person who receives or is entitled to receive—
 
-- (a) in [sections EA 4](#DLM1514274) (Deferred payment of employment income) and [EI 9](#DLM1515082) (Matching rule for employment income of shareholder-employee), and in the FBT rules and [section 177A](../1994/166-tax-administration-act-1994.md#DLM358350) of the Tax Administration Act 1994, means a person who receives or is entitled to receive—
-  - (i) salary or wages to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) (which relate to income other than PAYE) applies:
-  - (ii) income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) applies
-- (b) *\[Repealed\]*
-- (c) *\[Repealed\]*
+- (a) salary or wages to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) (which relate to income other than PAYE) applies:
+- (b) income, other than from a PAYE income payment, to which [section RD 3B](#DLM7224992) or [RD 3C](#DLM7224994) applies
 
 **shareholder FDP ratio**
 
@@ -106733,6 +107026,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **direct income interest**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(42)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dispose** paragraph (a): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(4)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **dispose** paragraph (c): amended, on 1 April 2014, by [section 127(7)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **dispose** paragraph (d): repealed, on 29 September 2018, by [section 243(14)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **dispose** paragraph (e): amended, on 1 April 2014, by [section 127(7)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **dispose** paragraph (f)(ib): inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(11)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **dispose** paragraph (g): amended, on 1 April 2008, by [section 23(4)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -106785,6 +107079,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **employee** paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(50)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employee** paragraph (d): replaced, on 29 March 2018, by [section 243(18)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **employee** paragraph (db): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(14)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **employee share scheme**: inserted, on 29 September 2018, by [section 243(19)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **employee share scheme beneficiary**: inserted, on 29 September 2018, by [section 243(19)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **employee's superannuation accumulation** paragraph (a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(51)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **employer** paragraph (b)(iib): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(15)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **employer** paragraph (b)(iib): amended (with effect on 1 April 2011), on 2 November 2012, by [section 154(10)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -107414,6 +107710,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **principal settlor**: amended, on 29 March 2018 (applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), by [section 243(59)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **private use**: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(33)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **profit distribution plan**: inserted (with effect on 1 October 2012), on 2 November 2012, by [section 154(31)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section YA 1 **profit distribution plan** paragraph (b): amended, on 29 September 2018, by [section 243(60)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **profit participation policy**: inserted, on 1 July 2010, by [section 557(169)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **profit participation policy** paragraph (a): replaced (with effect on 1 July 2010 and applying for the income year including 1 July 2010 and later income years), on 30 March 2017, by [section 288(86)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **profit participation policy** paragraph (b)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by [section 132(35)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -107484,6 +107781,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **relative** paragraph (bb): inserted, on 2 November 2012 (applying for income years beginning on or after the date on which the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985802) receives the Royal assent), by [section 154(35)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **relative** paragraph (c): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **removal or restoration operations**: repealed, on 1 April 2018, by [section 243(63)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) (and see [section 243(90)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section YA 1 **replacement employee share scheme**: inserted, on 29 September 2018, by [section 243(64)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **replacement ETS unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **replacement forest land emissions unit**: inserted (with effect on 1 January 2009), on 6 October 2009, by [section 557(181)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **replacement forest land emissions unit** paragraph (a): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 117(22)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -107565,12 +107863,12 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **settlor** paragraph (a): replaced (with effect on 4 September 2010), on 27 February 2014, by [section 127(51)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **settlor** paragraph (c): added, on 1 April 2010, by [section 557(196)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **share** paragraph (bb): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(197)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **share** paragraph (f): repealed, on 29 September 2018, by [section 243(73)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **share** paragraph (g): replaced, on 29 March 2018, by [section 243(74)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section YA 1 **share purchase agreement**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(198)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **share purchase agreement**: amended (with effect on 1 October 2012), on 2 November 2012, by [section 154(37)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section YA 1 **share purchase agreement**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(29)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **share purchase agreement**: repealed, on 29 September 2018, by [section 243(75)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **share purchase scheme**: repealed, on 29 March 2018, by [section 243(76)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **share reorganisation**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(199)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **share scheme taxing date**: inserted, on 29 September 2018, by [section 243(77)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **shareholder** paragraph (c): amended, on 1 April 2017, by [section 288(105)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **shareholder** paragraph (c): amended, on 30 March 2017, by [section 288(104)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **shareholder** paragraph (c): amended, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -107578,12 +107876,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **shareholder base**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **shareholder base allowable deductions**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **shareholder base income**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **shareholder-employee** paragraph (a): amended, on 29 March 2018 (with effect on 30 March 2017), by [section 243(78)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section YA 1 **shareholder-employee** paragraph (a): amended, on 30 March 2017, by [section 288(106)(a)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 **shareholder-employee** paragraph (a)(i): inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 243(78)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section YA 1 **shareholder-employee** paragraph (a)(ii): inserted, on 29 March 2018 (with effect on 30 March 2017), by [section 243(78)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section YA 1 **shareholder-employee** paragraph (b): repealed, on 30 March 2017, by [section 288(106)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section YA 1 **shareholder-employee** paragraph (c): repealed, on 30 March 2017, by [section 288(106)(b)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section YA 1 **shareholder-employee**: replaced, on 29 September 2018, by [section 243(79)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **shareholder FDP ratio**: repealed, on 1 April 2017, by [section 288(107)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section YA 1 **shareholder portion**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(13)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **shareholding**: inserted, on 24 February 2016, by [section 235(60)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -112818,7 +113111,7 @@ that enterprise shall be deemed to have a permanent establishment in that State 
 
 | *Column 1*<br>**Annual amount, calculated in accordance with** <br>**[section MF 3(2)(a)](#DLM1518582)** | *Column 2*<br>**Annualised equivalent amount for section MF 3(2)(b)**<br>$ |
 | --- | --- |
-| Amount does not exceed $42,700 | $42,700 |
+| Amount does not exceed $42,700 | 42,700 |
 | Amount exceeds $42,700 but does not exceed $44,000 | 44,000 |
 | Amount exceeds $44,000 but does not exceed $45,500 | 45,500 |
 | Amount exceeds $45,500 but does not exceed $47,000 | 47,000 |
