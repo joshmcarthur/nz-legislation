@@ -10,15 +10,27 @@ gazetted: "2017-11-16"
 
 # Judicial Salaries and Allowances (2017/18) Determination 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/280-judicial-salaries-and-allowances-2017-18-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/280-judicial-salaries-and-allowances-2017-18-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/280-judicial-salaries-and-allowances-2017-18-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/280/en/2017-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/280-judicial-salaries-and-allowances-2017-18-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/280-judicial-salaries-and-allowances-2017-18-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/280-judicial-salaries-and-allowances-2017-18-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/280/en/2018-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [sections 12B(1)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) and [19](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16167) of the Remuneration Authority Act 1977 and,—
+**Version as at:** 30 September 2018
 
-- (a) in relation to the Chief Justice and the other Judges of the Supreme Court, the President of the Court of Appeal and the other Judges of the Court of Appeal, and the Chief High Court Judge and the other Judges of the High Court, to [section 135(a) and (b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759486) of the Senior Courts Act 2016:
-- (b) in relation to the Chief District Court Judge, each principal Judge, and the other District Court Judges, to [section 34(a) and (b)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942318) of the District Court Act 2016:
-- (c) in relation to the Chief Judge of the Employment Court and the other Judges of the Employment Court, to [section 206(1)(a) and (b)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61410) of the Employment Relations Act 2000:
-- (d) in relation to the Chief Judge of the Māori Land Court, the Deputy Chief Judge of the Māori Land Court, and the other Judges of the Māori Land Court, to [section 13(1)(a) and (b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290539) of Te Ture Whenua Māori Act 1993:
-- (e) in relation to the chief coroner, to [section 110(1)(b)](../../../act/public/2006/38-coroners-act-2006.md#DLM377862) of the Coroners Act 2006,—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Judicial Salaries and Allowances (2017/18) Determination 2017: expired, on 30 September 2018, by [clause 3](#DLM7480306).
+
+</details>
+
+Pursuant to [sections 12B(1)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) and [19](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16167) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and,—
+
+- (a) in relation to the Chief Justice and the other Judges of the Supreme Court, the President of the Court of Appeal and the other Judges of the Court of Appeal, and the Chief High Court Judge and the other Judges of the High Court, to [section 135(a) and (b)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759486) of the [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759202):
+- (b) in relation to the Chief District Court Judge, each principal Judge, and the other District Court Judges, to [section 34(a) and (b)](../../../act/public/2016/49-district-court-act-2016.md#DLM6942318) of the [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md#DLM6942200):
+- (c) in relation to the Chief Judge of the Employment Court and the other Judges of the Employment Court, to [section 206(1)(a) and (b)](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61410) of the [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md#DLM58316):
+- (d) in relation to the Chief Judge of the Māori Land Court, the Deputy Chief Judge of the Māori Land Court, and the other Judges of the Māori Land Court, to [section 13(1)(a) and (b)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290539) of [Te Ture Whenua Māori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881):
+- (e) in relation to the chief coroner, to [section 110(1)(b)](../../../act/public/2006/38-coroners-act-2006.md#DLM377862) of the [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md#DLM377056),—
 
 the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -163,3 +175,21 @@ In the meantime, the Authority has made an increase of approximately 1.9% (round
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 16 November 2017.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Judicial Salaries and Allowances (2017/18) Determination 2017 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Judicial Salaries and Allowances (2017/18) Determination 2017 (LI 2017/280): [clause 3](#DLM7480306)
