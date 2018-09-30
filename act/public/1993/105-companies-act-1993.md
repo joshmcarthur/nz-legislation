@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2018-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 30 September 2018
 
 **Assent:** 28 September 1993
 
@@ -15877,7 +15877,7 @@ A liquidator of a company has power to—
 
 #### 3 Provisions concerning preferential payments to employees
 
-(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $22,160 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
+(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $23,960 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
 
 (2) The sum stated in subclause (1) must be adjusted as follows:
 
@@ -15899,7 +15899,7 @@ A liquidator of a company has power to—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 3(1): $22,160 is the maximum priority amount, on 30 September 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/201-companies-maximum-priority-amount-order-2015.md) of the Companies (Maximum Priority Amount) Order 2015 (LI 2015/201).
+- Schedule 7 clause 3(1): $23,960 is the maximum priority amount, on 30 September 2018, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/146-companies-maximum-priority-amount-order-2018.md) of the Companies (Maximum Priority Amount) Order 2018 (LI 2018/146).
 - Schedule 7 clause 3(2)(b): amended, on 30 May 2017, by [section 38](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971685) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
@@ -16418,6 +16418,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 6](../2018/27-statutes-amendment-act-2018.md#DLM7227073)
 
+Companies (Maximum Priority Amount) Order 2018 (LI 2018/146): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/146-companies-maximum-priority-amount-order-2018.md)
+
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962186)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 3](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971648)
@@ -16441,8 +16443,6 @@ New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-z
 Employment Relations Amendment Act 2016 (2016 No 9): [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246)
 
 [Companies Amendment Act 2015](../2015/97-companies-amendment-act-2015.md#DLM6602502) (2015 No 97)
-
-Companies (Maximum Priority Amount) Order 2015 (LI 2015/201): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/201-companies-maximum-priority-amount-order-2015.md)
 
 Financial Reporting Amendment Act 2014 (2015 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
