@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2018-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 30 September 2018
 
 **Assent:** 13 August 1996
 
@@ -16763,12 +16763,6 @@ SFE17
 | CRA8 | 3 |
 | CRA9 | 3 |
 | CRA10 | 3 |
-| LFE11 | 2 |
-| LFE12 | 2 |
-| LFE13 | 2 |
-| LFE14 | 2 |
-| LFE15 | 2 |
-| LFE16 | 2 |
 | OYS7 | 3 |
 | PAU1 | 1 |
 | PAU2 | 1 |
@@ -16783,19 +16777,13 @@ SFE17
 | PAU10 | 1 |
 | SCA1 | 3 |
 | SCA7 | 3 |
-| SFE11 | 2 |
-| SFE12 | 2 |
-| SFE13 | 2 |
-| SFE14 | 2 |
-| SFE15 | 2 |
-| SFE16 | 2 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 8 Part 1: amended, on 30 September 2018, by [clause 4(2)(a)](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72478) (and see [clause 3](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72477) for application) of the Fisheries (Schedule 8) Order 2018 (LI 2018/145).
+- Schedule 8 Part 1: amended, on 30 September 2018, by [clause 4(2)(b)](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72478) (and see [clause 3](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72477) for application) of the Fisheries (Schedule 8) Order 2018 (LI 2018/145).
 - Schedule 8 Part 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 5(2)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872401) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
-- Schedule 8 Part 1: amended, on 1 February 2017 (applies on and from 1 February 2017), by [clause 5(3)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872401) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
 - Schedule 8 Part 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 4(2)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
-- Schedule 8 Part 1: amended, on 1 October 2016 (applies on and from 1 October 2016), by [clause 4(3)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418) of the Fisheries (Schedule 8) Order 2016 (LI 2016/145).
 - Schedule 8 Part 1: amended, on 1 October 2007, by [clause 6](../../../secondary-legislation/pco-drafted/2007/31-fisheries-schedules-2-5-6-and-8-order-2007.md#DLM426778) of the Fisheries (Schedules 2, 5, 6, and 8) Order 2007 (SR 2007/31).
 - Schedule 8 Part 1: amended, on 31 March 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2003/28-fisheries-removal-of-packhorse-rock-lobster-from-eighth-schedule-order-2003.md#DLM183457) of the Fisheries (Removal of Packhorse Rock Lobster from Eighth Schedule) Order 2003 (SR 2003/28).
 
@@ -19002,6 +18990,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Fisheries (Schedule 8) Order 2018](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72472) (LI 2018/145)
+
 Statutes Amendment Act 2018 (2018 No 27): [section 55](../2018/27-statutes-amendment-act-2018.md#DLM7227129)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
@@ -19012,7 +19002,7 @@ Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicia
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
-Fisheries (Schedule 8) Order 2016 (LI 2016/145): [clauses 4](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418), [5](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872401)
+Fisheries (Schedule 8) Order 2016 (LI 2016/145): [clauses 4(2)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872418), [5(2)](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872401)
 
 Fisheries (Alteration of Quota Management Areas—Freshwater Eel) Order 2016 (LI 2016/144): [clauses 6–8](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872249), [11–14](../../../secondary-legislation/pco-drafted/2016/144-fisheries-alteration-of-quota-management-areasfreshwater-eel-order-2016.md#DLM6872259)
 
