@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2018-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 30 September 2018
 
 **Assent:** 7 November 2006
 
@@ -41,7 +41,7 @@ OIC 2007/332 2007-12-03
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Insolvency Act 2006 brought into force, on 3 December 2007, by the [Insolvency Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/332-insolvency-act-2006-commencement-order-2007.md#DLM981315) (SR 2007/332).
+- Section 2: Insolvency Act 2006 brought into force, on 3 December 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/332-insolvency-act-2006-commencement-order-2007.md#DLM981322) of the Insolvency Act 2006 Commencement Order 2007 (SR 2007/332).
 
 </details>
 
@@ -4078,7 +4078,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 #### 276 Provisions concerning preferential payments to employees
 
-(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [section 274(2)](#DLM387286) must not, in the case of any one employee, exceed $22,160 or any greater amount that is prescribed under subsection (2) at the date of adjudication.
+(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [section 274(2)](#DLM387286) must not, in the case of any one employee, exceed $23,960 or any greater amount that is prescribed under subsection (2) at the date of adjudication.
 
 (2) The sum stated in subsection (1) must be adjusted as follows:
 
@@ -4102,7 +4102,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 <details><summary>Amendment history</summary>
 
-- Section 276(1): $22,160 is the maximum priority amount, on 30 September 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/202-insolvency-maximum-priority-amount-order-2015.md) of the Insolvency (Maximum Priority Amount) Order 2015 (LI 2015/202).
+- Section 276(1): $23,960 is the maximum priority amount, on 30 September 2018, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/147-insolvency-maximum-priority-amount-order-2018.md) of the Insolvency (Maximum Priority Amount) Order 2018 (LI 2018/147).
 
 </details>
 
@@ -7789,6 +7789,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Insolvency (Maximum Priority Amount) Order 2018 (LI 2018/147): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/147-insolvency-maximum-priority-amount-order-2018.md)
+
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 9](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962222)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 10](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971815)
@@ -7802,8 +7804,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Insolvency (CPI Adjustments) Amendment Order 2016](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735821) (LI 2016/33)
-
-Insolvency (Maximum Priority Amount) Order 2015 (LI 2015/202): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/202-insolvency-maximum-priority-amount-order-2015.md)
 
 Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33): [section 82](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM5146630)
 
