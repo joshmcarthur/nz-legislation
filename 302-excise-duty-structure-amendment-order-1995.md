@@ -2,6 +2,7 @@
 title: "Excise Duty (Structure) Amendment Order 1995"
 work: "secondary-legislation/pco-drafted/1995/302"
 number: "SR 1995/302"
+made: "1995-12-18"
 gazetted: "1995-12-20"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "1995-12-20"
 
 # Excise Duty (Structure) Amendment Order 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/302-excise-duty-structure-amendment-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/302-excise-duty-structure-amendment-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/302-excise-duty-structure-amendment-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/302/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/302-excise-duty-structure-amendment-order-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/302-excise-duty-structure-amendment-order-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/302-excise-duty-structure-amendment-order-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/302/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered in New Zealand Customs.
+**Version as at:** 1 October 2018
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This order is administered by the New Zealand Customs.
+
+<details><summary>Amendment history</summary>
+
+- Excise Duty (Structure) Amendment Order 1995: revoked, on 1 October 2018, pursuant to [section 442](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM207388"></a>
 
@@ -109,6 +120,20 @@ Clerk of the Executive Council.
 
 This order, which comes into effect on 1 January 1996, provides for the restructuring of Schedule 3 to the Customs Act 1966 to ensure its conformity to the Tariff.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 December 1995.
+
+**Reprint notes**
+
+### 1 General
+
+This is an reprint of the Excise Duty (Structure) Amendment Order 1995 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 442](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039956)
