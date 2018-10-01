@@ -9,9 +9,21 @@ assent: "2005-02-21"
 
 # Customs and Excise (Motor Spirits) Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/1/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 **Assent:** 21 February 2005
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs and Excise (Motor Spirits) Amendment Act 2005: repealed, on 1 October 2018, pursuant to [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -47,7 +59,7 @@ The purpose of this Part is to amend the principal Act to enable indexation of t
 
 <a id="DLM333232"></a>
 
-#### 4 New section [79A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) inserted
+#### 4 New section 79A inserted
 
 The principal Act is amended by inserting, after section [79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the following section:
 
@@ -65,7 +77,7 @@ The principal Act is amended by inserting, after section [79](https://github.com
 >
 > (3) No new rate of excise duty or excise-equivalent duty imposed on any goods under subsection (1) may exceed a rate calculated in accordance with the following formula:
 >
-> ![Image](1-customs-and-excise-motor-spirits-amendment-act-2005/act_nzl_pub.2005_001_bdy_pt.1_s.4_gph.1_v1.jpg)
+> ![Equation](1-customs-and-excise-motor-spirits-amendment-act-2005/act_nzl_pub.2005_001_bdy_pt.1_s.4_gph.1_v1.jpg)
 >
 > where—
 >
@@ -98,7 +110,7 @@ The purpose of this Part is to amend the principal Act to increase, by 5 cents p
 
 <a id="DLM333243"></a>
 
-#### 7 Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) amended
+#### 7 Schedule 3 amended
 
 (1) Part [A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 3 of the principal Act is amended by omitting so much as relates to Excise item numbers 99.75.15C and 99.75.18H, and substituting the Excise item numbers and rates of duty specified in Part [A](#DLM333245) of the Schedule.
 
@@ -106,7 +118,7 @@ The purpose of this Part is to amend the principal Act to increase, by 5 cents p
 
 <a id="DLM333244"></a>
 
-## Schedule Amendments to Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of principal Act (excise and excise-equivalent duties)
+## Schedule Amendments to Schedule 3 of principal Act (excise and excise-equivalent duties)
 
 s [7](#DLM333243)
 
@@ -128,16 +140,16 @@ s [7](#DLM333243)
 | 2710.19.11 or 2710.19.29 | - Motor spirit with a Research Octane No. (RON) less than 92 (regular grade) which, if manufactured in New Zealand, would be classified within Excise item 99.75.15C | per l | 41.2¢ *plus* 8¢ per g of Pb |
 | 2710.19.11 or 2710.19.29 | - Motor spirit with a Research Octane No. (RON) 92 or greater (premium grade) which, if manufactured in New Zealand, would be classified within Excise item number 99.75.18H | per l | 41.20 *plus* 8¢ per g of Pb |
 
-**Legislative history**
+**Eprint notes**
 
-11 August 2004 Introduction (Bill 173-1)
+### 1 General
 
-4 November 2004 First reading and referral to Finance and Expenditure Committee
+This is an eprint of the Customs and Excise (Motor Spirits) Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-13 December 2004 Reported from Finance and Expenditure Committee (Bill 173-2)
+### 2 About this eprint
 
-8 February 2005 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-15 February 2005 Committee of the whole House
+### 3 Amendments incorporated in this eprint
 
-16 February 2005 Third reading
+Customs and Excise Act 2018 (2018 No 4): [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956)
