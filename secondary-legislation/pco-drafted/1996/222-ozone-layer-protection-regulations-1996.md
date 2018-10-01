@@ -10,9 +10,9 @@ gazetted: "1996-08-15"
 
 # Ozone Layer Protection Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2017
+**Version as at:** 1 October 2018
 
 Michael Hardie Boys, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [Part 3](../../../act/public/1996/40-ozone-layer-protection-act-1996.md#DLM391913) of the Ozone Layer Protection Act 1996, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council and on the recommendation of the Minister for the Environment whose recommendation has been made—
+Pursuant to [Part 3](../../../act/public/1996/40-ozone-layer-protection-act-1996.md#DLM391913) of the [Ozone Layer Protection Act 1996](../../../act/public/1996/40-ozone-layer-protection-act-1996.md#DLM391468), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council and on the recommendation of the Minister for the Environment whose recommendation has been made—
 
 - (a) after consultation by that Minister in accordance with [section 17](../../../act/public/1996/40-ozone-layer-protection-act-1996.md#DLM391915) of that Act; and
 - (b) after being satisfied that, after making the regulations, New Zealand will be able to give effect to its obligations under the Convention and the Protocol,—
@@ -82,7 +82,7 @@ In these regulations, unless the context otherwise requires,—
 
 **EPA** means the Environmental Protection Authority established by [section 7](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
 
-**exportation** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and **export** has a corresponding meaning
+**exportation** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018, and **export** has a corresponding meaning
 
 **fire extinguisher** includes any permanently installed drench system in a building, ship, or aircraft
 
@@ -92,7 +92,7 @@ In these regulations, unless the context otherwise requires,—
 
 **HCFC** means any substance specified in [Part 7](#DLM2508344) of Schedule 1
 
-**importation** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and **import** has a corresponding meaning
+**importation** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018, and **import** has a corresponding meaning
 
 **manufacture**, in relation to any controlled substance, means the process of creating a controlled substance but excludes any process which cleans or reclaims a bulk controlled substance
 
@@ -153,6 +153,8 @@ and **sell** and **sold** have corresponding meanings
 - Regulation 2 **bromochloromethane**: inserted, on 16 November 2000, by [regulation 3(1)](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM10799) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
 - Regulation 2 **complying country**: substituted, on 16 November 2000, by [regulation 3(2)](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM10799) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
 - Regulation 2 **EPA**: inserted, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 2 **exportation**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 2 **importation**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 2 **Minister**: revoked, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 2 **party**: inserted, on 16 November 2000, by [regulation 3(1)](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM10799) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
 - Regulation 2 **pre-shipment applications**: substituted, on 16 November 2000, by [regulation 3(4)](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM10799) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
@@ -1952,6 +1954,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Ozone Layer Protection Amendment Regulations 2016](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916337) (LI 2016/247)
 
