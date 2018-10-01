@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2018-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 June 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 17 November 1994
 
@@ -721,13 +721,13 @@ shall comply with the relevant provisions of this Act and any relevant rules.
 - (c) the Director is satisfied that the pleasure craft is adequately crewed for the voyage; and
 - (d) the pleasure craft and the master comply with any relevant maritime rules.
 
-(2) No pleasure craft shall be entitled to a certificate of clearance to depart from any port in New Zealand under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) unless subsection (1) has been satisfied.
+(2) No pleasure craft shall be entitled to a certificate of clearance to depart from any port in New Zealand under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) unless subsection (1) has been satisfied.
 
 1952 No 49 s 308; 1987 No 184 s 14
 
 <details><summary>Amendment history</summary>
 
-- Section 21(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 21(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -1405,7 +1405,7 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 
 (3) Navigation bylaws may specify the boundaries of any port, harbour, or waters to which the bylaws relate.
 
-1974 No 66 [ss 684B](../1974/66-local-government-act-1974.md#DLM423833), [684C](../1974/66-local-government-act-1974.md#DLM423835), [684D](../1974/66-local-government-act-1974.md#DLM423837), [684E](../1974/66-local-government-act-1974.md#DLM423837), [684F](../1974/66-local-government-act-1974.md#DLM423842)
+1974 No 66 [ss 684B](../1974/66-local-government-act-1974.md#DLM423833), [684C](../1974/66-local-government-act-1974.md#DLM423835), [684D](../1974/66-local-government-act-1974.md#DLM423837), [684E](../1974/66-local-government-act-1974.md#DLM423840), [684F](../1974/66-local-government-act-1974.md#DLM423842)
 
 <details><summary>Amendment history</summary>
 
@@ -1428,7 +1428,7 @@ For the purposes of carrying out his or her duties under this Part, a harbourmas
 
 (4) Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document for an offence against subsection (1) may be filed within 12 months of the time when the matter to which the charging document relates arose.
 
-1974 No 66 [ss 683](../1974/66-local-government-act-1974.md#DLM423801), [698](../1974/66-local-government-act-1974.md#DLM423858), [699](../1974/66-local-government-act-1974.md#DLM424273)
+1974 No 66 [ss 683](../1974/66-local-government-act-1974.md#DLM423801), [698](../1974/66-local-government-act-1974.md#DLM424270), [699](../1974/66-local-government-act-1974.md#DLM424273)
 
 <details><summary>Amendment history</summary>
 
@@ -9414,7 +9414,7 @@ The Authority shall consult the Oil Pollution Advisory Committee before advising
 
 (1) A receipt shall, if requested, be given to any person paying any oil pollution levy.
 
-(2) Where any levy is payable in respect of a contributing ship, the ship is not entitled to a certificate of clearance under [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 until payment is made or evidence of earlier payment of the levy is produced to the chief executive of the New Zealand Customs Service.
+(2) Where any levy is payable in respect of a contributing ship, the ship is not entitled to a certificate of clearance under [section 37](../2018/4-customs-and-excise-act-2018.md#DLM7039235) of the Customs and Excise Act 2018 until payment is made or evidence of earlier payment of the levy is produced to the chief executive of the New Zealand Customs Service.
 
 (3) If the chief executive of the New Zealand Customs Service refuses to issue a certificate of clearance where evidence of payment of any levy payable in respect of the ship concerned is not produced, he or she must, upon request, provide reasons in writing for the decision.
 
@@ -9425,6 +9425,7 @@ The Authority shall consult the Oil Pollution Advisory Committee before advising
 <details><summary>Amendment history</summary>
 
 - Section 338(2): substituted, on 15 November 2000, by [section 3](../2000/71-maritime-transport-amendment-act-2000.md#DLM77719) of the Maritime Transport Amendment Act 2000 (2000 No 71).
+- Section 338(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 338(3): substituted, on 15 November 2000, by [section 3](../2000/71-maritime-transport-amendment-act-2000.md#DLM77719) of the Maritime Transport Amendment Act 2000 (2000 No 71).
 - Section 338(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -15417,6 +15418,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Maritime Transport Amendment Act 2017](../2017/48-maritime-transport-amendment-act-2017.md#DLM7028200) (2017 No 48)
 
