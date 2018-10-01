@@ -10,7 +10,9 @@ gazetted: "2010-04-29"
 
 # United Nations Sanctions (Eritrea) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/96-united-nations-sanctions-eritrea-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/96-united-nations-sanctions-eritrea-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/96-united-nations-sanctions-eritrea-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/96/en/2010-04-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/96-united-nations-sanctions-eritrea-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/96-united-nations-sanctions-eritrea-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/96-united-nations-sanctions-eritrea-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/96/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 26th day of April 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946, His Excellency the Governor-General makes the following regulations—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
+
+Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), His Excellency the Governor-General makes the following regulations—
 
 - (a) acting on the advice and with the consent of the Executive Council; and
 - (b) for the purpose of giving effect to resolution 1907 (2009) of the Security Council of the United Nations, adopted under the United Nations Charter, which calls upon the Government of New Zealand and all other member States of the United Nations to apply in respect of Eritrea the measures set out in that resolution.
@@ -54,7 +62,9 @@ These regulations come into force on the 28th day after the date of their notifi
 
 **Committee** means the committee established under paragraph 11 of resolution 751 of the Security Council of the United Nations
 
-**Customs** or **the Customs** and **Customs officer** have the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs** or **the Customs** has the same meaning as Customs in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
+
+**Customs officer** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **designated agent** means a person designated as a person acting on behalf, or at the direction, of a designated person
 
@@ -92,6 +102,14 @@ These regulations come into force on the 28th day after the date of their notifi
 - (b) a list of the names, descriptions, and other identifying details of any specified entities; and
 - (c) any additions to, or deletions from, the lists referred to in paragraphs (a) and (b).
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **Customs** or **the Customs**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 3(1) **Customs** or **the Customs** and **Customs officer**: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 3(1) **Customs officer**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
 ### Exportation of arms
 
 <a id="DLM2836649"></a>
@@ -104,9 +122,15 @@ These regulations come into force on the 28th day after the date of their notifi
 
 <a id="DLM2836709"></a>
 
-#### 5 Customs and Excise Act 1996 to apply to prohibited exports
+#### 5 Customs and Excise Act 2018 to apply to prohibited exports
 
-All provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) with respect to prohibited exports (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply with respect to arms whose exportation is prohibited by [regulation 4](#DLM2836649) in all respects as if the exportation of the arms were prohibited under [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+All provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) with respect to prohibited exports (except [sections 388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857) and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858)) apply to arms whose exportation is prohibited by [regulation 4](#DLM2836649) as if the exportation of the arms were prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM2836710"></a>
 
@@ -260,22 +284,36 @@ If an offence against these regulations is alleged to have been committed outsid
 
 <a id="DLM2836728"></a>
 
-#### 19 Customs and Excise Act 1996 not affected
+#### 19 Customs and Excise Act 2018 not affected
 
-These regulations do not affect the operation of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+These regulations do not affect the operation of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM2836730"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force 28 days after their notification in the *Gazette*, give effect to resolution 1907 (2009) of the Security Council of the United Nations adopted on 23 December 2009, which calls for the imposition of certain sanctions in respect of Eritrea.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 April 2010.
 
-These regulations are administered by the Ministry of Foreign Affairs and Trade.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the United Nations Sanctions (Eritrea) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
