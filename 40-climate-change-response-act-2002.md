@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 18 November 2002
 
@@ -41,8 +41,8 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: [section 1](#DLM158587), [Part 1](#DLM158588), [subpart 3](#DLM159572) of Part 2, and Part 3 (other than section 50(1)(a) and (c)–(h) and section 51) brought into force, on 1 August 2003, by the [Climate Change Response Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/151-climate-change-response-act-commencement-order-2003.md#DLM195206) (SR 2003/151).
-- Section 2: [subparts 1](#DLM1662482) and [2](#DLM1662498) of Part 2 and [sections 50(1)(a) and (c)–(h)](#DLM160003) and [51](#DLM160010) brought into force, on 19 November 2007, by the [Climate Change Response Act Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md#DLM981493) (SR 2007/336).
+- Section 2: [section 1](#DLM158587), [Part 1](#DLM158588), [subpart 3](#DLM159572) of Part 2, and Part 3 (other than section 50(1)(a) and (c)–(h) and section 51) brought into force, on 1 August 2003, by [clause 2](../../../secondary-legislation/pco-drafted/2003/151-climate-change-response-act-commencement-order-2003.md#DLM195211) of the Climate Change Response Act Commencement Order 2003 (SR 2003/151).
+- Section 2: [subparts 1](#DLM1662482) and [2](#DLM1662498) of Part 2 and [sections 50(1)(a) and (c)–(h)](#DLM160003) and [51](#DLM160010) brought into force, on 19 November 2007, by [clause 2](../../../secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md#DLM981500) of the Climate Change Response Act Commencement Order 2007 (SR 2007/336).
 
 </details>
 
@@ -457,7 +457,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (a) transferred to any account other than the general cancellation account; or
 - (b) retired
 
-**export** has a corresponding meaning to exportation in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**export** has a corresponding meaning to exportation in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **farm dairy** has the same meaning as in [section 4(1)](../1999/93-animal-products-act-1999.md#DLM33515) of the Animal Products Act 1999
 
@@ -493,9 +493,9 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **holding account** means an account in the Registry for the purpose of holding units that have not been retired, surrendered, converted, or cancelled
 
-**import** has a corresponding meaning to importation in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**import** has a corresponding meaning to importation in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
-**importer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**importer** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **indigenous forest species** means a forest species that occurs naturally in New Zealand or has arrived in New Zealand without human assistance
 
@@ -568,8 +568,6 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - (a) all gaseous hydrocarbons produced from wells, including wet gas and residual gas remaining after the extraction of condensate from wet gas; and
 - (b) liquid hydrocarbons, other than condensate, extracted from wet gas and sold as natural gas liquids, for example, liquid petroleum gas; and
 - (c) coal seam gas
-
-**New Zealand Customs Service** and **the Customs** have the same meanings as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
 **New Zealand unit** means a unit issued by the Registrar and designated as a New Zealand unit
 
@@ -737,6 +735,8 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **temporary certified emission reduction unit** means a unit derived from a clean development mechanism project issued by the CDM registry, and designated as a temporary certified emission reduction unit by the CDM registry
 
+**the Customs** has the same meaning as Customs in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
+
 **tree weed** means a tree that is defined or designated as—
 
 - (a) a pest in a pest management strategy under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
@@ -867,6 +867,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **exotic forest species**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **expire** or **expiry**: inserted, on 1 August 2003, by [section 5(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390421) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) **export**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) **export**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) **farm dairy**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **financial year**: inserted, on 8 December 2009, by [section 8(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) **first commitment period**: inserted, on 1 August 2003, by [section 5(3)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390421) of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -885,7 +886,9 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **holding account**: amended, on 26 September 2008, by [section 6(11)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **holding account**: amended, on 1 August 2003, by [section 5(1)(c)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390421) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) **import**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) **import**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) **importer**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) **importer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) **independent transaction log**: repealed, on 26 September 2008, by [section 6(12)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **indigenous forest species**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **initial assigned amount**: amended, on 26 September 2008, by [section 6(13)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -912,7 +915,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **motor vehicle**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **motor vehicle levy**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **natural gas**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) **New Zealand Customs Service** and **the Customs**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 4(1) **New Zealand Customs Service** and **the Customs**: repealed, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) **New Zealand unit**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **nominated entity**: inserted, on 8 December 2009, by [section 8(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) **obligation fuel**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -959,6 +962,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **temporary certified emission reduction replacement account**: inserted, on 1 August 2003, by [section 5(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390421) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) **temporary certified emission reduction unit**: inserted, on 1 August 2003, by [section 5(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390421) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) **temporary certified emission reduction unit**: amended, on 26 September 2008, by [section 6(22)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) **the Customs**: inserted, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) **tree weed**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **tree weed spread**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **unincorporated body**: inserted, on 8 December 2009, by [section 8(2)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381647) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
@@ -1058,7 +1062,7 @@ If regulations are made under [section 30G(1)(p)](#DLM1661794), the Minister may
 - (a) the Minister of Finance has the written consent of the account holder; or
 - (b) if written consent is not given, the Minister of Finance gives the account holder reasonable notice and—
   - (i) the transfer is required to comply with New Zealand's obligations under the [Protocol](#DLM160087); or
-  - (ii) the account holder has failed to comply with [Part 2](#DLM159528) or any regulations made under [section 30G](#DLM1661794); or
+  - (ii) the account holder has failed to comply with [Part 2](#DLM159521) or any regulations made under [section 30G](#DLM1661794); or
 - (c) [section 30F(3)](#DLM1661793) applies.
 
 (3) For the purposes of subsection (2)(b)(i), **reasonable notice** means sufficient opportunity in the circumstances for the relevant account holder to make a written submission to the Minister of Finance on the transfer of the units before the units are transferred.
@@ -4523,7 +4527,7 @@ Despite [section 86(1)(a)](#DLM1662648), if an eligible industrial activity is p
 (1) The functions of the EPA are to—
 
 - (a) keep a register under [section 56](#DLM1662486) of persons who carry out activities and a register of persons who register under [section 57](#DLM1662487) as participants; and
-- (b) receive and collate the data and other information provided by participants under this Part and [Part 5](#DLM1662715); and
+- (b) receive and collate the data and other information provided by participants under this Part and [Part 5](#DLM1662760); and
 - (ba) administer allocations relating to industry and agriculture in accordance with [sections 80 to 86E](#DLM1662642); and
 - (c) approve the use of unique emissions factors by participants in accordance with [section 91](#DLM1662656); and
 - (d) direct the Registrar to transfer New Zealand units to which participants are entitled for removal activities to participants’ holding accounts; and
@@ -4612,7 +4616,7 @@ Despite [section 86(1)(a)](#DLM1662648), if an eligible industrial activity is p
 - (g) the total number of units surrendered; and
 - (h) the total number of New Zealand units transferred for removal activities; and
 - (i) the total number of New Zealand units allocated under [subpart 2](#DLM1662498) less any units repaid; and
-- (j) the total sum of money paid to a Crown Bank Account in accordance with s[ection 178A(2)(a)(ii) or (iii)](#DLM4973130); and
+- (j) the total sum of money paid to a Crown Bank Account in accordance with [section 178A(2)(a)(ii) or (iii)](#DLM4973130); and
 - (k) the total sum of money paid by the EPA in accordance with [section 178A(2)(b)(ii) or (iii)](#DLM4973130).
 
 (2) The EPA—
@@ -5885,7 +5889,7 @@ Every person to whom [section 99(1)](#DLM1662665) applies who knowingly acts in 
 (1) This section applies to a person who—
 
 - (a) is or was liable following—
-  - (i) a new determination under [section 78](#DLM1662640) or a variation or revocation of a decision under [section 86C](#DLM2643109) to repay units allocated and transferred to the person; or
+  - (i) a new determination under [section 78](#DLM1662640) or a variation or revocation of a decision under [section 86C](#DLM2643108) to repay units allocated and transferred to the person; or
   - (ii) an amendment under [section 120](#DLM1662688) or an assessment under [section 121](#DLM1662689) to surrender units (or additional units) or to repay units, in respect of any period covered by, or that should have been covered by, an emissions return; and
 - (b) is convicted of an offence under [section 132(1)(c) to (f)](#DLM1662701) or [133](#DLM1662702) that relates to—
   - (i) the units allocated and transferred to the person (including, but not limited to, the provision of information); or
@@ -9139,8 +9143,8 @@ Despite anything in this Act, the first emissions return submitted by a person t
 
 - Section 199: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 199 heading: amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 199(1): amended, on 1 July 2013, by [section 90(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 199(2): amended, on 1 July 2013, by [section 90(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 199(1): amended, on 1 July 2013, by [section 90(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677300) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 199(2): amended, on 1 July 2013, by [section 90(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677300) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 199(2): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 199(3): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
@@ -9159,8 +9163,8 @@ If a person is a participant in respect of the activity listed in [Part 3](#DLM1
 <details><summary>Amendment history</summary>
 
 - Section 200: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 200 heading: amended, on 1 July 2013, by [section 91(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 200: amended, on 1 July 2013, by [section 91(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 200 heading: amended, on 1 July 2013, by [section 91(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677301) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 200: amended, on 1 July 2013, by [section 91(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677301) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 200(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 200(b): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
@@ -9175,8 +9179,8 @@ A participant in respect of an activity listed in [Part 2](#DLM1662844) of Sched
 <details><summary>Amendment history</summary>
 
 - Section 201: substituted, on 8 December 2009, by [section 70](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381802) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 201 heading: amended, on 1 July 2013, by [section 92(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 201: amended, on 1 July 2013, by [section 92(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677299) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 201 heading: amended, on 1 July 2013, by [section 92(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677302) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 201: amended, on 1 July 2013, by [section 92(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677302) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
 </details>
 
@@ -9233,13 +9237,15 @@ The explanatory note of an Order in Council made under [section 202(1)](#DLM1662
 
 #### 203 Treatment of obligation fuels
 
-(1) This section applies if, in breach of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), a participant fails to remove obligation fuel for home consumption.
+(1) This section applies if, in breach of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), a participant fails to remove obligation fuel for home consumption.
 
-(2) If this section applies, the obligation fuel that was not removed for home consumption must, for the purposes of this Act, be treated as obligation fuel removed for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+(2) If this section applies, the obligation fuel that was not removed for home consumption must, for the purposes of this Act, be treated as obligation fuel removed for home consumption under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 <details><summary>Amendment history</summary>
 
 - Section 203: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 203(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 203(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -9927,9 +9933,9 @@ Despite anything in this Act,—
 
 <a id="DLM4973775"></a>
 
-#### 226 Overview of functions and responsibilities of EPA and agencies under this Part, Customs and Excise Act 1996, and Land Transport Act 1998
+#### 226 Overview of functions and responsibilities of EPA and agencies under this Part, Customs and Excise Act 2018, and Land Transport Act 1998
 
-(1) This section is a guide to the functions and responsibilities of the EPA and the agencies in relation to the synthetic greenhouse gas levy, but it does not affect the interpretation or the application of the provisions of this Part, the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
+(1) This section is a guide to the functions and responsibilities of the EPA and the agencies in relation to the synthetic greenhouse gas levy, but it does not affect the interpretation or the application of the provisions of this Part, the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), or the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
 (2) Under this Part,—
 
@@ -9941,7 +9947,7 @@ Despite anything in this Act,—
 - (c) the function of the New Zealand Customs Service is to receive payment of the goods levy under [section 229](#DLM4973780); and
 - (d) it is a function of the EPA and the agencies to recover unpaid levies under [section 230](#DLM4973781).
 
-(3) Under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the function of the New Zealand Customs Service is to assess and collect the goods levy and, for this purpose,—
+(3) Under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), the function of the New Zealand Customs Service is to assess and collect the goods levy and, for this purpose,—
 
 - (a) assess and collect the levy on goods as if the levy were a duty; and
 - (b) recover unpaid levies as if they were unpaid duties.
@@ -9951,6 +9957,9 @@ Despite anything in this Act,—
 <details><summary>Amendment history</summary>
 
 - Section 226: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 226 heading: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 226(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 226(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -10027,12 +10036,13 @@ Despite anything in this Act,—
 
 (3) This section does not limit—
 
-- (a) the power of the Customs to recover an unpaid amount of goods levy as a debt under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
+- (a) the power of the Customs to recover an unpaid amount of goods levy as a debt under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
 - (b) the power of the Registrar of Motor Vehicles to recover an unpaid amount of motor vehicle levy as a debt under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
 
 <details><summary>Amendment history</summary>
 
 - Section 230: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 230(3)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -10040,41 +10050,41 @@ Despite anything in this Act,—
 
 #### 231 Penalties for failure to pay levy
 
-(1) If an importer fails to pay the levy by the date on which [section 229](#DLM4973780) requires payment (the **due date**), the debt is increased by adding a penalty.
-
-(2) The penalty is to be calculated in accordance with [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 as if—
-
-- (a) a reference to a duty were a reference to a levy; and
-- (b) a reference to additional duty were a reference to a penalty.
-
 <details><summary>Amendment history</summary>
 
-- Section 231: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 231: repealed, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM4973784"></a>
 
-#### 232 Application of provisions of Customs and Excise Act 1996
+#### 232 Application of provisions of Customs and Excise Act 2018
 
-(1) The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) that apply to the collection of duties apply, with all necessary modifications, to the collection of the goods levy under this Act as if the levy were a duty to which that Act applies.
+(1) The provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) that apply to the collection of duties (including, without limitation, [subpart 8](../2018/4-customs-and-excise-act-2018.md#DLM7245103) of Part 3 of that Act) apply, with all necessary modifications, to the collection of the goods levy under this Act as if the levy were a duty to which that Act applies.
 
 (2) However,—
 
-- (a) [section 103(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act applies as if the reference to dutiable goods were a reference to leviable goods:
-- (b) [section 103(4) and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act apply as if they did not refer to the owner of the goods or the licensee of a Customs controlled area.
+- (a) [section 138(2)](../2018/4-customs-and-excise-act-2018.md#DLM7039406) of that Act applies as if the reference to dutiable goods were a reference to leviable goods:
+- (b) [section 138(3) and (4)](../2018/4-customs-and-excise-act-2018.md#DLM7039406) of that Act apply as if they did not refer to the owner of the goods or the licensee of a Customs controlled area.
 
-(3) Despite subsection (1), the following provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) do not apply to the collection of the levy:
+(3) Despite subsection (1), the following provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) do not apply to the collection of the levy:
 
-- (a) [section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
-- (b) [section 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
-- (c) [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
-- (d) [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
-- (e) [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+- (a) [section 139](../2018/4-customs-and-excise-act-2018.md#DLM7039407):
+- (b) [section 144](../2018/4-customs-and-excise-act-2018.md#DLM7039416):
+- (c) [section 146](../2018/4-customs-and-excise-act-2018.md#DLM7039418):
+- (d) [section 147](../2018/4-customs-and-excise-act-2018.md#DLM7039420):
+- (e) [section 153](../2018/4-customs-and-excise-act-2018.md#DLM7039427).
 
 <details><summary>Amendment history</summary>
 
 - Section 232: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 232 heading: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 232(1): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 232(2)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 232(2)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 232(3): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -10781,7 +10791,7 @@ The EPA may appoint 1 or more enforcement officers under [section 93](#DLM166265
 - (d) knowingly provides altered, false, incomplete, or misleading information to the EPA, an enforcement officer, or any other person in respect of any matter in this Part; or
 - (e) wilfully obstructs, hinders, resists, or deceives—
   - (i) the EPA or an enforcement officer exercising a power conferred on that person under this Part; or
-  - (ii) the New Zealand Customs Service, a Customs officer, or a Customs Appeal Authority in relation to a power conferred on that person under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in relation to the goods levy; or
+  - (ii) the New Zealand Customs Service, a Customs officer, or a Customs Appeal Authority in relation to a power conferred on that person under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) in relation to the goods levy; or
   - (iii) the Registrar of Motor Vehicles in relation to a power conferred on him or her under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to the motor vehicle levy.
 
 (2) Every person who is convicted of an offence against subsection (1) is liable on conviction,—
@@ -10792,6 +10802,7 @@ The EPA may appoint 1 or more enforcement officers under [section 93](#DLM166265
 <details><summary>Amendment history</summary>
 
 - Section 261: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 261(1)(e)(ii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 261(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -10821,7 +10832,7 @@ A person who knowingly contravenes [section 256](#DLM4974119) commits an offence
 - (a) fails to comply with [section 248(1)](#DLM4974109) (requirement to collect data or other information and keep records); or
 - (b) fails to provide information to—
   - (i) the EPA, an enforcement officer, or any other person when required to do so under this Part; or
-  - (ii) the New Zealand Customs Service, a Customs officer, or a Customs Appeal Authority when required to do so under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in relation to the goods levy; or
+  - (ii) the New Zealand Customs Service, a Customs officer, or a Customs Appeal Authority when required to do so under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) in relation to the goods levy; or
   - (iii) the Registrar of Motor Vehicles when required to do so under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in relation to the motor vehicle levy; or
 - (c) provides altered, false, incomplete, or misleading information to the Minister or the EPA or any other person in respect of a matter in this Part.
 
@@ -10833,6 +10844,7 @@ A person who knowingly contravenes [section 256](#DLM4974119) commits an offence
 <details><summary>Amendment history</summary>
 
 - Section 263: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 263(1)(b)(ii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 263(2): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 
 </details>
@@ -12033,14 +12045,20 @@ Deforesting pre-1990 offsetting forest land, but excluding any pre-1990 offsetti
 
 <a id="DLM1662845"></a>
 
-##### (applies, subject to [sections 218](#DLM1662832) and [219](#DLM1662833), on and after 1 January 2009)
+##### (applies, subject to sections 218 and 219, on and after 1 January 2009)
 
 Owning obligation fuel—
 
 - (a) at the time the obligation fuel is—
-  - (i) removed for home consumption in accordance with the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
+  - (i) removed for home consumption in accordance with the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
   - (ii) otherwise removed from a refinery, other than for export; and
 - (b) if the total amount of the obligation fuel removed under paragraph (a) exceeds 50 000 litres in a year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2 paragraph (a)(i): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM1662846"></a>
 
@@ -12130,7 +12148,7 @@ Producing gold.
 
 <a id="DLM1662852"></a>
 
-##### (applies, subject to [sections 218](#DLM1662832) and [219](#DLM1662833), on and after 1 January 2011)
+##### (applies, subject to sections 218 and 219, on and after 1 January 2011)
 
 <details><summary>Amendment history</summary>
 
@@ -12347,9 +12365,13 @@ Purchasing natural gas from 1 or more participants who mine natural gas where th
 
 see section 2
 
+<a id="LMS99143"></a>
+
 #### 1 Title
 
 This Act is the [Climate Change Response (Emissions Trading) Amendment Act 2008](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130900).
+
+<a id="LMS99144"></a>
 
 #### 2 Commencement
 
@@ -12358,6 +12380,8 @@ This Act is the [Climate Change Response (Emissions Trading) Amendment Act 2008]
 (2) Sections 77 to 80 of this Act come into force on 1 January 2009.
 
 (3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS99145"></a>
 
 #### 51 Regulations upon which consultation has been undertaken before commencement of this section
 
@@ -12380,6 +12404,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
