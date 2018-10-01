@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Cultural Property (Protection in Armed Conflict) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/118/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/118/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 11 December 2012
 
@@ -47,7 +47,7 @@ This Act brought into force on 1 July 2013 by SR 2013/192.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act brought into force, on 1 July 2013, by the [Cultural Property (Protection in Armed Conflict) Act Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/192-cultural-property-protection-in-armed-conflict-act-commencement-order-2013.md#DLM5192200) (SR 2013/192).
+- Section 2(1): this Act brought into force, on 1 July 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/192-cultural-property-protection-in-armed-conflict-act-commencement-order-2013.md#DLM5192205) of the Cultural Property (Protection in Armed Conflict) Act Commencement Order 2013 (SR 2013/192).
 
 </details>
 
@@ -501,29 +501,38 @@ In this Part, unless the context otherwise requires,—
 
 <a id="DLM1559887"></a>
 
-#### 20 Application of Customs and Excise Act 1996
+#### 20 Application of Customs and Excise Act 2018
 
-(1) The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) apply to smuggled property, or property suspected of being smuggled property, as they apply to goods forfeited, or goods suspected of being forfeited, under that Act.
+(1) The provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) apply to smuggled property, or property suspected of being smuggled property, as they apply to goods forfeited, or goods suspected of being forfeited, under that Act.
 
 (2) However, the following provisions of that Act do not apply to such property:
 
-- (a) [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (which relates to delivery of goods seized on deposit of value):
-- (b) [sections 231(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [233(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [235C(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (which relate to the grant of relief):
-- (c) [section 236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (which relate to orders for the restoration of goods forfeited):
-- (d) [section 237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (which relates to the disposal of forfeited goods).
+- (a) [section 182](../2018/4-customs-and-excise-act-2018.md#DLM7039437) (which relates to delivery of goods seized on deposit of value):
+- (b) [section 186(b)(ii)](../2018/4-customs-and-excise-act-2018.md#DLM7039443) and [clauses 1(3)(b)](../2018/4-customs-and-excise-act-2018.md#DLM7040140), [4(2)(b)](../2018/4-customs-and-excise-act-2018.md#DLM7040143), and [6](../2018/4-customs-and-excise-act-2018.md#DLM7040145) of Schedule 5 (which relate to the grant of relief):
+- (c) [section 189](../2018/4-customs-and-excise-act-2018.md#DLM7039445) (which relates to the disposal of forfeited goods).
 
-(3) Subsection (2) has effect whether or not the property is unlawfully imported, or unlawfully exported, within the meaning of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+(3) Subsection (2) has effect whether or not the property is unlawfully imported, or unlawfully exported, within the meaning of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 (4) The provisions applied by subsection (1) have effect subject to the following modifications:
 
-- (a) [section 226](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) has effect as if—
-  - (i) subsection (3) read “Property liable to seizure by virtue of Part 3 of the Cultural Property (Protection in Armed Conflict) Act 2012 may be seized at any time after it becomes so liable.”; and
-  - (ii) subsection (4) were omitted:
-- (b) [section 227(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) has effect as if for “prescribed form” there were substituted “the form prescribed by regulations made under the Cultural Property (Protection in Armed Conflict) Act 2012”:
-- (c) [section 231(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) has effect as if for “section 226” there were substituted “Part 3 of the Cultural Property (Protection in Armed Conflict) Act 2012”:
-- (d) [section 236(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) has effect as if for the words from the beginning to “that offence” there were substituted “The conviction of any person for an offence against section 17 of the Cultural Property (Protection in Armed Conflict) Act 2012”.
+- (a) [section 178](../2018/4-customs-and-excise-act-2018.md#DLM7039433) has effect as if—
+  - (i) [section 178(2)](../2018/4-customs-and-excise-act-2018.md#DLM7039433) read “Property liable to seizure by virtue of Part 3 of the Cultural Property (Protection in Armed Conflict) Act 2012 may be seized at any time after it becomes so liable.”; and
+  - (ii) [section 178(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039433) were omitted:
+- (b) [section 181(2)(a)](../2018/4-customs-and-excise-act-2018.md#DLM7039436) has effect as if the reference to the prescribed form were a reference to the form prescribed by regulations made under the Cultural Property (Protection in Armed Conflict) Act 2012:
+- (c) subsection (5) of this section applies instead of [section 188](../2018/4-customs-and-excise-act-2018.md#DLM7039444).
 
-(5) The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) relating to the issue and execution of warrants (including emergency warrants) apply to property that is liable to seizure by virtue of subsection (1) as they apply to things that are liable to seizure under that Act.
+(5) On conviction of a person for an offence against [section 17](#DLM1559873) of this Act, any of the following things that has been seized under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) is condemned to the Crown:
+
+- (a) the smuggled property in respect of which the offence was committed:
+- (b) any goods forfeited under [section 176(3) or (4)](../2018/4-customs-and-excise-act-2018.md#DLM7039430) of the Customs and Excise Act 2018.
+
+(6) The provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) relating to the issue and execution of warrants apply to property that is liable to seizure by virtue of subsection (1) as they apply to things that are liable to seizure under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 20: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM1559888"></a>
 
@@ -746,11 +755,17 @@ In this Part, unless the context otherwise requires,—
 
 <a id="DLM1559899"></a>
 
-#### 29 Seizure to be treated as seizure under Customs and Excise Act 1996
+#### 29 Seizure to be treated as seizure under Customs and Excise Act 2018
 
-(1) Any item seized in the execution of a search warrant is to be treated for the purposes of [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 as having been seized under [section 226](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act (as applied by this Act).
+(1) Any item seized in the execution of a search warrant is to be treated for the purposes of [subpart 9](../2018/4-customs-and-excise-act-2018.md#DLM7039428) of Part 3 of the Customs and Excise Act 2018 as having been seized under section 178 of that Act (as applied by this Act).
 
-(2) A notice provided under [section 27](#DLM1559896) is to be treated for those purposes as having been given under [section 227](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+(2) A notice provided under [section 27](#DLM1559896) is to be treated for those purposes as having been given under [section 181](../2018/4-customs-and-excise-act-2018.md#DLM7039436) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM1559900"></a>
 
@@ -783,7 +798,7 @@ The powers in this Part to issue and execute a search warrant are in addition to
 
 (2) The application must be made—
 
-- (a) within the period of 3 months beginning with the date on which notice of seizure is given (or treated as having been given) to the good faith purchaser under section 227 of the Customs and Excise Act 1996; or
+- (a) within the period of 3 months beginning with the date on which notice of seizure is given (or treated as having been given) to the good faith purchaser under [section 181](../2018/4-customs-and-excise-act-2018.md#DLM7039436) of the Customs and Excise Act 2018; or
 - (b) if the good faith purchaser does not receive notice under that section, within the period of 6 months beginning with the date of seizure; or
 - (c) within such further time as the court may allow.
 
@@ -799,11 +814,17 @@ The powers in this Part to issue and execute a search warrant are in addition to
 - (b) after the property became smuggled property; and
 - (c) without knowledge that the property was smuggled property.
 
+<details><summary>Amendment history</summary>
+
+- Section 32(2)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
 <a id="DLM1559907"></a>
 
 #### 33 Application in event of non-payment
 
-(1) An assessment under section 32 does not oblige anyone to pay the compensation.
+(1) An assessment under [section 32](#DLM1559905) does not oblige anyone to pay the compensation.
 
 (2) However, if the compensation is not paid to the good faith purchaser within a period of 6 months beginning with the date of the assessment, the good faith purchaser may apply to the court for a further order releasing the property from forfeiture (and from further liability to forfeiture) and ordering the return of the property to the good faith purchaser.
 
@@ -2164,6 +2185,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
