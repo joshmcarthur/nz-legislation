@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 15 December 1994
 
@@ -5569,17 +5569,17 @@ In this Part, unless the context otherwise requires,—
 
 **accepted notice** means a notice given under [section 136(1)](#DLM346644) that has been accepted by the chief executive under section 136(3)
 
-**chief executive** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**chief executive** has the meaning given to it by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **claimant** means a person who gives a notice under [section 136(1)](#DLM346644)
 
-**control of the Customs** has the meaning given to it by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**control of the Customs** is to be read in accordance with the definition of subject to the control of Customs in [section 6](../2018/4-customs-and-excise-act-2018.md#DLM7039191) of the Customs and Excise Act 2018
 
 **court** means the High Court
 
 **Customs** means the New Zealand Customs Service
 
-**Customs officer** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs officer** has the meaning given to it in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **pirated copy**—
 
@@ -5597,11 +5597,14 @@ In this Part, unless the context otherwise requires,—
 
 - Section 135 **accepted notice**: inserted, on 16 September 2011, by [section 7](../2011/72-copyright-amendment-act-2011.md#DLM3987470) of the Copyright Amendment Act 2011 (2011 No 72).
 - Section 135 **chief executive**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 135 **chief executive**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 135 **collector**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 135 **Comptroller**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 135 **control of the Customs**: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 135 **control of the Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 135 **Customs**: inserted, on 16 September 2011, by [section 7](../2011/72-copyright-amendment-act-2011.md#DLM3987470) of the Copyright Amendment Act 2011 (2011 No 72).
 - Section 135 **Customs officer**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 135 **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 135 **officer of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 135 **pirated copy** paragraph (c)(ia): inserted, on 19 May 1998, by [section 7](../1998/20-copyright-removal-of-prohibition-on-parallel-importing-amendment-act-1998.md#DLM426051) of the Copyright (Removal of Prohibition on Parallel Importing) Amendment Act 1998 (1998 No 20).
 - Section 135 **pirated copy** paragraph (c)(ii): repealed, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
@@ -5966,7 +5969,7 @@ to inspect that item.
   - (i) delivering it to him or her in person; or
   - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person; or
+  - (iv) if the person is a registered user of a registered user system (within the meaning of [section 322](../2018/4-customs-and-excise-act-2018.md#DLM7039763) of the Customs and Excise Act 2018), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the registered user system in relation to that person.
   - (v) emailing it to the person at an email address that is used by the person.
 
 (2A) In the absence of proof to the contrary, a notice that is emailed to a person must be treated as served on the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
@@ -5980,9 +5983,7 @@ to inspect that item.
 <details><summary>Amendment history</summary>
 
 - Section 144A: inserted, on 7 October 2011, by [section 10](../2011/72-copyright-amendment-act-2011.md#DLM3987481) of the Copyright Amendment Act 2011 (2011 No 72).
-- Section 144A(2)(d)(iv): amended, on 16 December 2017, by [section 55(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962198) of the Electronic Interactions Reform Act 2017 (2017 No 50).
-- Section 144A(2)(d)(iv): amended, on 24 June 2014, by [section 38(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 144A(2)(d)(iv): amended, on 24 June 2014, by [section 38(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 144A(2)(d)(iv): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 144A(2)(d)(v): inserted, on 16 December 2017, by [section 55(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962198) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 144A(2A): inserted, on 16 December 2017, by [section 55(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962198) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
@@ -6003,7 +6004,7 @@ to inspect that item.
   - (i) delivering it to him or her in person; or
   - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person; or
+  - (iv) if the person is a registered user of a registered user system (within the meaning of [section 322](../2018/4-customs-and-excise-act-2018.md#DLM7039763) of the Customs and Excise Act 2018), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the registered user system in relation to that person.
   - (v) emailing it to the person at an email address that is used by the person.
 
 (3) In the absence of proof to the contrary, a notice that is emailed to a person must be treated as served on the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
@@ -6011,9 +6012,7 @@ to inspect that item.
 <details><summary>Amendment history</summary>
 
 - Section 144B: inserted, on 7 October 2011, by [section 10](../2011/72-copyright-amendment-act-2011.md#DLM3987481) of the Copyright Amendment Act 2011 (2011 No 72).
-- Section 144B(2)(d)(iv): amended, on 16 December 2017, by [section 56(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962199) of the Electronic Interactions Reform Act 2017 (2017 No 50).
-- Section 144B(2)(d)(iv): amended, on 24 June 2014, by [section 38(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 144B(2)(d)(iv): amended, on 24 June 2014, by [section 38(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 144B(2)(d)(iv): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 144B(2)(d)(v): inserted, on 16 December 2017, by [section 56(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962199) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 144B(3): inserted, on 16 December 2017, by [section 56(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962199) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
@@ -9333,6 +9332,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 3](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962192)
 
 [Copyright Amendment Act 2016](../2016/59-copyright-amendment-act-2016.md#DLM6944111) (2016 No 59)
@@ -9344,8 +9345,6 @@ Standards and Accreditation Act 2015 (2015 No 91): [section 44](../2015/91-stand
 [Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/208-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2015.md) (LI 2015/208)
 
 [Copyright Amendment Act 2015](../2015/11-copyright-amendment-act-2015.md#DLM6402502) (2015 No 11)
-
-Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10): [section 38(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md)
 
 [Copyright (Parallel Importing of Films) Amendment Act 2013](../2013/86-copyright-parallel-importing-of-films-amendment-act-2013.md#DLM5313601) (2013 No 86)
 
