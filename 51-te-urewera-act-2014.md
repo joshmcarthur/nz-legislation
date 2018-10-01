@@ -9,11 +9,19 @@ assent: "2014-07-27"
 
 # Te Urewera Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/51-te-urewera-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/51-te-urewera-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/51-te-urewera-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/51/en/2014-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/51-te-urewera-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/51-te-urewera-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/51-te-urewera-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/51/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 **Assent:** 27 July 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of Conservation.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -333,8 +341,6 @@ Te Urewera land must not be alienated, mortgaged, charged, or otherwise disposed
 (2) In [section 27(3)](../1989/44-public-finance-act-1989.md#DLM162017), after paragraph (ba), insert:
 
 > - (bb) all legal entities named or described in Schedule 6:
-
-.
 
 (3) After [Schedule 5](../1989/44-public-finance-act-1989.md#DLM163652), insert:
 
@@ -797,7 +803,7 @@ The following Acts apply to the Board:
 
 #### 43 Application of Resource Management Act 1991
 
-Despite [section 40](#DLM6183763),—
+Despite [section 41](#DLM6183766),—
 
 - (a) work undertaken within Te Urewera by the Board, chief executive, or Director-General does not require a resource consent under [section 9(3)](../1991/69-resource-management-act-1991.md#DLM231918) of the Resource Management Act 1991 if that work—
   - (i) is for the purpose of managing Te Urewera under this Act; and
@@ -1119,7 +1125,7 @@ As soon as is reasonably practicable after the settlement date, the Board and th
 
 (1) Despite anything in this Act, Te Urewera land is to be treated as if it were Crown land described in [Schedule 4](../1991/70-crown-minerals-act-1991.md#DLM247378) of the Crown Minerals Act 1991.
 
-(2) [Section 61](../1991/70-crown-minerals-act-1991.md#DLM5227132) of the Crown Minerals Act 1991 applies to the Board as if references to the appropriate Minister or Minister of Conservation in that section were references to the Board.
+(2) [Section 61](../1991/70-crown-minerals-act-1991.md#DLM246714) of the Crown Minerals Act 1991 applies to the Board as if references to the appropriate Minister or Minister of Conservation in that section were references to the Board.
 
 <a id="DLM6183799"></a>
 
@@ -2413,7 +2419,7 @@ In order to recognise Ngāti Manawa's interests within the western parts of Te U
 
 The following provisions apply to Tāwhiuau Maunga as if the references to Te Urewera land and Te Urewera establishment land were references to Tāwhiuau Maunga:
 
-- (a) [section 64](#DLM6183798) (which provides for the status of Te Urewera land under the Crown Minerals Act 1991), except that the Board must obtain the written consent of the trustees of Te Rūnanga o Ngāti Manawa before it may enter into or vary an access arrangement under [section 61](../1991/70-crown-minerals-act-1991.md#DLM5227132) of the Crown Minerals Act 1991 in respect of Tāwhiuau Maunga:
+- (a) [section 64](#DLM6183798) (which provides for the status of Te Urewera land under the Crown Minerals Act 1991), except that the Board must obtain the written consent of the trustees of Te Rūnanga o Ngāti Manawa before it may enter into or vary an access arrangement under [section 61](../1991/70-crown-minerals-act-1991.md#DLM246714) of the Crown Minerals Act 1991 in respect of Tāwhiuau Maunga:
 - (b) [sections 91](#DLM6183851) and [92](#DLM6183852) (which protect the interests of registered owners of land adjacent to Te Urewera land and existing interests over establishment land):
 - (c) [section 93](#DLM6183856) (which provides for how certain other enactments apply to Te Urewera land):
 - (d) [section 95](#DLM6183863) (which provides for the ownership of improvements on Te Urewera establishment land):
@@ -3342,7 +3348,7 @@ In granting a concession, the Board may impose any conditions the Board consider
 (4) The concessionaire may continue to operate under the existing concession until—
 
 - (a) the Board has decided to grant or to decline to grant a concession for each application made in accordance with the process initiated under [clause 30](#DLM6184035); and
-- (b) each applicant’s right to apply for reconsideration under [clause 26](#DLM6184029) has been resolved as described in [clause 25](#DLM6184025) or [26](#DLM6184029).
+- (b) each applicant’s right to apply for reconsideration under [clause 26](#DLM6184029) has been resolved as described in [clause 25](#DLM6184028) or [26](#DLM6184029).
 
 (5) This clause and [clauses 24](#DLM6184026) and [25](#DLM6184028) do not apply to an existing concession if this clause already applies to the concession.
 
@@ -3839,7 +3845,7 @@ The Board may amend or revoke a dog control permit issued under [section 85(1)](
 - (a) a Police employee within the meaning of [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008:
 - (b) a warranted officer:
 - (c) an officer or employee of the chief executive or the Director-General:
-- (d) a Customs officer within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
+- (d) a Customs officer within the meaning of [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018:
 - (e) a search and rescue person.
 
 (2) A blind or partly blind person who uses a guide dog may, without holding a dog control permit, take the guide dog into Te Urewera.
@@ -3847,6 +3853,12 @@ The Board may amend or revoke a dog control permit issued under [section 85(1)](
 (3) A person who uses a companion dog may, without holding a dog control permit, take the companion dog into Te Urewera.
 
 (4) In subclause (3), **companion dog** has the meaning given in [section 2](../1980/66-national-parks-act-1980.md#DLM36968) of the National Parks Act 1980.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 17(1)(d): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6184068"></a>
 
@@ -3959,13 +3971,13 @@ The Board may amend or revoke a dog control permit issued under [section 85(1)](
 
 <a id="DLM6184075"></a>
 
-#### [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (1993 No 95)
+#### Biosecurity Act 1993 (1993 No 95)
 
 In [section 7(2)(b)](../1993/95-biosecurity-act-1993.md#DLM315227), after “Conservation Act 1987,”, insert “the Te Urewera Act 2014,”.
 
 <a id="DLM6184076"></a>
 
-#### [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) (1996 No 13)
+#### Dog Control Act 1996 (1996 No 13)
 
 In [section 2](../1996/13-dog-control-act-1996.md#DLM374415), definition of **owner**, after “National Parks Act 1980” insert “or the Te Urewera Act 2014”.
 
@@ -3974,8 +3986,6 @@ In [section 10(5)(a)(ii)](../1996/13-dog-control-act-1996.md#DLM374494), replace
 After [section 10(5)(a)(ii)](../1996/13-dog-control-act-1996.md#DLM374494), insert:
 
 > - (iii) Te Urewera, as defined in section 7 of the Te Urewera Act 2014; and
-
-.
 
 In [section 20(3)(b)](../1996/13-dog-control-act-1996.md#DLM374833), replace “1980.” with “1980; or”.
 
@@ -3987,17 +3997,15 @@ In [section 21(1)](../1996/13-dog-control-act-1996.md#DLM374839), after “1980�
 
 <a id="DLM6184078"></a>
 
-#### [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806) (1978 No 50)
+#### Fencing Act 1978 (1978 No 50)
 
 After [section 3(1)(b)](../1978/50-fencing-act-1978.md#DLM21842), insert:
 
 > - (ba) land that is Te Urewera land, as defined by section 7 of the Te Urewera Act 2014:
 
-.
-
 <a id="DLM6184079"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 After [section CW 40](../2007/97-income-tax-act-2007.md#DLM1513267), insert:
 
@@ -4013,7 +4021,7 @@ After [section CW 40](../2007/97-income-tax-act-2007.md#DLM1513267), insert:
 
 <a id="DLM6184082"></a>
 
-#### [Litter Act 1979](../1979/41-litter-act-1979.md#DLM33081) (1979 No 41)
+#### Litter Act 1979 (1979 No 41)
 
 After [section 6(1)(h)](../1979/41-litter-act-1979.md#DLM33430), insert:
 
@@ -4021,13 +4029,11 @@ After [section 6(1)(h)](../1979/41-litter-act-1979.md#DLM33430), insert:
 
 <a id="DLM6184083"></a>
 
-#### [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) (2002 No 6)
+#### Local Government (Rating) Act 2002 (2002 No 6)
 
 In [section 5](../2002/6-local-government-rating-act-2002.md#DLM132004), insert in its appropriate alphabetical order:
 
 > **Te Urewera Board** and **trustees** have the meanings given in section 7 of the Te Urewera Act 2014
-
-.
 
 In Schedule 1, [clause 25(b)](../2002/6-local-government-rating-act-2002.md#DLM3682516), after “2011”, insert “; or”.
 
@@ -4037,13 +4043,11 @@ In Schedule 1, after [clause 25(b)](../2002/6-local-government-rating-act-2002.m
 
 <a id="DLM6184087"></a>
 
-#### [Ngāti Manawa Claims Settlement Act 2012](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276800) (2012 No 27)
+#### Ngāti Manawa Claims Settlement Act 2012 (2012 No 27)
 
 In [section 10](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276821), definition of **conservation document**, replace paragraph (c) with:
 
 > - (c) Te Urewera management plan, as defined in section 7 of the Te Urewera Act 2014
-
-.
 
 Before [section 20](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276973), insert:
 
@@ -4127,29 +4131,27 @@ In [section 30(5)](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276
 
 <a id="DLM6184100"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 In Schedule 1, [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296), insert in its appropriate alphabetical order “Te Urewera Board as defined in section 7 of the Te Urewera Act 2014”.
 
 <a id="DLM6184099"></a>
 
-#### [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) (2007 No 91)
+#### Property Law Act 2007 (2007 No 91)
 
 After [section 328(2)(a)](../2007/91-property-law-act-2007.md#DLM969585), insert:
 
 > - (aa) any part of Te Urewera land, as defined in section 7 of the Te Urewera Act 2014; or
 
-.
-
 <a id="DLM6184101"></a>
 
-#### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+#### Public Audit Act 2001 (2001 No 10)
 
 In [Schedule 2](../2001/10-public-audit-act-2001.md#DLM88987), insert in its appropriate alphabetical order “Te Urewera Board as defined in section 7 of the Te Urewera Act 2014”.
 
 <a id="DLM6184102"></a>
 
-#### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
+#### Public Finance Act 1989 (1989 No 44)
 
 In [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819), definition of **Crown** or **the Sovereign**, paragraph (c)(vi), after “company”, insert “; or”.
 
@@ -4157,20 +4159,26 @@ In [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819), definition o
 
 > - (vii) an entity named or described in Schedule 6
 
-.
-
 After [section 3C](../1989/44-public-finance-act-1989.md#DLM4576347), insert:
 
 > #### 3D Power to amend Schedule 6 to reflect name changes
 >
 > The Governor-General may, by Order in Council, on the recommendation of the Minister following consultation with the person with statutory responsibility for performing or exercising the rights, powers, and duties of the legal entity, amend Schedule 6 to replace the name of an entity in recognition of a change to its name.
 
-**Legislative history**
+**Reprints notes**
 
-2014-06-18 Divided from Te Urewera–Tūhoe Bill (Bill 146–2) as Bill 146–3B
+### 1 General
 
-2014-07-23 Third reading
+This is a reprint of the Te Urewera Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-07-27 Royal assent
+### 2 Legal status
 
-This Act is administered by the Department of Conservation.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
