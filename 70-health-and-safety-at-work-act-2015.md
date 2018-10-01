@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 4 September 2015
 
@@ -412,7 +412,7 @@ In this Act, unless the context otherwise requires,—
 
 **homeworker** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
 
-**importation** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and **import** has a corresponding meaning
+**importation** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018, and **import** has a corresponding meaning
 
 **improvement notice** means a notice issued under [section 101](#DLM5977051)
 
@@ -573,6 +573,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 16 **importation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 16 **New Zealand Fire Service**: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 16 **regulatory agency** paragraph (h): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 16 **relevant health and safety legislation** paragraph (b)(iiia): inserted, on 21 December 2017, by [section 92(2)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966569) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
@@ -6169,7 +6170,7 @@ Nothing in this schedule limits [section 27](../1950/54-crown-proceedings-act-19
 
 <a id="DLM5977486"></a>
 
-#### [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) (2004 No 72)
+#### Building Act 2004 (2004 No 72)
 
 In [section 9(b)](../2004/72-building-act-2004.md#DLM306321), replace “Health and Safety in Employment Act 1992” with “Health and Safety at Work Act 2015”.
 
@@ -6180,7 +6181,7 @@ Replace [section 9(g) and (h)](../2004/72-building-act-2004.md#DLM306321) with:
 
 <a id="DLM5977487"></a>
 
-#### [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) (2002 No 33)
+#### Civil Defence Emergency Management Act 2002 (2002 No 33)
 
 Replace [section 17(3)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) with:
 
@@ -6188,7 +6189,7 @@ Replace [section 17(3)(g)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 <a id="DLM5977488"></a>
 
-#### [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) (2006 No 38)
+#### Coroners Act 2006 (2006 No 38)
 
 In [section 9](../2006/38-coroners-act-2006.md#DLM377069), definition of **other investigating authority**, replace paragraph (h) with:
 
@@ -6200,7 +6201,7 @@ In [section 120(4)](../2006/38-coroners-act-2006.md#DLM377874), replace “secti
 
 <a id="DLM5977490"></a>
 
-#### [Costs in Criminal Cases Act 1967](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385031) (1967 No 129)
+#### Costs in Criminal Cases Act 1967 (1967 No 129)
 
 In [section 4(5)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385048), replace “Health and Safety in Employment Act 1992” with “Health and Safety at Work Act 2015”.
 
@@ -6210,7 +6211,7 @@ In [section 10(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385062), r
 
 <a id="DLM5977491"></a>
 
-#### [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) (1991 No 70)
+#### Crown Minerals Act 1991 (1991 No 70)
 
 In [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543), after the definition of **good industry practice**, insert:
 
@@ -6277,7 +6278,7 @@ In Schedule 1, [clause 15(8)(b)](../1991/70-crown-minerals-act-1991.md#DLM523933
 
 <a id="DLM5977498"></a>
 
-#### [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440) (2002 No 37)
+#### Crown Organisations (Criminal Liability) Act 2002 (2002 No 37)
 
 In [section 3(b)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156446), replace “Health and Safety in Employment Act 1992” with “Health and Safety at Work Act 2015”.
 
@@ -6299,7 +6300,7 @@ In [section 12(1)](../2002/37-crown-organisations-criminal-liability-act-2002.md
 
 <a id="DLM5977499"></a>
 
-#### [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) (1992 No 122)
+#### Electricity Act 1992 (1992 No 122)
 
 In [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866), repeal the definition of **all practicable steps**.
 
@@ -6379,7 +6380,7 @@ After [section 169B](../1992/122-electricity-act-1992.md#DLM283370), insert:
 
 <a id="DLM5977505"></a>
 
-#### [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) (2012 No 72)
+#### Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72)
 
 In [section 39(4)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956190), replace “Health and Safety in Employment Act 1992” with “Health and Safety at Work Act 2015”.
 
@@ -6387,7 +6388,7 @@ In [section 63(4)](../2012/72-exclusive-economic-zone-and-continental-shelf-envi
 
 <a id="DLM5977506"></a>
 
-#### [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) (1992 No 124)
+#### Gas Act 1992 (1992 No 124)
 
 In [section 2(1)](../1992/124-gas-act-1992.md#DLM285420), repeal the definition of **all practicable steps**.
 
@@ -6456,7 +6457,7 @@ Replace [section 56B(5)](../1992/124-gas-act-1992.md#DLM2942848) with:
 
 <a id="DLM5977510"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 Replace [section CX 24(b)](../2007/97-income-tax-act-2007.md#DLM1513382) with:
 
@@ -6464,7 +6465,7 @@ Replace [section CX 24(b)](../2007/97-income-tax-act-2007.md#DLM1513382) with:
 
 <a id="DLM6544294"></a>
 
-#### [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) (1996 No 47)
+#### Inspector-General of Intelligence and Security Act 1996 (1996 No 47)
 
 After [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md), insert:
 
@@ -6472,7 +6473,7 @@ After [section 11(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM5977511"></a>
 
-#### [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) (1994 No 104)
+#### Maritime Transport Act 1994 (1994 No 104)
 
 In [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667), replace the definition of **serious harm** with:
 
@@ -6487,7 +6488,7 @@ Replace [section 57(6)(b)(iv)](../1994/104-maritime-transport-act-1994.md#DLM335
 
 <a id="DLM5977515"></a>
 
-#### [Mines Rescue Act 2013](../2013/96-mines-rescue-act-2013.md#DLM5709322) (2013 No 96)
+#### Mines Rescue Act 2013 (2013 No 96)
 
 In [section 4(1)](../2013/96-mines-rescue-act-2013.md#DLM5709328), definition of **coal**, replace “section 19L of the Health and Safety in Employment Act 1992” with “clause 1 of Schedule 3 of the Health and Safety at Work Act 2015”.
 
@@ -6505,7 +6506,7 @@ In [section 4(3)](../2013/96-mines-rescue-act-2013.md#DLM5709328), definition of
 
 <a id="DLM5977522"></a>
 
-#### [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) (2006 No 74)
+#### Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74)
 
 In [section 4](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396786), definition of **serious harm**, replace paragraph (d) with:
 
@@ -6513,7 +6514,7 @@ In [section 4](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396
 
 <a id="DLM5977524"></a>
 
-#### [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814) (2003 No 28)
+#### Prostitution Reform Act 2003 (2003 No 28)
 
 In the heading to [section 10](../2003/28-prostitution-reform-act-2003.md#DLM197856), replace “**Health and Safety in Employment Act 1992**” with “**Health and Safety at Work Act 2015**”.
 
@@ -6521,7 +6522,7 @@ In [section 10(1)](../2003/28-prostitution-reform-act-2003.md#DLM197856), replac
 
 <a id="DLM5977525"></a>
 
-#### [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) (2005 No 37)
+#### Railways Act 2005 (2005 No 37)
 
 In [section 4(1)](../2005/37-railways-act-2005.md#DLM341575), definition of **railway**, paragraph (a), delete “as defined in section 21A(1) of the Machinery Act 1950”.
 
@@ -6588,7 +6589,7 @@ Replace [section 66(b)](../2005/37-railways-act-2005.md#DLM342647) with:
 
 <a id="DLM5977536"></a>
 
-#### [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) (2012 No 24)
+#### Search and Surveillance Act 2012 (2012 No 24)
 
 In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), insert in its appropriate alphabetical order:
 
@@ -6602,19 +6603,19 @@ In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), in
 
 <a id="DLM5977538"></a>
 
-#### [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341) (2002 No 9)
+#### Sentencing Act 2002 (2002 No 9)
 
 In [section 4(4)](../2002/9-sentencing-act-2002.md#DLM135350), replace “Health and Safety in Employment Act 1992” with “Health and Safety at Work Act 2015”.
 
 <a id="DLM5977539"></a>
 
-#### [Sharemilking Agreements Act 1937](../1937/37-share-milking-agreements-act-1937.md#DLM222098) (1937 No 37)
+#### Sharemilking Agreements Act 1937 (1937 No 37)
 
 In the [Schedule](../1937/37-share-milking-agreements-act-1937.md#DLM222529), clause 124, replace “Health and Safety in Employment Act 1992” with “Health and Safety at Work Act 2015”.
 
 <a id="DLM5977540"></a>
 
-#### [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190) (1990 No 108)
+#### Smoke-free Environments Act 1990 (1990 No 108)
 
 In [section 2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196), repeal the definition of **prescribed petroleum operations**.
 
@@ -6633,7 +6634,7 @@ Replace [section 20A](../1990/108-smoke-free-environments-act-1990.md#DLM223980)
 
 <a id="DLM5977543"></a>
 
-#### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
 In the heading to [section 123C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), replace “**Health and Safety in Employment Act 1992**” with “**Health and Safety at Work Act 2015**”.
 
@@ -6641,7 +6642,7 @@ In [section 123C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 <a id="DLM5977544"></a>
 
-#### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
 In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definition of **infringement notice**, after paragraph (ja), insert:
 
@@ -6649,13 +6650,13 @@ In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definit
 
 <a id="DLM5977546"></a>
 
-#### [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) (2002 No 34)
+#### Terrorism Suppression Act 2002 (2002 No 34)
 
 In [section 13B(2)](../2002/34-terrorism-suppression-act-2002.md#DLM152730), replace “Hazardous Substances and New Organisms Act 1996” with “Health and Safety at Work Act 2015”.
 
 <a id="DLM6544304"></a>
 
-#### [Victims’ Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812) (2002 No 39)
+#### Victims’ Rights Act 2002 (2002 No 39)
 
 In [section 50A(2)(c)](../2002/39-victims-rights-act-2002.md#DLM6361341), replace “Department of Labour” with “Ministry of Business, Innovation, and Employment”.
 
@@ -6665,7 +6666,7 @@ In [section 50A(2)(c)](../2002/39-victims-rights-act-2002.md#DLM6361341), replac
 
 <a id="DLM5977548"></a>
 
-#### [Biosecurity (Costs) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md#DLM3000500) (SR 2010/135)
+#### Biosecurity (Costs) Regulations 2010 (SR 2010/135)
 
 In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md#DLM3000506), replace the definition of **machinery** with:
 
@@ -6676,7 +6677,7 @@ In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2010/135-biosecu
 
 <a id="DLM5977552"></a>
 
-#### [Education (Playgroups) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md#DLM1396400) (SR 2008/205)
+#### Education (Playgroups) Regulations 2008 (SR 2008/205)
 
 Replace [regulation 21(b)](../../../secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md#DLM1396447) with:
 
@@ -6684,7 +6685,7 @@ Replace [regulation 21(b)](../../../secondary-legislation/pco-drafted/2008/205-e
 
 <a id="DLM6544305"></a>
 
-#### [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md#DLM2763500) (SR 2010/36)
+#### Electricity (Safety) Regulations 2010 (SR 2010/36)
 
 In [regulation 4(1)](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md#DLM2763510), definition of **alluvial mine operator**, replace “regulation 3(1) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013” with “regulations made under the Health and Safety at Work Act 2015”.
 
@@ -6775,7 +6776,7 @@ In Schedule 8, [clause 37(3)](../../../secondary-legislation/pco-drafted/2010/36
 
 <a id="DLM6544325"></a>
 
-#### [Gas (Safety and Measurement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359500) (SR 2010/76)
+#### Gas (Safety and Measurement) Regulations 2010 (SR 2010/76)
 
 In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359507), revoke the definition of **all practicable steps**.
 
@@ -6821,7 +6822,7 @@ In [regulation 80(1)](../../../secondary-legislation/pco-drafted/2010/76-gas-saf
 
 <a id="DLM5977553"></a>
 
-#### [Hazardous Substances (Packaging) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/118-hazardous-substances-packaging-regulations-2001.md) (SR 2001/118)
+#### Hazardous Substances (Packaging) Regulations 2001 (SR 2001/118)
 
 In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/118-hazardous-substances-packaging-regulations-2001.md), revoke the definition of **employee**.
 
@@ -6831,7 +6832,7 @@ In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM6544333"></a>
 
-#### [Health and Safety in Employment (Pipelines) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM298847) (SR 1999/350)
+#### Health and Safety in Employment (Pipelines) Regulations 1999 (SR 1999/350)
 
 In [regulation 2](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM298853), replace definition of **the Act** with:
 
@@ -6876,7 +6877,7 @@ Revoke [regulation 19](../../../secondary-legislation/pco-drafted/1999/350-healt
 
 <a id="DLM6544337"></a>
 
-#### [Health and Safety in Employment (Pressure Equipment, Cranes, Passenger Ropeways) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284451) (SR 1999/128)
+#### Health and Safety in Employment (Pressure Equipment, Cranes, Passenger Ropeways) Regulations 1999 (SR 1999/128)
 
 In [regulation 3](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284457), replace “place of work” with “workplace”.
 
@@ -6934,7 +6935,7 @@ In [Schedule 1](../../../secondary-legislation/pco-drafted/1999/128-health-and-s
 
 <a id="DLM6544344"></a>
 
-#### [Health and Safety in Employment Regulations 1995](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202256) (SR 1995/167)
+#### Health and Safety in Employment Regulations 1995 (SR 1995/167)
 
 In [regulation 2](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202261), replace the definition of **Act** with:
 
@@ -7006,7 +7007,7 @@ Revoke [Part 8](../../../secondary-legislation/pco-drafted/1995/167-health-and-s
 
 <a id="DLM6544349"></a>
 
-#### [Mines Rescue (Levy) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md#DLM5918200) (LI 2014/21)
+#### Mines Rescue (Levy) Regulations 2014 (LI 2014/21)
 
 In [regulation 4](../../../secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md#DLM5918207), definition of **opencast coal mining operation**, replace “section 19M of the Health and Safety in Employment Act 1992” with “clause 2 of Schedule 3 of the Health and Safety at Work Act 2015”.
 
@@ -7020,7 +7021,7 @@ In [regulation 4](../../../secondary-legislation/pco-drafted/2014/21-mines-rescu
 
 <a id="DLM5977560"></a>
 
-#### [Railways Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/108-railways-regulations-2008.md) (SR 2008/108)
+#### Railways Regulations 2008 (SR 2008/108)
 
 In [regulation 9(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/108-railways-regulations-2008.md), replace “Health and Safety in Employment Act 1992” with “Health and Safety at Work Act 2015”.
 
@@ -7043,6 +7044,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 418](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12407)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Outer Space and High-altitude Activities Act 2017 (2017 No 29): [section 92](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966569)
 
