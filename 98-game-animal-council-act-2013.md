@@ -9,9 +9,9 @@ assent: "2013-11-27"
 
 # Game Animal Council Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/98-game-animal-council-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/98-game-animal-council-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/98-game-animal-council-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/98/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/98-game-animal-council-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/98-game-animal-council-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/98-game-animal-council-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/98/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 October 2018
 
 **Assent:** 27 November 2013
 
@@ -68,9 +68,9 @@ The purposes of this Act are—
 
 **Crown entity** means a Crown entity within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
 
-**Customs** means the New Zealand Customs Service referred to in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs** has the meaning given to it in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
-**Customs officer** means a person holding office as a Customs officer under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**Customs officer** means a person holding office as a Customs officer under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
 **Director-General** means the Director-General of Conservation
 
@@ -137,6 +137,13 @@ The purposes of this Act are—
 - (b) includes a unitary authority within the meaning of [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of that Act.
 
 (2) Unless the context otherwise requires, terms used and not defined in this Act but defined in the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) have the same meaning as in that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4(1) **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM4105065"></a>
 
@@ -517,13 +524,20 @@ A person must not export a game trophy from New Zealand that is a souvenir of an
 
 (2) The Customs officer may, in detaining the goods, use any reasonably necessary force.
 
-(3) A game trophy detained under subsection (1) cannot be seized or forfeited under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 until the close of the 20th working day after the detention.
+(3) A game trophy detained under subsection (1) cannot be seized or forfeited under [subpart 9](../2018/4-customs-and-excise-act-2018.md#DLM7039428) of Part 3 of the Customs and Excise Act 2018 until the close of the 20th working day after the detention.
 
 (4) The chief executive of Customs may, at any time before the goods are forfeited, deliver the goods to the owner or other person from whom they were seized on production of proof of payment of prescribed game trophy levy.
 
 (5) Customs must transfer any condemned game trophy to the Council to be dealt with under [section 25](#DLM4105088).
 
-(6) [Section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 does not apply to game trophies.
+(6) [Section 189(2)](../2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018 does not apply to game trophies.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 24(6): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM4105088"></a>
 
@@ -580,7 +594,7 @@ Compliance with codes of practice made by regulations under this Act is a condit
 - (c) authorisation to hunt given under—
   - (i) this Act:
   - (ii) [section 50](../1977/66-reserves-act-1977.md#DLM444707) of the Reserves Act 1977:
-  - (iii) [section 8](../1977/111-wild-animal-control-act-1977.md#DLM17287) of the Wild Animal Control Act 1977.
+  - (iii) [section 8](../1977/111-wild-animal-control-act-1977.md#DLM16993) of the Wild Animal Control Act 1977.
 
 <a id="DLM5738103"></a>
 
@@ -961,7 +975,7 @@ In exercising a power under [clause 5](#DLM4105510), [6](#DLM4105511), [7](#DLM4
 
 <a id="DLM4731900"></a>
 
-#### [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) (1999 No 142)
+#### Animal Welfare Act 1999 (1999 No 142)
 
 [Section 175](../1999/142-animal-welfare-act-1999.md#DLM51931): insert after paragraph (c):
 
@@ -969,7 +983,7 @@ In exercising a power under [clause 5](#DLM4105510), [6](#DLM4105511), [7](#DLM4
 
 <a id="DLM4731901"></a>
 
-#### [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (1993 No 95)
+#### Biosecurity Act 1993 (1993 No 95)
 
 [Section 7(5)](../1993/95-biosecurity-act-1993.md#DLM315227): replace “Wild Animal Control Act 1977 do not apply” with “Wild Animal Control Act 1977 and the Game Animal Council Act 2013 do not apply”.
 
@@ -977,37 +991,37 @@ In exercising a power under [clause 5](#DLM4105510), [6](#DLM4105511), [7](#DLM4
 
 <a id="DLM4105517"></a>
 
-#### [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (1987 No 65)
+#### Conservation Act 1987 (1987 No 65)
 
 [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200): insert in its appropriate alphabetical order “Game Animal Council Act 2013”.
 
 <a id="DLM4105518"></a>
 
-#### [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) (1987 No 174)
+#### Local Government Official Information and Meetings Act 1987 (1987 No 174)
 
 Part 2 of [Schedule 2](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123633): insert in its appropriate alphabetical order “Game Animal Council”.
 
 <a id="DLM4105519"></a>
 
-#### [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (1982 No 156)
+#### Official Information Act 1982 (1982 No 156)
 
 [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921): insert in its appropriate alphabetical order “Game Animal Council”.
 
 <a id="DLM4105520"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 Part 2 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204): insert in its appropriate alphabetical order “Game Animal Council”.
 
 <a id="DLM4105521"></a>
 
-#### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+#### Public Audit Act 2001 (2001 No 10)
 
 [Schedule 2](../2001/10-public-audit-act-2001.md#DLM88987): insert in its appropriate alphabetical order “Game Animal Council”.
 
 <a id="DLM4105522"></a>
 
-#### [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) (1977 No 111)
+#### Wild Animal Control Act 1977 (1977 No 111)
 
 Definition of **wild animal** in [section 2(1)](../1977/111-wild-animal-control-act-1977.md#DLM16628): add:
 
@@ -1028,5 +1042,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
