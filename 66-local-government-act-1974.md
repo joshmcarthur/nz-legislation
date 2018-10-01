@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 8 November 1974
 
@@ -54,7 +54,7 @@ An Act to consolidate and amend the law relating to the reorganisation of the di
 
 **annual plan** means a report under [section 223D](#DLM419605)
 
-**annual report** means a report under [section 233E](#DLM419610)
+**annual report** means a report under section 233E
 
 **building consent** has the meaning ascribed to it by [section 7](../2004/72-building-act-2004.md#DLM306054) of the Building Act 2004
 
@@ -7206,7 +7206,7 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 **specified engine fuel**—
 
 - (a) means,—
-  - (i) if no Order in Council is in force under subparagraph (ii), engine fuel specified in the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) as a type of—
+  - (i) if no Order in Council is in force under subparagraph (ii), engine fuel specified in the Excise and Excise-equivalent Duties Table (as defined in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018) as a type of—
     - (A) motor spirit; or
     - (B) diesel (including blends of diesel and kerosene); or
     - (C) biodiesel; or
@@ -7239,6 +7239,7 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 - Section 181(1) **petroleum**: repealed, on 1 October 2008, by [section 5(2)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 181(1) **specified engine fuel**: inserted, on 1 October 2008, by [section 5(1)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 181(1) **specified engine fuel** paragraph (a): replaced, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 181(1) **specified engine fuel** paragraph (a)(i): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 181(1) **wholesale distributor**: replaced, on 1 October 2008, by [section 5(3)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 181(2): inserted, on 1 October 2008, by [section 5(4)](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583106) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 
@@ -7645,7 +7646,7 @@ For the purposes of this Act, section 159 of the Customs Act 1966, so far as it 
 
 (1) The Governor-General may, by Order in Council,—
 
-- (a) specify the engine fuels set out in the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) to be specified engine fuel for the purposes of this Act; and
+- (a) specify the engine fuels set out in the Excise and Excise-equivalent Duties Table (as defined in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018) to be specified engine fuel for the purposes of this Act; and
 - (b) prescribe the scale rates for specified engine fuel.
 
 (2) The scale rates of the local authorities fuel tax prescribed by an Order in Council under subsection (1)(b) may not exceed the rate of the local authorities fuel tax scale rates set out in [Schedule 6](#DLM425578) for any class of engine fuel—
@@ -7659,6 +7660,7 @@ For the purposes of this Act, section 159 of the Customs Act 1966, so far as it 
 
 - Section 199A: inserted, on 1 October 2008, by [section 17](../2008/63-local-government-act-1974-amendment-act-2008.md#DLM1583126) of the Local Government Act 1974 Amendment Act 2008 (2008 No 63).
 - Section 199A(1)(a): replaced, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 199A(1)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -23454,6 +23456,8 @@ The provisions of this schedule shall, in relation to any public work that is a 
 
 see section 1(2)
 
+<a id="LMS100797"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Local Government Amendment Act (No 2) 1999](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23528), and is part of the Local Government Act 1974 (“the principal Act”).
@@ -23461,6 +23465,8 @@ see section 1(2)
 (2) This Act comes into force on the day after the date on which it receives the Royal assent.
 
 ### Repeals, amendments, and transitional and savings provisions
+
+<a id="LMS100799"></a>
 
 #### 15 Savings provisions relating to bylaws, leases, and other documents issued under Harbours Act 1950
 
@@ -23480,6 +23486,8 @@ see section 1(2)
 - (b) define new pilotage district limits, and amend or revoke such limits, for any period ending no later than the close of 31 March 2003
 
 (5) Exemptions from compulsory pilotage that were granted by or under section 225 of the Harbours Act 1950 and in force immediately before the repeal of that section by section 10 continue in force until maritime rules made under the Maritime Transport Act 1994 otherwise provide.
+
+<a id="LMS100800"></a>
 
 #### 16 Savings provisions relating to harbour-related functions, duties, and powers
 
@@ -23561,6 +23569,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
