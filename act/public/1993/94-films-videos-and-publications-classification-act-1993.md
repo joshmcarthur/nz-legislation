@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 26 August 1993
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Justice.
+This Act is administered by the Department of Internal Affairs.
 
 An Act to consolidate and amend the law relating to the censoring of films, videos, books, and other publications; and to repeal the Indecent Publications Act 1963, the Films Act 1983, and the Video Recordings Act 1987
 
@@ -2631,24 +2631,24 @@ An application under [section 109](#DLM313896) or [section 109A](#DLM313899) or 
 
 <a id="DLM314118"></a>
 
-#### 118A Application of Customs and Excise Act 1996
+#### 118A Application of Customs and Excise Act 2018
 
-(1) [Sections 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [165 to 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 apply to offences against this Act concerning the importation or exportation of objectionable publications to the same extent as those sections apply to offences against [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 concerning the importation or exportation of objectionable publications.
+(1) [Sections 191](../2018/4-customs-and-excise-act-2018.md#DLM7039450), [199](../2018/4-customs-and-excise-act-2018.md#DLM7039458), [206](../2018/4-customs-and-excise-act-2018.md#DLM7039466), [210](../2018/4-customs-and-excise-act-2018.md#DLM7039472), [211](../2018/4-customs-and-excise-act-2018.md#DLM7039474), [224](../2018/4-customs-and-excise-act-2018.md#DLM7039494), [225](../2018/4-customs-and-excise-act-2018.md#DLM7039495), [231](../2018/4-customs-and-excise-act-2018.md#DLM7039523), [237](../2018/4-customs-and-excise-act-2018.md#DLM7039529), [244](../2018/4-customs-and-excise-act-2018.md#DLM7039537), [245](../2018/4-customs-and-excise-act-2018.md#DLM7039538), [247](../2018/4-customs-and-excise-act-2018.md#DLM7039540), [248](../2018/4-customs-and-excise-act-2018.md#DLM7039542), [249](../2018/4-customs-and-excise-act-2018.md#DLM7039543), [257](../2018/4-customs-and-excise-act-2018.md#DLM7039565), and [258](../2018/4-customs-and-excise-act-2018.md#DLM7039566) of the Customs and Excise Act 2018 apply to offences against this Act concerning the importation or exportation of objectionable publications to the same extent as those sections apply to offences against [section 390](../2018/4-customs-and-excise-act-2018.md#DLM7039859) of the Customs and Excise Act 2018 concerning the importation or exportation of objectionable publications.
 
-(2) [Section 161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 applies to an investigation of an offence against this Act concerning the importation or exportation of objectionable publications to the same extent as that section applies to an investigation of an offence against that Act; and [section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act applies accordingly.
+(2) [Section 252](../2018/4-customs-and-excise-act-2018.md#DLM7039555) of the Customs and Excise Act 2018 applies to an investigation of an offence against this Act concerning the importation or exportation of objectionable publications to the same extent as that section applies to an investigation of an offence against that Act; and [section 254](../2018/4-customs-and-excise-act-2018.md#DLM7039558) of that Act applies accordingly.
 
-(3) A Customs officer may arrest a person without warrant in accordance with [section 174(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, as if the person were suspected of an offence against [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act, if the Customs officer has reasonable cause to suspect that the person has committed an offence against [section 124(1)](#DLM314148) involving—
+(3) A Customs officer may arrest a person without warrant in accordance with [section 263(1)](../2018/4-customs-and-excise-act-2018.md#DLM7039582) of the Customs and Excise Act 2018, as if the person were suspected of an offence against [section 390](../2018/4-customs-and-excise-act-2018.md#DLM7039859) of that Act, if the Customs officer has reasonable cause to suspect that the person has committed an offence against [section 124(1)](#DLM314148) involving—
 
 - (a) the importation into New Zealand of an objectionable publication for the purposes of supply or distribution; or
 - (b) the supply or distribution, by way of exportation from New Zealand, of an objectionable publication.
 
-(4) [Section 174(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 applies to an arrest by a Customs officer under subsection (3).
+(4) [Section 263(2) and (3)](../2018/4-customs-and-excise-act-2018.md#DLM7039582) of the Customs and Excise Act 2018 applies to an arrest by a Customs officer under subsection (3).
 
-(5) Nothing in this section limits the application of any provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) that confer powers (for example, powers relating to prohibited goods).
+(5) Nothing in this section limits the application of any provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) that confer powers (for example, powers relating to prohibited goods).
 
 <details><summary>Amendment history</summary>
 
-- Section 118A: inserted, on 22 February 2005, by [section 24](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333293) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 118A: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3119,7 +3119,7 @@ A person may be convicted of exhibiting an objectionable publication if what is 
 - (b) [section 127(4)](#DLM314155); or
 - (c) [section 129(3)](#DLM314159); or
 - (d) [section 131A(1)](#DLM314171); or
-- (e) [section 209(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (e) [section 390](../2018/4-customs-and-excise-act-2018.md#DLM7039859) of the Customs and Excise Act 2018.
 
 (2) In sentencing or otherwise dealing with an offender for the offence, the court must take into account as an aggravating factor the extent to which any publication that was the subject of the offence is objectionable because it does any or all of the following:
 
@@ -3137,6 +3137,7 @@ A person may be convicted of exhibiting an objectionable publication if what is 
 <details><summary>Amendment history</summary>
 
 - Section 132A: inserted, on 22 February 2005, by [section 32](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333720) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 132A(1)(e): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3405,7 +3406,7 @@ No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-
 - (b) [section 127(4)](#DLM314155); or
 - (c) [section 129(3)](#DLM314159); or
 - (d) [section 131A(1)](#DLM314171); or
-- (e) [section 209(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (e) [section 390](../2018/4-customs-and-excise-act-2018.md#DLM7039859) of the Customs and Excise Act 2018.
 
 (2) Even if the acts or omissions alleged to constitute the offence occurred wholly outside New Zealand, proceedings may be brought for a relevant offence that involves child pornography if the person to be charged—
 
@@ -3422,6 +3423,7 @@ No private prosecution (as defined in [section 5](../2011/81-criminal-procedure-
 <details><summary>Amendment history</summary>
 
 - Section 145A: inserted, on 22 February 2005, by [section 34(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333724) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 145A(1) **relevant offence** paragraph (e): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -4491,6 +4493,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 15](../2018/27-statutes-amendment-act-2018.md#DLM7227121)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Films, Videos, and Publications Classification (Interim Restriction Orders) Amendment Act 2017](../2017/43-films-videos-and-publications-classification-interim-restriction-orders.md#DLM7029800) (2017 No 43)
 
