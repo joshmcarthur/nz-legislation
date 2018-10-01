@@ -10,7 +10,9 @@ gazetted: "2016-02-18"
 
 # United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/9/en/2016-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/9/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-These regulations are made under [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
+
+These regulations are made under [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501)—
 
 - (a) on the advice and with the consent of the Executive Council:
 - (b) for the purpose of giving effect to resolution 2231 (2015) of the Security Council of the United Nations, adopted under the United Nations Charter on 20 July 2015.
@@ -93,15 +101,15 @@ The rest of these regulations
 - (a) described in S/2015/546; or
 - (b) determined by the Secretary of Foreign Affairs and Trade as being capable of contributing to the development of nuclear weapon delivery systems
 
-**certificate of clearance** means a certificate of clearance granted under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**certificate of clearance** means a certificate of clearance granted under the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
 **charterer**, in relation to a craft, includes a person acting as the agent of the charterer of the craft
 
-**craft** has the same meaning as in the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**craft** has the same meaning as in the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
-**Customs and Excise Act 1996** includes any regulations made under that Act in relation to prohibited imports or exports
+**Customs and Excise Act 2018** includes any regulations made under that Act in relation to prohibited imports or exports
 
-**Customs officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **designated person** means an individual or entity designated by or under paragraph 6(c) of Annex B as a person to whom the measures required by that paragraph apply
 
@@ -152,7 +160,7 @@ The rest of these regulations
   - (i) any related materiel; and
   - (ii) components and spare parts for any specified military equipment or for any materiel referred to in subparagraph (i)
 
-**the Customs** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**the Customs** has the same meaning as Customs in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **United Nations Register of Conventional Arms** means the United Nations Register of Conventional Arms established on 1 January 1992 under United Nations General Assembly resolution A/RES/46/36 L of 6 December 1991.
 
@@ -169,6 +177,17 @@ The rest of these regulations
 
 - (a) by notice in the *Gazette*; and
 - (b) on the Internet site of the Ministry of Foreign Affairs and Trade.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **certificate of clearance**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 4(1) **craft**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 4(1) **Customs and Excise Act 1996**: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 4(1) **Customs and Excise Act 2018**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 4(1) **Customs officer**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 4(1) **the Customs**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### Nuclear-related material, equipment, or technology: exportation
 
@@ -192,11 +211,17 @@ The Customs may refuse to grant a certificate of clearance in respect of a craft
 
 <a id="DLM6730362"></a>
 
-#### 8 Application of Customs and Excise Act 1996
+#### 8 Application of Customs and Excise Act 2018
 
-(1) The provisions of the Customs and Excise Act 1996 (except [sections 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [230](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [231(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [233(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235C(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to nuclear-related material, equipment, or technology that is to be exported to Iran in restricted circumstances, as if it were goods the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+(1) The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 182](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039437), [183](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039438), [186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858) and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140) and [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143) of Schedule 5) apply in relation to nuclear-related material, equipment, or technology that is to be exported to Iran in restricted circumstances, as if it were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
 
-(2) The Comptroller of Customs must give any nuclear-related material, equipment, or technology to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the goods (instead of disposing of the goods under [section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996).
+(2) The Comptroller of Customs must give any nuclear-related material, equipment, or technology to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the goods (instead of disposing of the goods under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### Nuclear-related material, equipment, or technology: dealing and carrying
 
@@ -297,14 +322,20 @@ A person must not knowingly import, directly or indirectly, ballistic missile-re
 
 <a id="DLM6730377"></a>
 
-#### 17 Application of Customs and Excise Act 1996
+#### 17 Application of Customs and Excise Act 2018
 
-(1) The provisions of the Customs and Excise Act 1996 (except [sections 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [230](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [231(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [233(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235C(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to ballistic missile-related technology that is—
+(1) The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 182](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039437), [183](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039438), [186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858) and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140) and [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143) of Schedule 5) apply in relation to ballistic missile-related technology that is—
 
-- (a) to be exported to Iran in restricted circumstances, as if the technology were goods the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act:
-- (b) imported to New Zealand from Iran without the importation having been approved in advance by the Security Council, as if the technology were goods the importation of which is prohibited under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+- (a) to be exported to Iran in restricted circumstances, as if the technology were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act:
+- (b) imported to New Zealand from Iran without the importation having been approved in advance by the Security Council, as if the technology were goods the importation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
 
-(2) The Comptroller of Customs must give any ballistic missile-related technology to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the goods (instead of disposing of the goods under [section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996).
+(2) The Comptroller of Customs must give any ballistic missile-related technology to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the goods (instead of disposing of the goods under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### Ballistic missile-related technology: dealing with and carrying
 
@@ -391,14 +422,20 @@ A person must not knowingly import, directly or indirectly, arms into New Zealan
 
 <a id="DLM6730388"></a>
 
-#### 25 Application of Customs and Excise Act 1996
+#### 25 Application of Customs and Excise Act 2018
 
-(1) The provisions of the Customs and Excise Act 1996 (except [sections 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [230](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [231(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [233(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235C(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to—
+(1) The provisions of the Customs and Excise Act 2018 (except [sections 182](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039437), [183](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039438), [186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858) and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140) and [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143) of Schedule 5) apply in relation to—
 
-- (a) specified military equipment that is to be exported to Iran, or for use in or for the benefit of Iran, without the exportation having been approved in advance by the Security Council, as if the equipment were goods the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act; and
-- (b) arms imported from Iran without the importation having been approved in advance by the Security Council, as if the arms were goods the importation of which is prohibited under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+- (a) specified military equipment that is to be exported to Iran, or for use in or for the benefit of Iran, without the exportation having been approved in advance by the Security Council, as if the equipment were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act; and
+- (b) arms imported from Iran without the importation having been approved in advance by the Security Council, as if the arms were goods the importation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
 
-(2) The Comptroller of Customs must give any arms to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the arms (instead of disposing of the arms under [section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996).
+(2) The Comptroller of Customs must give any arms to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the arms (instead of disposing of the arms under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 25: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### Specified military equipment and other arms: dealing with and carrying
 
@@ -548,47 +585,24 @@ The [United Nations Sanctions (Iran) Regulations 2010](https://github.com/joshmc
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6730406"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 19 February 2016, replace the current [United Nations Sanctions (Iran) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/264-united-nations-sanctions-iran-regulations-2010.md) by imposing a new suite of restrictions in relation to Iran to give effect to resolution 2231 of the Security Council of the United Nations, adopted under the United Nations Charter on 20 July 2015.
-
-Resolution 2231 has replaced the sanctions imposed on Iran by resolution 1747 (2007) and related resolutions with a number of restrictions relating to—
-
-- nuclear-related material, equipment, or technology:
-- ballistic missile-related technology:
-- Iran’s investment in the nuclear industry:
-- specified military equipment and other arms:
-- the property of designated persons:
-- entry and transit of designated persons into and through New Zealand.
-
-*[Regulations 1](#DLM6730304) and [2](#DLM6730305)* provide for the title and commencement of these regulations.
-
-*[Regulation 3](#DLM6730306)* provides a scheme of revocation of groups of provisions of these regulations according to a timeline set out in resolution 2231.
-
-*[Regulation 4](#DLM6730307)* is an interpretation provision, containing definitions and support provisions and a provision relating to the publication of external material that these regulations incorporate by reference.
-
-*[Regulations 5 to 11](#DLM6730359)* concern nuclear-related material, equipment, or technology. Restrictions are imposed on the exportation of such goods to Iran, or for use in or for the benefit of Iran. Such exportation must be approved in advance by the Security Council and must be supported by an end-user guarantee accepted by the Secretary of Foreign Affairs and Trade. Associated provisions are concerned with the loading and carriage of these restricted goods onto New Zealand craft, providing related assistance and training, engaging in associated commercial transactions, and the application of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
-
-*[Regulation 12](#DLM6730369)* restricts persons from engaging in financial transactions with Iran in relation to the nuclear industry. The intended effect is to limit Iranian investment in that industry.
-
-*[Regulations 13 to 20](#DLM6730373)* concern ballistic missile-type technology. Restrictions are imposed on both exportation to Iran and importation from Iran. In addition, a number of associated provisions similar to those that apply to nuclear-related material, equipment, or technology are included.
-
-*[Regulations 21 to 28](#DLM6730384)* concern arms. The importation of all arms from Iran is restricted, while exportation to Iran is restricted only in relation to certain specified arms. Associated provisions are again included.
-
-*[Regulations 29 to 31](#DLM6730395)* implement an asset freeze against designated individuals and entities by prohibiting certain transactions with those persons.
-
-*[Regulation 32](#DLM6730400)* prohibits individuals who are designated persons from entering or transiting through New Zealand.
-
-*[Regulations 33](#DLM6730402) and [34](#DLM6730403)* create offences and require the consent of the Attorney-General for certain prosecutions.
-
-*[Regulation 35](#DLM6730404)* revokes the [United Nations Sanctions (Iran) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/264-united-nations-sanctions-iran-regulations-2010.md), which these regulations replace.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-These regulations are administered by the Ministry of Foreign Affairs and Trade.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
