@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2017-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 August 2017
+**Version as at:** 1 October 2018
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -72,7 +72,7 @@ Title
 
 **Crown Bank Account** has the same meaning as in the [Public Finance Act 1989](44-public-finance-act-1989.md#DLM160808)
 
-**excise duty** means excise duty payable on motor spirits, compressed natural gas, and liquefied petroleum gas under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**excise duty** means excise duty payable on motor spirits, compressed natural gas, and liquefied petroleum gas under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
 **financial year**, in relation to the Agency, means the period of 12 months commencing on 1 July in any year and ending with the close of 30 June in the next year
 
@@ -142,6 +142,7 @@ Title
 - Section 2(1) **district roading programme**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **employee of the Board**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **excise duty**: replaced, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **excise duty**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **fees and charges**: repealed, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **financial year**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **land transport**: replaced, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
@@ -2328,7 +2329,7 @@ A person may operate any vehicle or combination of vehicles on a motorway if—
   - (ii) in the case of a vehicle or combination of vehicles which may not be operated on a motorway without a permit issued under regulations in force under this or any other Act, such a permit is in force; or
 - (b) the vehicle is a cycle being operated on a part of the motorway where such operation is approved.
 
-1981 No 35 [s 148A](../1981/35-public-works-act-1981.md#DLM47709)
+1981 No 35 [s 148A](../1981/35-public-works-act-1981.md#DLM2983600)
 
 <details><summary>Amendment history</summary>
 
@@ -2344,7 +2345,7 @@ A person may operate any vehicle or combination of vehicles on a motorway if—
 
 (2) Notwithstanding subsection (1), the Agency may, in writing, subject to such conditions (whether as to payment or otherwise) as it thinks fit, authorise the construction and use of a special access to any property or any part of a property adjoining the motorway to which access is not reasonably available from another road.
 
-1981 No 35 [s 148B](../1981/35-public-works-act-1981.md#DLM47709)
+1981 No 35 [s 148B](../1981/35-public-works-act-1981.md#DLM2983602)
 
 <details><summary>Amendment history</summary>
 
@@ -2705,7 +2706,7 @@ Every person having an estate or interest in land which is injuriously affected 
 
 <details><summary>Amendment history</summary>
 
-- Section 99: repealed, on 9 September 2004, by section [44](../2003/118-land-transport-management-act-2003.md#DLM227546) of the Land Transport Management Act 2003 (2003 No 118).
+- Section 99: repealed, on 9 September 2004, by [section 44](../2003/118-land-transport-management-act-2003.md#DLM227546) of the Land Transport Management Act 2003 (2003 No 118).
 
 </details>
 
@@ -3012,7 +3013,7 @@ The Transport (Refunds of Excise Duty) Order 1989 (SR 1989/140) (as made pursuan
 
 ## Schedule 1B Matters to be included in performance agreement
 
-[s 7B(1)](#DLM174487), [(2)](#DLM174487)
+[s 7B(1), (2)](#DLM174487)
 
 <details><summary>Amendment history</summary>
 
@@ -3072,7 +3073,7 @@ The Transport (Refunds of Excise Duty) Order 1989 (SR 1989/140) (as made pursuan
 
 #### Local Government Act 1974 (1974 No 66) (RS Vol 20, p 1)
 
-*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM415531)Act(s)*.
+*Amendment(s) incorporated in the [Act(s)](../1974/66-local-government-act-1974.md#DLM415531)*.
 
 <a id="DLM2786650"></a>
 
@@ -3325,6 +3326,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 102](../2017/34-land-transport-amendment-act-2017.md#DLM6960910)
 
