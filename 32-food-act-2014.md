@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2018-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 March 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 6 June 2014
 
@@ -220,7 +220,7 @@ This Act binds the Crown.
 - (a) means a place where a food safety officer has authorised any imported food to be held for the purpose of inspection, verification, storage, treatment, processing and handling, or destruction; and
 - (b) includes—
   - (i) a transitional facility or biosecurity control area within the meaning of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); and
-  - (ii) a Customs place or Customs controlled area within the meaning of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+  - (ii) a Customs place or Customs controlled area within the meaning of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
 **automated electronic system** means a system that is the subject of an arrangement under [section 374](#DLM6087086)
 
@@ -246,7 +246,7 @@ This Act binds the Crown.
 
 **Crown entity** has the meaning given to it by [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004
 
-**Customs** has the meaning given to the term the Customs by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs** has the meaning given to the term Customs by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **district** means a district of a territorial authority
 
@@ -509,6 +509,13 @@ This Act binds the Crown.
 (2) To avoid doubt, terms and expressions used, but not defined, in the Australia New Zealand Food Standards Code have the same meaning as in this Act.
 
 (3) The Governor-General may, by Order in Council, specify the relevant appointed date for the purposes of any provision of this Act for which an appointed date is required.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1) **authorised place** paragraph (b)(ii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8(1) **Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### Meaning of food
 
@@ -2603,7 +2610,7 @@ A surrender takes effect—
 
 (1) This section applies to a requirement by or under this Act to supply to the Ministry any border information.
 
-(2) Any person who uses the JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
+(2) Any person who uses a JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
 
 - (a) for complying with the requirement by using the JBMS; and
 - (b) for the time being generally approved in writing by the chief executive.
@@ -2611,13 +2618,20 @@ A surrender takes effect—
 (3) The approved form and manner referred to in subsection (2)—
 
 - (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
-- (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (b) may be set out in rules under [section 325](../2018/4-customs-and-excise-act-2018.md#DLM7039771) of the Customs and Excise Act 2018.
 
 (4) In this section and [section 133](#DLM6087022),—
 
 **border information** and **JBMS** have the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993
 
 **Ministry** has the meaning given in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993 and also has the meaning given in [section 8(1)](#DLM2995824) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 132(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 132(3)(b): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6087022"></a>
 
@@ -2627,8 +2641,14 @@ A surrender takes effect—
 
 (2) After the commencement of this section, the only ways in which a person can comply with the requirement are—
 
-- (a) by using the JBMS; or
+- (a) by using a JBMS; or
 - (b) by using another means for the time being generally or specifically approved in writing by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 133(2)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="LMS19093"></a>
 
@@ -5063,7 +5083,7 @@ The standard of proof for establishing a defence provided by this Part for an of
 
 #### 261 Evidence of testing
 
-(1) This section applies to evidence of a test under this Act or the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576), [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501), [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), or [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446).
+(1) This section applies to evidence of a test under this Act or the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576), [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501), [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), or [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446).
 
 (2) The evidence may be produced by way of—
 
@@ -5086,6 +5106,12 @@ The standard of proof for establishing a defence provided by this Part for an of
 
 - (a) the accuracy of the information contained or referred to in the certificate or summary of evidence; or
 - (b) the validity of the certificate or summary of evidence.
+
+<details><summary>Amendment history</summary>
+
+- Section 261(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6087084"></a>
 
@@ -7454,7 +7480,7 @@ The chief executive must enter the outcome of each review of a decision describe
 - (i) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (j) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
 - (k) the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052); or
-- (l) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
+- (l) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
 - (m) the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191); or
 - (n) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221); or
 - (o) the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576); or
@@ -7483,6 +7509,12 @@ The chief executive must enter the outcome of each review of a decision describe
 - (i) a person who is an operator of an animal product business, as defined in the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
 - (j) a person who is an operator of a wine business, as defined in the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446):
 - (k) any other person who is declared by the Governor-General, by Order in Council made under [section 394](#DLM2996536), to be a person for the purposes of this subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 368(3)(l): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM2996508"></a>
 
@@ -11328,7 +11360,7 @@ In this schedule,—
 
 <a id="DLM2996885"></a>
 
-#### [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) (1997 No 87)
+#### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
 
 [Section 4A(5)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100224): omit “Food Act 1981” and substitute “Food Act 2014” in each place.
 
@@ -11369,7 +11401,7 @@ Section 4C(3) (as enacted by [section 18(1)](11-biosecurity-border-processingtra
 
 <a id="DLM2996887"></a>
 
-#### [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) (1999 No 93)
+#### Animal Products Act 1999 (1999 No 93)
 
 [Section 4(1)](../1999/93-animal-products-act-1999.md#DLM33515): insert in its appropriate alphabetical order:
 
@@ -11548,13 +11580,13 @@ Section 6B(3) (as enacted by [section 18(2)](11-biosecurity-border-processingtra
 
 <a id="DLM6087116"></a>
 
-#### [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (1993 No 95)
+#### Biosecurity Act 1993 (1993 No 95)
 
 Paragraph (c)(i) of the definition of **Ministry-related border management function** in [section 41A](../1993/95-biosecurity-act-1993.md#DLM4417002) (as enacted by [section 7(1)](11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014): omit “Food Act 1981” and substitute “Food Act 2014”.
 
 <a id="DLM2996896"></a>
 
-#### [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) (2006 No 38)
+#### Coroners Act 2006 (2006 No 38)
 
 Paragraph (g) of the definition of **other investigating authority** in [section 9](../2006/38-coroners-act-2006.md#DLM377069): repeal and substitute:
 
@@ -11562,7 +11594,7 @@ Paragraph (g) of the definition of **other investigating authority** in [section
 
 <a id="DLM5434042"></a>
 
-#### [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) (1950 No 54)
+#### Crown Proceedings Act 1950 (1950 No 54)
 
 In [section 6(1)](../1950/54-crown-proceedings-act-1950.md#DLM261924), after “except as provided in subsection (4A)” insert “or (4B)”.
 
@@ -11577,7 +11609,7 @@ After subsection (4A), insert:
 
 <a id="DLM2996897"></a>
 
-#### [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (1996 No 27)
+#### Customs and Excise Act 1996 (1996 No 27)
 
 [Section 132B(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (as enacted by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014): omit “Food Act 1981” and substitute “Food Act 2014”.
 
@@ -11589,13 +11621,13 @@ Paragraph (f) of the definition of **Border management function Act** in [sectio
 
 <a id="DLM2996898"></a>
 
-#### [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) (1996 No 88)
+#### Fisheries Act 1996 (1996 No 88)
 
 [Section 89(2)(g)](../1996/88-fisheries-act-1996.md#DLM396909): omit “section 20 of the Food Act 1981 by an officer” and substitute “sections 304 and 312 of the Food Act 2014 by a food safety officer”.
 
 <a id="DLM2996899"></a>
 
-#### [Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) (2006 No 60)
+#### Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60)
 
 Heading to [section 60](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390890): omit “**New Zealand (Australia New Zealand Food Standards Code) Food Standards 2002**” and substitute “**joint food standards**”.
 
@@ -11603,7 +11635,7 @@ Heading to [section 60](../2006/60-geographical-indications-wine-and-spirits-reg
 
 <a id="DLM6087120"></a>
 
-#### [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) (1956 No 65)
+#### Health Act 1956 (1956 No 65)
 
 Paragraph (b) of the definition of **drinking water** in [section 69G](../1956/65-health-act-1956.md#DLM1409680): omit “Food Act 1981” and substitute “Food Act 2014”.
 
@@ -11611,7 +11643,7 @@ Paragraph (b) of the definition of **drinking water** in [section 69G](../1956/6
 
 <a id="DLM2996900"></a>
 
-#### [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (2002 No 84)
+#### Local Government Act 2002 (2002 No 84)
 
 New section 152A: insert after [section 152](../2002/84-local-government-act-2002.md#DLM172995):
 
@@ -11637,7 +11669,7 @@ New section 152A: insert after [section 152](../2002/84-local-government-act-200
 
 <a id="DLM2996903"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of Schedule 2: insert the following item after the item relating to the Fisheries Act 1996:
 
@@ -11647,7 +11679,7 @@ New section 152A: insert after [section 152](../2002/84-local-government-act-200
 
 <a id="DLM6087122"></a>
 
-#### [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900) (2013 No 53)
+#### Psychoactive Substances Act 2013 (2013 No 53)
 
 [Section 9(3)](../2013/53-psychoactive-substances-act-2013.md#DLM5278431): repeal paragraph (f) and substitute the following paragraph:
 
@@ -11655,13 +11687,13 @@ New section 152A: insert after [section 152](../2002/84-local-government-act-200
 
 <a id="DLM6087123"></a>
 
-#### [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) (2012 No 120)
+#### Sale and Supply of Alcohol Act 2012 (2012 No 120)
 
 [Section 58(3)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3951532): omit “section 11C of the Food Act 1981” and substitute “the Food Act 2014”.
 
 <a id="DLM5434043"></a>
 
-#### [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) (2012 No 24)
+#### Search and Surveillance Act 2012 (2012 No 24)
 
 [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950): replace the item relating to the Food Act 1981 with:
 
@@ -11689,13 +11721,13 @@ New section 152A: insert after [section 152](../2002/84-local-government-act-200
 
 <a id="DLM6087124"></a>
 
-#### [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858) (2005 No 126)
+#### Veterinarians Act 2005 (2005 No 126)
 
 [Section 89A(a)(v)](../2005/126-veterinarians-act-2005.md#DLM4999716): omit “Food Act 1981” and substitute “Food Act 2014”.
 
 <a id="DLM2996915"></a>
 
-#### [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) (2003 No 114)
+#### Wine Act 2003 (2003 No 114)
 
 [Section 4(1)](../2003/114-wine-act-2003.md#DLM222454): insert in its appropriate alphabetical order:
 
@@ -11868,7 +11900,7 @@ Section 113B(3) (as enacted by [section 18(5)](11-biosecurity-border-processingt
 
 <a id="DLM2996935"></a>
 
-#### [Animal Products (Exemptions and Inclusions) Order 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md) (SR 2000/209)
+#### Animal Products (Exemptions and Inclusions) Order 2000 (SR 2000/209)
 
 [Clause 8A(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/209-animal-products-exemptions-and-inclusions-order-2000.md): omit “food safety programme approved under the Food Act 1981” and substitute “risk-based measure under the Food Act 2014”.
 
@@ -11876,31 +11908,31 @@ Section 113B(3) (as enacted by [section 18(5)](11-biosecurity-border-processingt
 
 <a id="DLM2996936"></a>
 
-#### [Animal Products (Fees, Charges, and Levies) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md#DLM437293) (SR 2007/130)
+#### Animal Products (Fees, Charges, and Levies) Regulations 2007 (SR 2007/130)
 
 [Item 4 of Part 1](../../../secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md#DLM437411) of Schedule 1: omit “safety programme” and substitute “control plan”.
 
 <a id="DLM2996937"></a>
 
-#### [Biosecurity (Meat and Food Waste for Pigs) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md#DLM332616) (SR 2005/150)
+#### Biosecurity (Meat and Food Waste for Pigs) Regulations 2005 (SR 2005/150)
 
 [Regulation 7(1)(c)](../../../secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md#DLM332648): omit “Inspectors within the meaning of regulation 2(1) of the Food Hygiene Regulations 1974” and substitute “food safety officers under the Food Act 2014”.
 
 <a id="DLM2996938"></a>
 
-#### [Dairy Industry (National Residue Monitoring Programme) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/139-dairy-industry-national-residue-monitoring-programme-regulations-2002.md) (SR 2002/139)
+#### Dairy Industry (National Residue Monitoring Programme) Regulations 2002 (SR 2002/139)
 
 Paragraph (a)(ii) of the definition of **residue** in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/139-dairy-industry-national-residue-monitoring-programme-regulations-2002.md): omit “the New Zealand (Maximum Residue Limits of Agricultural Compounds) Food Standard and Food Standards Code applicable to New Zealand” and substitute “a regulation or a notice under the Food Act 2014”.
 
 <a id="DLM2996939"></a>
 
-#### [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) (SR 1985/208)
+#### Dietary Supplements Regulations 1985 (SR 1985/208)
 
 [Regulation 12(2)](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102146): omit “, and any other food conditioners specified in the Food Regulations 1984 (SR 1984/262),”.
 
 <a id="DLM2996940"></a>
 
-#### [Fisheries (Licensed Fish Receivers) Regulations 1997](../../../secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md#DLM241426) (SR 1997/291)
+#### Fisheries (Licensed Fish Receivers) Regulations 1997 (SR 1997/291)
 
 [Regulation 5(1)(a)](../../../secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md#DLM241474): omit “Food Hygiene Regulations 1974” and substitute “Food Act 2014”.
 
@@ -11908,25 +11940,25 @@ Paragraph (a)(ii) of the definition of **residue** in [regulation 3](https://git
 
 <a id="DLM2996941"></a>
 
-#### [Food Act Commencement Order 1984](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/178-food-act-commencement-order-1984.md) (SR 1984/178)
+#### Food Act Commencement Order 1984 (SR 1984/178)
 
 Revoke.
 
 <a id="DLM2996942"></a>
 
-#### [Food (Fees and Charges) Regulations 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/100-food-fees-and-charges-regulations-1997.md) (SR 1997/100)
+#### Food (Fees and Charges) Regulations 1997 (SR 1997/100)
 
 Revoke.
 
 <a id="DLM2996943"></a>
 
-#### [Hazardous Substances (Classes 6, 8, and 9 Controls) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md) (SR 2001/117)
+#### Hazardous Substances (Classes 6, 8, and 9 Controls) Regulations 2001 (SR 2001/117)
 
 Definition of **food** in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md): omit “section 2 of the Food Act 1981” and substitute “section 9 of the Food Act 2014”.
 
 <a id="DLM2996944"></a>
 
-#### [Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) (SR 2001/112)
+#### Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001 (SR 2001/112)
 
 Definition of **food** in [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md): omit “section 2 of the Food Act 1981” and substitute “section 9 of the Food Act 2014”.
 
@@ -11936,7 +11968,7 @@ Definition of **food additive** in [regulation 6(2)](https://github.com/joshmcar
 
 <a id="DLM2996946"></a>
 
-#### [Weights and Measures Regulations 1999](../../../secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md#DLM301527) (SR 1999/373)
+#### Weights and Measures Regulations 1999 (SR 1999/373)
 
 Definition of **spirit dispenser** in [regulation 2](../../../secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md#DLM301532): omit “regulations 233 to 233H of the Food Regulations 1984” and substitute “an adopted joint food standard as defined in the Food Act 2014”.
 
@@ -11955,6 +11987,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Food Safety Law Reform Act 2018 (2018 No 3): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
 
