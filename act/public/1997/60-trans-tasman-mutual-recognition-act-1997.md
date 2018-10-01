@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2017-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 20 August 1997
 
@@ -37,7 +37,7 @@ Trans-Tasman Mutual Recognition Bill 1996 cls 1, 2 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): this Act brought into force, on 1 May 1998, by the [Trans-Tasman Mutual Recognition Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/61-trans-tasman-mutual-recognition-act-commencement-order-1998.md#DLM245770) (SR 1998/61).
+- Section 1(2): this Act brought into force, on 1 May 1998, by [clause 2](../../../secondary-legislation/pco-drafted/1998/61-trans-tasman-mutual-recognition-act-commencement-order-1998.md#DLM245775) of the Trans-Tasman Mutual Recognition Act Commencement Order 1998 (SR 1998/61).
 
 </details>
 
@@ -1606,11 +1606,10 @@ and would be affected by the Trans-Tasman mutual recognition principle in relati
 
 The laws specified or described below are excluded from the operation of this Act:
 
-[Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+[Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
-- —[section 54](#DLM411342)
-- —any Order in Council made or deemed to have been made under [section 54](#DLM411342) and in force
-- —[Schedule 1](#DLM411384)
+- —[section 95](../2018/4-customs-and-excise-act-2018.md#DLM7039308)
+- —any Order in Council, so far as relating to imports, made or deemed to have been made under [section 96](../2018/4-customs-and-excise-act-2018.md#DLM7039309) and in force
 
 [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767)
 
@@ -1688,6 +1687,7 @@ The laws specified or described below are excluded from the operation of this Ac
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 1: amended, on 29 November 2017, by [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Schedule 1: amended, on 27 July 2017, by [section 64(3)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM391102) of the Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60).
 - Schedule 1: amended, on 12 November 2014, by [section 31](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587491) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
@@ -1800,6 +1800,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21): [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144)
 
