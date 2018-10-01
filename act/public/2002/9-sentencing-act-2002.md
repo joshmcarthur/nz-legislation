@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 5 May 2002
 
@@ -2935,7 +2935,7 @@ An offender who is subject to a sentence of intensive supervision with a drug or
 
 (2C) [Sections 88AA](../1957/87-summary-proceedings-act-1957.md#DLM4290126) and [88AC](../1957/87-summary-proceedings-act-1957.md#DLM4290128) of the Summary Proceedings Act 1957 apply with any necessary modifications to a warrant to arrest issued under subsection (2B).
 
-(2D) For the purposes of [sections 280C to 280F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and [sections 295 to 297](../2009/51-immigration-act-2009.md#DLM1441050) of the Immigration Act 2009, a warrant for the arrest of the offender issued under subsection (2B) is to be treated as a warrant for arrest that has been issued in respect of the non-payment of the whole, or of any part, of a fine.
+(2D) For the purposes of [section 310](../2018/4-customs-and-excise-act-2018.md#DLM7039718) of the Customs and Excise Act 2018 and [section 295](../2009/51-immigration-act-2009.md#DLM1441050) of the Immigration Act 2009, a warrant for the arrest of the offender issued under subsection (2B) is to be treated as a warrant for arrest that has been issued in respect of the non-payment of the whole, or of any part, of a fine.
 
 (3) If an application under [section 54](#DLM136028), [54K](#DLM136041), [68](#DLM136064), or [69I](#DLM136076) has been lodged in a court by a probation officer, a probation officer or a constable may, for the purpose of having the offender brought before the court dealing with the application, apply to a court or a Registrar for the issue of a warrant to arrest the offender and the court or Registrar may issue a warrant for arrest.
 
@@ -2966,6 +2966,7 @@ An offender who is subject to a sentence of intensive supervision with a drug or
 - Section 72(2B): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(2C): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 72(2D): inserted, on 1 August 2012, by [section 10(4)](../2011/47-sentencing-amendment-act-2011.md#DLM3558511) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 72(2D): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 72(3): replaced, on 22 January 2014, by [section 31(2)](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088244) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 72(4): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 72(5): amended, on 1 July 2013, by [section 7](../2011/93-sentencing-amendment-act-no-2-2011.md#DLM4058815) of the Sentencing Amendment Act (No 2) 2011 (2011 No 93).
@@ -8894,6 +8895,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [sections 57–65](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887976)
 
