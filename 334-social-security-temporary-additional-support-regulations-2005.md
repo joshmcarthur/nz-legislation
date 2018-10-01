@@ -10,9 +10,9 @@ gazetted: "2005-12-15"
 
 # Social Security (Temporary Additional Support) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2018-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/334/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2018
+**Version as at:** 1 October 2018
 
 Silvia Cartwright, Governor-General
 
@@ -271,7 +271,8 @@ In these regulations, unless the context otherwise requires,—
 - (kb) for the first 48 months after the payment concerned is made, any payment made on or after 23 June 2011 by or on behalf of the Crown as a payment or part payment of the purchase price for any property or land in the red zone under a Government offer that has been accepted by the person to whom it was made, if the chief executive is satisfied that the person intends to use the payment to repair or rebuild any existing residential premises or to purchase any replacement residential premises; or
 - (l) for the first 12 months after any payment of a kind referred to in paragraph (k) is made, any amount of income derived from that payment; or
 - (m) for the first 12 months after the payment concerned is made, any payment made by or on behalf of the Crown to the person because the person is a victim; or
-- (n) for the first 12 months after any payment of a kind referred to in paragraph (m) is made, any amount of income derived by the person from that payment.
+- (n) for the first 12 months after any payment of a kind referred to in paragraph (m) is made, any amount of income derived by the person from that payment; or
+- (o) for a person with a disability (**A**), any direct payment of disability support made by or on behalf of the Crown to A, or a person on A’s behalf, for the purpose of purchasing or obtaining disability support services for A.
 
 (3A) *\[Revoked\]*
 
@@ -325,6 +326,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 8(3)(l): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(m): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8(3)(n): added, on 1 January 2010, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
+- Regulation 8(3)(o): inserted, on 1 October 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/176-social-security-temporary-additional-support-amendment-regulations-no-3-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2018 (LI 2018/176).
 - Regulation 8(3A): revoked, on 29 June 2007, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
 - Regulation 8(3B): inserted, on 11 February 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/5-social-security-temporary-additional-support-amendment-regulations-2011.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2011 (SR 2011/5).
 - Regulation 8(3B): amended, on 30 March 2012, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/45-social-security-temporary-additional-support-amendment-regulations-no-3-2012.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2012 (SR 2012/45).
@@ -339,7 +341,7 @@ In these regulations, unless the context otherwise requires,—
 
 <a id="DLM363247"></a>
 
-#### 8A Definitions for paragraphs (e), (f), and (m) of regulation 8(3)
+#### 8A Definitions for paragraphs (e), (f), (m), and (o) of regulation 8(3)
 
 (1) In [regulation 8(3)(e)](#DLM363239), **MoU on measures related to veterans** means the memorandum of understanding—
 
@@ -358,7 +360,7 @@ In these regulations, unless the context otherwise requires,—
 
 **personal injury** has the meaning set out in [section 26](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100910) of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
-(3) In [regulation 8(3)(f)](#DLM363239) and in subclause (2) of this regulation, **Crown** means all or any of the following:
+(3) In [regulation 8(3)(f) and (o)](#DLM363239) and in subclause (2) of this regulation, **Crown** means all or any of the following:
 
 - (a) the Sovereign in right of New Zealand; and
 - (b) all Ministers of the Crown, and all departments of the Public Service specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
@@ -373,12 +375,17 @@ In these regulations, unless the context otherwise requires,—
 
 (5) In [regulation 8(3)(m)](#DLM363239), **victim** has the meaning given to it by [regulation 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) of the Social Security (Income and Cash Assets Exemptions) Regulations 2011.
 
+(6) In [regulation 8(3)(o)](#DLM363239), **disability support services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 8A: inserted, on 29 June 2007, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/177-social-security-temporary-additional-support-amendment-regulations-no-3-2007.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2007 (SR 2007/177).
+- Regulation 8A heading: amended, on 1 October 2018, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/176-social-security-temporary-additional-support-amendment-regulations-no-3-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2018 (LI 2018/176).
 - Regulation 8A heading: amended, on 1 January 2010, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
+- Regulation 8A(3): amended, on 1 October 2018, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/176-social-security-temporary-additional-support-amendment-regulations-no-3-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2018 (LI 2018/176).
 - Regulation 8A(5): added, on 1 January 2010, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/406-social-security-temporary-additional-support-amendment-regulations-no-2-2009.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2009 (SR 2009/406).
 - Regulation 8A(5): amended, on 17 February 2012, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/6-social-security-temporary-additional-support-amendment-regulations-2012.md) of the Social Security (Temporary Additional Support) Amendment Regulations 2012 (SR 2012/6).
+- Regulation 8A(6): inserted, on 1 October 2018, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/176-social-security-temporary-additional-support-amendment-regulations-no-3-2018.md) of the Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2018 (LI 2018/176).
 
 </details>
 
@@ -1189,6 +1196,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Temporary Additional Support) Amendment Regulations (No 3) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/176-social-security-temporary-additional-support-amendment-regulations-no-3-2018.md) (LI 2018/176)
 
 [Social Security (Temporary Additional Support) Amendment Regulations (No 2) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/110-social-security-temporary-additional-support-amendment-regulations-no-2-2018.md) (LI 2018/110)
 
