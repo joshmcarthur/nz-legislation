@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # Road User Charges Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/1-road-user-charges-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/1-road-user-charges-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/1-road-user-charges-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/1/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 20 February 2012
 
@@ -186,7 +186,7 @@ The purpose of this Act is to—
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**motor spirits** has the same meaning as in [section 79A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**motor spirits** has the same meaning as in [clause 23(3)](../2018/4-customs-and-excise-act-2018.md#DLM7040047) of Schedule 3 of the Customs and Excise Act 2018
 
 **motor vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
@@ -198,7 +198,7 @@ The purpose of this Act is to—
 
 **petrol**—
 
-- (a) means any motor spirits (including motor spirits blended with other fuels) or compressed natural gas or liquefied petroleum gas on which excise duty or excise-equivalent duty is payable under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); but
+- (a) means any motor spirits (including motor spirits blended with other fuels) or compressed natural gas or liquefied petroleum gas on which excise duty or excise-equivalent duty is payable under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); but
 - (b) does not include diesel or electricity
 
 **reading**, in relation to a distance recorder, means the reading of distance recorded on the distance recorder at any particular time
@@ -293,7 +293,9 @@ The purpose of this Act is to—
 - Section 5(1) **exempt vehicle** paragraph (b)(ia): inserted, on 1 July 2017, by [section 21(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005050) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 5(1) **gross vehicle mass**: amended, on 11 August 2017, by [section 110(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 5(1) **heavy electric RUC vehicle**: inserted, on 1 July 2017, by [section 21(2)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005050) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
+- Section 5(1) **motor spirits**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) **permit**: amended, on 5 December 2013, by [section 4](../2013/130-road-user-charges-amendment-act-2013.md#DLM5624208) of the Road User Charges Amendment Act 2013 (2013 No 130).
+- Section 5(1) **petrol** paragraph (a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -1905,11 +1907,17 @@ The explanatory note of regulations made under [section 85(1)](#DLM3395071) must
 - (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2020-01-01
+2021-07-01
 
-[Road User Charges (Rates) Amendment Regulations 2018](../../../secondary-legislation/pco-drafted/2018/137-road-user-charges-rates-amendment-regulations-2018.md#LMS71467)
+[Road User Charges (Rates) Amendment Regulations 2020](../../../secondary-legislation/pco-drafted/2020/73-road-user-charges-rates-amendment-regulations-2020.md#LMS337164)
 
-This order is a confirmable instrument under section 47B of the Legislation Act 2012 and is revoked at the close of 31 December 2019 unless earlier confirmed by an Act of Parliament.
+This order deemed revoked at the close of 30 June 2021 unless confirmed prior to that date.
+
+2021-07-01
+
+[Road User Charges (Rates) Amendment Regulations (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/143-road-user-charges-rates-amendment-regulations-no-2-2020.md#LMS357010)
+
+This order deemed revoked at the close of 30 June 2021 unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -2516,6 +2524,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Land Transport Amendment Act 2017 (2017 No 34): [sections 104](../2017/34-land-transport-amendment-act-2017.md#DLM6960912), [110(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
