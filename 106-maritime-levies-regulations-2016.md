@@ -10,7 +10,9 @@ gazetted: "2016-06-02"
 
 # Maritime Levies Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/106/en/2016-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/106/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 30th day of May 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-These regulations are made under [section 191](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336772) of the Maritime Transport Act 1994—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Transport.
+
+These regulations are made under [section 191](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336772) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister of Transport made after complying with [section 191(3A)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336772) of that Act.
@@ -101,7 +109,7 @@ In these regulations, unless the context otherwise requires,—
 
 **New Zealand port** means—
 
-- (a) any place designated as a Customs port under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
+- (a) any place designated as a Customs port under [section 55](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039259) of the Customs and Excise Act 2018:
 - (b) any place within New Zealand waters where any ship is anchored or moored
 
 **New Zealand waters** means—
@@ -137,6 +145,12 @@ In these regulations, unless the context otherwise requires,—
 **SOLAS** means the International Convention for the Safety of Life at Sea, 1974, and the protocols relating to that convention, and the annexes to that convention and to the protocols
 
 **summer load line** means the mark on a ship that indicates the maximum depth to which the ship is permitted to be loaded in summer as described in the ship's Load Line Certificate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **New Zealand port** paragraph (a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6843808"></a>
 
@@ -421,25 +435,24 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6843831"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2016, revoke and replace the [Marine Safety Charges Regulations 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md). In doing so, these regulations replace marine safety charges with maritime levies, simplify the system for determining the amounts payable, and adjust the applicable levy rates to better reflect current costs.
-
-**Regulatory impact statement**
-
-The Ministry of Transport produced a regulatory impact statement on 10 March 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.transport.govt.nz/assets/Uploads/About/Documents/Regulatory-Impact-Statement-Maritime-NZ-Mid-Point-Funding-Review-2015.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 June 2016.
 
-These regulations are administered by the Ministry of Transport.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Maritime Levies Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
