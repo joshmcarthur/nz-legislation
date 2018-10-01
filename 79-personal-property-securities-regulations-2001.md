@@ -10,9 +10,9 @@ gazetted: "2001-04-26"
 
 # Personal Property Securities Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/79/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 October 2018
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 190](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47638) of the Personal Property Securities Act 1999, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 190](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47638) of the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -54,11 +54,15 @@ These regulations come into force on 1 May 2002.
 
 In these regulations, unless the context otherwise requires,—
 
-**access information** means information assigned for the purpose of maintaining the integrity of the register (for example, passwords, user IDs, secured party IDs, debtor PINs, change demand PINs, and financing statement PINs)
+**access information** means information assigned for the purpose of maintaining the integrity of the register (for example, passwords, usernames, secured party IDs, debtor PINs, change demand PINs, and financing statement PINs)
 
 **Act** means the [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM45599)
 
 **aircraft** means a machine that can derive support in the atmosphere from the reactions of the air otherwise than by the reactions of the air against the surface of the earth
+
+**API agreement** means an agreement between the department responsible for administering the Act and another party under which the other party agrees to accept and use (via an application programming interface service) the register
+
+**API user** means a person who is a party to an API agreement with the administering department
 
 **authorised user** means a person who has log-on access to the register
 
@@ -81,11 +85,9 @@ In these regulations, unless the context otherwise requires,—
 
 **financing statement registration number**, in relation to a financing statement, means the unique identifier assigned to the financing statement on its registration
 
-**G2B agreement** means an agreement between the Ministry of Economic Development and another party under which the other party agrees to accept and use, via a Government to Business (**G2B**) service, the register of personal property securities established under [section 139](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47156) of the Act
-
-**G2B user** means a person who is a party to a G2B agreement with the Ministry of Economic Development
-
 **nationality mark**, in relation to an aircraft, has the same meaning as in the Civil Aviation Rules
+
+**New Zealand Business Number** means the number allocated to an entity under [section 14](../../../act/public/2016/16-new-zealand-business-number-act-2016.md#DLM6431564) of the New Zealand Business Number Act 2016
 
 **registering party** means an authorised user who submits a financing statement or financing change statement for registration
 
@@ -95,16 +97,56 @@ In these regulations, unless the context otherwise requires,—
 
 **serial-numbered goods** means a motor vehicle or an aircraft
 
-**user ID**, in relation to an authorised user, means the unique identifier assigned to the authorised user
+**username**, in relation to an authorised user, means the unique identifier assigned to the authorised user
 
 **vehicle identification number**, in relation to a motor vehicle, means a unique identifying number for the time being assigned to it in accordance with regulations  or rules made under the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3 **G2B agreement**: inserted, on 1 August 2012, by [regulation 4](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481075) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
-- Regulation 3 **G2B user**: inserted, on 1 August 2012, by [regulation 4](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481075) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
+- Regulation 3 **access information**: amended, on 1 October 2018, by [regulation 4(3)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+- Regulation 3 **API agreement**: inserted, on 1 October 2018, by [regulation 4(2)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+- Regulation 3 **API user**: inserted, on 1 October 2018, by [regulation 4(2)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+- Regulation 3 **G2B agreement**: revoked, on 1 October 2018, by [regulation 4(1)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+- Regulation 3 **G2B user**: revoked, on 1 October 2018, by [regulation 4(1)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+- Regulation 3 **New Zealand Business Number**: inserted, on 1 October 2018, by [regulation 4(2)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
 - Regulation 3 **registration number**: amended, on 1 May 2011, by [section 35(5)](../../../act/public/2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Regulation 3 **user ID**: revoked, on 1 October 2018, by [regulation 4(1)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+- Regulation 3 **username**: inserted, on 1 October 2018, by [regulation 4(2)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62999) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
 - Regulation 3 **vehicle identification number**: amended, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
+
+<a id="LMS106304"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS106428) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 October 2018, by [regulation 5](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63001) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+
+</details>
+
+<a id="LMS106309"></a>
+
+## Part 1A Personal property securities register
+
+<details><summary>Amendment history</summary>
+
+- Part 1A: inserted, on 1 October 2018, by [regulation 6](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63004) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+
+</details>
+
+<a id="LMS106308"></a>
+
+#### 3B Contents of register
+
+For the purposes of [section 140(f)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47157) of the Act, if the debtor is an organisation to which [clause 7A](#LMS106431) of Schedule 1 applies, the register is to contain the debtor’s New Zealand Business Number.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3B: inserted, on 1 October 2018, by [regulation 6](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63004) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
 
 </details>
 
@@ -205,6 +247,18 @@ An authorised user may search the register only if the authorised user has—
 
 An authorised user who makes a search of the register must, according to the type of search being carried out, enter the relevant information in the appropriate fields.
 
+<a id="LMS106385"></a>
+
+#### 14A Search by reference to New Zealand Business Number
+
+The register may be searched by reference to the New Zealand Business Number of a debtor organisation to which [clause 7A](#LMS106431) of Schedule 1 applies (*see* [section 172(g)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47609) of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 1 October 2018, by [regulation 7](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63006) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+
+</details>
+
 <a id="DLM26049"></a>
 
 #### 15 Search relating to debtor organisation
@@ -229,12 +283,25 @@ For the purposes of making a search by reference to the serial number of serial-
 
 #### 17 Search results
 
-(1) A search result must contain all data that—
+(1) A search result must include all current registrations that contain data that matches all of the search criteria provided by an authorised user (the **selected criteria**).
 
-- (a) is contained in a current registration; and
-- (b) matches the search criteria provided by an authorised user.
+(1A) However, if the selected criteria include an incorporation number (referred to in [section 172(d)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47609) of the Act) and a New Zealand Business Number, the search result must include all current registrations that contain data that matches any of the following:
+
+- (a) all of the selected criteria (including both numbers):
+- (b) all of the selected criteria except the New Zealand Business Number:
+- (c) all of the selected criteria except the incorporation number.
+
+(1B) For each current registration included in a search result, the search result must set out all data recorded in the register in relation to that registration.
 
 (2) For the purposes of [section 171](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47608) of the Act, a printed search result may be obtained by requesting an electronic copy of the file containing the search result.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): replaced, on 1 October 2018, by [regulation 8](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63008) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+- Regulation 17(1A): inserted, on 1 October 2018, by [regulation 8](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63008) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+- Regulation 17(1B): inserted, on 1 October 2018, by [regulation 8](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63008) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+
+</details>
 
 <a id="DLM26052"></a>
 
@@ -271,13 +338,13 @@ The Registrar may disclose access information only if—
 (1) The fees set out below are payable for the following matters:
 
 - (a) for registering a financing statement under [section 141](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47160) of the Act,—
-  - (i) for a person who is a G2B user, $8.05:
+  - (i) for a person who is an API user, $8.05:
   - (ii) for any other person, $16.10:
 - (b) for renewing the registration of a financing statement under [section 154](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47178) of the Act,—
-  - (i) for a person who is a G2B user, $8.05:
+  - (i) for a person who is an API user, $8.05:
   - (ii) for any other person, $16.10:
 - (c) for searching the register, and obtaining a printed search result, under [section 171](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47608) of the Act,—
-  - (i) for a person who is a G2B user, $1.15:
+  - (i) for a person who is an API user, $1.15:
   - (ii) for any other person, $2.30:
 - (d) for sending a verification statement by post, $10:
 - (e) for a certified copy of a registered financing statement, $25.
@@ -288,12 +355,15 @@ The Registrar may disclose access information only if—
 
 - Regulation 21(1): substituted, on 1 July 2004, by [regulation 3](../2004/133-personal-property-securities-amendment-regulations-2004.md#DLM257862) of the Personal Property Securities Amendment Regulations 2004 (SR 2004/133).
 - Regulation 21(1)(a): replaced, on 1 August 2012, by [regulation 5](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481081) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
+- Regulation 21(1)(a)(i): amended, on 1 October 2018, by [regulation 9](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63009) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
 - Regulation 21(1)(a)(i): amended, on 1 July 2017, by [regulation 4(1)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
 - Regulation 21(1)(a)(ii): amended, on 1 July 2017, by [regulation 4(2)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
 - Regulation 21(1)(b): replaced, on 1 August 2012, by [regulation 5](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481081) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
+- Regulation 21(1)(b)(i): amended, on 1 October 2018, by [regulation 9](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63009) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
 - Regulation 21(1)(b)(i): amended, on 1 July 2017, by [regulation 4(3)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
 - Regulation 21(1)(b)(ii): amended, on 1 July 2017, by [regulation 4(4)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
 - Regulation 21(1)(c): replaced, on 1 August 2012, by [regulation 5](../2012/126-personal-property-securities-amendment-regulations-2012.md#DLM4481081) of the Personal Property Securities Amendment Regulations 2012 (SR 2012/126).
+- Regulation 21(1)(c)(i): amended, on 1 October 2018, by [regulation 9](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63009) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
 - Regulation 21(1)(c)(i): amended, on 1 July 2017, by [regulation 4(5)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
 - Regulation 21(1)(c)(ii): amended, on 1 July 2017, by [regulation 4(6)](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297052) of the Personal Property Securities Amendment Regulations 2017 (LI 2017/144).
 
@@ -301,16 +371,20 @@ The Registrar may disclose access information only if—
 
 <a id="DLM26059"></a>
 
-#### 22 Arrangements for payment of prescribed fees
+#### 22 Payment of prescribed fees
 
-(1) The Registrar and an authorised user may enter into an arrangement for the payment of prescribed fees (for example, the method and time of their payment).
+An authorised user must pay the prescribed fees—
 
-(2) If an authorised user does not have an arrangement for the payment of prescribed fees, the authorised user must pay the prescribed fees—
+- (a) by a payment method specified by the Registrar; and
+- (b) as soon as practicable after,—
+  - (i) in the case of a financing statement, the successful validation by the register of the data submitted; or
+  - (ii) in the case of a search, the search has been submitted in accordance with the Act and these regulations.
 
-- (a) with a credit card that is acceptable to the Registrar; and
-- (b) either,—
-  - (i) in the case of a financing statement, immediately on the successful validation, by the register, of the data submitted; or
-  - (ii) in the case of a search, immediately after the search has been submitted in accordance with the Act and these regulations.
+<details><summary>Amendment history</summary>
+
+- Regulation 22: replaced, on 1 October 2018, by [regulation 10](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63011) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+
+</details>
 
 <a id="DLM26060"></a>
 
@@ -327,6 +401,43 @@ The Registrar may disclose access information only if—
 - Regulation 23(1A): inserted, on 1 January 2008, by [regulation 4](../2007/362-personal-property-securities-amendment-regulations-no-2-2007.md#DLM1061022) of the Personal Property Securities Amendment Regulations (No 2) 2007 (SR 2007/362).
 
 </details>
+
+<a id="LMS106428"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS106304)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 October 2018, by [regulation 11](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63012) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+
+</details>
+
+<a id="LMS106427"></a>
+
+## Part 1 Provisions relating to Personal Property Securities Amendment Regulations 2018
+
+<a id="LMS106426"></a>
+
+#### 1 Two-month transition period for current registrations
+
+(1) During the transition period, [clause 7A](#LMS106431) of Schedule 1 does not apply in relation to a current registration.
+
+(2) However, during the transition period,—
+
+- (a) a current registration for a debtor of a kind described in [clause 7A](#LMS106431) of Schedule 1 may include the debtor’s New Zealand Business Number (even though, under subclause (1), it is not required to do so); and
+- (b) if a current registration does include a New Zealand Business Number,—
+  - (i) for the purposes of [section 140(f)](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47157) of the Act, that number forms part of the register; and
+  - (ii) [regulation 14A](#LMS106385) applies in relation to that registration.
+
+(3) In this clause,—
+
+**commencement date** means the date on which the [Personal Property Securities Amendment Regulations 2018](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62980) come into force
+
+**current registration** means a financing statement or financing change statement that was submitted for registration before the commencement date
+
+**transition period** means the period of 2 months commencing on the commencement date.
 
 <a id="DLM26061"></a>
 
@@ -394,7 +505,7 @@ If the debtor is an organisation, the following data:
 
 #### 7 Type of organisation
 
-If the debtor is an organisation, one of the following:
+If the debtor is an organisation, data identifying the organisation as one of the following:
 
 - (a) a company:
 - (b) an incorporated society:
@@ -402,9 +513,35 @@ If the debtor is an organisation, one of the following:
 - (d) an industrial and provident society:
 - (e) a building society:
 - (f) a partnership:
+- (fa) a limited partnership:
 - (g) a friendly society or credit union:
 - (h) a trust:
 - (i) other.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: amended, on 1 October 2018, by [regulation 12(1)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63014) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+- Schedule 1 clause 7(fa): inserted, on 1 October 2018, by [regulation 12(2)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63014) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+
+</details>
+
+<a id="LMS106431"></a>
+
+#### 7A New Zealand Business Number
+
+(1) This clause applies to a debtor that—
+
+- (a) is an organisation; and
+- (b) is not a partnership (other than a limited partnership) or trust; and
+- (c) has a New Zealand Business Number.
+
+(2) The debtor’s New Zealand Business Number.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7A: inserted, on 1 October 2018, by [regulation 12(3)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63014) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+
+</details>
 
 ### Data entry for description of collateral
 
@@ -489,20 +626,26 @@ The term of registration if it is less than 5 years.
 
 #### 13 Data for registering prior security interest
 
-For the registration of a prior security interest that is deemed to be perfected by registration under the Act, the following data:
+<details><summary>Amendment history</summary>
 
-- (a) if [section 195](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47658) of the Act applies,—
-  - (i) the date of prior registration of the prior security interest; and
-  - (ii) the relevant enactment under the prior registration law:
-- (b) if [section 196](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47659) of the Act applies,—
-  - (i) the date of creation of the prior security interest; and
-  - (ii) a statement that [section 196](../../../act/public/1999/126-personal-property-securities-act-1999.md#DLM47659) of the Act applies.
+- Schedule 1 clause 13: revoked, on 1 October 2018, by [regulation 12(4)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63014) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM26080"></a>
 
-#### 14 Electronic mail address and fax number
+#### 14 Electronic mail address
 
-The electronic mail address and the fax number of the secured party and registering party (if different).
+The electronic mail address of the secured party and registering party (if different).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14 heading: amended, on 1 October 2018, by [regulation 12(5)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63014) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+- Schedule 1 clause 14: amended, on 1 October 2018, by [regulation 12(6)](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS63014) of the Personal Property Securities Amendment Regulations 2018 (LI 2018/141).
+
+</details>
 
 <a id="DLM26081"></a>
 
@@ -765,6 +908,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Personal Property Securities Amendment Regulations 2018](../2018/141-personal-property-securities-amendment-regulations-2018.md#LMS62980) (LI 2018/141)
 
 [Personal Property Securities Amendment Regulations 2017](../2017/144-personal-property-securities-amendment-regulations-2017.md#DLM7297044) (LI 2017/144)
 
