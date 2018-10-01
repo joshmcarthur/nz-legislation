@@ -10,9 +10,9 @@ gazetted: "1990-08-30"
 
 # Fisheries (Recordkeeping) Regulations 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/219/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/219/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 1 October 2018
 
 Paul Reeves, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 89(1)(ka)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 89(1)(ka)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -469,7 +469,7 @@ Where the chief executive considers that any person who is required to keep reco
 (2) A sales invoice shall be prepared—
 
 - (a) at the time the fish is transferred from the licensed fish receiver’s premises, or from the licensed fish receiver’s custody, possession, or control; or
-- (b) where a packing slip containing all the information referred to in subclause (3) (except the pricing information referred to in paragraph (f) of that subclause) has been completed, as soon as reasonably practicable thereafter.
+- (b) where a packing slip containing all the information referred to in subclause (3) (except the pricing information referred to in paragraph (g) of that subclause) has been completed, as soon as reasonably practicable thereafter.
 
 (3) A sales invoice shall include the following information:
 
@@ -485,10 +485,11 @@ Where the chief executive considers that any person who is required to keep reco
 
 #### 18 Export documentation
 
-A licensed fish receiver who is licensed to export fish shall retain for the purposes of these regulations all export documentation required to be prepared in accordance with the requirements of the Meat Act 1981, [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), and the Customs Act 1966 in respect of any sales or transfers of fish destined for export.
+A licensed fish receiver who is licensed to export fish shall retain for the purposes of these regulations all export documentation required to be prepared in accordance with the requirements of the Meat Act 1981, [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), and the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) in respect of any sales or transfers of fish destined for export.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 18: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 18: amended, on 1 November 1999, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 
 </details>
@@ -899,22 +900,24 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 Fisheries (Reporting) Regulations 2017 (LI 2017/154): [regulation 51](../2017/154-fisheries-reporting-regulations-2017.md#DLM7324211)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-[Fisheries (Recordkeeping) Amendment Regulations 2005 (SR 2005/320)](../2005/320-fisheries-recordkeeping-amendment-regulations-2005.md#DLM360093)
+[Fisheries (Recordkeeping) Amendment Regulations 2005](../2005/320-fisheries-recordkeeping-amendment-regulations-2005.md#DLM360093) (SR 2005/320)
 
-[Fisheries (Recordkeeping) Amendment Regulations 2004 (SR 2004/285)](../2004/285-fisheries-recordkeeping-amendment-regulations-2004.md#DLM284695)
+[Fisheries (Recordkeeping) Amendment Regulations 2004](../2004/285-fisheries-recordkeeping-amendment-regulations-2004.md#DLM284695) (SR 2004/285)
 
-[Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001 (SR 2001/189)](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64837)
+[Fisheries (Recordkeeping) Amendment Regulations (No 2) 2001](../2001/189-fisheries-recordkeeping-amendment-regulations-no-2-2001.md#DLM64837) (SR 2001/189)
 
-[Fisheries (Recordkeeping) Amendment Regulations 2001 (SR 2001/152)](../2001/152-fisheries-recordkeeping-amendment-regulations-2001.md#DLM58708)
+[Fisheries (Recordkeeping) Amendment Regulations 2001](../2001/152-fisheries-recordkeeping-amendment-regulations-2001.md#DLM58708) (SR 2001/152)
 
 Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md)
 
 Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6): [section 26](../../../act/public/1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424442)
 
-[Fisheries (Recordkeeping) Amendment Regulations 1997 (SR 1997/290)](../1997/290-fisheries-recordkeeping-amendment-regulations-1997.md#DLM241409)
+[Fisheries (Recordkeeping) Amendment Regulations 1997](../1997/290-fisheries-recordkeeping-amendment-regulations-1997.md#DLM241409) (SR 1997/290)
 
 Fisheries (Recordkeeping) Regulations 1990, Amendment No 1 (SR 1991/157)
