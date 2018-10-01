@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2016
+**Version as at:** 1 October 2018
 
 **Assent:** 14 December 2000
 
@@ -2519,7 +2519,7 @@ Neither the Crown nor any publicly-owned health and disability organisation may 
 
 (6) Regulations under subsection (5)(c) may be made only—
 
-- (a) for the purpose of aligning the rates for classes of alcohol under this Act with the classification system applied to alcoholic beverages under Part B of the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996); and
+- (a) for the purpose of aligning the rates for classes of alcohol under this Act with the classification system applied to alcoholic beverages under Part B of the Excise and Excise-equivalent Duties Table (as defined in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018); and
 - (b) after consultation with the Minister of Customs.
 
 <details><summary>Amendment history</summary>
@@ -2534,6 +2534,7 @@ Neither the Crown nor any publicly-owned health and disability organisation may 
 - Section 92(3)(c)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 92(5): inserted, on 1 July 2012, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 92(6): inserted, on 1 July 2012, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
+- Section 92(6)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -4788,29 +4789,51 @@ The following provisions apply when all or any part of a meeting of a committee 
 
 (1) In every financial year, a levy of the amount set by Order in Council made under [clause 4](#DLM4587067) is payable by every person who—
 
-- (a) enters for home consumption (as that expression is used in the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) any imported alcohol that contains more than 1.15% volume of alcohol; or
+- (a) enters for home consumption (as that expression is used in the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)) any imported alcohol that contains more than 1.15% volume of alcohol; or
 - (b) manufactures in New Zealand any beer or spirits; or
 - (c) sells any wine manufactured by that person in New Zealand.
 
-(2) No levy is payable under this Act in respect of any alcohol that is not subject to or is exempt from Customs duty under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+(2) No levy is payable under this Act in respect of any alcohol that is not subject to or is exempt from Customs duty under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
-(3) If any person may be allowed, under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), any drawback in respect of any alcohol, that person may also be allowed a refund of any levy paid by that person under this Act in respect of that alcohol.
+(3) If any person may be allowed, under the Customs and Excise Act 2018, any drawback in respect of any alcohol, that person may also be allowed a refund of any levy paid by that person under this Act in respect of that alcohol.
 
-(4) In this section, **Customs duty** has the meaning given to the term duty by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+(4) In this section, **Customs duty** has the meaning given to the term duty by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A clause 5(1)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Schedule 4A clause 5(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Schedule 4A clause 5(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Schedule 4A clause 5(4): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM4587070"></a>
 
 #### 6 Payment and collection of levies in respect of beer, wine, and spirits
 
-(1) All levies payable under this Act in respect of any beer, wine, or spirits are payable to the Customs in addition to any duty payable to the Customs in respect of the beer, wine, or spirits under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+(1) All levies payable under this Act in respect of any beer, wine, or spirits are payable to the Customs in addition to any duty payable to the Customs in respect of the beer, wine, or spirits under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
-(2) For the purposes of subclause (1), the levies are payable to the Customs at the same time as the excise duty or excise-equivalent duty is payable under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in respect of the beer, wine, or spirits concerned.
+(2) For the purposes of subclause (1), the levies are payable to the Customs at the same time as the excise duty or excise-equivalent duty is payable under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) in respect of the beer, wine, or spirits concerned.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A clause 6(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Schedule 4A clause 6(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM4587071"></a>
 
 #### 7 Powers of the Customs
 
-The powers and authorities of the Customs under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), with any necessary modifications, apply in the same manner to the collection of a levy under this Act as they apply to the collection of duty under that Act.
+The powers and authorities of the Customs under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), with any necessary modifications, apply in the same manner to the collection of a levy under this Act as they apply to the collection of duty under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A clause 7: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM4587072"></a>
 
@@ -5544,7 +5567,7 @@ In this schedule, unless the context otherwise requires, **organisation** means 
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 21 April 2005, by [section 67(1)](../2004/115-crown-entities-act-2004.md#DLM331111) of the Public Records Act 2005 (2005 No 40).
+- Heading: substituted, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
 
 </details>
 
@@ -6010,9 +6033,13 @@ An organisation (other than NZBS) is a public office for the purposes of the [Pu
 
 see section 2
 
+<a id="LMS102007"></a>
+
 #### 1 Title
 
 This Act is the [New Zealand Public Health and Disability Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md).
+
+<a id="LMS102008"></a>
 
 #### 2 Commencement
 
@@ -6027,9 +6054,13 @@ This Act is the [New Zealand Public Health and Disability Amendment Act 2010](ht
 
 </details>
 
+<a id="LMS102011"></a>
+
 ## Part 2 Transitional arrangements and amendments to other enactments
 
 ### Transitional arrangements
+
+<a id="LMS102010"></a>
 
 #### 27 Transitional arrangements for district strategic plans and district annual plans
 
@@ -6063,19 +6094,27 @@ This Act is the [New Zealand Public Health and Disability Amendment Act 2010](ht
 
 see section 2
 
+<a id="LMS102012"></a>
+
 #### 1 Title
 
 This Act is the [New Zealand Public Health and Disability Amendment Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md).
 
+<a id="LMS102013"></a>
+
 #### 2 Commencement
 
 This Act comes into force on 1 July 2012.
+
+<a id="LMS102014"></a>
 
 #### 3 Principal Act amended
 
 This Act amends the New Zealand Public Health and Disability Act 2000.
 
 ### Provisions relating to disestablishment of Alcohol Advisory Council and Health Sponsorship Council
+
+<a id="LMS102018"></a>
 
 #### 15 Interpretation
 
@@ -6085,12 +6124,16 @@ In sections 16 to 24, unless the context otherwise requires,—
 
 **Health Sponsorship Council** means the Health Sponsorship Council established by section 43(1) of the Smoke-free Environments Act 1990.
 
+<a id="LMS102019"></a>
+
 #### 16 Disestablishment of councils
 
 On the commencement of this section,—
 
 - (a) the Alcohol Advisory Council and the Health Sponsorship Council are disestablished; and
 - (b) the term of office of the members of those councils ends.
+
+<a id="LMS102020"></a>
 
 #### 17 Transfer of property and liabilities of councils
 
@@ -6102,6 +6145,8 @@ On and from the commencement of this section,—
 - (d) all liabilities of each of those councils vest in HPA; and
 - (e) all proceedings pending by or against either of those councils may be continued, completed, or enforced by or against HPA.
 
+<a id="LMS102021"></a>
+
 #### 18 Transfer not gift, supply of goods and services, or disposition for certain purposes
 
 To avoid doubt, anything transferred to HPA by section 17 is not—
@@ -6110,9 +6155,13 @@ To avoid doubt, anything transferred to HPA by section 17 is not—
 - (b) a supply of goods and services for the purposes of the Goods and Services Tax Act 1985:
 - (c) a sale, disposition, distribution, or transfer of property or liability for the purposes of the Income Tax Act 2007.
 
+<a id="LMS102022"></a>
+
 #### 19 Compensation
 
 No member of the Alcohol Advisory Council or the Health Sponsorship Council is entitled to compensation for loss of office resulting from the disestablishment of the council.
+
+<a id="LMS102024"></a>
 
 #### 20 Restriction of compensation for technical redundancy
 
@@ -6132,6 +6181,8 @@ No member of the Alcohol Advisory Council or the Health Sponsorship Council is e
 
 (3) This section overrides Part 6A of the Employment Relations Act 2000.
 
+<a id="LMS102025"></a>
+
 #### 21 Application of collective agreements to employees
 
 (1) This section limits which employees may be bound by a collective agreement that binds the chief executive of the Alcohol Advisory Council or of the Health Sponsorship Council before a transfer of functions from those councils to HPA and that, as a consequence of section 17, binds the chief executive of HPA after that transfer of functions.
@@ -6143,6 +6194,8 @@ No member of the Alcohol Advisory Council or the Health Sponsorship Council is e
 (4) This section limits which employees may be bound by collective agreements (including collective employment contracts), and the coverage of those agreements, under sections 56(1), 57, 62(3), 63(3), and 243 of the Employment Relations Act 2000.
 
 (5) This section does not apply to a collective agreement to the extent that the parties agree otherwise.
+
+<a id="LMS102026"></a>
 
 #### 22 Superannuation
 
@@ -6156,9 +6209,13 @@ No member of the Alcohol Advisory Council or the Health Sponsorship Council is e
 
 ### Provisions relating to disestablishment of Crown Health Financing Agency
 
+<a id="LMS102028"></a>
+
 #### 27 Disestablishment of Crown Health Financing Agency
 
 On the commencement of this section, the Crown Health Financing Agency is disestablished.
+
+<a id="LMS102030"></a>
 
 #### 28 Transfer of property and liabilities of Crown Health Financing Agency
 
@@ -6170,6 +6227,8 @@ On and from the commencement of this section,—
 - (d) all liabilities of the Agency vest in the Crown; and
 - (e) all proceedings pending by or against the Agency may be continued, completed, or enforced by or against the Crown.
 
+<a id="LMS102031"></a>
+
 #### 29 Transfer not gift, supply of goods and services, or disposition for certain purposes
 
 To avoid doubt, anything transferred to the Crown by section 28 is not—
@@ -6178,9 +6237,13 @@ To avoid doubt, anything transferred to the Crown by section 28 is not—
 - (b) a supply of goods and services for the purposes of the Goods and Services Tax Act 1985:
 - (c) a sale, disposition, distribution, or transfer of property or liability for the purposes of the Income Tax Act 2007.
 
+<a id="LMS102032"></a>
+
 #### 30 Compensation
 
 No member of the Crown Health Financing Agency is entitled to compensation for loss of office resulting from the disestablishment of the Agency.
+
+<a id="LMS102034"></a>
 
 #### 31 Restriction of compensation for technical redundancy
 
@@ -6200,6 +6263,8 @@ No member of the Crown Health Financing Agency is entitled to compensation for l
 
 (3) This section overrides Part 6A of the Employment Relations Act 2000.
 
+<a id="LMS102035"></a>
+
 #### 32 Application of collective agreements to employees
 
 (1) This section limits which employees may be bound by a collective agreement that bind the chief executive of the Crown Health Financing Agency before a transfer of functions from the Agency to a department and that, as a consequence of section 28, binds the chief executive of the department after that transfer of functions.
@@ -6212,6 +6277,8 @@ No member of the Crown Health Financing Agency is entitled to compensation for l
 
 (5) This section does not apply to a collective agreement to the extent that the parties agree otherwise.
 
+<a id="LMS102036"></a>
+
 #### 33 Superannuation
 
 (1) Any employee of the Crown Health Financing Agency who, immediately before becoming an employee of a department, is a contributor to the Government Superannuation Fund under Part 2 or 2A of the Government Superannuation Fund Act 1956 is deemed, for the purpose of that Act, to be employed in the Government service so long as he or she continues to be an employee of the department.
@@ -6223,6 +6290,8 @@ No member of the Crown Health Financing Agency is entitled to compensation for l
 (4) For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of the department is the controlling authority.
 
 ### Other matters
+
+<a id="LMS102038"></a>
 
 #### 35 Other savings and transitional matters
 
@@ -6243,6 +6312,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
