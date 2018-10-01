@@ -10,7 +10,9 @@ gazetted: "2015-07-09"
 
 # United Nations (Syrian Cultural Property) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/171-united-nations-syrian-cultural-property-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/171-united-nations-syrian-cultural-property-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/171-united-nations-syrian-cultural-property-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/171/en/2015-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/171-united-nations-syrian-cultural-property-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/171-united-nations-syrian-cultural-property-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/171-united-nations-syrian-cultural-property-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/171/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,13 @@ At Wellington this 6th day of July 2015
 
 Present:<br>The Rt Hon John Key presiding in Council
 
-Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946, Her Excellency the Administrator of the Government makes the following regulations,—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Foreign Affairs and Trade.
+
+Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), Her Excellency the Administrator of the Government makes the following regulations,—
 
 - (a) acting on the advice and with the consent of the Executive Council; and
 - (b) for the purpose of giving effect to resolution 2199 (2015) of the Security Council of the United Nations, adopted pursuant to the United Nations Charter on 12 February 2015, calling upon the Government of New Zealand and all other member States of the United Nations to apply in respect of cultural property from Syria the measures set out in that resolution.
@@ -47,7 +55,7 @@ These regulations come into force on 6 August 2015.
 
 In these regulations, unless the context otherwise requires,—
 
-**Customs and Excise Act 1996** includes any regulations made under that Act with respect to prohibited imports or exports
+**Customs and Excise Act 2018** includes any regulations made under that Act with respect to prohibited imports or exports
 
 **Minister** means the Minister of Foreign Affairs
 
@@ -59,6 +67,13 @@ In these regulations, unless the context otherwise requires,—
 
 - (a) to deliver; and
 - (b) to transfer title to property.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **Customs and Excise Act 1996**: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 3 **Customs and Excise Act 2018**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6513902"></a>
 
@@ -109,14 +124,20 @@ In these regulations, unless the context otherwise requires,—
 
 <a id="DLM6513904"></a>
 
-#### 7 Application of Customs and Excise Act 1996
+#### 7 Application of Customs and Excise Act 2018
 
-(1) The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [sections 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [231(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [233(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235C(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to specified cultural property as if the property were goods—
+(1) The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 182](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039437), [186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b), 188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858), and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140), [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143), and [6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040145) of Schedule 5) apply in relation to specified cultural property as if the property were goods—
 
-- (a) the importation of which is prohibited under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act; and
-- (b) the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+- (a) the importation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act; and
+- (b) the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
 
-(2) The Comptroller of Customs must give any specified cultural property to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the property (instead of disposing of the property under [section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996).
+(2) The Comptroller of Customs must give any specified cultural property to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the property (instead of disposing of the property under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### Offences
 
@@ -128,18 +149,24 @@ Every person commits an offence against these regulations, and is liable accordi
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM6513948"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 6 August 2015, give effect to resolution 2199 (2015) of the Security Council of the United Nations, adopted pursuant to the United Nations Charter on 12 February 2015.
-
-The regulations prohibit the trade, transfer, import, and export of cultural property that was illegally removed from any place in Syria after 15 March 2011. The prohibition extends to property in respect of which there are reasonable grounds to suspect that it was illegally removed.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 July 2015.
 
-These regulations are administered by the Ministry of Foreign Affairs and Trade.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the United Nations (Syrian Cultural Property) Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
