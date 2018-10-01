@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 October 2018
 
 **Former title:** Ministry of Energy (Abolition) Act 1989
 
@@ -92,7 +92,7 @@ In this Act, unless the context otherwise requires,—
 
 **energy** means work or heat that is or may be produced or derived from coal, electricity, gas, geothermal activity, petroleum, petroleum products, uranium, wind, biomass, sun, water, or any other fuel (including engine fuel) or any other source
 
-**engine fuel** means any gaseous or liquid fuel that can be used as a fuel for engines, and includes biofuel, diesel, petrol (which is called motor spirit in the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996)), synthetic fuel, and blends of these
+**engine fuel** means any gaseous or liquid fuel that can be used as a fuel for engines, and includes biofuel, diesel, petrol (which is called motor spirit in the Excise and Excise-equivalent Duties Table (as defined in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018)), synthetic fuel, and blends of these
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -107,6 +107,7 @@ In this Act, unless the context otherwise requires,—
 - Section 1B: inserted, on 1 October 2008, by [section 4](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382710) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 1B **EECA**: inserted, on 1 July 2017, by [section 9](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005032) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 1B **engine fuel**: substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 1B **engine fuel**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 1B **WorkSafe**: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -137,7 +138,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 3(4): this section brought into force, on 31 December 1990, by the [Ministry of Energy (Abolition) Act Commencement Order 1990](../../../secondary-legislation/pco-drafted/1990/355-ministry-of-energy-abolition-act-commencement-order-1990.md#DLM143438) (SR 1990/355).
+- Section 3(4): this section brought into force, on 31 December 1990, by [clause 2](../../../secondary-legislation/pco-drafted/1990/355-ministry-of-energy-abolition-act-commencement-order-1990.md#DLM143443) of the Ministry of Energy (Abolition) Act Commencement Order 1990 (SR 1990/355).
 
 </details>
 
@@ -440,7 +441,7 @@ provided that any person or body who or which has sold from such generation less
 
 (2) The levy must be paid to the New Zealand Customs Service—
 
-- (a) by the person who would be liable to pay any excise duty or excise-equivalent duty on the petroleum or engine fuel under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) if any were payable; and
+- (a) by the person who would be liable to pay any excise duty or excise-equivalent duty on the petroleum or engine fuel under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) if any were payable; and
 - (b) when any excise duty or excise-equivalent duty would be paid if any were payable.
 
 (3) The New Zealand Customs Service must collect the levy on behalf of the Crown.
@@ -450,6 +451,7 @@ provided that any person or body who or which has sold from such generation less
 <details><summary>Amendment history</summary>
 
 - Section 24: replaced, on 23 February 2016, by [section 5](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720916) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
+- Section 24(2)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -1547,7 +1549,7 @@ Notwithstanding the repeal of the Ministry of Energy Act 1977 effected by this A
 
 #### 1 Provision in relation to Energy Efficiency and Conservation Authority consultation about request for appropriation
 
-[Section 14A](#DLM194794) applies to requests in respect of the financial year beginning 1 July 2018 and later financial years.
+[Section 14A](#DLM7345511) applies to requests in respect of the financial year beginning 1 July 2018 and later financial years.
 
 <a id="DLM7345528"></a>
 
@@ -1862,6 +1864,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27): [Part 2](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7005029)
 
