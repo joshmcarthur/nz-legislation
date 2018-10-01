@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 29 November 1983
 
@@ -180,6 +180,7 @@ An Act to consolidate and amend the law relating to firearms and to promote both
   - (v) a person authorised by the Commissioner to provide training to members of the Police in the use of a restricted weapon that is a gas or some other disabling substance, or a device designed to discharge such a substance; or
   - (vi) an employee of the body that, immediately before the commencement of the [Arms Amendment Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) was known as the Institute of Environmental Science and Research Ltd; or
   - (vii) a person working in any forensic laboratory or facility that provides forensic services to the Police:
+- (ab) by a member of the New Zealand Defence Force or a member of the Police in the course of exercising any power or performing any function under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
 - (b) by any other person authorised pursuant to regulations made under this Act to carry or possess firearms, airguns, pistols, restricted weapons, ammunition, or explosives belonging to the Crown.
 
 (3) Nothing in this Act renders unlawful—
@@ -194,6 +195,7 @@ An Act to consolidate and amend the law relating to firearms and to promote both
 - Section 3(2)(a): substituted, on 15 November 2000, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/53-arms-amendment-act-2000.md) of the Arms Amendment Act 2000 (2000 No 53).
 - Section 3(2)(a)(ia): inserted, on 1 July 2004, by [section 26](../2004/59-visiting-forces-act-2004.md#DLM302851) of the Visiting Forces Act 2004 (2004 No 59).
 - Section 3(2)(a)(iva): inserted, on 1 August 2010, by [section 20(3)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171682) of the Cluster Munitions Prohibition Act 2009 (2009 No 68).
+- Section 3(2)(ab): inserted, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -468,7 +470,7 @@ In any proceedings against any person in respect of any offence against [section
   - (i) any firearm, pistol, military style semi-automatic firearm, starting pistol, restricted airgun, or restricted weapon of any kind; or
   - (ii) any parts of a firearm, pistol, military style semi-automatic firearm, starting pistol, or restricted weapon of any kind.
 
-(2) Without limiting the discretion conferred by subsection (1)(b), no application for a permit for the purposes of section 16(1) in respect of—
+(2) Without limiting the discretion conferred by subsection (1)(b), no application for a permit for the purposes of [section 16(1)](#DLM72903) in respect of—
 
 - (a) a pistol, military style semi-automatic firearm, restricted airgun, or restricted weapon; or
 - (b) parts of a pistol, military style semi-automatic firearm, or restricted weapon,—
@@ -998,7 +1000,7 @@ Without limiting the generality of the provisions of [sections 5](#DLM72687), [9
 
 (3) Every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $1,000 or to both who carries a pistol or restricted weapon contrary to the provisions of subsection (1).
 
-(4) In any prosecution for an offence against [subsection (3)](#DLM72964), in which it is proved that the defendant carried a pistol or restricted weapon in any place beyond the curtilage of his dwelling, the burden of proving that the pistol or restricted weapon carried by the defendant was carried by him under and in accordance with the conditions endorsed on his firearms licence by a member of the Police shall lie upon the defendant.
+(4) In any prosecution for an offence against subsection (3), in which it is proved that the defendant carried a pistol or restricted weapon in any place beyond the curtilage of his dwelling, the burden of proving that the pistol or restricted weapon carried by the defendant was carried by him under and in accordance with the conditions endorsed on his firearms licence by a member of the Police shall lie upon the defendant.
 
 (5) It is a good defence to a prosecution for an offence against subsection (3) if the defendant proves—
 
@@ -2055,6 +2057,12 @@ The explanatory note of an order made under [section 74A(b), (c), or (d)](#DLM58
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2020-07-01
+
+[Arms (Military Style Semi-automatic Firearms) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/55-arms-military-style-semi-automatic-firearms-order-2019.md)
+
+This order is revoked at the close of 30 June 2020 unless earlier confirmed by an Act of Parliament
+
 <details><summary>Amendment history</summary>
 
 - Section 74B: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -2154,6 +2162,8 @@ shall, subject to [section 27](#DLM72928) of this Act, be deemed, until the clos
 
 see section 1(2)
 
+<a id="LMS98527"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Arms Amendment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/95-arms-amendment-act-1992.md), and shall be read together with and deemed part of the Arms Act 1983 (hereinafter referred to as “the principal Act”).
@@ -2162,9 +2172,13 @@ see section 1(2)
 
 ### Transitional provisions
 
+<a id="LMS98529"></a>
+
 #### 32 Duration of existing firearms licences
 
 Every firearms licence in force on 1 November 1992 shall, unless sooner cancelled, revoked, or surrendered, expire with the close of 31 October 2002.
+
+<a id="LMS98530"></a>
 
 #### 33 Calling-in of existing firearms licences
 
@@ -2174,9 +2188,13 @@ Every firearms licence in force on 1 November 1992 shall, unless sooner cancelle
 
 (3) The notice shall, among other things, inform the licence holder of the substance of section 34B of the principal Act and of section 38 of this Act.
 
+<a id="LMS98531"></a>
+
 #### 34 Surrender of firearms licences
 
 If the holder of the firearms licence does not wish to continue to be the holder of a firearms licence, he or she shall surrender his or her firearms licence by delivering it or causing it to be delivered to a member of the Police at an Arms Office.
+
+<a id="LMS98532"></a>
 
 #### 35 Applications for new firearms licences
 
@@ -2191,9 +2209,13 @@ If the holder of the firearms licence does not wish to continue to be the holder
 
 (2) The photographs of the holder of the firearms licence (which shall be identical) shall comply with such other requirements (including requirements as to size) as are specified in the notice.
 
+<a id="LMS98533"></a>
+
 #### 36 Re-issue of firearms licences
 
 Where a person who was the holder of a firearms licence on 1 November 1992 and who wishes to continue to be the holder of a firearms licence complies with section 35 by the close of the date specified in the notice given to that person under section 33(1), a member of the Police shall consider whether that person is a fit and proper person to be in possession of a firearm or airgun, and, if satisfied that that person is such a person, shall cancel that person's existing firearms licence and, subject to section 24(2) of the principal Act and to compliance by that person with any notice given to that person under section 37(2) of this Act, issue a new firearms licence to that person.
+
+<a id="LMS98534"></a>
 
 #### 37 Photographs of holders of firearms licences or dealers' licences
 
@@ -2203,11 +2225,15 @@ Where a person who was the holder of a firearms licence on 1 November 1992 and w
 
 (3) Every notice given to a person under subsection (2) shall specify the days on which and the times during which that person may have his or her photograph taken at the Arms Office.
 
+<a id="LMS98535"></a>
+
 #### 38 Effect of failure to respond to calling-in of firearms licence
 
 (1) Where a notice under section 33(1) is given to a person who was the holder of a firearms licence on 1 November 1992 and that person does not, within the period of 6 months beginning with the date on which that notice was given to that person, comply with section 34 or section 35, that licence, unless sooner cancelled, revoked, or surrendered, shall be deemed to be revoked as from the close of that period.
 
 (2) Where a licence is deemed to be revoked by subsection (1), the person to whom the licence was issued shall cease to be licensed to possess firearms, airguns, pistols, or restricted weapons by virtue of that licence or any endorsement on it.
+
+<a id="LMS98536"></a>
 
 #### 39 Power to reinstate licences deemed to be revoked
 
@@ -2240,6 +2266,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
