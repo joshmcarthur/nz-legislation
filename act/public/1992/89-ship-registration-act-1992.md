@@ -9,9 +9,9 @@ assent: "1992-10-01"
 
 # Ship Registration Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 1 October 1992
 
@@ -45,7 +45,7 @@ An Act to provide for the registration of ships in New Zealand and related matte
 
 **beneficial interests** includes interests arising under contract, and other equitable interests
 
-**certificate of clearance** means a certificate of clearance issued under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**certificate of clearance** means a certificate of clearance issued under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
 **certificate of registration** means a certificate of registration granted under [section 23(2)](#DLM275974); but does not include a provisional certificate of registration
 
@@ -57,7 +57,7 @@ An Act to provide for the registration of ships in New Zealand and related matte
 - (b) the territorial sea of New Zealand; and
 - (c) the internal waters of New Zealand
 
-**Customs officer** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs officer** has the meaning given to it by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **demise charter**, in relation to a ship, means the demise, letting, hire, or delivery of the ship to the charterer, by virtue of which the charterer has whole possession and control of the ship, including the right to appoint its master and crew
 
@@ -167,9 +167,10 @@ provided that, in the case of a ship not having a stern post or rudder stock, th
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **certificate of clearance**: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **certificate of clearance**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **Collector of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **Customs officer**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **Director**: substituted, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
 - Section 2(1) **Director**: amended, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Section 2(1) **gross tonnage** paragraph (a): amended, on 1 February 1995, by [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920) of the Maritime Transport Act 1994 (1994 No 104).
@@ -601,7 +602,7 @@ Shipping Registration Act 1981 s 68 (Aust)
 
 #### 17 Appeals from decisions under section 16
 
-(1) Any person who is dissatisfied with a decision of the Registrar under subsection (1) or subsection (2) or subsection (5)(a) of [section 16](#DLM275026) may appeal to the District Court within 21 days after being notified of that decision, or within such further time as the court may allow.
+(1) Any person who is dissatisfied with a decision of the Registrar under subsection (1) or subsection (2) or subsection (5)(a) of [section 16](#DLM275963) may appeal to the District Court within 21 days after being notified of that decision, or within such further time as the court may allow.
 
 (2) On hearing the appeal, the court may, subject to subsection (3), confirm the decision or give such directions or make such other determination in the matter as the court thinks fit.
 
@@ -2269,6 +2270,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
