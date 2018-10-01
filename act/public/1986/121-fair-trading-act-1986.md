@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 17 December 1986
 
@@ -938,7 +938,7 @@ No provision of this Part limits or affects any other provision of this Part.
 
 (1) This section applies to any goods to which a false trade description is applied.
 
-(2) All goods to which this section applies are hereby prohibited to be imported into New Zealand, and shall be deemed to be included among goods prohibited to be imported under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and the provisions of that Act shall apply to such goods accordingly.
+(2) All goods to which this section applies are hereby prohibited to be imported into New Zealand, and shall be deemed to be included among goods prohibited to be imported under [section 96](../2018/4-customs-and-excise-act-2018.md#DLM7039309) of the Customs and Excise Act 2018 and the provisions of that Act shall apply to such goods accordingly.
 
 (3) In this section, **false trade description** means any representation which if made in connection with the supply or possible supply of goods or with the promotion by any means of the supply or use of goods would constitute a contravention of [section 13(a), (d), or (j)](#DLM96908).
 
@@ -952,7 +952,7 @@ No provision of this Part limits or affects any other provision of this Part.
 <details><summary>Amendment history</summary>
 
 - Section 26: substituted, on 1 January 1995, by [section 3(1)](../1994/124-fair-trading-amendment-act-1994.md#DLM344676) of the Fair Trading Amendment Act 1994 (1994 No 124).
-- Section 26(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 26(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -1399,11 +1399,11 @@ and the supplier has not recalled the goods or taken satisfactory action to reca
 
 #### 33 Importation of certain goods prohibited
 
-All goods the supply of which would constitute a contravention of this Part are hereby prohibited to be imported into New Zealand and shall be deemed to be included among goods prohibited to be imported under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and the provisions of that Act shall apply to such goods accordingly.
+All goods the supply of which would constitute a contravention of this Part are hereby prohibited to be imported into New Zealand and shall be deemed to be included among goods prohibited to be imported under [section 96](../2018/4-customs-and-excise-act-2018.md#DLM7039309) of the Customs and Excise Act 2018 and the provisions of that Act shall apply to such goods accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Section 33: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 33: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -4231,6 +4231,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Statutes Amendment Act 2018 (2018 No 27): [section 88](../2018/27-statutes-amendment-act-2018.md#DLM7227215)
 
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 6](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962210)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 4](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971686)
@@ -4278,8 +4280,6 @@ Trade Marks Act 2002 (2002 No 49): [section 201](../2002/49-trade-marks-act-2002
 Trade Marks Amendment Act 1999 (1999 No 121): section 8(1)
 
 [Fair Trading Amendment Act 1997](../1997/43-fair-trading-amendment-act-1997.md#DLM410335) (1997 No 43)
-
-Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 Newspapers and Printers Act Repeal Act 1995 (1995 No 13): [section 4(3)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363)
 
