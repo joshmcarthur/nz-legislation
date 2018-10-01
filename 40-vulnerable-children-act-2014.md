@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Vulnerable Children Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2018-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 30 June 2014
 
@@ -992,7 +992,13 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
   - (a) [section 124](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314148) (offences relating to objectionable publications, involving knowledge):
   - (b) [section 127(4)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314155) (exhibition to persons under 18):
   - (c) [section 131A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314171) (offences relating to possession of objectionable publications, involving knowledge).
-- (6) An offence against [section 209(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 is a specified offence for the purpose of [Part 3](#DLM6157401).
+- (6) An offence against [section 390](../2018/4-customs-and-excise-act-2018.md#DLM7039859) of the Customs and Excise Act 2018 is a specified offence for the purpose of [Part 3](#DLM6157401).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 **Reprints notes**
 
@@ -1009,6 +1015,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Vulnerable Children (Regulated Services) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md#LMS11317) (LI 2018/45)
 
