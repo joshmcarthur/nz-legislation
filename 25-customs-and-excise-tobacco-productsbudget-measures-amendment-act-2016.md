@@ -9,9 +9,9 @@ assent: "2016-05-30"
 
 # Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/25/en/2017-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/25/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 30 May 2016
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016: repealed, on 1 October 2018, pursuant to [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -189,5 +195,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956)
 
 Taxation (Budget Measures: Family Incomes Package) Act 2017 (2017 No 22): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/22-taxation-budget-measures-family-incomes-package-act-2017.md)
