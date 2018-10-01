@@ -2,16 +2,16 @@
 title: "Heavy Engineering Research Levy Act 1978"
 work: "act/public/1978/81"
 number: "1978 No 81"
-assent: "1978-10-18"
+assent: "1978-10-17"
 ---
 
 <a id="DLM25390"></a>
 
 # Heavy Engineering Research Levy Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/81-heavy-engineering-research-levy-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/81/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 October 2018
 
 **Assent:** 18 October 1978
 
@@ -43,7 +43,7 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Ministry (within the meaning of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910))
 
-**Customs** or **the Customs** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs** or **the Customs** has the meaning given to Customs by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **fabricate** means to use any levied item to make machines, equipment, or structures in which the original form of the levied item is substantially modified; and **fabrication** has a corresponding meaning
 
@@ -56,7 +56,7 @@ In this Act, unless the context otherwise requires,—
 
 and which typically produces items of the kind described in [Schedule 1](#DLM25972)
 
-**importer** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**importer** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **levied items** means those goods specified and described in [Schedule 2](#DLM25985) or [Schedule 3](#DLM25993) and subjected to a research levy
 
@@ -74,8 +74,9 @@ and which typically produces items of the kind described in [Schedule 1](#DLM259
 - Section 2 **chief executive**: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Section 2 **Collector of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2 **Customs** or **the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 **Customs** or **the Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2 **Director-General**: repealed, on 2 August 1990, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
-- Section 2 **importer**: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2 **importer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2 **levied items**: amended, on 6 November 1986, by section 2 of the Heavy Engineering Research Levy Amendment Act 1986 (1986 No 89).
 - Section 2 **Minister**: substituted, on 2 August 1990, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/72-foundation-for-research-science-and-technology-act-1990.md) of the Foundation for Research, Science, and Technology Act 1990 (1990 No 72).
 - Section 2 **Tariff**: added, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
@@ -146,11 +147,12 @@ as will accord with any amendments made to the Tariff.
 
 (2) Research levies imposed on levied items produced within New Zealand shall be payable by the producer directly to the Association within such period after the items were produced as may be specified by the Association.
 
-(3) Research levies imposed on any levied item imported into New Zealand shall be payable on demand by the Customs in addition to duties (if any) payable to the Customs under any other enactment, and shall be payable as if the levies were duty under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+(3) Research levies imposed on any levied item imported into New Zealand shall be payable on demand by the Customs in addition to duties (if any) payable to the Customs under any other enactment, and shall be payable as if the levies were duty under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 <details><summary>Amendment history</summary>
 
 - Section 6(3): substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 6(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -165,13 +167,13 @@ as will accord with any amendments made to the Tariff.
 (3) Subsection (2) shall not apply—
 
 - (a) to the disclosure of information in the form of a summary of information which is so framed as not to enable particulars relating to any particular business to be ascertained from it; or
-- (b) to any disclosure of information made for the purpose of any legal proceedings pursuant to this Act or the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or for the purposes of any report of any such proceedings.
+- (b) to any disclosure of information made for the purpose of any legal proceedings pursuant to this Act or the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), or for the purposes of any report of any such proceedings.
 
 (4) The provision of any information or the making of any return under this section shall not constitute a condition precedent to the right of the Association to assess, sue for, and recover any research levy payable under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 7(3)(b): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 7(3)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -179,13 +181,15 @@ as will accord with any amendments made to the Tariff.
 
 #### 8 Powers of Customs
 
-(1) The powers and authorities of the Customs under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) shall, with all necessary modifications, apply in the same manner to the collection of a research levy under this Act as they apply to the collection of duty under that Act.
+(1) The powers and authorities of the Customs under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) shall, with all necessary modifications, apply in the same manner to the collection of a research levy under this Act as they apply to the collection of duty under that Act.
 
-(2) Without limiting subsection (1) of this section and notwithstanding [section 6(1)](#DLM25944) of this Act, [sections 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [96 to 101](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 shall apply in respect of any research levy required to be collected by the Customs as if it were duty to be collected under that Act.
+(2) Without limiting subsection (1) of this section and notwithstanding [section 6(1)](#DLM25944) of this Act, [sections 74](../2018/4-customs-and-excise-act-2018.md#DLM7039281), [100](../2018/4-customs-and-excise-act-2018.md#DLM7039336), [122](../2018/4-customs-and-excise-act-2018.md#DLM7039376), [123](../2018/4-customs-and-excise-act-2018.md#DLM7039377), [129 to 131](../2018/4-customs-and-excise-act-2018.md#DLM7039389), [133](../2018/4-customs-and-excise-act-2018.md#DLM7039399), and [134](../2018/4-customs-and-excise-act-2018.md#DLM7039400) of the Customs and Excise Act 2018 shall apply in respect of any research levy required to be collected by the Customs as if it were duty to be collected under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 8(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -816,6 +820,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Heavy Engineering Research Levy Amendment Act 2015](../2015/15-heavy-engineering-research-levy-amendment-act-2015.md#DLM6403002) (2015 No 15)
 
