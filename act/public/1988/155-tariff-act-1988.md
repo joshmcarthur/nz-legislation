@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 29 November 1988
 
@@ -47,15 +47,15 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 
 **chief executive**, in any provision, means the chief executive of the department responsible for the administration of that provision
 
-**Customs** or **the Customs** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs** or **the Customs** has the meaning given to Customs by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
-**Customs value** or **value**, in relation to any goods, means the Customs value of those goods, determined in accordance with the provisions set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs value** or **value** has the meaning given to Customs value by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **duty** means any duty imposed on goods under any of the provisions of this Act
 
 **goods** means all kinds of movable personal property, including animals
 
-**imported** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**imported** has the meaning given to it by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **importer** means any person by or for whom any goods are imported; and includes the consignee of any goods and any person who is or becomes the owner of or entitled to the possession of or beneficially interested in any goods on or at any time after their importation and before they have ceased to be subject to the control of the Customs
 
@@ -63,7 +63,7 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 
 **less developed country** means any country for the time being declared by an Order in Council, under [section 7A(1)(d)](#DLM137084), to be a less developed country for the purposes of this Act
 
-**manufacturing area** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**manufacturing area** has the meaning given to it by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **Minister**, in any provision, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of that provision
 
@@ -119,11 +119,14 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 - Section 2(1) **Collector**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **Comptroller**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **Customs** or **the Customs**: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 2(1) **Customs value** or **value**: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **Customs** or **the Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 2(1) **Customs value** or **value**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **imported**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **imported**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **least developed country**: amended, on 1 January 2010, by [section 5(1)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **less developed country**: amended, on 1 January 2010, by [section 5(2)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 2(1) **manufacturing area**: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **manufacturing area**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **Minister**: replaced, on 26 March 2015, by [section 4(2)](../2015/36-tariff-amendment-act-2015.md#DLM6404920) of the Tariff Amendment Act 2015 (2015 No 36).
 - Section 2(1) **Normal Tariff**: amended, on 1 June 2000, by [section 3(2)(a)](../2000/15-tariff-zero-duty-removal-amendment-act-2000.md#DLM55834) of the Tariff (Zero Duty Removal) Amendment Act 2000 (2000 No 15).
 - Section 2(1) **preferential abbreviation**: inserted, on 1 January 2010, by [section 5(4)](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176042) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
@@ -205,11 +208,11 @@ This Act binds the Crown.
 
 (1) The enforcement and collection of duties payable under this Act shall be a function of Customs.
 
-(2) [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Part 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [Part 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 shall apply to the administration of the Tariff and the enforcement, collection, and payment of duties payable under this Act.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 4(2): substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 4(2): repealed, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -502,7 +505,7 @@ the appropriate rate of duty or exemption specified in Part 2.
 
 Examples of other information are—
 
-- the Excise and Excise-equivalent Duties Table (as that term is defined in the Customs and Excise Act 1996):
+- the Excise and Excise-equivalent Duties Table (as that term is defined in the Customs and Excise Act 2018):
 - details of prohibited imports:
 - tables explaining the correlation between former and current Tariff items.
 
@@ -510,6 +513,7 @@ Examples of other information are—
 
 - Section 9B: inserted, on 1 January 2010, by [section 8](../2009/62-tariff-amendment-act-2009.md#DLM2584126) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 9B(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 9B(4) example: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -974,12 +978,14 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 The Governor-General may from time to time, by Order in Council, make regulations—
 
-- (a) declaring specified goods or classes of goods subject to duty under this Act to be goods in respect of which the provisions of [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 shall not be applied:
-- (b) declaring specified goods or classes of goods subject to duty under this Act to be goods in respect of which the provisions of [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 shall not be applied.
+- (a) declaring specified goods or classes of goods subject to duty under this Act to be goods in respect of which the provisions of [section 136](../2018/4-customs-and-excise-act-2018.md#DLM7039403) of the Customs and Excise Act 2018 shall not be applied:
+- (b) declaring specified goods or classes of goods subject to duty under this Act to be goods in respect of which the provisions of [section 147](../2018/4-customs-and-excise-act-2018.md#DLM7039420) of the Customs and Excise Act 2018 shall not be applied.
 
 <details><summary>Amendment history</summary>
 
 - Section 16B: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 16B(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 16B(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -1111,6 +1117,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
