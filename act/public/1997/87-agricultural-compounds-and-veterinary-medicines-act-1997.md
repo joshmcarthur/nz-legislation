@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 21 November 1997
 
@@ -40,7 +40,7 @@ An Act to reform and restate the law relating to agricultural compounds, and to 
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): this Act brought into force, on 2 July 2001, by the [Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/100-agricultural-compounds-and-veterinary-medicines-act-commencement-order-2001.md#DLM27741) (SR 2001/100).
+- Section 1(2): this Act brought into force, on 2 July 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/100-agricultural-compounds-and-veterinary-medicines-act-commencement-order-2001.md#DLM27746) of the Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001 (SR 2001/100).
 
 </details>
 
@@ -305,7 +305,7 @@ The purpose of this Act is to—
 
 (1) This section applies to a requirement by or under this Act to supply to the Ministry any border information.
 
-(2) Any person who uses the JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
+(2) Any person who uses a JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
 
 - (a) for complying with the requirement by using the JBMS; and
 - (b) for the time being generally approved in writing by the Director-General.
@@ -313,7 +313,7 @@ The purpose of this Act is to—
 (3) The approved form and manner referred to in subsection (2)—
 
 - (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
-- (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (b) may be set out in rules under [section 325](../2018/4-customs-and-excise-act-2018.md#DLM7039771) of the Customs and Excise Act 2018.
 
 (4) In this section,—
 
@@ -324,6 +324,8 @@ The purpose of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 4B: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 4B(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4B(3)(b): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4B(4): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
@@ -336,7 +338,7 @@ The purpose of this Act is to—
 
 (2) After the commencement of this section, the only ways in which a person can comply with the requirement are—
 
-- (a) by using the JBMS; or
+- (a) by using a JBMS; or
 - (b) by using another means for the time being generally or specifically approved in writing by the Director-General.
 
 (3) In this section,—
@@ -350,6 +352,7 @@ The purpose of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 4C: inserted, on 1 July 2016, by [section 18(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 4C(2)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4C(3): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
@@ -4719,21 +4722,31 @@ The enactments specified in [Schedule 2](#DLM415460) are amended in the manner i
 
 see section 2
 
+<a id="LMS90193"></a>
+
 #### 1 Title
 
 This Act is the [Agricultural Compounds and Veterinary Medicines Amendment Act 2007](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970071).
+
+<a id="LMS90194"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS90198"></a>
+
 ## Part 1 Amendments to Parts 1 to 3 of principal Act
+
+<a id="LMS90195"></a>
 
 #### 16 Conditions on trade name products
 
 (1)–(4) *Amendment(s) incorporated in the Act(s).*
 
 (5) Where any condition of registration imposed under section 23 of the principal Act before the commencement of this Act requires compliance with a code of practice, the condition is to be treated as requiring compliance with an applicable operating plan.
+
+<a id="LMS90196"></a>
 
 #### 21 New section 28 substituted
 
@@ -4744,19 +4757,27 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (a) the expiry of 3 years from the commencement of this Act; or
 - (b) the code’s replacement by an operating plan or other relevant requirement imposed by or under regulations made under the principal Act.
 
+<a id="LMS90197"></a>
+
 #### 26 Section 37 repealed
 
 (1) *Amendment(s) incorporated in the Act(s)*.
 
 (2) Despite subsection (1), any delegations by the Director-General that were in existence immediately before the commencement of this Act are valid and continue in force until their expiry in their own terms, or until revoked by the Director-General.
 
+<a id="LMS90201"></a>
+
 ## Part 2 Amendments to Parts 4 to 8 and schedules of principal Act
+
+<a id="LMS90199"></a>
 
 #### 34 Appointment of inspectors
 
 (1) *Amendment(s) incorporated in the Act(s)*.
 
 (2) A person appointed under section 60 of the principal Act who, immediately before the commencement of this Act, held office as an inspector is deemed to have been appointed as an ACVM officer under that section, and any such appointment or any authority evidencing such an appointment is valid as an appointment or authorisation to act as an ACVM officer until it expires or is suspended or revoked.
+
+<a id="LMS90200"></a>
 
 #### 36 Appointment of accredited persons
 
@@ -4770,17 +4791,25 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 see section 2
 
+<a id="LMS90202"></a>
+
 #### 1 Title
 
 This Act is the [Agricultural Compounds and Veterinary Medicines Amendment Act 2012](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453000).
+
+<a id="LMS90203"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS90204"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Agricultural Compounds and Veterinary Medicines Act 1997.
+
+<a id="LMS90205"></a>
 
 #### 20 Transitional provision for persons recognised under principal Act
 
@@ -4801,6 +4830,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Agricultural Compounds and Veterinary Medicines Amendment Act 2016](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554402) (2016 No 82)
 
