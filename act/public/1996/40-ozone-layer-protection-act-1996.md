@@ -9,17 +9,17 @@ assent: "1996-06-24"
 
 # Ozone Layer Protection Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/40-ozone-layer-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/40-ozone-layer-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/40-ozone-layer-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/40/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/40-ozone-layer-protection-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/40-ozone-layer-protection-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/40-ozone-layer-protection-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/40/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 October 2018
 
 **Assent:** 24 June 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry for the Environment.
 
@@ -35,7 +35,7 @@ An Act to help protect human health and the environment against adverse effects 
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Ozone Layer Protection Act 1996 brought into force, on 16 September 1996, by the [Ozone Layer Protection Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/221-ozone-layer-protection-act-commencement-order-1996.md#DLM217742) (SR 1996/221).
+- Section 1(2): Ozone Layer Protection Act 1996 brought into force, on 16 September 1996, by [clause 2](../../../secondary-legislation/pco-drafted/1996/221-ozone-layer-protection-act-commencement-order-1996.md#DLM217747) of the Ozone Layer Protection Act Commencement Order 1996 (SR 1996/221).
 
 </details>
 
@@ -147,11 +147,15 @@ as those terms are defined in this Act or in regulations made under [Part 3](#DL
 
 <a id="DLM391900"></a>
 
-#### 7 Customs and Excise Act 1996 to apply to prohibited exports
+#### 7 Customs and Excise Act 2018 to apply to prohibited exports
 
-All the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) that apply with respect to prohibited exports (except the penalty for an offence against [section 209(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act) shall apply with respect to the export of any substances and goods in contravention of this Act, in all respects as if the export of those substances and goods were prohibited under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) that apply to prohibited exports (except the penalty for an offence against [section 388(1)(b)](../2018/4-customs-and-excise-act-2018.md#DLM7039857) of that Act) apply to the export of any substances and goods in contravention of this Act as if the export of the substances and goods were prohibited under [subpart 4](../2018/4-customs-and-excise-act-2018.md#DLM7039307) of Part 3 of the Customs and Excise Act 2018.
 
-1990 No 50 s 17B
+<details><summary>Amendment history</summary>
+
+- Section 7: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### Exemptions
 
@@ -689,9 +693,15 @@ The powers conferred by this Part may be exercised to the extent reasonably nece
 
 #### 24 Seizure by Customs officers
 
-Any Customs officer who, in the course of exercising a power conferred on that officer under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), finds any substance or goods that he or she believes on reasonable grounds have been imported in contravention of this Act, may seize that substance or goods.
+Any Customs officer who, in the course of exercising a power conferred on that officer under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), finds any substance or goods that he or she believes on reasonable grounds have been imported in contravention of this Act, may seize that substance or goods.
 
 1990 No 50 s 40
+
+<details><summary>Amendment history</summary>
+
+- Section 24: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM391927"></a>
 
@@ -1252,7 +1262,7 @@ This Act is the [Ozone Layer Protection Amendment Act 2011](../2011/18-ozone-lay
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act brought into force, on 1 July 2011, by the [Ozone Layer Protection Amendment Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/196-ozone-layer-protection-amendment-act-2011-commencement-order-2011.md#DLM3757007) (SR 2011/196).
+- Section 2(1): this Act brought into force, on 1 July 2011, by clause 2 of the Ozone Layer Protection Amendment Act 2011 Commencement Order 2011 (SR 2011/196).
 
 </details>
 
@@ -1262,50 +1272,23 @@ This Act is the [Ozone Layer Protection Amendment Act 2011](../2011/18-ozone-lay
 
 Despite this Act and section 54 of the Environmental Protection Authority Act 2011, an application for a permit or exemption made before the commencement of this section must be determined by the Minister responsible for the administration of the Ozone Layer Protection Act 1996 as if this Act and the Environmental Protection Authority Act 2011 had not been passed.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Ozone Layer Protection Act 1996. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ozone Layer Protection Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Search and Surveillance Act 2012 (2012 No 24): [sections 288–290](../2012/24-search-and-surveillance-act-2012.md#DLM2137048)
 
