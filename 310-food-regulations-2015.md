@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Food Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 October 2018
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [sections 2(1)](../../../act/public/2014/32-food-act-2014.md#DLM6087002), [8(3)](../../../act/public/2014/32-food-act-2014.md#DLM2995824), [43](../../../act/public/2014/32-food-act-2014.md#DLM3435502), [76](../../../act/public/2014/32-food-act-2014.md#DLM2996179), [381](../../../act/public/2014/32-food-act-2014.md#DLM2996523), [383](../../../act/public/2014/32-food-act-2014.md#DLM2996525), [384](../../../act/public/2014/32-food-act-2014.md#DLM2996526), [386 to 392](../../../act/public/2014/32-food-act-2014.md#DLM2996528), and [418](../../../act/public/2014/32-food-act-2014.md#DLM2996581) of the Food Act 2014, Her Excellency the Administrator of the Government makes the following regulations,—
+Pursuant to [sections 2(1)](../../../act/public/2014/32-food-act-2014.md#DLM6087002), [8(3)](../../../act/public/2014/32-food-act-2014.md#DLM2995824), [43](../../../act/public/2014/32-food-act-2014.md#DLM3435502), [76](../../../act/public/2014/32-food-act-2014.md#DLM2996179), [381](../../../act/public/2014/32-food-act-2014.md#DLM2996523), [383](../../../act/public/2014/32-food-act-2014.md#DLM2996525), [384](../../../act/public/2014/32-food-act-2014.md#DLM2996526), [386 to 392](../../../act/public/2014/32-food-act-2014.md#DLM2996528), and [418](../../../act/public/2014/32-food-act-2014.md#DLM2996581) of the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802), Her Excellency the Administrator of the Government makes the following regulations,—
 
 - (a) acting, in relation to [sections 43](../../../act/public/2014/32-food-act-2014.md#DLM3435502), [76](../../../act/public/2014/32-food-act-2014.md#DLM2996179), [381](../../../act/public/2014/32-food-act-2014.md#DLM2996523), [383](../../../act/public/2014/32-food-act-2014.md#DLM2996525), [384](../../../act/public/2014/32-food-act-2014.md#DLM2996526), and [386 to 392](../../../act/public/2014/32-food-act-2014.md#DLM2996528) of that Act, on the recommendation of the Minister for Food Safety, made in accordance with [section 379](../../../act/public/2014/32-food-act-2014.md#DLM2996518) of that Act; and
 - (b) acting, in relation to [section 418](../../../act/public/2014/32-food-act-2014.md#DLM2996581) of that Act, on the recommendation of the Minister for Food Safety; and
@@ -2293,7 +2293,7 @@ A registered importer must, before the food arrives in New Zealand, take all rea
 
 (1) A registered importer must, for each consignment of food, supply to the Ministry in English the information described in subclause (2)—
 
-- (a) by using the Joint Border Management System or by using another means approved in writing by the chief executive under [section 133(2)(b)](../../../act/public/2014/32-food-act-2014.md#DLM6087022) of the Act; and
+- (a) by using a Joint Border Management System or by using another means approved in writing by the chief executive under [section 133(2)(b)](../../../act/public/2014/32-food-act-2014.md#DLM6087022) of the Act; and
 - (b) if requested by a food safety officer, to the officer within a time (if any) specified by the officer.
 
 (2) The information is—
@@ -2311,6 +2311,12 @@ A registered importer must, before the food arrives in New Zealand, take all rea
 - (k) the total weight of the consignment; and
 - (l) the unique consignment reference, if known; and
 - (m) if the first person referred to in paragraph (f) is not the registered importer associated with the consignment, the name and contact details of the registered importer (including a physical or postal address, telephone number, and email or fax details).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 127(1)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6684492"></a>
 
@@ -3251,5 +3257,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Food Amendment Regulations 2017](../2017/99-food-amendment-regulations-2017.md#DLM7247770) (LI 2017/99)
