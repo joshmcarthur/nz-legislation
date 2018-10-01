@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2018-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 September 2018
+**Version as at:** 1 October 2018
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -86,7 +86,7 @@ These regulations come into force on 1 January 2010.
   - (ii) a holding company of which a person referred to in paragraph (a) is the wholly owned subsidiary; or
   - (iii) a wholly owned subsidiary of a holding company of which a person referred to in paragraph (a) is also a wholly owned subsidiary
 
-**customs point** means the point where goods are entered for import under [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or export under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**customs point** means the point where goods are entered for import under [section 75](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) or export under [section 89](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Customs and Excise Act 2018
 
 **flare**, in relation to natural gas, means dispose of by combusting in flares or burners during the production and processing of natural gas
 
@@ -207,6 +207,7 @@ These regulations come into force on 1 January 2010.
 - Regulation 3(1) **charge**: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 3(1) **chief executive**: revoked, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 3(1) **coal miner**: replaced, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Regulation 3(1) **customs point**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3(1) **excluded goods**: revoked, on 1 January 2013, by [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Regulation 3(1) **gas miner**: replaced, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 3(1) **GWP**: inserted, on 1 January 2011, by [regulation 4(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256601) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
@@ -2846,6 +2847,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Climate Change (Emissions Trading Scheme) Amendment Regulations 2018 (LI 2018/185): [regulation 8](../2018/185-climate-change-emissions-trading-scheme-amendment-regulations-2018.md#LMS87479)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2017](../2017/248-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM7404410) (LI 2017/248)
 
