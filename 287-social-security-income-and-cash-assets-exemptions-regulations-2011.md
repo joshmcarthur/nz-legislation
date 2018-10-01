@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Social Security (Income and Cash Assets Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2018-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/287/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2018
+**Version as at:** 1 October 2018
 
 Anand Satyanand, Governor-General
 
@@ -219,7 +219,7 @@ SR 2011/15 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 #### 6 Payments and amounts declared not to be income
 
-Any payment or amount to which [regulation 5(1)](#DLM3923007), (2), (3), (4), or (6) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) in relation to the person to whom it was made or by whom the amount was acquired.
+Any payment or amount to which [regulation 5(1)](#DLM3923007), (2), (3), (4), or (6) applies is not income for the purposes of the Act in relation to the person to whom it was made or by whom the amount was acquired.
 
 SR 2011/15 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/15-social-security-income-and-cash-assets-exemptionscanterbury-earthquake.md)
 
@@ -384,7 +384,7 @@ SR 2009/405 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) any payment made to a person by the Trust; and
 - (b) any income derived by the person from that payment.
 
-(2) Any payment or income to which subclause (1) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment or income to which subclause (1) applies is not income for the purposes of the Act.
 
 SR 2009/405 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/405-social-security-income-and-cash-assets-exemptionsevsa-neville-wallace-memorial.md)
 
@@ -397,7 +397,7 @@ SR 2009/405 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) any payment made to a person by the Trust; and
 - (b) any income derived by the person from that payment.
 
-(2) Any payment or income to which subclause (1) applies is not cash assets for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment or income to which subclause (1) applies is not cash assets for the purposes of the Act.
 
 SR 2009/405 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/405-social-security-income-and-cash-assets-exemptionsevsa-neville-wallace-memorial.md)
 
@@ -458,7 +458,7 @@ SR 2008/347 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) in recognition of harm or in respect of a claim of harm; and
 - (b) any income derived by the person from a payment referred to in paragraph (a).
 
-(2) Any payment or income to which subclause (1) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment or income to which subclause (1) applies is not income for the purposes of the Act.
 
 SR 2008/347 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/347-social-security-income-and-cash-assets-exemptions-ex-gratia-and-compensation.md)
 
@@ -471,7 +471,7 @@ SR 2008/347 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) by the Crown to a person; and
 - (b) in recognition of harm or in respect of a claim of harm.
 
-(2) Any payment to which subclause (1) applies is not cash assets for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment to which subclause (1) applies is not cash assets for the purposes of the Act.
 
 SR 2008/347 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/347-social-security-income-and-cash-assets-exemptions-ex-gratia-and-compensation.md)
 
@@ -483,26 +483,37 @@ SR 2008/347 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 16 Interpretation
 
-In this Part, unless the context otherwise requires, **health or disability dependant**, in relation to any person (**A**), means any other person who—
+In this Part, unless the context otherwise requires,—
+
+**disability support services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+
+**health or disability dependant**, in relation to any person (**A**), means any other person who—
 
 - (a) is not a dependent child of A; but
 - (b) has an illness or a sickness, an injury, or a disability; and
-- (c) is a person for whose care A has the primary responsibility, other than on a temporary basis.
+- (c) is a person for whose care A has the primary responsibility, other than on a temporary basis
+
+**health services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
 
 SR 2007/167 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/167-social-security-income-exemption-health-services-and-disability-support.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: replaced, on 1 October 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/175-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2018 (LI 2018/175).
+
+</details>
 
 <a id="DLM3923696"></a>
 
 #### 17 Application
 
-The exemptions in [regulation 18](#DLM3923056)—
+(1) The exemptions in [regulation 18(1) and (2)](#DLM3923056) apply to a service provided, or a payment made, on or after 18 August 2017 and have effect, in respect of the income or cash assets specified in regulation 18(4), on and after that date.
 
-- (a) apply to a service provided, or a payment made, on or after 18 August 2017; and
-- (b) have effect, in respect of the income or cash assets specified in [regulation 18(4)](#DLM3923056), on and after 18 August 2017.
+(2) The exemption in [regulation 18(2A)](#DLM3923056) applies to a payment made on or after 1 October 2018 and has effect, in respect of the income or cash assets specified in regulation 18(4), on and after that date.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17: replaced, on 18 August 2017, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+- Regulation 17: replaced, on 1 October 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/175-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2018 (LI 2018/175).
 
 </details>
 
@@ -526,13 +537,18 @@ The exemptions in [regulation 18](#DLM3923056)—
   - (iii) a health or disability dependant of B; and
 - (b) made (in whole or in part) by or on behalf of the Crown.
 
-(3) Despite subclauses (1) and (2), nothing in those subclauses applies to—
+(2A) This subclause applies to any direct payment of disability support to a person (**B**), or a person on B’s behalf,—
+
+- (a) made on or after 1 October 2018 for the purpose of purchasing or obtaining disability support services for B; and
+- (b) made (in whole or in part) by or on behalf of the Crown.
+
+(3) Despite subclauses (1), (2), and (2A), nothing in those subclauses applies to—
 
 - (a) services provided, or payments made, because of an employment relationship to which A or B is or was a party as the employee; or
 - (b) any payment received by a person (**C**) from B in the course of an employment relationship, if B has purchased the services by employing C to provide them; or
 - (c) any part of any payment used by B to meet B’s ordinary living expenses.
 
-(4) For the purposes of the Act, in relation to A or, as the case requires, B, any service or payment to which subclause (1) or (2) applies is not—
+(4) For the purposes of the Act, in relation to A or, as the case requires, B, any service or payment to which subclause (1), (2), or (2A) applies is not—
 
 - (a) income; or
 - (b) cash assets.
@@ -540,6 +556,9 @@ The exemptions in [regulation 18](#DLM3923056)—
 <details><summary>Amendment history</summary>
 
 - Regulation 18: replaced, on 18 August 2017, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/224-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2017 (LI 2017/224).
+- Regulation 18(2A): inserted, on 1 October 2018, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/175-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2018 (LI 2018/175).
+- Regulation 18(3): amended, on 1 October 2018, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/175-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2018 (LI 2018/175).
+- Regulation 18(4): amended, on 1 October 2018, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/175-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) of the Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2018 (LI 2018/175).
 
 </details>
 
@@ -598,7 +617,7 @@ SR 2004/363 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (viii) payments received on or after 1 April 2018 but before the close of 31 March 2019, $3.51 per hour; and
 - (b) the caregiver's actual expenses per hour of providing home-based education and care to that child in accordance with the code of practice, verified by receipts and supporting documents needed to calculate those expenses that are provided by the caregiver in a form acceptable to the chief executive.
 
-(3) Any payment to which subclause (1) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(3) Any payment to which subclause (1) applies is not income for the purposes of the Act.
 
 SR 2004/363 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md)
 
@@ -640,7 +659,7 @@ SR 2007/321 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) made because the person is a former patient of the Lake Alice Psychiatric Hospital; and
 - (b) any income derived (directly or indirectly) by the person from the payment referred to in paragraph (a).
 
-(2) Any payment or income to which subsection (1) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment or income to which subsection (1) applies is not income for the purposes of the Act.
 
 SR 2007/321 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/321-social-security-income-and-cash-assets-exemptionslake-alice-compensation-or-ex.md)
 
@@ -653,7 +672,7 @@ SR 2007/321 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) made to a person, on or after 1 September 2001, by or on behalf of the Crown; and
 - (b) made because the person is a former patient of the Lake Alice Psychiatric Hospital.
 
-(2) Any payment to which subclause (1) applies is not cash assets for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment to which subclause (1) applies is not cash assets for the purposes of the Act.
 
 SR 2007/321 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/321-social-security-income-and-cash-assets-exemptionslake-alice-compensation-or-ex.md)
 
@@ -685,7 +704,7 @@ SR 2007/55 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 #### 27 Operational allowances declared not to be income
 
-Any payment of an operational allowance is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+Any payment of an operational allowance is not income for the purposes of the Act.
 
 SR 2007/55 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/55-social-security-income-exemption-operational-allowances-regulations-2007.md)
 
@@ -727,7 +746,7 @@ SR 2006/377 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) made because the person suffered a personal injury that is, or was caused by, hepatitis C infection contracted through the New Zealand blood supply; and
 - (b) any income derived (directly or indirectly) by the person from the payment referred to in paragraph (a).
 
-(2) Any payment or income to which subclause (1) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment or income to which subclause (1) applies is not income for the purposes of the Act.
 
 SR 2006/377 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md)
 
@@ -740,7 +759,7 @@ SR 2006/377 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) made to a person, on or after 15 December 2006, by or on behalf of the Crown; and
 - (b) made because the person suffered a personal injury that is, or was caused by, hepatitis C infection contracted through the New Zealand blood supply.
 
-(2) Any payment to which subclause (1) applies is not cash assets for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment to which subclause (1) applies is not cash assets for the purposes of the Act.
 
 SR 2006/377 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md)
 
@@ -838,7 +857,7 @@ SR 2008/68 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (2) However, subclause (1) applies in respect of a KiwiSaver scheme or specified non-KiwiSaver scheme only while a qualifying lock-in clause prevents the person, as a member of the scheme, from making or receiving a withdrawal from the scheme.
 
-(3) Any item to which subclause (1) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(3) Any item to which subclause (1) applies is not income for the purposes of the Act.
 
 SR 2008/68 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/68-social-security-income-and-cash-assets-exemptions-superannuation-schemes.md)
 
@@ -850,7 +869,7 @@ SR 2008/68 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (2) However, subclause (1) applies in respect of a specified non-KiwiSaver scheme only while a qualifying lock-in clause prevents the person, as a member of the scheme, from making or receiving a withdrawal from the scheme.
 
-(3) The item to which subclause (1) applies is not cash assets for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(3) The item to which subclause (1) applies is not cash assets for the purposes of the Act.
 
 SR 2008/68 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/68-social-security-income-and-cash-assets-exemptions-superannuation-schemes.md)
 
@@ -1002,7 +1021,7 @@ SR 2009/404 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) any payment made by or on behalf of the Crown to a person because the person is a victim; and
 - (b) any income derived by the person from that payment.
 
-(2) Any payment or income to which subclause (1) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment or income to which subclause (1) applies is not income for the purposes of the Act.
 
 SR 2009/404 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/404-social-security-income-and-cash-assets-exemptionspayments-to-victims-of-crime.md)
 
@@ -1015,7 +1034,7 @@ SR 2009/404 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) any payment made by or on behalf of the Crown to a person because the person is a victim; and
 - (b) any income derived by the person from that payment.
 
-(2) Any payment or income to which subclause (1) applies is not cash assets for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment or income to which subclause (1) applies is not cash assets for the purposes of the Act.
 
 SR 2009/404 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/404-social-security-income-and-cash-assets-exemptionspayments-to-victims-of-crime.md)
 
@@ -1048,7 +1067,7 @@ SR 2007/98 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
   - (ii) made in accordance with the MoU on measures related to veterans; and
 - (b) any interest derived (directly or indirectly) by the person from the payment referred to in paragraph (a).
 
-(2) Any payment or interest to which subclause (1) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment or interest to which subclause (1) applies is not income for the purposes of the Act.
 
 SR 2007/98 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/98-social-security-income-and-cash-assets-exemptionsvietnam-veterans-ex-gratia.md)
 
@@ -1061,7 +1080,7 @@ SR 2007/98 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (a) made to a person, on or after 27 April 2007, by the Crown; and
 - (b) made in accordance with the MoU on measures related to veterans.
 
-(2) Any payment to which subclause (1) applies is not cash assets for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(2) Any payment to which subclause (1) applies is not cash assets for the purposes of the Act.
 
 SR 2007/98 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/98-social-security-income-and-cash-assets-exemptionsvietnam-veterans-ex-gratia.md)
 
@@ -1102,7 +1121,7 @@ SR 2008/348 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) Subclause (1) applies only in respect of the first 12 months after the payment is made.
 
-(3) Any payment or income to which subclause (1) applies is not income for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(3) Any payment or income to which subclause (1) applies is not income for the purposes of the Act.
 
 SR 2008/348 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/348-social-security-income-and-cash-asset-exemptionsviet-nam-veterans-and-their.md)
 
@@ -1114,7 +1133,7 @@ SR 2008/348 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) Subclause (1) applies only in respect of the first 12 months after the payment is made.
 
-(3) Any payment to which subclause (1) applies is not cash assets for the purposes of the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md).
+(3) Any payment to which subclause (1) applies is not cash assets for the purposes of the Act.
 
 SR 2008/348 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/348-social-security-income-and-cash-asset-exemptionsviet-nam-veterans-and-their.md)
 
@@ -1130,7 +1149,7 @@ The regulations specified in the [Schedule](#DLM3923619) are revoked on the comm
 
 2011-09-22
 
-[Social Security (Cash Assets Exemption—Redundancy Payment) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/448-social-security-cash-assets-exemptionredundancy-payment-regulations-2008.md) [Social Security (Income and Cash Asset Exemptions—Viet Nam Veterans and Their Families Trust Payments) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/348-social-security-income-and-cash-asset-exemptionsviet-nam-veterans-and-their.md) [Social Security (Income and Cash Assets Exemptions—Canterbury Earthquake) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/15-social-security-income-and-cash-assets-exemptionscanterbury-earthquake.md) [Social Security (Income and Cash Assets Exemptions—EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust Payments) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/405-social-security-income-and-cash-assets-exemptionsevsa-neville-wallace-memorial.md) [Social Security (Income and Cash Assets Exemptions: Ex Gratia and Compensation Payments Made by the Crown) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/347-social-security-income-and-cash-assets-exemptions-ex-gratia-and-compensation.md) [Social Security (Income and Cash Assets Exemptions—Lake Alice Compensation or Ex Gratia Payments) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/321-social-security-income-and-cash-assets-exemptionslake-alice-compensation-or-ex.md) [Social Security (Income and Cash Assets Exemptions—Payments to Victims of Crime) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/404-social-security-income-and-cash-assets-exemptionspayments-to-victims-of-crime.md) [Social Security (Income and Cash Assets Exemptions: Personal Injury from Hepatitis C Infection Contracted Through New Zealand Blood Supply) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md) [Social Security (Income and Cash Assets Exemptions: Superannuation Schemes) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/68-social-security-income-and-cash-assets-exemptions-superannuation-schemes.md) [Social Security (Income and Cash Assets Exemptions—Vietnam Veterans Ex Gratia Payments) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/98-social-security-income-and-cash-assets-exemptionsvietnam-veterans-ex-gratia.md) [Social Security (Income Exemption: Health Services and Disability Support Services Funded or Provided by the Crown) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/167-social-security-income-exemption-health-services-and-disability-support.md) [Social Security (Income Exemption: Home-based Care) Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md) [Social Security (Income Exemption: Operational Allowances) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/55-social-security-income-exemption-operational-allowances-regulations-2007.md)
+[Social Security (Cash Assets Exemption—Redundancy Payment) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/448-social-security-cash-assets-exemptionredundancy-payment-regulations-2008.md) [Social Security (Income and Cash Asset Exemptions—Viet Nam Veterans and Their Families Trust Payments) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/348-social-security-income-and-cash-asset-exemptionsviet-nam-veterans-and-their.md) [Social Security (Income and Cash Assets Exemptions—Canterbury Earthquake) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/15-social-security-income-and-cash-assets-exemptionscanterbury-earthquake.md) [Social Security (Income and Cash Assets Exemptions—EVSA (Neville Wallace Memorial) Children's & Grandchildren's Trust Payments) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/405-social-security-income-and-cash-assets-exemptionsevsa-neville-wallace-memorial.md) [Social Security (Income and Cash Assets Exemptions: Ex Gratia and Compensation Payments Made by the Crown) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/347-social-security-income-and-cash-assets-exemptions-ex-gratia-and-compensation.md) [Social Security (Income and Cash Assets Exemptions—Lake Alice Compensation or Ex Gratia Payments) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/321-social-security-income-and-cash-assets-exemptionslake-alice-compensation-or-ex.md) [Social Security (Income and Cash Assets Exemptions—Payments to Victims of Crime) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/404-social-security-income-and-cash-assets-exemptionspayments-to-victims-of-crime.md) [Social Security (Income and Cash Assets Exemptions: Personal Injury from Hepatitis C Infection Contracted Through New Zealand Blood Supply) Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md) [Social Security (Income and Cash Assets Exemptions: Superannuation Schemes) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/68-social-security-income-and-cash-assets-exemptions-superannuation-schemes.md) [Social Security (Income and Cash Assets Exemptions—Vietnam Veterans Ex Gratia Payments) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/98-social-security-income-and-cash-assets-exemptionsvietnam-veterans-ex-gratia.md) [Social Security (Income Exemption: Health Services and Disability Support Services Funded or Provided by the Crown) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/167-social-security-income-exemption-health-services-and-disability-support.md) [Social Security (Income Exemption: Home-based Care) Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/363-social-security-income-exemption-home-based-care-regulations-2004.md) [Social Security (Income Exemption: Operational Allowances) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/55-social-security-income-exemption-operational-allowances-regulations-2007.md)
 
 <a id="DLM3923890"></a>
 
@@ -1312,7 +1331,7 @@ A payment specified in [regulation 54(a)](#LMS64569), and any income derived by 
 | [Social Security (Cash Assets Exemption—Redundancy Payment) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/448-social-security-cash-assets-exemptionredundancy-payment-regulations-2008.md) | 2008/448 |
 | [Social Security (Income and Cash Asset Exemptions—Viet Nam Veterans and Their Families Trust Payments) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/348-social-security-income-and-cash-asset-exemptionsviet-nam-veterans-and-their.md) | 2008/348 |
 | [Social Security (Income and Cash Assets Exemptions—Canterbury Earthquake) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/15-social-security-income-and-cash-assets-exemptionscanterbury-earthquake.md) | 2011/15 |
-| [Social Security (Income and Cash Assets Exemptions—EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust Payments) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/405-social-security-income-and-cash-assets-exemptionsevsa-neville-wallace-memorial.md) | 2009/405 |
+| [Social Security (Income and Cash Assets Exemptions—EVSA (Neville Wallace Memorial) Children's & Grandchildren's Trust Payments) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/405-social-security-income-and-cash-assets-exemptionsevsa-neville-wallace-memorial.md) | 2009/405 |
 | [Social Security (Income and Cash Assets Exemptions: Ex Gratia and Compensation Payments Made by the Crown) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/347-social-security-income-and-cash-assets-exemptions-ex-gratia-and-compensation.md) | 2008/347 |
 | [Social Security (Income and Cash Assets Exemptions—Lake Alice Compensation or Ex Gratia Payments) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/321-social-security-income-and-cash-assets-exemptionslake-alice-compensation-or-ex.md) | 2007/321 |
 | [Social Security (Income and Cash Assets Exemptions—Payments to Victims of Crime) Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/404-social-security-income-and-cash-assets-exemptionspayments-to-victims-of-crime.md) | 2009/404 |
@@ -1344,6 +1363,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 3) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/175-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-3.md) (LI 2018/175)
 
 [Social Security (Income and Cash Assets Exemptions) Amendment Regulations (No 2) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/109-social-security-income-and-cash-assets-exemptions-amendment-regulations-no-2.md) (LI 2018/109)
 
