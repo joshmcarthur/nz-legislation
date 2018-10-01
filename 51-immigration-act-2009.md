@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 16 November 2009
 
@@ -103,7 +103,7 @@ In this Act, unless the context otherwise requires,—
 
 **airport** has the meaning given to it in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966
 
-**appeal on humanitarian grounds** means an appeal to the Tribunal against liability for deportation on the grounds set out in section 207
+**appeal on humanitarian grounds** means an appeal to the Tribunal against liability for deportation on the grounds set out in [section 207](#DLM1440921)
 
 **appeal on the facts** means an appeal against liability for deportation on a ground set out in [section 202](#DLM1440915)
 
@@ -120,7 +120,7 @@ In this Act, unless the context otherwise requires,—
 - (b) giving notice under [section 97(2)](#DLM1440731) of a decision made under section 97(1); or
 - (c) giving notice under [section 97A(3)](#DLM7454227) of a decision made under section 97A(1)
 
-**arrival hall** means a place licensed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 for the processing of persons arriving in New Zealand
+**arrival hall** means a place licensed under [section 59](../2018/4-customs-and-excise-act-2018.md#DLM7039264) of the Customs and Excise Act 2018 for the processing of persons arriving in New Zealand
 
 **biometric information**, in relation to a person, means information that comprises—
 
@@ -199,11 +199,11 @@ In this Act, unless the context otherwise requires,—
 - (a) means every person employed or engaged in working or providing a service in or on the craft; and
 - (b) includes the person in charge of the craft
 
-**customs officer** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**customs officer** has the meaning given to it by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **Department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**departure hall** means a place licensed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 for the processing of persons departing from New Zealand
+**departure hall** means a place licensed under [section 59](../2018/4-customs-and-excise-act-2018.md#DLM7039264) of the Customs and Excise Act 2018 for the processing of persons departing from New Zealand
 
 **dependent child**, in relation to any person, means a child under 18 years of age who is not married or in a civil union and who is dependent on that person, whether or not the child is a child of that person
 
@@ -460,11 +460,14 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 **address for service**: inserted, on 7 May 2015, by [section 4(8)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **approved system**: replaced, on 28 September 2017, by [section 267(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921343) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 4 **arrival hall**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 **biometric information**: replaced, on 22 August 2017, by [section 30](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887921) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 4 **chief executive** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **compulsory education** paragraph (a): amended, on 13 June 2013, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
 - Section 4 **contact address**: inserted, on 7 May 2015, by [section 4(8)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **course of study** paragraph (a)(i): amended, on 13 June 2013, by [section 45(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 4 **customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4 **departure hall**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4 **deportation liability notice**: amended, on 7 May 2015, by [section 4(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **deportation order** paragraph (ab): inserted, on 7 May 2015, by [section 4(3)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **government agency** paragraph (b): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
@@ -2615,7 +2618,7 @@ At any time before the transit period of a transit passenger expires, an immigra
 - (b) on arrival of the craft at a place that is or contains an immigration control area,—
   - (i) to produce for inspection such prescribed documents as an immigration officer may specify; and
   - (ii) if applicable, to prevent, with such reasonable force as may be necessary, the disembarkation of any person from the craft otherwise than into an immigration control area:
-- (c) subject to [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, where the craft arrives, or is to arrive, in New Zealand elsewhere than at a place that is or contains an immigration control area because of weather conditions or other unforeseen circumstances, to make appropriate arrangements for all persons on board the craft to report in the manner and within the time prescribed for the purposes of [section 103(1)(b)](#DLM1440738):
+- (c) subject to [sections 17(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039209) and [22](../2018/4-customs-and-excise-act-2018.md#DLM7039214) of the Customs and Excise Act 2018, where the craft arrives, or is to arrive, in New Zealand elsewhere than at a place that is or contains an immigration control area because of weather conditions or other unforeseen circumstances, to make appropriate arrangements for all persons on board the craft to report in the manner and within the time prescribed for the purposes of [section 103(1)(b)](#DLM1440738):
 - (d) if a stowaway has been found on the craft, to report that fact to an immigration officer as soon as practicable.
 
 (2) In addition to any obligations under [section 102](#DLM1440735), the carrier, and the person in charge, of a craft that is en route to New Zealand or that berths, lands, or arrives in New Zealand from another country have the following responsibilities:
@@ -2633,6 +2636,7 @@ At any time before the transit period of a transit passenger expires, an immigra
 
 <details><summary>Amendment history</summary>
 
+- Section 101(1)(c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 101(5): repealed, on 28 September 2017, by [section 273](../2017/10-intelligence-and-security-act-2017.md#DLM6921356) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
@@ -2768,9 +2772,9 @@ At any time before the transit period of a transit passenger expires, an immigra
 - (a) must, if the person is a New Zealand citizen or holds a visa and has been granted entry permission, be inspected immediately and returned to the person as soon as the inspection is concluded; or
 - (b) may, if the person does not hold a visa or has not been granted entry permission, be retained by the immigration officer, but must be returned to the person on the person’s departure from New Zealand.
 
-(4) In this section and section 106,—
+(4) In this section and [section 106](#DLM1440741),—
 
-**customs airport** means an aerodrome designated as a customs airport under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**customs airport** means an aerodrome designated as a customs airport under [section 55](../2018/4-customs-and-excise-act-2018.md#DLM7039259) of the Customs and Excise Act 2018
 
 **domestic passenger**—
 
@@ -2787,6 +2791,12 @@ At any time before the transit period of a transit passenger expires, an immigra
 - (b) began inside New Zealand and is to continue outside New Zealand.
 
 1987 No 74 [s 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 105(4) **customs airport**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM1440741"></a>
 
@@ -3969,8 +3979,8 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 (7) For the purposes of this section, the person first holds a residence class visa—
 
-- (a) on the date he or she first entered New Zealand and was exempt from the requirement to hold a residence permit under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md); or
-- (b) on the date he or she first re-entered New Zealand and was exempt from the requirement to hold a residence permit under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) following a continuous period of absence from New Zealand of at least 5 years.
+- (a) on the date he or she first entered New Zealand and was exempt from the requirement to hold a residence permit under the former Act; or
+- (b) on the date he or she first re-entered New Zealand and was exempt from the requirement to hold a residence permit under the former Act following a continuous period of absence from New Zealand of at least 5 years.
 
 1987 No 74 [s 91(1), (4), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
@@ -5113,7 +5123,7 @@ The Tribunal must allow an appeal against liability for deportation on the facts
 
 (6) Despite subsection (1), the Tribunal must not have regard to any part of the victim’s submissions that is withheld under subsection (5).
 
-(7) In this section, **victim** means a victim of an offence of a kind referred to in [section 29](../2002/39-victims-rights-act-2002.md#DLM157893) of the Victims’ Rights Act 2002.
+(7) In this section, **victim** means a victim of an offence of a kind referred to in [section 29](../2002/39-victims-rights-act-2002.md#DLM157893) of the Victims' Rights Act 2002.
 
 ### Orders on determination of appeal
 
@@ -7094,23 +7104,13 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 
 #### 297 Chief executive may supply information concerning specified fines defaulters to commercial carriers
 
-(1) This section applies to the chief executive of the Department if he or she is supplied with information about a specified fines defaulter (within the meaning of [section 280F(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) under section 280F(1) of that Act.
+<details><summary>Amendment history</summary>
 
-(2) The chief executive of the Department may supply the information to a commercial carrier—
+- Section 297: repealed, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
-- (a) in any form and by any method that the chief executive thinks appropriate; and
-- (b) in whole or in part, in the form of a code representing the information.
+</details>
 
-(3) In this section,—
-
-**commercial carrier** means—
-
-- (a) the owner or operator of a craft that carries persons from New Zealand to a point outside New Zealand for commercial purposes; or
-- (b) the agent of a person described in paragraph (a)
-
-**specified fines defaulter** has the meaning given by [section 280F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
-
-1987 No 74 [s 141AG](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+*\[Repealed\]*
 
 <a id="DLM1441073"></a>
 
@@ -7265,9 +7265,9 @@ For the purposes of this Act, a constable has all the powers of an immigration o
   - (v) any changes to the person's immigration status and the dates of the changes:
   - (vi) any action taken under this Act in relation to the person and the date of the action:
 - (c) the date or dates on which the person leaves or has left New Zealand:
-- (d) the start date of any permit granted to the person under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
-- (e) the expiry date of any permit granted to the person under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
-- (f) if the person was exempt from the requirement to hold a permit under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), the period of the exemption.
+- (d) the start date of any permit granted to the person under the former Act:
+- (e) the expiry date of any permit granted to the person under the former Act:
+- (f) if the person was exempt from the requirement to hold a permit under the former Act, the period of the exemption.
 
 (7) The information is also, if it is relevant to the matter to be determined by the responsible department,—
 
@@ -7279,9 +7279,9 @@ For the purposes of this Act, a constable has all the powers of an immigration o
   - (v) any changes to the associated person's immigration status and the dates of the changes:
   - (vi) any action taken under this Act in relation to the associated person and the date of the action:
 - (b) the date or dates on which the associated person leaves or has left New Zealand:
-- (c) the start date of any permit granted to the associated person under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
-- (d) the expiry date of any permit granted to the associated person under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
-- (e) if the associated person was exempt from the requirement to hold a permit under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), the period of that exemption.
+- (c) the start date of any permit granted to the associated person under the former Act:
+- (d) the expiry date of any permit granted to the associated person under the former Act:
+- (e) if the associated person was exempt from the requirement to hold a permit under the former Act, the period of that exemption.
 
 (8) The chief executive of the Department and the chief executive of the responsible department may, for the purposes of this section, determine by agreement between them—
 
@@ -7325,9 +7325,9 @@ For the purposes of this Act, a constable has all the powers of an immigration o
   - (v) any changes to the person's immigration status, and the dates of the changes:
   - (vi) any action taken under this Act in relation to the person, and the date of the action:
 - (c) the date or dates on which the person leaves or has left New Zealand:
-- (d) the start date of any permit granted to the person under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
-- (e) the expiry date of any permit granted to the person under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
-- (f) if the person was exempt from the requirement to hold a permit under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), the period of that exemption:
+- (d) the start date of any permit granted to the person under the former Act:
+- (e) the expiry date of any permit granted to the person under the former Act:
+- (f) if the person was exempt from the requirement to hold a permit under the former Act, the period of that exemption:
 - (g) if relevant to the matter to be determined by the service provider,—
   - (i) the immigration status of an associated person (for example, the person's spouse, civil union partner, de facto partner, or parent), including—
     - (A) the start date of any visa granted to the associated person:
@@ -7337,9 +7337,9 @@ For the purposes of this Act, a constable has all the powers of an immigration o
     - (E) any changes to the associated person's immigration status, and the dates of the changes:
     - (F) any action taken under this Act in relation to the associated person, and the date of the action:
   - (ii) the date or dates on which the associated person leaves or has left New Zealand:
-  - (iii) the start date of any permit granted to the associated person under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
-  - (iv) the expiry date of any permit granted to the associated person under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md):
-  - (v) if the associated person was exempt from the requirement to hold a permit under the former [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), the period of that exemption.
+  - (iii) the start date of any permit granted to the associated person under the former Act:
+  - (iv) the expiry date of any permit granted to the associated person under the former Act:
+  - (v) if the associated person was exempt from the requirement to hold a permit under the former Act, the period of that exemption.
 
 (4) The disclosure of information under subsection (3) must be in accordance with an agreement between the chief executive and the service provider concerned that complies with subsections (5) and (6).
 
@@ -7484,7 +7484,13 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (b) the Ministry of Justice:
 - (c) the department of State responsible for the administration of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
 - (d) the department of State responsible for the administration of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
-- (e) the department of State responsible for the administration of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+- (e) the department of State responsible for the administration of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
+
+<details><summary>Amendment history</summary>
+
+- Section 302(8) **specified agency** paragraph (e): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM2391029"></a>
 
@@ -7558,12 +7564,13 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (b) the Ministry of Justice:
 - (c) the department of State responsible for the administration of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
 - (d) the department of State responsible for the administration of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
-- (e) the department of State responsible for the administration of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+- (e) the department of State responsible for the administration of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 <details><summary>Amendment history</summary>
 
 - Section 303(4): amended, on 28 September 2017, by [section 275(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6921358) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 303(6): repealed, on 28 September 2017, by [section 275(2)](../2017/10-intelligence-and-security-act-2017.md#DLM6921358) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 303(8) **specified agency** paragraph (e): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -11404,7 +11411,13 @@ For the purposes of completing any matter to which this Part applies, an immigra
 
 (1) Despite [section 2(2)](#DLM1440307) of this Act, a customs officer undertaking immigration duties may exercise the powers in [sections 283](#DLM1441026), [284](#DLM1441027), and [285](#DLM1441028) of this Act on and from the date referred to in [section 2(4)](#DLM1440307) of this Act until the date those sections are brought into force, and sections 283, 284, and 285 of this Act apply accordingly, as if references to an immigration officer were references to a customs officer.
 
-(2) It is sufficient compliance with [section 327(1)(b)](#DLM1441123) of this Act if the officer exercising powers in accordance with this section produces his or her identity card or other means of identification provided for in [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+(2) It is sufficient compliance with [section 327(1)(b)](#DLM1441123) of this Act if the officer exercising powers in accordance with this section produces his or her identity card or other means of identification provided for in [section 273](../2018/4-customs-and-excise-act-2018.md#DLM7039598) of the Customs and Excise Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 465(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM2393700"></a>
 
@@ -13578,6 +13591,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [section 30](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887921)
 
