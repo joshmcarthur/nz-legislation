@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 26 August 1993
 
@@ -602,7 +602,7 @@ A provision in this Act that applies in the territorial sea must be interpreted 
 
 this Act must not be construed so as to affect or derogate in any way from the provisions of the [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364), the [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625), the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962), the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md), the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191), the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609), the [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600), the [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
 
-(3) This Act must not be construed so as to affect or derogate in any way from the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and, in particular, the provisions of this Act do not affect the obligations of any person under the Customs and Excise Act 1996 in relation to goods.
+(3) This Act must not be construed so as to affect or derogate in any way from the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) and, in particular, the provisions of this Act do not affect the obligations of any person under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) in relation to goods.
 
 (4) The provisions of this Act in so far as they relate to risk goods must not be construed to take precedence over the powers provided under the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) in relation to any controlled drug (as defined in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of that Act).
 
@@ -627,6 +627,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 - Section 7(2): amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 7(2)(a): amended, on 28 June 2013, by [section 169(1)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4670816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 7(2)(a): amended, on 8 July 2003, by [section 4(1)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 7(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 7(5): amended, on 28 November 2013, by [section 41(2)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Section 7(5): amended, on 8 July 2003, by [section 4(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 7(6): inserted, on 8 July 2003, by [section 4(3)](../2003/38-biosecurity-amendment-act-2003.md#DLM199735) of the Biosecurity Amendment Act 2003 (2003 No 38).
@@ -749,7 +750,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 - (a) this Act; or
 - (b) an Act that is specified by regulations under [section 165A](#DLM4417036) to be an Act for the purposes of the definition of Ministry-related border management function in [section 41A(1)](#DLM4417002).
 
-(2) Any person who uses the JBMS (which, in this section, has the meaning given in [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](#DLM4417029) or [41H](#DLM4417034)) must supply the information in a form and manner—
+(2) Any person who uses a JBMS (which, in this section, has the meaning given in [section 302(4)](../2018/4-customs-and-excise-act-2018.md#DLM7039652) of the Customs and Excise Act 2018) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](#DLM4417029) or [41H](#DLM4417034)) must supply the information in a form and manner—
 
 - (a) for complying with the requirement by using the JBMS; and
 - (b) for the time being generally approved in writing,—
@@ -759,11 +760,13 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 (3) The approved form and manner referred to in subsection (2)—
 
 - (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
-- (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (b) may be set out in rules under [section 325](../2018/4-customs-and-excise-act-2018.md#DLM7039771) of the Customs and Excise Act 2018.
 
 <details><summary>Amendment history</summary>
 
 - Section 7E: inserted, on 24 June 2014, by [section 4](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965810) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 7E(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 7E(3)(b): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -778,7 +781,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 
 (2) After the commencement of this section, the only ways in which a person can comply with the requirement are—
 
-- (a) by using the JBMS (which, in this section, has the meaning given in [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996); or
+- (a) by using a JBMS (which, in this section, has the meaning given in [section 302(4)](../2018/4-customs-and-excise-act-2018.md#DLM7039652) of the Customs and Excise Act 2018); or
 - (b) by using another means for the time being generally or specifically approved in writing by—
   - (i) the Director-General (as defined in [section 2(1)](#DLM314629)), if the Act is this Act; or
   - (ii) the chief executive of the department of State for the time being responsible for the Act's administration, if the Act is an Act that is specified by regulations under [section 165A](#DLM4417036) to be an Act for the purposes of the definition of Ministry-related border management function in [section 41A(1)](#DLM4417002).
@@ -786,6 +789,7 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 <details><summary>Amendment history</summary>
 
 - Section 7F: inserted, on 1 July 2016, by [section 17](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965841) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 7F(2)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -1261,8 +1265,8 @@ An importer of risk goods must—
 
 (1) This section applies to cargo (whether or not all or any of the cargo is goods that are, may be, or are not, risk goods) on a craft if the craft is—
 
-- (a) en route to, or has arrived in, New Zealand (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), from a point outside New Zealand (as so defined); or
-- (b) carrying goods subject to the control of the Customs (as defined in [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) brought in that craft or any other craft from a point outside New Zealand (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996).
+- (a) en route to, or has arrived in, New Zealand (as defined in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018), from a point outside New Zealand (as so defined); or
+- (b) carrying goods subject to the control of Customs (as defined in [section 6](../2018/4-customs-and-excise-act-2018.md#DLM7039191) of the Customs and Excise Act 2018) brought in that craft or any other craft from a point outside New Zealand (as defined in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018).
 
 **Inward cargo report**
 
@@ -1315,6 +1319,8 @@ An importer of risk goods must—
 <details><summary>Amendment history</summary>
 
 - Section 17A: inserted, on 24 June 2014, by [section 6](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965813) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 17A(1)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 17A(1)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -2376,11 +2382,12 @@ compliance with those regulations shall be deemed to be a sufficient compliance 
 
 **Definition for this section**
 
-(4) In this section, **Act** means the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
+(4) In this section, **Act** means the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) or the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
 
 <details><summary>Amendment history</summary>
 
 - Section 35A: inserted, on 18 September 2012, by [section 29](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388236) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 35A(4): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -2624,7 +2631,7 @@ the Director-General may approve the place as a transitional facility for the pu
 (3B) The matters are—
 
 - (a) a serious or repeated failure to comply in the past with a duty imposed by this Act on a facility operator:
-- (b) a conviction for an offence against this Act, the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), or any other enactment that regulates the importation of goods:
+- (b) a conviction for an offence against this Act, the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), or any other enactment that regulates the importation of goods:
 - (c) a conviction in New Zealand or another country for an offence relating to fraud or dishonesty:
 - (d) a conviction in New Zealand or another country for an offence relating to a business of a kind that is regulated under this Act or any other enactment administered by the Ministry and involving—
   - (i) management control in New Zealand or another country:
@@ -2665,6 +2672,7 @@ the Director-General may approve the place as a transitional facility for the pu
 - Section 40(3): replaced, on 18 September 2012, by [section 34(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388241) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 40(3A): inserted, on 18 September 2012, by [section 34(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388241) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 40(3B): inserted, on 18 September 2012, by [section 34(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388241) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 40(3B)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 40(3C): inserted, on 18 September 2012, by [section 34(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388241) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 40(3D): inserted, on 18 September 2012, by [section 34(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388241) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 40(3E): inserted, on 18 September 2012, by [section 34(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388241) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -2855,7 +2863,7 @@ the Director-General may approve the place as a transitional facility for the pu
 **border information**—
 
 - (a) means information—
-  - (i) that is required to be supplied to the Ministry or the Customs by or under this Act or the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or both, for a border protection purpose; or
+  - (i) that is required to be supplied to the Ministry or the Customs by or under this Act or the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), or both, for a border protection purpose; or
   - (ii) that is otherwise lawfully supplied or collected for a border protection purpose; and
 - (b) includes, without limitation, information about—
   - (i) goods, persons, or craft:
@@ -2870,24 +2878,14 @@ the Director-General may approve the place as a transitional facility for the pu
 
 **chief executive** means the chief executive of the Customs
 
-**computer system** means the whole, or any part, of all or any of the 1 or more items described in the following paragraphs (each of which items includes all related input, output, processing, storage, software, or communication facilities, and stored data):
-
-- (a) a computer:
-- (b) 2 or more interconnected computers:
-- (c) any communication links between computers or to remote terminals or another device:
-- (d) 2 or more interconnected computers combined with any communication links between computers or to remote terminals or any other device
-
 **Customs**—
 
 - (a) means the New Zealand Customs Service; and
 - (b) includes the chief executive and any Customs officer
 
-**customs-related border management function** means any function, duty, or power imposed or conferred on the Customs by or under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) that is necessary—
+**customs-related border management function** means any function, duty, or power imposed or conferred on Customs by or under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
-- (a) to achieve the purpose of that Act; or
-- (b) for the administration of that Act
-
-**Joint Border Management System** or **JBMS** has the meaning given in [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Joint Border Management System** or **JBMS** has the meaning given in [section 302(4)](../2018/4-customs-and-excise-act-2018.md#DLM7039652) of the Customs and Excise Act 2018
 
 **Ministry** includes—
 
@@ -2908,22 +2906,20 @@ the Director-General may approve the place as a transitional facility for the pu
   - (v) the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446):
   - (vi) any other Act that is specified by the Governor-General, by Order in Council made under [section 165A](#DLM4417036), to be an Act for the purposes of this definition.
 
-(2) For the purposes of the definition of computer system, a computer is interconnected with another computer if it can be lawfully used to provide access to that other computer—
-
-- (a) with or without access information; and
-- (b) whether or not either or both computers are currently turned on; and
-- (c) whether or not access is currently occurring.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 41A: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
 - Section 41A(1) **biosecurity-related border management function**: repealed, on 24 June 2014, by [section 7(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) **border information** paragraph (a)(i): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 41A(1) **border protection purpose** paragraph (a): amended, on 24 June 2014, by [section 7(2)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
-- Section 41A(1) **computer system**: replaced, on 24 June 2014, by [section 7(3)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
-- Section 41A(1) **Joint Border Management System** or **JBMS**: replaced, on 24 June 2014, by [section 7(4)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) **computer system**: repealed, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 41A(1) **customs-related border management function**: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 41A(1) **Joint Border Management System** or **JBMS**: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 41A(1) **Ministry-related border management function**: inserted, on 24 June 2014, by [section 7(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 41A(1) **Ministry-related border management function** paragraph (c)(i): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
-- Section 41A(2): inserted, on 24 June 2014, by [section 7(5)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(2): repealed, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3035,7 +3031,7 @@ or on a later date by OIC (applies to sections 41B to 41E only) \| This is overr
 (1) The Ministry may—
 
 - (a) collect any border information:
-- (b) store any border information in the JBMS.
+- (b) store any border information in a JBMS.
 
 (2) If the border information is personal information, subsection (1) applies despite anything in [information privacy principle 2 or 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
 
@@ -3044,6 +3040,7 @@ or on a later date by OIC (applies to sections 41B to 41E only) \| This is overr
 <details><summary>Amendment history</summary>
 
 - Section 41G: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 41G(1)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3053,14 +3050,16 @@ or on a later date by OIC (applies to sections 41B to 41E only) \| This is overr
 
 (1) A person must be taken to have complied with a requirement by or under this Act to supply any border information to the Ministry if, instead of to the Ministry, the person supplies the border information to—
 
-- (a) the Customs, for the purposes of, and in accordance with, [section 282J(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
-- (b) an agency appointed under [section 41G(3)](#DLM4417033), for the purposes of, and in accordance with, section 41G(1) of this Act or [section 282J(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (a) the Customs, for the purposes of, and in accordance with, [section 302(1)](../2018/4-customs-and-excise-act-2018.md#DLM7039652) of the Customs and Excise Act 2018:
+- (b) an agency appointed under [section 41G(3)](#DLM4417033), for the purposes of, and in accordance with, section 41G(1) of this Act or [section 302(1)](../2018/4-customs-and-excise-act-2018.md#DLM7039652) of the Customs and Excise Act 2018.
 
 (2) However, subsection (1) does not apply if the Director-General has given the person a written notice requiring the border information to be supplied to the Ministry instead of to the Customs or an agency appointed under [section 41G(3)](#DLM4417033).
 
 <details><summary>Amendment history</summary>
 
 - Section 41H: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 41H(1)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 41H(1)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3068,11 +3067,11 @@ or on a later date by OIC (applies to sections 41B to 41E only) \| This is overr
 
 #### 41I Ministry may access border information
 
-(1) The Ministry may access any border information stored in the JBMS that is needed for, or relevant to, a Ministry-related border management function.
+(1) The Ministry may access any border information stored in a JBMS that is needed for, or relevant to, a Ministry-related border management function.
 
 (2) If the border information is personal information, subsection (1) applies despite anything in [information privacy principle 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
 
-(3) Subsections (1) and (2) apply to any border information stored in the JBMS, whether the border information was or is collected—
+(3) Subsections (1) and (2) apply to any border information stored in a JBMS, whether the border information was or is collected—
 
 - (a) before, on, or after the commencement of this section; or
 - (b) by an agency appointed under [section 41G(3)](#DLM4417033).
@@ -3086,7 +3085,9 @@ or on a later date by OIC (applies to sections 41B to 41E only) \| This is overr
 <details><summary>Amendment history</summary>
 
 - Section 41I: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
+- Section 41I(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 41I(1): amended, on 24 June 2014, by [section 9](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965831) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41I(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -6262,11 +6263,41 @@ The explanatory note of a readiness or response levy order made under [section 1
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2020-07-01
+
+[Biosecurity (Response—Avocado Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/52-biosecurity-responseavocado-levy-order-2019.md#LMS164743)
+
+This order deemed revoked on close of 30 June 2020 unless confirmed prior to that date.
+
 2020-01-01
 
 [Biosecurity (Readiness and Response—Kiwifruit Levy) Amendment Order 2018](../../../secondary-legislation/pco-drafted/2018/119-biosecurity-readiness-and-responsekiwifruit-levy-amendment-order-2018.md#LMS62343)
 
 This order deemed revoked on close of 31 December 2019 unless confirmed prior to that date.
+
+2021-01-01
+
+[Biosecurity (Response—Milksolids Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/181-biosecurity-responsemilksolids-levy-order-2019.md#LMS233594)
+
+This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
+
+2021-01-01
+
+[Biosecurity (Response—Onions Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/242-biosecurity-responseonions-levy-order-2019.md#LMS258906)
+
+This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
+
+2021-01-01
+
+[Biosecurity (Readiness and Response—Summerfruit Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/243-biosecurity-readiness-and-responsesummerfruit-levy-order-2019.md#LMS258347)
+
+This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
+
+2021-01-01
+
+[Biosecurity (Response—Plantation Forestry Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/244-biosecurity-responseplantation-forestry-levy-order-2019.md#LMS259423)
+
+This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -6667,7 +6698,7 @@ An inspector who suspects on reasonable grounds that a person may be in possessi
   - (ii) is liable to be arrested under a warrant issued by a court or a registrar; or
   - (iii) is liable to be prosecuted for an offence punishable by imprisonment; or
   - (iv) has contravened the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
-  - (v) has contravened the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
+  - (v) has contravened the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
   - (vi) has contravened the [Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240); or
   - (vii) has contravened the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); or
   - (viii) has contravened the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
@@ -6694,6 +6725,7 @@ An inspector who suspects on reasonable grounds that a person may be in possessi
 <details><summary>Amendment history</summary>
 
 - Section 107B: inserted, on 18 September 2012, by [section 42](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388409) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 107B(1)(b)(v): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -7033,7 +7065,7 @@ to assist in the exercise of the power.
 
 **Officer to deal with**
 
-- (d) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
+- (d) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
 - (e) [sections 123](94-films-videos-and-publications-classification-act-1993.md#DLM314143) and [124](94-films-videos-and-publications-classification-act-1993.md#DLM314148) of the Films, Videos, and Publications Classification Act 1993:
 - (f) [section 232](../1996/88-fisheries-act-1996.md#DLM398680) or [233](../1996/88-fisheries-act-1996.md#DLM398681) of the Fisheries Act 1996:
 - (g) [section 37](../1981/118-medicines-act-1981.md#DLM55445) or [43](../1981/118-medicines-act-1981.md#DLM55462) of the Medicines Act 1981:
@@ -7059,6 +7091,7 @@ to assist in the exercise of the power.
 <details><summary>Amendment history</summary>
 
 - Section 117A: inserted, on 18 September 2012, by [section 46](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388416) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 117A(2)(d): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -7659,12 +7692,6 @@ The explanatory note of a levy order made under [section 137](#DLM316373) must i
 - (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-2019-07-01
-
-[Biosecurity (System Entry Levy) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md)
-
-This order deemed revoked on close of 30 June 2019 unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -11767,6 +11794,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 3](../2018/27-statutes-amendment-act-2018.md#DLM7227050)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
