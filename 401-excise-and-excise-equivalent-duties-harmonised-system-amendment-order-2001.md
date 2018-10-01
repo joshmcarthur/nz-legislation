@@ -2,6 +2,7 @@
 title: "Excise and Excise-Equivalent Duties (Harmonised System) Amendment Order 2001"
 work: "secondary-legislation/pco-drafted/2001/401"
 number: "SR 2001/401"
+made: "2001-12-17"
 gazetted: "2001-12-19"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2001-12-19"
 
 # Excise and Excise-Equivalent Duties (Harmonised System) Amendment Order 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/401-excise-and-excise-equivalent-duties-harmonised-system-amendment-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/401-excise-and-excise-equivalent-duties-harmonised-system-amendment-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/401-excise-and-excise-equivalent-duties-harmonised-system-amendment-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/401/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/401-excise-and-excise-equivalent-duties-harmonised-system-amendment-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/401-excise-and-excise-equivalent-duties-harmonised-system-amendment-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/401-excise-and-excise-equivalent-duties-harmonised-system-amendment-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/401/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered in the New Zealand Customs Service.
+**Version as at:** 1 October 2018
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This order is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Excise and Excise-Equivalent Duties (Harmonised System) Amendment Order 2001: revoked, on 1 October 2018, pursuant to [section 442](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 PURSUANT to section [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -29,13 +40,13 @@ This order comes into force on 1 January 2002.
 
 <a id="DLM107104"></a>
 
-#### 3 Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) amended
+#### 3 Schedule 3 amended
 
 Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is amended by revoking so much as relates to Excise item numbers 99.75.15C, 99.75.18H, and 99.75.35H (but not including the heading relating to those numbers) and Tariff item numbers 2710.00.18, 2710.00.28, and 2710.00.63 (but not including the heading relating to those numbers), and substituting the Excise item numbers and Tariff item numbers and rates of duty specified in the [Schedule](#DLM107105).
 
 <a id="DLM107105"></a>
 
-## Schedule Amendments to Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (excise and excise-equivalent duties)
+## Schedule Amendments to Schedule 3 of Customs and Excise Act 1996 (excise and excise-equivalent duties)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -72,6 +83,20 @@ This order, which comes into force on 1 January 2002, amends Excise item numbers
 
 As is required by section [78(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), none of the amendments alters duties, or exemptions from duty, under that Act, applicable to goods classified under the items amended.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 19 December 2001.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Excise and Excise-Equivalent Duties (Harmonised System) Amendment Order 2001 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 442](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039956)
