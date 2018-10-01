@@ -10,9 +10,9 @@ gazetted: "2015-11-12"
 
 # Biosecurity (Border Processing Levy) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/259/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/259/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 1 October 2018
 
 Jerry Mateparae, Governor-General
 
@@ -31,7 +31,7 @@ This order is administered by the Ministry for Primary Industries.
 Pursuant to [section 140AA](../../../act/public/1993/95-biosecurity-act-1993.md#DLM6490902) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister for Primary Industries made after consultation in accordance with [section 140AA(4)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM6490902) of the Biosecurity Act 1993.
+- (b) on the recommendation of the Minister for Primary Industries made after consultation in accordance with [section 140AA(4)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM6490902) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622).
 
 **Order**
 
@@ -291,10 +291,16 @@ where—
 
 (4) The following person is responsible for collecting the levy from the travellers who arrive in New Zealand on a craft if neither subclause (2) nor subclause (3) applies:
 
-- (a) any agent in New Zealand of the owner or operator of the craft who, acting under [section 21(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, provides to the Customs any advance notice required under section 21(1)(a) of that Act relating to the craft’s arrival in New Zealand:
+- (a) any agent in New Zealand of the owner or operator of the craft who, acting under [section 12(4)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039203) of the Customs and Excise Act 2018, provides to Customs any advance notice required under section 12(1) of that Act relating to the craft’s arrival in New Zealand:
 - (b) the person in charge of the craft, if paragraph (a) does not apply.
 
 (5) Subclause (4) does not apply if all of the travellers who arrive in New Zealand on the craft are exempt travellers.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(4)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6642096"></a>
 
@@ -466,3 +472,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Biosecurity (Border Processing Levy) Amendment Order 2018](../2018/89-biosecurity-border-processing-levy-amendment-order-2018.md#LMS44405) (LI 2018/89)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
