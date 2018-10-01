@@ -9,15 +9,15 @@ assent: "2009-12-17"
 
 # Cluster Munitions Prohibition Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/68/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/68-cluster-munitions-prohibition-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/68/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 October 2018
 
 **Assent:** 17 December 2009
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -37,7 +37,7 @@ This Act comes into force on a date appointed by the Governor-General by Order i
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Cluster Munitions Prohibition Act 2009 brought into force, on 1 August 2010, by the [Cluster Munitions Prohibition Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/157-cluster-munitions-prohibition-act-commencement-order-2010.md#DLM3004754) (SR 2010/157).
+- Section 2: Cluster Munitions Prohibition Act 2009 brought into force, on 1 August 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/157-cluster-munitions-prohibition-act-commencement-order-2010.md#DLM3004759) of the Cluster Munitions Prohibition Act Commencement Order 2010 (SR 2010/157).
 
 </details>
 
@@ -71,13 +71,13 @@ A person who is exercising a power or discretion under this Act must have regard
 
 **cluster munition** has the meaning given to it by [section 6](#DLM2453500)
 
-**Convention** means the Convention on Cluster Munitions, done at Dublin on 30 May 2008 (a copy of the English text of which is set out in the [Schedule](#DLM2171685)); and includes any amendments to the Convention made in accordance with [Article 13](#DLM2172400) of the Convention that are, or will become, binding on New Zealand from time to time
+**Convention** means the Convention on Cluster Munitions, done at Dublin on 30 May 2008 (a copy of the English text of which is set out in the [Schedule](#DLM2171685)); and includes any amendments to the Convention made in accordance with Article 13 of the Convention that are, or will become, binding on New Zealand from time to time
 
-**Customs officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **dispenser** means a container that is designed to disperse or release explosive bomblets, and is affixed to an aircraft at the time of dispersal or release
 
-**enforcement officer** has the same meaning as in [section 2(1) of the Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228)
+**enforcement officer** has the same meaning as in [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996
 
 **explosive bomblet** means a conventional munition—
 
@@ -124,6 +124,12 @@ A person who is exercising a power or discretion under this Act must have regard
 **unexploded submunition** means an explosive submunition that has been dispersed or released by, or otherwise separated from, a cluster munition and has failed to explode as intended.
 
 (2) Unless the context otherwise requires, terms and expressions used and not defined in this Act but defined in the Convention have the same meaning as in the Convention.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM2453500"></a>
 
@@ -285,9 +291,15 @@ The provisions of this subpart apply, with any necessary modifications, to explo
 
 <a id="DLM2171675"></a>
 
-#### 14 Application of Customs and Excise Act 1996 to import and export of cluster munitions
+#### 14 Application of Customs and Excise Act 2018 to import and export of cluster munitions
 
-The provisions of the Customs and Excise Act 1996 that apply to prohibited imports and prohibited exports (except the penalty for an offence against [section 209(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act) apply to cluster munitions whose importation into and exportation from New Zealand is an offence against [section 10(1)](#DLM2171671) of this Act, as if that importation and exportation were prohibited under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+The provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) that apply to prohibited imports and prohibited exports (except the penalty for an offence against [section 388(1)(a) or (b)](../2018/4-customs-and-excise-act-2018.md#DLM7039857) of that Act) apply to cluster munitions whose importation into and exportation from New Zealand is an offence against [section 10(1)](#DLM2171671) of this Act as if that importation and exportation were prohibited under [subpart 4](../2018/4-customs-and-excise-act-2018.md#DLM7039307) of Part 3 of the Customs and Excise Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM2171676"></a>
 
@@ -392,13 +404,9 @@ The purpose of this subpart is to ensure—
 
 > **cluster munition** has the meaning given to it by section 6 of the Cluster Munitions Prohibition Act 2009
 
-.
-
 (3) [Section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) is amended by inserting the following subparagraph after subparagraph (iv):
 
 > - (iva) an officer as defined by section 7 of the Cluster Munitions Prohibition Act 2009; or
-
-.
 
 (4) [Section 5(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) is amended by adding “or cluster munitions”.
 
@@ -576,10 +584,10 @@ For the purposes of this Convention:
 - (1.) In fulfilling its obligations under this Convention each State Party has the right to seek and receive assistance.
 - (2.) Each State Party in a position to do so shall provide technical, material and financial assistance to States Parties affected by cluster munitions, aimed at the implementation of the obligations of this Convention. Such assistance may be provided, inter alia, through the United Nations system, international, regional or national organizations or institutions, non-governmental organizations or institutions, or on a bilateral basis.
 - (3.) Each State Party undertakes to facilitate and shall have the right to participate in the fullest possible exchange of equipment and scientific and technological information concerning the implementation of this Convention. The States Parties shall not impose undue restrictions on the provision and receipt of clearance and other such equipment and related technological information for humanitarian purposes.
-- (4.) In addition to any obligations it may have pursuant to paragraph 4 of [Article 4](#DLM2171691) of this Convention, each State Party in a position to do so shall provide assistance for clearance and destruction of cluster munition remnants and information concerning various means and technologies related to clearance of cluster munitions, as well as lists of experts, expert agencies or national points of contact on clearance and destruction of cluster munition remnants and related activities.
-- (5.) Each State Party in a position to do so shall provide assistance for the destruction of stockpiled cluster munitions, and shall also provide assistance to identify, assess and prioritize needs and practical measures in terms of marking, risk reduction education, protection of civilians and clearance and destruction as provided in [Article 4](#DLM2171691) of this Convention.
+- (4.) In addition to any obligations it may have pursuant to paragraph 4 of Article 4 of this Convention, each State Party in a position to do so shall provide assistance for clearance and destruction of cluster munition remnants and information concerning various means and technologies related to clearance of cluster munitions, as well as lists of experts, expert agencies or national points of contact on clearance and destruction of cluster munition remnants and related activities.
+- (5.) Each State Party in a position to do so shall provide assistance for the destruction of stockpiled cluster munitions, and shall also provide assistance to identify, assess and prioritize needs and practical measures in terms of marking, risk reduction education, protection of civilians and clearance and destruction as provided in Article 4 of this Convention.
 - (6.) Where, after entry into force of this Convention, cluster munitions have become cluster munition remnants located in areas under the jurisdiction or control of a State Party, each State Party in a position to do so shall urgently provide emergency assistance to the affected State Party.
-- (7.) Each State Party in a position to do so shall provide assistance for the implementation of the obligations referred to in [Article 5](#DLM2171692) of this Convention to adequately provide age- and gender-sensitive assistance, including medical care, rehabilitation and psychological support, as well as provide for social and economic inclusion of cluster munition victims. Such assistance may be provided, inter alia, through the United Nations system, international, regional or national organizations or institutions, the International Committee of the Red Cross, national Red Cross and Red Crescent Societies and their International Federation, non-governmental organizations or on a bilateral basis.
+- (7.) Each State Party in a position to do so shall provide assistance for the implementation of the obligations referred to in Article 5 of this Convention to adequately provide age- and gender-sensitive assistance, including medical care, rehabilitation and psychological support, as well as provide for social and economic inclusion of cluster munition victims. Such assistance may be provided, inter alia, through the United Nations system, international, regional or national organizations or institutions, the International Committee of the Red Cross, national Red Cross and Red Crescent Societies and their International Federation, non-governmental organizations or on a bilateral basis.
 - (8.) Each State Party in a position to do so shall provide assistance to contribute to the economic and social recovery needed as a result of cluster munition use in affected States Parties.
 - (9.) Each State Party in a position to do so may contribute to relevant trust funds in order to facilitate the provision of assistance under this Article.
 - (10.) Each State Party that seeks and receives assistance shall take all appropriate measures in order to facilitate the timely and effective implementation of this Convention, including facilitation of the entry and exit of personnel, materiel and equipment, in a manner consistent with national laws and regulations, taking into consideration international best practices.
@@ -755,13 +763,15 @@ This is a reprint of the Cluster Munitions Prohibition Act 2009 that incorporate
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
