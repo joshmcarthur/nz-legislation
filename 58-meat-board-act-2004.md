@@ -9,9 +9,9 @@ assent: "2004-07-01"
 
 # Meat Board Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/58-meat-board-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/58-meat-board-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/58-meat-board-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/58/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/58-meat-board-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/58-meat-board-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/58-meat-board-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/58/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 October 2018
 
 **Assent:** 1 July 2004
 
@@ -1233,7 +1233,7 @@ may issue a warrant authorising the person named in the warrant to enter and ins
 - (a) in relation to meat products generally; or
 - (b) in relation to livestock or meat products of kinds specified in the request.
 
-(5) Instead of requesting any information under subsection (1), the Board may request it from the person holding office under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as the chief executive of the department of State referred to in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and in that case (notwithstanding any enactment to the contrary) the chief executive may cause to be supplied to the Board such of that information as is available to the chief executive.
+(5) Instead of requesting any information under subsection (1), the Board may request it from the person holding office under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as the chief executive of the department of State referred to in [section 268](../2018/4-customs-and-excise-act-2018.md#DLM7039592) of the Customs and Excise Act 2018; and in that case (notwithstanding any enactment to the contrary) the chief executive may cause to be supplied to the Board such of that information as is available to the chief executive.
 
 (6) The Board may require information under this section, and use the information obtained, only for the purpose of carrying out its function described in [section 8(1)(a)](#DLM301779).
 
@@ -1256,6 +1256,12 @@ may issue a warrant authorising the person named in the warrant to enter and ins
 - (b) must not use any information obtained under this section in any way for gain or reward.
 
 1997 No 105 s 75
+
+<details><summary>Amendment history</summary>
+
+- Section 65(5): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM302061"></a>
 
@@ -1338,11 +1344,11 @@ No authorised person or person carrying out a quota compliance audit who does an
 
 <a id="DLM302066"></a>
 
-#### 70 Customs and Excise Act 1996 to apply to prohibited exports
+#### 70 Customs and Excise Act 2018 to apply to prohibited exports
 
-(1) All the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and any regulations made under that Act, that apply to prohibited exports apply to the export of any meat product in contravention of this Act in all respects as if the export of such meat products were prohibited under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+(1) All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), and any regulations made under that Act, that apply to prohibited exports apply to the export of any meat products in contravention of this Act as if the export of the meat products were prohibited under [subpart 4](../2018/4-customs-and-excise-act-2018.md#DLM7039307) of Part 3 of the Customs and Excise Act 2018.
 
-(2) The penalty for an offence against [section 209(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 in respect of the export of any meat product in contravention of [section 67(1)](#DLM302063) of this Act is—
+(2) The penalty for an offence against [section 388(1)(b)](../2018/4-customs-and-excise-act-2018.md#DLM7039857) of the Customs and Excise Act 2018 in respect of the export of any meat product in contravention of [section 67(1)](#DLM302063) of this Act is—
 
 - (a) in the case of an individual, a fine not exceeding $200,000:
 - (b) in the case of a body corporate, the greater of—
@@ -1353,15 +1359,29 @@ No authorised person or person carrying out a quota compliance audit who does an
 
 2001 No 51 [s 30](../2001/51-dairy-industry-restructuring-act-2001.md#DLM108996)
 
+<details><summary>Amendment history</summary>
+
+- Section 70 heading: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 70(1): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 70(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
 <a id="DLM302067"></a>
 
 #### 71 Strict liability
 
 (1) In any proceedings for an offence under [section 67(1)](#DLM302063), it is not necessary for the prosecution to prove that the defendant intended to commit the offence.
 
-(2) This section does not limit [section 239(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 if proceedings are taken for an offence under that Act.
+(2) This section does not limit [section 429(4)](../2018/4-customs-and-excise-act-2018.md#DLM7039929) of the Customs and Excise Act 2018 if proceedings are taken for an offence under that Act.
 
 2001 No 51 [s 32](../2001/51-dairy-industry-restructuring-act-2001.md#DLM108998)
+
+<details><summary>Amendment history</summary>
+
+- Section 71(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM302068"></a>
 
@@ -1474,7 +1494,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 78 Disclosure of information
 
-(1) The chief executive of the Ministry (or any officer of the Ministry authorised in that behalf) and the Comptroller of Customs (or any officer of Customs authorised in that behalf) may, for the purpose of the administration of this Act or the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), disclose to each other, on request, information on exporters of meat products exported or proposed to be exported.
+(1) The chief executive of the Ministry (or any officer of the Ministry authorised in that behalf) and the Comptroller of Customs (or any officer of Customs authorised in that behalf) may, for the purpose of the administration of this Act or the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), disclose to each other, on request, information on exporters of meat products exported or proposed to be exported.
 
 (2) Information obtained under subsection (1) must not be disclosed except—
 
@@ -1484,6 +1504,12 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 (3) No obligation as to secrecy or other restriction on the disclosure of information imposed by any enactment or otherwise prevents a disclosure under this section.
 
 2001 No 51 [s 42](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109110)
+
+<details><summary>Amendment history</summary>
+
+- Section 78(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM302076"></a>
 
@@ -2236,6 +2262,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
