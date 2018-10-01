@@ -9,15 +9,15 @@ assent: "1996-06-24"
 
 # Chemical Weapons (Prohibition) Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/37/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/37-chemical-weapons-prohibition-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/37/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 October 2018
 
 **Assent:** 24 June 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -35,7 +35,7 @@ An Act to implement in the law of New Zealand the Convention on the Prohibition 
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): Chemical Weapons (Prohibition) Act 1996 brought into force, on 29 April 1997, by the [Chemical Weapons (Prohibition) Act Commencement Order 1997](../../../secondary-legislation/pco-drafted/1997/47-chemical-weapons-prohibition-act-commencement-order-1997.md#DLM228417) (SR 1997/47).
+- Section 1(2): Chemical Weapons (Prohibition) Act 1996 brought into force, on 29 April 1997, by [clause 2](../../../secondary-legislation/pco-drafted/1997/47-chemical-weapons-prohibition-act-commencement-order-1997.md#DLM228422) of the Chemical Weapons (Prohibition) Act Commencement Order 1997 (SR 1997/47).
 
 </details>
 
@@ -172,9 +172,15 @@ Every person commits an offence who intentionally or recklessly uses riot contro
 
 <a id="DLM386888"></a>
 
-#### 11 Application of Customs and Excise Act 1996
+#### 11 Application of Customs and Excise Act 2018
 
-All the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) that apply with respect to prohibited imports and prohibited exports (except the penalty for an offence against [section 209(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act) shall extend and apply with respect to chemicals and precursors whose importation and exportation is prohibited by [section 10](#DLM386887) of this Act, in all respects as if the importation or exportation of the goods were prohibited under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) that apply to prohibited imports and prohibited exports (except the penalty for an offence against [section 388(1)(a) or (b)](../2018/4-customs-and-excise-act-2018.md#DLM7039857) of that Act) apply to chemicals and precursors whose importation and exportation is prohibited by [section 10](#DLM386887) of this Act as if the importation or exportation of the goods were prohibited under [subpart 4](../2018/4-customs-and-excise-act-2018.md#DLM7039307) of Part 3 of the Customs and Excise Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM386889"></a>
 
@@ -3075,13 +3081,15 @@ This is a reprint of the Chemical Weapons (Prohibition) Act 1996 that incorporat
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
