@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Legislation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2018-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 June 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 11 December 2012
 
@@ -46,8 +46,8 @@ This Act is the Legislation Act 2012.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2)(a): subparts 1 and 2 of Part 2, Part 3, section 77(2), (3), (4), (6), and (7), and Schedule 1 (except the item relating to the Biosecurity Act 1993) brought into force, on 5 August 2013, by the [Legislation Act Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/242-legislation-act-commencement-order-2013.md) (SR 2013/242).
-- Section 2(2)(a): the item relating to the Biosecurity Act 1993 in Schedule 1 brought into force, on 1 February 2014, by the [Legislation Act Commencement Order (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/479-legislation-act-commencement-order-no-2-2013.md) (SR 2013/479).
+- Section 2(2)(a): subparts 1 and 2 of Part 2, Part 3, section 77(2), (3), (4), (6), and (7), and Schedule 1 (except the item relating to the Biosecurity Act 1993) brought into force, on 5 August 2013, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/242-legislation-act-commencement-order-2013.md) of the Legislation Act Commencement Order 2013 (SR 2013/242).
+- Section 2(2)(a): the item relating to the Biosecurity Act 1993 in Schedule 1 brought into force, on 1 February 2014, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/479-legislation-act-commencement-order-no-2-2013.md) of the Legislation Act Commencement Order (No 2) 2013 (SR 2013/479).
 
 </details>
 
@@ -1764,7 +1764,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM2998637"></a>
 
-#### [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+#### Accident Compensation Act 2001 (2001 No 49)
 
 [Section 46](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100970): repeal and substitute:
 
@@ -1782,7 +1782,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM2998639"></a>
 
-#### [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) (1997 No 87)
+#### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
 
 [Section 2(3)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414583): repeal and substitute:
 
@@ -1792,7 +1792,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM2998640"></a>
 
-#### [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) (1966 No 51)
+#### Airport Authorities Act 1966 (1966 No 51)
 
 [Section 9(6)(b)](../1966/51-airport-authorities-act-1966.md#DLM380054): repeal and substitute:
 
@@ -1804,7 +1804,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM2998641"></a>
 
-#### [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) (1999 No 93)
+#### Animal Products Act 1999 (1999 No 93)
 
 [Section 4(4)](../1999/93-animal-products-act-1999.md#DLM33515): repeal and substitute:
 
@@ -1826,7 +1826,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM2998643"></a>
 
-#### [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) (1999 No 142)
+#### Animal Welfare Act 1999 (1999 No 142)
 
 [Section 6(7)](../1999/142-animal-welfare-act-1999.md#DLM50292): repeal and substitute:
 
@@ -1850,7 +1850,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM2998645"></a>
 
-#### [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (2009 No 35)
+#### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
 
 [Section 64(6)(b)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140928): repeal and substitute:
 
@@ -1877,7 +1877,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM2998647"></a>
 
-#### [Anti-Personnel Mines Prohibition Act 1998](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17800) (1998 No 111)
+#### Anti-Personnel Mines Prohibition Act 1998 (1998 No 111)
 
 [Section 26(3)](../1998/111-anti-personnel-mines-prohibition-act-1998.md#DLM17875): repeal and substitute:
 
@@ -1885,7 +1885,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM2998648"></a>
 
-#### [Anzac Day Act 1966](../1966/44-anzac-day-act-1966.md#DLM379805) (1966 No 44)
+#### Anzac Day Act 1966 (1966 No 44)
 
 [Section 2(3)](../1966/44-anzac-day-act-1966.md#DLM379811): repeal and substitute:
 
@@ -1893,7 +1893,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM2998649"></a>
 
-#### [Arms Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (1983 No 44)
+#### Arms Act 1983 (1983 No 44)
 
 [Section 4(3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)): repeal and substitute:
 
@@ -1901,7 +1901,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM2998650"></a>
 
-#### [Auckland Regional Amenities Funding Act 2008](../../private/2008/3-auckland-regional-amenities-funding-act-2008.md#DLM1140000) (2008 No 3, Private)
+#### Auckland Regional Amenities Funding Act 2008 (2008 No 3, Private)
 
 [Section 20(5)](../../private/2008/3-auckland-regional-amenities-funding-act-2008.md#DLM1140072): repeal and substitute:
 
@@ -1913,7 +1913,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM4803702"></a>
 
-#### [Auditor Regulation Act 2011](../2011/21-auditor-regulation-act-2011.md#DLM3230554) (2011 No 21)
+#### Auditor Regulation Act 2011 (2011 No 21)
 
 [Section 37(2)](../2011/21-auditor-regulation-act-2011.md#DLM3231470): repeal and substitute:
 
@@ -1924,7 +1924,7 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 <a id="DLM2998651"></a>
 
-#### [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) (1993 No 95)
+#### Biosecurity Act 1993 (1993 No 95)
 
 Replace [section 57(9)](../1993/95-biosecurity-act-1993.md#DLM315375) with:
 
@@ -1990,7 +1990,7 @@ In [section 151](../1993/95-biosecurity-act-1993.md#DLM316707), replace “the R
 
 <a id="DLM2998652"></a>
 
-#### [Broadcasting Act 1989](../1989/25-broadcasting-act-1989.md#DLM155364) (1989 No 25)
+#### Broadcasting Act 1989 (1989 No 25)
 
 [Section 30(5)](../1989/25-broadcasting-act-1989.md#DLM157485): repeal and substitute:
 
@@ -1998,7 +1998,7 @@ In [section 151](../1993/95-biosecurity-act-1993.md#DLM316707), replace “the R
 
 <a id="DLM2998653"></a>
 
-#### [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) (2004 No 72)
+#### Building Act 2004 (2004 No 72)
 
 [Section 362](../2004/72-building-act-2004.md#DLM308693): repeal and substitute:
 
@@ -2022,7 +2022,7 @@ In [section 151](../1993/95-biosecurity-act-1993.md#DLM316707), replace “the R
 
 <a id="DLM2998656"></a>
 
-#### [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) (2002 No 12)
+#### Cadastral Survey Act 2002 (2002 No 12)
 
 [Section 49(4)(b)](../2002/12-cadastral-survey-act-2002.md#DLM142600): repeal and substitute:
 
@@ -2030,7 +2030,7 @@ In [section 151](../1993/95-biosecurity-act-1993.md#DLM316707), replace “the R
 
 <a id="DLM4803704"></a>
 
-#### [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) (2011 No 12)
+#### Canterbury Earthquake Recovery Act 2011 (2011 No 12)
 
 [Section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md): repeal and substitute:
 
@@ -2042,7 +2042,7 @@ In [section 151](../1993/95-biosecurity-act-1993.md#DLM316707), replace “the R
 
 <a id="DLM2998657"></a>
 
-#### [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) (2005 No 39)
+#### Charities Act 2005 (2005 No 39)
 
 [Section 43(5)](../2005/39-charities-act-2005.md#DLM345067): repeal and substitute:
 
@@ -2050,7 +2050,7 @@ In [section 151](../1993/95-biosecurity-act-1993.md#DLM316707), replace “the R
 
 <a id="DLM2998658"></a>
 
-#### [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) (2002 No 17)
+#### Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17)
 
 [Section 42](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144878): repeal and substitute:
 
@@ -2060,7 +2060,7 @@ In [section 151](../1993/95-biosecurity-act-1993.md#DLM316707), replace “the R
 
 <a id="DLM2998660"></a>
 
-#### [Chemical Weapons (Prohibition) Act 1996](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM386863) (1996 No 37)
+#### Chemical Weapons (Prohibition) Act 1996 (1996 No 37)
 
 [Section 29(3)](../1996/37-chemical-weapons-prohibition-act-1996.md#DLM388314): repeal and substitute:
 
@@ -2068,7 +2068,7 @@ In [section 151](../1993/95-biosecurity-act-1993.md#DLM316707), replace “the R
 
 <a id="DLM2998661"></a>
 
-#### [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (1990 No 98)
+#### Civil Aviation Act 1990 (1990 No 98)
 
 [Section 28(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md): repeal and substitute:
 
@@ -2112,7 +2112,7 @@ Section 36(8): replace “section 4 of the Regulations (Disallowance) Act 1989�
 
 <a id="DLM2998662"></a>
 
-#### [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) (2002 No 33)
+#### Civil Defence Emergency Management Act 2002 (2002 No 33)
 
 [Section 39(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md): repeal and substitute:
 
@@ -2167,7 +2167,7 @@ Section 36(8): replace “section 4 of the Regulations (Disallowance) Act 1989�
 
 <a id="DLM2998666"></a>
 
-#### [Civil List Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) (1979 No 33)
+#### Civil List Act 1979 (1979 No 33)
 
 [Section 20A(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md): repeal and substitute:
 
@@ -2179,7 +2179,7 @@ Section 36(8): replace “section 4 of the Regulations (Disallowance) Act 1989�
 
 <a id="DLM2998667"></a>
 
-#### [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) (2002 No 40)
+#### Climate Change Response Act 2002 (2002 No 40)
 
 [Section 70(4)](../2002/40-climate-change-response-act-2002.md#DLM1662617) (as substituted by [section 32](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381685) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009): repeal and substitute:
 
@@ -2211,7 +2211,7 @@ Section 36(8): replace “section 4 of the Regulations (Disallowance) Act 1989�
 
 <a id="DLM2998669"></a>
 
-#### [Cluster Munitions Prohibition Act 2009](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171607) (2009 No 68)
+#### Cluster Munitions Prohibition Act 2009 (2009 No 68)
 
 [Section 15(4)](../2009/68-cluster-munitions-prohibition-act-2009.md#DLM2171676): repeal and substitute:
 
@@ -2219,7 +2219,7 @@ Section 36(8): replace “section 4 of the Regulations (Disallowance) Act 1989�
 
 <a id="DLM2998670"></a>
 
-#### [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) (1986 No 5)
+#### Commerce Act 1986 (1986 No 5)
 
 [Section 52N(6)](../1986/5-commerce-act-1986.md#DLM1685451): repeal and substitute:
 
@@ -2247,13 +2247,13 @@ Section 36(8): replace “section 4 of the Regulations (Disallowance) Act 1989�
 
 <a id="DLM2998672"></a>
 
-#### [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) (1908 No 25)
+#### Commissions of Inquiry Act 1908 (1908 No 25)
 
 [Section 2](../1908/25-commissions-of-inquiry-act-1908.md#DLM139140): insert “published in the *Gazette*” after “Order in Council”.
 
 <a id="DLM2998673"></a>
 
-#### [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) (1990 No 127)
+#### Commodity Levies Act 1990 (1990 No 127)
 
 [Section 2(4)](../1990/127-commodity-levies-act-1990.md#DLM226679): repeal and substitute:
 
@@ -2265,7 +2265,7 @@ Section 36(8): replace “section 4 of the Regulations (Disallowance) Act 1989�
 
 <a id="DLM2998674"></a>
 
-#### [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (1987 No 65)
+#### Conservation Act 1987 (1987 No 65)
 
 [Section 48A(2B)](../1987/65-conservation-act-1987.md#DLM106694): repeal and substitute:
 
@@ -2273,7 +2273,7 @@ Section 36(8): replace “section 4 of the Regulations (Disallowance) Act 1989�
 
 <a id="DLM2998675"></a>
 
-#### [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) (1994 No 143)
+#### Copyright Act 1994 (1994 No 143)
 
 Paragraph (b) of the definition of **Crown** in [section 2(1)](../1994/143-copyright-act-1994.md#DLM345639): omit “and an Office of Parliament” and substitute “an Office of Parliament, and the Parliamentary Counsel Office”.
 
@@ -2289,7 +2289,7 @@ Definition of **regulations** in [section 2(1)](../1994/143-copyright-act-1994.m
 
 <a id="DLM2998682"></a>
 
-#### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43)
+#### Crimes Act 1961 (1961 No 43)
 
 [Section 406](../1961/43-crimes-act-1961.md#DLM332183): add as subsection (2):
 
@@ -2297,7 +2297,7 @@ Definition of **regulations** in [section 2(1)](../1994/143-copyright-act-1994.m
 
 <a id="DLM2998683"></a>
 
-#### [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) (1995 No 55)
+#### Criminal Investigations (Bodily Samples) Act 1995 (1995 No 55)
 
 [Section 4B(2)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369031): repeal and substitute:
 
@@ -2305,7 +2305,7 @@ Definition of **regulations** in [section 2(1)](../1994/143-copyright-act-1994.m
 
 <a id="DLM2998684"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 [Section 174(5)](../2004/115-crown-entities-act-2004.md#DLM330581): repeal and substitute:
 
@@ -2313,13 +2313,13 @@ Definition of **regulations** in [section 2(1)](../1994/143-copyright-act-1994.m
 
 <a id="DLM4803706"></a>
 
-#### [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) (1991 No 70)
+#### Crown Minerals Act 1991 (1991 No 70)
 
 *Item repealed.*
 
 <a id="DLM4803707"></a>
 
-#### [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) (1998 No 65)
+#### Crown Pastoral Land Act 1998 (1998 No 65)
 
 [Section 23O(4)](../1998/65-crown-pastoral-land-act-1998.md#DLM4592579): repeal and substitute:
 
@@ -2327,7 +2327,7 @@ Definition of **regulations** in [section 2(1)](../1994/143-copyright-act-1994.m
 
 <a id="DLM2998685"></a>
 
-#### [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (1996 No 27)
+#### Customs and Excise Act 1996 (1996 No 27)
 
 [Section 76C(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md): omit “section 9 of the Acts and Regulations Publication Act 1989” and substitute “section 7 of the Legislation Act 2012”.
 
@@ -2362,7 +2362,7 @@ Definition of **regulations** in [section 2(1)](../1994/143-copyright-act-1994.m
 
 <a id="DLM4803709"></a>
 
-#### [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750) (2001 No 51)
+#### Dairy Industry Restructuring Act 2001 (2001 No 51)
 
 [Section 148(6)(c)](../2001/51-dairy-industry-restructuring-act-2001.md#DLM109560): replace “section 16 of the Acts and Regulations Publication Act 1989” with “section 15 of the Legislation Act 2012”.
 
@@ -2380,7 +2380,7 @@ Clause 8 of [Schedule 5E](../2001/51-dairy-industry-restructuring-act-2001.md#DL
 
 <a id="DLM2998687"></a>
 
-#### [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) (1947 No 16)
+#### District Courts Act 1947 (1947 No 16)
 
 [Section 11G(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md): repeal and substitute:
 
@@ -2388,7 +2388,7 @@ Clause 8 of [Schedule 5E](../2001/51-dairy-industry-restructuring-act-2001.md#DL
 
 <a id="DLM2998688"></a>
 
-#### [Dog Control Act 1996](../1996/13-dog-control-act-1996.md#DLM374409) (1996 No 13)
+#### Dog Control Act 1996 (1996 No 13)
 
 [Section 35B(6)](../1996/13-dog-control-act-1996.md#DLM375148): repeal and substitute:
 
@@ -2400,7 +2400,7 @@ Clause 8 of [Schedule 5E](../2001/51-dairy-industry-restructuring-act-2001.md#DL
 
 <a id="DLM2998689"></a>
 
-#### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+#### Education Act 1989 (1989 No 80)
 
 [Section 18AA(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): repeal and substitute:
 
@@ -2436,13 +2436,13 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998691"></a>
 
-#### [Education Lands Act 1949](../1949/24-education-lands-act-1949.md#DLM257454) (1949 No 24)
+#### Education Lands Act 1949 (1949 No 24)
 
 [Section 15(5)](../1949/24-education-lands-act-1949.md#DLM258268): omit “gazetted” and substitute “published in the *Gazette*”.
 
 <a id="DLM2998692"></a>
 
-#### [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) (1993 No 87)
+#### Electoral Act 1993 (1993 No 87)
 
 [Section 104(2)(a)](../1993/87-electoral-act-1993.md#DLM309140): insert “published in the *Gazette*” after “Order in Council”.
 
@@ -2450,7 +2450,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM4803711"></a>
 
-#### [Electoral (Administration) Amendment Act 2011](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367601) (2011 No 57)
+#### Electoral (Administration) Amendment Act 2011 (2011 No 57)
 
 [Section 48(3)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367672): repeal and substitute:
 
@@ -2458,7 +2458,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998693"></a>
 
-#### [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) (1992 No 122)
+#### Electricity Act 1992 (1992 No 122)
 
 [Section 75(4)](../1992/122-electricity-act-1992.md#DLM282868): repeal and substitute:
 
@@ -2474,7 +2474,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM4803712"></a>
 
-#### [Electricity Industry Act 2010](../2010/116-electricity-industry-act-2010.md#DLM2634200) (2010 No 116)
+#### Electricity Industry Act 2010 (2010 No 116)
 
 [Section 33(1)](../2010/116-electricity-industry-act-2010.md#DLM2634365): repeal and substitute:
 
@@ -2500,7 +2500,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998695"></a>
 
-#### [Energy Resources Levy Act 1976](../1976/71-energy-resources-levy-act-1976.md#DLM439694) (1976 No 71)
+#### Energy Resources Levy Act 1976 (1976 No 71)
 
 [Section 5(2)](../1976/71-energy-resources-levy-act-1976.md#DLM439852): repeal and substitute:
 
@@ -2511,7 +2511,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998696"></a>
 
-#### [Epidemic Preparedness Act 2006](../2006/85-epidemic-preparedness-act-2006.md#DLM404458) (2006 No 85)
+#### Epidemic Preparedness Act 2006 (2006 No 85)
 
 [Section 21(4)](../2006/85-epidemic-preparedness-act-2006.md#DLM404602): omit “section 4 of the Acts and Regulations Publication Act 1989” and substitute “the Legislation Act 2012”.
 
@@ -2526,7 +2526,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998698"></a>
 
-#### [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) (1999 No 55)
+#### Extradition Act 1999 (1999 No 55)
 
 [Section 15(4)](../1999/55-extradition-act-1999.md#DLM26205): repeal and substitute:
 
@@ -2542,13 +2542,13 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998699"></a>
 
-#### [Finance Act (No 2) 1990](../1990/73-finance-act-no-2-1990.md#DLM214112) (1990 No 73)
+#### Finance Act (No 2) 1990 (1990 No 73)
 
 [Section 4](../1990/73-finance-act-no-2-1990.md#DLM214135): insert “published in the *Gazette*” after “Order in Council”.
 
 <a id="DLM2998700"></a>
 
-#### [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (2008 No 91)
+#### Financial Advisers Act 2008 (2008 No 91)
 
 [Section 94(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md): repeal and substitute:
 
@@ -2563,7 +2563,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998703"></a>
 
-#### [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) (1993 No 106)
+#### Financial Reporting Act 1993 (1993 No 106)
 
 [Section 4B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md): omit “, by notice in the *Gazette*,”.
 
@@ -2604,7 +2604,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998706"></a>
 
-#### [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) (1975 No 42)
+#### Fire Service Act 1975 (1975 No 42)
 
 [Section 48(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md): repeal and substitute:
 
@@ -2616,7 +2616,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998707"></a>
 
-#### [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) (1996 No 88)
+#### Fisheries Act 1996 (1996 No 88)
 
 [Section 299A(2)](../1996/88-fisheries-act-1996.md#DLM399921): repeal and substitute:
 
@@ -2635,7 +2635,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998708"></a>
 
-#### [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) (1981 No 45)
+#### Food Act 1981 (1981 No 45)
 
 [Section 11I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md): repeal and substitute:
 
@@ -2645,7 +2645,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998711"></a>
 
-#### [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) (1949 No 19)
+#### Forests Act 1949 (1949 No 19)
 
 [Section 67ZM(2)](../1949/19-forests-act-1949.md#DLM257145): repeal and substitute:
 
@@ -2655,7 +2655,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998712"></a>
 
-#### [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) (2003 No 51)
+#### Gambling Act 2003 (2003 No 51)
 
 [Section 21(2)](../2003/51-gambling-act-2003.md#DLM208247): repeal and substitute:
 
@@ -2691,7 +2691,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998713"></a>
 
-#### [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) (1992 No 124)
+#### Gas Act 1992 (1992 No 124)
 
 [Section 43Q(2)(c)(ii)](../1992/124-gas-act-1992.md#DLM285981): replace “Acts and Regulations Publication Act 1989” with “Legislation Act 2012”.
 
@@ -2701,13 +2701,13 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998714"></a>
 
-#### [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) (1985 No 141)
+#### Goods and Services Tax Act 1985 (1985 No 141)
 
 [Section 78(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM85298): insert “or by any legislative instrument (within the meaning of the Legislation Act 2012)” after “pursuant to, any Act”.
 
 <a id="DLM4803714"></a>
 
-#### [Governor-General Act 2010](../2010/122-governor-general-act-2010.md#DLM2999100) (2010 No 122)
+#### Governor-General Act 2010 (2010 No 122)
 
 [Section 5(5)](../2010/122-governor-general-act-2010.md#DLM2999122): repeal and substitute:
 
@@ -2723,7 +2723,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998715"></a>
 
-#### [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (1996 No 30)
+#### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
 [Section 49B(2)(b)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384019): repeal and substitute:
 
@@ -2749,7 +2749,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998717"></a>
 
-#### [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) (1956 No 65)
+#### Health Act 1956 (1956 No 65)
 
 [Section 69O(5)](../1956/65-health-act-1956.md#DLM1410272): repeal and substitute:
 
@@ -2783,7 +2783,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998718"></a>
 
-#### [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) (2001 No 93)
+#### Health and Disability Services (Safety) Act 2001 (2001 No 93)
 
 [Section 16(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120548): repeal and substitute:
 
@@ -2791,7 +2791,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998719"></a>
 
-#### [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) (2003 No 48)
+#### Health Practitioners Competence Assurance Act 2003 (2003 No 48)
 
 [Section 9(7)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203382): repeal and substitute:
 
@@ -2817,7 +2817,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998721"></a>
 
-#### [Health Sector (Transfers) Act 1993](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294914) (1993 No 23)
+#### Health Sector (Transfers) Act 1993 (1993 No 23)
 
 [Section 5(6)(b)](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294994): repeal and substitute:
 
@@ -2825,7 +2825,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998722"></a>
 
-#### [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) (1992 No 76)
+#### Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76)
 
 [Section 24(3)](../1992/76-housing-restructuring-act-1992.md#DLM269628): repeal and substitute:
 
@@ -2835,7 +2835,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998724"></a>
 
-#### [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) (2009 No 51)
+#### Immigration Act 2009 (2009 No 51)
 
 [Section 22(8)(b)](../2009/51-immigration-act-2009.md#DLM1440613): repeal and substitute:
 
@@ -2855,7 +2855,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998725"></a>
 
-#### [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944) (2007 No 15)
+#### Immigration Advisers Licensing Act 2007 (2007 No 15)
 
 [Section 39](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407344): repeal and substitute:
 
@@ -2865,7 +2865,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998727"></a>
 
-#### [Imperial Laws Application Act 1988](../1988/112-imperial-laws-application-act-1988.md#DLM135073) (1988 No 112)
+#### Imperial Laws Application Act 1988 (1988 No 112)
 
 [Section 3(7)](../1988/112-imperial-laws-application-act-1988.md#DLM135084): repeal and substitute:
 
@@ -2873,7 +2873,7 @@ New section 319AA: insert after [section 319](https://github.com/joshmcarthur/nz
 
 <a id="DLM2998728"></a>
 
-#### [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) (1908 No 212)
+#### Incorporated Societies Act 1908 (1908 No 212)
 
 Definition of **regulations** in section 3: repeal.
 
@@ -2883,7 +2883,7 @@ Definition of **regulations** in section 3: repeal.
 
 <a id="DLM2998730"></a>
 
-#### [Industry Training Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) (1992 No 55)
+#### Industry Training Act 1992 (1992 No 55)
 
 [Section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md): repeal and substitute:
 
@@ -2895,7 +2895,7 @@ Definition of **regulations** in section 3: repeal.
 
 <a id="DLM2998731"></a>
 
-#### [Inspector-General of Intelligence and Security Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) (1996 No 47)
+#### Inspector-General of Intelligence and Security Act 1996 (1996 No 47)
 
 [Section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md): repeal and substitute:
 
@@ -2905,7 +2905,7 @@ Definition of **regulations** in section 3: repeal.
 
 <a id="DLM4803717"></a>
 
-#### [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100) (2010 No 111)
+#### Insurance (Prudential Supervision) Act 2010 (2010 No 111)
 
 [Section 232(8) and (9)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478606): repeal and substitute:
 
@@ -2934,7 +2934,7 @@ Definition of **regulations** in section 3: repeal.
 
 <a id="DLM2998735"></a>
 
-#### [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577) (2003 No 116)
+#### Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 (2003 No 116)
 
 [Section 148(3)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM226203): repeal and substitute:
 
@@ -2942,7 +2942,7 @@ Definition of **regulations** in section 3: repeal.
 
 <a id="DLM2998736"></a>
 
-#### [Intelligence and Security Committee Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md) (1996 No 46)
+#### Intelligence and Security Committee Act 1996 (1996 No 46)
 
 [Section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md): repeal and substitute:
 
@@ -2950,7 +2950,7 @@ Definition of **regulations** in section 3: repeal.
 
 <a id="DLM2998737"></a>
 
-#### [International War Crimes Tribunal Act 1995](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365015) (1995 No 27)
+#### International War Crimes Tribunal Act 1995 (1995 No 27)
 
 [Section 61(3)](../1995/27-international-war-crimes-tribunals-act-1995.md#DLM365949): repeal and substitute:
 
@@ -2958,13 +2958,13 @@ Definition of **regulations** in section 3: repeal.
 
 <a id="DLM2998740"></a>
 
-#### [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (2006 No 40)
+#### KiwiSaver Act 2006 (2006 No 40)
 
 [Section 65(4)](../2006/40-kiwisaver-act-2006.md#DLM379039): omit “laid before the House of Representatives pursuant to the Regulations (Disallowance) Act 1989” and substitute “presented to the House of Representatives under [section 41](../2006/40-kiwisaver-act-2006.md#DLM378883) of the Legislation Act 2012”.
 
 <a id="DLM2998741"></a>
 
-#### [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (1998 No 110)
+#### Land Transport Act 1998 (1998 No 110)
 
 [Section 2(2)](../1998/110-land-transport-act-1998.md#DLM433619): omit “regulation for the purposes of the Acts and Regulations Publication Act 1989” and substitute “legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012”.
 
@@ -2993,7 +2993,7 @@ Definition of **regulations** in section 3: repeal.
 
 <a id="DLM2998742"></a>
 
-#### [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (2003 No 118)
+#### Land Transport Management Act 2003 (2003 No 118)
 
 [Section 46(4)](../2003/118-land-transport-management-act-2003.md#DLM227550): repeal and substitute:
 
@@ -3011,7 +3011,7 @@ Definition of **regulations** in section 3: repeal.
 
 <a id="DLM2998744"></a>
 
-#### [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) (2006 No 1)
+#### Lawyers and Conveyancers Act 2006 (2006 No 1)
 
 Section 72: repeal and substitute:
 
@@ -3033,7 +3033,7 @@ Section 72: repeal and substitute:
 
 <a id="DLM2998748"></a>
 
-#### [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (2002 No 84)
+#### Local Government Act 2002 (2002 No 84)
 
 New section 259I: replace [section 259I](../2002/84-local-government-act-2002.md#DLM4926341) with:
 
@@ -3060,7 +3060,7 @@ New section 259I: replace [section 259I](../2002/84-local-government-act-2002.md
 
 <a id="DLM4803720"></a>
 
-#### [Local Government (Auckland Transitional Provisions) Act 2010](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016606) (2010 No 37)
+#### Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37)
 
 [Section 4](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016612): repeal and substitute:
 
@@ -3070,7 +3070,7 @@ New section 259I: replace [section 259I](../2002/84-local-government-act-2002.md
 
 <a id="DLM2998751"></a>
 
-#### [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) (1987 No 174)
+#### Local Government Official Information and Meetings Act 1987 (1987 No 174)
 
 Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122247): repeal and substitute:
 
@@ -3082,7 +3082,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM2998753"></a>
 
-#### [Major Events Management Act 2007](../2007/35-major-events-management-act-2007.md#DLM411986) (2007 No 35)
+#### Major Events Management Act 2007 (2007 No 35)
 
 [Section 81](../2007/35-major-events-management-act-2007.md#DLM413253): repeal and substitute:
 
@@ -3097,7 +3097,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM2998755"></a>
 
-#### [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202921) (1926 No 64)
+#### Maori Land Amendment and Maori Land Claims Adjustment Act 1926 (1926 No 64)
 
 [Section 14(12)](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702): repeal and substitute:
 
@@ -3105,7 +3105,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM4803722"></a>
 
-#### [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) (2011 No 3)
+#### Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3)
 
 [Section 12(4)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213283): repeal and substitute:
 
@@ -3113,7 +3113,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM2998756"></a>
 
-#### [Maritime Security Act 2004](../2004/16-maritime-security-act-2004.md#DLM241098) (2004 No 16)
+#### Maritime Security Act 2004 (2004 No 16)
 
 [Section 49(4)](../2004/16-maritime-security-act-2004.md#DLM241845): repeal and substitute:
 
@@ -3125,7 +3125,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM2998757"></a>
 
-#### [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) (1994 No 104)
+#### Maritime Transport Act 1994 (1994 No 104)
 
 [Section 451(6)](../1994/104-maritime-transport-act-1994.md#DLM338870): repeal and substitute:
 
@@ -3133,7 +3133,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM2998758"></a>
 
-#### [Meat Board Act 2004](../2004/58-meat-board-act-2004.md#DLM301706) (2004 No 58)
+#### Meat Board Act 2004 (2004 No 58)
 
 [Section 36(7)](../2004/58-meat-board-act-2004.md#DLM302017): repeal and substitute:
 
@@ -3145,7 +3145,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM2998759"></a>
 
-#### [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) (1981 No 118)
+#### Medicines Act 1981 (1981 No 118)
 
 [Section 2(3)](../1981/118-medicines-act-1981.md#DLM53795): repeal and substitute:
 
@@ -3160,13 +3160,13 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM2998760"></a>
 
-#### [Military Decorations and Distinctive Badges Act 1918](../1918/3-military-decorations-and-distinctive-badges-act-1918.md#DLM190099) (1918 No 3)
+#### Military Decorations and Distinctive Badges Act 1918 (1918 No 3)
 
 [Section 4(1)](../1918/3-military-decorations-and-distinctive-badges-act-1918.md#DLM190409): omit “gazetted” and substitute “published in the *Gazette*”.
 
 <a id="DLM2998762"></a>
 
-#### [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) (1975 No 116)
+#### Misuse of Drugs Act 1975 (1975 No 116)
 
 [Section 4(3)](../1975/116-misuse-of-drugs-act-1975.md#DLM436192): repeal and substitute:
 
@@ -3196,7 +3196,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM2998763"></a>
 
-#### [Misuse of Drugs Amendment Act 2005](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356223) (2005 No 81)
+#### Misuse of Drugs Amendment Act 2005 (2005 No 81)
 
 [Section 33(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356807): repeal and substitute:
 
@@ -3204,7 +3204,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM2998764"></a>
 
-#### [Modern Apprenticeship Training Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) (2000 No 94)
+#### Modern Apprenticeship Training Act 2000 (2000 No 94)
 
 [Section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md): repeal and substitute:
 
@@ -3214,7 +3214,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM4803723"></a>
 
-#### [National Animal Identification and Tracing Act 2012](2-national-animal-identification-and-tracing-act-2012.md#DLM3430202) (2012 No 2)
+#### National Animal Identification and Tracing Act 2012 (2012 No 2)
 
 [Section 64(1)(c)](2-national-animal-identification-and-tracing-act-2012.md#DLM3430558): omit “section 5 of the Regulations (Disallowance) Act 1989” and substitute “section 42 of the Legislation Act 2012”.
 
@@ -3242,7 +3242,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM2998766"></a>
 
-#### [National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM191961) (2003 No 19)
+#### National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19)
 
 [Section 35](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192261): repeal and substitute:
 
@@ -3252,7 +3252,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 <a id="DLM2998768"></a>
 
-#### [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) (1980 No 66)
+#### National Parks Act 1980 (1980 No 66)
 
 New section 12A: insert after [section 12](../1980/66-national-parks-act-1980.md#DLM37918):
 
@@ -3262,7 +3262,7 @@ New section 12A: insert after [section 12](../1980/66-national-parks-act-1980.md
 
 <a id="DLM2998770"></a>
 
-#### [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563) (1990 No 126)
+#### National Provident Fund Restructuring Act 1990 (1990 No 126)
 
 [Section 9(3)(b)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225870): repeal and substitute:
 
@@ -3278,7 +3278,7 @@ New section 12A: insert after [section 12](../1980/66-national-parks-act-1980.md
 
 <a id="DLM2998771"></a>
 
-#### [National Provident Fund Restructuring Amendment Act 1997](../1997/83-national-provident-fund-restructuring-amendment-act-1997.md#DLM413617) (1997 No 83)
+#### National Provident Fund Restructuring Amendment Act 1997 (1997 No 83)
 
 [Section 21(4)](../1997/83-national-provident-fund-restructuring-amendment-act-1997.md#DLM413673): repeal and substitute:
 
@@ -3290,7 +3290,7 @@ New section 12A: insert after [section 12](../1980/66-national-parks-act-1980.md
 
 <a id="DLM2998772"></a>
 
-#### [New Zealand Horticulture Export Authority Act 1987](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117371) (1987 No 93)
+#### New Zealand Horticulture Export Authority Act 1987 (1987 No 93)
 
 [Section 3](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM117719): repeal and substitute:
 
@@ -3300,7 +3300,7 @@ New section 12A: insert after [section 12](../1980/66-national-parks-act-1980.md
 
 <a id="DLM4803725"></a>
 
-#### [New Zealand Institute of Chartered Accountants Act 1996](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363) (1996 No 39)
+#### New Zealand Institute of Chartered Accountants Act 1996 (1996 No 39)
 
 [Section 8](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391407): repeal and substitute:
 
@@ -3314,7 +3314,7 @@ New section 12A: insert after [section 12](../1980/66-national-parks-act-1980.md
 
 <a id="DLM2998774"></a>
 
-#### [New Zealand Stock Exchange Restructuring Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) (2002 No 1, Private)
+#### New Zealand Stock Exchange Restructuring Act 2002 (2002 No 1, Private)
 
 [Section 11(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md): repeal and substitute:
 
@@ -3326,7 +3326,7 @@ New section 12A: insert after [section 12](../1980/66-national-parks-act-1980.md
 
 <a id="DLM4803727"></a>
 
-#### [Ngāti Manawa Claims Settlement Act 2012](27-ngati-manawa-claims-settlement-act-2012.md#DLM3276800) (2012 No 27)
+#### Ngāti Manawa Claims Settlement Act 2012 (2012 No 27)
 
 Section 28(2): repeal and substitute:
 
@@ -3337,7 +3337,7 @@ Section 28(2): repeal and substitute:
 
 <a id="DLM2998775"></a>
 
-#### [Nuclear-Test-Ban Act 1999](../1999/10-nuclear-test-ban-act-1999.md#DLM19381) (1999 No 10)
+#### Nuclear-Test-Ban Act 1999 (1999 No 10)
 
 [Section 22(3)](../1999/10-nuclear-test-ban-act-1999.md#DLM20134): repeal and substitute:
 
@@ -3345,7 +3345,7 @@ Section 28(2): repeal and substitute:
 
 <a id="DLM2998776"></a>
 
-#### [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (1982 No 156)
+#### Official Information Act 1982 (1982 No 156)
 
 Paragraph (b) of the definition of **enactment** in [section 2(1)](../1982/156-official-information-act-1982.md#DLM64790): repeal and substitute:
 
@@ -3357,7 +3357,7 @@ Paragraph (b) of the definition of **enactment** in [section 2(1)](../1982/156-o
 
 <a id="DLM2998778"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 [Section 15(3)](../1975/9-ombudsmen-act-1975.md#DLM431127): repeal and substitute:
 
@@ -3369,7 +3369,7 @@ Paragraph (b) of the definition of **enactment** in [section 2(1)](../1982/156-o
 
 <a id="DLM2998779"></a>
 
-#### [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) (1987 No 129)
+#### Parental Leave and Employment Protection Act 1987 (1987 No 129)
 
 [Section 2AB(3)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120414): repeal and substitute:
 
@@ -3377,7 +3377,7 @@ Paragraph (b) of the definition of **enactment** in [section 2(1)](../1982/156-o
 
 <a id="DLM2998780"></a>
 
-#### [Parliamentary Service Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) (2000 No 17)
+#### Parliamentary Service Act 2000 (2000 No 17)
 
 [Section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md): repeal and substitute:
 
@@ -3385,7 +3385,7 @@ Paragraph (b) of the definition of **enactment** in [section 2(1)](../1982/156-o
 
 <a id="DLM2998781"></a>
 
-#### [Petroleum Demand Restraint Act 1981](../1981/12-petroleum-demand-restraint-act-1981.md#DLM43598) (1981 No 12)
+#### Petroleum Demand Restraint Act 1981 (1981 No 12)
 
 [Section 12](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44047): repeal and substitute:
 
@@ -3395,7 +3395,7 @@ Paragraph (b) of the definition of **enactment** in [section 2(1)](../1982/156-o
 
 <a id="DLM2998783"></a>
 
-#### [Plumbers, Gasfitters, and Drainlayers Act 2006](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM396777) (2006 No 74)
+#### Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74)
 
 [Section 12(4)](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397084): repeal and substitute:
 
@@ -3415,7 +3415,7 @@ Paragraph (b) of the definition of **enactment** in [section 2(1)](../1982/156-o
 
 <a id="DLM2998784"></a>
 
-#### [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100) (2008 No 72)
+#### Policing Act 2008 (2008 No 72)
 
 [Section 27(2)](../2008/72-policing-act-2008.md#DLM1102211): repeal and substitute:
 
@@ -3423,7 +3423,7 @@ Paragraph (b) of the definition of **enactment** in [section 2(1)](../1982/156-o
 
 <a id="DLM2998785"></a>
 
-#### [Port Companies Act 1988](../1988/91-port-companies-act-1988.md#DLM131682) (1988 No 91)
+#### Port Companies Act 1988 (1988 No 91)
 
 [Section 14](../1988/91-port-companies-act-1988.md#DLM132157): add:
 
@@ -3431,7 +3431,7 @@ Paragraph (b) of the definition of **enactment** in [section 2(1)](../1982/156-o
 
 <a id="DLM2998786"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 Paragraph (b) of the definition of **enactment** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): repeal and substitute:
 
@@ -3447,7 +3447,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998789"></a>
 
-#### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
+#### Public Finance Act 1989 (1989 No 44)
 
 [Section 80A(6)](../1989/44-public-finance-act-1989.md#DLM163153): repeal and substitute:
 
@@ -3455,7 +3455,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998790"></a>
 
-#### [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) (2008 No 87)
+#### Public Transport Management Act 2008 (2008 No 87)
 
 [Section 13(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md): repeal and substitute:
 
@@ -3463,7 +3463,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998791"></a>
 
-#### [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) (2003 No 3)
+#### Racing Act 2003 (2003 No 3)
 
 [Section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md): repeal and substitute:
 
@@ -3479,7 +3479,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM4803728"></a>
 
-#### [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) (1989 No 148)
+#### Radiocommunications Act 1989 (1989 No 148)
 
 [Clause 6](../1989/148-radiocommunications-act-1989.md#DLM1460713) of Schedule 8: repeal and substitute:
 
@@ -3495,7 +3495,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998792"></a>
 
-#### [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) (2005 No 37)
+#### Railways Act 2005 (2005 No 37)
 
 [Section 54(5)](../2005/37-railways-act-2005.md#DLM342633): repeal and substitute:
 
@@ -3507,7 +3507,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998793"></a>
 
-#### [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) (1998 No 69)
+#### Rating Valuations Act 1998 (1998 No 69)
 
 [Section 5(6)](../1998/69-rating-valuations-act-1998.md#DLM427492): repeal and substitute:
 
@@ -3515,7 +3515,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998794"></a>
 
-#### [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) (2008 No 66)
+#### Real Estate Agents Act 2008 (2008 No 66)
 
 [Section 19(2)](../2008/66-real-estate-agents-act-2008.md#DLM1151992): repeal and substitute:
 
@@ -3527,7 +3527,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998795"></a>
 
-#### [Reciprocal Enforcement of Judgments Act 1934](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216422) (1934 No 11)
+#### Reciprocal Enforcement of Judgments Act 1934 (1934 No 11)
 
 [Section 11A](../1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216726): repeal and substitute:
 
@@ -3537,7 +3537,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998797"></a>
 
-#### [Registered Architects Act 2005](../2005/38-registered-architects-act-2005.md#DLM343165) (2005 No 38)
+#### Registered Architects Act 2005 (2005 No 38)
 
 [Section 74](../2005/38-registered-architects-act-2005.md#DLM344079): repeal and substitute:
 
@@ -3547,7 +3547,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998799"></a>
 
-#### [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) (1977 No 110)
+#### Remuneration Authority Act 1977 (1977 No 110)
 
 [Section 12B(9)](../1977/110-higher-salaries-commission-act-1977.md#DLM16119): repeal and substitute:
 
@@ -3559,7 +3559,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998800"></a>
 
-#### [Reprint of Statutes Act 1931](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/13-reprint-of-statutes-act-1931.md) (1931 No 13)
+#### Reprint of Statutes Act 1931 (1931 No 13)
 
 [Section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/13-reprint-of-statutes-act-1931.md): repeal and substitute:
 
@@ -3569,7 +3569,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998802"></a>
 
-#### [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) (1989 No 157)
+#### Reserve Bank of New Zealand Act 1989 (1989 No 157)
 
 [Section 81(5)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200387): repeal and substitute:
 
@@ -3601,7 +3601,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998805"></a>
 
-#### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
+#### Resource Management Act 1991 (1991 No 69)
 
 [Section 46A(4)](../1991/69-resource-management-act-1991.md#DLM233349): repeal and substitute:
 
@@ -3609,7 +3609,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998806"></a>
 
-#### [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) (2003 No 112)
+#### Retirement Villages Act 2003 (2003 No 112)
 
 [Section 92(1)](../2003/112-retirement-villages-act-2003.md#DLM220959): repeal and substitute:
 
@@ -3617,7 +3617,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998808"></a>
 
-#### [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) (1978 No 103)
+#### Securities Act 1978 (1978 No 103)
 
 [Section 43EA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md): repeal and substitute:
 
@@ -3658,7 +3658,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998810"></a>
 
-#### [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) (1988 No 234)
+#### Securities Markets Act 1988 (1988 No 234)
 
 [Section 36E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md): omit “, by notice in the *Gazette*,”.
 
@@ -3717,7 +3717,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998815"></a>
 
-#### [Securities Transfer Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) (1991 No 119)
+#### Securities Transfer Act 1991 (1991 No 119)
 
 [Section 7(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md): repeal and substitute:
 
@@ -3725,7 +3725,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM4803732"></a>
 
-#### [Securities Trustees and Statutory Supervisors Act 2011](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651100) (2011 No 10)
+#### Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10)
 
 [Section 56(3)(a) and (b)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM3639904): repeal and substitute:
 
@@ -3734,7 +3734,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM4803733"></a>
 
-#### [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) (2011 No 98)
+#### Sleepover Wages (Settlement) Act 2011 (2011 No 98)
 
 [Section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md): repeal and substitute:
 
@@ -3744,7 +3744,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998816"></a>
 
-#### [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (1964 No 136)
+#### Social Security Act 1964 (1964 No 136)
 
 [Section 61H(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md): repeal and substitute:
 
@@ -3756,7 +3756,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998817"></a>
 
-#### [Social Workers Registration Act 2003](../2003/17-social-workers-registration-act-2003.md#DLM189914) (2003 No 17)
+#### Social Workers Registration Act 2003 (2003 No 17)
 
 [Section 110(3)](../2003/17-social-workers-registration-act-2003.md#DLM190602): repeal and substitute:
 
@@ -3764,7 +3764,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998818"></a>
 
-#### [Sports Anti-Doping Act 2006](../2006/58-sports-anti-doping-act-2006.md#DLM390106) (2006 No 58)
+#### Sports Anti-Doping Act 2006 (2006 No 58)
 
 [Section 24](../2006/58-sports-anti-doping-act-2006.md#DLM390155): repeal and substitute:
 
@@ -3780,7 +3780,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998820"></a>
 
-#### [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) (1986 No 124)
+#### State-Owned Enterprises Act 1986 (1986 No 124)
 
 [Section 32(4)](../2006/58-sports-anti-doping-act-2006.md#DLM390166): repeal and substitute:
 
@@ -3788,7 +3788,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM4803735"></a>
 
-#### [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) (2011 No 62)
+#### Student Loan Scheme Act 2011 (2011 No 62)
 
 [Section 217](../2011/62-student-loan-scheme-act-2011.md#DLM3180439): repeal and substitute:
 
@@ -3798,7 +3798,7 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 <a id="DLM2998821"></a>
 
-#### [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508) (1993 No 107)
+#### Takeovers Act 1993 (1993 No 107)
 
 [Section 7A(2)(b)](../1993/107-takeovers-act-1993.md#DLM325594): omit “section 45(1)(b)” and substitute “section 45(1)(c)”.
 
@@ -3845,7 +3845,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM2998824"></a>
 
-#### [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../1969/138-wairarapa-cadet-training-farm-act-1969.md#DLM394056) (1969 No 138)
+#### Taratahi Agricultural Training Centre (Wairarapa) Act 1969 (1969 No 138)
 
 [Section 3(2B)](../1969/138-wairarapa-cadet-training-farm-act-1969.md#DLM394082): repeal and substitute:
 
@@ -3853,7 +3853,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM2998825"></a>
 
-#### [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767) (1988 No 155)
+#### Tariff Act 1988 (1988 No 155)
 
 [Section 7G](../1988/155-tariff-act-1988.md#DLM2680793): repeal and substitute:
 
@@ -3885,7 +3885,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM2998827"></a>
 
-#### [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (1994 No 166)
+#### Tax Administration Act 1994 (1994 No 166)
 
 [Section 225A(3)](../1994/166-tax-administration-act-1994.md#DLM359315): repeal and substitute:
 
@@ -3893,7 +3893,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM2998828"></a>
 
-#### [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960) (2001 No 103)
+#### Telecommunications Act 2001 (2001 No 103)
 
 [Section 30M](../2001/103-telecommunications-act-2001.md#DLM126039): add as subsection (2):
 
@@ -3923,7 +3923,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM2998829"></a>
 
-#### [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060) (1908 No 194)
+#### Tourist and Health Resorts Control Act 1908 (1908 No 194)
 
 [Section 5](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175080): omit “gazetted” and substitute “published in the *Gazette*”.
 
@@ -3931,7 +3931,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM2998830"></a>
 
-#### [Trans-Tasman Mutual Recognition Act 1997](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410792) (1997 No 60)
+#### Trans-Tasman Mutual Recognition Act 1997 (1997 No 60)
 
 [Section 76(4)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM411366): repeal and substitute:
 
@@ -3943,13 +3943,13 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM4803739"></a>
 
-#### [Trans-Tasman Proceedings Act 2010](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200) (2010 No 108)
+#### Trans-Tasman Proceedings Act 2010 (2010 No 108)
 
 [Section 8(2)](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576327): omit “regulation for the purposes of the Regulations (Disallowance) Act 1989” and substitute “legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.”
 
 <a id="DLM2998832"></a>
 
-#### [United Nations Act 1946](../1946/7-united-nations-act-1946.md#DLM240501) (1946 No 7)
+#### United Nations Act 1946 (1946 No 7)
 
 [Section 3(2)](../1946/7-united-nations-act-1946.md#DLM240511): repeal and substitute:
 
@@ -3957,7 +3957,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM4803740"></a>
 
-#### [Utilities Access Act 2010](../2010/98-utilities-access-act-2010.md#DLM2248900) (2010 No 98)
+#### Utilities Access Act 2010 (2010 No 98)
 
 [Section 15(1)](../2010/98-utilities-access-act-2010.md#DLM2248961): repeal and substitute:
 
@@ -3977,7 +3977,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM2998833"></a>
 
-#### [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858) (2005 No 126)
+#### Veterinarians Act 2005 (2005 No 126)
 
 [Section 89](../2005/126-veterinarians-act-2005.md#DLM364650): repeal and substitute:
 
@@ -3987,7 +3987,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM2998835"></a>
 
-#### [War Pensions Act 1954](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) (1954 No 54)
+#### War Pensions Act 1954 (1954 No 54)
 
 [Section 75C(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md): repeal and substitute:
 
@@ -3999,7 +3999,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM2998836"></a>
 
-#### [Wellington Airport Act 1990](../1990/56-wellington-airport-act-1990.md#DLM211890) (1990 No 56)
+#### Wellington Airport Act 1990 (1990 No 56)
 
 [Section 7](../1990/56-wellington-airport-act-1990.md#DLM212340): add:
 
@@ -4007,7 +4007,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM2998837"></a>
 
-#### [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) (1953 No 31)
+#### Wildlife Act 1953 (1953 No 31)
 
 [Section 72(3B)](../1953/31-wildlife-act-1953.md#DLM278527): repeal and substitute:
 
@@ -4015,7 +4015,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <a id="DLM2998838"></a>
 
-#### [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) (2003 No 114)
+#### Wine Act 2003 (2003 No 114)
 
 [Section 96(1)(b)](../2003/114-wine-act-2003.md#DLM223248): omit “the Regulations (Disallowance) Act 1989” and substitute “Part 3 of the Legislation Act 2012”.
 
@@ -4065,12 +4065,10 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 | Contract and Commercial Law Act 2017 | [239(2)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844491)—restriction: only if the order makes an addition to [Schedule 5](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844926) |
 | Criminal Procedure Act 2011 | [387(1)(i)](../2011/81-criminal-procedure-act-2011.md#DLM3360606) |
 | Criminal Procedure Act 2011 | [387(1)(j)](../2011/81-criminal-procedure-act-2011.md#DLM3360606) |
-| Customs and Excise Act 1996 | [54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
-| Customs and Excise Act 1996 | [56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
-| Customs and Excise Act 1996 | [77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
-| Customs and Excise Act 1996 | [79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
-| Customs and Excise Act 1996 | [79A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)—restriction: only if the order has the effect of increasing the rates of excise duty or excise-equivalent duty on motor spirits (as defined in section 79A(2)) |
-| Customs and Excise Act 1996 | [286A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
+| Customs and Excise Act 2018 | [96(1)](../2018/4-customs-and-excise-act-2018.md#DLM7039309) |
+| Customs and Excise Act 2018 | [Clause 20](../2018/4-customs-and-excise-act-2018.md#DLM7040039) of Schedule 3 |
+| Customs and Excise Act 2018 | [Clause 21(1)](../2018/4-customs-and-excise-act-2018.md#DLM7040040) of Schedule 3 |
+| Customs and Excise Act 2018 | [Clause 23(1)](../2018/4-customs-and-excise-act-2018.md#DLM7040047) of Schedule 3—restriction: only if the order increases a rate of duty |
 | Education Act 1989 | [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
 | Education Act 1989 | [159(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
 | Energy (Fuels, Levies, and References) Act 1989 | [33(1)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195049) |
@@ -4108,6 +4106,7 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 2: amended, on 27 June 2018, by [section 9(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24697) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Schedule 2: amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 
@@ -4130,6 +4129,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 9](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24697)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
