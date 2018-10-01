@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 20 December 1994
 
@@ -9256,7 +9256,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (fc) communicating to a person who is a member, employee, or agent, of the New Zealand Customs Service, information that—
   - (i) the person is authorised by the New Zealand Customs Service to receive; and
   - (ii) relates to a person who is liable to pay financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
-  - (iii) the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in [sections 280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
+  - (iii) the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in [sections 307](../2018/4-customs-and-excise-act-2018.md#DLM7039701) and [313](../2018/4-customs-and-excise-act-2018.md#DLM7039738) of the Customs and Excise Act 2018:
 - (g) communicating to an authorised person under [section 207](../2011/62-student-loan-scheme-act-2011.md#DLM3180418) of the Student Loan Scheme Act 2011 any information specified in subsection (1) of that section in accordance with subsection (1) of that section:
 - (gb) communicating to the chief executive of the New Zealand Customs Service under [section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
 - (gba) communicating to a contact person (within the meaning of [section 193A](../2011/62-student-loan-scheme-act-2011.md#DLM4428926) of the Student Loan Scheme Act 2011), for the purposes of a request under that section, any information required to be communicated by that section:
@@ -9391,6 +9391,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)(fb): replaced, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Section 81(4)(fc): inserted, on 8 August 2008, by [section 220(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81(4)(fc)(iii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 81(4)(g): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)(g): amended, on 31 August 2017, by [section 325(5)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030615) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 81(4)(gb): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
@@ -23942,6 +23943,8 @@ Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16): 
 [Taxation (New Due Date for New and Increased Assessments) Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/73-taxation-new-due-date-for-new-and-increased-assessments-commencement-order-2018.md#LMS40502) (LI 2018/73)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [Part 3](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175609)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [sections 25–40](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512373)
 
