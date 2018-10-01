@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Trade (Anti-dumping and Countervailing Duties) Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/158/en/2017-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/158/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2017
+**Version as at:** 1 October 2018
 
 **Former title:** Dumping and Countervailing Duties Act 1988
 
@@ -168,7 +168,7 @@ The purpose of this Act is to enable New Zealand to apply anti-dumping and count
 
 **chief executive** means the chief executive of the Ministry
 
-**Customs** or **the Customs** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs** or **the Customs** has the meaning given to Customs by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **day**, except in [sections 13A(1)](#DLM7495753), [17](#DLM138371), [17B(4)](#DLM138386), [17K(2)](#DLM7495757), [17O(3) to (5)](#DLM7495759), [17S(4)](#DLM7495761), and [17W(4)](#DLM7495763), means any day of the week other than a day in the period beginning with 25 December in any year and ending with 15 January in the following year
 
@@ -176,7 +176,7 @@ The purpose of this Act is to enable New Zealand to apply anti-dumping and count
 
 **emergency** has the meaning given to it in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002
 
-**exporter** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**exporter** has the meaning given to it in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **foreign country** means any country other than New Zealand
 
@@ -193,7 +193,7 @@ The purpose of this Act is to enable New Zealand to apply anti-dumping and count
 
 **goods** means all kinds of movable personal property, including animals
 
-**importer** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**importer** has the meaning given to it in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **investigation step 1** means step 1 of an investigation as described in [sections 10C to 10E](#DLM7495741)
 
@@ -272,13 +272,14 @@ that the importer, whether directly or through a related person, sells those goo
 - Section 3(1) **chief executive**: inserted, on 29 November 2017, by [section 8(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863022) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) **collector**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 3(1) **Customs** or **the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) **Customs** or **the Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) **day**: inserted, on 22 November 2006 (not applying to investigations initiated before this date), by [section 4(1)](../2006/63-dumping-and-countervailing-duties-amendment-act-2006.md#DLM392191) of the Dumping and Countervailing Duties Amendment Act 2006 (2006 No 63).
 - Section 3(1) **day**: amended, on 29 November 2017, by [section 8(2)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863022) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) **emergency**: inserted, on 29 November 2017, by [section 8(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863022) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
-- Section 3(1) **exporter**: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) **exporter**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) **full review stage 1**: inserted, on 29 November 2017, by [section 8(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863022) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) **full review stage 2**: inserted, on 29 November 2017, by [section 8(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863022) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
-- Section 3(1) **importer**: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3(1) **importer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3(1) **investigation step 1**: inserted, on 29 November 2017, by [section 8(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863022) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) **investigation step 2**: inserted, on 29 November 2017, by [section 8(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863022) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 3(1) **Minister**: replaced, on 20 May 2014, by [section 4(2)](../2014/31-dumping-and-countervailing-duties-amendment-act-2014.md#DLM6111808) of the Dumping and Countervailing Duties Amendment Act 2014 (2014 No 31).
@@ -362,11 +363,12 @@ This Act binds the Crown.
 
 (1) The enforcement and collection of duties payable under this Act shall be a function of the Customs.
 
-(2) [Parts 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 shall apply to the enforcement, collection, and payment of duties payable under this Act.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 3D: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 3D(2): repealed, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -1252,9 +1254,9 @@ unless, at that date, the undertaking is subject to review under subsection (7).
   - (ii) by reason thereof material injury to an industry has been or is being caused or is threatened or the establishment of an industry has been or is being materially retarded; and
 - (b) the Minister is satisfied that action under this section is necessary to prevent material injury being caused during the period of investigation,—
 
-the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods shall be secured in accordance with [sections 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, except that the rate or amount of duty to be secured shall not exceed the difference between the export price of the goods and their normal value, or the amount of the subsidy, as the case may be.
+the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods shall be secured in accordance with [sections 240](../2018/4-customs-and-excise-act-2018.md#DLM7039532) and [241](../2018/4-customs-and-excise-act-2018.md#DLM7039533) of the Customs and Excise Act 2018, except that the rate or amount of duty to be secured shall not exceed the difference between the export price of the goods and their normal value, or the amount of the subsidy, as the case may be.
 
-(2) Notwithstanding subsection (1), at any time after the chief executive has started an investigation under [section 11(3)(b)](#DLM138338), the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods the subject of the investigation shall be secured in accordance with [sections 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+(2) Notwithstanding subsection (1), at any time after the chief executive has started an investigation under [section 11(3)(b)](#DLM138338), the Minister may, by notice, give a provisional direction that payment of duty in respect of the goods the subject of the investigation shall be secured in accordance with [sections 240](../2018/4-customs-and-excise-act-2018.md#DLM7039532) and [241](../2018/4-customs-and-excise-act-2018.md#DLM7039533) of the Customs and Excise Act 2018.
 
 (3) A provisional direction given under subsection (1) or (2) ceases to have effect from—
 
@@ -1270,11 +1272,11 @@ the Minister may, by notice, give a provisional direction that payment of duty i
 <details><summary>Amendment history</summary>
 
 - Section 16: substituted, on 1 January 1995, by section 17 of the Dumping and Countervailing Duties Amendment Act 1994 (1994 No 131).
+- Section 16(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 16(1): amended, on 29 November 2017, by [section 18(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863088) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
-- Section 16(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 16(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 16(2): amended, on 29 November 2017, by [section 18(2)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863088) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 16(2): amended, on 29 November 2017, by [section 25](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863142) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
-- Section 16(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 16(3): replaced, on 29 November 2017, by [section 18(3)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863088) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 16(5): amended, on 29 November 2017, by [section 18(4)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863088) of the Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21).
 - Section 16(5): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
@@ -2117,6 +2119,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863002) (2017 No 21)
 
