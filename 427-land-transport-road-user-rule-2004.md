@@ -10,9 +10,9 @@ gazetted: "2004-12-16"
 
 # Land Transport (Road User) Rule 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/427/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 1 October 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This rule is administered by the Ministry of Transport.
 
-Pursuant to [sections 152](../../../act/public/1998/110-land-transport-act-1998.md#DLM435179), [153](../../../act/public/1998/110-land-transport-act-1998.md#DLM435182), and [157](../../../act/public/1998/110-land-transport-act-1998.md#DLM435187) of the Land Transport Act 1998, the Minister for Transport Safety makes the following ordinary rule.
+Pursuant to [sections 152](../../../act/public/1998/110-land-transport-act-1998.md#DLM435179), [153](../../../act/public/1998/110-land-transport-act-1998.md#DLM435182), and [157](../../../act/public/1998/110-land-transport-act-1998.md#DLM435187) of the [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md#DLM433612), the Minister for Transport Safety makes the following ordinary rule.
 
 **Rule**
 
@@ -360,7 +360,7 @@ In this rule, unless the context otherwise requires,—
 
 **parking warden** means a parking warden appointed under [section 128D](../../../act/public/1998/110-land-transport-act-1998.md#DLM3816751) of the Land Transport Act 1998
 
-**passenger service vehicle** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Act
+**passenger service vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act
 
 **pedestrian**—
 
@@ -531,7 +531,7 @@ In this rule, unless the context otherwise requires,—
 
 **vehicle inspector** has the same meaning as in Part 2 of Land Transport Rule 35001/1: Vehicle Standards Compliance 2002
 
-**vehicle recovery service vehicle** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Act
+**vehicle recovery service vehicle** has the same meaning as in [section 2(1)](../../../act/public/1998/110-land-transport-act-1998.md#DLM433619) of the Act
 
 **visible** means able to be seen from a safe stopping distance
 
@@ -636,7 +636,7 @@ SR 1976/227 [r 56](../1976/227-traffic-regulations-1976.md#DLM51523)
 - (a) took place in compliance with the directions of an enforcement officer, a parking warden, a traffic signal, or a traffic sign; or
 - (b) in the case of an act or omission done by an enforcement officer or a parking warden, was necessary in the execution of the person's duty.
 
-(4) A person is not in breach of [clauses 2.1 to 2.9](#DLM303692), [2.13](#DLM303057), or [5.3](#DLM303085), or [Part 6](#DLM303096), in relation to a vehicle, if that person proves that—
+(4) A person is not in breach of [clauses 2.1 to 2.9](#DLM303041), [2.13](#DLM303057), or [5.3](#DLM303085), or [Part 6](#DLM303096), in relation to a vehicle, if that person proves that—
 
 - (a) the vehicle was, at the time of the act or omission complained of, actually engaged in a public work on a road; and
 - (b) the vehicle was being used on the road with due consideration for other road users; and
@@ -2430,8 +2430,8 @@ SR 1976/227 [r 37(2), (6), (8), (10)](../1976/227-traffic-regulations-1976.md#DL
 
 - (a) a blue beacon or a red beacon fitted to a vehicle operated by an enforcement officer in the course of that officer's duty; or
 - (ab) a blue beacon fitted to a vehicle operated by—
-  - (i) a customs officer (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) to exercise a power to stop conferred on the officer under section 144 of that Act; or
-  - (ii) a fishery officer (as defined in [section 2(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996) to exercise a power to stop conferred on the officer under section 199 of that Act; or
+  - (i) a customs officer (as defined in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018) to exercise a power to stop conferred on the officer under [section 231](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039523) of that Act; or
+  - (ii) a fishery officer (as defined in [section 2(1)](../../../act/public/1996/88-fisheries-act-1996.md#DLM394199) of the Fisheries Act 1996) to exercise a power to stop conferred on the officer under [section 199](../../../act/public/1996/88-fisheries-act-1996.md#DLM398609) of that Act; or
   - (iii) a ranger (as defined in [section 2](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM397843) of the Marine Reserves Act 1971) to exercise a power to stop conferred on the ranger under [section 18](../../../act/public/1971/15-marine-reserves-act-1971.md#DLM398166) of that Act; or
 - (b) a red beacon fitted to an emergency vehicle that is being operated in an emergency; or
 - (c) a green beacon fitted to a vehicle operated by a registered medical practitioner or registered nurse or registered midwife while on urgent medical service; or
@@ -2466,6 +2466,7 @@ SR 1976/227 [r 67](../1976/227-traffic-regulations-1976.md#DLM51568)
 <details><summary>Amendment history</summary>
 
 - Clause 8.5(1)(ab): inserted, on 1 November 2009, by [clause 31](../2009/253-land-transport-road-user-amendment-rule-2009.md#DLM2257002) of the Land Transport (Road User) Amendment Rule 2009 (SR 2009/253).
+- Clause 8.5(1)(ab)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Clause 8.5(1A): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
 - Clause 8.5(1B): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
 - Clause 8.5(1C): inserted, on 1 June 2013, by [clause 8](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102740) of the Land Transport (Road User) Amendment Rule 2013 (SR 2013/101).
@@ -3124,6 +3125,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 Land Transport Amendment Act 2017 (2017 No 34): [section 108](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM7387503), [110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 [Land Transport (Road User) Amendment Rule 2017](../2017/171-land-transport-road-user-amendment-rule-2017.md#DLM7359810) (LI 2017/171)
@@ -3138,7 +3141,7 @@ Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../../../act
 
 [Land Transport (Road User) Amendment Rule (No 2) 2013](../2013/278-land-transport-road-user-amendment-rule-no-2-2013.md#DLM5272430) (SR 2013/278)
 
-[Land Transport (Road User) Amendment Rule 2013](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102723) (SR 2013/101)
+Land Transport (Road User) Amendment Rule (No 2) 2009[Land Transport (Road User) Amendment Rule 2013](../2013/101-land-transport-road-user-amendment-rule-2013.md#DLM5102723) (SR 2013/101)
 
 [Land Transport (Road User) Amendment Rule 2012](../2012/303-land-transport-road-user-amendment-rule-2012.md#DLM4773732) (SR 2012/303)
 
