@@ -10,9 +10,9 @@ gazetted: "2005-06-30"
 
 # Social Security (Long-term Residential Care) Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/183/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 1 October 2018
 
 Silvia Cartwright, Governor-General
 
@@ -60,7 +60,18 @@ These regulations come into force on 1 July 2005.
 
 **compulsory care order** has the meaning given to it by [section 5](../../../act/public/2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003
 
+**Crown** means all or any of the following:
+
+- (a) the Sovereign in right of New Zealand:
+- (b) all Ministers of the Crown, and all departments of the Public Service specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (c) Crown entities, as defined in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 (for example, DHBs):
+- (d) every other instrument of the Crown in respect of the Government of New Zealand, whether the instrument is or was an agency, corporation, department, division, enterprise, service, or otherwise (for example, every predecessor in title of a DHB)
+
+**DHB** has the meaning given to it by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
+
 **district valuation roll** has the same meaning as in [section 2(1)](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998
+
+**predecessor in title**, in relation to a DHB, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
 **restricted patient** has the meaning given to it by [section 2](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
@@ -68,7 +79,7 @@ These regulations come into force on 1 July 2005.
 
 **rating unit** has the same meaning as in [section 2(1)](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998
 
-**registered valuer** has the same meaning as in [section 2](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427402) of the Valuers Act 1948
+**registered valuer** has the same meaning as in [section 2](../../../act/public/1948/63-valuers-act-1948.md#DLM249947) of the Valuers Act 1948
 
 **tribunal** means a tribunal exercising a power of decision conferred by or under any Act
 
@@ -80,7 +91,10 @@ These regulations come into force on 1 July 2005.
 
 - Regulation 3(1) **Canterbury earthquake**: inserted, on 24 December 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/485-social-security-long-term-residential-care-amendment-regulations-no-5-2010.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 5) 2010 (SR 2010/485).
 - Regulation 3(1) **capital value**: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
+- Regulation 3(1) **Crown**: inserted, on 1 October 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/177-social-security-long-term-residential-care-amendment-regulations-no-4-2018.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2018 (LI 2018/177).
+- Regulation 3(1) **DHB**: inserted, on 1 October 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/177-social-security-long-term-residential-care-amendment-regulations-no-4-2018.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2018 (LI 2018/177).
 - Regulation 3(1) **district valuation roll**: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
+- Regulation 3(1) **predecessor in title**: inserted, on 1 October 2018, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/177-social-security-long-term-residential-care-amendment-regulations-no-4-2018.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2018 (LI 2018/177).
 - Regulation 3(1) **rating unit**: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
 - Regulation 3(1) **registered valuer**: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
 - Regulation 3(1) **tribunal**: inserted, on 1 April 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/23-social-security-long-term-residential-carevalue-of-land-amendment-regulations.md) of the Social Security (Long-term Residential Care—Value of Land) Amendment Regulations 2010 (SR 2010/23).
@@ -429,11 +443,12 @@ For the purposes of a means assessment as to assets conducted under [section 146
 - (o) any amount of income derived by the person from a payment of the kind referred to in paragraph (n):
 - (p) for the first 12 months after the payment concerned is made, any lump sum payment of arrears of accommodation supplement made to the person, on or after 1 November 2016, and as a result of the department correcting a specified processing error (as defined in subclause (1F)):
 - (q) any amount of income derived by the person from a payment of a kind referred to in paragraph (p):
-- (r) for the first 12 months after the payment concerned is made, a lump sum payment of arrears of temporary additional support made to the person on or after 18 August 2017.
+- (r) for the first 12 months after the payment concerned is made, a lump sum payment of arrears of temporary additional support made to the person on or after 18 August 2017:
+- (s) for a person with a disability (**A**), any direct payment of disability support made by or on behalf of the Crown to A, or a person on A’s behalf, for the purpose of purchasing or obtaining disability support services for A.
 
 (1A) The exemptions in subclause (1)(f), (h), and (j) to (r) (other than paragraphs (la), (lab), and (lb)) apply only in respect of the first 12 months after the payment concerned is made.
 
-(1B) In subclause (1)(f), **Crown**, **New Zealand blood supply**, and **personal injury** have the meanings given to them by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/377-social-security-income-and-cash-assets-exemptions-personal-injury-from.md) of the Social Security (Income and Cash Assets Exemptions: Personal Injury from Hepatitis C Infection Contracted Through New Zealand Blood Supply) Regulations 2006.
+(1B) In subclause (1)(f), **New Zealand blood supply** and **personal injury** have the same meanings as in [regulation 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) of the Social Security (Income and Cash Assets Exemptions) Regulations 2011.
 
 (1C) In subclause (1)(g), **MoU on measures related to veterans** means the memorandum of understanding—
 
@@ -531,6 +546,8 @@ For the purposes of a means assessment as to assets conducted under [section 146
 
 **temporary additional support** means the benefit described in [section 61G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
 
+(1H) In subclause (1)(s), **disability support services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
+
 (2) For the purpose of paragraph (f) of the definition of exempt assets in [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Part 2 of Schedule 27 of the Act, exempt assets include an amount of assets that represents the total increase in value of the non-exempt assets since the date of the last means assessment.
 
 (3) For the purpose of subclause (2), **non-exempt assets** means the non-exempt assets that have earlier been determined, by a means assessment as to assets, to be equal to or less than the applicable asset threshold.
@@ -562,10 +579,11 @@ For the purposes of a means assessment as to assets conducted under [section 146
 - Regulation 10(1)(p): inserted, on 31 October 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/234-social-security-long-term-residential-care-amendment-regulations-no-2-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2016 (LI 2016/234).
 - Regulation 10(1)(q): inserted, on 31 October 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/234-social-security-long-term-residential-care-amendment-regulations-no-2-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2016 (LI 2016/234).
 - Regulation 10(1)(r): inserted, on 18 August 2017, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/226-social-security-long-term-residential-care-amendment-regulations-no-3-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2017 (LI 2017/226).
+- Regulation 10(1)(s): inserted, on 1 October 2018, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/177-social-security-long-term-residential-care-amendment-regulations-no-4-2018.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2018 (LI 2018/177).
 - Regulation 10(1A): substituted, on 1 January 2010, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/403-social-security-long-term-residential-care-amendment-regulations-no-4-2009.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2009 (SR 2009/403).
 - Regulation 10(1A): amended, on 18 August 2017, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/226-social-security-long-term-residential-care-amendment-regulations-no-3-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2017 (LI 2017/226).
 - Regulation 10(1A): amended, on 30 March 2012, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/44-social-security-long-term-residential-care-amendment-regulations-no-3-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2012 (SR 2012/44).
-- Regulation 10(1B): inserted, on 15 December 2006, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/378-social-security-long-term-residential-care-amendment-regulations-no-3-2006.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2006 (SR 2006/378).
+- Regulation 10(1B): replaced, on 1 October 2018, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/177-social-security-long-term-residential-care-amendment-regulations-no-4-2018.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2018 (LI 2018/177).
 - Regulation 10(1C): inserted, on 27 April 2007, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/97-social-security-long-term-residential-care-amendment-regulations-no-2-2007.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2007 (SR 2007/97).
 - Regulation 10(1D): inserted, on 1 May 2008, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/69-social-security-long-term-residential-care-amendment-regulations-no-2-2008.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2008 (SR 2008/69).
 - Regulation 10(1D): amended, on 1 December 2014, by [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -581,6 +599,7 @@ For the purposes of a means assessment as to assets conducted under [section 146
 - Regulation 10(1E): amended, on 17 February 2012, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/5-social-security-long-term-residential-care-amendment-regulations-2012.md) of the Social Security (Long-term Residential Care) Amendment Regulations 2012 (SR 2012/5).
 - Regulation 10(1F): inserted, on 31 October 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/234-social-security-long-term-residential-care-amendment-regulations-no-2-2016.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2016 (LI 2016/234).
 - Regulation 10(1G): inserted, on 18 August 2017, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/226-social-security-long-term-residential-care-amendment-regulations-no-3-2017.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2017 (LI 2017/226).
+- Regulation 10(1H): inserted, on 1 October 2018, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/177-social-security-long-term-residential-care-amendment-regulations-no-4-2018.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2018 (LI 2018/177).
 
 </details>
 
@@ -685,6 +704,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Long-term Residential Care) Amendment Regulations (No 4) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/177-social-security-long-term-residential-care-amendment-regulations-no-4-2018.md) (LI 2018/177)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/79-social-security-long-term-residential-care-amendment-regulations-no-3-2018.md) (LI 2018/79)
 
