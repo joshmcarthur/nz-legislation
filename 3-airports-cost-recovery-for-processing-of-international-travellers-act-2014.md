@@ -9,11 +9,19 @@ assent: "2014-02-14"
 
 # Airports (Cost Recovery for Processing of International Travellers) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/3/en/2014-02-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/3/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 **Assent:** 14 February 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry for Primary Industries.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -52,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 **agency** means, in relation to the processing of travellers under—
 
 - (a) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), the Ministry for Primary Industries:
-- (b) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs:
+- (b) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), Customs:
 - (c) the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), the Aviation Security Service
 
 **Aviation Security Service** means the Aviation Security Service established and continued by the Civil Aviation Authority under [section 72B(2)(ca)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
@@ -68,7 +76,7 @@ In this Act, unless the context otherwise requires,—
 - (a) a period prescribed as the cost recovery period under [section 11](#DLM3186553) that begins as stated in [section 6(2)](#DLM3186547); or
 - (b) if no period is prescribed, 3 years beginning as stated in [section 6(2)](#DLM3186547)
 
-**Customs** means the New Zealand Customs Service specified in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs** has the meaning given to it in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **Director-General** means the chief executive of the Ministry for Primary Industries
 
@@ -95,7 +103,7 @@ In this Act, unless the context otherwise requires,—
 - (b) the activities carried out at international airports by the Aviation Security Service under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) to—
   - (i) screen the traveller and the traveller's baggage; and
   - (ii) ensure the safety and security of the civil aviation system; or
-- (c) the activities carried out at international airports by Customs under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) to—
+- (c) the activities carried out at international airports by Customs under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) to—
   - (i) determine the traveller's eligibility to enter or leave New Zealand; and
   - (ii) establish whether goods in the traveller's possession are dutiable, prohibited imports or exports, or otherwise subject to the control of Customs
 
@@ -106,6 +114,14 @@ In this Act, unless the context otherwise requires,—
 - (c) open to use by members of the public
 
 **traveller** means a passenger or another person who arrives in, or departs from, New Zealand on an international flight.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **agency** paragraph (b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4 **Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4 **processing** paragraph (c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM3186544"></a>
 
@@ -404,22 +420,20 @@ New regulation 3A: insert before [regulation 4](../../../secondary-legislation/p
 
 > - (fa) any passenger on an aircraft departing from an international airport to which section 7 of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 applies:
 
-.
+**Reprints notes**
 
-**Legislative history**
+### 1 General
 
-2010-09-09 Introduction (Bill 199–1)
+This is a reprint of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2010-09-16 First reading and referral to Primary Production Committee
+### 2 Legal status
 
-2010-11-15 Reported from Primary Production Committee (Bill 199–2)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2011-04-05 Second reading
+### 3 Editorial and format changes
 
-2014-01-29 Committee of the whole House (Bill 199–3)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2014-02-12 Third reading
+### 4 Amendments incorporated in this reprint
 
-2014-02-14 Royal assent
-
-This Act is administered by the Ministry for Primary Industries.
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
