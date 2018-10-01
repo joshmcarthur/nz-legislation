@@ -9,9 +9,9 @@ assent: "2008-04-18"
 
 # Human Tissue Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/28-human-tissue-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/28-human-tissue-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/28-human-tissue-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/28/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/28-human-tissue-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/28-human-tissue-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/28-human-tissue-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/28/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 18 April 2008
 
@@ -43,7 +43,7 @@ This Act is the Human Tissue Act 2008.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(3): Human Tissue Act 2008 (except sections 1, 2, 87, 88, 89, and the heading above section 87) brought into force, on 1 November 2008, by the [Human Tissue Act 2008 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/311-human-tissue-act-2008-commencement-order-2008.md#DLM1608000) (SR 2008/311).
+- Section 2(3): Human Tissue Act 2008 (except sections 1, 2, 87, 88, 89, and the heading above section 87) brought into force, on 1 November 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/311-human-tissue-act-2008-commencement-order-2008.md#DLM1608005) of the Human Tissue Act 2008 Commencement Order 2008 (SR 2008/311).
 
 </details>
 
@@ -141,7 +141,7 @@ In this Act, unless the context otherwise requires,—
 - (a) established by, or appointed under, an enactment; or
 - (b) approved by the Director-General
 
-**exportation** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**exportation** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **gamete** means—
 
@@ -168,7 +168,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) child, parent, guardian, grandparent, brother, or sister of the individual:
   - (iii) stepchild, step-parent, stepbrother, or stepsister of the individual
 
-**importation** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**importation** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **informed consent** has the meaning given to it by [section 9](#DLM1154061)
 
@@ -232,6 +232,8 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 6 **exportation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 6 **importation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6 **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -449,7 +451,7 @@ Informed consent is not required for collection or use of human tissue for any o
   - (ii) all reasonable efforts have been made to ascertain whether that individual objected to the tissue being used for those purposes, and he or she appears not to have done so:
 - (d) the performance of a post-mortem of a body that one of the following competent legal authorities has, under one of the following enactments, directed or ordered to be performed:
   - (i) a coroner acting under [section 31](../2006/38-coroners-act-2006.md#DLM377553) of the Coroners Act 2006; and
-  - (ii) the High Court acting under [section 41](../2006/38-coroners-act-2006.md#DLM377553) of the Coroners Act 2006; and
+  - (ii) the High Court acting under [section 41](../2006/38-coroners-act-2006.md#DLM377574) of the Coroners Act 2006; and
   - (iii) the Director-General of Health acting under [section 78](../1956/65-health-act-1956.md#DLM307245) of the Health Act 1956:
 - (e) the carrying out, by using for a secondary purpose tissue that is a body or is collected from a living individual or a body, or by using non-health-care tissue for donor analysis, of research that has received the approval of an ethics committee (even though the ethics committee knew that informed consent had not been, and would not be, obtained for the research):
 - (f) the carrying out, to assure or improve the quality of services, and by using for a secondary purpose tissue that is a body or is collected from a living individual or a body, or by using non-health-care tissue for donor analysis, of all or any of the following activities:
@@ -474,7 +476,7 @@ Nothing in this subpart—
 - (b) makes unlawful collection or use of human tissue for a particular purpose if collection or use of tissue for that purpose is lawful apart from this subpart; or
 - (c) makes lawful collection or use of human tissue for a particular purpose if collection or use of tissue for that purpose is unlawful apart from this subpart.
 
-1964 No 19 [ss 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md), (7),[7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md)
+1964 No 19 [ss 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md), (7), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md)
 
 <a id="DLM1154175"></a>
 
@@ -1871,7 +1873,7 @@ OIC SR 2008/311 2008-11-01
 
 <a id="DLM1154333"></a>
 
-### *Warrant under [section 69(2)](#DLM1154263) of Human Tissue Act 2008 to enter dwellinghouse or marae*
+### *Warrant under section 69(2) of Human Tissue Act 2008 to enter dwellinghouse or marae*
 
 **To** \[*state name of authorised person*\].
 
@@ -2066,7 +2068,7 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 
 #### Electronic Transactions Act 2002 (2002 No 35)
 
-[Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md)of the Schedule: omit the item relating to section 3 of the Human Tissue Act 1964 (1964 No 19).
+[Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Schedule: omit the item relating to section 3 of the Human Tissue Act 1964 (1964 No 19).
 
 <a id="DLM1154357"></a>
 
@@ -2135,6 +2137,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
