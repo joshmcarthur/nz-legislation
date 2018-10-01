@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Shop Trading Hours Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/57/en/2016-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/57/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2016
+**Version as at:** 1 October 2018
 
 **Former title:** Shop Trading Hours Act Repeal Act 1990
 
@@ -70,9 +70,9 @@ In this Act, unless the context otherwise requires,—
 
 **district** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
-**employer** has the meaning set out in [section 5F](#DLM212368)
+**employer** has the meaning set out in [section 5F](#DLM6949168)
 
-**employment agreement** has the meaning set out in [section 5F](#DLM212368)
+**employment agreement** has the meaning set out in [section 5F](#DLM6949168)
 
 **goods** includes all personal chattels other than alcohol (within the meaning of the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302)), money, and things in action
 
@@ -88,7 +88,7 @@ In this Act, unless the context otherwise requires,—
 - (b) a building or place where the only business carried on is that of selling by auction agricultural products, pastoral products, and livestock, or any of them; or
 - (c) a building or place where the only business carried on is that of selling goods to people who are dealers, and buy the goods to sell them again
 
-**shop employee** has the meaning set out in [section 5F](#DLM212368)
+**shop employee** has the meaning set out in [section 5F](#DLM6949168)
 
 **special consultative procedure** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -182,7 +182,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
   - (ii) the quantity of goods for sale is no greater than that sufficient to meet the demands of the people who live or are staying in the area where the shop is, and people (other than people travelling in order to buy goods at the shop) travelling through the area; or
 - (b) a shop whose principal business is selling goods falling into one or other of the following categories:
   - (i) goods intended to be bought as souvenirs:
-  - (ii) duty free goods (that is to say goods sold from or through an export warehouse (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) to people intending to take the goods out of New Zealand):
+  - (ii) duty free goods (that is to say goods sold from or through an export warehouse or a duty-free store (as those terms are defined in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018) to people intending to take the goods out of New Zealand):
   - (iii) prepared or cooked food ready to be eaten immediately in the form in which it is sold; or
 - (c) a shop at any public passenger transport terminal, or at any station where public passenger transport services stop, whose principal business is selling goods falling into one or other of the following categories:
   - (i) books, magazines, and newspapers:
@@ -197,7 +197,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1)(b)(ii): amended, on 30 August 2016, by [section 12](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632738) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 4(1)(b)(ii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -774,7 +774,7 @@ The amendments made by the 2016 Act do not apply to prosecutions initiated under
   - (b) in order to do so, must leave home or work (as the case may be) when suitable public transport (by train, bus, ferry, boat, cable car, or a combination of 2 or more of those means of transport) is not available.
 - (11) The employer shall ensure that the personal security of every worker who works alone at night is reasonably protected (for example by ensuring reasonable access to the presence and support of another worker or some other person).
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
@@ -782,13 +782,15 @@ This is a reprint of the Shop Trading Hours Act 1990 that incorporates all the a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Shop Trading Hours Amendment Act 2016](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632700) (2016 No 39)
 
