@@ -9,9 +9,21 @@ assent: "2002-10-08"
 
 # Customs and Excise Amendment Act (No 2) 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/31/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/31/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 **Assent:** 8 October 2002
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs and Excise Amendment Act (No 2) 2002: repealed, on 1 October 2018, pursuant to [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -70,7 +82,7 @@ The Parliament of New Zealand enacts as follows:
 
 <a id="DLM148469"></a>
 
-#### 4 New section [40A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) inserted
+#### 4 New section 40A inserted
 
 The principal Act is amended by inserting, after section [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the following section:
 
@@ -142,7 +154,7 @@ Section [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM148478"></a>
 
-#### 11 New sections [149 to 149D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) substituted
+#### 11 New sections 149 to 149D substituted
 
 The principal Act is amended by repealing section [149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and substituting the following sections:
 
@@ -220,7 +232,7 @@ The principal Act is amended by repealing section [149](https://github.com/joshm
 
 <a id="DLM148486"></a>
 
-#### 12 New section [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) substituted
+#### 12 New section 152 substituted
 
 The principal Act is amended by repealing section [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and substituting the following section:
 
@@ -244,7 +256,7 @@ The principal Act is amended by repealing section [152](https://github.com/joshm
 
 <a id="DLM148488"></a>
 
-#### 13 New section [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) substituted
+#### 13 New section 161 substituted
 
 The principal Act is amended by repealing section [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and substituting the following section:
 
@@ -316,7 +328,7 @@ Section [174(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 <a id="DLM148494"></a>
 
-#### 17 New section [175A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) inserted
+#### 17 New section 175A inserted
 
 The principal Act is amended by inserting, after section [175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the following section:
 
@@ -350,7 +362,7 @@ Section [187(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 <a id="DLM149003"></a>
 
-#### 19 New section [188A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) inserted
+#### 19 New section 188A inserted
 
 The principal Act is amended by inserting, after section [188](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the following section:
 
@@ -367,7 +379,7 @@ The principal Act is amended by inserting, after section [188](https://github.co
 
 <a id="DLM149005"></a>
 
-#### 20 New section [209A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) inserted
+#### 20 New section 209A inserted
 
 The principal Act is amended by inserting, after section [209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the following section:
 
@@ -385,7 +397,7 @@ The principal Act is amended by inserting, after section [209](https://github.co
 
 <a id="DLM149013"></a>
 
-#### 21 New section [223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) substituted
+#### 21 New section 223 substituted
 
 The principal Act is amended by repealing section [223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and substituting the following section:
 
@@ -425,7 +437,7 @@ Section [233(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 <a id="DLM149017"></a>
 
-#### 24 New section [234A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) inserted
+#### 24 New section 234A inserted
 
 The principal Act is amended by inserting, after section [234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the following section:
 
@@ -459,7 +471,7 @@ Section [288(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 <a id="DLM149022"></a>
 
-#### 28 Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) amended
+#### 28 Schedule 3 amended
 
 (1) Part A of Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the principal Act is amended—
 
@@ -474,7 +486,7 @@ Section [288(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 <a id="DLM149023"></a>
 
-## Part 2 Amendments to [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767)
+## Part 2 Amendments to Tariff Act 1988
 
 <a id="DLM149024"></a>
 
@@ -496,7 +508,7 @@ Section [288(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 <a id="DLM149025"></a>
 
-## Schedule 1 Amendments to Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of principal Act
+## Schedule 1 Amendments to Schedule 3 of principal Act
 
 s [28(1)](#DLM149022), [(2)](#DLM148459)
 
@@ -532,7 +544,7 @@ s [28(1)](#DLM149022), [(2)](#DLM148459)
 
 <a id="DLM149030"></a>
 
-## Schedule 2 Further amendments to Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of principal Act
+## Schedule 2 Further amendments to Schedule 3 of principal Act
 
 s [28(3)](#DLM149022), [(4)](#DLM148469)
 
@@ -566,16 +578,16 @@ s [28(3)](#DLM149022), [(4)](#DLM148469)
 | 2105.00.41 | – Containing more than 14 % vol., but not more than 23 % vol. | per l | $3.7976 |
 | 2105.00.49 | – Containing more than 23 % vol. | per l al | $38.422 |
 
-**Legislative history**
+**Eprint notes**
 
-11 December 2001 Introduction (Bill 184-1)
+### 1 General
 
-19 February 2002 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is an eprint of the Customs and Excise Amendment Act (No 2) 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-27 May 2002 Reported from Foreign Affairs, Defence and Trade Committee (Bill 184-2)
+### 2 About this eprint
 
-10 September 2002 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-1 October 2002 Committee of the whole House (Bill 184-3)
+### 3 Amendments incorporated in this eprint
 
-3 October 2002 Third reading
+Customs and Excise Act 2018 (2018 No 4): [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956)
