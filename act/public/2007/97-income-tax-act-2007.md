@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 1 November 2007
 
@@ -9828,7 +9828,7 @@ amount, company, employer, exempt income, income, New Zealand, non-resident, non
 (1) Income that a non-resident crew member derives from performing services in New Zealand relating to a pleasure craft while it is in New Zealand is exempt income if—
 
 - (a) the services are performed for a person who is not resident in New Zealand; and
-- (b) the pleasure craft is the subject of a security given under [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and
+- (b) the pleasure craft is the subject of a security given under [section 136](../2018/4-customs-and-excise-act-2018.md#DLM7039403) of the Customs and Excise Act 2018; and
 - (c) the pleasure craft is not owned, wholly or partly or directly or indirectly, by—
   - (i) a resident of New Zealand; or
   - (ii) a controlled foreign company.
@@ -9852,6 +9852,7 @@ amount, controlled foreign company, exempt income, income, New Zealand, non-resi
 
 <details><summary>Amendment history</summary>
 
+- Section CW 21(1)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section CW 21(2) **non-resident crew member**: amended, on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
@@ -103662,7 +103663,7 @@ In this Act, unless the context requires otherwise,—
 **input tax**—
 
 - (a) is defined in [section 3A](../1985/141-goods-and-services-tax-act-1985.md#DLM81865) of the Goods and Services Tax Act 1985; and
-- (b) includes, for a supply, GST levied on goods entered for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+- (b) includes, for a supply, GST levied on goods entered for home consumption under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
 **instalment**, in [sections FZ 2 to FZ 4](#DLM1516841) (which relate to specified leases), and in the definitions of **instalment period** and **outstanding balance**, means an amount payable by a lessee, under a lease, by way of—
 
@@ -107315,6 +107316,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **initial provisional tax liability** paragraph (b): amended, on 29 March 2018, by [section 258](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175608) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2017, by [section 98(6)(b)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912609) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section YA 1 **initial treatment**: amended, on 1 April 2014, by [section 127(15)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **input tax** paragraph (b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section YA 1 **institution**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(9)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **insurance** paragraph (b): amended, on 24 February 2016, by [section 235(25)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **intellectual property**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(26)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -130269,6 +130271,8 @@ Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16): 
 Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018 (LI 2018/100): [clause 2](../../../secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS48990)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [Part 2](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175213)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [subpart 1](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512320) of Part 1, [sections 48](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512402), [50](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512404), [52–56](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512406)
 
