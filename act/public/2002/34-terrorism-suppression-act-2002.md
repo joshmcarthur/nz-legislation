@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2018-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 May 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 17 October 2002
 
@@ -1404,7 +1404,7 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 (1) A Customs officer or authorised person may, without warrant, seize and detain goods if—
 
 - (a) the goods came to his or her attention, or into his or her possession, during a search, inspection, audit, or examination under—
-  - (i) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
+  - (i) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
   - (ia) [subpart 6](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of Part 2 and [sections 114](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140998) and [115](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353130) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009; or
   - (ii) [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 (which relates to reporting of imports and exports of cash); and
 - (b) the goods are in New Zealand and he or she is satisfied that they either—
@@ -1419,16 +1419,18 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 (2) In this section and [sections 47B to 47G](#DLM153303),—
 
-**authorised person**, **Chief Executive**, **the Customs**, **Customs officer** or **officer**, **exportation**, **goods**, and **importation** have the meanings given to them in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**authorised person**, **Chief Executive**, **Customs**, **Customs officer**, **exportation**, **goods**, and **importation** have the meanings given to them in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **cash equivalents** includes (without limitation) bearer bonds, gemstones, money orders, postal notes, precious metals, and travellers cheques.
 
 <details><summary>Amendment history</summary>
 
 - Section 47A: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47A(1)(a)(i): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 47A(1)(a)(ia): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 47A(1)(c)(ii): amended, on 20 November 2007, by [section 25(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034456) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 47A(1)(d)(ii): substituted, on 20 November 2007, by [section 25(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034456) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 47A(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -1464,11 +1466,11 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 
 (3) Goods detained under [section 47A](#DLM152790) must be taken to such place of security as a Customs officer or authorised person directs, and there detained, unless [section 47F](#DLM153311) applies.
 
-(4) [Section 175](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (which protects persons acting under authority of that Act) applies, with all necessary modifications, in relation to the exercise of a power under any of [sections 47A to 47F](#DLM152790) of this Act.
+(4) [Section 264](../2018/4-customs-and-excise-act-2018.md#DLM7039583) of the Customs and Excise Act 2018 (which protects persons acting under authority of that Act) applies, with all necessary modifications, in relation to the exercise of a power under any of [sections 47A to 47F](#DLM152790) of this Act.
 
 (5) Nothing in [section 47A](#DLM152790) limits or affects powers under the following Acts:
 
-- (a) [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
+- (a) [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
 - (ab) [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700):
 - (b) [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md):
 - (c) [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056):
@@ -1477,6 +1479,8 @@ Nothing in this Act prevents a person from bringing any judicial review (whether
 <details><summary>Amendment history</summary>
 
 - Section 47C: inserted, on 12 December 2003, by [section 9(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219472) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 47C(4): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 47C(5)(a): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 47C(5)(ab): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 47C(5)(d): substituted, on 1 December 2009, by [section 220](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451478) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 
@@ -4261,6 +4265,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Maritime Crimes Amendment Act 2017 (2017 No 49): [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210)
 
