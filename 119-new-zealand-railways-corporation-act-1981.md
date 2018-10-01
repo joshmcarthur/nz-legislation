@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # New Zealand Railways Corporation Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 23 October 1981
 
@@ -107,7 +107,7 @@ An Act to establish a corporation to maintain, operate, and develop the services
 
 **transferee company** has the same meaning as in [section 2(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222636) of the New Zealand Railways Corporation Restructuring Act 1990.
 
-(2) In relation to any ballot provided for in the rules set out in [section 74B(1)](#DLM57958), **appropriate financial members of the service organisation** means the financial members of the service organisation who are bound by a determination made under the State Services Conditions of Employment Act 1977 (as applied by [Part 7](#DLM57940) of this Act) or any other Act (being a determination by which members of the service organisation are bound).
+(2) In relation to any ballot provided for in the rules set out in [section 74B(1)](#DLM4038308), **appropriate financial members of the service organisation** means the financial members of the service organisation who are bound by a determination made under the State Services Conditions of Employment Act 1977 (as applied by [Part 7](#DLM57940) of this Act) or any other Act (being a determination by which members of the service organisation are bound).
 
 1949 No 40 s 2; 1971 No 41 s 2(2)(a); 1972 No 64 s 3(a); 1973 No 65 s 2(1)(a); 1979 No 59 [s 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672)
 
@@ -574,7 +574,7 @@ provided that nothing in this Act shall impose on the Corporation any liability 
 
 #### 22 Power to retain goods received for conveyance if subject to unpaid Customs duties
 
-(1) When any goods have been received for conveyance upon a railway, and the consignee or owner has not complied with all the provisions of any law relating to the charge or collection of duties by the New Zealand Customs Service established by the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or has not paid all charges incurred by the Corporation on account of the goods that have accrued upon or prior to receipt of the goods by the Corporation, or if the goods are held awaiting the consignor's order to deliver, they may all be held and detained by the Corporation until all such provisions are complied with, and all such charges (if any) are paid, and the consignor's order to deliver (if necessary) is given.
+(1) When any goods have been received for conveyance upon a railway, and the consignee or owner has not complied with all the provisions of any law relating to the charge or collection of duties by the New Zealand Customs Service continued by the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), or has not paid all charges incurred by the Corporation on account of the goods that have accrued upon or prior to receipt of the goods by the Corporation, or if the goods are held awaiting the consignor's order to deliver, they may all be held and detained by the Corporation until all such provisions are complied with, and all such charges (if any) are paid, and the consignor's order to deliver (if necessary) is given.
 
 (2) During the time the goods are so held and detained the Corporation shall be responsible only as a warehouseman in respect of any loss or damage that may occur thereto.
 
@@ -584,6 +584,7 @@ provided that nothing in this Act shall impose on the Corporation any liability 
 
 <details><summary>Amendment history</summary>
 
+- Section 22(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 22(1): amended, on 1 October 1996, pursuant to [section 294(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
@@ -2655,6 +2656,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
