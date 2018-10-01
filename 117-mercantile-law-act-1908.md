@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Mercantile Law Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/117-mercantile-law-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/117-mercantile-law-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/117/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/117-mercantile-law-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/117-mercantile-law-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/117/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 4 August 1908
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Mercantile Law Act 1908: repealed, on 1 October 2018, by [section 443(1)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 An Act to consolidate certain enactments of the Parliament of New Zealand relating to trade and commerce
 
@@ -686,6 +692,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(1)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 345(2)](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844759)
 
