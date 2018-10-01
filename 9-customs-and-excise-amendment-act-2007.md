@@ -9,11 +9,21 @@ assent: "2007-03-05"
 
 # Customs and Excise Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/9-customs-and-excise-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/9-customs-and-excise-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/9/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/9-customs-and-excise-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/9-customs-and-excise-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/9/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 **Assent:** 5 March 2007
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
 This Act is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs and Excise Amendment Act 2007: repealed, on 1 October 2018, pursuant to [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -51,8 +61,6 @@ This Act amends the [Customs and Excise Act 1996](https://github.com/joshmcarthu
 > - (b) any dangerous or offensive weapon or instrument of any kind whatsoever; or
 > - (c) any ammunition; or
 > - (d) any explosive substance or device, or any other injurious substance or device of any kind whatsoever that could be used to endanger a person's safety
-
-.
 
 (2) The definition of **exportation** in section 2(1) is amended by omitting “section 56(1)(a)” and substituting “section 56”.
 
@@ -524,8 +532,6 @@ Section 191(1) is amended by repealing paragraph [(a)](https://github.com/joshmc
 >   - (iv) to proceed to a Customs place; or
 >   - (v) to proceed as directed by a Customs officer:
 
-.
-
 <a id="DLM405921"></a>
 
 #### 18 Offences in relation to departure of craft
@@ -536,8 +542,6 @@ Section 193(1) is amended by repealing paragraph [(b)](https://github.com/joshmc
 >   - (i) fails to comply with section 34(a) (which relates to outward reports); or
 >   - (ii) refuses to answer any question put to that person by a Customs officer under section 34(b) or knowingly gives a false answer to the question; or
 >   - (iii) fails to produce any documents required by a Customs officer under section 34(c):
-
-.
 
 <a id="DLM405922"></a>
 
@@ -558,8 +562,6 @@ The following section is inserted after section [194](https://github.com/joshmca
 (1) Section 209(1) is amended by inserting the following paragraph after paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
 
 > - (ca) fails, in breach of section 56(2F), to inform the Secretary of Foreign Affairs and Trade that any goods or electronic publications he or she wishes to export are intended for or may have any of the uses described in an order made under section 56(2)(c); or
-
-.
 
 (2) Section [209(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is amended by inserting “(ca)”, after “(b)”.
 
@@ -690,16 +692,16 @@ Section [223(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) is amended by omitting “Food Regulations 1984” and substituting “Food (Safety) Regulations 2002”.
 
-**Legislative history**
+**Eprint notes**
 
-20 July 2006 Introduction (Bill 67-1)
+### 1 General
 
-1 August 2006 First reading and referral to Foreign Affairs, Defence and Trade Committee
+This is an eprint of the Customs and Excise Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-11 December 2006 Reported from Foreign Affairs, Defence and Trade Committee (Bill 67-2)
+### 2 About this eprint
 
-22 February 2007 Second reading
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-27 February 2007 Committee of the whole House (Bill 67-3)
+### 3 Amendments incorporated in this eprint
 
-28 February 2007 Third reading
+Customs and Excise Act 2018 (2018 No 4): [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956)
