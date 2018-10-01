@@ -9,13 +9,25 @@ assent: "2015-11-06"
 
 # Customs and Excise Amendment Act (No 2) 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/100/en/2015-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/100/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Former title:** Organised Crime and Anti-corruption Legislation Bill
+**Version as at:** 1 October 2018
 
 **Assent:** 6 November 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs and Excise Amendment Act (No 2) 2015: repealed, on 1 October 2018, pursuant to [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -93,12 +105,20 @@ This Act amends the [Customs and Excise Act 1996](https://github.com/joshmcarthu
 
 > (7) In this section, **crime involving dishonesty** has the same meaning as in section 2(1) of the Crimes Act 1961.
 
-**Legislative history**
+**Reprints notes**
 
-2015-10-21 Divided from Organised Crime and Anti-corruption Legislation Bill (Bill 219–2) as Bill 219–3F
+### 1 General
 
-2015-11-04 Third reading
+This is a reprint of the Customs and Excise Amendment Act (No 2) 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-11-06 Royal assent
+### 2 Legal status
 
-This Act is administered by the New Zealand Customs Service.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956)
