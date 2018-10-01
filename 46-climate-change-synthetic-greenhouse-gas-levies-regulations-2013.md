@@ -10,9 +10,9 @@ gazetted: "2013-03-28"
 
 # Climate Change (Synthetic Greenhouse Gas Levies) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/46/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/46-climate-change-synthetic-greenhouse-gas-levies-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/46/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 1 October 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [sections 233(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973786), [235(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973791), [244](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974103), [245](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974105), and [246](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974106) of the Climate Change Response Act 2002, His Excellency the Governor-General makes the following regulations, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues tendered after—
+Pursuant to [sections 233(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973786), [235(4)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973791), [244](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974103), [245](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974105), and [246](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974106) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General makes the following regulations, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for Climate Change Issues tendered after—
 
 - (a) having had regard to New Zealand's international obligations relating to synthetic greenhouse gases; and
 - (b) having complied with the requirements specified in [sections 244](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974103) and [247](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974107) of that Act.
@@ -241,7 +241,7 @@ The price of carbon for the 2018 levy year is $17.67, as determined by applying 
 The following information is to be collected and kept under [section 248](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4974109) of the Act in relation to leviable goods that contain a synthetic greenhouse gas specified in [Schedule 2](#DLM5093414):
 
 - (a) shipping and importation documentation, including the following:
-  - (i) all entries required to be made under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
+  - (i) all entries required to be made under the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920):
   - (ii) entry documentation (including any declaration, certificate, permit, or licence):
   - (iii) vouchers:
   - (iv) bills of lading, waybills:
@@ -264,6 +264,12 @@ The following information is to be collected and kept under [section 248](../../
   - (viii) written communications between the importer and any party to the importation:
 - (c) charts and codes of accounts, accounting instruction manuals, and system and programme documentation that describes the accounting system used by the importer or the importer's agent:
 - (d) papers, books, registers, disks, films, tapes, sound tracks, and other devices or things in or on which information contained in the records described in paragraphs (a) to (c) are recorded or stored.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(a)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM5093412"></a>
 
@@ -470,6 +476,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Climate Change (Synthetic Greenhouse Gas Levies) Amendment Regulations 2017](../2017/246-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2017.md#DLM7400543) (LI 2017/246)
 
