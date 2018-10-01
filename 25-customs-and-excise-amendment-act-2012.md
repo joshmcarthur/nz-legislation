@@ -9,11 +9,25 @@ assent: "2012-04-05"
 
 # Customs and Excise Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/25-customs-and-excise-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/25-customs-and-excise-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/25/en/2012-04-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/25-customs-and-excise-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/25-customs-and-excise-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/25/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 **Assent:** 5 April 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs and Excise Amendment Act 2012: repealed, on 1 October 2018, pursuant to [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -661,7 +675,7 @@ Goods that, having regard to all relevant circumstances, it would be reasonable 
 
 <a id="DLM3203739"></a>
 
-#### [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030) (SR 1996/232)
+#### Customs and Excise Regulations 1996 (SR 1996/232)
 
 [Regulation 52](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM221241): add the following paragraphs:
 
@@ -672,12 +686,20 @@ Goods that, having regard to all relevant circumstances, it would be reasonable 
 >   - (i) if revenue liability in the period from 1 January to 30 June or from 1 July to 31 December in any one year is more than $5,000 but less than $10,000, by the 15th working day of July in each year for goods removed during the most recent 6-month period from 1 January to 30 June and by the 15th working day of January in each year for goods removed during the most recent 6-month period from 1 July to 31 December; or
 >   - (ii) if revenue liability in the period from 1 July to 30 June is $5,000 or less, by the 15th working day of July in each year for goods removed during the most recent 12-month period from 1 July to 30 June.
 
-**Legislative history**
+**Reprints notes**
 
-2012-03-06 Divided from Customs and Excise (Joint Border Management Information Sharing and Other Matters) Amendment Bill (Bill 200–2) by committee of the whole House as Bill 200–3A
+### 1 General
 
-2012-03-27 Third reading
+This is a reprint of the Customs and Excise Amendment Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2012-04-05 Royal assent
+### 2 Legal status
 
-This Act is administered by the New Zealand Customs Service.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956)
