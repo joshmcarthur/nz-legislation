@@ -9,9 +9,9 @@ assent: "2014-11-11"
 
 # Trade (Safeguard Measures) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/66/en/2017-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/66/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 11 November 2014
 
@@ -94,7 +94,7 @@ In this Act, unless the context otherwise requires,—
 
 **extended safeguard measure** means a safeguard measure extended under [section 23(2)](#DLM1587479)
 
-**import** has the same meaning as importation in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**import** has the same meaning as importation in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **increased imports** means increased imports of goods into New Zealand, whether it is an absolute increase or a relative increase as compared with the amount of like goods or directly competitive goods produced in New Zealand
 
@@ -123,6 +123,12 @@ In this Act, unless the context otherwise requires,—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
 - (b) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **import**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM1587454"></a>
 
@@ -333,7 +339,13 @@ A **safeguard measure** is any of the following imposed on or in relation to imp
 
 - (a) a safeguard duty:
 - (b) a duty or a variation of any rate of duty under the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767):
-- (c) a restriction on importing the goods under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or the [Imports and Exports (Restrictions) Act 1988](../1988/157-import-control-act-1988.md#DLM137587).
+- (c) a restriction on importing the goods under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) or the [Imports and Exports (Restrictions) Act 1988](../1988/157-import-control-act-1988.md#DLM137587).
+
+<details><summary>Amendment history</summary>
+
+- Section 18(c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM1587474"></a>
 
@@ -517,7 +529,7 @@ All duty imposed under this Act must be paid to, and collected by, the Customs.
 
 #### 28 Transitional provision
 
-The following apply in relation to an inquiry by a Temporary Safeguard Authority under the [Temporary Safeguard Authorities Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md)that the Minister requested before this Act came into force:
+The following apply in relation to an inquiry by a Temporary Safeguard Authority under the [Temporary Safeguard Authorities Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md) that the Minister requested before this Act came into force:
 
 - (a) the inquiry must be completed under that Act as if this Act had not been passed; and
 - (b) the Temporary Safeguard Authority has all the powers it would have had if this Act had not been passed; and
@@ -594,5 +606,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21): [section 26(1)](../2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144)
