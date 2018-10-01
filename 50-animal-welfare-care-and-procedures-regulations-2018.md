@@ -10,9 +10,9 @@ gazetted: "2018-03-29"
 
 # Animal Welfare (Care and Procedures) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2018-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2018
+**Version as at:** 1 October 2018
 
 Patsy Reddy, Governor-General
 
@@ -82,6 +82,11 @@ In these regulations, unless the context otherwise requires,—
 
 **slaughter premises** means premises designed and operated for the purpose of, or for purposes that include, slaughtering animals
 
+**stall**—
+
+- (a) means an enclosure in which a pig is kept individually and that prevents the pig from turning around; but
+- (b) does not include a farrowing crate
+
 **tether** means any form of restraint that secures any part of an animal to an object or the ground
 
 **therapeutic purpose** means for the purpose of responding to an existing disease or injury
@@ -89,6 +94,12 @@ In these regulations, unless the context otherwise requires,—
 **transporter** means a person who is in charge of an animal only for the purpose of transport
 
 **young calf** means a bovine that is up to 14 days of age and has been separated from its mother.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **stall**: inserted, on 1 October 2018, by [regulation 4](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81968) of the Animal Welfare (Care and Procedures) Amendment Regulations 2018 (LI 2018/181).
+
+</details>
 
 <a id="LMS22818"></a>
 
@@ -456,12 +467,18 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 (1) The owner of, and every person in charge of, a pig must ensure that—
 
 - (a) the pig has access at all times to a ventilated shelter that provides protection from extremes of heat and cold; and
-- (b) the pig has access at all times when it is not in a farrowing crate to a dry area that is large enough to allow the pig to stand up, turn around, and lie down in a natural position; and
+- (b) the pig has access at all times when it is not in a farrowing crate or a stall to a dry area that is large enough to allow the pig to stand up, turn around, and lie down in a natural position; and
 - (c) faeces or urine do not accumulate in any area in which the pig is kept to an extent that may pose a threat to the health or welfare of the pig.
 
 (2) A person who fails to comply with this regulation commits an offence and is liable on conviction to a fine not exceeding $900.
 
 (3) The offence in subclause (2) is an infringement offence with an infringement fee of $300.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1)(b): amended, on 1 October 2018, by [regulation 5](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81969) of the Animal Welfare (Care and Procedures) Amendment Regulations 2018 (LI 2018/181).
+
+</details>
 
 <a id="LMS22866"></a>
 
@@ -508,20 +525,28 @@ where—
 
 <a id="LMS22868"></a>
 
-#### 27 Use of mating stalls
+#### 27 Prohibition of stalls other than for mating
 
-(1) The owner of, and every person in charge of, a pig must not confine the pig, or allow the pig to be confined, to a mating stall unless—
+(1) The owner of, and every person in charge of, a pig must not confine the pig, or allow the pig to be confined, to a stall unless—
 
 - (a) the pig is confined to the stall for the purpose of mating; and
 - (b) the confinement is for no more than 7 days per reproductive cycle; and
 - (c) the pig is released from the stall as soon as practicable after mating.
 
-(2) The owner of, and every person in charge of, a pig that is confined to a mating stall must keep records that document compliance with subclause (1).
+(2) The owner of, and every person in charge of, a pig that is confined to a stall must keep records that document compliance with subclause (1).
 
 (3) A person who fails to comply with subclause (1) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 27 heading: replaced, on 1 October 2018, by [regulation 6(1)](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81970) of the Animal Welfare (Care and Procedures) Amendment Regulations 2018 (LI 2018/181).
+- Regulation 27(1): amended, on 1 October 2018, by [regulation 6(2)](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81970) of the Animal Welfare (Care and Procedures) Amendment Regulations 2018 (LI 2018/181).
+- Regulation 27(2): amended, on 1 October 2018, by [regulation 6(2)](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81970) of the Animal Welfare (Care and Procedures) Amendment Regulations 2018 (LI 2018/181).
+
+</details>
 
 ### Sheep
 
@@ -1331,6 +1356,12 @@ There are no transitional, savings, or related provisions relating to these regu
 
 [r 63](#LMS22937)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 Animal Welfare (Pigs) Code of Welfare 2010: amended, on 1 October 2018, by [regulation 7](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81977) of the Animal Welfare (Care and Procedures) Amendment Regulations 2018 (LI 2018/181).
+
+</details>
+
 <a id="LMS22947"></a>
 
 ### Part 1 Amendments that apply on and from the 28th day after the date of the notification of these regulations in the *Gazette*
@@ -1600,7 +1631,7 @@ Replace Minimum Standard No. 4(d) with:
 Replace Minimum Standard No. 5(a) and (b) with:
 
 > - (a) Pigs must have access, at all times, to shelter that is adequately ventilated and provides protection from extremes of heat and cold.
-> - (b) Pigs must have access, at all times when they are not in farrowing crates, to a dry area that is large enough to allow the pigs to stand up, turn around, and lie down in a natural position.
+> - (b) Pigs must have access, at all times when they are not in farrowing crates or stalls, to a dry area that is large enough to allow the pigs to stand up, turn around, and lie down in a natural position.
 > - (c) Faeces or urine must not be allowed to accumulate in any area in which the pig is kept to an extent that may pose a threat to the health or welfare of the pigs.
 
 In Minimum Standard No. 6(c),—
@@ -1611,7 +1642,7 @@ In Minimum Standard No. 6(c),—
 After Minimum Standard No. 6(c), insert:
 
 > - (ca) Pigs must have access, at all times, to shelter that is adequately ventilated and provides protection from extremes of heat and cold.
-> - (cb) Pigs must have access, at all times that they are not in farrowing crates, to a dry area that is large enough to allow the pigs to stand up, turn around, and lie down in a natural position.
+> - (cb) Pigs must have access, at all times that they are not in farrowing crates or stalls, to a dry area that is large enough to allow the pigs to stand up, turn around, and lie down in a natural position.
 > - (cc) Faeces or urine must not be allowed to accumulate in any area in which the pig is kept to an extent that may pose a threat to the health or welfare of the pigs.
 
 Replace Minimum Standard No. 10(c) with:
@@ -1620,16 +1651,25 @@ Replace Minimum Standard No. 10(c) with:
 
 Replace Minimum Standard No. 11(a) with:
 
-> - (a) Pigs must not be confined to mating stalls unless—
->   - (i) confined to a mating stall for the purpose of mating; and
->   - (ii) confined for no more than 7 days per reproductive cycle; and
->   - (iii) released from the mating stall as soon as practicable after mating.
+> - (a) Pigs must not be confined to stalls unless—
+>   - (i) the confinement is for the purpose of mating; and
+>   - (ii) the confinement is for no more than 7 days per reproductive cycle; and
+>   - (iii) the pigs are released from the stalls as soon as practicable after mating.
 
-In Minimum Standard No. 11(c), delete “dry sow”.
+Replace Minimum Standard No. 11(b) with:
+
+> - (b) Where sows and gilts are group housed, they must be managed to minimise the effects of aggression.
+
+Replace Minimum Standard No. 11(c) and (d) with:
+
+> - (c) Where sows and gilts are housed in stalls for the purpose of mating, they must be able to stand in their natural stance without contact with any side of the stall and be able to lie comfortably on their sides without disturbing neighbouring sows or gilts.
+> - (d) Sows and gilts that are in stalls for the purpose of mating must have a dry, smooth, non-slip sleeping area.
 
 Revoke Minimum Standard No. 11(e).
 
-Delete the first sentence of Minimum Standard No. 11(f).
+Replace Minimum Standard No. 11(f) with:
+
+> - (f) If individually confined in a pen, sows and gilts must have sufficient space so that they can stand up, turn around without touching the walls, and lie comfortably in a natural position, and must be provided with separate dunging, lying and eating areas.
 
 Replace Minimum Standard No. 14(b) and (c) with:
 
@@ -1661,8 +1701,11 @@ In Appendix II, insert in their appropriate alphabetical order:
 > | **goad** | An object used to make an animal move, but does not include an electric prodder. |
 > | **lame pig** | A pig that—<br>- (a) is not weight bearing on one or more limbs when moving or standing; or<br>- (b) has a definite limp (shortened stride) that is clearly identifiable to a limb or limbs, with weight placed on the limb or limbs significantly reduced.<br>A pig with a limp is not lame if the cause of the limp is a non-painful condition (such as a conformational fault, a gait abnormality, or a healed injury) and the animal is able to bear weight (although not necessarily evenly) on all four limbs. |
 > | **pain relief** | Any analgesic or local anaesthetic drugs (or both) administered with the aim of providing significant alleviation of pain. |
+> | **stall** | An enclosure in which a pig is kept individually and that prevents the pig from turning around, but does not include a farrowing crate. |
 > | **tail docking** | Shortening or removing the tail of an animal by any method. |
 > | **unobstructed floor space** | Includes unobstructed feeding or dunging floor space. |
+
+In Appendix II, revoke the definitions of **dry sow stall**, **mated gilt**, and **mating stall**.
 
 In Appendix II, replace the definition of **farrowing crate** with:
 
@@ -1926,5 +1969,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Animal Welfare (Care and Procedures) Amendment Regulations 2018](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81959) (LI 2018/181)
 
 Animal Welfare (Care and Procedures) Regulations 2018 (LI 2018/50): [regulation 64(2)(a)](#LMS22938)
