@@ -10,9 +10,9 @@ gazetted: "2003-09-04"
 
 # United Nations (Iraq) Reconstruction Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/217-united-nations-iraq-reconstruction-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/217-united-nations-iraq-reconstruction-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/217-united-nations-iraq-reconstruction-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/217/en/2009-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/217-united-nations-iraq-reconstruction-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/217-united-nations-iraq-reconstruction-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/217-united-nations-iraq-reconstruction-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/217/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 September 2009
+**Version as at:** 1 October 2018
 
 Silvia Cartwright, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 1st day of September 2003
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Foreign Affairs and Trade.
 
-Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the United Nations Act 1946, Her Excellency the Governor-General, acting—
+Pursuant to [section 2](../../../act/public/1946/7-united-nations-act-1946.md#DLM240510) of the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501), Her Excellency the Governor-General, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) for the purpose of giving effect to resolution 1483 (2003) of the Security Council of the United Nations, adopted pursuant to the United Nations Charter on 22 May 2003, calling upon the Government of New Zealand and all other member States of the United Nations to apply in respect of Iraq the measures set out in that resolution,—
@@ -209,7 +209,13 @@ No person may knowingly make a government asset available to a person or entity,
 
 (4) Subclause (3) is subject to [regulations 11](#DLM206721) and [12](#DLM206722).
 
-### Application of Customs and Excise Act 1996 to items of cultural property
+### Application of Customs and Excise Act 2018 to items of cultural property
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM206721"></a>
 
@@ -221,21 +227,20 @@ No person may knowingly make a government asset available to a person or entity,
 
 <a id="DLM206722"></a>
 
-#### 12 Application of Customs and Excise Act 1996 to items of cultural property
+#### 12 Application of Customs and Excise Act 2018 to items of cultural property
 
-(1) All the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [sections 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [231(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [233(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235C(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) extend and apply in relation to goods whose importation is prohibited by [regulation 11(1)](#DLM206721) in all respects as if the importation of the goods were prohibited under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+(1) All the provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858) and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140), [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143), and [6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040145) of Schedule 5) apply to goods whose importation is prohibited by [regulation 11(1)](#DLM206721) as if the importation of the goods were prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
 
-(2) All the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [sections 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [231(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [233(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [234](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [235C(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [236(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) extend and apply in relation to goods whose exportation is prohibited by [regulation 11(2)](#DLM206721) in all respects as if the exportation of the goods were prohibited under [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+(2) All the provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858) and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140), [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143), and [6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040145) of Schedule 5) apply to goods whose exportation is prohibited by [regulation 11(2)](#DLM206721) as if the exportation of the goods were prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
 
 (3) Despite subclauses (1) and (2), if any item of cultural property to which [regulation 4(a) or (b)](#DLM206711) applies is property in which the Crown has title as forfeited goods, the item must—
 
-- (a) not be disposed of under [section 237(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; but
-- (b) instead be given by the Chief Executive of Customs to a person authorised in writing to receive it by the Secretary of Foreign Affairs.
+- (a) not be disposed of under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018; but
+- (b) instead be given by the chief executive of Customs to a person authorised in writing to receive it by the Secretary of Foreign Affairs and Trade.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(1): amended, on 24 September 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
-- Regulation 12(2): amended, on 24 September 2009, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
+- Regulation 12: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -274,53 +279,24 @@ Every person commits an offence against these regulations, and is liable accordi
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 September 2003.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the United Nations (Iraq) Reconstruction Regulations 2003. The reprint incorporates all the amendments to the regulations as at 24 September 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the United Nations (Iraq) Reconstruction Regulations 2003 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Customs and Excise Amendment Act (No 3) 2008 (2008 No 68): [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md)
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
