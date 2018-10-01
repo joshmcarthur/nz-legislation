@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 10 June 1996
 
@@ -110,7 +110,9 @@ An Act to restate and reform the law relating to the management of hazardous sub
 - (a) has the same meaning as in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
 - (b) includes an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544), or a company named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801), of the Public Finance Act 1989
 
-**Customs officer** means any person holding office as a Customs officer appointed under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**Customs officer** means any person holding office as a Customs officer appointed under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
+
+**Customs place** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **department** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
 
@@ -189,7 +191,7 @@ An Act to restate and reform the law relating to the management of hazardous sub
 
 and **explosion** has a corresponding meaning
 
-**exportation** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and **to export** has a corresponding meaning
+**exportation** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018; and **to export** has a corresponding meaning
 
 **exposure limit** means an environmental exposure limit or a tolerable exposure limit (as these terms are defined in [section 77B(6)](#DLM384473))
 
@@ -250,7 +252,7 @@ and **explosion** has a corresponding meaning
 
 **import**, in relation to new organisms, has the same meaning as in [section 2(1)](../1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993
 
-**importation**, in relation to hazardous substances, has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and **to import**, in relation to those substances, has a corresponding meaning
+**importation**, in relation to hazardous substances, has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018; and **to import**, in relation to those substances, has a corresponding meaning
 
 **incidentally imported new organism** means a new organism that is imported in or on goods, but is not—
 
@@ -412,7 +414,9 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **controls**: amended, on 1 December 2017, by [section 4(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **Crown entity**: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Crown entity** paragraph (b): amended, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **Customs officer**: amended, on 1 October 1996, pursuant to [section 294(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **Customs place**: inserted, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **department**: inserted, on 9 April 2008, by [section 4(2)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) **develop**: substituted, on 9 April 2008, by [section 4(1)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) **document**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -421,7 +425,7 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **environmentally sound disposal**: inserted, on 23 December 2004, by [section 4](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198992) of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 2(1) **EPA control**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **EPA notice**: inserted, on 5 September 2015, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 2(1) **exportation**: amended, on 1 October 1996, pursuant to [section 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **exportation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **exposure limit**: inserted, on 22 December 2005, by [section 3(1)](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363402) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
 - Section 2(1) **exposure limit**: amended, on 1 December 2017, by [section 4(4)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **field test**: amended, on 30 October 2003, by [section 4(4)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
@@ -431,7 +435,7 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **heritable material**: inserted, on 28 May 2002, by [section 5](../2002/13-hazardous-substances-and-new-organisms-genetically-modified-organisms-amendment.md#DLM143110) of the Hazardous Substances and New Organisms (Genetically Modified Organisms) Amendment Act 2002 (2002 No 13).
 - Section 2(1) **host organism**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 2(1) **human cells**: inserted, on 30 October 2003, by [section 4(1)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM214966) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
-- Section 2(1) **importation**: amended, on 1 October 1996, pursuant to [section 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **importation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **incidentally imported new organism**: inserted, on 9 April 2008, by [section 4(2)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) **innovative medicine application**: inserted, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 - Section 2(1) **innovative TNP application**: inserted, on 8 November 2016, by [section 11](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554464) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
@@ -2762,7 +2766,7 @@ On the expiry of an approval under [section 49F](#DLM384027) that relates to a h
 
 (1A) The Authority must publicly notify, in 1 or more public notices,—
 
-- (a) an application under [section 96B](#DLM384628) to issue, amend, or revoke a group standard; and
+- (a) an application under [section 96B](#DLM384637) to issue, amend, or revoke a group standard; and
 - (b) the proposal to issue or amend (as the case may be) a group standard; and
 - (c) the Authority's assessment of the matters required under [section 96C(1)(a), (b), (c), (d), and (e)](#DLM384639) in relation to a group standard as proposed to be issued or amended.
 
@@ -4522,7 +4526,7 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 
 (1) This section applies to a requirement by or under this Act to supply any border information to the Ministry (for example, to the chief executive of the department of State responsible for the administration of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) in enforcing this Act in respect of new organisms).
 
-(2) Any person who uses the JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
+(2) Any person who uses a JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
 
 - (a) for complying with the requirement by using the JBMS; and
 - (b) for the time being generally approved in writing by the chief executive of the department of State responsible for the administration of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622).
@@ -4530,13 +4534,15 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 (3) The approved form and manner referred to in subsection (2)—
 
 - (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
-- (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (b) may be set out in rules under [section 325](../2018/4-customs-and-excise-act-2018.md#DLM7039771) of the Customs and Excise Act 2018.
 
 (4) **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993.
 
 <details><summary>Amendment history</summary>
 
 - Section 97AA: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 97AA(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 97AA(3)(b): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -4548,7 +4554,7 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 
 (2) After the commencement of this section, the only ways in which a person can comply with the requirement are—
 
-- (a) by using the JBMS; or
+- (a) by using a JBMS; or
 - (b) by using another means for the time being generally or specifically approved in writing by the responsible person.
 
 (3) **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993, and **responsible person** means, in this section, the person (whether described as the enforcement agency or otherwise) who under [sections 97 to 97B](#DLM384649) of this Act is responsible for enforcement of the requirement.
@@ -4556,6 +4562,7 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 <details><summary>Amendment history</summary>
 
 - Section 97AB: inserted, on 1 July 2016, by [section 18(4)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 97AB(2)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -5319,13 +5326,13 @@ may issue a search warrant.
 
 <a id="DLM384934"></a>
 
-#### 121 Application of Customs and Excise Act 1996 to hazardous substance imported in breach of this Act
+#### 121 Application of Customs and Excise Act 2018 to hazardous substance imported in breach of this Act
 
-A hazardous substance that is being, or has been, imported in breach of this Act is a prohibited import under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and the provisions of that Act (including, for the avoidance of doubt, [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act) apply accordingly.
+A hazardous substance that is being, or has been, imported in breach of this Act is a prohibited import under [section 96](../2018/4-customs-and-excise-act-2018.md#DLM7039309) of the Customs and Excise Act 2018, and the provisions of that Act (including, for the avoidance of doubt, [sections 388](../2018/4-customs-and-excise-act-2018.md#DLM7039857) and [389](../2018/4-customs-and-excise-act-2018.md#DLM7039858)) apply accordingly.
 
 <details><summary>Amendment history</summary>
 
-- Section 121: substituted, on 22 December 2005, by [section 32](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363475) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 121: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -5338,17 +5345,19 @@ A hazardous substance that is being, or has been, imported in breach of this Act
 - (a) in the case of a hazardous substance that is being imported in breach of this Act, direct that the importer of the hazardous substance cause the hazardous substance to remain on the ship or aircraft and leave New Zealand at the importer's own cost and in accordance with the directions of the Customs officer; or
 - (b) in the case of a hazardous substance that has been imported in breach of this Act and has been unloaded from a ship or aircraft, direct that the importer of the hazardous substance cause the hazardous substance to leave New Zealand at the importer's own cost and in accordance with the directions of the Customs officer.
 
-(2) Subsection (1)(b) applies only to hazardous substances that are goods that are subject to the control of the Customs in accordance with [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+(2) Subsection (1)(b) applies only to hazardous substances that are goods that are subject to the control of Customs in accordance with [section 6](../2018/4-customs-and-excise-act-2018.md#DLM7039191) of the Customs and Excise Act 2018.
 
 (3) In this section,—
 
 **cost**, in relation to a hazardous substance that has been imported in breach of this Act, includes the costs of handling, storing, and transporting the hazardous substance
 
-**importer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+**importer** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018.
 
 <details><summary>Amendment history</summary>
 
 - Section 122: substituted, on 22 December 2005, by [section 33](../2005/123-hazardous-substances-and-new-organisms-approvals-and-enforcement-amendment-act.md#DLM363477) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 122(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 122(3) **importer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -5365,7 +5374,7 @@ Any inspector (as defined in [section 2(1)](../1993/95-biosecurity-act-1993.md#D
 (1) For the purposes of this Act, the carrier and the person in charge of any craft that berths, lands, or otherwise arrives in New Zealand from another country, or that is to so berth, land, or arrive, shall—
 
 - (a) ensure that any documentation, required by regulations or any EPA notice, in relation to all hazardous substances loaded onto that craft is available:
-- (b) on arrival of the craft at a port or airport of entry, produce for inspection such documentation as a Customs officer may lawfully specify.
+- (b) on arrival of the craft at a Customs place, produce for inspection such documentation as a Customs officer may lawfully specify.
 
 (2) The carrier and the person in charge of a craft leaving New Zealand shall—
 
@@ -5375,7 +5384,7 @@ Any inspector (as defined in [section 2(1)](../1993/95-biosecurity-act-1993.md#D
 <details><summary>Amendment history</summary>
 
 - Section 124(1)(a): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
-- Section 124(1)(b): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 124(1)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 124(2)(a): amended, on 1 December 2017, by [section 54](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565019) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
@@ -10082,6 +10091,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
@@ -10170,6 +10181,6 @@ District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/
 
 Hazardous Substances and New Organisms Act 1996 (1996 No 30): [sections 142A(6)](#DLM385136), [152(1)](#DLM385166)
 
-Customs and Excise Act 1996 (1996 No 27): [sections 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [294(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+Customs and Excise Act 1996 (1996 No 27): [section 294(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
