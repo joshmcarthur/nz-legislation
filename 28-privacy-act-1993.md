@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 17 May 1993
 
@@ -3171,7 +3171,7 @@ the agency cannot reasonably be required to meet the time limit.
   - (ii) stating that the individual has 5 working days from the receipt of the notice in which to show cause why the action should not be taken; and
 - (b) until the expiration of those 5 working days.
 
-(1A) Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from immediately suspending sole parent support, the supported living payment, an emergency benefit, jobseeker support, a young parent payment, or a youth payment, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to [section 280](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
+(1A) Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from immediately suspending sole parent support, the supported living payment, an emergency benefit, jobseeker support, a young parent payment, or a youth payment, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to [section 308](../2018/4-customs-and-excise-act-2018.md#DLM7039706) of the Customs and Excise Act 2018, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
 
 - (a) specifying particulars of the discrepancy and the suspension of benefit, and any other adverse action the department proposes to take; and
 - (b) stating that the individual has 5 working days from the receipt of the notice to show cause why the benefit ought not to have been suspended or why the adverse action should not be taken, or both—
@@ -3182,12 +3182,12 @@ and the adverse action shall not be taken until the expiration of those 5 workin
 
 (1C) Nothing in subsection (1) prevents the Commissioner of Inland Revenue from immediately taking action to recover amounts relating to—
 
-- (a) unpaid amounts owed to the Commissioner by an individual who is in serious default identified in information supplied to the Commissioner under [section 280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; or
-- (b) financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) owed to the Commissioner by an individual who is identified in information supplied to the Commissioner under [section 280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (a) unpaid amounts owed to the Commissioner by an individual who is in serious default identified in information supplied to the Commissioner under [section 306](../2018/4-customs-and-excise-act-2018.md#DLM7039692) of the Customs and Excise Act 2018; or
+- (b) financial support under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150) owed to the Commissioner by an individual who is identified in information supplied to the Commissioner under [section 307](../2018/4-customs-and-excise-act-2018.md#DLM7039701) or [313](../2018/4-customs-and-excise-act-2018.md#DLM7039738) of the Customs and Excise Act 2018.
 
 (2) Nothing in subsection (1) or subsection (1A) prevents an agency from taking adverse action against an individual if compliance with the requirements of that subsection would prejudice any investigation into the commission of an offence or the possible commission of an offence.
 
-(2A) Nothing in subsection (1) prevents any constable or any bailiff from immediately executing a warrant to arrest an individual in respect of the non-payment of the whole or any part of a fine if the discrepancy arises in respect of arrival and departure information supplied under [section 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 and if, before executing the warrant, the individual concerned is—
+(2A) Nothing in subsection (1) prevents any constable or any bailiff from immediately executing a warrant to arrest an individual in respect of the non-payment of the whole or any part of a fine if the discrepancy arises in respect of arrival and departure information supplied under [section 310](../2018/4-customs-and-excise-act-2018.md#DLM7039718) of the Customs and Excise Act 2018 and if, before executing the warrant, the individual concerned is—
 
 - (a) informed of the intention to execute the warrant; and
 - (b) given an opportunity to confirm—
@@ -3225,14 +3225,17 @@ and the adverse action shall not be taken until the expiration of those 5 workin
 - Section 103(1): amended, on 9 April 2008, by [section 7(2)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Section 103(1): amended, on 10 April 2006, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
 - Section 103(1A): inserted, on 30 June 1993, by section 2(2) of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(1A): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 103(1A): amended, on 15 July 2013, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 103(1A): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 103(1A): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 103(1B): repealed, on 31 August 2017, by [section 396(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030668) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 103(1C): replaced, on 30 March 2013, by [section 50](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683027) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 103(1C)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 103(1C)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 103(2): amended, on 31 August 2017, by [section 396(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030668) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 103(2): amended, on 30 June 1993, by section 2(3)(a) of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(2A): inserted, on 10 April 2006, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) of the Privacy Amendment Act 2006 (2006 No 11).
+- Section 103(2A): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 103(2A): amended, on 1 October 2008, pursuant to[section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 103(3): amended, on 31 August 2017, by [section 396(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030668) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 103(3): amended, on 30 June 1993, by section 2(3)(b) of the Privacy Amendment Act 1993 (1993 No 59).
@@ -4477,7 +4480,7 @@ Documents held by local authorities and containing authorities for the carrying 
 | Births, Deaths, Marriages, and Relationships Registration Act 1995 | [Sections 78A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [78B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) |
 | Citizenship Act 1977 | [Section 26A](../1977/61-citizenship-act-1977.md#DLM444014) |
 | Corrections Act 2004 | [Sections 180 to 180D](../2004/50-corrections-act-2004.md#DLM296572), [181](../2004/50-corrections-act-2004.md#DLM296574), [182](../2004/50-corrections-act-2004.md#DLM296576), and [204](../2004/50-corrections-act-2004.md#DLM297127) |
-| Customs and Excise Act 1996 | [Sections 280 to 280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
+| Customs and Excise Act 2018 | [Sections 306 to 310](../2018/4-customs-and-excise-act-2018.md#DLM7039692) |
 | Education Act 1989 | [Sections 128A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), 238B, and [307D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
 | Electoral Act 1993 | [Sections 263A](87-electoral-act-1993.md#DLM310476) and [263B](87-electoral-act-1993.md#DLM310479) |
 | Electronic Identity Verification Act 2012 | [Section 39](../2012/123-electronic-identity-verification-act-2012.md#DLM1798206) |
@@ -4491,6 +4494,7 @@ Documents held by local authorities and containing authorities for the carrying 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 3: amended, on 31 August 2017, by [section 397(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030669) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 3: amended, on 31 August 2017, by [section 397(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030669) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Schedule 3: amended, on 15 July 2013, by [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -4500,12 +4504,10 @@ Documents held by local authorities and containing authorities for the carrying 
 - Schedule 3: amended, on 20 May 2010, by [section 78(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Schedule 3: amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Schedule 3: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Schedule 3: amended, on 8 August 2008, by [section 298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Schedule 3: amended, on 9 April 2008, by [section 7(3)](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149914) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
 - Schedule 3: amended, on 1 April 2007, by [section 43(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Schedule 3: amended, on 1 April 2007, by [section 43(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Schedule 3: amended, on 28 March 2007, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Schedule 3: amended, on 28 March 2007, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Schedule 3: amended, on 1 July 2006, by [section 9](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM375000) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Schedule 3: amended, on 17 May 2006, by [section 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Schedule 3: amended, on 21 June 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/80-privacy-amendment-act-2005.md) of the Privacy Amendment Act 2005 (2005 No 80).
@@ -4520,7 +4522,6 @@ Documents held by local authorities and containing authorities for the carrying 
 - Schedule 3: amended, on 23 November 2000, by [section 7(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Schedule 3: amended, on 15 November 2000, by section 4(1) of the Privacy Amendment Act 2000 (2000 No 76).
 - Schedule 3: amended, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Schedule 3: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Schedule 3: amended, on 3 September 1996, by section 3 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
 - Schedule 3: amended, on 3 September 1996, by section 8(1) of the Privacy Amendment Act 1996 (1996 No 142).
 - Schedule 3: amended, on 3 September 1996, by section 8(2) of the Privacy Amendment Act 1996 (1996 No 142).
@@ -5049,6 +5050,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
 
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): [Part 1](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887829)
 
 Privacy (Information Sharing Agreement between Ministry of Justice and Crown Law Office) Order 2017 (LI 2017/218): [clause 14](../../../secondary-legislation/pco-drafted/2017/218-privacy-information-sharing-agreement-between-ministry-of-justice-and-crown-law.md#DLM7394724)
@@ -5185,8 +5188,6 @@ Corrections (Social Assistance) Amendment Act 2008 (2008 No 24): [section 7(2), 
 
 Limited Partnerships Act 2008 (2008 No 1): [section 120](../2008/1-limited-partnerships-act-2008.md#DLM1139295)
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 298](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172337)
-
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 [Privacy Amendment Act 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) (2007 No 73)
@@ -5197,7 +5198,7 @@ Sentencing Amendment Act 2007 (2007 No 27): [section 58](../2007/27-sentencing-a
 
 Immigration Advisers Licensing Act 2007 (2007 No 15): [section 96](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407615)
 
-Student Loan Scheme Amendment Act 2007 (2007 No 13): [section 43(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)
+Student Loan Scheme Amendment Act 2007 (2007 No 13): [section 43(2), (4) and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md)
 
 Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): [section 185](../2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md#DLM397798)
 
@@ -5328,8 +5329,6 @@ Privacy Amendment Act 1996 (1996 No 142)
 Fisheries Act 1996 (1996 No 88): [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
 
 Inspector-General of Intelligence and Security Act 1996 (1996 No 47): [sections 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
-
-Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 Dog Control Act 1996 (1996 No 13): [section 79](../1996/13-dog-control-act-1996.md#DLM375484)
 
