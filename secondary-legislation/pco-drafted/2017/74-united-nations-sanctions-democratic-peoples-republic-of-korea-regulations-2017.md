@@ -10,9 +10,9 @@ gazetted: "2017-04-20"
 
 # United Nations Sanctions (Democratic People's Republic of Korea) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/74/en/2018-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/74-united-nations-sanctions-democratic-peoples-republic-of-korea-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/74/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2018
+**Version as at:** 1 October 2018
 
 Patsy Reddy, Governor-General
 
@@ -102,7 +102,7 @@ These regulations come into force on 18 May 2017.
 
 **Committee** means the Committee established by paragraph 12 of resolution 1718 (2006)
 
-**craft** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**craft** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **Customs** means the New Zealand Customs Service
 
@@ -291,6 +291,7 @@ These regulations come into force on 18 May 2017.
 - Regulation 3(1) **bunkering service** paragraph (a): amended, on 28 June 2018, by [regulation 5(1)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 - Regulation 3(1) **bunkering service** paragraph (b): amended, on 28 June 2018, by [regulation 5(1)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 - Regulation 3(1) **bunkering service** paragraph (c): amended, on 28 June 2018, by [regulation 5(1)](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13828) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 3(1) **craft**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3(1) **designated person** paragraph (a)(i): amended, on 4 January 2018, by [regulation 5(1)(a)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **designated person** paragraph (a)(vi): inserted, on 4 January 2018, by [regulation 5(1)(b)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
 - Regulation 3(1) **designated person** paragraph (a)(vii): inserted, on 4 January 2018, by [regulation 5(1)(b)](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492531) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
@@ -390,12 +391,18 @@ Customs may refuse to grant a certificate of clearance for a craft that a Custom
 
 <a id="DLM7215386"></a>
 
-#### 8 Arms: application of Customs and Excise Act 1996
+#### 8 Arms: application of Customs and Excise Act 2018
 
-The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to arms that are—
+The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857) and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858)) apply in relation to arms that are—
 
-- (a) imported to New Zealand from DPRK as if the arms were goods the importation of which is prohibited under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act:
-- (b) intended to be exported to DPRK, or are intended for use in, or for the benefit of, DPRK, as if the arms were goods the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+- (a) imported to New Zealand from DPRK as if the arms were goods the importation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act:
+- (b) intended to be exported to DPRK, or are intended for use in, or for the benefit of, DPRK, as if the arms were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM7215387"></a>
 
@@ -516,9 +523,9 @@ Customs may refuse to grant a certificate of clearance for a craft that a Custom
 
 <a id="DLM7215398"></a>
 
-#### 15 Restricted export goods: application of Customs and Excise Act 1996
+#### 15 Restricted export goods: application of Customs and Excise Act 2018
 
-The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to restricted export goods as if the goods were goods the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act, if the goods are intended—
+The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857) and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858)) apply in relation to restricted export goods as if the goods were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act, if the goods are intended—
 
 - (a) to be exported to DPRK; or
 - (b) for use in DPRK; or
@@ -526,7 +533,7 @@ The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcart
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 15: replaced, on 1 October 2018 (immediately after being replaced by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4)), by [regulation 20](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS43192) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -620,13 +627,13 @@ The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcart
 
 <a id="DLM7215404"></a>
 
-#### 20 Restricted import goods: application of Customs and Excise Act 1996
+#### 20 Restricted import goods: application of Customs and Excise Act 2018
 
-The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to restricted import goods imported to New Zealand from DPRK as if the restricted import goods were goods the importation of which is prohibited under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act.
+The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857) and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858)) apply in relation to restricted import goods imported to New Zealand from DPRK as if the restricted import goods were goods the importation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 20: replaced, on 1 October 2018, by [regulation 21](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS43196) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -656,7 +663,7 @@ The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcart
 
 <details><summary>Amendment history</summary>
 
-- Regulation 21: replaced, on 28 June 2018, by [regulation 7](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS25618) of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
+- Regulation 21: replaced, on 1 October 2018 (immediately after being replaced by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4)), by [regulation 22](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS43193)of the United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018 (LI 2018/86).
 
 </details>
 
@@ -989,9 +996,9 @@ Customs may refuse to grant a certificate of clearance for a craft that a Custom
 
 <a id="LMS5658"></a>
 
-#### 34A Specified petroleum product: application of Customs and Excise Act 1996
+#### 34A Specified petroleum product: application of Customs and Excise Act 2018
 
-The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)) apply in relation to a specified petroleum product as if the specified petroleum product were goods the exportation of which is prohibited under [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act if the specified petroleum product is intended—
+The provisions of the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) (except [sections 388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857) and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858)) apply in relation to a specified petroleum product as if the specified petroleum product were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act if the specified petroleum product is intended—
 
 - (a) to be exported to DPRK; or
 - (b) for use in DPRK; or
@@ -999,7 +1006,7 @@ The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcart
 
 <details><summary>Amendment history</summary>
 
-- Regulation 34A: inserted, on 4 January 2018, by [regulation 7](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492558) of the United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017 (LI 2017/290).
+- Regulation 34A: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -1666,5 +1673,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [United Nations Sanctions (Democratic People’s Republic of Korea) Amendment Regulations 2018](../2018/86-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#LMS13813) (LI 2018/86)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [United Nations Sanctions (Democratic People's Republic of Korea) Amendment Regulations 2017](290-united-nations-sanctions-democratic-peoples-republic-of-korea-amendment.md#DLM7492522) (LI 2017/290)
