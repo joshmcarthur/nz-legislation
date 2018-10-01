@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2018-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 28 September 1993
 
@@ -15833,13 +15833,13 @@ A liquidator of a company has power to—
 
 (4) After paying the claims referred to in subclause (3), the liquidator must next pay the amount of any costs referred to in [section 234(c)](#DLM321177).
 
-(5) After paying the claims referred to in subclause (4), the liquidator must next pay, to the extent that it remains unpaid to the Commissioner of Inland Revenue or to the Collector of Customs, as the case may require, the amount of—
+(5) After paying the claims referred to in subclause (4), the liquidator must next pay, to the extent that it remains unpaid to the Commissioner of Inland Revenue or to the Comptroller of Customs, as the case may require, the amount of—
 
 - (a) tax payable by the company in the manner required by [Part 3](../1985/141-goods-and-services-tax-act-1985.md#DLM83095) of the Goods and Services Tax Act 1985; and
 - (b) tax deductions made by the company under the PAYE rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
 - (c) non-resident withholding tax deducted by the company under the NRWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
 - (d) resident withholding tax deducted by the company under the RWT rules of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300); and
-- (e) duty payable within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (e) duty payable within the meaning of [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018.
 
 <details><summary>Amendment history</summary>
 
@@ -15847,9 +15847,11 @@ A liquidator of a company has power to—
 - Schedule 7 clause 1(2)(d): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Schedule 7 clause 1(3) : amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Schedule 7 clause 1(3)(b) : amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Schedule 7 clause 1(5): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 7 clause 1(5)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 7 clause 1(5)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Schedule 7 clause 1(5)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 7 clause 1(5)(e): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -16419,6 +16421,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2018 (2018 No 27): [Part 6](../2018/27-statutes-amendment-act-2018.md#DLM7227073)
 
 Companies (Maximum Priority Amount) Order 2018 (LI 2018/146): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/146-companies-maximum-priority-amount-order-2018.md)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962186)
 
