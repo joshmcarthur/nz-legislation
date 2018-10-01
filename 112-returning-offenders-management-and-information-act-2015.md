@@ -9,9 +9,9 @@ assent: "2015-11-18"
 
 # Returning Offenders (Management and Information) Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/112/en/2017-05-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/112-returning-offenders-management-and-information-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/112/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 May 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 18 November 2015
 
@@ -63,7 +63,7 @@ The purpose of this Act is to obtain information from returning offenders and es
 
 **court** means the District Court
 
-**Customs place** has the meaning given to it in [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs place** has the meaning given to it in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **detain**, in relation to a person, includes to move the person to a Customs place, Police station, or any other place being used for Police purposes
 
@@ -100,6 +100,7 @@ The purpose of this Act is to obtain information from returning offenders and es
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **Customs place**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) **drug or alcohol condition**: inserted, on 15 May 2017, by [section 4](../2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md#DLM7017409) of the Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 87).
 
 </details>
@@ -643,5 +644,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Returning Offenders (Management and Information) (Drug and Alcohol Testing) Amendment Act 2016](../2016/87-returning-offenders-management-and-information-drug-and-alcohol-testing.md#DLM7017403) (2016 No 87)
