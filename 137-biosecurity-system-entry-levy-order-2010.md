@@ -10,9 +10,9 @@ gazetted: "2010-06-03"
 
 # Biosecurity (System Entry Levy) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/137/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/137/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 1 October 2018
 
 Anand Satyanand, Governor-General
 
@@ -60,11 +60,11 @@ This order comes into force on 1 July 2010.
 
 **chief executive** means the chief executive of the New Zealand Customs Service
 
-**importation** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**importation** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
-**importer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**importer** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
-**Joint Border Management System** has the meaning given in [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Joint Border Management System** has the meaning given in [section 302(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039652) of the Customs and Excise Act 2018
 
 **leviable importation** means an importation on which a levy is payable in accordance with this order
 
@@ -80,7 +80,10 @@ This order comes into force on 1 July 2010.
 <details><summary>Amendment history</summary>
 
 - Clause 3(1) **Customs computerised entry processing system**: revoked, on 24 June 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) of the Biosecurity (System Entry Levy) (Border Processing––Trade Single Window) Amendment Order 2014 (LI 2014/156).
+- Clause 3(1) **importation**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Clause 3(1) **importer**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Clause 3(1) **Joint Border Management System**: inserted, on 24 June 2014, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) of the Biosecurity (System Entry Levy) (Border Processing––Trade Single Window) Amendment Order 2014 (LI 2014/156).
+- Clause 3(1) **Joint Border Management System**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -88,7 +91,7 @@ This order comes into force on 1 July 2010.
 
 #### 4 Levy imposed
 
-(1) A levy is imposed on all importations of goods for which an import entry has been made in the Joint Border Management System (unless an exemption from the import entry transaction fee applies under [regulation 24A](../1996/232-customs-and-excise-regulations-1996.md#DLM220500) of the Customs and Excise Regulations 1996), including—
+(1) A levy is imposed on all importations of goods for which an import entry has been made in a Joint Border Management System (unless an exemption from the import entry transaction fee applies under [regulation 24A](../1996/232-customs-and-excise-regulations-1996.md#DLM220500) of the Customs and Excise Regulations 1996), including—
 
 - (a) import entries:
 - (b) simplified import entries:
@@ -99,6 +102,7 @@ This order comes into force on 1 July 2010.
 
 <details><summary>Amendment history</summary>
 
+- Clause 4(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Clause 4(1): amended, on 24 June 2014, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) of the Biosecurity (System Entry Levy) (Border Processing––Trade Single Window) Amendment Order 2014 (LI 2014/156).
 
 </details>
@@ -174,7 +178,7 @@ The chief executive must—
 
 - (a) the estimated annual costs incurred by the Ministry; by
 - (b) the estimated total number of annual leviable importations that—
-  - (i) are required to be entered under [section 39](../1996/232-customs-and-excise-regulations-1996.md#DLM220723) of the Customs and Excise Act 1996:
+  - (i) are required to be entered under [section 75](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Customs and Excise Act 2018:
   - (ii) are deemed to have been entered under [regulation 23](../1996/232-customs-and-excise-regulations-1996.md#DLM220097) of the Customs and Excise Regulations 1996.
 
 (2) In calculating the levy in respect of any levy year commencing after 30 June 2016 (the **new levy year**), the Director-General must take into account—
@@ -195,6 +199,7 @@ The chief executive must—
 
 <details><summary>Amendment history</summary>
 
+- Clause 7(1)(b)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Clause 7(2): amended, on 1 July 2015, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) of the Biosecurity (System Entry Levy) Amendment Order 2015 (LI 2015/91).
 
 </details>
@@ -449,6 +454,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Biosecurity (System Entry Levy) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) (LI 2018/91)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Biosecurity (System Entry Levy) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) (LI 2015/91)
 
