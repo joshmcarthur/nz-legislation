@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 21 November 2004
 
@@ -94,7 +94,7 @@ In this Act, unless the context otherwise requires,—
 
 **cloned embryo** means a human embryo that is a genetic copy (whether identical or not) of a living or dead human being, a still-born child, a human embryo, or a human foetus
 
-**Customs officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **donated cell** means the whole or part of an *in vitro* human gamete or other *in vitro* human cell that is donated for reproductive purposes
 
@@ -163,6 +163,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5 **Registrar-General**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 5 **still-born child**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -1583,7 +1584,7 @@ The provisions of this Part, other than this section and [sections 43](#DLM31936
 
 #### 73 Detection of import and export offences
 
-(1) A Customs officer may detain any matter or item that he or she finds in the course of exercising any power of search or examination under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), if he or she believes on reasonable grounds that the matter or item is—
+(1) A Customs officer may detain any matter or item that he or she finds in the course of exercising any power of search or examination under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), if he or she believes on reasonable grounds that the matter or item is—
 
 - (a) a gamete, an embryo, or a foetus, or being that is being imported or exported in contravention of [section 8(2)](#DLM319310) or [section 9(2)](#DLM319311); or
 - (b) any equipment or device used in relation to that import or export.
@@ -1595,21 +1596,39 @@ The provisions of this Part, other than this section and [sections 43](#DLM31936
 - (a) responsibility for that matter or item passes from the Customs officer to the authorised person; and
 - (b) [section 72](#DLM319802) applies to that matter or item as if it had been seized under [section 68(1)(d)](#DLM319398).
 
-(4) The following sections of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) apply, with any necessary modifications, to any gamete, embryo, foetus, or being that is imported or exported in contravention of [section 8(2)](#DLM319310) or [section 9(2)](#DLM319311) as if the gamete, embryo, foetus, or being and any equipment or device used in relation to that import or export were a prohibited import or, as the case requires, a prohibited export within the meaning of that Act:
+(4) The following sections of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) apply, with any necessary modifications, to any gamete, embryo, foetus, or being that is imported or exported in contravention of [section 8(2)](#DLM319310) or [section 9(2)](#DLM319311) as if the gamete, embryo, foetus, or being and any equipment or device used in relation to that import or export were a prohibited import or, as the case requires, a prohibited export within the meaning of that Act:
 
-- (a) [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (questioning persons about goods and debt):
-- (b) [section 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (evidence of identity and entitlement to travel):
-- (c) [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (detention of persons questioned about goods or debt):
-- (d) [section 160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (requisition to produce documents):
-- (e) [section 161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (further powers in relation to documents).
+- (a) [section 205](../2018/4-customs-and-excise-act-2018.md#DLM7039465) (questioning persons about goods and debt):
+- (b) [section 201](../2018/4-customs-and-excise-act-2018.md#DLM7039461) (evidence of identity and entitlement to travel):
+- (c) [section 206](../2018/4-customs-and-excise-act-2018.md#DLM7039466) (detention of persons questioned about goods or debt):
+- (d) [section 251](../2018/4-customs-and-excise-act-2018.md#DLM7039552) (requisition to produce documents):
+- (e) [section 252](../2018/4-customs-and-excise-act-2018.md#DLM7039555) (further powers in relation to documents).
 
 (5) If a Customs officer requests an authorised person to assist the Customs officer in the exercise of a power under this section or any of the sections applied by subsection (4), the authorised person may exercise the relevant power under the direction of the Customs officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 73(4): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 73(4)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 73(4)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 73(4)(c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 73(4)(d): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 73(4)(e): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM319804"></a>
 
 #### 74 Exclusion of liability of authorised persons, Customs officers, and assistants
 
-No authorised person, or a person requested to assist an authorised person, or a Customs officer who does, or omits to do, an act in pursuance of a function or power conferred on that person by this Act or by the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) as applied by [section 73](#DLM319803) is under civil or criminal liability for that act or omission unless the person acts, or omits to act, in bad faith or without reasonable cause.
+No authorised person, or a person requested to assist an authorised person, or a Customs officer who does, or omits to do, an act in pursuance of a function or power conferred on that person by this Act or by the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) as applied by [section 73](#DLM319803) is under civil or criminal liability for that act or omission unless the person acts, or omits to act, in bad faith or without reasonable cause.
+
+<details><summary>Amendment history</summary>
+
+- Section 74: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM319805"></a>
 
@@ -1896,6 +1915,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
