@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 4 December 2002
 
@@ -3004,15 +3004,15 @@ In this subpart and [section 204](#DLM165260), unless the context otherwise requ
 
 **accepted notice** means a notice given under [section 137](#DLM165059) that has been accepted by the chief executive under [section 139](#DLM165061)
 
-**chief executive** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**chief executive** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **claimant** means a person who gives a notice under [section 137](#DLM165059)
 
-**control of the Customs** has the same meaning as in [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**control of the Customs** is to be read in accordance with the definition of subject to the control of Customs in [section 6](../2018/4-customs-and-excise-act-2018.md#DLM7039191) of the Customs and Excise Act 2018
 
 **Customs** means the New Zealand Customs Service
 
-**Customs officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **infringing sign** means a sign that is—
 
@@ -3023,7 +3023,10 @@ In this subpart and [section 204](#DLM165260), unless the context otherwise requ
 <details><summary>Amendment history</summary>
 
 - Section 135 **accepted notice**: inserted, on 16 September 2011, by [section 19](../2011/71-trade-marks-amendment-act-2011.md#DLM2290099) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 135 **chief executive**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 135 **control of the Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 135 **Customs**: inserted, on 16 September 2011, by [section 19](../2011/71-trade-marks-amendment-act-2011.md#DLM2290099) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 135 **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3409,7 +3412,7 @@ The court may, on an application by any person, make an order that—
   - (i) by delivering it to him or her in person; or
   - (ii) by posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) by sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person; or
+  - (iv) if the person is a registered user of a registered user system (within the meaning of [section 322](../2018/4-customs-and-excise-act-2018.md#DLM7039763) of the Customs and Excise Act 2018), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the registered user system in relation to that person.
   - (v) by emailing it to the person at an email address that is used by the person.
 
 (2A) In the absence of proof to the contrary, a notice that is emailed to a person must be treated as served on the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
@@ -3423,9 +3426,7 @@ The court may, on an application by any person, make an order that—
 <details><summary>Amendment history</summary>
 
 - Section 155B: inserted, on 7 October 2011, by [section 23](../2011/71-trade-marks-amendment-act-2011.md#DLM2290110) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 155B(2)(d)(iv): amended, on 16 December 2017, by [section 79(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962242) of the Electronic Interactions Reform Act 2017 (2017 No 50).
-- Section 155B(2)(d)(iv): amended, on 24 June 2014, by [section 38(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 155B(2)(d)(iv): amended, on 24 June 2014, by [section 38(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 155B(2)(d)(iv): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 155B(2)(d)(v): inserted, on 16 December 2017, by [section 79(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962242) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 155B(2A): inserted, on 16 December 2017, by [section 79(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962242) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
@@ -3446,7 +3447,7 @@ The court may, on an application by any person, make an order that—
   - (i) by delivering it to him or her in person; or
   - (ii) by posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) by sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person; or
+  - (iv) if the person is a registered user of a registered user system (within the meaning of [section 322](../2018/4-customs-and-excise-act-2018.md#DLM7039763) of the Customs and Excise Act 2018), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the registered user system in relation to that person.
   - (v) by emailing it to the person at an email address that is used by the person.
 
 (3) In the absence of proof to the contrary, a notice that is emailed to a person must be treated as served on the person on the second working day after the date on which it is emailed, and, in proving that the notice was emailed, it is sufficient to prove that the notice was properly addressed and sent to the email address.
@@ -3454,10 +3455,7 @@ The court may, on an application by any person, make an order that—
 <details><summary>Amendment history</summary>
 
 - Section 155C: inserted, on 7 October 2011, by [section 23](../2011/71-trade-marks-amendment-act-2011.md#DLM2290110) of the Trade Marks Amendment Act 2011 (2011 No 71).
-- Section 155C(2)(d)(iv): amended, on 16 December 2017, by [section 80(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962243) of the Electronic Interactions Reform Act 2017 (2017 No 50).
-- Section 155C(2)(d)(iv): amended, on 24 June 2014, by [section 38(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 155C(2)(d)(iv): amended, on 24 June 2014, by [section 38(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 155C(2)(d)(v): inserted, on 16 December 2017, by [section 80(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962243) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 155C(2)(d)(iv): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 155C(3): inserted, on 16 December 2017, by [section 80(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962243) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
@@ -4700,13 +4698,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 11](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962237)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
-
-Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10): [section 38(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
@@ -4724,6 +4722,6 @@ Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60): 
 
 [Trade Marks Amendment Act 2005](../2005/116-trade-marks-amendment-act-2005.md#DLM362630) (2005 No 116)
 
-[Trade Marks Amendment Act 2003](../2003/100-trade-marks-amendment-act-2003.md#DLM218843)(2003 No 100)
+[Trade Marks Amendment Act 2003](../2003/100-trade-marks-amendment-act-2003.md#DLM218843) (2003 No 100)
 
 [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188)
