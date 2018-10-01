@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 8 August 1990
 
@@ -2736,6 +2736,12 @@ and that the risk to safety will not be significantly increased by the granting 
 
 (5) *\[Repealed\]*
 
+2020-07-01
+
+[Civil Aviation (Safety and Security) Levies Amendment Order 2019](../../../secondary-legislation/pco-drafted/2019/108-civil-aviation-safety-and-security-levies-amendment-order-2019.md#LMS181667)
+
+This order is a confirmable instrument and is revoked at the close of 30 June 2020 unless earlier confirmed by an Act of Parliament.
+
 <details><summary>Amendment history</summary>
 
 - Section 42C: inserted, on 10 August 1992, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
@@ -3570,7 +3576,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 65AA Burden of proof of reasonable excuse
 
-In proceedings for an offence against any of [sections 44A(1)](#DLM216909), [46C(1)](#DLM216922), [49(1)(b) and (c)](#DLM216933), [50A(1)](#DLM216950), [51](#DLM216952), [52A](#DLM216957), [52B(1)](#DLM216960), [52C(1)](#DLM216963), [53](#DLM216967), [56A(1)(b)](#DLM1031175), [65P(6)](#DLM217139), [77I(1)](#DLM1031185), [96B(1) and (2)](#DLM218586), and [99C(1)(a) and (b)](#DLM218589),—
+In proceedings for an offence against any of [sections 44A(1)](#DLM216909), [46C(1)](#DLM216922), [49(1)(b) and (c)](#DLM216933), [50A(1)](#DLM216950), [51](#DLM216952), [52A](#DLM216957), [52B(1)](#DLM216960), [52C(1)](#DLM216963), [53](#DLM216967), [56A(1)(b)](#DLM1031175), [65P(6)](#DLM217139), [77I(1)](#DLM1031185), [96B(1) and (2)](#DLM218586), and [99C(1)(a) and (b)](#DLM218714),—
 
 - (a) the prosecutor need not assert absence of reasonable excuse in the charging document; and
 - (b) the burden of proving that the defendant had a reasonable excuse lies on the defendant.
@@ -7267,7 +7273,7 @@ In this Part, the expression **joint venture airport** means an aerodrome or air
 - (a) in the case of alcohol bought for consumption off the airport premises, the passenger is of or over the age stated in [section 5](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012; and
 - (b) in the case of alcohol bought for consumption on the airport premises, the passenger is of or over the age stated in [section 5](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012.
 
-(2) Unless alcohol sold under the authority of subsection (1) has been entered by the passenger concerned for home consumption in accordance with the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), a person must not deliver it by or on behalf of the buyer to any other person within New Zealand, or consume it within New Zealand.
+(2) Unless alcohol sold under the authority of subsection (1) has been entered by the passenger concerned for home consumption in accordance with the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), a person must not deliver it by or on behalf of the buyer to any other person within New Zealand, or consume it within New Zealand.
 
 (3) The Governor-General may, from time to time, by Order in Council, make regulations for either or both of the following purposes:
 
@@ -7286,6 +7292,7 @@ In this Part, the expression **joint venture airport** means an aerodrome or air
 <details><summary>Amendment history</summary>
 
 - Section 96: replaced, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 96(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -12717,9 +12724,13 @@ Please acknowledge your agreement to this request and its terms by appropriate n
 
 see section 2
 
+<a id="LMS98991"></a>
+
 #### 1 Title
 
 This Act is the [Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/42-civil-aviation-cape-town-convention-and-other-matters-amendment-act-2010.md).
+
+<a id="LMS98992"></a>
 
 #### 2 Commencement
 
@@ -12729,15 +12740,21 @@ This Act is the [Civil Aviation (Cape Town Convention and Other Matters) Amendme
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 12–14 brought into force, on 1 November 2010, by the [Civil Aviation (Cape Town Convention and Other Matters) Amendment Act Commencement Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/365-civil-aviation-cape-town-convention-and-other-matters-amendment-act.md) (SR 2010/365).
+- Section 2(1): sections 12–14 brought into force, on 1 November 2010, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/365-civil-aviation-cape-town-convention-and-other-matters-amendment-act.md) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act Commencement Order 2010 (SR 2010/365).
 
 </details>
+
+<a id="LMS98993"></a>
 
 #### 3 Principal Act amended
 
 This Act amends the Civil Aviation Act 1990.
 
+<a id="LMS98995"></a>
+
 ## Part 2 Miscellaneous provisions
+
+<a id="LMS98994"></a>
 
 #### 15 Savings and transitional provisions
 
@@ -12759,6 +12776,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40): [section 35](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090098)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
@@ -12775,7 +12794,7 @@ Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-a
 
 Crown Entities Amendment Act 2013 (2013 No 51): [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
-Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
