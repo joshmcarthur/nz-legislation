@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 16 September 2008
 
@@ -2621,7 +2621,7 @@ A Police employee warranted as a Police transport enforcement officer has the fo
 - (c) the powers of a constable under [section 32](#DLM1351201), [33](#DLM1351206), [35](#DLM1102226), and 36 of this Act:
 - (d) the powers of a constable to execute any unexecuted process for the arrest of any person without having the process in his or her possession:
 - (e) the powers of a constable under [sections 12](../1972/137-aviation-crimes-act-1972.md#DLM409204), [13](../1972/137-aviation-crimes-act-1972.md#DLM409207), and [15](../1972/137-aviation-crimes-act-1972.md#DLM409213) of the Aviation Crimes Act 1972:
-- (f) the powers of a constable under [sections 144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [148B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149BA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [172(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [226](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
+- (f) the powers of a constable under [sections 178](../2018/4-customs-and-excise-act-2018.md#DLM7039433), [210(2), 210(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039472), [211(2)](../2018/4-customs-and-excise-act-2018.md#DLM7039474), [213](../2018/4-customs-and-excise-act-2018.md#DLM7039476), [214](../2018/4-customs-and-excise-act-2018.md#DLM7039477), [267(1)](../2018/4-customs-and-excise-act-2018.md#DLM7039588), and [310](../2018/4-customs-and-excise-act-2018.md#DLM7039718) of the Customs and Excise Act 2018:
 - (g) the powers of a constable under [sections 46(2)–(5)](../2004/16-maritime-security-act-2004.md#DLM241842), [51(1)](../2004/16-maritime-security-act-2004.md#DLM241847), [52(1)](../2004/16-maritime-security-act-2004.md#DLM241848), [54(1) and (3)](../2004/16-maritime-security-act-2004.md#DLM241850), [55(1)](../2004/16-maritime-security-act-2004.md#DLM241851), [56(1)](../2004/16-maritime-security-act-2004.md#DLM241852), and [58(1)](../2004/16-maritime-security-act-2004.md#DLM241854) of the Maritime Security Act 2004.
 
   **Example**
@@ -2633,6 +2633,7 @@ A Police employee warranted as a Police transport enforcement officer has the fo
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 8(a): repealed, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Schedule 1 clause 8(f): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3525,6 +3526,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 24](../2018/27-statutes-amendment-act-2018.md#DLM7227162)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
