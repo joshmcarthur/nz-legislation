@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 16 October 2009
 
@@ -190,7 +190,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
   - (iv) a person or class of persons declared by regulations to be a customer for the purposes of this Act; but
 - (c) excludes a person or class of persons that is declared by regulations not to be a customer for the purposes of this Act
 
-**Customs officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **designated business group** means a group of 2 or more persons in which—
 
@@ -556,6 +556,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **approved entity**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **conveyancing practitioner**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **customer** paragraph (b)(ii): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) **designated business group**: replaced, on 11 August 2017, by [section 5(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **designated non-financial business or profession**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **domestic physical cash transaction**: inserted, on 1 July 2017, by [section 5(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602209) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
@@ -2902,68 +2903,72 @@ A person who commits an offence under any of [sections 106](#DLM2140989), [107](
 
 </details>
 
-### Relationship with Customs and Excise Act 1996
-
-<a id="DLM2140998"></a>
-
-#### 114 Relationship with Customs and Excise Act 1996
-
-(1) Nothing in this Act limits or affects the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
-
-(2) The movement of cash in breach of any requirement of this Act or any regulations is, for the purposes of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the importation or exportation of a prohibited good.
-
-(3) It is the duty of every Customs officer to prevent the movement of cash that is in breach of any requirement of this Act or any regulations.
-
-(4) For the purpose of carrying out the duty in subsection (3), a Customs officer may exercise his or her powers under the following sections of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in relation to uncustomed or prohibited goods:
-
-- (a) [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (questioning persons about goods and debt):
-- (b) [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (detention of persons questioned about goods or debt):
-- (c) [sections 149](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [149C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (which relate to search and seizure):
-- (d) [sections 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (which relate to examination of goods):
-- (e) [section 161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (further powers in relation to documents):
-- (f) [section 165](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (copying of documents obtained during search):
-- (g) [section 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (retention of documents and goods obtained during search):
-- (h) [sections 166A to 166F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (which relate to seizure and detention of goods suspected to be tainted property):
-- (i) [sections 167 to 172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (which relate to search warrants and use of aids by Customs officers).
+### Relationship with Customs and Excise Act 2018
 
 <details><summary>Amendment history</summary>
 
-- Section 114(4)(c): amended, on 1 October 2012, by [section 201(2)](../2012/24-search-and-surveillance-act-2012.md#DLM4355905) of the Search and Surveillance Act 2012 (2012 No 24).
+- Heading: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
-### Computer searches by Customs officer
+<a id="DLM2140998"></a>
+
+#### 114 Relationship with Customs and Excise Act 2018
+
+(1) Nothing in this Act limits or affects the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
+
+(2) The movement of cash in breach of any requirement of this Act or any regulations is, for the purposes of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), the importation or exportation of a prohibited good.
+
+(3) It is the duty of every Customs officer to prevent the movement of cash that is in breach of any requirement of this Act or any regulations.
+
+(4) For the purpose of carrying out the duty in subsection (3), a Customs officer may exercise his or her powers under the following sections of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) in relation to uncustomed or prohibited goods:
+
+- (a) [section 205](../2018/4-customs-and-excise-act-2018.md#DLM7039465) (questioning persons about goods and debt):
+- (b) [section 206](../2018/4-customs-and-excise-act-2018.md#DLM7039466) (detention of persons questioned about goods or debt and suspected to be involved in offences):
+- (c) [sections 210](../2018/4-customs-and-excise-act-2018.md#DLM7039472), [211](../2018/4-customs-and-excise-act-2018.md#DLM7039474), and [214](../2018/4-customs-and-excise-act-2018.md#DLM7039477) (which relate to search and seizure):
+- (d) [sections 225](../2018/4-customs-and-excise-act-2018.md#DLM7039495) and [226](../2018/4-customs-and-excise-act-2018.md#DLM7039500) (which relate to search warrants and use of aids by Customs officers):
+- (e) [sections 227](../2018/4-customs-and-excise-act-2018.md#DLM7039502) and [237](../2018/4-customs-and-excise-act-2018.md#DLM7039529) (which relate to examination of goods):
+- (f) [section 228](../2018/4-customs-and-excise-act-2018.md#DLM7039503) (which relates to search of data in electronic devices):
+- (g) [section 252](../2018/4-customs-and-excise-act-2018.md#DLM7039555) (further powers in relation to documents):
+- (h) [section 257](../2018/4-customs-and-excise-act-2018.md#DLM7039565) (copying of documents obtained during inspection):
+- (i) [section 258](../2018/4-customs-and-excise-act-2018.md#DLM7039566) (retention of documents and goods obtained during inspection):
+- (j) [sections 244 to 249](../2018/4-customs-and-excise-act-2018.md#DLM7039537) (which relate to seizure and detention of goods suspected to be tainted property).
+
+<details><summary>Amendment history</summary>
+
+- Section 114 heading: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 114(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 114(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 114(4): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
+### Stored value instrument searches by Customs officer
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM2353130"></a>
 
-#### 115 Duty of persons with knowledge of computer or computer network or other data storage devices to assist access to Customs officer
+#### 115 Duty to assist Customs officer to access stored value instruments
 
-(1) A Customs officer exercising a search or examination power under [section 114(4)](#DLM2140998) may require a specified person to provide access information and other information or assistance that is reasonable and necessary to allow the Customs officer to access data held in, or accessible from,—
+(1) A Customs officer exercising a search power or an examination power under [section 114(4)](#DLM2140998) may require a specified person to provide access information and other information or assistance that is reasonable and necessary to allow the Customs officer to access data held in a stored value instrument.
 
-- (a) a computer:
-- (b) any other data storage device.
+(2) In this case, [section 130](../2012/24-search-and-surveillance-act-2012.md#DLM4355803) of the Search and Surveillance Act 2012 (which requires persons with knowledge of a computer system or other data storage devices or an Internet site to assist access) applies in respect of the stored value instrument with necessary modifications.
 
-(2) In this section,—
+(3) In this section, **stored value instrument**—
 
-**access information** includes access codes, passwords, encryption keys, and any related information that enables access to a computer or other data storage device
+- (a) means a portable device (for example, a debit card) that contains monetary value that is not physical currency but that can be reloaded or redeemed for cash; and
+- (b) includes an instrument that is prescribed as a bearer-negotiable instrument under [section 153(b)](#DLM2141061).
 
-**specified person** is a person who—
+<details><summary>Amendment history</summary>
 
-- (a) is the owner or lessee of the computer or other data storage device, or is in possession or control of the computer or other data storage device, is an employee of any of the above, or is a service provider who provides service to the above and holds access information; and
-- (b) has relevant knowledge of—
-  - (i) the computer or a computer network of which the computer or other data storage device forms a part; or
-  - (ii) measures applied to protect data held in, or accessible from, the computer or other data storage device.
+- Section 115: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
-(3) A specified person may not be required under subsection (1) to give any information tending to incriminate the person.
-
-(4) Subsection (3) does not prevent a Customs officer exercising a search power from requiring a specified person to provide information that—
-
-- (a) is reasonable and necessary to allow the person exercising the search power to access data held in, or accessible from, a computer or other storage device that contains or may contain information tending to incriminate the specified person; but
-- (b) does not itself tend to incriminate the specified person.
-
-(5) Subsection (3) does not prevent a Customs officer exercising a search power from requiring a specified person to provide assistance that is reasonable and necessary to allow the Customs officer exercising the search power to access data held in, or accessible from, a computer or other storage device that contains, or may contain, information tending to incriminate the specified person.
-
-(6) Subsections (1), (4), and (5) are subject to [section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (which relates to privilege and confidentiality).
+</details>
 
 <a id="DLM2140999"></a>
 
@@ -3468,7 +3473,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 
 - (a) the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
 - (b) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
-- (c) the [Criminal Proceeds (Recovery) Act 2009](8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
+- (c) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
 - (d) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
 - (e) the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md):
 - (f) the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004):
@@ -3495,6 +3500,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 
 - Section 140(1): amended, on 11 August 2017, by [section 52(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161332) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2): replaced, on 11 August 2017, by [section 52(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161332) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 140(2)(c): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 140(2)(h): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 
 </details>
@@ -3766,7 +3772,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 - (c) prescribing the forms of, and the information to be included in, applications, warrants, reports, and other documents required under this Act:
 - (d) prescribing amounts or thresholds that are required to be prescribed for the purposes of this Act or regulations (and 1 or more amounts or thresholds may be prescribed for the purposes of different provisions of this Act or regulations):
 - (e) prescribing the information to be included in records and the manner in which records are to be kept by reporting entities, or any specified class or classes of reporting entities:
-- (f) prescribing other identifying information that allows a transaction to be traced back to the originator for the purposes of section 27(1):
+- (f) prescribing other identifying information that allows a transaction to be traced back to the originator for the purposes of [section 27(1)](#DLM2140866):
 - (g) prescribing the manner in which any notice, report, or other document required by this Act is to be given or served:
 - (h) prescribing for the form of a formal warning and the manner in which it must be issued:
 - (i) specifying Acts for which disclosure of personal information may be made by an AML/CFT supervisor for the purposes of the detection, investigation, and prosecution of offences under the specified Act:
@@ -4372,6 +4378,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 2](../2018/27-statutes-amendment-act-2018.md#LMS11629)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161200) (2017 No 35)
 
