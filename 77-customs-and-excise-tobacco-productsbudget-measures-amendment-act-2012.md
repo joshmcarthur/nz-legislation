@@ -9,11 +9,25 @@ assent: "2012-10-23"
 
 # Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/77/en/2012-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/77/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 **Assent:** 23 October 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012: repealed, on 1 October 2018, pursuant to [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -97,18 +111,20 @@ see sections 5(2) and 6(2) for repealing information
 
 (2) Section 79AB of the principal Act (as inserted by subsection (1)) is repealed on 1 January 2016 (but without affecting any amendments it makes before or on that date).
 
-**Legislative history**
+**Reprints notes**
 
-2012-05-24 Introduction (Bill 22–1), first reading, and referral to Finance and Expenditure Committee
+### 1 General
 
-2012-08-30 Reported from Finance and Expenditure Committee
+This is a reprint of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to them.
 
-2012-09-25 Second reading
+### 2 Legal status
 
-2012-09-26 Divided from Customs and Excise (Tobacco Products—Budget Measures) Amendment Bill by committee of the whole House as Bill 22–2
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2012-10-16 Third reading
+### 3 Editorial and format changes
 
-2012-10-23 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the New Zealand Customs Service.
+### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956)
