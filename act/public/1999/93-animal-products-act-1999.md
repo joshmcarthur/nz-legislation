@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2018-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 March 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 8 September 1999
 
@@ -50,7 +50,7 @@ An Act to replace the Meat Act 1981 and the Dairy Industry Act 1952, and to refo
 
 <details><summary>Amendment history</summary>
 
-- Section 1(3): Part 2 brought into force, on 20 November 2000, by the [Animal Products Act Commencement Order 2000](../../../secondary-legislation/pco-drafted/2000/206-animal-products-act-commencement-order-2000.md#DLM9537) (SR 2000/206).
+- Section 1(3): Part 2 brought into force, on 20 November 2000, by [clause 2](../../../secondary-legislation/pco-drafted/2000/206-animal-products-act-commencement-order-2000.md#DLM9542) of the Animal Products Act Commencement Order 2000 (SR 2000/206).
 - Section 1(5): amended, on 26 September 2002, by [section 3](../2002/29-animal-products-amendment-act-2002.md#DLM148005) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -532,7 +532,7 @@ Except where the context otherwise requires,—
 
 (1) This section applies to a requirement by or under this Act to supply to the Ministry any border information.
 
-(2) Any person who uses the JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
+(2) Any person who uses a JBMS (Joint Border Management System) to comply with the requirement (including, without limitation, by supplying the information to the Customs, or to an appointed agency, in accordance with [section 41D](../1993/95-biosecurity-act-1993.md#DLM4417029) or [41H](../1993/95-biosecurity-act-1993.md#DLM4417034) of the Biosecurity Act 1993) must supply the information in a form and manner—
 
 - (a) for complying with the requirement by using the JBMS; and
 - (b) for the time being generally approved in writing by the Director-General.
@@ -540,7 +540,7 @@ Except where the context otherwise requires,—
 (3) The approved form and manner referred to in subsection (2)—
 
 - (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
-- (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (b) may be set out in rules under [section 325](../2018/4-customs-and-excise-act-2018.md#DLM7039771) of the Customs and Excise Act 2018.
 
 (4) In this section,—
 
@@ -551,6 +551,8 @@ Except where the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 6A: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 6A(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 6A(3)(b): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6A(4): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
@@ -563,7 +565,7 @@ Except where the context otherwise requires,—
 
 (2) After the commencement of this section, the only ways in which a person can comply with the requirement are—
 
-- (a) by using the JBMS; or
+- (a) by using a JBMS; or
 - (b) by using another means for the time being generally or specifically approved in writing by the Director-General.
 
 (3) In this section,—
@@ -577,6 +579,7 @@ Except where the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 6B: inserted, on 1 July 2016, by [section 18(2)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 6B(2)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6B(3): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
@@ -5017,18 +5020,6 @@ The explanatory note of regulations made under [section 118](#DLM35725) must ind
 
 These regulations deemed revoked on close of 30 June 2015 unless confirmed prior to that date.
 
-2019-07-01
-
-[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2018](../../../secondary-legislation/pco-drafted/2018/92-animal-products-fees-charges-and-levies-amendment-regulations-2018.md#LMS45309)
-
-These regulations deemed revoked at the close of 30 June 2019 unless confirmed prior to that date.
-
-2019-07-01
-
-[Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2018](../../../secondary-legislation/pco-drafted/2018/93-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS44375)
-
-These regulations deemed revoked at the close of 30 June 2019 unless confirmed prior to that date.
-
 <details><summary>Amendment history</summary>
 
 - Section 125: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -5967,7 +5958,7 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
   - (viiia) the [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202):
   - (viiib) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
   - (ix) the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) or the [Fisheries Act 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md):
-  - (x) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
+  - (x) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
   - (xi) the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
   - (xia) the [Animal Welfare Act 1999](142-animal-welfare-act-1999.md#DLM49663):
   - (xib) the [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750):
@@ -5992,6 +5983,7 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
 - Section 161(5)(a)(vi): repealed, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 161(5)(a)(viiia): replaced, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 161(5)(a)(viiib): inserted, on 1 June 2005, by [section 24(c)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 161(5)(a)(x): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 161(5)(a)(xia): inserted, on 1 January 2000, by [section 194](142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 161(5)(a)(xib): inserted, on 1 June 2005, by [section 24(d)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(xic): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
@@ -6746,6 +6738,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Food Safety Law Reform Act 2018 (2018 No 3): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
 
