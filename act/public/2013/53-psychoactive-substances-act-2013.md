@@ -9,9 +9,9 @@ assent: "2013-07-17"
 
 # Psychoactive Substances Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 17 July 2013
 
@@ -163,7 +163,7 @@ In this Act, unless the context otherwise requires,—
 
 **constable** has the same meaning as in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
-**Customs officer** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs officer** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **district**, in relation to a territorial authority, has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
@@ -175,7 +175,7 @@ In this Act, unless the context otherwise requires,—
 
 **hazardous substance** has the same meaning as in [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996
 
-**importation** and **importer** have the same meanings as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**importation** and **importer** have the same meanings as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **individual** means a natural person, other than a deceased natural person
 
@@ -264,6 +264,13 @@ In this Act, unless the context otherwise requires,—
 **vehicle** means any conveyance that is capable of being moved under a person's control, whether or not the conveyance is used for the carriage of persons or goods, and includes a motor vehicle, aircraft, train, ship, or bicycle
 
 **wholesaler** means a person engaged in any business that includes the sale of approved products by wholesale.
+
+<details><summary>Amendment history</summary>
+
+- Section 8 **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8 **importation** and **importer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### Meaning of psychoactive substance
 
@@ -2059,12 +2066,19 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 
 <a id="DLM5043139"></a>
 
-#### 105 Application of Customs and Excise Act 1996
+#### 105 Application of Customs and Excise Act 2018
 
-The provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), except [section 209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act, apply to a psychoactive substance that is not an approved product (or part of an approved product) as if it were prohibited goods under that Act, unless the person importing the psychoactive substance—
+The provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), except [sections 388](../2018/4-customs-and-excise-act-2018.md#DLM7039857) and [389](../2018/4-customs-and-excise-act-2018.md#DLM7039858) of that Act, apply to a psychoactive substance that is not an approved product (or part of an approved product) as if it were prohibited goods under that Act, unless the person importing the psychoactive substance—
 
 - (a) holds a licence to import psychoactive substances; and
 - (b) has notified the Authority of the importation in accordance with [section 17(1)](#DLM5043021).
+
+<details><summary>Amendment history</summary>
+
+- Section 105 heading: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 105: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### Review of Act
 
@@ -2463,7 +2477,7 @@ For the avoidance of doubt, and regardless of the outcome of any appeal under [s
 (2) The Authority must not process any application for a licence of a kind described in [section 13(1)(e)](#DLM5043014) or (f) (whether the application is made before or after the commencement of this clause) until both of the following have come into force:
 
 - (a) regulations under [section 95](#DLM5278459) prescribing the fees or charges for applications for licences of that kind; and
-- (b) regulations under [section 101(1)(a)](#DLM5278459) prescribing the particulars, information, documents, samples, or other material that must accompany or be contained in applications for licences of that kind.
+- (b) regulations under [section 101(1)(a)](#DLM5043134) prescribing the particulars, information, documents, samples, or other material that must accompany or be contained in applications for licences of that kind.
 
 <details><summary>Amendment history</summary>
 
@@ -2518,13 +2532,13 @@ No compensation or damages are payable by the Crown for any loss or damage arisi
 
 <a id="DLM5043154"></a>
 
-#### [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) (2004 No 50)
+#### Corrections Act 2004 (2004 No 50)
 
 Repeal [section 23(3)(c)](../2004/50-corrections-act-2004.md#DLM295421).
 
 <a id="DLM5043155"></a>
 
-#### [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) (1975 No 116)
+#### Misuse of Drugs Act 1975 (1975 No 116)
 
 In [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106), repeal the definitions of **temporary class drug** and **temporary class drug notice**.
 
@@ -2538,7 +2552,7 @@ Repeal [sections 4C to 4E](../1975/116-misuse-of-drugs-act-1975.md#DLM3935908).
 
 <a id="DLM5043160"></a>
 
-#### [Misuse of Drugs Amendment Act 2005](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356223) (2005 No 81)
+#### Misuse of Drugs Amendment Act 2005 (2005 No 81)
 
 Repeal [Part 3](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356284).
 
@@ -2546,13 +2560,13 @@ Repeal [Schedule 4](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356877).
 
 <a id="DLM5206300"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 In [Schedule 2](../1975/9-ombudsmen-act-1975.md#DLM431744), Part 2, insert in their appropriate alphabetical order “Psychoactive Substances Expert Advisory Committee” and “Psychoactive Substances Appeals Committee”.
 
 <a id="DLM5043161"></a>
 
-#### [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) (2012 No 24)
+#### Search and Surveillance Act 2012 (2012 No 24)
 
 In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), insert in its appropriate alphabetical order:
 
@@ -2563,7 +2577,7 @@ In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), in
 
 <a id="DLM5043163"></a>
 
-#### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
 In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definition of **infringement notice**, after paragraph (j), insert:
 
@@ -2575,7 +2589,7 @@ In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definit
 
 <a id="DLM5043166"></a>
 
-#### [Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) (SR 2001/112)
+#### Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001 (SR 2001/112)
 
 Replace [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) with:
 
@@ -2605,7 +2619,7 @@ After [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <a id="DLM5043173"></a>
 
-#### [Misuse of Drugs (Restricted Substances) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/373-misuse-of-drugs-restricted-substances-regulations-2008.md) (SR 2008/373)
+#### Misuse of Drugs (Restricted Substances) Regulations 2008 (SR 2008/373)
 
 **Reprints notes**
 
@@ -2622,6 +2636,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72): [section 55](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565020)
 
