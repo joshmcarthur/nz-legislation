@@ -10,9 +10,9 @@ gazetted: "2017-04-20"
 
 # Accident Compensation (Motor Vehicle Account Levies) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/71/en/2017-07-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/71/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 July 2017
+**Version as at:** 1 October 2018
 
 Patsy Reddy, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-These regulations are made under [sections 213(7)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817), [216](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102824), and [329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the Accident Compensation Act 2001—
+These regulations are made under [sections 213(7)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817), [216](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102824), and [329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for ACC made after complying with the consultation requirements of [sections 330](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104106) and [331](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104109) of that Act and after having regard to the principles in section [166A(2)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM6605704) of that Act.
@@ -101,7 +101,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) fitted with a motor having a power output not exceeding 2 kilowatts; and
 - (b) designed to be ridden at a speed not exceeding 50 kilometres per hour under normal conditions of use
 
-**motor spirits** has the same meaning as in [section 79A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**motor spirits** has the same meaning as in [clause 23(3)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040047) of Schedule 3 of the Customs and Excise Act 2018
 
 **motor vehicle**—
 
@@ -172,6 +172,12 @@ In these regulations, unless the context otherwise requires,—
 - (a) that was manufactured on or after 1 January 1919; but
 - (b) that is at least 40 years old on the day that it is registered, reregistered, or licensed; and
 - (c) in relation to which the applicable rate of motor vehicle levy is payable under [Part 1](#DLM7215904) of Schedule 3.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **motor spirits**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM7215881"></a>
 
@@ -2113,6 +2119,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations (No 2) 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/152-accident-compensation-motor-vehicle-account-levies-amendment-regulations-no-2.md) (LI 2017/152)
 
