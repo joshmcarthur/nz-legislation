@@ -9,15 +9,15 @@ assent: "1997-12-10"
 
 # Ministries of Agriculture and Forestry (Restructuring) Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/100/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/100/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 October 2018
 
 **Assent:** 10 December 1997
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -156,7 +156,13 @@ The appointment of every statutory officer who is deemed by [section 7](#DLM4186
 
 #### 11 Powers of certain inspectors, etc, under Customs Orders
 
-In addition to the powers and authorities exercisable by an inspector, chief technical officer, or deputy chief technical officer appointed under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), every employee of the new Ministry who is appointed under that Act (whether before or after the commencement of this Act) has all such powers and authorities as may be reasonably necessary for the enforcement of any Order in Council made under section 48 of the Customs Act 1966 or [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 which prohibits the importation into New Zealand of goods that constitute risk goods within the meaning of the Biosecurity Act 1993.
+In addition to the powers and authorities exercisable by an inspector, chief technical officer, or deputy chief technical officer appointed under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), every employee of the new Ministry who is appointed under that Act (whether before or after the commencement of this Act) has all such powers and authorities as may be reasonably necessary for the enforcement of any Order in Council made under [section 96](../2018/4-customs-and-excise-act-2018.md#DLM7039309) of the Customs and Excise Act 2018 which prohibits the importation into New Zealand of goods that constitute risk goods within the meaning of the Biosecurity Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM418627"></a>
 
@@ -296,12 +302,14 @@ This is a reprint of the Ministries of Agriculture and Forestry (Restructuring) 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
