@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2017-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2017
+**Version as at:** 1 October 2018
 
 Michael Hardie Boys, Governor General
 
@@ -46,7 +46,7 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 (1) In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**Act** means the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
 **biofuel or biofuel blends** means biofuel or biofuel blends specified in item 99.75 of Part A of the Excise and Excise-equivalent Duties Table
 
@@ -66,6 +66,7 @@ Pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2(1) **Act**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 2(1) **biofuel or biofuel blends**: inserted, on 1 February 2017, by [regulation 4](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044908) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 2(1) **certificate of identity**: substituted, at 2 am on 29 November 2010, by [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Regulation 2(1) **ethanol and petrol blends**: inserted, on 1 February 2017, by [regulation 4](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044908) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
@@ -95,16 +96,19 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 #### 3 Working hours of Customs
 
-For the purposes of [regulation 4](#DLM220044),—
+<details><summary>Amendment history</summary>
 
-- (a) except as provided in paragraph (b), the working hours of the Customs shall be from 8 am to 5 pm on Monday to Friday, inclusive:
-- (b) the working hours of the Customs at a Customs airport shall be those determined from time to time in respect of that airport by the chief executive.
+- Regulation 3: revoked, on 1 October 2018, by [regulation 4](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44501) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM220044"></a>
 
 #### 4 Charges for attendance of Customs officers outside working hours of Customs
 
-(1) Whenever, for the purpose of carrying out any provision of the Act, any Customs officer is required to attend at any time outside the working hours of the Customs, the person in charge of or owner of any craft (or the agent of such a person), or the importer, or exporter, or licensee of a Customs controlled area, or other person concerned, in respect of whom or in respect of whose business such attendance is, in the opinion of the chief executive, necessary, shall pay a charge calculated in accordance with the following rates in respect of that attendance:
+(1) Whenever, for the purpose of carrying out any provision of the Act, any Customs officer is required to attend at any time outside the working hours of the Customs, the person in charge of or owner of any craft (or the agent of such a person), or the importer, or exporter, or licensee of a Customs-controlled area, or other person concerned, in respect of whom or in respect of whose business such attendance is, in the opinion of the chief executive, necessary, shall pay a charge calculated in accordance with the following rates in respect of that attendance:
 
 - (a) for attendance on any day that is—
   - (i) a working day (except the day after New Year's Day, or the day on which the anniversary of the province is observed in any particular place); or
@@ -126,6 +130,7 @@ For the purposes of [regulation 4](#DLM220044),—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4(1): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 4(1)(a): amended, on 22 February 2013, by [regulation 4(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992441) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 - Regulation 4(1)(b): amended, on 22 February 2013, by [regulation 4(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992441) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 - Regulation 4(3): amended, on 22 February 2013, by [regulation 4(3)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992441) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
@@ -141,20 +146,49 @@ Where, in respect of any attendance for the purposes of the Act, any reasonable 
 - (a) the person in charge of or owner of any craft, or an agent of such a person; or
 - (b) the importer; or
 - (c) the exporter; or
-- (d) the licensee of a Customs controlled area; or
+- (d) the licensee of a Customs-controlled area; or
 - (e) any other person concerned,—
 
 in respect of whom or in respect of whose business such attendance is, in the opinion of the chief executive, necessary.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 5(d): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105549"></a>
+
+#### 5A Activities of Customs officer on cruise ships en route to New Zealand
+
+The following classes of decisions and activities of a Customs officer, if made or carried out on board a cruise ship that is outside, but en route to, New Zealand, are prescribed for the purposes of [section 411](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039892) of the Act (and are therefore to be treated as having been made or carried out in New Zealand):
+
+- (a) assessing border risk in relation to the craft and its passengers and crew members:
+- (b) collecting, storing, and transmitting information:
+- (c) calculating any duty payable on goods being imported by any of the passengers or crew members:
+- (d) recommending that further action be taken by Customs in relation to the craft or any of its passengers or crew members.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5A: inserted, on 1 October 2018, by [regulation 5](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44503) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
 <a id="DLM220046"></a>
 
-## Part 2 Customs controlled areas
+## Part 2 Customs-controlled areas
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
 
 <a id="DLM220047"></a>
 
-#### 6 Areas required to be licensed as Customs controlled areas
+#### 6 Areas required to be licensed as Customs-controlled areas
 
-Areas used for the following purposes are required pursuant to [section 10(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to be licensed as Customs controlled areas:
+Areas used for the following purposes are required pursuant to [section 56(1)(g)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039261) of the Act to be licensed as Customs-controlled areas:
 
 - (a) the storage, by or for 1 of the following, of specified alcoholic products manufactured in a manufacturing area, where the specified alcoholic products cannot be physically accommodated within the manufacturing area:
   - (i) the manufacturer of the specified alcoholic products:
@@ -165,6 +199,9 @@ Areas used for the following purposes are required pursuant to [section 10(f)](h
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6 heading: amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 6: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 6: amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 6(a): replaced, on 1 February 2017, by [regulation 6](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044917) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
@@ -197,25 +234,34 @@ Areas used for the following purposes are required pursuant to [section 10(f)](h
 
 #### 9 Form of licence
 
-Every Customs controlled area licence granted under the Act shall be in [form 2](#DLM221614).
+Every Customs-controlled area licence granted under the Act shall be in [form 2](#DLM221614).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9: amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
 
 <a id="DLM220053"></a>
 
 #### 10 Annual licence fees
 
-(1) The annual licence fee payable in respect of a Customs controlled area specified in [Schedule 1](#DLM221604) shall be the amount specified in relation to that Customs controlled area in that schedule.
+(1) The annual licence fee payable in respect of a Customs-controlled area specified in [Schedule 1](#DLM221604) shall be the amount specified in relation to that Customs-controlled area in that schedule.
 
 (2) Subject to subclause (3), the annual licence fee shall be payable on 1 July in any year.
 
 (3) Where a licence is granted subject to the payment by the licensee of the prescribed annual licence fee, the prescribed annual licence fee, apportioned on a monthly basis for periods of less than 12 months, shall be paid within 5 working days after the date on which notice is given of the decision to grant the licence.
 
-(4) In any circumstance where a licence for a Customs controlled area is revoked or surrendered under the Act, the whole or part of the annual licence fee may be refunded, remitted, or waived by the chief executive.
+(4) In any circumstance where a licence for a Customs-controlled area is revoked or surrendered under the Act, the whole or part of the annual licence fee may be refunded, remitted, or waived by the chief executive.
 
-(5) Where alternative amounts are shown in [Schedule 1](#DLM221604) for a fee payable in respect of any Customs controlled area, the fee is the lower amount if the total gross revenues obtained by the licensee, in the most recently completed fiscal year, from the sale of dutiable goods held in the Customs controlled area or areas did not exceed $200,000; in all other cases the fee is the higher amount.
+(5) Where alternative amounts are shown in [Schedule 1](#DLM221604) for a fee payable in respect of any Customs-controlled area, the fee is the lower amount if the total gross revenues obtained by the licensee, in the most recently completed fiscal year, from the sale of dutiable goods held in the Customs-controlled area or areas did not exceed $200,000; in all other cases the fee is the higher amount.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(1): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 10(4): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 10(5): added, on 1 July 2008, by [regulation 4](../2008/140-customs-and-excise-fees-amendment-regulations-2008.md#DLM1341407) of the Customs and Excise (Fees) Amendment Regulations 2008 (SR 2008/140).
+- Regulation 10(5): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -223,7 +269,13 @@ Every Customs controlled area licence granted under the Act shall be in [form 2]
 
 #### 11 Storage charges
 
-No charges shall be made by the licensee of a Customs controlled area for the reception or storage of imported goods in a Customs controlled area during the period of 24 hours (exclusive of any day that is not a working day) from the time the goods are received into that area.
+No charges shall be made by the licensee of a Customs-controlled area for the reception or storage of imported goods in a Customs-controlled area during the period of 24 hours (exclusive of any day that is not a working day) from the time the goods are received into that area.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
 
 <a id="DLM220055"></a>
 
@@ -267,40 +319,25 @@ Every CASE licence granted under the Act must be in [form 2B](#DLM221620).
 
 #### 12 Content of advance notice of arrival varies depending on type of craft and what carried
 
-(1) The notice required by [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must contain the information in [regulation 12A](#DLM220067) and—
-
-- (a) *\[Revoked\]*
-- (b) *\[Revoked\]*
-- (c) if the craft to which it relates is an aircraft, the information in [regulation 12C](#DLM220071); and
-- (d) if the craft to which it relates is a ship or a boat, the information in [regulation 12D(1)](#DLM220073); and
-- (e) if the craft to which it relates is a ship primarily involved in the transportation of passengers, the information in [regulation 12D(2)](#DLM220073).
-
-(2) In [regulations 12C](#DLM220071) and [12D](#DLM220073), **status** means, in relation to a person, that person's status in relation to a craft, for example, whether the person is a passenger on, or a crew member of, a craft.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 12: substituted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
-- Regulation 12(1)(a): revoked, on 24 June 2014, by [regulation 6](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089847) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
-- Regulation 12(1)(b): revoked, on 24 June 2014, by [regulation 6](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089847) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 12: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM220067"></a>
 
 #### 12A Content of advance notice of arrival
 
-The advance notice required by [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must contain the following information:
-
-- (a) the estimated date and time of arrival of the craft in New Zealand; and
-- (b) the Customs place or other place at which the craft will arrive; and
-- (c) the name of the person in charge of the craft; and
-- (d) the name and contact details of the person providing the information.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 12A: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 12A: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM220069"></a>
 
@@ -318,72 +355,46 @@ The advance notice required by [section 21(1)(a)](https://github.com/joshmcarthu
 
 #### 12C Content of advance notice of arrival: aircraft
 
-The advance notice required under [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all aircraft must contain the following information:
-
-- (a) the type of aircraft; and
-- (b) the aircraft's registration number; and
-- (c) the aircraft's originating airport; and
-- (d) the name of every airport at which the aircraft has landed between its originating airport and arrival at the Customs place or place of arrival; and
-- (e) the name of every airport in New Zealand at which it intends to land; and
-- (f) the status of each traveller, including passengers and crew members; and
-- (g) the respective numbers of passengers and crew members on the aircraft; and
-- (h) in respect of every passenger and crew member—
-  - (i) the person's full name, date of birth, gender, and nationality; and
-  - (ii) an indication of whether the person's travel document is a passport or certificate of identity, the number and expiry date of the passport or certificate of identity, the State or organisation that issued it, and the city in which it was issued; and
-  - (iii) the airport at which the person embarked on the aircraft; and
-  - (iv) whether the person is disembarking at the Customs place and, if not, the airport at which the person is expected to disembark; and
-- (i) the crew ranking or rating of every crew member on the aircraft; and
-- (j) the Customs place or other place at which the aircraft is intended to depart from New Zealand, the aircraft's expected time of departure, and its intended place of overseas destination.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 12C: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 12C: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM220073"></a>
 
 #### 12D Content of advance notice of arrival: ships and boats
 
-(1) The advance notice required under [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all ships and boats must contain the following information:
-
-- (a) the type of ship or boat and its gross tonnage; and
-- (b) the name and identity of the ship or boat, including its voyage number, International Maritime Organisation number, the country of registration, registration number if applicable, and its radio call sign; and
-- (c) the name of the ship or boat's owner or charterer; and
-- (d) details of the ship or boat's voyage, including the name of every port in New Zealand at which the ship or boat intends to call and the estimated date of arrival at each of those ports; and
-- (e) the ship or boat's originating port; and
-- (f) the next overseas port for which the ship or boat is destined; and
-- (g) the respective numbers of passengers and crew members on board the ship or boat; and
-- (h) the date and port at which the ship or boat's crew members signed on; and
-- (i) in respect of every passenger and crew member—
-  - (i) the person's full name, date of birth, gender, and nationality, and status; and
-  - (ii) the number of the person's passport or certificate of identity, the State or organisation that issued it, and the city in which it was issued; and
-  - (iii) the port at which the person embarked on the ship or boat; and
-  - (iv) whether the person is disembarking at the Customs place and, if not, the port or place at which the person is expected to disembark; and
-- (j) the crew ranking or rating of every crew member on the ship or boat.
-
-(2) The advance notice required under [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act for all ships primarily involved in the transportation of passengers (for example, a cruise ship) must contain information on the expected time and date of departure of the craft from the Customs place or other place of departure.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 12D: inserted, on 1 December 2004, by [regulation 4](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295680) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 12D: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM220075"></a>
 
 #### 13 Period of advance notice of arrival
 
-For the purposes of [section 21(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the period of advance notice required to be given is—
+For the purposes of [section 12(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039203) of the Act, the period of advance notice required to be given is—
 
 - (a) in the case of a ship, not less than 48 hours before the estimated time of arrival of the ship in New Zealand; and
 - (b) in the case of an aircraft, not less than 2 hours before the estimated time of arrival of the aircraft in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6167205"></a>
 
 #### 13AA Deadline prescribed for inward cargo report
 
-The deadline for an inward cargo report required by [section 21A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is,—
+The deadline for an inward cargo report required by [section 14](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039205) of the Act is,—
 
 - (a) in the case of a ship or boat, 48 hours before the estimated time of arrival of the craft in New Zealand; and
 - (b) in the case of an aircraft, 2 hours before the estimated time of arrival of the aircraft in New Zealand.
@@ -391,6 +402,7 @@ The deadline for an inward cargo report required by [section 21A](https://github
 <details><summary>Amendment history</summary>
 
 - Regulation 13AA: inserted, on 24 June 2014, by [regulation 8](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089849) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 13AA: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -400,7 +412,7 @@ The deadline for an inward cargo report required by [section 21A](https://github
 
 (1) The following persons must pay an inward cargo transaction fee:
 
-- (a) every person who gives the Customs an inward cargo report under [section 21A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+- (a) every person who gives the Customs an inward cargo report under [section 14](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039205) of the Act:
 - (b) every person who lodges a document that the chief executive requires under [regulation 26(2)](#DLM220504) when—
   - (i) that document relates to goods on a craft being imported by 1 or more importers; and
   - (ii) in relation to any one importer's goods, no duty is payable or the total duty payable is less than $60.
@@ -430,6 +442,7 @@ The deadline for an inward cargo report required by [section 21A](https://github
 <details><summary>Amendment history</summary>
 
 - Regulation 13A: inserted, on 1 December 2004, by [regulation 3](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294605) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 13A(1)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 13A(1)(a): amended, on 24 June 2014, by [regulation 9(1)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 13A(1)(b)(ii): amended, on 1 October 2010, by [regulation 4](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167617) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
 - Regulation 13A(2)(a): amended, on 24 June 2014, by [regulation 9(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089851) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
@@ -447,10 +460,16 @@ The deadline for an inward cargo report required by [section 21A](https://github
 
 #### 14 Inward report of craft
 
-The time within which an inward report must be delivered under [section 26(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is—
+The time within which an inward report must be delivered under [section 24(1)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039216) of the Act is—
 
 - (a) in the case of a ship, within 24 hours of arriving at a Customs place; and
 - (b) in the case of an aircraft, within 1 hour of arriving at a Customs place.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM220080"></a>
 
@@ -461,7 +480,13 @@ A person who has arrived in New Zealand on a craft—
 - (a) that has returned to New Zealand after a journey that did not extend beyond the exclusive economic zone; and
 - (b) that did not meet during that journey with any other craft or persons entering the exclusive economic zone from a point outside New Zealand—
 
-is exempted from the requirements of subsections (1) and (3) of [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, and [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+is exempted from the requirements of [sections 29(2) and (3)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039226) and [30(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039227) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM220081"></a>
 
@@ -472,19 +497,31 @@ Any craft that is to depart from New Zealand on a journey—
 - (a) that is not intended to extend beyond the exclusive economic zone; and
 - (b) that is not intended to include a meeting with any craft or persons entering the exclusive economic zone from a point outside New Zealand—
 
-is exempt from the requirements of [sections 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+is exempt from the requirements of [sections 35(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039233) and [41(1) and (2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039239) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM220082"></a>
 
 #### 17 Exemption from requirement to depart from Customs place and present outgoing baggage
 
-Any person who is on, or about to embark onto, a craft described in [regulation 16](#DLM220081) is exempt from the requirements of [sections 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+Any person who is on, or about to embark onto, a craft described in [regulation 16](#DLM220081) is exempt from the requirements of [sections 31(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039228) and [33(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039230) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM220083"></a>
 
 #### 17A Delivery time of advance notice of departure of craft
 
-An advance notice of departure must be delivered to the Customs under [section 34(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act,—
+An advance notice of departure must be delivered to the Customs under [section 37(2)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039235) of the Act,—
 
 - (a) in the case of a ship or boat, not less than 4 hours before the intended time of departure of the craft to which it relates; and
 - (b) in the case of an aircraft, not less than 30 minutes before the intended time of departure of the craft to which it relates.
@@ -493,6 +530,7 @@ An advance notice of departure must be delivered to the Customs under [section 3
 
 - Regulation 17A: inserted, on 1 December 2004, by [regulation 5](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295687) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 - Regulation 17A heading: amended, on 24 June 2014, by [regulation 10(1)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089852) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 17A: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 17A: amended, on 24 June 2014, by [regulation 10(2)](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089852) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
@@ -501,7 +539,7 @@ An advance notice of departure must be delivered to the Customs under [section 3
 
 #### 17B Deadline prescribed for outward cargo report
 
-The deadline for an outward cargo report required by [section 37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is,—
+The deadline for an outward cargo report required by [section 45](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039243) of the Act is,—
 
 - (a) in the case of a ship or boat and cargo more than half of which, by volume, is not in bulk cargo containers, 48 hours after the time of departure from the point or place in New Zealand of the craft to which the report relates; and
 - (b) in the case of a ship or boat and cargo more than half of which, by volume, is in bulk cargo containers, 24 hours after the time of departure from the point or place in New Zealand of the craft to which the report relates; and
@@ -510,6 +548,7 @@ The deadline for an outward cargo report required by [section 37A](https://githu
 <details><summary>Amendment history</summary>
 
 - Regulation 17B: inserted, on 24 June 2014, by [regulation 11](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089853) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 17B: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -567,24 +606,19 @@ The conditions under which stores may be shipped free of duty, or under drawback
 
 #### 20A Access to information on border-crossing craft and border-crossing persons
 
-A person who is required to give the Customs access to information under [section 38D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [section 38E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must provide the Customs with electronic access to the required information in a way that—
-
-- (a) enables the Customs to access the information from within New Zealand without the need to make an international connection; and
-- (b) allows for a physical connection—
-  - (i) with any Customs electronic system used for the purpose of viewing the required information; and
-  - (ii) that enables the Customs to view the information directly from a location designated by the Customs for that purpose.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 20A: inserted, on 1 December 2004, by [regulation 6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 20A: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM220092"></a>
 
 #### 20B Access to business records
 
-A person to whom [section 95A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must give the Customs electronic access to the records that he or she is required to keep under [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, in a way that—
+A person to whom [section 357](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039817) of the Act applies must give the Customs electronic access to the records that he or she is required to keep under [section 354](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039809) of the Act, in a way that—
 
 - (a) enables the Customs to access the information from within New Zealand without the need to make an international connection; and
 - (b) allows for a physical connection—
@@ -594,6 +628,7 @@ A person to whom [section 95A](https://github.com/joshmcarthur/nz-legislation/bl
 <details><summary>Amendment history</summary>
 
 - Regulation 20B: inserted, on 1 December 2004, by [regulation 6](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295689) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 20B: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -605,17 +640,23 @@ A person to whom [section 95A](https://github.com/joshmcarthur/nz-legislation/bl
 
 #### 21 When entry of imported goods to be made
 
-The time within which entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be made is—
+(1) The time within which entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Act applies must be made is—
 
 - (a) in the case of goods imported by sea or air, before the date on which the goods are to be imported or within 20 working days after the date of importation of the goods:
 - (b) *\[Revoked\]*
-- (c) in the case of goods removed for home consumption from a Customs controlled area licensed for the purpose described in [regulation 6(b)](#DLM220047), within 15 working days from the end of the month in which the goods were removed from the Customs controlled area:
-- (d) in the case of goods entered by way of an Import Entry for Transportation in New Zealand or for Removal for Export as prescribed by the chief executive in rules made under [section 288(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act where a further entry is required by those rules, within 20 working days after the date on which the first entry was made in respect of those goods.
+- (c) in the case of goods removed for home consumption from a Customs-controlled area licensed for the purpose described in [regulation 6(b)](#DLM220047), within 15 working days from the end of the month in which the goods were removed from the Customs-controlled area:
+- (d) in the case of goods entered by way of an Import Entry for Transportation in New Zealand or for Removal for Export as prescribed by the chief executive’s rules made for the purposes of [section 75(1)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Act where a further entry is required by those rules, within 20 working days after the date on which the first entry was made in respect of those goods.
+
+(2) However, if goods that are exempt under [regulation 25(1)](#DLM220503) cease to be exempt under regulation 25(2), they must be entered within 20 working days after the date on which they cease to be exempt.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 21(a): replaced, on 1 February 2013, by [regulation 4](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909407) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
-- Regulation 21(b): revoked, on 1 February 2013, by [regulation 4](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909407) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
+- Regulation 21(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 21(1)(a): replaced, on 1 February 2013, by [regulation 4](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909407) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
+- Regulation 21(1)(b): revoked, on 1 February 2013, by [regulation 4](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909407) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
+- Regulation 21(1)(c): amended, on 1 October 2018, by [regulation 6(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44504) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 21(1)(d): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 21(2): inserted, on 1 October 2018, by [regulation 6(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44504) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -623,19 +664,27 @@ The time within which entry of goods to which [section 39(1)](https://github.com
 
 #### 22 Period for claiming imported goods
 
-The period within which imported goods must be claimed for the purposes of [section 39(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is 3 months after the date of their importation.
+The period within which imported goods must be claimed for the purposes of [section 75(7)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Act is 3 months after the date of their importation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM220097"></a>
 
 #### 23 When entry of imported goods deemed to be made
 
-An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies is deemed to have been made for the purposes of the Act,—
+An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Act applies is deemed to have been made for the purposes of the Act,—
 
-- (a) in the case of an entry made by means of an electronic message, on the date and at the time that the JBMS generates a lodgement number in respect of the receipt of that message; and
+- (a) in the case of an entry made by means of an electronic message, on the date and at the time that the JBMS (as defined in [section 302(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039652) of the Act) generates a lodgement number in respect of the receipt of that message; and
 - (b) in any other case, when the entry has been received by the Customs.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 23: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 23(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 23(a): amended, on 24 June 2014, by [regulation 12](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089855) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 
 </details>
@@ -644,14 +693,16 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 
 #### 24 Passing of entry of imported goods
 
-An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies is deemed to have been passed in accordance with the Act,—
+An entry of goods to which [section 75(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Act applies is deemed to have been passed in accordance with the Act,—
 
-- (a) in the case of an entry for home consumption, when the JBMS debits the importer's deferred payment account, or raises a cash account in respect of the duty payable; and
+- (a) in the case of an entry for home consumption, when the JBMS (as defined in [section 302(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039652) of the Act) debits the importer's deferred payment account, or raises a cash account in respect of the duty payable; and
 - (b) in the case of an entry of goods deemed to have been made in accordance with [regulation 26](#DLM220504), when entry is deemed to have been made according to that regulation; and
 - (c) in any other case, when a delivery order message is generated by the Customs.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 24: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 24(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 24(a): amended, on 24 June 2014, by [regulation 13](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089856) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
 - Regulation 24(c): substituted, on 1 December 2004, by [regulation 7](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295693) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
@@ -663,10 +714,10 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 
 (1) An import entry transaction fee of $29.26 must be paid by every person who—
 
-- (a) makes (whether voluntarily or in compliance with the Act) an import entry under [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+- (a) makes (whether voluntarily or in compliance with the Act) an import entry under [section 75(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Act:
 - (b) lodges a document under [regulation 25(i)(iii)](#DLM220503) in relation to goods on which the total duty payable is $60 or more:
 - (c) lodges a document required by the chief executive under [regulation 26(2)](#DLM220504) in relation to goods imported on the same craft by a single importer:
-- (d) gives security for goods that the chief executive is satisfied have been temporarily imported in accordance with [section 116(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+- (d) gives security for goods that the chief executive is satisfied have been temporarily imported in accordance with [section 136(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039403) of the Act.
 
 (2) The import entry transaction fee is payable to the Customs to assist in meeting costs and expenses incurred by the Customs in undertaking the following functions and duties relating to the importation of goods:
 
@@ -679,7 +730,7 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 (4) Despite subclause (1), an import entry transaction fee is not payable if the import entry, document, or transaction described in subclause (1) relates only to—
 
 - (a) goods conveyed, removed, or trans-shipped for export; or
-- (b) goods subject to the control of the Customs that are to be transported from one Customs controlled area to another Customs controlled area for future Customs clearance; or
+- (b) goods subject to the control of Customs that are to be transported from one Customs-controlled area to another Customs-controlled area for future Customs clearance; or
 - (c) goods in relation to which an entry has already been made and the duty paid because an entry was made in respect of those goods when an earlier consignment was found to be short-packed, short-shipped, or short-landed; or
 - (d) goods in relation to which full details are not available in order to make a full or complete entry; or
 - (e) goods that—
@@ -689,7 +740,7 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 
 (5) An import entry transaction fee is not payable, or if already paid must be refunded, if—
 
-- (a) the import entry to which it relates is cancelled under [section 155A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
+- (a) the import entry to which it relates is cancelled under [section 239](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039531) of the Act; or
 - (b) the document described in subclause (1) to which it relates is withdrawn or cancelled with the permission of a Customs officer.
 
 (6) The import entry transaction fee is inclusive of goods and services tax.
@@ -701,9 +752,12 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 - Regulation 24A: substituted, on 1 December 2004, by [regulation 4](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294608) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 24A(1): substituted, on 1 July 2010, by [regulation 4(1)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
 - Regulation 24A(1): amended, on 1 August 2013, by [regulation 6](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992405) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 24A(1)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 24A(1)(b): amended, on 1 October 2010, by [regulation 5](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167618) of the Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010 (SR 2010/254).
+- Regulation 24A(1)(d): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 24A(4): substituted, on 1 July 2010, by [regulation 4(2)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
-- Regulation 24A(5)(a): amended, on 1 July 2010, by [regulation 4(3)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
+- Regulation 24A(4)(b): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 24A(5)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 24A(7): added, on 1 July 2010, by [regulation 4(4)](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912021) of the Customs and Excise Amendment Regulations 2010 (SR 2010/127).
 
 </details>
@@ -712,33 +766,72 @@ An entry of goods to which [section 39(1)](https://github.com/joshmcarthur/nz-le
 
 #### 25 Certain imported goods exempt from entry
 
-The following goods or classes of goods are exempt from the requirements of [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+(1) The following goods or classes of goods are exempt from the requirements of [section 75(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Act:
 
 - (a) any goods not unloaded in New Zealand that are destined for a point outside New Zealand:
-- (b) any craft, not being owned or registered in New Zealand, that arrives in New Zealand from a foreign port or airport as part of an international voyage and—
-  - (i) during that voyage travels to 1 or more Customs places within New Zealand for a period no longer than 6 months before departing for a foreign port or airport; and
-  - (ii) is engaged in the movement of cargo between Customs places in New Zealand:
+- (b) a craft that—
+  - (i) is not owned or registered in New Zealand; and
+  - (ii) is visiting New Zealand temporarily as part of a commercial international voyage; and
+  - (iii) arrives at a Customs place; and
+  - (iv) is not engaged in the movement of cargo or passengers between places within New Zealand (otherwise than as a result of an unscheduled diversion of the international voyage):
+- (ba) a craft that—
+  - (i) is not owned or registered in New Zealand; and
+  - (ii) is visiting New Zealand temporarily as part of a commercial international voyage; and
+  - (iii) arrives at a Customs place; and
+  - (iv) is engaged in the movement of cargo or passengers between Customs places; and
+  - (v) is intended to remain in New Zealand for less than 6 months:
+- (bb) an aircraft that—
+  - (i) is not owned or registered in New Zealand; and
+  - (ii) is visiting New Zealand temporarily as part of a private international voyage; and
+  - (iii) arrives at a Customs place; and
+  - (iv) is intended to remain in New Zealand for less than 6 months:
 - (c) any craft that arrives solely for repair during the course of an international voyage:
 - (d) a military craft forming part of the armed services of any foreign country:
+- (da) a craft owned or operated by the Government of a foreign country that arrives in New Zealand on official government business (other than a craft to which paragraph (d) applies):
 - (e) any New Zealand owned or registered craft, not being imported as cargo, that has previously been entered for home consumption:
 - (f) any craft built in New Zealand, not being imported as cargo, that has not previously been entered for export:
 - (g) any stores to which [regulation 18](#DLM220085) applies on the condition that they are declared on a stores list and on a further condition that the stores are kept in a secure area to the satisfaction of the chief executive:
 - (h) the following goods subject to the condition that the importer enters into and complies with such covenants as may be required by the chief executive:
   - (i) any bulk cargo containers and accessories therefor, including clip-on refrigerator units:
   - (ii) any pallet that has a value of less than $100 and is imported laden; provided that the chief executive is satisfied that the pallet has not been imported for sale or re-use in New Zealand:
-  - (iii) any pallet that has a value of less than $100 and is imported unladen and any pallet (whether imported laden or unladen) that has a value of $100 or more being in either case a pallet that is imported temporarily and in respect of which a permit under [section 47(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act has been granted:
+  - (iii) any pallet that has a value of less than $100 and is imported unladen and any pallet (whether imported laden or unladen) that has a value of $100 or more being in either case a pallet that is imported temporarily and in respect of which a permit under [section 85(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039295) of the Act has been granted:
   - (iv) any wagons, trolleys, and wheeled pallets especially designed for the handling of bulk cargo containers:
   - (v) any lighters imported temporarily for the purpose of facilitating the loading and unloading of cargo:
   - (vi) any spools, bobbins, and similar articles that are used to convey or transport imported goods, and that are to be returned to the supplier of those goods:
-- (ha) goods that are to be, or are being, transhipped internationally, and are covered by a transhipment request under [section 48A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) agreed to by the chief executive:
+- (ha) goods that are to be, or are being, transhipped internationally, and are covered by a transhipment request under [section 87(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039298) of the Act agreed to by the chief executive:
 - (i) any postal articles, on the condition that—
   - (i) the goods have been imported by a person other than in the course of a business activity carried on by that person; and
   - (ii) the goods are not subject to a licence or permit under any Act; and
-  - (iii) the importer complies with any requirement of the chief executive for the lodgement of any document (not being an entry) in respect of those goods.
+  - (iii) the importer complies with any requirement of the chief executive for the lodgement of any document (not being an entry) in respect of those goods:
+- (j) human remains being imported for burial or cremation, on condition that a bill of lading, air consignment note, or air waybill for the remains is presented to a Customs officer.
+
+(2) However, goods cease to be exempt under subclause (1) if any of the following occurs:
+
+- (a) in the case of a craft exempt under subclause (1)(ba) or (bb), the craft does not depart from New Zealand within 6 months:
+- (b) in the case of goods exempt under subclause (1)(g) or (h)(ii), a condition referred to in that provision ceases to be met:
+- (c) in any case, the goods otherwise cease to meet the criteria set out in the paragraph of subclause (1) under which the goods were exempt.
+
+(3) If goods cease to be exempt under subclause (2)(a), the importer must notify the chief executive.
+
+(4) If goods cease to be exempt, the goods must be entered in accordance with [section 75](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Act.
+
+(5) In this regulation, **Customs place** includes a place at which a craft is authorised to arrive under [section 21](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039213) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 25(ha): inserted, on 24 June 2014, by [regulation 14](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089857) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 25(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 25(1)(b): replaced, on 1 October 2018, by [regulation 7(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 25(1)(ba): inserted, on 1 October 2018, by [regulation 7(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 25(1)(bb): inserted, on 1 October 2018, by [regulation 7(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 25(1)(da): inserted, on 1 October 2018, by [regulation 7(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 25(1)(h)(iii): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 25(1)(ha): inserted, on 24 June 2014, by [regulation 14](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089857) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 25(1)(ha): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 25(1)(j): inserted, on 1 October 2018, by [regulation 7(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 25(2): inserted, on 1 October 2018, by [regulation 7(4)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 25(3): inserted, on 1 October 2018, by [regulation 7(4)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 25(4): inserted, on 1 October 2018, by [regulation 7(4)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 25(5): inserted, on 1 October 2018, by [regulation 7(4)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44507) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -746,13 +839,35 @@ The following goods or classes of goods are exempt from the requirements of [sec
 
 #### 26 Certain goods deemed to be entered
 
-(1) The following goods or classes of goods shall be deemed to have been entered under [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+(1) The following goods or classes of goods shall be deemed to have been entered under [section 75(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039282) of the Act:
 
 - (a) goods that are temporarily imported into New Zealand under the authority of a carnet, on presentation of the carnet:
-- (b) goods being the personal baggage or household or other effects belonging to and accompanying passengers, or crew, in any craft, and not being motor vehicles or craft of any kind and not being dutiable goods imported for the purpose of sale, exchange, or as trade samples but including any such goods that are not required to be declared on any of [forms 3](#DLM221623), [3A](#DLM221627), [4](#DLM221631), [4A](#DLM221634), [5](#DLM221637), [5A](#DLM221640), [6](#DLM221643), or [7](#DLM221646), when—
-  - (i) a declaration in either [form 3](#DLM221623), [3A](#DLM221627), [4](#DLM221631), [4A](#DLM221634), [5](#DLM221637), [5A](#DLM221640), [6](#DLM221643), or [7](#DLM221646), as appropriate, is presented to a Customs officer; or
-  - (ii) the goods are lawfully removed from a Customs controlled area:
+- (b) exempt goods that are the personal baggage or household or other effects belonging to and accompanying a passenger, or a crew member, in any craft, when—
+  - (i) the passenger or crew member provides to a Customs officer, in the prescribed form, the prescribed information and declaration relating to—
+    - (A) the passenger or crew member; and
+    - (B) the passenger’s or crew member’s personal baggage or household or other effects; or
+  - (ii) the exempt goods are lawfully removed from a Customs-controlled area:
 - (c) goods the total value of which is less than $1,000 where those goods are the only goods imported by the importer in any one craft or, in the case of postal articles, in any one mail when application is made by the importer for their delivery.
+
+(1A) In subclause (1)(b),—
+
+**exempt goods** means goods that are exempt from duty under any of the following approvals given under [section 8](../../../act/public/1988/155-tariff-act-1988.md#DLM137086) of the Tariff Act 1988:
+
+- (a) concession number 80:
+- (b) concession number 81:
+- (c) concession number 82
+
+**prescribed** means prescribed by the chief executive’s rules.
+
+(1B) Subclause (1)(b) does not apply to the following:
+
+- (a) goods whose importation is, under the Act or any other enactment,—
+  - (i) prohibited; or
+  - (ii) lawful only if done under a licence, permit, or consent:
+- (b) a motor vehicle (including a motor cycle) or a craft:
+- (c) cash, if the passenger or crew member is bringing into New Zealand a total amount of cash that is equal to, or above, the applicable threshold value for the purposes of [section 68(1)(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140933) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009.
+
+(1C) In subclause (1B)(c), **cash** has the meaning given in [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009.
 
 (2) Notwithstanding paragraph (c) of subclause (1), where the chief executive requires any document to be lodged with the Customs in respect of any goods referred to in that paragraph (c), the goods will not be deemed to be entered until the document has been lodged and accepted by the chief executive.
 
@@ -763,11 +878,12 @@ The following goods or classes of goods are exempt from the requirements of [sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 26(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 26(1)(a): replaced, on 1 February 2013, by [regulation 5(1)](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909408) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
-- Regulation 26(1)(b): amended, on 3 February 2003, by [regulation 4](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180076) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
-- Regulation 26(1)(b): amended, on 1 August 1999, by [regulation 2(a)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289221) of the Customs and Excise Amendment Regulations 1999 (SR 1999/222).
-- Regulation 26(1)(b)(i): amended, on 3 February 2003, by [regulation 4](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180076) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
-- Regulation 26(1)(b)(i): amended, on 1 August 1999, by [regulation 2(b)](../1999/222-customs-and-excise-amendment-regulations-1999.md#DLM289221) of the Customs and Excise Amendment Regulations 1999 (SR 1999/222).
+- Regulation 26(1)(b): replaced, on 1 October 2018, by [regulation 8(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 26(1A): inserted, on 1 October 2018, by [regulation 8(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 26(1B): inserted, on 1 October 2018, by [regulation 8(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 26(1C): inserted, on 1 October 2018, by [regulation 8(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44513) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 26(3): inserted, on 1 February 2013, by [regulation 5(2)](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909408) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
 
 </details>
@@ -776,13 +892,19 @@ The following goods or classes of goods are exempt from the requirements of [sec
 
 #### 27 Manner of specifying volume of alcohol
 
-Where, in respect of an entry required by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the volume of the alcohol in any beverage is required to be shown, the person making the entry shall specify the volume of alcohol in accordance with the alcohol strength stated by the manufacturer in the invoice, or on the label of the product concerned.
+<details><summary>Amendment history</summary>
+
+- Regulation 27: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6167221"></a>
 
 #### 27A Deadline prescribed for transhipment requests
 
-The deadline for transhipment requests made under [section 48A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to the Customs is,—
+The deadline for transhipment requests made under [section 87(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039298) of the Act to the Customs is,—
 
 - (a) in the case of cargo to be or being transhipped internationally,—
   - (i) on a ship or boat, 24 hours before the estimated time of arrival in New Zealand of the craft on which the cargo is brought from a point outside New Zealand; and
@@ -792,6 +914,7 @@ The deadline for transhipment requests made under [section 48A(2)](https://githu
 <details><summary>Amendment history</summary>
 
 - Regulation 27A: inserted, on 24 June 2014, by [regulation 15](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089858) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 27A: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -799,11 +922,12 @@ The deadline for transhipment requests made under [section 48A(2)](https://githu
 
 #### 28 Deadline prescribed for entry of goods for export
 
-The deadline before which an entry of goods to which [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be made (unless the chief executive under section 49(1)(b) of the Act allows the entry to be made before a later deadline) is 48 hours before the goods are shipped for export.
+The deadline before which an entry of goods to which [section 89(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act applies must be made (unless the chief executive under [section 89(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act allows the entry to be made before a later deadline) is 48 hours before the goods are shipped for export.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28: substituted, on 8 December 2009, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Regulation 28: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -811,7 +935,7 @@ The deadline before which an entry of goods to which [section 49(1)](https://git
 
 #### 28A Export entry transaction fee
 
-(1) Every person who makes an export entry under [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must,—
+(1) Every person who makes an export entry under [section 89(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act must,—
 
 - (a) if the entry relates to goods being entered for export under a Customs-approved secure exports scheme, pay an export entry transaction fee of $12.01; or
 - (b) in any other case, pay an export entry transaction fee of $17.94.
@@ -829,15 +953,17 @@ The deadline before which an entry of goods to which [section 49(1)](https://git
   - (i) the 20th day of the month following the month in which the total of export entry transaction fees, inward cargo transaction fees, and outward cargo transaction fees incurred by the person becomes $50 or more:
   - (ii) the 20th day of the third month following month A.
 
-(4) An export entry transaction fee is not payable, or if already paid must be refunded, if the export entry to which it relates is cancelled under [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+(4) An export entry transaction fee is not payable, or if already paid must be refunded, if the export entry to which it relates is cancelled under [section 239](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039531) of the Act.
 
 (5) The export entry transaction fee is inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28A: inserted, on 1 December 2004, by [regulation 5](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294610) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
+- Regulation 28A(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 28A(1)(a): amended, on 1 August 2013, by [regulation 7(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992407) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 - Regulation 28A(1)(b): amended, on 1 August 2013, by [regulation 7(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992407) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
+- Regulation 28A(4): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -845,11 +971,12 @@ The deadline before which an entry of goods to which [section 49(1)](https://git
 
 #### 28B Passing of entry of goods for export
 
-An entry of goods for export under [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is deemed to have been passed for the purposes of the Act when a delivery order message is generated by the Customs in respect of that entry.
+An entry of goods for export under [section 89(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act is deemed to have been passed for the purposes of the Act when a delivery order message is generated by the Customs in respect of that entry.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28B: inserted, on 1 December 2004, by [regulation 8](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295694) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 28B: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -857,40 +984,49 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 #### 29 Goods for export exempt from entry
 
-(1) The following goods or classes of goods are exempt from the requirements of [section 49(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+(1) The following goods or classes of goods are exempt from the requirements of [section 89(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act:
 
 - (a) bona fide gifts to persons resident outside New Zealand:
 - (b) trade samples supplied without charge to persons resident outside New Zealand:
 - (ba) goods that have satisfied all conditions of entry (including presentation of a carnet as defined in [regulation 26(3)](#DLM220504)) and that on importation were deemed to have been entered under regulation 26(1)(a):
 - (c) passenger's baggage and effects except—
-  - (i) goods sold from a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, or in [regulation 6(b)](#DLM220047); or
+  - (i) goods sold from a Customs-controlled area licensed for the purpose described in [section 56(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039261) of the Act, or in [regulation 6(b)](#DLM220047); or
   - (ii) goods subject to a claim for a drawback of duty:
 - (d) goods exported by diplomatic missions:
 - (e) film and video tape exported for use overseas and return to New Zealand:
 - (f) commercial documents and newspapers:
 - (g) ships and aircraft leaving New Zealand under their own power, other than those—
   - (i) that—
-    - (A) were imported under the authority of [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; and
+    - (A) were imported under the authority of [section 136](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039403) of the Act; and
     - (B) on importation, were entered on a temporary import entry; or
   - (ii) that—
     - (A) were imported for a charter or lease in New Zealand; and
     - (B) on importation, were entered on a standard import entry; or
   - (iii) that have been sold, and are leaving for delivery outside New Zealand; or
   - (iv) that are leaving for sale outside New Zealand:
-- (ga) goods that are to be, or are being, transhipped internationally, and are covered by a transhipment request under [section 48A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) agreed to by the chief executive:
+- (ga) goods that are to be, or are being, transhipped internationally, and are covered by a transhipment request under [section 87(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039298) agreed to by the chief executive:
 - (h) goods sent by parcel post for repair and return:
 - (i) goods of a type normally used for commercial or business purposes, such as laptops (including palmtop and notebook) computers and peripheral equipment (eg, portable printers), portable typewriters, cellular telephones, video and other photographic equipment carried by a passenger leaving New Zealand:
 - (j) any goods having an FOB value not exceeding $1,000 and not being—
-  - (i) goods sold from a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, or in [regulation 6(b)](#DLM220047); or
-  - (ii) goods subject to a claim for a drawback of duty.
+  - (i) goods sold from a Customs-controlled area licensed for the purpose described in [section 56(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039261) of the Act, or in [regulation 6(b)](#DLM220047); or
+  - (ii) goods subject to a claim for a drawback of duty:
+- (k) human remains being exported for burial or cremation.
 
 (2) Any goods to which subclause (1) applies shall be deemed to have been entered when the bill of lading or air consignment note or air waybill, as the case may be, is presented to a Customs officer, or accepted for posting by New Zealand Post Limited.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 29(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 29(1)(ba): inserted, on 1 February 2013, by [regulation 6](../2012/402-customs-and-excise-amendment-regulations-no-2-2012.md#DLM4909410) of the Customs and Excise Amendment Regulations (No 2) 2012 (SR 2012/402).
+- Regulation 29(1)(c)(i): amended, on 1 October 2018, by [regulation 9(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44514) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 29(1)(c)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 29(1)(g): substituted, on 13 January 2011, by [regulation 4](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424507) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+- Regulation 29(1)(g)(i)(A): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 29(1)(ga): inserted, on 24 June 2014, by [regulation 16](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089860) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 29(1)(ga): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 29(1)(j)(i): amended, on 1 October 2018, by [regulation 9(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44514) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 29(1)(j)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 29(1)(k): inserted, on 1 October 2018, by [regulation 9(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44514) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 29(2): amended, on 1 December 2004, by [regulation 9](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295696) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 
 </details>
@@ -903,7 +1039,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 (2) The document is—
 
-- (a) an outward cargo report required by [section 37A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
+- (a) an outward cargo report required by [section 45](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039243) of the Act; or
 - (b) a document of the kind referred to in [regulation 29(2)](#DLM220514) that is presented to a Customs officer for the purpose of obtaining permission for the goods described in that document to be loaded for export.
 
 (3) The outward cargo transaction fee is,—
@@ -932,6 +1068,7 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 - Regulation 29A: inserted, on 1 December 2004, by [regulation 6](../2004/367-customs-and-excise-fees-regulations-2004.md#DLM294613) of the Customs and Excise (Fees) Regulations 2004 (SR 2004/367).
 - Regulation 29A(2)(a): replaced, on 24 June 2014, by [regulation 17](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089861) of the Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014 (LI 2014/157).
+- Regulation 29A(2)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 29A(3)(a): amended, on 1 August 2013, by [regulation 8(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992409) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 - Regulation 29A(3)(b): amended, on 1 August 2013, by [regulation 8(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992409) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 
@@ -945,13 +1082,61 @@ An entry of goods for export under [section 49(1)](https://github.com/joshmcarth
 
 #### 30 Notification of rates of exchange
 
-The determinations of the fair rates of exchange of foreign currency made by the chief executive pursuant to [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be notified in a New Zealand Customs Service publication.
+<details><summary>Amendment history</summary>
+
+- Regulation 30: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM220521"></a>
 
 #### 31 Warrant for compulsory acquisition of goods
 
-The warrant for compulsory acquisition of goods under [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in [form 8](#DLM221650).
+The warrant for compulsory acquisition of goods under [section 104(3)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039345) of the Act shall be in [form 8](#DLM221650).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
+<a id="LMS105661"></a>
+
+#### 31A Importer to amend assessment that includes provisional Customs value
+
+(1) For the purposes of [section 112(2)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039362) of the Act, the importer must amend the assessment for the goods before the expiration of 12 months after the end of the financial year during which the entry for the goods was made.
+
+(2) In this regulation, **financial year**, in relation to an importer, means a period of 12 months beginning on—
+
+- (a) 1 April; or
+- (b) if the importer has notified Customs of a different date for the start of the importer’s financial year, that other date.
+
+(3) However, if, as a result of a change to the start date of an importer’s financial year, a new financial year starts before what would have been the end of the previous financial year, then—
+
+- (a) the shortened period is taken to be a financial year (even though it is shorter than 12 months); and
+- (b) for entries made during that period, the importer must amend the assessment before the expiration of 24 months after the beginning of that period.
+
+**Example**
+
+**Example for subclause (3)**
+
+An importer has a standard financial year, so its financial years would have been 1 April 2019 to 31 March 2020, then 1 April 2020 to 31 March 2021.
+
+However, in February 2020 the importer notifies Customs that it is changing its financial year to begin on 1 July, starting on 1 July 2020. As a result, what would have been the financial year 1 April 2020 to 31 March 2021 is shortened to be 1 April 2020 to 30 June 2020.
+
+The time periods for the importer to amend its provisional Customs values are as follows:
+
+- for entries made 1 April 2019 to 31 March 2020, subclause (1) applies and the amended assessment is due by 31 March 2021:
+- for entries made 1 April 2020 to 30 June 2020, subclause (3) applies and the amended assessment is due by 31 March 2022:
+- entries made 1 July 2020 to 30 June 2021, subclause (1) applies and the amended assessment is due by 30 June 2022.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 31A: inserted, on 1 October 2018, by [regulation 10](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44517) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
 
 <a id="DLM220522"></a>
 
@@ -965,7 +1150,7 @@ The warrant for compulsory acquisition of goods under [section 63(2)](https://gi
 
 In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,—
 
-**adjusted value**, in relation to any goods, means the value of the goods determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act
+**adjusted value**, in relation to any goods, means the value of the goods determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act
 
 **allocate** means to apportion in a manner appropriate under generally accepted accounting principles
 
@@ -1036,7 +1221,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
   - (ix) any other costs incurred after the completion of all processes performed by, or on behalf of, the principal manufacturer:
   - (x) the cost of processing goods in a place that is not in the territory of a party
 
-**Annex G** means Annex G of the ANZCERTA as set out in the document entitled *Annex G of the ANZCERTA (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017)
+**Annex G** means Annex G of the ANZCERTA as set out in the document entitled *Annex G of the ANZCERTA (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017)
 
 **ANZCERTA** means the Australia New Zealand Closer Economic Relations Trade Agreement done at Canberra on 28 March 1983
 
@@ -1115,6 +1300,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 
 - Regulation 32: substituted, on 1 January 2007, by [regulation 4](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423979) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397).
 - Regulation 32 **adjusted value**: substituted, on 13 December 2007, by [regulation 4(1)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
+- Regulation 32 **adjusted value**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(vi)(G): revoked, on 22 October 2009, by [regulation 4(1)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(vii): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(viii): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
@@ -1132,6 +1318,7 @@ In [regulations 32 to 39G](#DLM220524), unless the context otherwise requires,�
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xx): substituted, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 32 **allowable expenditure** (in relation to overheads) paragraph (b)(xxi): added, on 22 October 2009, by [regulation 4(2)](../2009/264-customs-and-excise-rules-of-origin-amendment-regulations-2009.md#DLM2337526) of the Customs and Excise (Rules of Origin) Amendment Regulations 2009 (SR 2009/264).
 - Regulation 32 **Annex G**: replaced, on 1 January 2017, by [regulation 4](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031653) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 32 **Annex G**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 32 **ANZCERTA**: inserted, on 13 December 2007, by [regulation 4(4)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 32 **Customs Valuation Agreement**: revoked, on 13 December 2007, by [regulation 4(3)](../2007/346-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM1034937) of the Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2007 (SR 2007/346).
 - Regulation 32 **goods wholly obtained or produced**: amended, on 30 April 2012, by [regulation 4(1)](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921716) of the Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012 (SR 2012/77).
@@ -1558,7 +1745,7 @@ provided that with respect to specific goods, the chief executive may determine 
 (1) Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Malaysia if the goods meet all applicable requirements set out in the following provisions of the Malaysia–New Zealand Free Trade Agreement done at Kuala Lumpur on 26 October 2009:
 
 - (a) Chapter 3; and
-- (b) the document entitled *Annex 2 Malaysia–New Zealand Product Specific Rules (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017); and
+- (b) the document entitled *Annex 2 Malaysia–New Zealand Product Specific Rules (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017); and
 - (c) *\[Revoked\]*
 - (d) *\[Revoked\]*
 - (e) Annex 3.
@@ -1571,6 +1758,7 @@ provided that with respect to specific goods, the chief executive may determine 
 
 - Regulation 41: substituted, on 1 August 2010, by [regulation 4](../2010/192-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#DLM3055314) of the Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2010 (SR 2010/192).
 - Regulation 41(1)(b): replaced, on 1 January 2017, by [regulation 6(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031658) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 41(1)(b): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 41(1)(c): revoked, on 1 January 2017, by [regulation 6(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031658) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 41(1)(d): revoked, on 1 January 2017, by [regulation 6(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031658) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 41(2): revoked, on 1 January 2017, by [regulation 6(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031658) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
@@ -1963,7 +2151,7 @@ shall be treated as if it were expenditure on materials wholly obtained in a For
 
 (1) For the purposes of [regulation 46](#DLM220777), where any material has been supplied free of charge or at a reduced cost, the amount to be determined as expenditure on that material shall be determined—
 
-- (a) in accordance with [clause 3(1)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act; and
+- (a) in accordance with [clause 7(b)(iii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040114) of Schedule 4 of the Act; and
 - (b) by adding thereto the costs of freight, insurance, packing, and all other costs incurred in transporting the materials into the factory or works, whether or not those costs have been incurred by the manufacturer.
 
 (2) For the purposes of subclause (1), where the person supplying the material is not the buyer of the goods in their finished state,—
@@ -1975,6 +2163,12 @@ shall be treated as if it were expenditure on materials wholly obtained in a For
 (3) Where the chief executive is satisfied that materials have been added or attached to the goods solely for the purpose of artificially raising the qualifying area content of the goods, the chief executive may exclude expenditure on those materials from the calculation of factory or works cost under [regulation 46](#DLM220777).
 
 (4) If the chief executive is satisfied that the cost to the manufacturer of materials exceeds the normal market value of the materials, the chief executive may exclude from the calculation of the factory or works cost under [regulation 46](#DLM220777) the amount determined by the chief executive to be the excess.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(1)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM220782"></a>
 
@@ -2210,7 +2404,7 @@ In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,�
 (1) For the purposes of [regulation 51C](#DLM221111), if a material has been supplied free of charge or at a reduced cost,—
 
 - (a) the amount to be determined as expenditure on that material must be determined—
-  - (i) in accordance with [clause 3(1)(a)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act; and
+  - (i) in accordance with [clause 7(b)(iii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040114) of Schedule 4 of the Act; and
   - (ii) by adding to the amount referred to in subparagraph (i) the costs of freight, insurance, packing, and all other costs incurred in transporting the materials into the factory or works, whether or not those costs have been incurred by the manufacturer:
 - (b) the materials must be treated as if they had been purchased by the manufacturer.
 
@@ -2223,6 +2417,7 @@ In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,�
 <details><summary>Amendment history</summary>
 
 - Regulation 51E: inserted, on 1 January 2001, by [regulation 3](../2000/275-customs-and-excise-amendment-regulations-2000.md#DLM16553) of the Customs and Excise Amendment Regulations 2000 (SR 2000/275).
+- Regulation 51E(1)(a)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -2240,9 +2435,9 @@ In [regulations 51B to 51E](#DLM221109), unless the context otherwise requires,�
 
 In [regulations 51G to 51M](#DLM221149), unless the context otherwise requires,—
 
-**CIF** means the value (determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of goods imported, and includes the cost of freight and insurance up to the port or place of entry into Thailand
+**CIF** means the value (determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act) of goods imported, and includes the cost of freight and insurance up to the port or place of entry into Thailand
 
-**FOB** means the free on board value (determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of goods, including the cost of transport to the port or site of final shipment abroad
+**FOB** means the free on board value (determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act) of goods, including the cost of transport to the port or site of final shipment abroad
 
 **fungible goods or materials** means goods or materials that are interchangeable for commercial purposes, whose properties are essentially identical, and between which it is impractical to differentiate by visual examination
 
@@ -2316,6 +2511,8 @@ In [regulations 51G to 51M](#DLM221149), unless the context otherwise requires,�
 <details><summary>Amendment history</summary>
 
 - Regulation 51F: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulation 51F **CIF**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51F **FOB**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -2327,7 +2524,7 @@ In [regulations 51G to 51M](#DLM221149), unless the context otherwise requires,�
 
 - (a) are goods wholly obtained in New Zealand or Thailand; or
 - (b) are goods that—
-  - (i) satisfy the requirements of the document entitled *Annex 2 Thailand–New Zealand Goods containing non-originating materials (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017), as a result of processes performed entirely in New Zealand or Thailand, or both; and
+  - (i) satisfy the requirements of the document entitled *Annex 2 Thailand–New Zealand Goods containing non-originating materials (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017), as a result of processes performed entirely in New Zealand or Thailand, or both; and
   - (ii) did not enter the commerce of another country after export from Thailand and before import into New Zealand, unless the chief executive otherwise permits subject to conditions approved by the chief executive either generally or in a particular case.
 
 (2) Originating materials of New Zealand, used in the production of particular goods in Thailand, are deemed to originate in Thailand.
@@ -2342,6 +2539,7 @@ In [regulations 51G to 51M](#DLM221149), unless the context otherwise requires,�
 <details><summary>Amendment history</summary>
 
 - Regulation 51G: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
+- Regulation 51G(1)(b)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 51G(1)(b)(i): amended, on 1 January 2017, by [regulation 7(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031660) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51G(1)(b)(ii): substituted, on 18 January 2007, by [regulation 4](../2006/398-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2006.md#DLM424661) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2006 (SR 2006/398).
 - Regulation 51G(3): amended, on 1 January 2017, by [regulation 7(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031660) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
@@ -2432,7 +2630,7 @@ where—
 
 *VNM (value of non-originating materials)* is the CIF value of non-originating materials.
 
-(2) If the FOB or CIF values do not exist or cannot be determined in accordance with [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act, the values are determined in accordance with the subsequent clauses to that schedule.
+(2) If the FOB or CIF values do not exist or cannot be determined in accordance with [Part 1](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040108) of Schedule 4 of the Act, the values are determined in accordance with the subsequent clauses to that schedule.
 
 (3) For the purposes of calculating the regional value content, a calculation averaged over the producer's fiscal year may be used.
 
@@ -2440,6 +2638,7 @@ where—
 
 - Regulation 51L: inserted, on 1 July 2005, by [regulation 3](../2005/176-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2005.md#DLM335131) of the Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2005 (SR 2005/176).
 - Regulation 51L(1): amended, on 1 January 2017, by [regulation 9](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031662) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 51L(2): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -2483,9 +2682,9 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 - (a) from seedstock, including eggs, fingerlings, fry, and larvae; or
 - (b) by intervention in the growth or rearing processes to enhance production, including feeding, protection from predators, or regular stocking
 
-**CIF** means the value (determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of goods imported, and includes the cost of freight and insurance up to the port or place of entry into the country of importation
+**CIF** means the value (determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act) of goods imported, and includes the cost of freight and insurance up to the port or place of entry into the country of importation
 
-**FOB** means the free on board value (determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of goods, independent of the means of transportation, at the port or site of final shipment abroad
+**FOB** means the free on board value (determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act) of goods, independent of the means of transportation, at the port or site of final shipment abroad
 
 **indirect material** means goods used—
 
@@ -2563,11 +2762,11 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
   - (i) the land, internal waters, and territorial sea of Singapore; and
   - (ii) any maritime area situated beyond the territorial sea that has been, or may in future be, designated under Singapore's domestic law, in accordance with international law, as an area that Singapore may exercise sovereign rights or jurisdiction over in relation to the sea, seabed, subsoil, and natural resources
 
-**transaction value** means the price paid or payable for goods determined in accordance with [clauses 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act
+**transaction value** means the price paid or payable for goods determined in accordance with [Part 1](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040108) of Schedule 4 of the Act
 
 **used**, in relation to goods or materials, means used or consumed in the production of goods
 
-**value** means the value determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act
+**value** means the value determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act
 
 **wholly obtained goods** means goods originating in the territory of a party that are—
 
@@ -2592,6 +2791,10 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 <details><summary>Amendment history</summary>
 
 - Regulation 51N: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51N **CIF**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51N **FOB**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51N **transaction value**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51N **value**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -2604,7 +2807,7 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 - (a) are wholly obtained in the territory of a party; or
 - (b) are produced solely in the territory of 1 or more parties exclusively from materials that originate, or are by these regulations deemed to originate, from 1 or more of the parties; or
 - (c) are produced in the territory of 1 or more parties using non-originating materials if—
-  - (i) the non-originating materials satisfy the requirements of the document entitled *Annex II Specific rules of origin for Trans-Pacific Strategic Economic Partnership Agreement goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017) or any other requirement of these regulations; and
+  - (i) the non-originating materials satisfy the requirements of the document entitled *Annex II Specific rules of origin for Trans-Pacific Strategic Economic Partnership Agreement goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017) or any other requirement of these regulations; and
   - (ii) the goods meet all other applicable provisions of these regulations.
 
 (2) Materials that originate from the territory of any of the parties and are used in the production of particular goods in the territory of any other party are deemed to originate in the territory of the other party.
@@ -2619,6 +2822,7 @@ In [regulations 51N to 51Y](#DLM221168), unless the context otherwise requires,�
 <details><summary>Amendment history</summary>
 
 - Regulation 51O: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
+- Regulation 51O(1)(c)(i): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 51O(1)(c)(i): amended, on 1 January 2017, by [regulation 10(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031664) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51O(3): amended, on 1 January 2017, by [regulation 10(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031664) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51O(3)(a): amended, on 1 January 2017, by [regulation 10(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031664) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
@@ -2643,7 +2847,7 @@ where—
 
 *VNM (value of non-originating materials)* is the transaction value of non-originating materials when they were first acquired or supplied to the producer of the goods, adjusted on a CIF basis, except as provided in subclause (4).
 
-(2) If the TV or VNM values do not exist or cannot be determined in accordance with [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of Schedule 2 of the Act, the values are determined in accordance with [clauses 3 to 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that schedule.
+(2) If the TV or VNM values do not exist or cannot be determined in accordance with [Part 1](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040108) of Schedule 4 of the Act, the values are determined in accordance with [Parts 2 to 6](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040116) of that schedule.
 
 (3) For the purposes of the calculation required by subclause (1), the value of non-originating materials must not be included if—
 
@@ -2658,6 +2862,7 @@ where—
 
 - Regulation 51P: inserted, on 1 May 2006, by [regulation 4](../2006/103-customs-and-excise-rules-of-origin-for-trans-pacific-strategic-economic.md#DLM379313) of the Customs and Excise (Rules of Origin for Trans-Pacific Strategic Economic Partnership Agreement Goods) Amendment Regulations 2006 (SR 2006/103).
 - Regulation 51P(1): amended, on 1 January 2017, by [regulation 11](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031665) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 51P(2): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -2848,9 +3053,9 @@ Where an exporter in New Zealand becomes aware that the exporter has provided an
 
 In this regulation and [regulations 51ZA to 51ZL](#DLM1657831), unless the context otherwise requires,—
 
-**CIF** means the value (determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of goods imported, and includes the cost of insurance and freight up to the port or place of entry into China
+**CIF** means the value (determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act) of goods imported, and includes the cost of insurance and freight up to the port or place of entry into China
 
-**FOB** means the free on board value (determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of goods, including the cost of transport to the port or site of final shipment abroad
+**FOB** means the free on board value (determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act) of goods, including the cost of transport to the port or site of final shipment abroad
 
 **generally accepted accounting principles** means the recognised consensus or substantial authoritative support in China with respect to the following (which may encompass broad guidelines of general application or detailed practices, procedures, and standards):
 
@@ -2873,6 +3078,8 @@ In this regulation and [regulations 51ZA to 51ZL](#DLM1657831), unless the conte
 <details><summary>Amendment history</summary>
 
 - Regulation 51Z: inserted, on 1 October 2008, by [regulation 4](../2008/224-customs-and-excise-rules-of-origin-for-chinese-goods-amendment-regulations-2008.md#DLM1459807) of the Customs and Excise (Rules of Origin for Chinese Goods) Amendment Regulations 2008 (SR 2008/224).
+- Regulation 51Z **CIF**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51Z **FOB**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 51Z **material**: amended, on 1 January 2010, by [regulation 7(1)](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552310) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
 - Regulation 51Z **producer**: amended, on 1 January 2010, by [regulation 7(2)](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552310) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
 
@@ -2891,12 +3098,13 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
     - (A) non-originating materials that conform to a change in tariff classification; or
     - (B) a regional value content; or
     - (C) a process requirement; or
-    - (D) a requirement specified in the document entitled *Annex 5 Product Specific Rules of Origin for Chinese Goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017); and
+    - (D) a requirement specified in the document entitled *Annex 5 Product Specific Rules of Origin for Chinese Goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017); and
 - (b) the goods meet the other applicable provisions of [regulations 51Z to 51ZL](#DLM1657810).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZA: inserted, on 1 October 2008, by [regulation 4](../2008/224-customs-and-excise-rules-of-origin-for-chinese-goods-amendment-regulations-2008.md#DLM1459807) of the Customs and Excise (Rules of Origin for Chinese Goods) Amendment Regulations 2008 (SR 2008/224).
+- Regulation 51ZA(a)(iii)(D): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 51ZA(a)(iii)(D): amended, on 1 January 2017, by [regulation 14](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031669) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 
 </details>
@@ -3136,13 +3344,13 @@ Where goods do not meet the tariff classification change requirements specified 
 
 In this regulation and in [regulations 51ZN to 51ZX](#DLM2683067), unless the context otherwise requires,—
 
-**AANZFTA** has the meaning given in [section 64A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act
+**AANZFTA** means the Agreement Establishing the ASEAN–Australia–New Zealand Free Trade Area done at Cha-am, Phetchaburi, Thailand on 27 February 2009
 
 **aquaculture** means the farming of aquatic organisms including fish, molluscs, crustaceans, and other aquatic invertebrates and aquatic plants, from seedstock such as eggs, fry, fingerlings, and larvae, by intervention in the rearing or growth processes to enhance production such as regular stocking, feeding, or protection from predators
 
-**CIF** or **CIF value** means the value (determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of imported goods, and includes the cost of insurance and freight up to the port or place of entry into the country of importation
+**CIF** or **CIF value** means the value (determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act) of imported goods, and includes the cost of insurance and freight up to the port or place of entry into the country of importation
 
-**FOB** or **FOB value** means the free on board value (determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act) of imported goods, including the cost of transport to the port or site of final shipment abroad
+**FOB** or **FOB value** means the free on board value (determined in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act) of imported goods, including the cost of transport to the port or site of final shipment abroad
 
 **generally accepted accounting principles** means the recognised consensus or substantial authoritative support in a party (which may encompass broad guidelines of general application or detailed standards, practices, and procedures) with respect to the following:
 
@@ -3194,15 +3402,19 @@ In this regulation and in [regulations 51ZN to 51ZX](#DLM2683067), unless the co
 
 **producer** means a person who grows, mines, raises, harvests, fishes, traps, hunts, farms, captures, gathers, collects, breeds, extracts, manufactures, processes, or assembles goods
 
-**product specific rule** means a rule in the document entitled *Product Specific Rules of Origin for AANZFTA goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017), that specifies that goods used to produce goods have undergone a change in tariff classification or a specific manufacturing or processing operation, or that requires that goods satisfy a regional value content criterion, or that requires any combination of these requirements to be fulfilled
+**product specific rule** means a rule in the document entitled *Product Specific Rules of Origin for AANZFTA goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017), that specifies that goods used to produce goods have undergone a change in tariff classification or a specific manufacturing or processing operation, or that requires that goods satisfy a regional value content criterion, or that requires any combination of these requirements to be fulfilled
 
 **production** means methods of obtaining goods, including, but not limited to, growing, mining, harvesting, farming, raising, breeding, extracting, gathering, collecting, capturing, fishing, trapping, hunting, manufacturing, producing, processing, or assembling goods.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZM: inserted, on 1 January 2010, by [regulation 11](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552314) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
+- Regulation 51ZM **AANZFTA**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51ZM **CIF** or **CIF value**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 51ZM **FOB** or **FOB value**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 51ZM **HS Code**: repealed, on 1 January 2011, by [regulation 5](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369644) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
 - Regulation 51ZM **product specific rule**: replaced, on 1 January 2017, by [regulation 19](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031675) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 51ZM **product specific rule**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3447,7 +3659,7 @@ In this regulation and [regulation 51ZZ](#DLM3516513), unless the context otherw
 (1) Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Hong Kong, China if the goods meet all applicable requirements set out in the following provisions of the CEP Agreement:
 
 - (a) Chapter 4; and
-- (b) the document entitled *Annex 1 Product Specific Rules of Origin for Hong-Kong–China Goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017).
+- (b) the document entitled *Annex 1 Product Specific Rules of Origin for Hong-Kong–China Goods (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017).
 - (c) *\[Revoked\]*
 
 (2) However, goods that are classified within Chapter 61 or 62 of the Harmonised System are deemed for the purposes of the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Hong Kong, China only if—
@@ -3467,6 +3679,7 @@ In this regulation and [regulation 51ZZ](#DLM3516513), unless the context otherw
 
 - Regulation 51ZZ: inserted, on 1 January 2011, by [regulation 7](../2010/430-customs-and-excise-rules-of-origin-for-new-zealandhong-kong-china-closer.md#DLM3369647) of the Customs and Excise (Rules of Origin for New Zealand–Hong Kong, China Closer Economic Partnership Agreement Goods) Amendment Regulations 2010 (SR 2010/430).
 - Regulation 51ZZ(1)(b): replaced, on 1 January 2017, by [regulation 22(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031682) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 51ZZ(1)(b): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 51ZZ(1)(c): revoked, on 1 January 2017, by [regulation 22(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031682) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51ZZ(3): revoked, on 1 January 2017, by [regulation 22(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031682) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 51ZZ(4): revoked, on 1 January 2017, by [regulation 22(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031682) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
@@ -3505,13 +3718,14 @@ In [regulation 51ZZB](#DLM5774606), unless the context otherwise requires,—
 Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of Chinese Taipei if the goods meet all applicable requirements set out in the following provisions of ANZTEC:
 
 - (a) Chapter 3 (which deals with rules of origin); and
-- (b) the document entitled *Product Specific Rules (PSR) Schedule Chinese–Taipei (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017).
+- (b) the document entitled *Product Specific Rules (PSR) Schedule Chinese–Taipei (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017).
 - (c) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZZB: inserted, on 1 December 2013, by [regulation 4](../2013/451-customs-and-excise-rules-of-origin-for-anztec-goods-amendment-regulations-2013.md#DLM5717107) of the Customs and Excise (Rules of Origin for ANZTEC Goods) Amendment Regulations 2013 (SR 2013/451).
 - Regulation 51ZZB(b): replaced, on 1 January 2017, by [regulation 23](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031684) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 51ZZB(b): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 51ZZB(c): revoked, on 1 January 2017, by [regulation 23](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031684) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 
 </details>
@@ -3549,12 +3763,13 @@ In this regulation and [regulation 51ZZD](#DLM6701310), unless the context other
 Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) to be the produce or manufacture of the Republic of Korea if the goods meet all applicable requirements set out in the following provisions of the Republic of Korea FTA:
 
 - (a) Chapter 3 (pages 3-1 to 3-15, which deals with rules of origin and origin procedures); and
-- (b) the document entitled *Annex 3A, Product Specific Rules Korea-New Zealand (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017).
+- (b) the document entitled *Annex 3A, Product Specific Rules Korea-New Zealand (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 51ZZD: inserted, on 20 December 2015, by [regulation 4](../2015/319-customs-and-excise-rules-of-origin-for-republic-of-korea-fta-goods-amendment.md#DLM6688507) of the Customs and Excise (Rules of Origin for Republic of Korea FTA Goods) Amendment Regulations 2015 (LI 2015/319).
 - Regulation 51ZZD(b): replaced, on 1 January 2017, by [regulation 25](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031689) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 51ZZD(b): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3568,7 +3783,7 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
 
 **General requirement if no special requirement applies**
 
-(1) The time within which goods to which [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act applies must be entered (by the licensee or owner specified in section 70(1A)(a) or (b) of the Act) is 15 working days from the end of the month in which the goods are removed from the Customs controlled area, unless those goods are—
+(1) The time within which goods to which [section 81](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039289) of the Act applies must be entered (by the licensee or owner specified in section 81(4)(a) or (b) of the Act) is 15 working days from the end of the month in which the goods are removed from the Customs-controlled area, unless those goods are—
 
 - (a) specified alcoholic products required to be entered in accordance with [regulation 57A](#DLM7093900); or
 - (b) biofuel or biofuel blends required to be entered in accordance with subclause (5) or (6); or
@@ -3586,25 +3801,27 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
 
 **Biofuel or biofuel blends: estimated liability levels**
 
-(5) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $30 or less, any biofuel or biofuel blends removed from the Customs controlled area concerned in that year must be entered by the 15th working day of July immediately following that year.
+(5) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $30 or less, any biofuel or biofuel blends removed from the Customs-controlled area concerned in that year must be entered by the 15th working day of July immediately following that year.
 
 (6) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $30 but less than $60,—
 
-- (a) any biofuel or biofuel blends removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December must be entered by the 15th working day of January immediately following that period:
-- (b) any biofuel or biofuel blends removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June must be entered by the 15th working day of July immediately following that period.
+- (a) any biofuel or biofuel blends removed from the Customs-controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December must be entered by the 15th working day of January immediately following that period:
+- (b) any biofuel or biofuel blends removed from the Customs-controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June must be entered by the 15th working day of July immediately following that period.
 
 **Ethanol and petrol blends: estimated liability levels**
 
-(7) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $5,000 or less, any ethanol and petrol blends removed from the Customs controlled area concerned in that year must be entered by the 15th working day of July immediately following that year.
+(7) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $5,000 or less, any ethanol and petrol blends removed from the Customs-controlled area concerned in that year must be entered by the 15th working day of July immediately following that year.
 
 (8) In any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $5,000 but less than $10,000,—
 
-- (a) any ethanol and petrol blends removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December must be entered by the 15th working day of January immediately following that period:
-- (b) any ethanol and petrol blends removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June must be entered by the 15th working day of July immediately following that period.
+- (a) any ethanol and petrol blends removed from the Customs-controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December must be entered by the 15th working day of January immediately following that period:
+- (b) any ethanol and petrol blends removed from the Customs-controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June must be entered by the 15th working day of July immediately following that period.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 52: replaced, on 1 July 2012, by [regulation 4](../2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md#DLM4489008) of the Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012 (SR 2012/148).
+- Regulation 52(1): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 52(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 52(1)(a): amended, on 1 February 2017, by [regulation 7(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 52(1)(b): amended, on 1 February 2017, by [regulation 7(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 52(2) heading: revoked, on 1 February 2017, by [regulation 7(3)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
@@ -3612,6 +3829,12 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
 - Regulation 52(3) heading: revoked, on 1 February 2017, by [regulation 7(4)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 52(3): revoked, on 1 February 2017, by [regulation 7(4)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 52(4): revoked, on 1 February 2017, by [regulation 7(4)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044918) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 52(5): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 52(6)(a): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 52(6)(b): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 52(7): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 52(8)(a): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 52(8)(b): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -3621,21 +3844,27 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
 
 (1) This regulation applies if—
 
-- (a) specified alcoholic products are removed from a Customs controlled area that is required to be licensed solely because of [regulation 6(a)](#DLM220047); and
+- (a) specified alcoholic products are removed from a Customs-controlled area that is required to be licensed solely because of [regulation 6(a)](#DLM220047); and
 - (b) the specified alcoholic products were manufactured in New Zealand; and
-- (c) as permitted by [regulation 56](#DLM221248), no entry was made in respect of the specified alcoholic products when they were taken into that Customs controlled area; and
-- (d) at the time of their removal from that Customs controlled area, the specified alcoholic products are owned by a licensee of an area licensed for the purpose described in [section 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+- (c) the specified alcoholic products were taken into that Customs-controlled area in the circumstances referred to in [clause 3(2)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039990) of Schedule 3 of the Act; and
+- (d) at the time of their removal from that Customs-controlled area, the specified alcoholic products are owned by a licensee of an area licensed for the purpose described in [section 56(1)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039261) of the Act.
 
 (2) If this regulation applies, any entry that is required to be made in respect of the removal of the specified alcoholic products—
 
-- (a) does not have to be made by the licensee of the Customs controlled area; and
+- (a) does not have to be made by the licensee of the Customs-controlled area; and
 - (b) must, instead, be made by the owner of the specified alcoholic products.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 52A: substituted, on 9 January 2003, by [regulation 4](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166764) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
 - Regulation 52A(1): replaced, on 1 February 2017, by [regulation 8(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044919) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 52A(1)(a): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 52A(1)(c): replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 52A(1)(c): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 52A(1)(d): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 52A(1)(d): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 52A(2): amended, on 1 February 2017, by [regulation 8(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044919) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 52A(2)(a): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 52A(2)(b): amended, on 1 February 2017, by [regulation 8(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044919) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
@@ -3644,20 +3873,28 @@ Particular goods are deemed for the purposes of the Act and the [Tariff Act 1988
 
 #### 53 Manner of specifying volume of alcohol
 
-Where, in respect of an entry required by [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the volume of alcohol in any alcoholic product is required to be shown, the person making the entry shall specify the volume of alcohol in accordance with the alcohol strength calculated in accordance with rules prescribed by the chief executive under [section 288(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+<details><summary>Amendment history</summary>
+
+- Regulation 53: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM221246"></a>
 
 #### 54 When entry of excisable goods deemed to be made
 
-An entry of excisable goods is deemed to have been made for the purposes of the Act,—
+An entry under [section 81](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039289) of the Act is deemed to have been made for the purposes of the Act,—
 
-- (a) in the case of an entry made by means of an electronic message, on the date and at the time that the JBMS generates a lodgement number in respect of the receipt of that message; and
+- (a) in the case of an entry made by means of an electronic message, on the date and at the time that the JBMS (as defined in [section 302(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039652) of the Act) generates a lodgement number in respect of the receipt of that message; and
 - (b) in any other case, when the entry has been received by Customs.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 54: replaced, on 30 June 2017, by [regulation 4](../2017/114-customs-and-excise-entry-of-excisable-goods-amendment-regulations-2017.md#DLM7252808) of the Customs and Excise (Entry of Excisable Goods) Amendment Regulations 2017 (LI 2017/114).
+- Regulation 54: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 54(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3665,14 +3902,16 @@ An entry of excisable goods is deemed to have been made for the purposes of the 
 
 #### 55 Passing of entry of excisable goods
 
-An entry of excisable goods is deemed to have been passed in accordance with the Act,—
+An entry under [section 81](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039289) of the Act is deemed to have been passed in accordance with the Act,—
 
-- (a) in the case of an entry made by means of an electronic message, on the date and at the time that the JBMS generates a clearance message in relation to that entry; and
+- (a) in the case of an entry made by means of an electronic message, on the date and at the time that the JBMS (as defined in [section 302(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039652) of the Act) generates a clearance message in relation to that entry; and
 - (b) in any other case, on the date it is signed as passed by Customs.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 55: replaced, on 30 June 2017, by [regulation 4](../2017/114-customs-and-excise-entry-of-excisable-goods-amendment-regulations-2017.md#DLM7252808) of the Customs and Excise (Entry of Excisable Goods) Amendment Regulations 2017 (LI 2017/114).
+- Regulation 55: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 55(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3680,56 +3919,70 @@ An entry of excisable goods is deemed to have been passed in accordance with the
 
 #### 56 Certain goods removed from Customs controlled area exempt from entry
 
-(1) Subject to subclause (2), goods subject to excise duty that are removed from a Customs controlled area in accordance with [section 72(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, may be removed without being entered.
+<details><summary>Amendment history</summary>
 
-(2) Subclause (1) shall not apply where a term, condition, or restriction imposed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in the licence granted in respect of the Customs controlled area requires that an entry shall be made.
+- Regulation 56: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM221249"></a>
 
 #### 57 Payment of excise duty
 
-(1) For the purposes of [section 76(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, the time within which excise duty must be paid is,—
+(1) For the purposes of [clause 5(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7237801) of Schedule 3 of the Act, the time within which excise duty must be paid is,—
 
 **Specified alcoholic products**
 
-- (a) in respect of any specified alcoholic products that are removed from a Customs controlled area, the time specified in [regulation 57B](#DLM7093901):
+- (a) in respect of any specified alcoholic products that are removed from a Customs-controlled area, the time specified in [regulation 57B](#DLM7093901):
 - (b) *\[Revoked\]*
 
 **Biofuel or biofuel blends: estimated liability levels**
 
-- (c) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $30 or less, in respect of biofuel or biofuel blends removed from the Customs controlled area concerned in that year, the last working day of July immediately following that year:
+- (c) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $30 or less, in respect of biofuel or biofuel blends removed from the Customs-controlled area concerned in that year, the last working day of July immediately following that year:
 - (d) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $30 but less than $60,—
-  - (i) in respect of biofuel or biofuel blends removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the last working day of January immediately following that period:
-  - (ii) in respect of biofuel or biofuel blends removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the last working day of July immediately following that period:
+  - (i) in respect of biofuel or biofuel blends removed from the Customs-controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the last working day of January immediately following that period:
+  - (ii) in respect of biofuel or biofuel blends removed from the Customs-controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the last working day of July immediately following that period:
 
 **Ethanol and ethanol blends: estimated liability levels**
 
-- (e) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $5,000 or less, in respect of ethanol and petrol blends removed from the Customs controlled area concerned in that year, by the last working day of July immediately following that year:
+- (e) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $5,000 or less, in respect of ethanol and petrol blends removed from the Customs-controlled area concerned in that year, by the last working day of July immediately following that year:
 - (f) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $5,000 but less than $10,000,—
-  - (i) in respect of ethanol and petrol blends removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the last working day of January immediately following that period:
-  - (ii) in respect of ethanol and petrol blends removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the last working day of July immediately following that period:
+  - (i) in respect of ethanol and petrol blends removed from the Customs-controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the last working day of January immediately following that period:
+  - (ii) in respect of ethanol and petrol blends removed from the Customs-controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the last working day of July immediately following that period:
 
 **Specified goods: other cases**
 
-- (g) in respect of biofuel or biofuel blends, or ethanol and petrol blends, to which none of paragraphs (c) to (f) applies, and that are removed from a manufacturing area, the last working day of the month following the month in which those products are removed from the Customs controlled area:
+- (g) in respect of biofuel or biofuel blends, or ethanol and petrol blends, to which none of paragraphs (c) to (f) applies, and that are removed from a manufacturing area, the last working day of the month following the month in which those products are removed from the Customs-controlled area:
 
 **Goods other than specified goods**
 
 - (h) in respect of goods, other than specified alcoholic products, biofuel or biofuel blends, or ethanol and petrol blends, that are removed from a manufacturing area, 15 working days after the last day of the month in which the goods are removed:
 - (i) in respect of goods that are personal effects accompanying a person arriving from a point outside New Zealand, immediately on the presentation of a declaration required by [regulation 26](#DLM220504):
-- (j) in respect of any other goods, immediately on removal from a Customs controlled area.
+- (j) in respect of any other goods, immediately on removal from a Customs-controlled area.
 
 (2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 57: replaced, on 1 July 2012, by [regulation 5](../2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md#DLM4489017) of the Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012 (SR 2012/148).
+- Regulation 57(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 57(1)(a) heading: amended, on 1 February 2017, by [regulation 9(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 57(1)(a): replaced, on 1 February 2017, by [regulation 9(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57(1)(a): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 57(1)(b): revoked, on 1 February 2017, by [regulation 9(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57(1)(c): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57(1)(d)(i): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57(1)(d)(ii): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57(1)(e): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57(f)(i): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57(f)(ii): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57(1)(g): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 57(1)(g): amended, on 1 February 2017, by [regulation 9(3)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 57(1)(g): amended, on 1 February 2017, by [regulation 9(4)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 57(1)(g): amended, on 1 February 2017, by [regulation 9(5)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57(1)(j): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 57(2): revoked, on 1 February 2017, by [regulation 9(6)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044920) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
@@ -3738,19 +3991,23 @@ An entry of excisable goods is deemed to have been passed in accordance with the
 
 #### 57A Specified alcoholic products: time for lodgement of entry
 
-(1) The time within which specified alcoholic products that are removed from a Customs controlled area must be entered is—
+(1) The time within which specified alcoholic products that are removed from a Customs-controlled area must be entered is—
 
 - (a) 15 working days from the end of the month in which those products are removed; or
-- (b) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $50,000 or less, in respect of specified alcoholic products removed from the Customs controlled area concerned in that year, the 15th working day of July immediately following that year; or
+- (b) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be $50,000 or less, in respect of specified alcoholic products removed from the Customs-controlled area concerned in that year, the 15th working day of July immediately following that year; or
 - (c) in any case where the total excise duty liability of the licensee for any year commencing on 1 July is estimated by the licensee to be more than $50,000 but less than $100,000,—
-  - (i) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the 15th working day of January immediately following that period:
-  - (ii) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the 15th working day of July immediately following that period.
+  - (i) in respect of specified alcoholic products removed from the Customs-controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the 15th working day of January immediately following that period:
+  - (ii) in respect of specified alcoholic products removed from the Customs-controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the 15th working day of July immediately following that period.
 
 (2) This regulation is subject to [regulation 57C](#DLM7093902).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 57A: inserted, on 1 February 2017, by [regulation 10](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044921) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57A(1): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57A(1)(b): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57A(1)(c)(i): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57A(1)(c)(ii): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -3758,19 +4015,23 @@ An entry of excisable goods is deemed to have been passed in accordance with the
 
 #### 57B Specified alcoholic products: time for payment of excise duty
 
-(1) The time within which excise duty must be paid in respect of specified alcoholic products that are removed from a Customs controlled area is—
+(1) The time within which excise duty must be paid in respect of specified alcoholic products that are removed from a Customs-controlled area is—
 
 - (a) the last working day of the month following the month in which those products are removed; or
-- (b) in any case where the total excise duty liability of a licensee for any year commencing on 1 July is estimated by the licensee to be $50,000 or less, in respect of specified alcoholic products removed from the Customs controlled area concerned in that year, the last working day of July immediately following that year; or
+- (b) in any case where the total excise duty liability of a licensee for any year commencing on 1 July is estimated by the licensee to be $50,000 or less, in respect of specified alcoholic products removed from the Customs-controlled area concerned in that year, the last working day of July immediately following that year; or
 - (c) in any case where the total excise duty liability of a licensee for any year commencing on 1 July is estimated by the licensee to be more than $50,000 but less than $100,000,—
-  - (i) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the last working day of January immediately following that period:
-  - (ii) in respect of specified alcoholic products removed from the Customs controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the last working day of July immediately following that period.
+  - (i) in respect of specified alcoholic products removed from the Customs-controlled area concerned in the period of that year that commences with 1 July and ends with the close of 31 December, the last working day of January immediately following that period:
+  - (ii) in respect of specified alcoholic products removed from the Customs-controlled area concerned in the period of that year that commences with 1 January and ends with the close of 30 June, the last working day of July immediately following that period.
 
 (2) This regulation is subject to [regulation 57C](#DLM7093902).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 57B: inserted, on 1 February 2017, by [regulation 10](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044921) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57B(1): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57B(1)(b): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57B(1)(c)(i): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57B(1)(c)(ii): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -3781,11 +4042,12 @@ An entry of excisable goods is deemed to have been passed in accordance with the
 (1) A licensee (**A**) may use the time periods in [regulations 57A(1)(b) or (c)](#DLM7093900) and [57B(1)(b) or (c)](#DLM7093901) for a year commencing on 1 July only if,—
 
 - (a) as at the beginning of that year, A has—
-  - (i) held A’s Customs controlled area licence for at least 6 months; and
+  - (i) held A’s Customs-controlled area licence for at least 6 months; and
   - (ii) not been suspended under subclause (2) from using the time periods in [regulations 57A(1)(b) or (c)](#DLM7093900) and [57B(1)(b) or (c)](#DLM7093901) at any time during the previous 6 months; and
 - (b) as at 1 August in that year, A has, within the time prescribed by these regulations,—
-  - (i) made all entries required to be made by A in the previous 12 months in respect of specified alcoholic products that have been removed from A’s Customs controlled area at any time; and
-  - (ii) paid all excise duty required to be paid by A in the previous 12 months in respect of specified alcoholic products that have been removed from A’s Customs controlled area at any time; and
+  - (i) made all entries required to be made by A in the previous 12 months in respect of specified alcoholic products that have been removed from A’s Customs-controlled area at any time; and
+  - (ii) paid all excise duty required to be paid by A in the previous 12 months in respect of specified alcoholic products that have been removed from A’s Customs-controlled area at any time; and
+  - (iii) made all returns required to be made by A under [section 82](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039290) of the Act in the previous 12 months in respect of specified alcoholic products held at A’s Customs-controlled area; and
 - (c) A has provided specified evidence to the chief executive at any time before the beginning of that year.
 
 (2) Despite subclause (1), A’s right to use the time periods in [regulations 57A(1)(b) or (c)](#DLM7093900) and [57B(1)(b) or (c)](#DLM7093901) is suspended if—
@@ -3802,12 +4064,20 @@ An entry of excisable goods is deemed to have been passed in accordance with the
 
 (5) In this regulation, **specified evidence** means reasonable evidence that A has adequate and effective systems that provide reasonable assurance that—
 
-- (a) all entries required to be made in respect of specified alcoholic products removed from A’s Customs controlled area will be made within the time prescribed by these regulations; and
-- (b) all excise duty payable in respect of specified alcoholic products removed from A’s Customs controlled area will be paid within the time prescribed by these regulations.
+- (a) all entries required to be made in respect of specified alcoholic products removed from A’s Customs-controlled area will be made within the time prescribed by these regulations; and
+- (b) all excise duty payable in respect of specified alcoholic products removed from A’s Customs-controlled area will be paid within the time prescribed by these regulations; and
+- (c) all returns required to be made under [section 82](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039290) of the Act in respect of specified alcoholic products held at A’s Customs-controlled area will be made within the time prescribed by these regulations.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 57C: inserted, on 1 February 2017, by [regulation 10](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044921) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 57C(1)(a)(i): amended, on 1 October 2018, by [regulation 11(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44518) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57C(1)(b)(i): amended, on 1 October 2018, by [regulation 11(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44518) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57C(1)(b)(ii): amended, on 1 October 2018, by [regulation 11(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44518) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57C(1)(b)(iii): inserted, on 1 October 2018, by [regulation 11(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44518) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57C(5)(a): amended, on 1 October 2018, by [regulation 11(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44518) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57C(5)(b): amended, on 1 October 2018, by [regulation 11(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44518) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 57C(5)(c): inserted, on 1 October 2018, by [regulation 11(4)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44518) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -3815,14 +4085,90 @@ An entry of excisable goods is deemed to have been passed in accordance with the
 
 #### 58 Duty credits
 
-The circumstances in which the licensee of a manufacturing area may claim, as a credit in the home consumption entry of goods required by [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, excise duty or excise-equivalent duty paid in respect of the goods, under [section 85(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act are—
+The circumstances in which the licensee of a manufacturing area may claim, as a credit in the home consumption entry of goods required by [section 81](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039289) of the Act, excise duty or excise-equivalent duty paid in respect of the goods, under [section 108(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039353) of the Act are—
 
 - (a) where the goods are returned to the manufacturing area from which they were sold; and
 - (b) where the goods are resold and re-entered for home consumption or export, or re-worked into product that is re-entered for home consumption or export.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 58: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 58: amended, on 9 January 2003, by [regulation 5](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166766) of the Customs and Excise Amendment Regulations 2002 (SR 2002/356).
+
+</details>
+
+<a id="LMS105732"></a>
+
+#### 58A Nil returns
+
+(1) The circumstances in which [section 82](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039290) of the Act applies are when specified alcoholic products are held—
+
+- (a) in a manufacturing area; or
+- (b) in a Customs-controlled area that is licensed to be used for the purpose set out in [regulation 6(a)](#DLM220047).
+
+(2) For the purposes of [section 82(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039290) of the Act, the periods in respect of which the licensee must make a return are,—
+
+- (a) if the licensee’s prescribed entry time is the time specified in [regulation 57A(1)(a)](#DLM7093900), each month; or
+- (b) if the licensee’s prescribed entry time is the time specified in [regulation 57A(1)(b)](#DLM7093900), each year commencing on 1 July; or
+- (c) if the licensee’s prescribed entry time is the time specified in [regulation 57A(1)(c)](#DLM7093900), each 6-month period commencing on 1 July or 1 January.
+
+(3) However, if [regulation 57C(4)](#DLM7093902) applies to a licensee during a period prescribed under subclause (2)(b) or (c) (**period A**), the periods in respect of which the licensee must make a return are—
+
+- (a) the period commencing at the beginning of period A and ending at the close of the month in which the suspension took effect; and
+- (b) each subsequent month until the suspension ceases to have effect; and
+- (c) the period commencing when the suspension ceases to have effect and ending at the close of period A.
+
+(4) For the purposes of [section 82(3)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039290) of the Act, a return for a period must be made within 15 working days after the end of that period.
+
+(5) In this regulation, **prescribed entry time**, for a licensee, means the time prescribed for the purposes of [section 81(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039289) of the Act as the time within which specified alcoholic products removed from the licensee’s Customs-controlled area must be entered.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58A: inserted, on 1 October 2018, by [regulation 12](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44526) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105838"></a>
+
+#### 58B Removal of motor spirits from Customs-controlled areas
+
+(1) This regulation is made for the purposes of [clause 10(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040118) of Schedule 3 of the Act.
+
+(2) The chief executive must not exercise the chief executive’s powers under [section 85(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039295) or [235(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039527) of the Act in respect of dutiable motor spirits held at a Customs-controlled area.
+
+(3) However, the chief executive may exercise those powers if satisfied that there is an emergency situation that makes it impracticable for the dutiable motor spirits to remain at the Customs-controlled area.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58B: inserted, on 1 October 2018, by [regulation 12](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44526) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105840"></a>
+
+#### 58C Excise duty on new dutiable motor spirits
+
+For the purposes of [clause 10(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040118) of Schedule 3 of the Act, the volume of new dutiable motor spirits manufactured in a manufacturing area during a period that is attributable to other substances is to be determined using the following formula:
+
+n = (r + e) − (b + a + w)
+
+where—
+
+*n* is the volume (in litres) of new dutiable motor spirits attributable to other substances
+
+*r* is the volume (in litres) of dutiable motor spirits removed for home consumption from the area during the period
+
+*e* is the volume (in litres) of dutiable motor spirits held in the area at the end of the period
+
+*b* is the volume (in litres) of dutiable motor spirits held in the area at the beginning of the period
+
+*a* is the volume (in litres) of original dutiable motor spirits received into the area during the period
+
+*w* is the volume (in litres) (if any) of other substances received into the area during the period—<br>- (a) that are identifiable as dutiable motor spirits; and<br>- (b) in respect of which excise or excise-equivalent duty has already become payable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58C: inserted, on 1 October 2018, by [regulation 12](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44526) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -3834,12 +4180,12 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
 
 #### 59 Business records
 
-(1) The business records required to be kept under [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be those records that are generated by, or that otherwise come within the possession or control of, the licensee, importer, or exporter, as the case may be, that are necessary to verify—
+(1) The business records required to be kept under [section 354](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039809) of the Act shall be those records that are generated by, or that otherwise come within the possession or control of, the licensee, importer, or exporter, as the case may be, that are necessary to verify—
 
 - (a) any entry required to be made under the Act; or
 - (b) the importation or exportation of any goods; or
-- (c) the custody or movement of any goods subject to the control of the Customs; or
-- (ca) that any goods have been damaged, destroyed, pillaged, or lost, or have diminished in value or deteriorated in condition, prior to their release from the control of the Customs; or
+- (c) the custody or movement of any goods subject to the control of Customs; or
+- (ca) that any goods have been damaged, destroyed, pillaged, or lost, or have diminished in value or deteriorated in condition, prior to their release from the control of Customs; or
 - (cb) that any goods are of faulty manufacture; or
 - (d) the manufacture of any goods subject to excise duty.
 
@@ -3885,23 +4231,50 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
   - (vi) offshore monetary transactions:
   - (vii) cheque records:
   - (viii) evidence of payments by any other means, including information detailing non-cash compensation transactions:
+  - (ix) annual financial statements:
 - (e) chart and codes of accounts, accounting instruction manuals, and system and programme documentation that describes the accounting system used by the licensee, importer, exporter, or agent:
 - (f) papers, books, registers, disks, films, tapes, sound tracks, and other devices or things in or on which information contained in the records described in paragraphs (a) to (e) are recorded or stored.
 
-(3) Notwithstanding subclause (2) but subject to subclause (1), the licensee of a Customs controlled area licensed for either or both of the purposes described in [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and 10(e) of the Act, shall keep or cause to be kept the records specified in paragraph (a) and paragraph (f) of subclause (2), but shall not be required to keep any of the other records specified in that subclause.
+(3) Notwithstanding subclause (2) but subject to subclause (1), the licensee of a Customs-controlled area licensed for 1 or more of the purposes described in [section 56(1)(c), (e), and (f)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039261) of the Act, shall keep or cause to be kept the records specified in paragraph (a) and paragraph (f) of subclause (2), but shall not be required to keep any of the other records specified in that subclause.
 
-(4) Notwithstanding subclause (2), but subject to subclause (1), the licensee of a Customs controlled area licensed for the purpose specified in [regulation 6(a)](#DLM220047) shall keep or cause to be kept the records specified in paragraphs (a), (b), (c) and (f) of subclause (2), but shall not be required to keep any of the other records specified in that subclause.
+(4) Notwithstanding subclause (2), but subject to subclause (1), the licensee of a Customs-controlled area licensed for the purpose specified in [regulation 6(a)](#DLM220047) shall keep or cause to be kept the records specified in paragraphs (a), (b), (c) and (f) of subclause (2), but shall not be required to keep any of the other records specified in that subclause.
 
 (5) Notwithstanding subclause (2), but subject to subclause (1), every exporter shall keep or cause to be kept the records specified in paragraphs (a), (b), and (f) of subclause (2), but shall not be required to keep any of the other records specified in that subclause.
 
-(6) The records required to be kept by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be kept for a period of 7 years.
+(6) The records required to be kept by [section 354](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039809) of the Act shall be kept for a period of 7 years.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 59(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 59(1)(c): amended, on 1 October 2018, by [regulation 13(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44527) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 59(1)(ca): inserted, on 1 February 2017, by [regulation 11(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044926) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 59(1)(ca): amended, on 1 October 2018, by [regulation 13(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44527) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 59(1)(cb): inserted, on 1 February 2017, by [regulation 11(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044926) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 59(2)(c)(vii): inserted, on 1 February 2017, by [regulation 11(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044926) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 59(2)(c)(viii): inserted, on 1 February 2017, by [regulation 11(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044926) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 59(2)(d)(ix): inserted, on 1 October 2018, by [regulation 13(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44527) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 59(3): amended, on 1 October 2018, by [regulation 13(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44527) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 59(3): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 59(4): amended, on 1 October 2018, by [regulation 13(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44527) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 59(6): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
+<a id="LMS105749"></a>
+
+#### 59A Interest on duty refunded on appeal
+
+(1) For the purposes of [section 128(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039385) of the Act, the prescribed rate of interest applying on a day is the 90-day bank bill rate for that day.
+
+(2) In this regulation,—
+
+**90-day bank bill rate**, for a day (**day A**), means the Reserve Bank of New Zealand 90-day bank bill rate as published on the last day on which that rate was published before the beginning of the financial year in which day A falls
+
+**financial year** means a period of 12 months beginning on 1 July.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 59A: inserted, on 1 October 2018, by [regulation 14](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44534) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -3909,9 +4282,9 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
 
 #### 60 Goods damaged or deteriorated in condition
 
-(1) The authority of the chief executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods that are damaged or have deteriorated in condition prior to their release from the control of the Customs shall be subject to the following conditions:
+(1) The authority of the chief executive under [section 145(1)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039417) of the Act to refund or remit duty on goods that are damaged or have deteriorated in condition prior to their release from the control of Customs shall be subject to the following conditions:
 
-- (a) the chief executive must be satisfied that the damage or deterioration was not caused by the wilful act or negligence of the importer, or licensee of any Customs controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee:
+- (a) the chief executive must be satisfied that the damage or deterioration was not caused by the wilful act or negligence of the importer, or licensee of any Customs-controlled area where the goods had been stored, or of any of the employees, or persons acting on behalf of the importer or licensee:
 - (b) the amount of the refund or remission of duty on any goods shall be in proportion to the extent to which the chief executive is satisfied that the goods are damaged or deteriorated in condition.
 - (c) *\[Revoked\]*
 
@@ -3925,11 +4298,11 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
 
 - (a) the goods are specified goods; and
 - (b) the goods were manufactured in a manufacturing area; and
-- (c) the goods have never been released from the control of the Customs; and
+- (c) the goods have never been released from the control of Customs; and
 - (d) the chief executive is satisfied that the licensee of the manufacturing area—
   - (i) has adequate and effective systems for recording and verifying whether specified goods have been damaged or have deteriorated in condition; and
   - (ii) has adequate and effective systems for recording whether specified goods have been destroyed; and
-  - (iii) has records that reasonably verify that, following the deterioration or damage, the goods were destroyed prior to their release from the control of the Customs.
+  - (iii) has records that reasonably verify that, following the deterioration or damage, the goods were destroyed prior to their release from the control of Customs.
 
 (4) In this regulation, **specified goods** means—
 
@@ -3938,9 +4311,14 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 60(1): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 60(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 60(1)(a): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 60(1)(c): revoked, on 1 February 2017, by [regulation 12(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044927) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 60(2): inserted, on 1 February 2017, by [regulation 12(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044927) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 60(3): inserted, on 1 February 2017, by [regulation 12(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044927) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 60(3)(c): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 60(3)(d)(iii): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 60(4): inserted, on 1 February 2017, by [regulation 12(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044927) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
@@ -3949,11 +4327,11 @@ The circumstances in which the licensee of a manufacturing area may claim, as a 
 
 #### 61 Goods destroyed, pillaged, or lost
 
-The chief executive must not under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act refund or remit duty on any goods unless satisfied—
+The chief executive must not under [section 145(1)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039417) of the Act refund or remit duty on any goods unless satisfied—
 
-- (a) that the goods were destroyed, pillaged, or lost before their release from the control of the Customs; and
-- (b) that the destruction, pillage, or loss of the goods was not caused by the wilful act or negligence of their importer, the licensee of any Customs controlled area where they had been stored, or any employee of or person acting on behalf of their importer or any such licensee; and
-- (c) in the case of goods destroyed, pillaged, or lost after being removed from one customs controlled area (the **first area**) and before being delivered to another (the **second area**),—
+- (a) that the goods were destroyed, pillaged, or lost before their release from the control of Customs; and
+- (b) that the destruction, pillage, or loss of the goods was not caused by the wilful act or negligence of their importer, the licensee of any Customs-controlled area where they had been stored, or any employee of or person acting on behalf of their importer or any such licensee; and
+- (c) in the case of goods destroyed, pillaged, or lost after being removed from one Customs-controlled area (the **first area**) and before being delivered to another (the **second area**),—
   - (i) that the chief executive had, before they were removed from the first area, given their importer or the licensee of the first area (as the case may be) written permission to remove them; and
   - (ii) if the permission had been given subject to conditions, that—
     - (A) their importer or the licensee of the first area (as the case may be) has kept a written record of the steps taken to comply with the conditions; and
@@ -3963,6 +4341,10 @@ The chief executive must not under [section 113(1)(a)](https://github.com/joshmc
 <details><summary>Amendment history</summary>
 
 - Regulation 61: substituted, on 13 January 2011, by [regulation 5](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424508) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+- Regulation 61: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 61(a): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 61(b): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 61(c): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -3970,17 +4352,27 @@ The chief executive must not under [section 113(1)(a)](https://github.com/joshmc
 
 #### 62 Goods diminished in value
 
-The authority of the chief executive under [section 113(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit any duty on goods that have diminished in value prior to their release from the control of the Customs shall be subject to the following conditions:
+The authority of the chief executive under [section 145(1)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039417) of the Act to refund or remit any duty on goods that have diminished in value prior to their release from the control of Customs shall be subject to the following conditions:
 
-- (a) the refund or remission of duty is restricted to goods that have diminished in value while stored in a Customs controlled area licensed for the purpose described in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
-- (b) in respect of imported goods, duty may be refunded or remitted only to the extent to which the duty that would be payable on the goods if exported from the country of exportation to New Zealand at the time at which the application for the refund or remission is made is less than the duty payable as determined in accordance with [section 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act:
+- (a) the refund or remission of duty is restricted to goods that have diminished in value while stored in a Customs-controlled area licensed for the purpose described in [section 56(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039261) of the Act:
+- (b) in respect of imported goods, duty may be refunded or remitted only to the extent to which the duty that would be payable on the goods if exported from the country of exportation to New Zealand at the time at which the application for the refund or remission is made is less than the duty payable as determined in accordance with [section 101](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039338) of the Act:
 - (c) notwithstanding paragraphs (a) and (b), duty shall not in any case be refunded or remitted in full unless the goods have been destroyed under the supervision of the Customs in accordance with any directions issued by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 62: amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 62: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 62(a): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 62(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 62(b): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM221257"></a>
 
 #### 63 Goods of faulty manufacture
 
-(1) The authority of the chief executive under [section 113(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on any goods that are of faulty manufacture shall be subject to the following condition:
+(1) The authority of the chief executive under [section 145(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039417) of the Act to refund or remit duty on any goods that are of faulty manufacture shall be subject to the following condition:
 
 - (a) the amount of the refund or remission on any goods shall be in proportion to the extent to which the chief executive is satisfied that the goods have diminished in value by reason of the fault in manufacture.
 - (b) *\[Revoked\]*
@@ -3995,11 +4387,11 @@ The authority of the chief executive under [section 113(1)(a)](https://github.co
 
 - (a) the goods are specified goods; and
 - (b) the goods were manufactured in a manufacturing area; and
-- (c) the goods have never been released from the control of the Customs; and
+- (c) the goods have never been released from the control of Customs; and
 - (d) the chief executive is satisfied that the licensee of the manufacturing area—
   - (i) has adequate and effective systems for recording and verifying whether specified goods are of faulty manufacture; and
   - (ii) has adequate and effective systems for recording whether specified goods have been destroyed; and
-  - (iii) has records that reasonably verify that the goods were destroyed prior to their release from the control of the Customs.
+  - (iii) has records that reasonably verify that the goods were destroyed prior to their release from the control of Customs.
 
 (4) In this regulation, **specified goods** means—
 
@@ -4008,10 +4400,13 @@ The authority of the chief executive under [section 113(1)(a)](https://github.co
 
 <details><summary>Amendment history</summary>
 
+- Regulation 63(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 63(1): amended, on 1 February 2017, by [regulation 13(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044929) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 63(1)(b): revoked, on 1 February 2017, by [regulation 13(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044929) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 63(2): inserted, on 1 February 2017, by [regulation 13(3)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044929) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 - Regulation 63(3): inserted, on 1 February 2017, by [regulation 13(3)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044929) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 63(3)(c): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 63(3)(d)(iii): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 - Regulation 63(4): inserted, on 1 February 2017, by [regulation 13(3)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044929) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
@@ -4020,13 +4415,19 @@ The authority of the chief executive under [section 113(1)(a)](https://github.co
 
 #### 64 Goods abandoned to the Crown
 
-The authority of the chief executive under [section 113(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to refund or remit duty on goods abandoned to the Crown shall be exercised subject to the condition that the goods be disposed of or destroyed under the supervision of the Customs, in accordance with any directions issued by the chief executive (including any direction that the disposal or destruction be undertaken at the expense of the importer or owner of the goods).
+The authority of the chief executive under [section 145(1)(c)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039417) of the Act to refund or remit duty on goods abandoned to the Crown shall be exercised subject to the condition that the goods be disposed of or destroyed under the supervision of the Customs, in accordance with any directions issued by the chief executive (including any direction that the disposal or destruction be undertaken at the expense of the importer or owner of the goods).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM7093925"></a>
 
 #### 64A Refunds and remissions of excise-equivalent duty
 
-(1) The chief executive must not refund or remit any excise-equivalent duty under [section 113(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in relation to any specified goods if, prior to their importation, the goods were exported from New Zealand under drawback (*see* [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act).
+(1) The chief executive must not refund or remit any excise-equivalent duty under [section 145(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039417) of the Act in relation to any specified goods if, prior to their importation, the goods were exported from New Zealand under drawback (*see* [section 147](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039420) of the Act).
 
 (2) In this regulation, **specified goods** means—
 
@@ -4036,6 +4437,7 @@ The authority of the chief executive under [section 113(1)(c)](https://github.co
 <details><summary>Amendment history</summary>
 
 - Regulation 64A: inserted, on 1 February 2017, by [regulation 14](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044931) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
+- Regulation 64A(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -4043,21 +4445,33 @@ The authority of the chief executive under [section 113(1)(c)](https://github.co
 
 #### 65 Samples allowed free of duty
 
-(1) A sample of the bulk of goods that are subject to the control of the Customs may be delivered free of duty on the condition that, if required by the chief executive, the goods are marked or put up in such a form as to render them unsuitable for sale.
+(1) A sample of the bulk of goods that are subject to the control of Customs may be delivered free of duty on the condition that, if required by the chief executive, the goods are marked or put up in such a form as to render them unsuitable for sale.
 
 (2) Samples of any goods that are a small importation of product intended for marketing purposes to indicate likely product demand, colour range, style, or similar purpose, may be delivered free of duty on the condition that, if required by the chief executive, the goods are marked or put up in such a form as to render them unsuitable for sale.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65(1): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
 
 <a id="DLM221260"></a>
 
 #### 66 Security for duty on goods temporarily imported
 
-The condition under which a person giving security may be released from the provisions of that security for the purposes of [section 116(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act is that, unless otherwise permitted by the chief executive, written notice of an intention to export the goods shall be given not less than 6 working hours before the time at which the goods are due to be shipped for export.
+The condition under which a person giving security may be released from the provisions of that security for the purposes of [section 136(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039403) of the Act is that, unless otherwise permitted by the chief executive, written notice of an intention to export the goods shall be given not less than 6 working hours before the time at which the goods are due to be shipped for export.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 66: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM221261"></a>
 
 #### 67 Amount of drawback allowed
 
-Subject to [regulations 68](#DLM221264), [69](#DLM221266), and [70](#DLM221267), the amount of duty allowed on drawback shall be the full amount of duty paid, or, in the case of goods used in New Zealand (other than goods referred to in [section 117(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act or goods used only for trial, inspection, or demonstration), such a lesser amount to be calculated in accordance with the following formula—
+Subject to [regulations 68](#DLM221264), [69](#DLM221266), and [70](#DLM221267), the amount of duty allowed on drawback shall be the full amount of duty paid, or, in the case of goods used in New Zealand (other than goods referred to in [section 147(1)(c)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039420) of the Act or goods used only for trial, inspection, or demonstration), such a lesser amount to be calculated in accordance with the following formula—
 
 ![formula](232-customs-and-excise-regulations-1996/customsr67.jpg)
 
@@ -4069,14 +4483,20 @@ where—
 
 *c* is the duty originally paid on the goods.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 67: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
 <a id="DLM221264"></a>
 
-#### 68 Conditions on which drawback allowed
+#### 68 Conditions on which drawback allowed at time of entry
 
-(1) Except as provided in [regulation 69](#DLM221266), drawback of duty may be allowed subject to the following conditions:
+(1) Except as provided in [regulation 69](#DLM221266), drawback of duty may be allowed on a claim made with the entry of the goods under [section 89](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act subject to the following conditions:
 
-- (a) unless otherwise allowed by the chief executive, written notice of not less than 6 working hours shall be given of an intention to ship goods for export under drawback and the exporter shall, when required by the Customs, make the goods available for examination:
-- (b) where imported or excisable goods are exported or are to be exported under drawback, the exporter shall show on the drawback entry the kind, number, and date of the entry on which duty was paid, and shall if so required by the Customs produce the invoice or invoices relating to that entry together with such other documents or particulars as may be required by the Customs to verify the claim for drawback:
+- (a) *\[Revoked\]*
+- (b) where imported or Part A goods are exported or are to be exported under drawback, the exporter shall show on the drawback entry the kind, number, and date of the entry on which duty was paid, and shall if so required by the Customs produce the invoice or invoices relating to that entry together with such other documents or particulars as may be required by the Customs to verify the claim for drawback:
 - (c) on completion of the packing of the goods, the packages shall, if so required by the chief executive, be secured and sealed by any officer, and be forthwith conveyed to the place of shipment and shipped; or, if not so forthwith conveyed and shipped, the packages shall be removed to some place of security approved by the chief executive:
 - (d) where—
   - (i) a motor vehicle described in Tariff heading 87.03 (other than a motor home or ambulance); or
@@ -4088,7 +4508,68 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 68 heading: amended, on 1 October 2018, by [regulation 15(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44535) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 68(1): amended, on 1 October 2018, by [regulation 15(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44535) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 68(1)(a): revoked, on 1 October 2018, by [regulation 15(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44535) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 68(1)(b): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 68(1)(d): added, at 3 pm on 25 May 1998, by [regulation 2](../1998/103-customs-and-excise-amendment-regulations-1998.md#DLM248197) of the Customs and Excise Amendment Regulations 1998 (SR 1998/103).
+
+</details>
+
+<a id="LMS105758"></a>
+
+#### 68A Periodic drawbacks
+
+(1) Except as provided in [regulation 69](#DLM221266), drawback of duty in respect of goods entered under [section 89](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act may be allowed under this regulation subject to the following conditions:
+
+- (a) the exporter must have been approved under subclause (3) at the time the goods were entered:
+- (b) the claim for drawback must be made within 15 working days after the end of the drawback period during which the goods were entered:
+- (c) the exporter must comply with any conditions to which the exporter’s approval under subclause (3) is subject:
+- (d) the exporter must provide any evidence requested by the chief executive in relation to any of the following:
+  - (i) the nature and quantity of the goods:
+  - (ii) the exportation of the goods:
+  - (iii) the duty paid in respect of the goods:
+  - (iv) any other matter relating to the claim.
+
+(2) A single claim for drawback of duty under this regulation may be made in respect of all goods exported by the exporter during a drawback period.
+
+(3) The chief executive may approve an exporter for the purposes of this regulation if satisfied that—
+
+- (a) requiring the exporter to make a separate drawback claim each time the exporter exports goods would be unduly onerous; and
+- (b) the exporter has adequate and effective systems in place to ensure that evidence of the kind referred to in subclause (1)(d) will be available if requested; and
+- (c) the exporter has a satisfactory record of compliance with the Act.
+
+(4) An approval—
+
+- (a) must specify the exporter’s drawback period (which must be either each month, or 3-month periods as specified in the approval); and
+- (b) may be subject to any conditions that the chief executive considers appropriate.
+
+(5) In this regulation, **drawback period**, for an exporter, means the period specified in the exporter’s approval under subclause (4)(a).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68A: inserted, on 1 October 2018, by [regulation 16](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44539) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105841"></a>
+
+#### 68B Late drawbacks
+
+(1) Except as provided in [regulation 69](#DLM221266), drawback of duty in respect of goods entered under [section 89](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039301) of the Act may be allowed under this regulation subject to the following conditions:
+
+- (a) the chief executive must be satisfied that the exporter had a good reason for not claiming the drawback when the goods were entered:
+- (b) the exporter must provide any evidence requested by the chief executive in relation to any of the following:
+  - (i) the nature and quantity of the goods:
+  - (ii) the exportation of the goods:
+  - (iii) the duty paid in respect of the goods:
+  - (iv) any other matter relating to the claim.
+
+(2) A claim for drawback under this regulation must be made within 4 years after the goods are entered.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68B: inserted, on 1 October 2018, by [regulation 16](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44539) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -4138,6 +4619,101 @@ where—
 
 (2) The circumstance in which duty below $50 shall not be refunded is where the duty liability was incurred by a person in the course of a business activity carried on by that person.
 
+<a id="LMS105762"></a>
+
+#### 71A Interest rate for late payment, etc
+
+For the purposes of [sections 154(3)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245105) and [161(3)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245129) of the Act, the prescribed rate of interest applying on a day is the rate applying on that day for the purposes of [section 120E(1)(a)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM355143) of the Tax Administration Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71A: inserted, on 1 October 2018, by [regulation 17](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44560) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105848"></a>
+
+#### 71B Remission or refund where inadvertent error by duty payer
+
+(1) In the circumstances described in [section 166(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245155) of the Act, the chief executive must remit or refund an amount calculated under subclause (3).
+
+(2) For the purposes of [section 166(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245155) of the Act, the prescribed conditions are that—
+
+- (a) the error referred to in [section 166(1)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245155) of the Act must have been disclosed to Customs voluntarily by the licensee or owner or importer; and
+- (b) the duty must have been paid in full within the time required by [section 124](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039378) of the Act.
+
+(3) The amount to be remitted or refunded is to be calculated in accordance with the following formula:
+
+r = f − b
+
+where—
+
+*r* is the amount to be remitted or refunded
+
+*f* is the amount of interest that would be payable in respect of the duty under [section 154](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245105) of the Act if no remission or refund were allowed
+
+*b* is the amount of interest that would have been payable in respect of the duty under section 154 of the Act if the prescribed rate of interest applying under that section on any day were the 90-day bank bill rate for that day.
+
+(4) In this regulation,—
+
+**90-day bank bill rate**, for a day (**day A**), means the Reserve Bank of New Zealand 90-day bank bill rate as published on the last day on which that rate was published before the beginning of the financial year in which day A falls
+
+**financial year** means a period of 12 months beginning on 1 July.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71B: inserted, on 1 October 2018, by [regulation 17](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44560) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105849"></a>
+
+#### 71C Remission of interest accruing after statement of liability issued
+
+(1) This regulation applies if—
+
+- (a) the chief executive issues a statement of liability to a duty payer under [section 164](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245148) of the Act; and
+- (b) the statement specifies that, if the unpaid duty, interest, and penalties are paid within 20 working days after the date on which the statement is issued, no further interest will accrue on the unpaid amounts; and
+- (c) the unpaid duty, interest, and penalties are paid in full before the expiry of that period.
+
+(2) The chief executive must remit or refund any interest payable under [subpart 8](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245103) of Part 3 of the Act in respect of the unpaid duty for a day after the date as at which the statement of liability was issued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71C: inserted, on 1 October 2018, by [regulation 17](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44560) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105860"></a>
+
+#### 71D Interest and penalties need not be collected on small amounts
+
+(1) This regulation prescribes amounts and circumstances for the purposes of [section 174(6)(b) and (c)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245178) of the Act.
+
+(2) If the amount of duty payable by a person who is not a deferred account importer in relation to an entry, an assessment, an amendment of an assessment (other than a provisional value amendment), or a demand is less than $1,000, interest or penalties in respect of that duty need not be collected.
+
+(3) If the amount of duty payable by a deferred account importer in relation to a duty accounting period (other than duty payable in relation to a provisional value amendment) is less than $1,000, interest or penalties in respect of that duty need not be collected.
+
+(4) If the amount of duty payable by a person in relation to provisional value amendments in a financial year is less than $1,000, interest or penalties in respect of that duty need not be collected.
+
+(5) In this regulation,—
+
+**deferred account importer** means a person who is authorised under [section 123](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039377) of the Act to defer the payment of duty on imported goods
+
+**duty accounting period** means the period determined under [section 123(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039377) of the Act
+
+**financial year** has the same meaning as in [regulation 31A](#LMS105661)
+
+**interest or penalties** means interest or penalties under [subpart 8](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7245103) of Part 3 of the Act
+
+**provisional value amendment** means an amendment of an assessment that is required by [section 112](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039362) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71D: inserted, on 1 October 2018, by [regulation 17](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44560) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
 <a id="DLM221271"></a>
 
 ## Part 9 Customs rulings
@@ -4146,13 +4722,28 @@ where—
 
 #### 72 Fee for application for Customs ruling
 
-(1) The fee for an application for a Customs ruling shall be $40 in respect of the particular goods or the particular matter (as the case may be) specified in the application.
+(1) For a Customs ruling other than a valuation ruling, the application fee is $40.88.
 
-(2) The fee prescribed in this regulation is inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+(2) For a valuation ruling, the following fees and charges are payable:
+
+- (a) an application fee of $300; and
+- (b) a charge of—
+  - (i) $116.48 per hour in excess of 2.5 hours spent by Customs in considering the application (with parts of an hour charged on a pro rata basis); plus
+  - (ii) reimbursement of any reasonable costs incurred by Customs in relation to the application with the prior agreement of the applicant.
+
+(3) A fee under subclause (1) or (2)(a) must be paid when the application is made.
+
+(4) A charge under subclause (2)(b) must be paid on the issue of an invoice by Customs and within the time specified in the invoice.
+
+(5) To avoid doubt, the fees and charges payable under this regulation are payable regardless of the outcome of the application (including if the application is withdrawn or the chief executive declines to make a ruling due to insufficient information).
+
+(6) The fees and charges prescribed in this regulation are inclusive of goods and services tax under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+(7) In this regulation, **valuation ruling** means a Customs ruling under [section 336(1)(c)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039787) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 72(1): amended, on 1 January 2010, by [regulation 12](../2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md#DLM2552371) of the Customs and Excise (Rules of Origin for AANZFTA Goods) Amendment Regulations 2009 (SR 2009/349).
+- Regulation 72: replaced, on 1 October 2018, by [regulation 18](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44564) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -4160,10 +4751,18 @@ where—
 
 #### 73 Time for making of Customs ruling
 
-The time prescribed for the purposes of [section 120(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act within which a Customs ruling must be made is—
+The time prescribed for the purposes of [section 336(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039787) of the Act within which a Customs ruling must be made is—
 
-- (a) in the case of an application made under [section 119(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, 150 days; and
+- (a) in the case of an application made under [section 333(1)(c) or (2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039784) of the Act, 150 days; and
 - (b) in all other cases, 40 days.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 73(a): amended, on 1 October 2018, by [regulation 19](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44565) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 73(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM221274"></a>
 
@@ -4195,7 +4794,7 @@ The time prescribed for the purposes of [section 120(2)](https://github.com/josh
 
 #### 75 Evidence of identity and entitlement to travel
 
-(1) The documents that a Customs officer may require to be produced for inspection under [section 147(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act are as follows:
+(1) The documents that a Customs officer may require to be produced for inspection under [section 201(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039461) of the Act are as follows:
 
 - (a) passport or certificate of identity:
 - (b) tickets:
@@ -4203,17 +4802,24 @@ The time prescribed for the purposes of [section 120(2)](https://github.com/josh
 - (d) driver's licence:
 - (e) any identity card or similar document that has been issued to a person by the person's employer or by a financial institution, an organisation providing goods or services, an industrial union, a professional organisation, or a recreational organisation, that bears that person's signature or photograph.
 
-(2) A declaration required to be made under [section 147(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in [form 10](#DLM221657).
+(2) A declaration required to be made under [section 201(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039461) of the Act shall be in [form 10](#DLM221657).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 75(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 75(2): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM221280"></a>
 
 #### 76 Disposal of samples of goods
 
-(1) This regulation applies to samples of goods that have been taken and used by the Customs for the purposes of [section 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+(1) This regulation applies to samples of goods that have been taken and used by the Customs for the purposes of [section 227](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039502) of the Act.
 
 (2) Within 1 month after notice is given to the importer or exporter or owner, as the case may be, of the goods of the results of the examination, weighing, analysis, or testing, the importer, exporter, or owner, as the case may be, of the goods may apply to the Customs to have the goods released.
 
-(3) Subject to [Parts 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act and subclause (4), where an application is made under subclause (2), the Customs shall release the goods to the importer, exporter, or owner, as the case may be, of the goods, who made the application.
+(3) Subject to [subpart 9](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039428) of Part 3 and [Part 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039446) of the Act and subclause (4), where an application is made under subclause (2), the Customs shall release the goods to the importer, exporter, or owner, as the case may be, of the goods, who made the application.
 
 (4) The Customs may decline an application to release the goods made under this regulation if the goods have been consumed in the course of the examination, weighing, analysis, or testing of the goods.
 
@@ -4224,17 +4830,42 @@ The time prescribed for the purposes of [section 120(2)](https://github.com/josh
 
 the goods may be sold or destroyed by the chief executive as he or she thinks fit.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 76(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 76(3): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
+<a id="LMS105771"></a>
+
+#### 76A Forfeiture of electronic devices
+
+For the purposes of [section 228(10)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039503) of the Act, the prescribed period is 20 working days from the date on which a Customs officer retained the device under section 228(9).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 76A: inserted, on 1 October 2018, by [regulation 20](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44567) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
 <a id="DLM221281"></a>
 
 #### 77 Securities for payment of duty
 
-The chief executive may require and take securities under [section 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act of the following kinds:
+The chief executive may require and take securities under [section 240](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039532) of the Act of the following kinds:
 
 - (a) a bond (with or without sureties):
 - (b) a guarantee to her Majesty the Queen:
 - (c) a written undertaking in such form as the chief executive may require:
 - (d) a deposit of cash:
 - (e) a combination of any of the above.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM221282"></a>
 
@@ -4252,13 +4883,13 @@ The chief executive may require and take securities under [section 156](https://
 
 #### 78A Search and viewing warrant
 
-Every search and viewing warrant issued under [section 38J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must be in [form 11A](#DLM221663).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 78A: inserted, on 1 December 2004, by [regulation 11](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM295698) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Regulation 78A: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM221286"></a>
 
@@ -4280,7 +4911,357 @@ Every search and viewing warrant issued under [section 38J](https://github.com/j
 
 #### 80 Notice of seizure
 
-The notice of seizure of goods under [section 227(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act shall be in [form 13](#DLM221668).
+The notice of seizure of goods under [section 181(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039436) of the Act shall be in [form 13](#DLM221668).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
+<a id="LMS105808"></a>
+
+## Part 12A Registered user systems
+
+<details><summary>Amendment history</summary>
+
+- Part 12A: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105789"></a>
+
+#### 80A Definitions for Part
+
+In this Part,—
+
+**act professionally** has the meaning set out in [regulation 80G](#LMS105800)
+
+**border law** means any of the following:
+
+- (a) the Act:
+- (b) the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622):
+- (c) the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802):
+- (d) the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
+- (e) any other enactment that regulates the import or export of goods or the arrival or departure of craft or passengers:
+- (f) a law of another country that corresponds to a law referred to in paragraphs (a) to (e)
+
+**competent** has the meaning set out in [regulation 80F](#LMS105798)
+
+**Ministry** has the meaning set out in [section 302(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039652) of the Act
+
+**opportunity to comment** has the meaning set out in [regulation 80B](#LMS105790)
+
+**related person**, in relation to a person (**person A**), means any of the following:
+
+- (a) an employee or agent of person A:
+- (b) a nominated representative of person A:
+- (c) a director or senior manager of person A
+
+**relevant offence** means an offence against any of the following:
+
+- (a) a border law:
+- (b) the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
+- (c) the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501):
+- (d) [Part 10](../../../act/public/1961/43-crimes-act-1961.md#DLM329883) of the Crimes Act 1961 (other than [sections 267 to 271](../../../act/public/1961/43-crimes-act-1961.md#DLM330497)):
+- (e) the [Human Assisted Reproductive Technology Act 2004](../../../act/public/2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240):
+- (f) the [Immigration Advisers Licensing Act 2007](../../../act/public/2007/15-immigration-advisers-licensing-act-2007.md#DLM406944):
+- (g) the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300):
+- (h) the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100):
+- (i) the [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md#DLM277432):
+- (j) the [Protected Objects Act 1975](../../../act/public/1975/41-antiquities-act-1975.md#DLM432115):
+- (k) the [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM151490):
+- (l) the [Trade in Endangered Species Act 1989](../../../act/public/1989/18-trade-in-endangered-species-act-1989.md#DLM145965):
+- (m) the [United Nations Act 1946](../../../act/public/1946/7-united-nations-act-1946.md#DLM240501):
+- (n) the [Wine Act 2003](../../../act/public/2003/114-wine-act-2003.md#DLM222446):
+- (o) a law of another country that corresponds to a law referred to in paragraphs (b) to (n).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80A: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105790"></a>
+
+#### 80B Opportunity to comment
+
+If a provision of this Part requires the chief executive to give a person an opportunity to comment before a power is exercised, before exercising the power the chief executive must—
+
+- (a) notify the person of the chief executive’s intention to exercise the power and the reasons for doing so; and
+- (b) allow the person a reasonable opportunity to make submissions on the matter to the chief executive; and
+- (c) take any submissions made by the person into account.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80B: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+### Registration
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105792"></a>
+
+#### 80C Registration
+
+(1) The chief executive may, on application, register a person to use all of, or 1 or more parts of, a registered user system.
+
+(2) If a person is registered to use only part of a registered user system, the chief executive may, on application, change the person’s registration to register the person to use all of, or 1 or more additional parts of, the system.
+
+(3) An application for registration must be made in the way prescribed by the chief executive’s rules.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80C: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105793"></a>
+
+#### 80D Criteria for registration
+
+(1) The chief executive must not register a person as a registered user unless satisfied that the person—
+
+- (a) is a fit and proper person to be a registered user of the system; and
+- (b) is competent to use the system; and
+- (c) will act professionally in relation to the person’s use of the system.
+
+(2) The chief executive may register the person as a user of those parts of the system that the chief executive considers appropriate having regard to the following:
+
+- (a) the size and complexity of the person’s business:
+- (b) the nature of the person’s likely dealings with Customs and the Ministry:
+- (c) the matters referred to in [regulation 80E](#LMS105795):
+- (d) the level of competence and professionalism of the person and the person’s employees and agents who use the system:
+- (e) any other matters that the chief executive considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80D: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105795"></a>
+
+#### 80E Fit and proper person
+
+In determining whether a person (**person A**) is a fit and proper person to be a registered user, the chief executive may consider any of the following:
+
+- (a) any serious or repeated failure by person A or a related person to comply with a border law:
+- (b) any conviction of person A or a related person for a relevant offence:
+- (c) any other matters that the chief executive considers relevant to whether person A and all related persons are likely to comply with the Act and the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80E: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105798"></a>
+
+#### 80F Competence
+
+A person (**person A**) is **competent** to use a registered user system if—
+
+- (a) person A and person A’s employees and agents who use the system are competent to do so; and
+- (b) person A has adequate and effective systems in place to ensure that—
+  - (i) person A remains competent to use the system; and
+  - (ii) only employees and agents who are competent to do so are permitted to use the system.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80F: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105800"></a>
+
+#### 80G Acting professionally
+
+A person **acts professionally** in relation to the person’s use of a registered user system if the person takes all reasonable steps to ensure that—
+
+- (a) all documents and information that the person is required to provide to Customs or the Ministry are provided when required; and
+- (b) the documents and information provided are complete and accurate; and
+- (c) the person has evidence to support any claims made using the system; and
+- (d) the person and the person’s employees and agents who use the system otherwise act honestly and reasonably in their use of the system and their dealings with Customs or the Ministry.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80G: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+### Conditions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105802"></a>
+
+#### 80H Conditions on registration
+
+(1) The chief executive may impose any conditions of the kinds permitted by subclause (2) on the registration of a registered user as the chief executive considers appropriate.
+
+(2) The kinds of conditions that may be imposed are as follows:
+
+- (a) standard administrative conditions imposed on the registration of all registered users, or all users in a particular class, for the purpose of ensuring the efficient operation of the registered user system:
+- (b) user-specific conditions imposed on the registration of a particular user for a specified period of time for the purpose of ensuring that the user and the user’s employees and agents act competently and professionally in their use of the system:
+- (c) other conditions that the chief executive considers appropriate for the purpose of protecting the integrity of the registered user system and ensuring compliance with the Act and the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622).
+
+(3) In deciding whether to impose a user-specific condition and the period for which it is to be imposed, the chief executive must have regard to the matters set out in [regulation 80D(2)](#LMS105793).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80H: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105803"></a>
+
+#### 80I Procedure to impose, vary, or revoke conditions
+
+(1) The chief executive may impose conditions on a user’s registration—
+
+- (a) when the user is first registered; or
+- (b) at any later time by giving written notice to the user.
+
+(2) The chief executive may vary or revoke a condition on a user’s registration at any time by giving written notice to the user.
+
+(3) Before imposing, varying, or removing a condition of the kind referred to in [regulation 80H(2)(b)](#LMS105802), the chief executive must consult the Director-General of Biosecurity.
+
+(4) Before imposing or varying a condition to make it more restrictive, the chief executive must give the user an opportunity to comment.
+
+(5) However, subclause (4) does not apply in relation to a standard administrative condition if—
+
+- (a) the condition is being imposed when the user is first registered; or
+- (b) the condition, or varied condition, does not take effect until the user has had reasonable time to take any steps necessary to comply with it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80I: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+### Suspension or revocation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105805"></a>
+
+#### 80J Suspension of registration
+
+(1) The chief executive may suspend a registered user’s registration under this regulation if—
+
+- (a) the chief executive has reasonable cause to believe that the user or a related person has seriously or repeatedly failed to comply with a border law; or
+- (b) the user or a related person is convicted of a relevant offence; or
+- (c) at the time the user became a registered user, the user or a related person had a prior conviction for a relevant offence but the chief executive was not aware of that conviction; or
+- (d) the chief executive is satisfied that the user—
+  - (i) has otherwise ceased to be a fit and proper person to be a registered user; or
+  - (ii) has persistently failed—
+    - (A) to be competent to use the system; or
+    - (B) to act professionally in the user’s use of the system; or
+  - (iii) has failed to comply with any conditions on the user’s registration.
+
+(2) The chief executive may suspend the user’s registration—
+
+- (a) in full (that is, in relation to all parts of the system that the person is registered to use); or
+- (b) in part (that is, only in relation to 1 or more, but not all, parts of the system that the person is registered to use).
+
+(3) Before suspending a registration, the chief executive must—
+
+- (a) consult the Director-General of Biosecurity; and
+- (b) give the user an opportunity to comment.
+
+(4) The chief executive must give written notice of the suspension to the user.
+
+(5) The suspension—
+
+- (a) takes effect on the date on which the notice is given or any later date specified in it; and
+- (b) remains in force for 3 months or any shorter period specified in the notice, unless the suspension is lifted before then.
+
+(6) The chief executive must lift the suspension before its expiry date if—
+
+- (a) the user applies for the suspension to be lifted; and
+- (b) the chief executive is satisfied that the grounds for the suspension no longer exist.
+
+(7) The chief executive may suspend a registration for 2 or more consecutive periods if the grounds for the suspension still exist.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80J: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105806"></a>
+
+#### 80K Revocation of registration
+
+(1) The chief executive may revoke a registered user’s registration if—
+
+- (a) the user or a related person is convicted of a relevant offence; or
+- (b) at the time the user became a registered user, the user or a related person had a prior conviction for a relevant offence but the chief executive was not aware of that conviction; or
+- (c) the user’s registration has previously been suspended (in full or in part) and grounds exist under [regulation 80J](#LMS105805) to again suspend the registration.
+
+(2) The chief executive may revoke the user’s registration—
+
+- (a) in full (that is, in relation to all parts of the system that the person is registered to use); or
+- (b) in part (that is, only in relation to 1 or more, but not all, parts of the system that the person is registered to use).
+
+(3) Before revoking a registration, the chief executive must—
+
+- (a) consult the Director-General of Biosecurity; and
+- (b) give the user an opportunity to comment.
+
+(4) The chief executive must give written notice of the revocation to the user.
+
+(5) The revocation takes effect on the date on which the notice is given or any later date specified in it.
+
+(6) If a person’s registration is revoked, the person cannot be reregistered as a registered user of the system, or the relevant part of the system, within 6 months after the revocation.
+
+(7) However, the chief executive may waive the application of subclause (6) if satisfied that there are exceptional circumstances that justify the reregistration of the person before the expiration of those 6 months.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80K: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
+
+<a id="LMS105807"></a>
+
+#### 80L Urgent short-term suspension of registration
+
+(1) The chief executive may suspend a registered user’s registration under this regulation if satisfied that—
+
+- (a) grounds exist under [regulation 80J(1)(a)](#LMS105805) to suspend the registration; and
+- (b) further time is required to determine whether the user’s registration should be suspended or revoked or other action should be taken in relation to the user; and
+- (c) it is necessary to suspend the user’s registration in order to protect the integrity of the border management system; and
+- (d) in all the circumstances, it is in the public interest to suspend the registration immediately.
+
+(2) Before suspending the registration, the chief executive must consult the Director-General of Biosecurity.
+
+(3) The suspension may be for a period of up to 1 month and takes effect immediately.
+
+(4) The chief executive must give written notice of the suspension to the user as soon as practicable after making the decision.
+
+(5) The chief executive may suspend a registration under this regulation for 2 or more consecutive periods if the grounds for doing so still exist, but the total period of suspension must not exceed 6 months.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80L: inserted, on 1 October 2018, by [regulation 21](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44605) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
 
 <a id="DLM221289"></a>
 
@@ -4309,7 +5290,7 @@ The notice of seizure of goods under [section 227(1)](https://github.com/joshmca
 
 #### 81A Waiver of fee for appeal
 
-(1) In this regulation, **Registrar** means a person appointed under [section 251](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+(1) In this regulation, **Registrar** means a person appointed under [clause 8](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040187) of Schedule 8 of the Act.
 
 (2) The fee required under [regulation 81](#DLM221290) may, on application to the Registrar by the person appealing, be waived if—
 
@@ -4339,6 +5320,7 @@ The notice of seizure of goods under [section 227(1)](https://github.com/joshmca
 
 <details><summary>Amendment history</summary>
 
+- Regulation 81A(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 81A(2)(b)(ii): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Regulation 81A(2)(b)(ii): amended, on 21 April 2005, by [section 9(2)](../../../act/public/2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 
@@ -4366,7 +5348,13 @@ Within 10 days after the date on which an application in accordance with [regula
 
 #### 84 Form of declaration
 
-All declarations required or authorised by the Act shall, where not otherwise prescribed in these regulations or in rules made under [section 288](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, be in [form 15](#DLM221674).
+For the purposes of [section 428(1)(c)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039927) of the Act, a declaration must be in form 15 unless otherwise prescribed by these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 84: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM221600"></a>
 
@@ -4399,17 +5387,24 @@ All declarations required or authorised by the Act shall, where not otherwise pr
 
 - (a) in payment of any costs and expenses incurred by the Customs in the storage or sale of the goods:
 - (b) in payment of any duty that may be owing in respect of the goods:
-- (c) in payment of Customs controlled area or other charges:
+- (c) in payment of Customs-controlled area or other charges:
 - (d) in payment of any freight costs due in respect of the goods if written notice claiming such freight costs has been given to the chief executive:
 - (e) the residue of any proceeds shall be paid to the person, appearing to the chief executive, to be entitled thereto.
 
-(2) Where no entry has been made in respect of the goods to which this regulation applies, the chief executive may, when assessing the duty that may be owing for the purposes of subclause (1)(b), value the goods at the price for which they are sold and shall not be required to assess the goods for duty in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+(2) Where no entry has been made in respect of the goods to which this regulation applies, the chief executive may, when assessing the duty that may be owing for the purposes of subclause (1)(b), value the goods at the price for which they are sold and shall not be required to assess the goods for duty in accordance with [Schedule 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 87(1)(c): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Regulation 87(2): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM221603"></a>
 
 #### 88 Application of Act to member of Armed Forces, access to Defence area, or craft under control of Defence Force
 
-(1) Except as provided in subclause (2), and subject to the succeeding subclauses of this regulation, the powers conferred by [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act may be exercised in relation to—
+(1) Except as provided in subclause (2), and subject to the succeeding subclauses of this regulation, the powers conferred by [Part 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039446) of the Act may be exercised in relation to—
 
 - (a) a member of the Armed Forces; or
 - (b) access to a Defence area; or
@@ -4417,7 +5412,7 @@ All declarations required or authorised by the Act shall, where not otherwise pr
 
 in any circumstances where a Customs officer has reasonable cause to believe that an offence has been, is being, or is about to be, committed against the Act.
 
-(2) Notwithstanding subclause (1), a Customs officer may exercise any power under [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [155 to 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), or [163](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act in relation to—
+(2) Notwithstanding subclause (1), a Customs officer may exercise any power under [section 205](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039465), [227](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039502), [228](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039503), [238 to 241](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039530), [255](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039563), [260](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039578), or [262](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039581) of the Act in relation to—
 
 - (a) a member of the Armed Forces; or
 - (b) access to a Defence area; or
@@ -4425,7 +5420,7 @@ in any circumstances where a Customs officer has reasonable cause to believe tha
 
 in the circumstances set out in, and in accordance with the provisions of, those sections notwithstanding that the Customs officer does not have reasonable cause to believe that an offence has been, is being, or is about to be, committed against the Act.
 
-(3) Subject to subclause (4), where a Customs officer proposes to exercise any power conferred by [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act (except any of the powers referred to in subclause (2)) in relation to a member of the Armed Forces, the Customs officer shall advise the commanding officer of that member of the Armed Forces of the Customs officer's intention to exercise that power.
+(3) Subject to subclause (4), where a Customs officer proposes to exercise any power conferred by [Part 4](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039446) of the Act (except any of the powers referred to in subclause (2)) in relation to a member of the Armed Forces, the Customs officer shall advise the commanding officer of that member of the Armed Forces of the Customs officer's intention to exercise that power.
 
 (4) Subclause (3) shall not apply in any case where, in the opinion of the Customs officer, the delay that would be caused by the giving of the advice would unduly prejudice the exercise of the power.
 
@@ -4433,11 +5428,20 @@ in the circumstances set out in, and in accordance with the provisions of, those
 
 (6) An officer in charge of a Defence area in respect of which a Customs officer proposes to exercise a power of entry under the Act shall only withhold permission under subclause (5) where, in the opinion of that officer in charge, the exercise of the power of entry will prejudice the safety or security of the Defence area or any person within that area.
 
-(7) Notwithstanding subclause (5), a Customs officer may exercise any power of entry under the Act within a Defence area if that Defence area is also a Customs controlled area.
+(7) Notwithstanding subclause (5), a Customs officer may exercise any power of entry under the Act within a Defence area if that Defence area is also a Customs-controlled area.
 
 (8) Subject to subclause (9), no Customs officer shall exercise any power of search on or in any craft under the control of the Defence Force unless the Customs officer has first obtained the permission of the commanding officer of that craft to exercise the power of search.
 
 (9) The commanding officer of a craft under the control of the Defence Force shall only withhold permission under subclause (8) where, in the opinion of that commanding officer, the exercise of the power of search will prejudice the safety or security of the craft or any person on or in that craft.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 88(2): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 88(3): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 88(7): amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+
+</details>
 
 <a id="DLM7093929"></a>
 
@@ -4487,7 +5491,7 @@ A licensee who holds an existing licence is deemed, for the purposes of [regulat
 
 <a id="DLM221604"></a>
 
-## Schedule 1 Annual licence fees for Customs controlled areas
+## Schedule 1 Annual licence fees for Customs-controlled areas
 
 [r 10](#DLM220053)
 
@@ -4497,20 +5501,20 @@ A licensee who holds an existing licence is deemed, for the purposes of [regulat
 
 </details>
 
-| **Customs controlled area** |  |  | **Annual licence fee\***<br>**($)** |
+| **Customs-controlled area** |  |  | **Annual licence fee\***<br>**($)** |
 | --- | --- | --- | --- |
-| Customs controlled area licensed for the purpose specified in [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act |  |  | 690.00 |
-| Customs controlled area licensed for the purpose specified in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act: |  |  |  |
+| Customs-controlled area licensed for the purpose specified in [section 56(1)(c)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039261) of the Act |  |  | 690.00 |
+| Customs-controlled area licensed for the purpose specified in [section 56(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039261) of the Act: |  |  |  |
 | (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,875.00 |
 | (b) | where a licence is already held: |  |  |
 |  | (i) | higher | 2,875.00 |
 |  | (ii) | lower | 460.00 |
-| Customs controlled area licensed for the purpose specified in [regulation 6(b)](#DLM220047): |  |  |  |
+| Customs-controlled area licensed for the purpose specified in [regulation 6(b)](#DLM220047): |  |  |  |
 | (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,875.00 |
 | (b) | where a licence is already held: |  |  |
 |  | (i) | higher | 2,875.00 |
 |  | (ii) | lower | 460.00 |
-| Customs controlled area licensed for the purpose specified in [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act and for the purpose specified in [regulation 6(b)](#DLM220047): |  |  |  |
+| Customs-controlled area licensed for the purpose specified in [section 56(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039261) of the Act and for the purpose specified in [regulation 6(b)](#DLM220047): |  |  |  |
 | (a) | where a new licence is granted to the applicant in respect of the area: |  | 2,875.00 |
 | (b) | where a licence is already held: |  |  |
 |  | (i) | higher | 2,875.00 |
@@ -4522,6 +5526,9 @@ A licensee who holds an existing licence is deemed, for the purposes of [regulat
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 heading: amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Schedule 1: amended, on 1 October 2018, by [regulation 23](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44607) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Schedule 1: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 1: amended, on 22 February 2013, by [regulation 9(1)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992442) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 - Schedule 1: amended, on 22 February 2013, by [regulation 9(2)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992442) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
 - Schedule 1: amended, on 22 February 2013, by [regulation 9(3)](../2013/7-customs-and-excise-amendment-regulations-2013.md#DLM4992442) of the Customs and Excise Amendment Regulations 2013 (SR 2013/7).
@@ -4546,13 +5553,13 @@ A licensee who holds an existing licence is deemed, for the purposes of [regulat
 
 <a id="DLM221614"></a>
 
-### 2 Customs controlled area licence
+### 2 Customs-controlled area licence
 
 [r 9](#DLM220052)
 
-[Section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+[Section 59](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039264), Customs and Excise Act 2018
 
-Pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, I hereby grant to \[*name of licensee*\] a Customs controlled area licence for the purposes of \[*specify purpose or purposes specified in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 or [regulation 6](#DLM220047) of the Customs and Excise Regulations 1996 for which licence is granted*\] for the area located at \[*specify area in respect of which licence granted*\].
+Pursuant to [section 59](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039264) of the Customs and Excise Act 2018, I hereby grant to \[*name of licensee*\] a Customs-controlled area licence for the purposes of \[*specify purpose or purposes specified in [section 56](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039261) of the Customs and Excise Act 2018 or [regulation 6](#DLM220047) of the Customs and Excise Regulations 1996 for which licence is granted*\] for the area located at \[*specify area in respect of which licence granted*\].
 
 This licence is granted subject to the terms, conditions, and restrictions issued with this licence.
 
@@ -4560,10 +5567,13 @@ Date:
 
 Signature:<br>Chief executive of the New Zealand Customs Service
 
-- (Note:) [Section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 provides that the chief executive of the New Zealand Customs Service may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject.
+- (Note:) [Section 63](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039268) of the Customs and Excise Act 2018 provides that the chief executive of the New Zealand Customs Service may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 2 heading: amended, on 1 October 2018, by [regulation 22(1)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44606) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Schedule 2 form 2: amended, on 1 October 2018, by [regulation 22(2)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44606) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
+- Schedule 2 form 2: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 2 form 2: amended, on 1 February 2017, by [regulation 16(1)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044935) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
@@ -4586,9 +5596,9 @@ Signature:<br>Chief executive of the New Zealand Customs Service
 
 [r 11B](#DLM220059)
 
-[Sections 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [19C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+[Sections 59](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039264) and [277](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039604), Customs and Excise Act 2018
 
-Pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [section 19C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, I hereby grant a CASE licence to \[*name of licensee*\] for the area located at \[*specify area in respect of which the licence is granted*\].
+Pursuant to [sections 59](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039264) and [277](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039604) of the Customs and Excise Act 2018, I hereby grant a CASE licence to \[*name of licensee*\] for the area located at \[*specify area in respect of which the licence is granted*\].
 
 This licence enables the area specified above to be used for the purpose of storing goods for export (temporarily or otherwise) until they are transported (either directly or via another area or areas) to the place of shipment, and shipped.
 
@@ -4600,11 +5610,12 @@ Signature:<br>Chief executive of the New Zealand Customs Service
 
 ###### Note
 
-[Section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (as applied by [section 19D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act) provides that the chief executive may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject.
+[Section 63](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039268) of the Customs and Excise Act 2018 (as applied by [section 278(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039605) of that Act) provides that the chief executive may, by notice in writing, vary or revoke the terms, conditions, or restrictions to which this licence is subject.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 form 2B: inserted, on 1 December 2004, by [regulation 12(1)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Schedule 2 form 2B: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 2 form 2B: amended, on 1 February 2017, by [regulation 16(2)](../2016/297-customs-and-excise-amendment-regulations-2016.md#DLM7044935) of the Customs and Excise Amendment Regulations 2016 (LI 2016/297).
 
 </details>
@@ -4615,13 +5626,9 @@ Signature:<br>Chief executive of the New Zealand Customs Service
 
 [r 26](#DLM220504)
 
-![New Zealand Passenger Arrival Card \[front\]](232-customs-and-excise-regulations-1996/cearegg1v1.jpg) New Zealand Passenger Arrival Card \[front\]
-
-![New Zealand Passenger Arrival Card \[back\]](232-customs-and-excise-regulations-1996/cearegg2v1.jpg) New Zealand Passenger Arrival Card \[back\]
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 3: replaced, on 1 November 2014, by [regulation 4](../2014/257-customs-and-excise-amendment-regulations-2014.md#DLM6207706) of the Customs and Excise Amendment Regulations 2014 (LI 2014/257).
+- Schedule 2 form 3: revoked, on 1 October 2018, by [regulation 22(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44606) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -4631,52 +5638,9 @@ Signature:<br>Chief executive of the New Zealand Customs Service
 
 [r 26](#DLM220504)
 
-###### When you must make this declaration
-
-You must make this declaration if—
-
-- you answered “yes” to any of the first 4 questions, about goods, in part 6 of your New Zealand Passenger Arrival Card; or
-- you are asked by a Customs officer to make this declaration.
-
-###### What you must declare
-
-Please fill in the columns below for **all** goods that may be prohibited or restricted.
-
-Please fill in the columns below for **all** goods that you acquired overseas or from a duty-free source in New Zealand and that—
-
-- are alcohol and tobacco products; or
-- are for business or commercial use; or
-- are carried on behalf of other persons; or
-- are of any other kind (except clothing, toiletries, or jewellery intended for your own personal use and not for gift, sale, or exchange).
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Description of goods** | **Price paid** | **Currency** | **Official use only** |
-|  |  |  |  |
-
-###### Declaration
-
-I \[*full name*\] declare that the information I have given is true, correct, and complete.
-
-This declaration is also made in respect of \[*number*\] persons aged under 17 years travelling with me.
-
-Date:
-
-Signature:
-
-###### Payment of Customs charges
-
-Payment of Customs charges may be made by cash or with an acceptable credit card.
-
-###### Privacy information
-
-This declaration is required under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md). It will be collected from you by a Customs officer and will be held by the New Zealand Customs Service. The address of the New Zealand Customs Service may be obtained from the internet website www.customs.govt.nz, by phone contact, 0800 4 CUSTOMS (0800 428 786) or by writing to Box 2218, Wellington.
-
-The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) provides you with rights of access to, and the right to correct, personal information held in readily retrievable form. Should you wish to exercise these rights, please contact the New Zealand Customs Service. The contact details are in the Privacy Statement at the end of your New Zealand Passenger Arrival Card.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 3A: substituted, on 26 August 2010, by [regulation 4](../2010/215-customs-and-excise-amendment-regulations-no-2-2010.md#DLM3097707) of the Customs and Excise Amendment Regulations (No 2) 2010 (SR 2010/215).
+- Schedule 2 form 3A: revoked, on 1 October 2018, by [regulation 22(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44606) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -4686,11 +5650,9 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 [r 26](#DLM220504)
 
-![Form of Aircrew declaration (New Zealand domiciled crew)](232-customs-and-excise-regulations-1996/customsschform4.jpg)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 4: substituted, on 3 February 2003, by [regulation 5(1)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Schedule 2 form 4: revoked, on 1 October 2018, by [regulation 22(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44606) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -4700,52 +5662,9 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 [r 26](#DLM220504)
 
-|  |  |
-| --- | --- |
-|  |  |
-| **When you must make this declaration** |  |
-| You must make this declaration if— |  |
-| • | you answered “yes” to any of the questions in the Customs section of your Aircrew Declaration (New Zealand Domiciled Crew); or |
-| • | you are asked by a Customs officer to make this declaration. |
-| **What you must declare** |  |
-| Please fill in the columns below for **all** goods, the importation of which may be unlawful or prohibited or restricted. |  |
-| Please fill in the columns below for **all** goods that you are bringing into New Zealand that are— |  |
-| • | goods, including personal effects such as clothing, toiletries, and jewellery, that you acquired overseas or from a duty free source in New Zealand and are bringing into New Zealand for the first time; or |
-| • | alcohol or tobacco products; or |
-| • | goods for business, with a commercial use, or carried on behalf of any other person(s). |
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Description of goods** | **Price paid** | **Currency** | **Official use only** |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-
-|  |
-| --- |
-| **Declaration** |
-|  |
-| I \[*full name*\] declare that the information I have given is true, correct, and complete. |
-| Signature: \_\_\_\_  Date: |
-| **Payment of Customs charges** |
-| Payment of Customs charges may be made by cash or with an acceptable credit card. |
-| **Privacy information** |
-| This declaration is required under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md). It will be collected from you by a Customs officer and will be held by the New Zealand Customs Service. The address of the New Zealand Customs Service is The Customhouse 17–21 Whitmore Street, Box 2218, Wellington. The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) provides you with rights of access to, and correction of, personal information held in readily retrievable form. Should you wish to exercise these rights, please contact the New Zealand Customs Service. |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 4A: inserted, on 3 February 2003, by [regulation 5(1)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Schedule 2 form 4A: revoked, on 1 October 2018, by [regulation 22(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44606) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -4755,11 +5674,9 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 [r 26](#DLM220504)
 
-![(Non-New Zealand domiciled crew)](232-customs-and-excise-regulations-1996/customssch2form5.jpg)
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 5: substituted, on 3 February 2003, by [regulation 5(2)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Schedule 2 form 5: revoked, on 1 October 2018, by [regulation 22(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44606) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -4769,52 +5686,9 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 [r 26](#DLM220504)
 
-|  |  |
-| --- | --- |
-|  |  |
-| **When you must make this declaration** |  |
-| You must make this declaration if— |  |
-| • | you answered “yes” to any of the questions in the Customs section of your Aircrew Declaration (Non-New Zealand Domiciled Crew); or |
-| • | you are asked by a Customs officer to make this declaration. |
-| **What you must declare** |  |
-| Please fill in the columns below for **all** goods, the importation of which may be unlawful or prohibited or restricted. |  |
-| Please fill in the columns below for **all** goods that you are bringing into New Zealand that are— |  |
-| • | goods, including personal effects such as clothing, toiletries, and jewellery, that you will not be taking out of New Zealand when you leave; or |
-| • | alcohol or tobacco products; or |
-| • | goods for business, with a commercial use, or carried on behalf of any other person(s). |
-
-|  |  |  |  |
-| --- | --- | --- | --- |
-| **Description of goods** | **Price paid** | **Currency** | **Official use only** |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-
-|  |
-| --- |
-| **Declaration** |
-|  |
-| I \[*full name*\] declare that the information I have given is true, correct, and complete. |
-| Signature: \_\_\_\_  Date: |
-| **Payment of Customs charges** |
-| Payment of Customs charges may be made by cash or with an acceptable credit card. |
-| **Privacy information** |
-| This declaration is required under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md). It will be collected from you by a Customs officer and will be held by the New Zealand Customs Service. The address of the New Zealand Customs Service is The Customhouse, 17–21 Whitmore Street, Box 2218, Wellington. The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)provides you with rights of access to, and correction of, personal information held in readily retrievable form. Should you wish to exercise these rights, please contact the New Zealand Customs Service. |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 5A: inserted, on 3 February 2003, by [regulation 5(2)](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180077) of the Customs and Excise Amendment Regulations (No 2) 2002 (SR 2002/420).
+- Schedule 2 form 5A: revoked, on 1 October 2018, by [regulation 22(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44606) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -4824,95 +5698,9 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 [r 26](#DLM220504)
 
-###### Individual crew declaration (sea) (New Zealand domiciled crew)
-
-- (1) **Declaration of goods**
-  - (a) On arrival of the ship at the first port in New Zealand this form must be completed by each New Zealand domiciled member of the crew, in readiness to be handed to the Customs officer. **The form is required in duplicate**. Each person must state opposite his or her name all the goods in his or her possession or custody, other than those goods covered in paragraph 2 below, **whether to be landed or not**:
-  - (b) **All goods found in the ship and not shown on the form (except those goods exempted from declaration), may be liable to forfeiture and the owner or person in possession to prosecution**:
-  - (c) All goods must be produced to Customs on request. **If in doubt about any article, declare it.**
-- (2) **Goods not required to be declared**
-
-  Personal effects are not required to be declared. Personal effects are defined as any clothing, toilet articles, or jewellery in your possession or custody that—
-
-  - (•) are intended for your own use or wear; and
-  - (•) are not intended for any other person or persons or for gift, sale, or exchange.
-- (3) **Goods that must be declared**
-  - (a) **All goods in your possession or custody** other than those covered by paragraph 2:
-  - (b) Firearms and ammunition.
-  - (c) Cash totalling $10,000 or more.
-
-    **Note**: Under the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010, cash includes not only New Zealand currency but also foreign currency and bearer-negotiable instruments (such as bills of exchange, cheques, promissory notes, bearer bonds, traveller’s cheques, money orders, postal orders, and other similar orders). Cash must be declared on the appropriate form prescribed by those regulations.
-
-- (4) **Landing of goods in New Zealand**
-
-  No goods shall be landed without the written authority of a Customs officer.
-
-|  |
-| --- |
-| **WARNING** |
-| **There are heavy penalties under New Zealand law for the illicit importation of drugs** |
-| **DRUG TRAFFICKING IS NOT WORTH THE RISK** |
-
-|  |
-| --- |
-| This declaration is required to be supplied to a Customs officer when you arrive in New Zealand. The Privacy Act 1993 provides rights of access to, and correction of, personal information held in readily retrievable form. The address of the agency that uses this form is: |
-| New Zealand Customs Service, The Customhouse, 17–21 Whitmore Street, Box 2218, Wellington. |
-
-|  |
-| --- |
-| **Read the reverse of this form before signing** |
-| |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
-| Signing off this trip | Yes | No | If yes, please show the port and date | Port of | Date |
-|  |  |  |  |  |  |<br>of: \_\_\_\_  \_\_\_\_  Ship: \_\_\_\_  \_\_\_\_ from: \_\_\_\_  \_\_\_\_ arrived:<br>I, the undersigned, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which I own, or have in my possession or custody. I have declared all goods acquired overseas and from a duty free source in New Zealand which are required by this form to be declared, and I undertake that none of these goods, nor any portion thereof, will be landed in New Zealand without the written authority of a Customs officer. |
-
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |
-| Signing off this trip | Yes | No | If yes, please show the port and date | Port of | Date |
-|  |  |  |  |  |  |
-
-|  |
-| --- |
-| NOTE: ALL GOODS EX NEW ZEALAND MUST BE ACCOUNTED FOR ON A CERTIFICATE OF EXPORT<br>|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| SURNAME (block capitals) | Tobacco products | Alcohol | Port of<br>landing | Other goods<br>(including New Zealand currency, foreign currency, and bearer-negotiable instruments) | Purchase<br> price<br>(or, in the case of currency or bearer-negotiable instruments, the amount of the currency or value (stated in the appropriate currency) of the instruments) | Port of<br>landing | Customs use only |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-| GIVEN OR FIRST NAMES |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-| SIGNATURE |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-| RANK |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-| \_\_\_\_ Customs officer  \_\_\_\_ DRV  \_\_\_\_ Customs officer \_\_\_\_ |  |  |  |  |  |  |  | |
-
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| SURNAME (block capitals) | Tobacco products | Alcohol | Port of<br>landing | Other goods<br>(including New Zealand currency, foreign currency, and bearer-negotiable instruments) | Purchase<br> price<br>(or, in the case of currency or bearer-negotiable instruments, the amount of the currency or value (stated in the appropriate currency) of the instruments) | Port of<br>landing | Customs use only |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-| GIVEN OR FIRST NAMES |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-| SIGNATURE |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-| RANK |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-| \_\_\_\_ Customs officer  \_\_\_\_ DRV  \_\_\_\_ Customs officer \_\_\_\_ |  |  |  |  |  |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 6: amended, on 13 January 2011, by [regulation 6(1)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
-- Schedule 2 form 6: amended, on 13 January 2011, by [regulation 6(2)(a)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
-- Schedule 2 form 6: amended, on 13 January 2011, by [regulation 6(2)(b)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
-- Schedule 2 form 6: amended, on 13 January 2011, by [regulation 6(3)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+- Schedule 2 form 6: revoked, on 1 October 2018, by [regulation 22(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44606) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -4922,89 +5710,9 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 [r 26](#DLM220504)
 
-###### Individual crew declaration (sea) (Non-New Zealand domiciled crew)
-
-- (1) **Declaration of goods**
-  - (a) On arrival of the ship at the first port in New Zealand, this form must be completed by the master, officers, and every member of the crew, in readiness to be handed to the Customs officer. **One copy only of the form is required.**
-  - (b) **All goods found in the ship and not shown on the form (except those goods exempted from declaration) may be liable to forfeiture and the owner or person in possession to prosecution.**
-  - (c) All goods must be produced to Customs on request, and will be liable to check at the point of departure for overseas. **If in doubt about any article, declare it.**
-- (2) **Goods not required to be declared**
-  - Personal effects are not required to be declared. Personal effects are defined as any clothing, toilet articles, or jewellery in your possession or custody that—
-    - (•) are intended for your own use or wear; and
-    - (•) are not intended for any other person or persons or for gift, sale, or exchange.
-- (3) **Goods that must be declared**
-  - (a) **All goods for landing in New Zealand:**
-  - (b) Other goods destined for places outside New Zealand. (Only if total value exceeds NZ$100.):
-  - (c) All quantities of tobacco and alcohol products in your possession:
-  - (d) Firearms and ammunition.
-  - (e) Cash totalling $10,000 or more.
-
-    **Note**: Under the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010, cash includes not only New Zealand currency but also foreign currency and bearer-negotiable instruments (such as bills of exchange, cheques, promissory notes, bearer bonds, traveller’s cheques, money orders, postal orders, and other similar orders). Cash must be declared on the appropriate form prescribed by those regulations.
-
-- (4) **Landing of goods in New Zealand**
-
-  No goods shall be landed without the written authority of a Customs officer.
-
-- (5) **Placing of goods under seal**
-
-  The Customs officer may require any goods to be placed under seal while the vessel is in New Zealand. This includes articles or publications which could be regarded as indecent.
-
-|  |
-| --- |
-| **WARNING** |
-| **There are heavy penalties under New Zealand law for the illicit importation of drugs** |
-| **DRUG TRAFFICKING IS NOT WORTH THE RISK** |
-
-###### Declaration by person in charge
-
-I, \[*name*\], person in charge of the \[*name of ship*\] hereby certify that this form consisting of pages numbered \[*number*\] to \[*number*\] contains my signature and the signatures of all officers and members of my crew, and they have been notified that all articles in their possession or custody, as detailed above, must be entered thereon.
-
-Master:
-
-Date:
-
-###### Official use
-
-I certify that all goods shown as remaining under seal and all articles shown as being left in possession were on board or have been satisfactorily accounted for at the time of the ship's departure from New Zealand for \[*place*\] on \[*date*\].
-
-Signature of Customs officer:
-
-(Stamp) \_\_\_\_ Port: \_\_\_\_ Date:
-
-|  |
-| --- |
-| **Read the reverse of this form before signing**<br>Use as many spaces as necessary |
-|  |
-| **CREW DECLARATION** |
-| Page No: \_\_\_\_ |
-| Port of \[*place*\] Ship: \[*name*\] from \[*place*\] arrived \[*date*\] |
-| I, the undersigned, person in charge, officer, or member of the crew, hereby declare in accordance with the instructions on the reverse side of this form that I have entered opposite my signature all goods which are required by this form to be declared, and I undertake that none of these goods, nor any portion thereof, will be landed in New Zealand without the authority of a Customs officer. |
-
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | LIST OF GOODS REQUIRED TO BE DECLARED. **Note: please read the reverse side of this form.** |  |  |  |  |  |  |  |  |  |  |  |  |
-| Name (in block capitals)<br>Signature, date | Rank | Tobacco (grams) | Cigars (No) | Cigar- ettes (No) | Spirits (bottles) | Wines (bottles) | Beer (bottles<br> or cans) | Currency (amount and kind) | Bearer-negotiable instruments (value, and currency in which valued) | Firearms<br>and/or ammunition | Goods for landing in New Zealand: Port of landing | Model and serial numbers | Value ($NZ) for goods to be landed | Customs use only |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 7: amended, on 13 January 2011, by [regulation 6(4)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
-- Schedule 2 form 7: amended, on 13 January 2011, by [regulation 6(5)(a)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
-- Schedule 2 form 7: amended, on 13 January 2011, by [regulation 6(5)(b)](../2010/465-customs-and-excise-amendment-regulations-no-3-2010.md#DLM3424512) of the Customs and Excise Amendment Regulations (No 3) 2010 (SR 2010/465).
+- Schedule 2 form 7: revoked, on 1 October 2018, by [regulation 22(3)](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44606) of the Customs and Excise Amendment Regulations 2018 (LI 2018/149).
 
 </details>
 
@@ -5014,9 +5722,9 @@ Signature of Customs officer:
 
 [r 31](#DLM220521)
 
-[Section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+[Section 104](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039345), Customs and Excise Act 2018
 
-I, \[*full name*\], chief executive of the New Zealand Customs Service, hereby exercise the Crown's right under [section 63(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 to acquire the goods described in the attached schedule from \[*state name of person from whom goods are being acquired*\] of \[*address*\].
+I, \[*full name*\], chief executive of the New Zealand Customs Service, hereby exercise the Crown's right under [section 104(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039345) of the Customs and Excise Act 2018 to acquire the goods described in the attached schedule from \[*state name of person from whom goods are being acquired*\] of \[*address*\].
 
 Signature:
 
@@ -5026,6 +5734,12 @@ Date:
 | --- |
 | **Schedule of goods being acquired** |
 | \[*Describe goods being acquired*\] |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 8: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM221652"></a>
 
@@ -5045,7 +5759,7 @@ Date:
 
 [r 75](#DLM221279)
 
-[Section 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+[Section 201](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039461), Customs and Excise Act 2018
 
 I, \[*full name*\], of \[*address*\], having been required by a Customs officer to produce for inspection 1 or more of the documents specified in [regulation 75](#DLM221279) of the Customs and Excise Regulations 1996, and being unable to do so, declare that the particulars of my name and address specified above are true and correct.
 
@@ -5073,7 +5787,7 @@ Date:
 
 **Privacy Act 1993**
 
-This personal information collected by the New Zealand Customs Service may be held pursuant to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md). Under the Privacy Act you have certain rights of access to and correction of personal information held about you by the New Zealand Customs Service. Access may be sought from:
+This personal information collected by the New Zealand Customs Service may be held pursuant to the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920). Under the Privacy Act you have certain rights of access to and correction of personal information held about you by the New Zealand Customs Service. Access may be sought from:
 
 New Zealand Customs Service
 
@@ -5084,6 +5798,12 @@ Whitmore Street
 Box 2218
 
 Wellington
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 10: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM221659"></a>
 
@@ -5103,38 +5823,9 @@ Wellington
 
 [r 78A](#DLM221284)
 
-[Section 38J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
-
-**To** every Customs officer (*or* \[*full name*\], Customs officer)
-
-This warrant relates to application \[*specify application number*\], made to me in writing on oath, under [section 38J(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (the **Act**).
-
-I am satisfied that the requirements of [section 38J(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act have been fulfilled, namely—
-
-- (a) that there are reasonable grounds to suspect that—
-  - (\*(i) there is a risk or threat relevant to the purpose stated in [section 38B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act; or
-  - (\*(ii) a relevant offence, as defined in [section 38J(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act has been (*or* is being) (*or* will be) committed; and
-
-  |  |
-  | --- |
-  | \*Delete if inapplicable. |
-
-- (b) that the search criteria specified in the application to which this warrant relates are reasonably related to the information available to the Customs that gives rise to those reasonable grounds to suspect.
-
-This is to authorise you within 14 days after the day on which this warrant is granted to—
-
-- (a) search for information to which access is given under [section 38E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act to determine whether it includes information that is relevant to the search criteria specified in the application to which this warrant relates; and
-- (b) view any information that is relevant to the search criteria specified in the application to which this warrant relates and that is included in information to which access is given under [section 38E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
-
-Date:
-
-Place:
-
-Signature of District Court Judge:
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 11A: inserted, on 1 December 2004, by [regulation 12(3)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
+- Schedule 2 form 11A: revoked, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -5152,11 +5843,11 @@ Signature of District Court Judge:
 
 <a id="DLM221668"></a>
 
-### 13 Notice of seizure of goods under Customs and Excise Act 1996
+### 13 Notice of seizure of goods under Customs and Excise Act 2018
 
 [r 80](#DLM221288)
 
-[Section 227](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+[Section 181](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039436), Customs and Excise Act 2018
 
 |  |  |  |
 | --- | --- | --- |
@@ -5164,7 +5855,7 @@ Signature of District Court Judge:
 | No: |  |  |
 | (1) | Insert name of importer or other person known or believed to have an interest in the goods. | To <sup>(1)</sup> |
 | (2) | Insert particulars of the goods seized. | **Take notice** that <sup>(2)</sup> |
-| (3) | State the provision of section 225 of Act that applies. | has/have been seized on \[*date*\] as forfeited to the Crown under <sup>(3)</sup> |
+| (3) | State the provision of [section 176](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039430) of Act that applies. | has/have been seized on \[*date*\] as forfeited to the Crown under <sup>(3)</sup> |
 | (4) | Insert particulars as to cause of forfeiture. | on the grounds that <sup>(4)</sup> |
 
 Date:
@@ -5173,13 +5864,20 @@ Place:
 
 Signature of Customs officer:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 13 heading: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Schedule 2 form 13: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
+
 <a id="DLM221670"></a>
 
 ### 14 Notice of appeal to Customs Appeal Authority
 
 [r 81](#DLM221290)
 
-[Section 254](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), Customs and Excise Act 1996
+[Clause 11](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040192) of Schedule 8, Customs and Excise Act 2018
 
 ###### Part 1—Appellant details
 
@@ -5235,6 +5933,7 @@ WELLINGTON
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 14: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Schedule 2 form 14: amended, on 1 December 2004, by [regulation 12(4)](../2004/379-customs-and-excise-amendment-regulations-no-3-2004.md#DLM296400) of the Customs and Excise Amendment Regulations (No 3) 2004 (SR 2004/379).
 - Schedule 2 form 14: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Services Amendment Act 2003 (2003 No 41).
 
@@ -5242,7 +5941,7 @@ WELLINGTON
 
 <a id="DLM221674"></a>
 
-### 15 Declaration under the Customs and Excise Act 1996
+### 15 Declaration under the Customs and Excise Act 2018
 
 [r 84](#DLM221299)
 
@@ -5251,6 +5950,12 @@ I, \[*full name*\], of \[*address*\] hereby declare that:
 Date:
 
 Signature:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 15 heading: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM221676"></a>
 
@@ -5393,17 +6098,25 @@ Pursuant to the Customs and Excise Act 1996, His Excellency the Governor-General
 
 **Regulations**
 
+<a id="LMS104502"></a>
+
 #### 1 Title
 
 These regulations are the [Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011](../2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md#DLM3922321).
+
+<a id="LMS104503"></a>
 
 #### 2 Commencement
 
 These regulations come into force on 1 September 2011.
 
+<a id="LMS104504"></a>
+
 #### 3 Principal regulations amended
 
 These regulations amend the Customs and Excise Regulations 1996.
+
+<a id="LMS104505"></a>
 
 #### 13 Transitional provision
 
@@ -5433,17 +6146,25 @@ Pursuant to the Customs and Excise Act 1996, His Excellency the Governor-General
 
 **Regulations**
 
+<a id="LMS104506"></a>
+
 #### 1 Title
 
 These regulations are the [Customs and Excise (Rules of Origin for Australian Goods—ANZCERTA Article 3) Amendment Regulations 2012](../2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md#DLM3921721).
+
+<a id="LMS104507"></a>
 
 #### 2 Commencement
 
 These regulations come into force on 30 April 2012.
 
+<a id="LMS104508"></a>
+
 #### 3 Principal regulations amended
 
 These regulations amend the Customs and Excise Regulations 1996.
+
+<a id="LMS104509"></a>
 
 #### 7 Transitional provision
 
@@ -5470,17 +6191,25 @@ Pursuant to section 286(1)(m) and (2) of the Customs and Excise Act 1996, His Ex
 
 **Regulations**
 
+<a id="LMS104510"></a>
+
 #### 1 Title
 
 These regulations are the [Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012](../2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md#DLM4489000).
+
+<a id="LMS104511"></a>
 
 #### 2 Commencement
 
 These regulations come into force on 1 July 2012.
 
+<a id="LMS104513"></a>
+
 #### 3 Principal regulations
 
 These regulations amend the Customs and Excise Regulations 1996 (the **principal regulations**).
+
+<a id="LMS104514"></a>
 
 #### 7 Transitional provision
 
@@ -5506,6 +6235,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Customs and Excise Amendment Regulations 2018](../2018/149-customs-and-excise-amendment-regulations-2018.md#LMS44494) (LI 2018/149)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21): [section 26(2)](../../../act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md#DLM6863144)
 
 [Customs and Excise (Entry of Excisable Goods) Amendment Regulations 2017](../2017/114-customs-and-excise-entry-of-excisable-goods-amendment-regulations-2017.md#DLM7252800) (LI 2017/114)
@@ -5517,8 +6250,6 @@ Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017 (2017 No 21): 
 [Customs and Excise (Rules of Origin for Republic of Korea FTA Goods) Amendment Regulations 2015](../2015/319-customs-and-excise-rules-of-origin-for-republic-of-korea-fta-goods-amendment.md#DLM6688500) (LI 2015/319)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
-
-[Customs and Excise Amendment Regulations 2014](../2014/257-customs-and-excise-amendment-regulations-2014.md#DLM6207711) (LI 2014/257)
 
 [Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014](../2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md#DLM6089837) (LI 2014/157)
 
@@ -5546,8 +6277,6 @@ Customs and Excise Amendment Act 2012 (2012 No 25): [section 29](https://github.
 
 [Customs and Excise (Revenue Collection Threshold) Amendment Regulations 2010](../2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md#DLM3167610) (SR 2010/254)
 
-[Customs and Excise Amendment Regulations (No 2) 2010](../2010/215-customs-and-excise-amendment-regulations-no-2-2010.md#DLM3097700) (SR 2010/215)
-
 [Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2010](../2010/192-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#DLM3055307) (SR 2010/192)
 
 [Customs and Excise Amendment Regulations 2010](../2010/127-customs-and-excise-amendment-regulations-2010.md#DLM2912014) (SR 2010/127)
@@ -5570,7 +6299,7 @@ Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-
 
 [Customs and Excise (Rules of Origin for Thai Goods) Amendment Regulations 2006](../2006/398-customs-and-excise-rules-of-origin-for-thai-goods-amendment-regulations-2006.md#DLM424652) (SR 2006/398)
 
-Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006 (SR 2006/397)
+[Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006](../2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md#DLM423970) (SR 2006/397)
 
 [Customs and Excise (Tariff Changes) Amendment Regulations 2006](../2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md#DLM414432) (SR 2006/333)
 
@@ -5586,8 +6315,6 @@ New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42)
 
 State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md)
 
-[Customs and Excise Amendment Regulations (No 2) 2002](../2002/420-customs-and-excise-amendment-regulations-no-2-2002.md#DLM180069) (SR 2002/420)
-
 [Customs and Excise Amendment Regulations 2002](../2002/356-customs-and-excise-amendment-regulations-2002.md#DLM166756) (SR 2002/356)
 
 [Customs and Excise Amendment Regulations 2001](../2001/110-customs-and-excise-amendment-regulations-2001.md#DLM29983) (SR 2001/110)
@@ -5597,8 +6324,6 @@ State Sector Amendment Act 2003 (2003 No 41): [section 14(1)](https://github.com
 Customs and Excise Amendment Act 2000 (2000 No 13): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/13-customs-and-excise-amendment-act-2000.md)
 
 [Customs and Excise Amendment Regulations (No 2) 1999](../1999/309-customs-and-excise-amendment-regulations-no-2-1999.md#DLM293939) (SR 1999/309)
-
-Customs and Excise Amendment Regulations 1999 (SR 1999/222)
 
 [Customs and Excise Amendment Regulations 1998](../1998/103-customs-and-excise-amendment-regulations-1998.md#DLM248191) (SR 1998/103)
 
