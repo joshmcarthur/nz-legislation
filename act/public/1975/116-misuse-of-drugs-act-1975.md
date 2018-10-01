@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 10 October 1975
 
@@ -35,7 +35,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 <details><summary>Amendment history</summary>
 
-- Section 1(2): this Act brought into force, on 1 June 1977, by the [Misuse of Drugs Act Commencement Order 1977](../../../secondary-legislation/pco-drafted/1977/36-misuse-of-drugs-act-commencement-order-1977.md#DLM54832) (SR 1977/36).
+- Section 1(2): this Act brought into force, on 1 June 1977, by [clause 2](../../../secondary-legislation/pco-drafted/1977/36-misuse-of-drugs-act-commencement-order-1977.md#DLM54837) of the Misuse of Drugs Act Commencement Order 1977 (SR 1977/36).
 
 </details>
 
@@ -856,6 +856,190 @@ with the intention that the equipment, material, or substance is to be used in, 
 
 </details>
 
+<a id="LMS102509"></a>
+
+#### 12D Drugs smuggling outside New Zealand, etc: application of sections 12E and 12F, supplementary provisions, and definitions
+
+**Application of sections 12E and 12F**
+
+(1) [Sections 12E](#LMS102524) and [12F](#LMS102532) apply to any ship that is in any of the following:
+
+- (a) New Zealand’s exclusive economic zone:
+- (b) the high seas:
+- (c) the exclusive economic zone of another State.
+
+**Supplementary provisions relating to offences under sections 12E and 12F**
+
+(2) For the purposes of [sections 12E(1)(b) and (2)(d)](#LMS102524) and [12F(1)(b) and (2)(d)](#LMS102532), in a case where it is another person who intends to import the controlled drugs or prohibited equipment or material into New Zealand, it does not matter if—
+
+- (a) the other person is not on a ship to which [section 12E](#LMS102524) or [12F](#LMS102532) applies:
+- (b) D does not know the other person’s identity:
+- (c) D does not know of the other person’s intention to import the controlled drugs or prohibited equipment or material into New Zealand.
+
+(3) For the purposes of [sections 12E(2)(a)](#LMS102524) and [12F(2)(a)](#LMS102532), it does not matter if D does not know the identity of the other ship.
+
+(4) For the purposes of [sections 12E(3)(b) and (4)(a)](#LMS102524) and [12F(3)(b) and (4)(a)](#LMS102532), it does not matter if—
+
+- (a) the other person is not on a ship to which [section 12E](#LMS102524) or [12F](#LMS102532) applies:
+- (b) D does not know the other person’s identity:
+- (c) D does not know of the exportation of, or of the other person’s intention to export, the controlled drugs or prohibited equipment or material from New Zealand.
+
+(5) For the purposes of [sections 12E](#LMS102524) and [12F](#LMS102532), it does not matter if any intended importation or exportation does not actually occur.
+
+(6) [Section 28A](#DLM436494) applies to proceedings for an offence under [section 12E](#LMS102524) or [12F](#LMS102532).
+
+(7) [Section 29C](#DLM436505) does not apply to an offence under [section 12E](#LMS102524) or [12F](#LMS102532).
+
+**Definitions**
+
+(8) In this section and [sections 12E](#LMS102524) and [12F](#LMS102532),—
+
+**exclusive economic zone**, in relation to New Zealand, has the meaning given to that term in [section 9](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
+
+**high seas** means all parts of the sea not included in—
+
+- (a) the internal waters, territorial sea, or exclusive economic zone of New Zealand or another State; or
+- (b) the archipelagic waters of an archipelagic State
+
+**prohibited equipment or material** means—
+
+- (a) a precursor substance; or
+- (b) any equipment or material, other than a precursor substance, that is capable of being used in, or for, the commission of an offence under [section 6(1)(b)](#DLM436222)
+
+**ship** has the meaning given to that term in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 12D: inserted, on 1 October 2018, by [section 7](../2018/38-maritime-powers-extension-act-2018.md#LMS55038) of the Maritime Powers Extension Act 2018 (2018 No 38).
+
+</details>
+
+<a id="LMS102524"></a>
+
+#### 12E Drugs smuggling outside New Zealand, etc: controlled drugs
+
+**Offences**
+
+(1) A person (**D**) who is on a ship to which this section applies commits an offence if—
+
+- (a) there are controlled drugs on the ship and—
+  - (i) the controlled drugs are in D’s possession; or
+  - (ii) D is knowingly concerned in the transportation, holding, or handling of the controlled drugs on the ship; and
+- (b) D or another person intends to import those controlled drugs into New Zealand; and
+- (c) the importation would (if completed) be an offence under [section 6(1)(a)](#DLM436222).
+
+(2) A person (**D**) who is on a ship (**D’s ship**) to which this section applies commits an offence if—
+
+- (a) there are controlled drugs on another ship to which this section applies; and
+- (b) there is an arrangement for moving those controlled drugs onto D’s ship; and
+- (c) D knowingly—
+  - (i) takes steps to implement, or to facilitate the implementation of, the arrangement; or
+  - (ii) makes preparations for the arrival of those controlled drugs onto D’s ship; and
+- (d) D or another person intends to import those controlled drugs into New Zealand; and
+- (e) the importation would (if completed) be an offence under [section 6(1)(a)](#DLM436222).
+
+(3) A person (**D**) who is on a ship to which this section applies commits an offence if—
+
+- (a) there are controlled drugs on the ship and—
+  - (i) the controlled drugs are in D’s possession; or
+  - (ii) D is knowingly concerned in the transportation, holding, or handling of the controlled drugs on the ship; and
+- (b) another person exported those controlled drugs from New Zealand; and
+- (c) the exportation was an offence under [section 6(1)(a)](#DLM436222).
+
+(4) A person (**D**) who is on a ship (**D’s ship**) to which this section applies commits an offence if—
+
+- (a) another person intends to export, or has exported, controlled drugs from New Zealand; and
+- (b) the exportation would (if completed) be, or was, an offence under [section 6(1)(a)](#DLM436222); and
+- (c) there is an arrangement for moving those controlled drugs onto D’s ship; and
+- (d) D knowingly—
+  - (i) takes steps to implement, or to facilitate the implementation of, the arrangement; or
+  - (ii) makes preparations for the arrival of those controlled drugs onto D’s ship.
+
+**Penalty**
+
+(5) A person who commits an offence under this section is liable on conviction in accordance with [section 6(2)(a) to (c)](#DLM436222).
+
+**Defence**
+
+(6) It is a defence to a prosecution for an offence under subsection (1) or (3) if the person charged (**D**) proves,—
+
+- (a) as the case may be, that—
+  - (i) D was in possession of the controlled drugs solely for the purpose of preventing their use or trafficking:
+  - (ii) D was knowingly concerned in the transportation, holding, or handling of the controlled drugs solely for the purpose of preventing their use or trafficking; and
+- (b) that, as soon as possible after D became aware that the controlled drugs were on the ship,—
+  - (i) D took all reasonable steps to inform the person in charge of the ship that the controlled drugs were on the ship; or
+  - (ii) if D was the person in charge of the ship, D took all reasonable steps to inform at least 1 of the following that the controlled drugs were on the ship:
+    - (A) a representative of the company operating the ship (other than a representative who was on the ship):
+    - (B) an appropriate governmental authority at the port that, at the time D became aware that the controlled drugs were on the ship, was the next intended port of arrival for the ship.
+
+<details><summary>Amendment history</summary>
+
+- Section 12E: inserted, on 1 October 2018, by [section 7](../2018/38-maritime-powers-extension-act-2018.md#LMS55038) of the Maritime Powers Extension Act 2018 (2018 No 38).
+
+</details>
+
+<a id="LMS102532"></a>
+
+#### 12F Drugs smuggling outside New Zealand, etc: prohibited equipment or material
+
+**Offences**
+
+(1) A person (**D**) who is on a ship to which this section applies commits an offence if—
+
+- (a) there is prohibited equipment or material on the ship and—
+  - (i) the prohibited equipment or material is in D’s possession; or
+  - (ii) D is knowingly concerned in the transportation, holding, or handling of the prohibited equipment or material on the ship; and
+- (b) D or another person intends to import that prohibited equipment or material into New Zealand; and
+- (c) D or the other person (as the case may be) knows that, if the importation is completed, that prohibited equipment or material will be used in New Zealand to commit an offence under [section 6(1)(b)](#DLM436222).
+
+(2) A person (**D**) who is on a ship (**D’s ship**) to which this section applies commits an offence if—
+
+- (a) there is prohibited equipment or material on another ship to which this section applies; and
+- (b) there is an arrangement for moving that prohibited equipment or material onto D’s ship; and
+- (c) D knowingly—
+  - (i) takes steps to implement, or to facilitate the implementation of, the arrangement; or
+  - (ii) makes preparations for the arrival of that prohibited equipment or material onto D’s ship; and
+- (d) D or another person intends to import that prohibited equipment or material into New Zealand; and
+- (e) D or the other person (as the case may be) knows that, if the importation is completed, that prohibited equipment or material will be used in New Zealand to commit an offence under [section 6(1)(b)](#DLM436222).
+
+(3) A person (**D**) who is on a ship to which this section applies commits an offence if—
+
+- (a) there is prohibited equipment or material on the ship and—
+  - (i) the prohibited equipment or material is in D’s possession; or
+  - (ii) D is knowingly concerned in the transportation, holding, or handling of the prohibited equipment or material on the ship; and
+- (b) another person exported that prohibited equipment or material from New Zealand knowing that it will be used to commit an offence under a provision of the law of the country to which it is being exported that corresponds to an offence under [section 6(1)(b)](#DLM436222).
+
+(4) A person (**D**) who is on a ship (**D’s ship**) to which this section applies commits an offence if—
+
+- (a) another person intends to export, or has exported, prohibited equipment or material from New Zealand knowing that it will be used to commit an offence under a provision of the law of the country to which it would be, or is being, exported that corresponds to an offence under [section 6(1)(b)](#DLM436222); and
+- (b) there is an arrangement for moving that prohibited equipment or material onto D’s ship; and
+- (c) D knowingly—
+  - (i) takes steps to implement, or to facilitate the implementation of, the arrangement; or
+  - (ii) makes preparations for the arrival of that prohibited equipment or material onto D’s ship.
+
+**Penalty**
+
+(5) A person who commits an offence under this section is liable on conviction to imprisonment for a term not exceeding 7 years.
+
+**Defence**
+
+(6) It is a defence to a prosecution for an offence under subsection (1) or (3) if the person charged (**D**) proves,—
+
+- (a) as the case may be, that—
+  - (i) D was in possession of the prohibited equipment or material solely for the purpose of preventing its use or trafficking:
+  - (ii) D was knowingly concerned in the transportation, holding, or handling of the prohibited equipment or material solely for the purpose of preventing its use or trafficking; and
+- (b) that, as soon as possible after D became aware that the prohibited equipment or material was on the ship,—
+  - (i) D took all reasonable steps to inform the person in charge of the ship that the prohibited equipment or material was on the ship; or
+  - (ii) if D was the person in charge of the ship, D took all reasonable steps to inform at least 1 of the following that the prohibited equipment or material was on the ship:
+    - (A) a representative of the company operating the ship (other than a representative who was on the ship):
+    - (B) an appropriate governmental authority at the port that, at the time D became aware that the prohibited equipment or material was on the ship, was the next intended port of arrival for the ship.
+
+<details><summary>Amendment history</summary>
+
+- Section 12F: inserted, on 1 October 2018, by [section 7](../2018/38-maritime-powers-extension-act-2018.md#LMS55038) of the Maritime Powers Extension Act 2018 (2018 No 38).
+
+</details>
+
 <a id="DLM436407"></a>
 
 #### 13 Miscellaneous offences
@@ -1351,18 +1535,21 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 <a id="DLM436494"></a>
 
-#### 28A Consent of Attorney-General required in proceedings under section 12C
+#### 28A Consent of Attorney-General required in proceedings under section 12C, 12E, or 12F
 
-(1) No charging document may be filed for an offence against [section 12C](#DLM436404) except with the consent of the Attorney-General.
+(1) No charging document may be filed for an offence against [section 12C](#DLM436404), [12E](#LMS102524), or [12F](#LMS102532) except with the consent of the Attorney-General.
 
-(2) A person who is alleged to have committed an offence against [section 12C](#DLM436404) may be arrested, or a warrant for the arrest of the person may be issued and executed, and any such person may be remanded in custody or on bail, even if the Attorney-General’s consent to the filing of the charging document has not been obtained, but no further or other proceedings may be taken until that consent has been obtained.
+(2) A person who is alleged to have committed an offence against [section 12C](#DLM436404), [12E](#LMS102524), or [12F](#LMS102532) may be arrested, or a warrant for the arrest of the person may be issued and executed, and any such person may be remanded in custody or on bail, even if the Attorney-General’s consent to the filing of the charging document has not been obtained, but no further or other proceedings may be taken until that consent has been obtained.
 
 (3) The Attorney-General may, before deciding whether or not to give his or her consent under subsection (1), make such inquiries as he or she thinks fit.
 
 <details><summary>Amendment history</summary>
 
 - Section 28A: inserted, on 12 May 1998, by [section 6](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425322) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 28A heading: amended, on 1 October 2018, by [section 13(1)](../2018/38-maritime-powers-extension-act-2018.md#LMS55047) of the Maritime Powers Extension Act 2018 (2018 No 38).
+- Section 28A(1): amended, on 1 October 2018, by [section 13(2)](../2018/38-maritime-powers-extension-act-2018.md#LMS55047) of the Maritime Powers Extension Act 2018 (2018 No 38).
 - Section 28A(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 28A(2): amended, on 1 October 2018, by [section 13(2)](../2018/38-maritime-powers-extension-act-2018.md#LMS55047) of the Maritime Powers Extension Act 2018 (2018 No 38).
 - Section 28A(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1371,11 +1558,12 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 29 Mistake as to nature of controlled drug or precursor substance
 
-Where, in any proceedings for an offence against any of the provisions of [section 6](#DLM436222) or [section 7](#DLM436239) or [section 12A](#DLM436279) or [section 12AB](#DLM436281) or [section 12AC](#DLM436283), it is necessary, if the defendant is to be convicted of the offence charged, for the prosecution to prove that some substance, preparation, mixture, or article involved in the alleged offence was the controlled drug or precursor substance which the prosecution alleges it to have been, and it is proved that the substance, preparation, mixture, or article was that controlled drug or precursor substance, the defendant shall not be acquitted of the offence charged by reason only of the fact that he did not know or may not have known that the substance, preparation, mixture, or article in question was the particular controlled drug or precursor substance alleged.
+Where, in any proceedings for an offence against any of the provisions of [section 6](#DLM436222) or [section 7](#DLM436239) or [section 12A](#DLM436279) or [section 12AB](#DLM436281) or [section 12AC](#DLM436283) or [section 12E](#LMS102524) or [section 12F](#LMS102532), it is necessary, if the defendant is to be convicted of the offence charged, for the prosecution to prove that some substance, preparation, mixture, or article involved in the alleged offence was the controlled drug or precursor substance which the prosecution alleges it to have been, and it is proved that the substance, preparation, mixture, or article was that controlled drug or precursor substance, the defendant shall not be acquitted of the offence charged by reason only of the fact that he did not know or may not have known that the substance, preparation, mixture, or article in question was the particular controlled drug or precursor substance alleged.
 
 <details><summary>Amendment history</summary>
 
 - Section 29 heading: amended, on 12 May 1998, by [section 7](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425323) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 29: amended, on 1 October 2018, by [section 14](../2018/38-maritime-powers-extension-act-2018.md#LMS55048) of the Maritime Powers Extension Act 2018 (2018 No 38).
 - Section 29: amended, on 22 June 2005, by [section 16](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356255) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 29: amended, on 12 May 1998, by [section 7(a)](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425323) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 29: amended, on 12 May 1998, by [section 7(b)](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425323) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
@@ -1617,7 +1805,7 @@ if not already described in the treaty, is deemed to be an offence described in 
 
 #### 35A Further provision on crimes to be treated as included in extradition treaties
 
-(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under [section 15](../1999/55-extradition-act-1999.md#DLM26205) or [section 104](../1999/55-extradition-act-1999.md#DLM27321) of that Act, every offence described in any of [sections 6](#DLM436222), [9](#DLM436264), [12A](#DLM436279), [12AB](#DLM436281), [12B](#DLM436285), and [12C](#DLM436404) (including attempting or conspiring to commit that offence, aiding, abetting, inciting, counselling, or procuring any person to commit that offence) and every offence described in [section 10](#DLM436266), if not already described in the treaty, is to be treated as being an offence described in any extradition treaty concluded before the commencement of this section and for the time being in force between New Zealand and any foreign country which is a party to the Vienna Convention.
+(1) For the purposes of the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) and any Order in Council in force under [section 15](../1999/55-extradition-act-1999.md#DLM26205) or [section 104](../1999/55-extradition-act-1999.md#DLM27321) of that Act, every offence described in any of [sections 6](#DLM436222), [9](#DLM436264), [12A](#DLM436279), [12AB](#DLM436281), [12B](#DLM436285), [12C](#DLM436404), [12E](#LMS102524), and [12F](#LMS102532) (including attempting or conspiring to commit that offence, aiding, abetting, inciting, counselling, or procuring any person to commit that offence) and every offence described in [section 10](#DLM436266), if not already described in the treaty, is to be treated as being an offence described in any extradition treaty concluded before the commencement of this section and for the time being in force between New Zealand and any foreign country which is a party to the Vienna Convention.
 
 (2) When subsection (1) requires any offence to be treated as being an offence described in an extradition treaty, a person whose surrender is sought under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627) in respect of an act or omission which amounts to that offence is liable to be surrendered in accordance with the provisions of that Act, whether the act or omission occurred before or after the date on which the offence became, by virtue of subsection (1), an offence described in the extradition treaty.
 
@@ -1628,6 +1816,7 @@ if not already described in the treaty, is deemed to be an offence described in 
 <details><summary>Amendment history</summary>
 
 - Section 35A: inserted, on 16 March 1999, by [section 10](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425327) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+- Section 35A(1): amended, on 1 October 2018, by [section 15](../2018/38-maritime-powers-extension-act-2018.md#LMS55049) of the Maritime Powers Extension Act 2018 (2018 No 38).
 - Section 35A(1): amended, on 22 June 2005, by [section 17](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356256) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 35A(1): amended, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
 - Section 35A(2): amended, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
@@ -1651,13 +1840,14 @@ if not already described in the treaty, is deemed to be an offence described in 
 
 #### 35C Restrictions on surrender of offenders
 
-(1) Without limiting the grounds on which surrender must or may be refused under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627), but subject to subsection (2), no court in New Zealand may order the surrender, or the detention for the purposes of surrender, of a person to another country in respect of any act or omission that amounts to an offence described in any of [sections 6](#DLM436222), [9](#DLM436264), [10](#DLM436266), [12A](#DLM436279), [12AB](#DLM436281), [12B](#DLM436285), and [12C](#DLM436404) if the Attorney-General certifies that the case is being or is about to be considered to determine whether or not proceedings should be brought in New Zealand against that person in respect of the act or omission.
+(1) Without limiting the grounds on which surrender must or may be refused under the [Extradition Act 1999](../1999/55-extradition-act-1999.md#DLM25627), but subject to subsection (2), no court in New Zealand may order the surrender, or the detention for the purposes of surrender, of a person to another country in respect of any act or omission that amounts to an offence described in any of [sections 6](#DLM436222), [9](#DLM436264), [10](#DLM436266), [12A](#DLM436279), [12AB](#DLM436281), [12B](#DLM436285), [12C](#DLM436404), [12E](#LMS102524), and [12F](#LMS102532) if the Attorney-General certifies that the case is being or is about to be considered to determine whether or not proceedings should be brought in New Zealand against that person in respect of the act or omission.
 
 (2) If, in any case to which subsection (1) applies, it is subsequently determined that proceedings should not be brought in New Zealand against the person in respect of the act or omission, the Attorney-General must advise the court accordingly, and the court must proceed with the matter as if the Attorney-General’s certificate had never been given.
 
 <details><summary>Amendment history</summary>
 
 - Section 35C: replaced, on 1 September 1999, by [section 111](../1999/55-extradition-act-1999.md#DLM27330) of the Extradition Act 1999 (1999 No 55).
+- Section 35C(1): amended, on 1 October 2018, by [section 16](../2018/38-maritime-powers-extension-act-2018.md#LMS55050) of the Maritime Powers Extension Act 2018 (2018 No 38).
 - Section 35C(1): amended, on 22 June 2005, by [section 18](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356257) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
@@ -1684,9 +1874,9 @@ is sufficient evidence of that fact.
 
 <a id="DLM436557"></a>
 
-#### 36 Application of Customs and Excise Act 1996
+#### 36 Application of Customs and Excise Act 2018
 
-(1) [Sections 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [143 to 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [148 to 149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [166A to 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [225](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [226](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 apply in relation to the controlled drugs and precursor substances referred to in subsection (2) as if they were prohibited imports or exports under that Act.
+(1) [Sections 176](../2018/4-customs-and-excise-act-2018.md#DLM7039430), [178](../2018/4-customs-and-excise-act-2018.md#DLM7039433), [191](../2018/4-customs-and-excise-act-2018.md#DLM7039450), [199](../2018/4-customs-and-excise-act-2018.md#DLM7039458), [205](../2018/4-customs-and-excise-act-2018.md#DLM7039465), [206](../2018/4-customs-and-excise-act-2018.md#DLM7039466), [210](../2018/4-customs-and-excise-act-2018.md#DLM7039472), [211](../2018/4-customs-and-excise-act-2018.md#DLM7039474), [212](../2018/4-customs-and-excise-act-2018.md#DLM7039475), [213](../2018/4-customs-and-excise-act-2018.md#DLM7039476), [214](../2018/4-customs-and-excise-act-2018.md#DLM7039477), [215](../2018/4-customs-and-excise-act-2018.md#DLM7039478), [220](../2018/4-customs-and-excise-act-2018.md#DLM7039484), [221](../2018/4-customs-and-excise-act-2018.md#DLM7039485), [224](../2018/4-customs-and-excise-act-2018.md#DLM7039494), [225](../2018/4-customs-and-excise-act-2018.md#DLM7039495), [227](../2018/4-customs-and-excise-act-2018.md#DLM7039502), [231](../2018/4-customs-and-excise-act-2018.md#DLM7039523), [237](../2018/4-customs-and-excise-act-2018.md#DLM7039529), [244](../2018/4-customs-and-excise-act-2018.md#DLM7039537), [245](../2018/4-customs-and-excise-act-2018.md#DLM7039538), [247](../2018/4-customs-and-excise-act-2018.md#DLM7039540), [248](../2018/4-customs-and-excise-act-2018.md#DLM7039542), [249](../2018/4-customs-and-excise-act-2018.md#DLM7039543), and [252](../2018/4-customs-and-excise-act-2018.md#DLM7039555) of the Customs and Excise Act 2018 apply in relation to the controlled drugs and precursor substances referred to in subsection (2) as if they were prohibited imports or exports under that Act.
 
 (2) The controlled drugs and precursor substances are—
 
@@ -1695,8 +1885,7 @@ is sufficient evidence of that fact.
 
 <details><summary>Amendment history</summary>
 
-- Section 36: replaced, on 22 June 2005, by [section 19](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356258) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 36(1): amended, on 1 October 2012, by [section 333](../2012/24-search-and-surveillance-act-2012.md#DLM2137135) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 36: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -4063,6 +4252,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Maritime Powers Extension Act 2018 (2018 No 38): Part 1 [subpart 2](../2018/38-maritime-powers-extension-act-2018.md#LMS55039), Part 2 [subpart 2](../2018/38-maritime-powers-extension-act-2018.md#LMS55051)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 19](../2016/104-statutes-amendment-act-2016.md#DLM6623840)
@@ -4081,7 +4274,7 @@ Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psych
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
-Search and Surveillance Act 2012 (2012 No 24): [sections 332](../2012/24-search-and-surveillance-act-2012.md#DLM2137133), [333](../2012/24-search-and-surveillance-act-2012.md#DLM2137135)
+Search and Surveillance Act 2012 (2012 No 24): [section 332](../2012/24-search-and-surveillance-act-2012.md#DLM2137133)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
@@ -4091,11 +4284,11 @@ Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247): [clause
 
 [Misuse of Drugs Amendment Act 2011](../2011/40-misuse-of-drugs-amendment-act-2011.md#DLM3557308) (2011 No 40)
 
+[Misuse of Drugs Amendment Act 2010](../2010/72-misuse-of-drugs-amendment-act-2010.md#DLM3042900) (2010 No 72)
+
 [Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009](../../../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md#DLM2270010) (SR 2009/256)
 
 [Misuse of Drugs (Classification of Ketamine) Order 2009](../../../secondary-legislation/pco-drafted/2009/255-misuse-of-drugs-classification-of-ketamine-order-2009.md#DLM2267867) (SR 2009/255)
-
-[Misuse of Drugs Amendment Act 2010](../2010/72-misuse-of-drugs-amendment-act-2010.md#DLM3042900) (2010 No 72)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(i), (ii), (iv), (b)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
