@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-03-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 March 2018
+**Version as at:** 1 October 2018
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -5544,8 +5544,8 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 (3) The levy payable under subsection (2)(c) is payable—
 
-- (a) on any fuel (or any category of fuel) specified in the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) that is prescribed by regulations made under this Act; or
-- (b) in the absence of regulations for the time being in force for the purpose of paragraph (a), on any motor spirit in respect of which excise duty or excise-equivalent duty is for the time being payable under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+- (a) on any fuel (or any category of fuel) specified in the Excise and Excise-equivalent Duties Table (as defined in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018) that is prescribed by regulations made under this Act; or
+- (b) in the absence of regulations for the time being in force for the purpose of paragraph (a), on any motor spirit in respect of which excise duty or excise-equivalent duty is for the time being payable under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 (4) *\[Repealed\]*
 
@@ -5578,6 +5578,8 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 - Section 213(2)(d): substituted, on 3 March 2010, by [section 23(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417535) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 213(3): substituted, on 1 July 2003, by [section 5(2)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198335) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 213(3)(a): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 213(3)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 213(3)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 213(4): repealed, on 1 July 2003, by [section 5(2)](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198335) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 213(5)(ba): inserted, on 3 March 2010, by [section 23(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417535) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 213(6): substituted, on 3 March 2010, by [section 23(4)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417535) of the Accident Compensation Amendment Act 2010 (2010 No 1).
@@ -5601,7 +5603,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 (4) The levy payable under [section 213(2)(c)](#DLM102817) is payable—
 
 - (a) at the rate or rates per litre or other unit prescribed by regulations made under this Act; or
-- (b) in the absence of regulations for the time being in force for the purpose of paragraph (a), at the rate of 5.08 cents per litre of motor spirit in respect of which excise duty or excise-equivalent duty is payable under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+- (b) in the absence of regulations for the time being in force for the purpose of paragraph (a), at the rate of 5.08 cents per litre of motor spirit in respect of which excise duty or excise-equivalent duty is payable under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 (4A) In this section and in [section 213](#DLM102817), a reference to excise duty or excise-equivalent duty being payable includes a reference to excise duty or excise-equivalent duty being payable except that the rate of duty is zero.
 
@@ -5621,6 +5623,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 - Section 214(3): substituted, on 3 March 2010, by [section 24](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773708) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 214(3A): inserted, on 3 March 2010, by [section 24](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773708) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 214(4): added, on 1 July 2003, by [section 6](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198336) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
+- Section 214(4)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 214(4A): inserted, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 214(4B): inserted, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 214(5): added, on 1 July 2003, by [section 6](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198336) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
@@ -13643,6 +13646,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 408–410](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12396)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 150(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402)
 
