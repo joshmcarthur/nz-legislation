@@ -9,9 +9,9 @@ assent: "1978-10-15"
 
 # Misuse of Drugs Amendment Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/65/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/65/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 16 October 1978
 
@@ -238,7 +238,7 @@ in relation to a Class A controlled drug or a Class B controlled drug
 
 (3) For the purposes of section [12](#DLM23443) of this Act,—
 
-**Craft**, **goods**, **package**, and **vehicle** have the same meanings as in section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**Craft**, **goods**, **package**, and **vehicle** have the same meanings as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **Postal article**
 
@@ -260,6 +260,7 @@ in relation to a Class A controlled drug or a Class B controlled drug
 
 - Section 10(1) **drug dealing offence** paragraph (a): amended, on 26 March 2015, by [section 4](../2015/25-misuse-of-drugs-amendment-act-1978-amendment-act-2015.md#DLM6403839) of the Misuse of Drugs Amendment Act 1978 Amendment Act 2015 (2015 No 25).
 - Subsection (3) was substituted, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27).
+- Section 10(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Subsection (3) was amended, as from 31 October 2003 by section [3(2)](../2003/107-misuse-of-drugs-amendment-act-no-2-2003.md#DLM219987) Misuse of Drugs Amendment Act (No 2) 2003 (2003 No 107) by substituting the expression “section 12” for the words “Sections 12 and 13”.
 
 </details>
@@ -268,11 +269,11 @@ in relation to a Class A controlled drug or a Class B controlled drug
 
 #### 11 Application of Part
 
-This Part of this Act shall apply notwithstanding anything in the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257) or the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+This Part of this Act shall apply notwithstanding anything in the [Postal Services Act 1998](../1998/2-postal-services-act-1998.md#DLM423257) or the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 <details><summary>Amendment history</summary>
 
-- Section 11 was amended, as from 1 October 1996, by section [289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) Customs and Excise Act 1996 (1996 No 27) by substituting the words “Customs and Excise Act 1996” for the words “Customs Act 1966”.
+- Section 11: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11 was amended, as from 1 April 1998, by section [62(1)](../1998/2-postal-services-act-1998.md#DLM423785) Postal Services Act 1998 (1998 No 2) by substituting the words “Postal Services Act 1998” for the words “Post Office Act 1959”. *See* clause [2](../../../secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md#DLM245759) [Postal Services Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md#DLM245754) (SR 1998/49).
 
 </details>
@@ -360,9 +361,9 @@ as the case may require.
   - (i) under section [6(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) or section [12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281) of the principal Act; or
   - (ii) that would, if done or committed in New Zealand, be an offence under either of those sections.
 
-(2) Nothing in subsection [(3)](#DLM23459) affects the liability of any person charged with an offence under section [6(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) or section [12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281) or section [12AC](../1975/116-misuse-of-drugs-act-1975.md#DLM436283) of the principal Act.
+(2) Nothing in subsection (3) affects the liability of any person charged with an offence under section [6(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222) or section [12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281) or section [12AC](../1975/116-misuse-of-drugs-act-1975.md#DLM436283) of the principal Act.
 
-(3) Any member of the police, Customs officer, or officer of a relevant law enforcement agency with which there is an agreement under subsection [(1)(a)](#DLM23459) who is involved in an international controlled delivery—
+(3) Any member of the police, Customs officer, or officer of a relevant law enforcement agency with which there is an agreement under subsection (1)(a) who is involved in an international controlled delivery—
 
 - (a) does not commit an offence under section [6(1)(a)](../1975/116-misuse-of-drugs-act-1975.md#DLM436222), [12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281), or [12AC](../1975/116-misuse-of-drugs-act-1975.md#DLM436283) of the principal Act by reason of taking part in that international controlled delivery; and
 - (b) unless he or she is acting in bad faith, is not subject to any criminal or civil liability as a result of taking part in that international controlled delivery.
@@ -399,12 +400,12 @@ as the case may require.
 
 (1) If any member of the Police or officer of Customs has reasonable cause to believe that any person has any Class A controlled drug or Class B controlled drug secreted within that person's body for any unlawful purpose, the member of the Police or officer of Customs may cause that person to be detained under this section.
 
-(2) For the purposes of subsection [(1)](#DLM23471) of this section, a person has any Class A controlled drug or Class B controlled drug secreted within that person's body if—
+(2) For the purposes of subsection (1) of this section, a person has any Class A controlled drug or Class B controlled drug secreted within that person's body if—
 
 - (a) The drug is within any of that person's body cavities; or
 - (b) That person has swallowed the drug in such a manner that it may pass through the body, or be regurgitated, intact, but the drug is still within the body at the material time.
 
-(3) In subsection [(1)](#DLM23471) of this section, **unlawful purpose** means the commission of an offence against the principal Act, and the concealment of the commission of any such offence.
+(3) In subsection (1) of this section, **unlawful purpose** means the commission of an offence against the principal Act, and the concealment of the commission of any such offence.
 
 <details><summary>Amendment history</summary>
 
@@ -416,7 +417,7 @@ as the case may require.
 
 #### 13B Duties of officer in ordering detention
 
-On causing any person to be detained under section [13A](#DLM23471) of this Act, a member of the Police or an officer of Customs shall as soon as possible, unless the detention sooner ceases in accordance with paragraph [(a)](#DLM23601) or paragraph [(b)](#DLM23601) or paragraph [(c)](#DLM23601) of section 13H of this Act,—
+On causing any person to be detained under section [13A](#DLM23471) of this Act, a member of the Police or an officer of Customs shall as soon as possible, unless the detention sooner ceases in accordance with paragraph (a) or paragraph (b) or paragraph (c) of section 13H of this Act,—
 
 - (a) Inform the detained person of the reason for the detention, in words sufficient to give the detained person notice of the true reason for the detention; and
 - (b) Hand to the detained person a Statement of Rights in the form set out in Schedule [2](#DLM24056) to this Act; and
@@ -442,9 +443,9 @@ On causing any person to be detained under section [13A](#DLM23471) of this Act,
 
 (2) Except in a case where the detained person immediately makes it clear that he or she does not wish to undergo any examination, the medical practitioner called under section [13B(c)](#DLM23474) of this Act shall explain to the detained person what is involved in each kind of examination.
 
-(3) If the detained person wishes to undergo an examination of a kind described in subsection [(1)](#DLM23477) of this section, the detained person shall sign a written statement to the effect that he or she consents to the examination, and the medical practitioner shall endorse on the written consent a certificate to the effect that the medical practitioner has advised the detained person of what is involved in the examination and is satisfied that the detained person, when giving consent, understood what is involved in that examination.
+(3) If the detained person wishes to undergo an examination of a kind described in subsection (1) of this section, the detained person shall sign a written statement to the effect that he or she consents to the examination, and the medical practitioner shall endorse on the written consent a certificate to the effect that the medical practitioner has advised the detained person of what is involved in the examination and is satisfied that the detained person, when giving consent, understood what is involved in that examination.
 
-(4) Notwithstanding that any such detained person states that he or she does not wish to undergo any examination of a kind described in subsection [(1)](#DLM23477) of this section, the detained person may subsequently, at any time while the detention is continuing, advise any member of the Police or officer of Customs that he or she now wishes to undergo such an examination, in which case the provisions of subsections [(2)](#DLM23477) and [(3)](#DLM23477) of this section shall apply with any necessary modifications.
+(4) Notwithstanding that any such detained person states that he or she does not wish to undergo any examination of a kind described in subsection (1) of this section, the detained person may subsequently, at any time while the detention is continuing, advise any member of the Police or officer of Customs that he or she now wishes to undergo such an examination, in which case the provisions of subsections (2) and (3) of this section shall apply with any necessary modifications.
 
 (5) As soon as practicable after any such detained person has consented to undergo any such examination, a member of the Police or an officer of Customs shall make all necessary arrangements for that examination to take place.
 
@@ -469,7 +470,7 @@ On causing any person to be detained under section [13A](#DLM23471) of this Act,
 - (b) That, in his or her professional judgment, the detained person has something secreted within that person's body that could be or contain a Class A controlled drug or a Class B controlled drug:
 - (c) That the results of the examination are inconclusive.
 
-(2) A copy of every certificate given under subsection [(1)](#DLM23480) of this section shall be given to—
+(2) A copy of every certificate given under subsection (1) of this section shall be given to—
 
 - (a) The detained person; and
 - (b) The barrister or solicitor appointed under section [13F](#DLM23497) of this Act; and
@@ -485,7 +486,7 @@ On causing any person to be detained under section [13A](#DLM23471) of this Act,
 
 #### 13E Detention warrant
 
-(1) Subject to subsection [(2)](#DLM23482) of this section, every application for a warrant authorising the continued detention of any person under section [13A](#DLM23471) of this Act shall be made by a member of the Police or an officer of Customs in writing and on oath, and shall set out, or be accompanied by, the following particulars:
+(1) Subject to subsection (2) of this section, every application for a warrant authorising the continued detention of any person under section [13A](#DLM23471) of this Act shall be made by a member of the Police or an officer of Customs in writing and on oath, and shall set out, or be accompanied by, the following particulars:
 
 - (a) The facts relied upon to show that there is reasonable cause to believe that the detained person has any Class A controlled drug or Class B controlled drug secreted within that person's body for any unlawful purpose:
 - (b) The time at which, the date on which, and the place at which the detention commenced under section [13A](#DLM23471) of this Act:
@@ -493,7 +494,7 @@ On causing any person to be detained under section [13A](#DLM23471) of this Act,
 - (d) The time or times at which, and the date or dates on which, the detained person was asked if he or she wished to undergo any examination of a kind described in section [13C(1)](#DLM23477) of this Act, and the detained person's response to any such question, including the reasons given by the detained person for any negative response:
 - (e) If any such examination has been conducted, the results of that examination as set out in the certificate given under section [13D(1)](#DLM23480) of this Act.
 
-(2) In any case where, because of the urgency of the matter or for any other sufficient cause, it seems proper to do so, a District Court Judge may permit an application under this section to be made on oath orally, but in that event the Judge shall make a note in writing of the particulars referred to in paragraphs [(a) to (e)](#DLM23482) of subsection (1) of this section.
+(2) In any case where, because of the urgency of the matter or for any other sufficient cause, it seems proper to do so, a District Court Judge may permit an application under this section to be made on oath orally, but in that event the Judge shall make a note in writing of the particulars referred to in paragraphs (a) to (e) of subsection (1) of this section.
 
 (3) In considering an application made under this section, the Judge may take into account any oral or documentary material that the Judge considers relevant, whether or not it would be admissible in a Court of law.
 
@@ -525,7 +526,7 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 
 #### 13EA Searches associated with detention warrant
 
-(1) If the circumstances in subsection [(2)](#DLM23484) exist, a member of the police or a Customs officer may undertake any of the following in relation to a person (**person A**):
+(1) If the circumstances in subsection (2) exist, a member of the police or a Customs officer may undertake any of the following in relation to a person (**person A**):
 
 - (a) a rub-down search (as defined in section [13EB](#DLM23487)):
 - (b) a strip search (as defined in section [13EC](#DLM23490)):
@@ -536,13 +537,13 @@ the Judge may grant a detention warrant in the prescribed form authorising the c
 - (a) a detention warrant has been issued under section [13E](#DLM23482) in relation to person A; and
 - (b) the member of the police or the Customs officer has reasonable cause to suspect that person A has hidden on or about his or her person any Class A controlled drug or Class B controlled drug.
 
-(3) In deciding what type of search to undertake under subsection [(1)](#DLM23484), a member of the police or a Customs officer must have regard to all of the relevant circumstances, including, without limitation, the matters referred to in section [13ED(2)](#DLM23493).
+(3) In deciding what type of search to undertake under subsection (1), a member of the police or a Customs officer must have regard to all of the relevant circumstances, including, without limitation, the matters referred to in section [13ED(2)](#DLM23493).
 
-(4) If, as a result of a search under subsection [(1)](#DLM23484), a member of the police or a Customs officer finds any Class A controlled drug or Class B controlled drug, he or she may take possession of it.
+(4) If, as a result of a search under subsection (1), a member of the police or a Customs officer finds any Class A controlled drug or Class B controlled drug, he or she may take possession of it.
 
-(5) Reasonable force may be used, if necessary, to undertake a search under subsection [(1)](#DLM23484).
+(5) Reasonable force may be used, if necessary, to undertake a search under subsection (1).
 
-(6) If a person who is undergoing a search under subsection [(1)](#DLM23484) makes a request for an internal examination under section [13C(4)](#DLM23477), the member of the police or the Customs officer conducting the search may continue with and complete the search before arranging for the internal examination to take place.
+(6) If a person who is undergoing a search under subsection (1) makes a request for an internal examination under section [13C(4)](#DLM23477), the member of the police or the Customs officer conducting the search may continue with and complete the search before arranging for the internal examination to take place.
 
 <details><summary>Amendment history</summary>
 
@@ -667,7 +668,7 @@ and to report to the Judge if the medical practitioner is not so satisfied in an
 (4) Notwithstanding anything in subsection (2) or subsection (3) of this section, where—
 
 - (a) The detained person consults a barrister or solicitor of that person's choosing and that barrister or solicitor agrees to act for that person, the barrister or solicitor appointed under subsection (1) of this section shall not be responsible for any matter falling within the normal responsibilities of a barrister or solicitor acting for a client; or
-- (b) The detained person consults a medical practitioner of that person's choosing and that medical practitioner agrees to attend that person as a patient, the medical practitioner appointed under subsection [(1)](#DLM23497) of this section shall not be responsible for any matter falling within the normal responsibilities of a medical practitioner attending a patient.
+- (b) The detained person consults a medical practitioner of that person's choosing and that medical practitioner agrees to attend that person as a patient, the medical practitioner appointed under subsection (1) of this section shall not be responsible for any matter falling within the normal responsibilities of a medical practitioner attending a patient.
 
 (5) On appointing a barrister or solicitor or a medical practitioner under this section, or at any time thereafter while the detention continues, a District Court Judge may give to the barrister or solicitor or medical practitioner all such directions relating to the functions of the barrister or solicitor or medical practitioner as the Judge thinks fit.
 
@@ -1226,9 +1227,9 @@ In any case where any person is convicted of a drug dealing offence and the Cour
 
 the Court may, having regard to the amount of such money or the value of such assets, impose a fine greater than it would otherwise have imposed on the offender for the primary offence.
 
-(2) Where the prosecutor intends to seek leave to adduce evidence of the matters referred to in subsection [(1)](#DLM24019) of this section, he shall give written notice of his intention and of the particulars of the evidence to be adduced to the Court and to the defendant as soon as practicable after the conviction is entered, and in any event not later than 5 days before the date set for sentencing.
+(2) Where the prosecutor intends to seek leave to adduce evidence of the matters referred to in subsection (1) of this section, he shall give written notice of his intention and of the particulars of the evidence to be adduced to the Court and to the defendant as soon as practicable after the conviction is entered, and in any event not later than 5 days before the date set for sentencing.
 
-(3) Notwithstanding anything in subsection [(2)](#DLM24019) of this section, where the Court is satisfied that the information on which such an application for the exercise of the Court's powers could be based has come into the prosecutor's hands too late for him to give 5 days' notice as required by that subsection, the Court may allow the prosecutor to give such shorter notice as may be necessary in the circumstances, but shall, if requested to do so by the defendant, postpone sentencing to a date not earlier than 5 days after the prosecutor gives such notice.
+(3) Notwithstanding anything in subsection (2) of this section, where the Court is satisfied that the information on which such an application for the exercise of the Court's powers could be based has come into the prosecutor's hands too late for him to give 5 days' notice as required by that subsection, the Court may allow the prosecutor to give such shorter notice as may be necessary in the circumstances, but shall, if requested to do so by the defendant, postpone sentencing to a date not earlier than 5 days after the prosecutor gives such notice.
 
 <a id="DLM24020"></a>
 
@@ -1253,7 +1254,7 @@ the Court may, having regard to the amount of such money or the value of such as
 
 (1) Where, in any case to which section [38](#DLM24018) of this Act applies, the offender fails to explain to the Court's satisfaction the source of any money or assets owned by him, the Court may accept that as evidence that the money or assets was or were derived by the offender from the offence.
 
-(2) Where, on any application for the exercise of the Court's power under section [39](#DLM24019) of this Act, the Court is satisfied in accordance with subsection [(1)(a)](#DLM24019) of that section that the offender has committed any previous drug dealing offence, and the offender fails to explain to the Court's satisfaction the source of any money or assets owned by him, the Court may accept that as evidence that the money or assets was or were derived by the offender from that previous drug dealing offence.
+(2) Where, on any application for the exercise of the Court's power under section [39](#DLM24019) of this Act, the Court is satisfied in accordance with subsection (1)(a) of that section that the offender has committed any previous drug dealing offence, and the offender fails to explain to the Court's satisfaction the source of any money or assets owned by him, the Court may accept that as evidence that the money or assets was or were derived by the offender from that previous drug dealing offence.
 
 <a id="DLM24023"></a>
 
@@ -1474,6 +1475,8 @@ This is an eprint of the Misuse of Drugs Amendment Act 1978 that incorporates al
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
