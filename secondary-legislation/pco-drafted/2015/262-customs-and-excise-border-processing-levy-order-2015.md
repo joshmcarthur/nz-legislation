@@ -10,7 +10,9 @@ gazetted: "2015-11-12"
 
 # Customs and Excise (Border Processing Levy) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/262/en/2015-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/262/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 Jerry Mateparae, Governor-General
 
@@ -20,10 +22,16 @@ At Wellington this 9th day of November 2015
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Pursuant to [section 288B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, His Excellency the Governor-General makes the following order, acting—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the New Zealand Customs Service.
+
+Pursuant to [section 288B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
-- (b) on the recommendation of the Minister of Customs made after consultation in accordance with [section 288B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+- (b) on the recommendation of the Minister of Customs made after consultation in accordance with [section 288B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
 
 **Order**
 
@@ -47,7 +55,7 @@ This order is the Customs and Excise (Border Processing Levy) Order 2015.
 
 In this order, unless the context otherwise requires,—
 
-**Act** means the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+**Act** means the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
 **arriving cruise ship traveller** means an arriving traveller who arrives in New Zealand on a cruise ship
 
@@ -99,7 +107,14 @@ In this order, unless the context otherwise requires,—
 
 **scheduled international air service** has the meaning given by [section 87A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
 
-**traveller** has the meaning given by [section 288B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+**traveller** has the meaning given by [section 413(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039895) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **Act**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Clause 3 **traveller**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### Initial levy period
 
@@ -162,9 +177,15 @@ where—
 
 (3) The rate of levy must not exceed $7.80.
 
-(4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, exercising its powers or performing its functions, under the Act or any other Act, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 288B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+(4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, carrying out its functions, under the Act or any other enactment, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 413(5)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039895) of the Act.
 
 (5) In subclause (4), **relevant travellers** means arriving travellers excluding arriving cruise ship travellers and arriving travellers who are non-levy funded exempt travellers.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(4): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6642729"></a>
 
@@ -187,9 +208,15 @@ where—
 
 (3) The rate of levy must not exceed $10.40.
 
-(4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, exercising its powers or performing its functions, under the Act or any other Act, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 288B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+(4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, carrying out its functions, under the Act or any other enactment, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 413(5)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039895) of the Act.
 
 (5) In subclause (4), **relevant travellers** means arriving cruise ship travellers excluding arriving cruise ship travellers who are non-levy funded exempt travellers.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(4): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6642727"></a>
 
@@ -212,9 +239,15 @@ where—
 
 (3) The rate of levy must not exceed $3.10.
 
-(4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, exercising its powers or performing its functions, under the Act or any other Act, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 288B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+(4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, carrying out its functions, under the Act or any other enactment, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 413(5)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039895) of the Act.
 
 (5) In subclause (4), **relevant travellers** means departing travellers excluding departing cruise ship travellers and departing travellers who are non-levy funded exempt travellers.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(4): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6642725"></a>
 
@@ -237,9 +270,15 @@ where—
 
 (3) The rate of levy must not exceed $4.10.
 
-(4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, exercising its powers or performing its functions, under the Act or any other Act, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 288B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act.
+(4) In this clause, **border processing costs** means costs incurred by the Customs in, or for the purpose of, carrying out its functions, under the Act or any other enactment, in relation to relevant travellers and their accompanying baggage (or other goods in their possession or under their control), but excluding costs referred to in [section 413(5)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039895) of the Act.
 
 (5) In subclause (4), **relevant travellers** means departing cruise ship travellers excluding departing cruise ship travellers who are non-levy funded exempt travellers.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(4): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6642712"></a>
 
@@ -303,11 +342,22 @@ where—
 
 (2) In this clause,—
 
+**arrival hall** means an area licensed under [section 59](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039264) of the Act for the processing of persons arriving in New Zealand
+
 **Contracting Party** has the meaning given by [section 7(1)](../../../act/public/1994/119-antarctica-environmental-protection-act-1994.md#DLM342795) of the Antarctica (Environmental Protection) Act 1994
+
+**departure hall** means an area licensed under [section 59](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039264) of the Act for the processing of persons departing from New Zealand
 
 **exclusive economic zone** has the meaning given by [section 2(1)](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
 **official expedition**, in relation to a Contracting Party, has the meaning given by [section 7(1)](../../../act/public/1994/119-antarctica-environmental-protection-act-1994.md#DLM342795) of the Antarctica (Environmental Protection) Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(2) **arrival hall**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Clause 11(2) **departure hall**: inserted, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### When and how levy is to be paid
 
@@ -323,17 +373,24 @@ where—
 
 (4) The following person is responsible for collecting the levy from the travellers who arrive in New Zealand on a craft if neither subclause (2) nor subclause (3) applies:
 
-- (a) any agent in New Zealand of the owner or operator of the craft who, acting under [section 21(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, provides to the Customs any advance notice required under section 21(1)(a) of the Act relating to the craft’s arrival in New Zealand:
+- (a) any agent in New Zealand of the owner or operator of the craft who, acting under [section 12(4)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039203) of the Act, provides to the Customs any advance notice required under section 12(1) of the Act relating to the craft’s arrival in New Zealand:
 - (b) the person in charge of the craft, if paragraph (a) does not apply.
 
 (5) Subclause (4) does not apply if all of the travellers who arrive in New Zealand on the craft are exempt travellers.
 
 (6) The following person is responsible for collecting the levy from the travellers who depart New Zealand on a craft if neither subclause (2) nor subclause (3) applies:
 
-- (a) any agent in New Zealand of the owner or operator of the craft who, acting under [section 34AA(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act, provides to the Customs the advance notice of departure referred to in [section 34(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act relating to the craft’s departure from New Zealand:
+- (a) any agent in New Zealand of the owner or operator of the craft who, acting under [section 37(8)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039235) of the Act, provides to the Customs the advance notice of departure referred to in [section 37(2)(a)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039235) of the Act relating to the craft’s departure from New Zealand:
 - (b) the person in charge of the craft, if paragraph (a) does not apply.
 
 (7) Subclause (6) does not apply if all of the travellers who depart New Zealand on the craft are exempt travellers.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(4)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Clause 12(6)(a): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6642740"></a>
 
@@ -480,36 +537,34 @@ The chief executive may extend the time for payment of the levy given by [clause
 
 #### 21 Remuneration of auditors
 
-A person appointed as an auditor under [section 288F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Act must be remunerated by the chief executive at a rate determined by the Minister.
+A person appointed as an auditor under [section 417](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039906) of the Act must be remunerated by the chief executive at a rate determined by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Clause 21: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6642849"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order is a levy order made under [section 288B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 relating to the levy imposed by section 288B(2) of that Act on travellers who arrive in, or depart, New Zealand on or after 1 January 2016. *[Clause 4(3)](#DLM6642695)* comes into force on the day after the date on which the order is notified in the *Gazette*. The rest of the order comes into force on 1 January 2016.
-
-The order does the following:
-
-- sets the rates of levy for the period of 1 January 2016 to 30 June 2018, prescribes how the rates of levy are to be set for subsequent periods, and provides for the notification of the rates of levy (*see [clauses 4 to 10](#DLM6642695)*):
-- exempts certain travellers from the levy (*see [clause 11](#DLM6642702)*):
-- prescribes when and how the levy is to be paid, including by prescribing the persons who are responsible for collecting the levy from travellers and paying it to the New Zealand Customs Service, and providing for the payment of additional levy in the event of late payment (*see [clauses 12 to 16](#DLM6642700)*):
-- makes provision about returns, records, and auditors (*see [clauses 17 to 21](#DLM6642748)*).
-
-**Regulatory impact statement**
-
-The New Zealand Customs Service and the Ministry for Primary Industries produced a regulatory impact statement on 11 September 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://mpi.govt.nz/news-and-resources/consultations/border-clearance-levy/
-- http://www.treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 November 2015.
 
-This order is administered by the New Zealand Customs Service.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Customs and Excise (Border Processing Levy) Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
