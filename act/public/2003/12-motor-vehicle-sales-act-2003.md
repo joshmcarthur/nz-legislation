@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 9 April 2003
 
@@ -47,7 +47,7 @@ This Act is the Motor Vehicle Sales Act 2003.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): Motor Vehicle Sales Act 2003 (except sections 143 and 144) brought into force, on 15 December 2003, by the [Motor Vehicle Sales Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/329-motor-vehicle-sales-act-commencement-order-2003.md#DLM225324) (SR 2003/329).
+- Section 2(1): Motor Vehicle Sales Act 2003 (except sections 143 and 144) brought into force, on 15 December 2003, by [clause 2](../../../secondary-legislation/pco-drafted/2003/329-motor-vehicle-sales-act-commencement-order-2003.md#DLM225329) of the Motor Vehicle Sales Act Commencement Order 2003 (SR 2003/329).
 
 </details>
 
@@ -231,7 +231,7 @@ This Act binds the Crown.
 - (a) an offence against—
   - (i) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
   - (ii) the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438); or
-  - (iii) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
+  - (iii) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
   - (iv) the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
 - (b) an offence against this Act:
 - (c) an offence punishable by a term of imprisonment
@@ -318,6 +318,7 @@ This Act binds the Crown.
 - Section 6(1) **motor vehicle** paragraph (b)(vii): added, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) **motor vehicle** paragraph (b)(viii): added, on 22 June 2005, by [section 95(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) **sales by auction**: repealed, on 18 December 2013, by [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558) of the Auctioneers Act 2013 (2013 No 148).
+- Section 6(1) **specified offence** paragraph (a)(iii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 6(1) **used motor vehicle** paragraph (a): amended, on 17 May 2005, by [section 3(1)](../2005/61-motor-vehicle-sales-amendment-act-2005.md#DLM348453) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) **used motor vehicle** paragraph (a)(i)(B): amended, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) **used motor vehicle** paragraph (b): amended, on 17 May 2005, by [section 3(2)(a)](../2005/61-motor-vehicle-sales-amendment-act-2005.md#DLM348453) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
@@ -3121,6 +3122,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
