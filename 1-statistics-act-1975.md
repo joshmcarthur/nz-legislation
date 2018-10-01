@@ -9,15 +9,15 @@ assent: "1975-04-24"
 
 # Statistics Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/1-statistics-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/1-statistics-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/1/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/1-statistics-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/1-statistics-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/1/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 October 2018
 
 **Assent:** 24 April 1975
 
 **Commencement:** 24 April 1975
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -819,12 +819,12 @@ Where necessary to determine precisely the specifications of goods the price or 
 
 (5) For the purposes of subsection (4), the Statistician shall make such office rules as he considers necessary.
 
-(6) Subsections (2) and (3) apply notwithstanding any provision contained in the Customs and Excise Act 1996, the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or any other Act.
+(6) Subsections (2) and (3) apply notwithstanding any provision contained in the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) or any other Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 37: replaced, on 14 August 1985, by section 7(1) of the Statistics Amendment Act 1985 (1985 No 119).
-- Section 37(6): amended, on 1 October 1996, pursuant to [section 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 37(6): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 37(6): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
 </details>
@@ -1199,13 +1199,15 @@ This is a reprint of the Statistics Act 1975 that incorporates all the amendment
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Statistics Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/134-statistics-amendment-act-2013.md) (2013 No 134)
 
@@ -1236,8 +1238,6 @@ District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/
 Wool Board Act 1997 (1997 No 107): section 61(1)
 
 Meat Board Act 1997 (1997 No 105): section 82(1)
-
-Customs and Excise Act 1996 (1996 No 27): [section 290(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) (1994 No 164): section YB 1
 
