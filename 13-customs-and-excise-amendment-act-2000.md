@@ -9,9 +9,21 @@ assent: "2000-05-10"
 
 # Customs and Excise Amendment Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/13-customs-and-excise-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/13-customs-and-excise-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/13-customs-and-excise-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/13/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/13-customs-and-excise-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/13-customs-and-excise-amendment-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/13-customs-and-excise-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/13/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 **Assent:** 10 May 2000
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs and Excise Amendment Act 2000: repealed, on 1 October 2018, pursuant to [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -31,7 +43,7 @@ Except as provided in section [4(2)](#DLM54937), this Act comes into force on 10
 
 <a id="DLM54936"></a>
 
-#### 3 Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) amended
+#### 3 Schedule 3 amended
 
 (1) The principal Act is amended by repealing so much of Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) as relates to Excise item numbers 99.60.09A, 99.60.19J, 99.60.29F, 99.65.09C, 99.65.19L, 99.65.29H, 99.65.39E, 99.65.49B, and 99.65.59K, and Tariff item numbers 2402.10.00, 2402.20.10, 2402.20.90, 2403.10.90, 2403.91.90, 2403.99.02, and 2403.99.90, and substituting the Excise item numbers and Tariff items and rates of duty specified in the [Schedule](#DLM54940).
 
@@ -42,7 +54,7 @@ Except as provided in section [4(2)](#DLM54937), this Act comes into force on 10
 
 <a id="DLM54937"></a>
 
-#### 4 Amendment to [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030)
+#### 4 Amendment to Customs and Excise Regulations 1996
 
 (1) [Regulation 70(3)](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM221267) of the [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030) (SR 1996/232) is amended by inserting, immediately before paragraph [(a)](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM221267), the following paragraph:
 
@@ -110,6 +122,16 @@ s [3(1)](#DLM54936)
 | 2403.99.02 | — — —Snuff | per KTC | $299.44 |
 | 2403.99.90 | — — —Other | per KTC | $299.44 |
 
-**Legislative history**
+**Eprint notes**
 
-9 May 2000 Introduction, first reading, second reading, committee of the whole House, third reading (Bill 23-1)
+### 1 General
+
+This is an eprint of the Customs and Excise Amendment Act 2000 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956)
