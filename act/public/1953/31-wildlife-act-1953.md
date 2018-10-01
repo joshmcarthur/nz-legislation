@@ -9,9 +9,9 @@ assent: "1953-10-30"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 31 October 1953
 
@@ -2295,15 +2295,13 @@ provided that no general authority under this section shall apply with respect t
 
 <a id="DLM278115"></a>
 
-#### 56A Application of Customs and Excise Act 1996
+#### 56A Application of Customs and Excise Act 2018
 
-[Sections 149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 apply in relation to the exportation of any absolutely protected or partially protected wildlife or any item of absolutely protected or partially protected wildlife as if that wildlife or item of wildlife were a prohibited export within the meaning of that Act.
+[Sections 210](../2018/4-customs-and-excise-act-2018.md#DLM7039472), [211](../2018/4-customs-and-excise-act-2018.md#DLM7039474), [214](../2018/4-customs-and-excise-act-2018.md#DLM7039477), [251](../2018/4-customs-and-excise-act-2018.md#DLM7039552), and [252](../2018/4-customs-and-excise-act-2018.md#DLM7039555) of the Customs and Excise Act 2018 apply in relation to the exportation of any absolutely protected or partially protected wildlife or any item of absolutely protected or partially protected wildlife as if that wildlife or item of wildlife were a prohibited export within the meaning of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 56A: inserted, on 15 October 2000, by [section 4](../2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md#DLM73189) of the Wildlife (Penalties and Related Matters) Amendment Act 2000 (2000 No 43).
-- Section 56A: amended, on 1 October 2012, by [section 309(4)](../2012/24-search-and-surveillance-act-2012.md#DLM2137090) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 56A: amended (with effect on 9 October 2002, being the relevant time), on 2 July 2004, by [section 47(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 56A: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -4036,6 +4034,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 4 [subpart 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962251)
 
 [Wildlife (Powers) Amendment Act 2017](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6667603) (2017 No 2)
@@ -4069,8 +4069,6 @@ Land Transport Management Amendment Act 2008 (2008 No 47): [section 50(1)](../20
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
-
-Customs and Excise Amendment Act 2004 (2004 No 55): [section 47(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md)
 
 [Wildlife Amendment Act 2003](../2003/103-wildlife-amendment-act-2003.md#DLM218870) (2003 No 103)
 
