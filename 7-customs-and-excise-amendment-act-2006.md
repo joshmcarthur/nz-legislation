@@ -9,11 +9,21 @@ assent: "2006-04-09"
 
 # Customs and Excise Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/7-customs-and-excise-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/7-customs-and-excise-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/7/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/7-customs-and-excise-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/7-customs-and-excise-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/7-customs-and-excise-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/7/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2018
 
 **Assent:** 9 April 2006
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
 This Act is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs and Excise Amendment Act 2006: repealed, on 1 October 2018, pursuant to [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -140,16 +150,16 @@ The following sections are inserted after section [280B](https://github.com/josh
 >   - (ii) any amount of reparation within the meaning of that term in section 280C; and
 > - (b) for whom a warrant to arrest has been issued (and not withdrawn or executed) in respect of the non-payment of the whole or any part of any amount referred to in paragraph (a).
 
-**Legislative history**
+**Eprint notes**
 
-14 May 2003 Introduction (Bill 41-1)
+### 1 General
 
-19 June 2003 First reading and referral to Law and Order Committee
+This is an eprint of the Customs and Excise Amendment Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-26 July 2004 Reported from Law and Order Committee (Bill 41-2)
+### 2 About this eprint
 
-14 June 2005, 23 June 2005, 22 March 2006, 28 March 2006 Committee of the whole House
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-28 March 2006 Divided from the Courts and Criminal Matters Bill (Bill 41-2) as Bill 41-3B
+### 3 Amendments incorporated in this eprint
 
-30 March 2006 Third reading
+Customs and Excise Act 2018 (2018 No 4): [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956)
