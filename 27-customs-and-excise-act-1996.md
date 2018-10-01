@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2017-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 4 June 1996
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs and Excise Act 1996: repealed, on 1 October 2018, by [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 An Act to—
 
@@ -2752,18 +2758,6 @@ The explanatory note of an Order in Council made under [section 54(2)](#DLM37846
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2020-01-01
-
-[Customs Import Prohibition (Trout) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/165-customs-import-prohibition-trout-order-2018.md)
-
-This order is revoked at the close of 31 December 2019 unless it is earlier confirmed by Act of Parliament.
-
-2019-01-01
-
-[Customs Import Prohibition Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md)
-
-This order is revoked at the close of 31 December 2018 unless it is earlier confirmed by Act of Parliament.
-
 <details><summary>Amendment history</summary>
 
 - Section 54A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -2802,7 +2796,13 @@ If this order is confirmed, it will expire on the close of 29 February 2020 unle
 
 [Customs Import Prohibition (Trout) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/165-customs-import-prohibition-trout-order-2018.md)
 
-If this order is confirmed, it will expire on the close of 29 September 2021 unless it is revoked or extended before then.
+Order confirmed: by section 13(a) of the Subordinate Legislation Confirmation Act 2019 (2019 No 82) on 20 December 2019 (Doreen), it will expire on the close of 29 September 2021 unless it is revoked or extended before then.
+
+2020-10-01
+
+[Customs Import Prohibition Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md)
+
+Order has been confirmed by section 11(b) of the Subordinate Legislation Confirmation Act (No 2) 2018 and will expire on the close of 30 September 2020.
 
 <a id="DLM378465"></a>
 
@@ -2930,12 +2930,6 @@ The explanatory note of an Order in Council made under [section 56(2)](#DLM37846
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2019-01-01
-
-[Customs Export Prohibition Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md)
-
-This order is revoked at the close of 31 December 2018 unless it is earlier confirmed by Act of Parliament.
-
 <details><summary>Amendment history</summary>
 
 - Section 56A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -2951,6 +2945,12 @@ This order is revoked at the close of 31 December 2018 unless it is earlier conf
 (2) Subsection (1) shall not apply where it is expressly provided in the Order in Council that it will expire after a period of less than 3 years, or if the Order in Council is sooner revoked.
 
 (3) Where an Order in Council made under [section 56](#DLM378465) would otherwise expire under subsection (1), the Governor-General may from time to time, by Order in Council, extend for a further period of 3 years or such lesser period as may be specified, the period for which that Order in Council shall be in force.
+
+2020-10-01
+
+[Customs Export Prohibition Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md)
+
+Confirmed by section 11(a) of the Subordinate Legislation Confirmation Act (No 2) 2018. This order will expire on the close of 30 September 2020.
 
 <a id="DLM378484"></a>
 
@@ -3846,12 +3846,6 @@ Applies to section 79AD only. Section 79AD of this Act (as inserted by section 5
 - (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-2020-01-01
-
-[Excise and Excise-equivalent Duties Table (Motor Spirits) Amendment Order 2018](../../../secondary-legislation/pco-drafted/2018/136-excise-and-excise-equivalent-duties-table-motor-spirits-amendment-order-2018.md#LMS71444)
-
-This Order revoked on close of 31 December 2019, unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -10238,6 +10232,8 @@ In this section and [sections 282E to 282L](#DLM4421640), unless the context oth
 
 </details>
 
+*\[Repealed\]*
+
 ### Information sharing for joint border management
 
 <details><summary>Amendment history</summary>
@@ -13028,6 +13024,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 442](../2018/4-customs-and-excise-act-2018.md#DLM7039956)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 3](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887870)
 
