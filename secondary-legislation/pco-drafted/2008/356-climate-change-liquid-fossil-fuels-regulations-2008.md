@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Liquid Fossil Fuels) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/356/en/2015-12-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/356/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 December 2015
+**Version as at:** 1 October 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [section 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -61,7 +61,7 @@ These regulations come into force on 1 January 2009.
 - (a) if there is no unique emissions factor in force in relation to the obligation fuel, a class of obligation fuel listed in paragraphs (a) to (i) of [regulation 4(1)](#DLM1635632):
 - (b) if a unique emissions factor is in force in relation to the obligation fuel, the class of obligation fuel that the unique emissions factor relates to
 
-**Excise and Excise-equivalent Duties Table** has the same meaning as in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Excise and Excise-equivalent Duties Table** has the same meaning as in [section 5(1)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **jet fuel** means the jet fuel specified in [regulation 4(1)(f)](#DLM1635632) or a blend of that fuel
 
@@ -73,7 +73,7 @@ These regulations come into force on 1 January 2009.
 
 **opt-in obligation fuel participant** means a person who is a participant under [section 54(1)(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662483) of the Act in respect of an activity listed in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662874) of Schedule 4 of the Act (and who therefore meets the threshold specified in regulation 6A)
 
-**removed for home consumption** has the same meaning as in [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**removed for home consumption** has the same meaning as in [clause 3](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039990) of Schedule 3 of the Customs and Excise Act 2018
 
 **Tariff** has the same meaning as in [section 2(1)](../../../act/public/1988/155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988
 
@@ -95,10 +95,12 @@ These regulations come into force on 1 January 2009.
 
 - Regulation 3(1) **class**: inserted, on 1 January 2010, by [regulation 4(1)](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378207) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
 - Regulation 3(1) **Excise and Excise-equivalent Duties Table**: inserted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Regulation 3(1) **Excise and Excise-equivalent Duties Table**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3(1) **jet fuel**: inserted, on 12 December 2013, by [regulation 4(1)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570536) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
 - Regulation 3(1) **obligation jet fuel**: revoked, on 12 December 2013, by [regulation 4(2)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570536) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
 - Regulation 3(1) **obligation jet fuel participant**: revoked, on 12 December 2013, by [regulation 4(3)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570536) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
 - Regulation 3(1) **opt-in obligation fuel participant**: inserted, on 12 December 2013, by [regulation 4(4)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570536) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
+- Regulation 3(1) **removed for home consumption**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 3(1) **unique emissions factor**: inserted, on 1 January 2010, by [regulation 4(1)](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378207) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
 - Regulation 3(1) **unique emissions factor**: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 3(2): added, on 1 January 2010, by [regulation 4(2)](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378207) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
@@ -151,7 +153,7 @@ These regulations come into force on 1 January 2009.
 
 #### 5 Collection of information by obligation fuel participants for purpose of calculating emissions
 
-(1) An obligation fuel participant must collect the following information in relation to each class of obligation fuel owned by the participant at the time the fuel is removed for home consumption in accordance with the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or otherwise removed from a refinery during a year:
+(1) An obligation fuel participant must collect the following information in relation to each class of obligation fuel owned by the participant at the time the fuel is removed for home consumption in accordance with the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920) or otherwise removed from a refinery during a year:
 
 - (a) the volume of the obligation fuel removed for home consumption less the volume of biofuels in that fuel:
 - (b) the volume of the obligation fuel removed from a refinery other than for home consumption less the volume of biofuels in that fuel:
@@ -170,6 +172,7 @@ These regulations come into force on 1 January 2009.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 5(1): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 5(1): amended, on 1 January 2010, by [regulation 5](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378212) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
 - Regulation 5(1)(c): amended, on 1 October 2010, by [regulation 4(1)](../2010/334-climate-change-liquid-fossil-fuels-amendment-regulations-2010.md#DLM3253513) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2010 (SR 2010/334).
 - Regulation 5(1)(d): replaced, on 12 December 2013, by [regulation 5](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570543) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
@@ -359,6 +362,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Climate Change (Liquid Fossil Fuels) Amendment Regulations 2015](../2015/216-climate-change-liquid-fossil-fuels-amendment-regulations-2015.md#DLM6586611) (LI 2015/216)
 
