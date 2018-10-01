@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 3 December 1985
 
@@ -33,13 +33,14 @@ An Act to make provision for the imposition and collection of goods and services
 
 (2) This Act, other than [section 12](#DLM83048), is hereby declared to be one of the Inland Revenue Acts within the meaning of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 
-(3) [Section 12](#DLM83048) shall be deemed to be part of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+(3) [Section 12](#DLM83048) shall be deemed to be part of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 <details><summary>Amendment history</summary>
 
 - Section 1(2): substituted, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 1(2): amended (with effect on 1 October 1996), on 27 March 1998, by [section 51](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424950) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
 - Section 1(3): substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 1(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -740,14 +741,14 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 (1) **Input tax**, in relation to a registered person, means—
 
 - (a) tax charged under [section 8(1)](#DLM82299) on a supply of goods or services acquired by the person:
-- (b) tax levied under [section 12(1)](#DLM83048) on goods entered for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) by the person:
+- (b) tax levied under [section 12(1)](#DLM83048) on goods entered for home consumption under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) by the person:
 - (c) an amount determined under subsection (3) after applying subsection (2).
 
 (2) In the case of a supply by way of sale to a registered person of secondhand goods situated in New Zealand, the amount of input tax is determined under subsection (3) if—
 
 - (a) the supply is not a taxable supply; and
 - (b) the supply is not—
-  - (i) a supply of goods previously supplied to a registered person who has entered them for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), whether the person is registered at the time they enter the goods for home consumption or later; and
+  - (i) a supply of goods previously supplied to a registered person who has entered them for home consumption under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), whether the person is registered at the time they enter the goods for home consumption or later; and
   - (ii) a supply of goods made by a non-resident, whether or not they made the earlier supply referred to in subparagraph (i); and
 - (c) the goods acquired by the person for making taxable supplies are either—
   - (i) not charged with tax at the rate of 0% under [section 11A(1)(q) or (r)](#DLM83012); or
@@ -787,7 +788,9 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 - Section 3A: inserted, on 10 October 2000 (applying to supplies made on and after 10 October 2000), by [section 85(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70874) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3A(1)(a): substituted, on 1 April 2011, by [section 5(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(1)(b): substituted, on 1 April 2011, by [section 5(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 3A(1)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3A(2)(b): replaced (with effect on 14 September 2011), on 2 November 2012, by [section 208(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986015) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 3A(2)(b)(i): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 3A(2)(c): substituted, on 1 April 2011, by [section 5(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3B): inserted, on 1 April 2011, by [section 5(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3C): inserted, on 1 April 2011, by [section 5(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -1748,27 +1751,27 @@ amounts received from residents − prizes paid to residents.
 
 (1) A supply of goods that is chargeable with tax under [section 8](#DLM82299) must be charged at the rate of 0% in the following situations:
 
-- (a) the supplier has entered the goods for export under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and the goods have been exported by the supplier; or
-- (b) the goods have been deemed to be entered for export under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and the goods have been exported by the supplier; or
+- (a) the supplier has entered the goods for export under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) and the goods have been exported by the supplier; or
+- (b) the goods have been deemed to be entered for export under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) and the goods have been exported by the supplier; or
 - (c) the supplier has satisfied the Commissioner that the goods have been exported by the supplier to a place outside New Zealand; or
-- (d) subject to subsection (4), the supplier will enter the goods for export under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in the course of, or as a condition of, making the supply, and will export the goods; or
-- (e) subject to subsection (4), the goods will be deemed to be entered for export under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and will be exported by the supplier in the course of, or as a condition of, making the supply; or
+- (d) subject to subsection (4), the supplier will enter the goods for export under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) in the course of, or as a condition of, making the supply, and will export the goods; or
+- (e) subject to subsection (4), the goods will be deemed to be entered for export under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) and will be exported by the supplier in the course of, or as a condition of, making the supply; or
 - (eb) subject to subsection (4), the goods supplied—
   - (i) are supplied to a recipient who is a non-resident; and
-  - (ii) have been entered for export under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) by the supplier or will be entered for export by the supplier in the course of or as a condition of making the supply; and
+  - (ii) have been entered for export under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) by the supplier or will be entered for export by the supplier in the course of or as a condition of making the supply; and
   - (iii) are exported by the recipient; and
   - (iv) are not intended by the recipient for later importation into New Zealand for use other than in making taxable supplies or exempt supplies, with the absence of such an intention being confirmed by the recipient in a document retained by the supplier; and
   - (v) are not used or altered by the recipient before being exported, except to the extent necessary to prepare the goods for export; and
   - (vi) leave New Zealand under an arrangement agreed by the supplier and the recipient at or before the time of the supply; and
   - (vii) do not leave New Zealand in the possession of a passenger or crew member of an aircraft or ship; or
 - (f) goods that would otherwise have been exported are destroyed, die or cease to exist in circumstances beyond the control of both the supplier and the recipient; or
-- (g) subject to subsection (6), the goods are supplied by a supplier who is licensed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, if—
+- (g) subject to subsection (6), the goods are supplied by a supplier who is licensed under [section 59](../2018/4-customs-and-excise-act-2018.md#DLM7039264) of the Customs and Excise Act 2018, if—
   - (i) the supplier has been licensed by the chief executive of the New Zealand Customs Service to operate a sealed bag system; and
   - (ii) the goods are supplied in accordance with the sealed bag system; and
-  - (iii) the goods are entered, or are deemed to be entered, for export under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
+  - (iii) the goods are entered, or are deemed to be entered, for export under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
 - (h) the goods and services are supplied—
-  - (i) by a supplier who is licensed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and
-  - (ii) within an area licensed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 as a customs controlled area for the processing of persons arriving in or departing from New Zealand; and
+  - (i) by a supplier who is licensed under [section 59](../2018/4-customs-and-excise-act-2018.md#DLM7039264) of the Customs and Excise Act 2018; and
+  - (ii) within an area licensed under [section 59](../2018/4-customs-and-excise-act-2018.md#DLM7039264) of the Customs and Excise Act 2018 as a customs controlled area for the processing of persons arriving in or departing from New Zealand; and
   - (iii) to either—
     - (A) an inbound air traveller; or
     - (B) an outbound air traveller who picks up the goods upon returning to New Zealand; or
@@ -1779,13 +1782,13 @@ amounts received from residents − prizes paid to residents.
 - (k) the goods have been supplied in the course of repairing, renovating, modifying or treating goods to which paragraph (i) or [section 11A(1)(h) or (i)](#DLM83012) applies and the goods supplied—
   - (i) are wrought into, affixed to, attached to or otherwise form part of those other goods; or
   - (ii) are consumable goods that become unusable or worthless as a direct result of being used in the repair, renovation, modification or treatment process; or
-- (ka) the goods are supplied for use on, or the use of, a pleasure craft, being a temporary import within the meaning of [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, that cause or enable the craft to sail, or that ensure the safety of passengers and crew on the craft; or
+- (ka) the goods are supplied for use on, or the use of, a pleasure craft, being a temporary import within the meaning of [section 136](../2018/4-customs-and-excise-act-2018.md#DLM7039403) of the Customs and Excise Act 2018, that cause or enable the craft to sail, or that ensure the safety of passengers and crew on the craft; or
 - (l) the goods supplied are consumable stores intended for use on—
   - (i) an aircraft on a flight, or going, to a destination outside New Zealand; or
   - (ii) a fishing ship outside, or going outside, New Zealand fisheries waters; or
   - (iib) a ship, other than a pleasure craft, carrying consumable stores to a foreign-going ship or to a fishing ship that meets the requirements in subparagraph (ii); or
   - (iii) a foreign-going ship; or
-  - (iv) a pleasure craft that is a temporary import within the meaning of [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 going to a destination outside New Zealand fisheries waters; or
+  - (iv) a pleasure craft that is a temporary import within the meaning of [section 136](../2018/4-customs-and-excise-act-2018.md#DLM7039204) of the Customs and Excise Act 2018 going to a destination outside New Zealand fisheries waters; or
 - (m) the supply to a registered person of a taxable activity, or part of a taxable activity, that is a going concern at the time of the supply, if—
   - (i) the supplier and the recipient agree that the supply is the supply of a going concern, and their agreement is recorded in a document; and
   - (ii) the supplier and the recipient intend that the supply is of a taxable activity, or part of a taxable activity, that is capable of being carried on as a going concern by the recipient; or
@@ -1796,6 +1799,7 @@ amounts received from residents − prizes paid to residents.
 - (o) the goods are supplied to or by the Crown as consideration for a supply—
   - (i) for which there is no payment of a price; and
   - (ii) that is chargeable at the rate of 0% under [section 11A(1)(s) or (t)](#DLM83012); or
+- (oa) the goods are goods referred to in [section 137](../2018/4-customs-and-excise-act-2018.md#DLM7039404) of the Customs and Excise Act 2018; or
 - (p) the goods are—
   - (i) jigs, patterns, templates, dies, punches, and similar machine tools to be used in New Zealand solely to manufacture goods that will be for export from New Zealand; and
   - (ii) supplied to a recipient who is a non-resident, and not a registered person.
@@ -1887,21 +1891,33 @@ amounts received from residents − prizes paid to residents.
 <details><summary>Amendment history</summary>
 
 - Section 11: substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 11(1)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)(d): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)(e): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)(eb): inserted (with effect on 17 May 2007), on 19 December 2007, by [section 273(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(eb)(ii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)(f): amended, on 27 March 2001 (applying on and after 10 October 2000), by [section 63(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86464) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 11(1)(g): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)(g)(iii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)(h)(i): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 11(1)(h)(ii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)(j): substituted, on 3 April 2006 (applying for supplies made on or after 19 May 2005), by [section 288(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370727) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 11(1)(k): amended, on 30 March 2017, by [section 352(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832910) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11(1)(ka): inserted, on 24 October 2001 (applying on and after 24 October 2001), by [section 240(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(1)(ka): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)(l): substituted, on 24 October 2001 (applying on and after 24 October 2001), by [section 240(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116837) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(1)(l): amended (with effect on 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(l)(i): substituted (with effect on 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(l)(ii): substituted (with effect on 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(l)(iib): inserted (with effect on 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(iv): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)(m)(i): replaced, on 2 June 2016, by [section 185(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516239) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(1)(mb): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 10(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(1)(n): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by [section 79(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585529) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11(1)(o): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 10(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(1)(o)(ii): amended, on 1 April 2014, by [section 125](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166124) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 11(1)(oa): inserted, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11(1)(p): inserted, on 1 April 2014, by [section 125](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166124) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 11(1)(p)(ii): amended, on 30 June 2014, by [section 188(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736297) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 11(3B): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -1943,7 +1959,7 @@ amounts received from residents − prizes paid to residents.
 - (c) the services, including ancillary transport activities such as loading, unloading and handling, are the transport of goods from a place in New Zealand to another place in New Zealand to the extent that the services are supplied by the same supplier as part of the supply of services to which paragraph (a)(ii) or (a)(iii) applies; or
 - (cb) the services, including ancillary activities such as loading, unloading, handling and storing, are the transport of household goods from a place in New Zealand to another place in New Zealand, if—
   - (i) the services are supplied to a person who, at the time of the supply, is non-resident and outside New Zealand; and
-  - (ii) the goods are entered for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); and
+  - (ii) the goods are entered for home consumption under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); and
   - (iii) the arrangement for the supply of the services is made before the goods are entered; and
   - (iv) the services are reasonably expected to be completed within the period of 28 days that begins on the date of entry of the goods; or
 - (d) the services are the insuring, or the arranging of the insurance, or the arranging of the transport of passengers or goods to which any one of paragraphs (a) to (cb) applies; or
@@ -1951,7 +1967,7 @@ amounts received from residents − prizes paid to residents.
 - (f) the services are supplied directly in connection with moveable personal property, other than choses in action, situated outside New Zealand when the services are performed; or
 - (g) the services are supplied to overseas postal organisations for the delivery in New Zealand of postal articles mailed outside New Zealand; or
 - (h) the services are supplied directly in connection with goods supplied from outside New Zealand and whose destination is outside New Zealand, including stores for craft, only if the goods are not removed from the ship or aircraft in which they arrived while the ship or aircraft is in New Zealand; or
-- (i) the services are supplied directly in connection with goods referred to in [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; or
+- (i) the services are supplied directly in connection with goods referred to in [section 136](../2018/4-customs-and-excise-act-2018.md#DLM7039403) of the Customs and Excise Act 2018 (including goods referred to in [section 137](../2018/4-customs-and-excise-act-2018.md#DLM7039404) of that Act); or
 - (ib) the services are supplied directly in connection with goods to which [section 11(1)(i)](#DLM82734) applies; or
 - (j) the services—
   - (i) are physically performed outside New Zealand; and
@@ -2034,8 +2050,10 @@ amounts received from residents − prizes paid to residents.
 - Section 11A(1)(b): amended, on 1 June 2004, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 11A(1)(bb): inserted, on 26 March 2003, by [section 156(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187118) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11A(1)(cb): inserted, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by [section 149(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(cb)(ii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11A(1)(d): amended, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by [section 149(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(e): replaced, on 1 April 2017, by [section 353(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section 11A(1)(i): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11A(1)(ib): inserted, on 30 March 2017, by [section 353(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)(j): replaced (with effect on 1 October 2016), on 30 March 2017, by [section 353(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 11A(1)(jb): inserted (with effect on 1 October 2016), on 30 March 2017, by [section 353(3)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832911) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -2160,40 +2178,42 @@ A supply of services that is chargeable with tax under [section 8](#DLM82299) mu
 
 (1) Notwithstanding anything in this Act, a tax to be known as goods and services tax shall be levied, collected, and paid in accordance with the provisions of this section at the rate of 15% on the importation of goods (not being fine metal) into New Zealand, being goods that are—
 
-- (a) entered therein, or delivered, for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); or
-- (b) entered for delivery to a manufacturing area licensed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; or
-- (c) before their entry, or delivery, for home consumption or, as the case may be, entry for delivery to a manufacturing area licensed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, dealt with in breach of any provision of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md),—
+- (a) entered therein, or delivered, for home consumption under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920); or
+- (b) entered for delivery to a manufacturing area licensed under [section 59](../2018/4-customs-and-excise-act-2018.md#DLM7039264) of the Customs and Excise Act 2018; or
+- (c) before their entry, or delivery, for home consumption or, as the case may be, entry for delivery to a manufacturing area licensed under [section 59](../2018/4-customs-and-excise-act-2018.md#DLM7039264) of the Customs and Excise Act 2018, dealt with in breach of any provision of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920),—
 
 by reference to the value of the goods as determined under subsection (2).
 
-(1A) Goods and services tax is not payable under subsection (1) for any goods if the chief executive of the New Zealand Customs Service is satisfied that, at the time of importation or entry for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md),—
+(1A) Goods and services tax is not payable under subsection (1) for any goods if the chief executive of the New Zealand Customs Service is satisfied that, at the time of importation or entry for home consumption under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920),—
 
 - (a) the goods are intended solely for the use of an organisation, visiting force, expedition, or other body approved by the chief executive of the New Zealand Customs Service that may be established or temporarily based in New Zealand under an agreement or arrangement entered into by or on behalf of the Government of New Zealand with the Government of another State, the United Nations, or any other international organisation; or
 - (b) the goods are intended solely for the use of a person temporarily resident in New Zealand for the purpose of serving as a member of any approved organisation, visiting force, expedition, or other body.
 
 (2) For the purposes of subsection (1), the value of goods imported into New Zealand shall be the sum of the following amounts (excluding any tax charged under this Act):
 
-- (a) the amount of the value of the goods determined in accordance with [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (whether or not duty is payable under that Act); and
-- (b) the amounts of duty (if any) and tax (if any) payable on those goods under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), but not including any tax levied or charged under this Act; and
+- (a) the amount of the value of the goods determined in accordance with [Schedule 4](../2018/4-customs-and-excise-act-2018.md#DLM7040081) of the Customs and Excise Act 2018 (whether or not duty is payable under that Act); and
+- (b) the amounts of duty (if any) and tax (if any) payable on those goods under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), but not including any tax levied or charged under this Act; and
 - (c) the amount paid or payable to transport the goods to New Zealand and to insure the goods for such transport, if not already included under paragraph (a); and
 - (d) the amount of levy paid or payable on goods under the [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583).
 
-(3) Subject to this section, tax levied under subsection (1) shall be collected and paid in accordance with the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+(3) Subject to this section, tax levied under subsection (1) shall be collected and paid in accordance with the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 (4) The following provisions shall apply to the collection, payment, and enforcement of goods and services tax levied under subsection (1):
 
-- (a) [sections 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Parts 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) and [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [section 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (except for [sections 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)), [Parts 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; and
-- (b) [section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
+- (a) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), except—
+  - (i) the provisions referred to in paragraphs (b) to (d) of this subsection; and
+  - (ii) [sections 146](../2018/4-customs-and-excise-act-2018.md#DLM7039418), [153](../2018/4-customs-and-excise-act-2018.md#DLM7039427), and [404](../2018/4-customs-and-excise-act-2018.md#DLM7039885); and
+- (b) [sections 151](../2018/4-customs-and-excise-act-2018.md#DLM7039424) and [152](../2018/4-customs-and-excise-act-2018.md#DLM7039425) of the Customs and Excise Act 2018:
 
   provided that this paragraph shall apply only in respect of goods that are imported by the same person as the person who exported them from New Zealand if, at the time of their export from New Zealand, those goods were not—
 
   - (i) a supply of goods charged with tax at the rate of 0% pursuant to [section 11](#DLM82734); or
   - (ii) a supply of goods, made before 1 October 1986, that would have been charged with tax at the rate of 0% pursuant to [section 11](#DLM82734) if the supply of those goods had taken place on 1 October 1986; and
-- (c) [sections 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996:
+- (c) [sections 142 to 145](../2018/4-customs-and-excise-act-2018.md#DLM7039414), [149](../2018/4-customs-and-excise-act-2018.md#DLM7039422), [150](../2018/4-customs-and-excise-act-2018.md#DLM7245102), and [406](../2018/4-customs-and-excise-act-2018.md#DLM7039887) of the Customs and Excise Act 2018:
 
   provided that this paragraph shall not apply to any registered person in respect of goods imported for the purpose of carrying on that person's taxable activity if the person is entitled to make an input tax deduction under [section 20(3)](#DLM83479) in respect of the goods; and
 
-- (d) [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, where—
+- (d) [section 147](../2018/4-customs-and-excise-act-2018.md#DLM7039420) of the Customs and Excise Act 2018, where—
   - (i) the specifications of the imported goods are not in accordance with the specifications of the goods ordered, or the imported goods are faulty; and
   - (ii) the recipient is either not a registered person, or is a registered person but is not entitled to make an input tax deduction under [section 20(3)](#DLM83479) in respect of the imported goods; and
   - (iii) the person who imported the goods exports the goods—
@@ -2204,7 +2224,7 @@ by reference to the value of the goods as determined under subsection (2).
   - (ii) the goods are entitled to be entered duty free under Part 1 of the Tariff (as so defined), but would have been entitled to be entered under any of these reference numbers if the goods had been dutiable under Part 1 of the Tariff (as so defined).
 - (f) *\[Repealed\]*
 
-(5) No liability to goods and services tax shall arise under any provision of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) by virtue of the operation of subsection (3) or subsection (4).
+(5) No liability to goods and services tax shall arise under any provision of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) by virtue of the operation of subsection (3) or subsection (4).
 
 (6) For the purposes of this section—
 
@@ -2215,16 +2235,25 @@ by reference to the value of the goods as determined under subsection (2).
 
 - Section 12: substituted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 12(1): amended, on 20 May 2010 (applying to the importation of goods on or after 1 October 2010), by [section 47(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981087) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 12(1)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 12(1)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 12(1)(c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(1A): inserted, on 27 September 2001, by [section 3](#DLM81823) of the Goods and Services Tax Amendment Act 2001 (2001 No 68).
+- Section 12(1A): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 12(2)(a): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 12(2)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(2)(c): amended, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 12(2)(d): inserted, on 1 January 2013, by [section 103](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
-- Section 12(4)(a): amended, on 10 October 2000 (applying on and after 1 October 1996), by [section 91(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 12(4)(c): amended, on 1 October 1996, by [section 53(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407443) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 12(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 12(4)(a): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 12(4)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 12(4)(c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(4)(c) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 91(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 12(4)(d): amended, on 1 October 1996, by [section 53(2)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407443) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 12(4)(d): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 12(4)(d)(ii): amended, on 21 June 2005, by [section 156](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356093) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 12(4)(e): substituted, on 1 January 2010, by [section 9(6)](../2009/62-tariff-amendment-act-2009.md#DLM2584133) of the Tariff Amendment Act 2009 (2009 No 62).
 - Section 12(4)(f): repealed, on 10 October 2000 (applying on and after 10 October 2000), by [section 91(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71209) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 12(5): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -3372,7 +3401,7 @@ A registered person must, at the end of an adjustment period,—
 
 - (a) before becoming a registered person, a person that is not a unit title body corporate acquires—
   - (i) goods or services on which tax has been charged under [section 8(1)](#DLM82299):
-  - (ii) goods entered by them for home consumption under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) on which tax has been levied under [section 12(1)](#DLM83048):
+  - (ii) goods entered by them for home consumption under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) on which tax has been levied under [section 12(1)](#DLM83048):
   - (iii) secondhand goods—
     - (A) that are supplied to the person by way of sale; and
     - (B) that have always been situated in New Zealand or have had tax levied on them as described in subparagraph (ii); and
@@ -3401,6 +3430,7 @@ A registered person must, at the end of an adjustment period,—
 - Section 21B heading: amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 239(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819791) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 21B(1)(a): replaced (with effect on 1 April 2011), on 2 November 2012, by [section 218(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986024) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 21B(1)(a): amended (with effect on 26 February 2015), on 24 February 2016, by [section 277](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569762) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 21B(1)(a)(ii): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 21B(1)(b): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 239(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819791) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 21B(2): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 132](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166134) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21B(2): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 239(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819791) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -7588,6 +7618,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 7](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24692)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 396–402](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175855)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
