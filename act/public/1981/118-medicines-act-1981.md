@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2018-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 23 October 1981
 
@@ -117,7 +117,7 @@ and includes the normal accessories and equipment of the container, when importe
 - (c) any insect repellant:
 - (d) any dusting powder
 
-**Customs** or **the Customs** has the meaning given to it by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs** or **the Customs** has the meaning given to Customs in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **decision** includes requirement
 
@@ -165,7 +165,7 @@ and includes the normal accessories and equipment of the container, when importe
 - (b) entitled to the possession of any goods; or
 - (c) beneficially interested in any goods—
 
-on or at any time after the importation of those goods and before they have ceased to be subject to the control of the Customs in accordance with the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+on or at any time after the importation of those goods and before they have ceased to be subject to the control of Customs in accordance with the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)
 
 **label**, in relation to a container of a medicine, means any written, pictorial, or other descriptive matter marked on or affixed to the container; and **to label**, **labelled**, and **labelling** have corresponding meanings
 
@@ -298,6 +298,7 @@ and **sale** has a corresponding meaning
 - Section 2(1) **authorised prescriber**: replaced, on 1 July 2014, by [section 4(1)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **controlled drug**: inserted, on 22 October 2003, by [section 3(1)](../2003/84-medicines-amendment-act-no-3-2003.md#DLM217675) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
 - Section 2(1) **Customs** or **the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **Customs** or **the Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **delegated prescriber**: inserted, on 1 July 2014, by [section 4(6)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **delegated prescribing order**: inserted, on 1 July 2014, by [section 4(6)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **delegated prescribing rights**: inserted, on 1 July 2014, by [section 4(6)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
@@ -311,7 +312,7 @@ and **sale** has a corresponding meaning
 - Section 2(1) **ERMA**: repealed, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 2(1) **health services**: inserted, on 15 October 1999, by [section 2(3)](../1999/117-medicines-amendment-act-1999.md#DLM43952) of the Medicines Amendment Act 1999 (1999 No 117).
 - Section 2(1) **hospital**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Section 2(1) **importer**: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **importer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **licensing authority**: substituted, on 18 September 2004, by [section 3(3)](../2003/50-medicines-amendment-act-2003.md#DLM207432) of the Medicines Amendment Act 2003 (2003 No 50).
 - Section 2(1) **medical device**: replaced, on 1 July 2014, by [section 4(3)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **Medical Officer of Health**: amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
@@ -2628,7 +2629,7 @@ and any such order may be made upon and subject to such terms and conditions as 
 
 (9) Every order made by the court under this section shall be final and binding on all parties.
 
-(10) Nothing in this section shall limit or affect the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or any other enactment.
+(10) Nothing in this section shall limit or affect the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) or any other enactment.
 
 1969 No 7 s 22; 1979 No 27 s 49; SR 1964/64 r 20(f)
 
@@ -2636,7 +2637,7 @@ and any such order may be made upon and subject to such terms and conditions as 
 
 - Section 65(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 65(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 65(10): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 65(10): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -2773,22 +2774,22 @@ No prosecutor or witness in any prosecution under this Act shall be compelled to
   - (i) seize and detain the goods; or
   - (ii) order the goods returned by the importer to their place of origin, or some other place outside New Zealand, at the expense of the importer; or
   - (iii) permit the goods to be released subject to such conditions as he may specify, including a condition that a new label be substituted for any label on each or any package comprising part of the consignment:
-- (g) nothing in paragraph (c) or paragraph (d) or paragraph (f)(iii) shall limit or affect the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md).
+- (g) nothing in paragraph (c) or paragraph (d) or paragraph (f)(iii) shall limit or affect the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
 (2) Where an officer seizes any goods under this section, he shall serve notice of his action on the importer of the goods; and, if the goods are still under the control of the Customs, he shall also serve a copy of the notice on the Customs who shall ensure that the goods are not delivered from the control of the Customs without the written consent of the officer.
 
 (3) Where any goods are seized under this section, [section 65](#DLM56056) shall apply with all necessary modifications.
 
-(4) It shall be the duty of all officers of the Customs to assist in carrying out the provisions of this section, and to prevent the introduction into New Zealand of anything contrary to this Act; and for that purpose they may, in respect of anything so introduced or attempted to be introduced, exercise all the powers conferred by the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) in the case of uncustomed or prohibited goods.
+(4) It shall be the duty of all officers of the Customs to assist in carrying out the provisions of this section, and to prevent the introduction into New Zealand of anything contrary to this Act; and for that purpose they may, in respect of anything so introduced or attempted to be introduced, exercise all the powers conferred by the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) in the case of uncustomed or prohibited goods.
 
 1979 No 27 s 57
 
 <details><summary>Amendment history</summary>
 
 - Section 72(1)(b): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 72(1)(g): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 72(1)(g): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 72(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 72(4): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 72(4): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -4316,6 +4317,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
