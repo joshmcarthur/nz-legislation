@@ -9,9 +9,9 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2017-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2017
+**Version as at:** 1 October 2018
 
 **Assent:** 28 April 1989
 
@@ -511,7 +511,7 @@ where that person has voluntarily disclosed the presence of the specimen to the 
 <details><summary>Amendment history</summary>
 
 - Section 28: substituted, on 12 August 1991, by section 3 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
-- Section 28(1): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1440300) of the Immigration Act 2009 (2009 No 51).
+- Section 28(1): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 
 </details>
 
@@ -667,7 +667,7 @@ The Director-General may, after (if necessary) consultation with the appropriate
 
 - (a) a warrant issued under this section; or
 - (b) due evidence of the appointment of the officer as an inspector under the Animals Act 1967, or the Ministry of Agriculture and Fisheries Act 1953, or the [Plants Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/151-plants-act-1970.md); or
-- (c) any evidence that the officer is a Customs officer appointed under the Customs and Excise Act 1996—
+- (c) any evidence that the officer is a Customs officer appointed under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920)—
 
 shall, until the contrary is proved, be sufficient authority for any such officer to do anything authorised by this Part.
 
@@ -678,6 +678,7 @@ shall, until the contrary is proved, be sufficient authority for any such office
 <details><summary>Amendment history</summary>
 
 - Section 36(1): amended, on 12 August 1991, by section 6 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 36(3)(c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 36(3)(c): amended, on 1 October 1996, pursuant to [section 294(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
@@ -774,15 +775,13 @@ may issue a search warrant to every officer named in the warrant.
 
 <a id="DLM146595"></a>
 
-#### 38A Application of Customs and Excise Act 1996
+#### 38A Application of Customs and Excise Act 2018
 
-[Sections 149A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [149C(1) to (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and [161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 shall apply in relation to the importation or exportation of any endangered, threatened, or exploited species as if such endangered, threatened, or exploited species were a prohibited import or prohibited export within the meaning of that Act.
+[Sections 210](../2018/4-customs-and-excise-act-2018.md#DLM7039472), [211](../2018/4-customs-and-excise-act-2018.md#DLM7039474), [214](../2018/4-customs-and-excise-act-2018.md#DLM7039477), [251](../2018/4-customs-and-excise-act-2018.md#DLM7039552), and [252](../2018/4-customs-and-excise-act-2018.md#DLM7039555) of the Customs and Excise Act 2018 apply in relation to the importation or exportation of any endangered, threatened, or exploited species as if the endangered, threatened, or exploited species were a prohibited import or prohibited export within the meaning of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 38A: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 38A: amended, on 1 October 2012, by [section 303(6)](../2012/24-search-and-surveillance-act-2012.md#DLM2137084) of the Search and Surveillance Act 2012 (2012 No 24).
-- Section 38A: amended (with effect on 9 October 2002), on 2 July 2004, by [section 47(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 38A: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -819,7 +818,7 @@ provided that the owner or the person entitled to the possession of the items se
 
 (6) For the purposes of subsection (1),—
 
-**Customs controlled area** has the meaning given to it in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
+**Customs controlled area** has the meaning given to it in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **transitional facility** has the meaning given to it in [section 2(1)](../1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993.
 
@@ -827,6 +826,7 @@ provided that the owner or the person entitled to the possession of the items se
 
 - Section 39(1): amended, on 20 September 2007, by [section 4(1)](../2007/85-trade-in-endangered-species-amendment-act-2007.md#DLM968600) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).
 - Section 39(6): added, on 20 September 2007, by [section 4(2)](../2007/85-trade-in-endangered-species-amendment-act-2007.md#DLM968600) of the Trade in Endangered Species Amendment Act 2007 (2007 No 85).
+- Section 39(6) **Customs controlled area**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -2944,6 +2944,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 [Trade in Endangered Species Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/22-trade-in-endangered-species-order-2017.md) (LI 2017/22)
 
 [Trade in Endangered Species Amendment Act 2015](../2015/38-trade-in-endangered-species-amendment-act-2015.md#DLM6404931) (2015 No 38)
@@ -2952,15 +2954,13 @@ Search and Surveillance Act 2012 (2012 No 24): [section 303](../2012/24-search-a
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
-Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1440300)
+Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
 Trade in Endangered Species Amendment Act 2007 (2007 No 85)
 
 Trade in Endangered Species Amendment Act 2005 (2005 No 71)
-
-Customs and Excise Amendment Act 2004 (2004 No 55): [section 47(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md)
 
 Trade in Endangered Species Amendment Act 1999 (1999 No 50)
 
