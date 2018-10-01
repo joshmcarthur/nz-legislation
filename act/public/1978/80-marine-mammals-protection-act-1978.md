@@ -9,9 +9,9 @@ assent: "1978-10-19"
 
 # Marine Mammals Protection Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 October 2018
 
 **Assent:** 20 October 1978
 
@@ -350,7 +350,7 @@ without first obtaining a permit to do so from the Minister or from any person o
 
 (2) Subject to [section 5(3)](#DLM25326) and to any regulations made under [section 28](#DLM25382), no person shall import into New Zealand or export from New Zealand any marine mammal or marine mammal product except pursuant to a permit issued under this Act.
 
-(3) Nothing in subsection (2) shall apply with respect to any whale product the subject of an order made under [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) or [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+(3) Nothing in subsection (2) shall apply with respect to any whale product the subject of an order made under [section 96](../2018/4-customs-and-excise-act-2018.md#DLM7039309) of the Customs and Excise Act 2018.
 
 (4) *\[Repealed\]*
 
@@ -365,7 +365,7 @@ without first obtaining a permit to do so from the Minister or from any person o
 - Section 4 heading: substituted, on 25 November 1994, by section 3 of the Marine Mammals Protection Act Amendment 1994 (1994 No 111).
 - Section 4(1): substituted, on 25 May 1995, by section 3(1) of the Marine Mammals Protection Amendment Act 1994 (1994 No 111).
 - Section 4(1A): inserted, on 25 November 1994, by section 3(1) of the Marine Mammals Protection Act Amendment 1994 (1994 No 111).
-- Section 4(3): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 4(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(4): repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 4(5)(a): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 4(5)(b): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -993,6 +993,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
 [Marine Mammals Protection Amendment Act 2015](../2015/24-marine-mammals-protection-amendment-act-2015.md#DLM6413200) (2015 No 24)
 
 Conservation (Natural Heritage Protection) Act 2013 (2013 No 89): [Part 6](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469533)
@@ -1010,8 +1012,6 @@ Animal Welfare Act 1999 (1999 No 142): [section 194](../1999/142-animal-welfare-
 Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67): [section 36](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427273)
 
 Fisheries Act 1996 (1996 No 88): [sections 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971), [316(1)](../1996/88-fisheries-act-1996.md#DLM399975)
-
-Customs and Excise Act 1996 (1996 No 27): [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
 Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): [section 6(1)(a)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838)
 
