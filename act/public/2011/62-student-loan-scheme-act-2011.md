@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2018-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 29 August 2011
 
@@ -4780,7 +4780,7 @@ A loan contract entered into by a borrower (whether before or after the commence
 
 - (a) verify whether borrowers are New Zealand-based or overseas-based; and
 - (b) verify whether borrowers are New Zealand residents; and
-- (c) locate, when they enter or leave New Zealand, borrowers who are in **serious default** (within the meaning of [section 280G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) in relation to student loans.
+- (c) locate, when they enter or leave New Zealand, borrowers who are in **serious default** (within the meaning of [section 306](../2018/4-customs-and-excise-act-2018.md#DLM7039692) of the Customs and Excise Act 2018) in relation to student loans.
 
 (2) For the purpose of this section, the Commissioner may provide to the chief executive of the New Zealand Customs Service any of the following information that is held by the Inland Revenue Department:
 
@@ -4801,6 +4801,7 @@ A loan contract entered into by a borrower (whether before or after the commence
 <details><summary>Amendment history</summary>
 
 - Section 208(1): replaced, on 30 March 2013, by [section 37](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683007) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 208(1)(c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
 
@@ -4808,9 +4809,15 @@ A loan contract entered into by a borrower (whether before or after the commence
 
 #### 209 Power of Commissioner to access arrival or departure information
 
-In accordance with, and for the purpose set out in, [section 280I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, the Commissioner may access any information-recording system used by the New Zealand Customs Service to store arrival or departure information.
+In accordance with, and for the purpose set out in, [section 312](../2018/4-customs-and-excise-act-2018.md#DLM7039731) of the Customs and Excise Act 2018, the Commissioner may access any information-recording system used by the New Zealand Customs Service to store arrival or departure information.
 
 1992 No 141 [s 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 209: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM6847758"></a>
 
@@ -6643,6 +6650,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 391–395](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175850)
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [sections 379–381](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030642)
 
