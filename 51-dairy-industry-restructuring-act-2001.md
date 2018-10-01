@@ -9,9 +9,9 @@ assent: "2001-09-26"
 
 # Dairy Industry Restructuring Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2018-02-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/51-dairy-industry-restructuring-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/51/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 February 2018
+**Version as at:** 1 October 2018
 
 **Assent:** 26 September 2001
 
@@ -796,7 +796,13 @@ This Act binds the Crown.
 
 (1) The Board may not transfer, sub-license, or otherwise dispose of an initial licence in respect of a designated market to any other person.
 
-(2) In order to comply with the restriction on transfer in subsection (1) and for the purposes of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), the Board must own any dairy products which it exports to designated markets.
+(2) In order to comply with the restriction on transfer in subsection (1) and for the purposes of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), the Board must own any dairy products which it exports to designated markets.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 ### Transferring export licences
 
@@ -1126,13 +1132,17 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 <a id="DLM108996"></a>
 
-#### 30 Customs and Excise Act 1996 to apply to prohibited exports
+#### 30 Customs and Excise Act 2018 to apply to prohibited exports
 
-(1) All the provisions of the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), and any regulations made under that Act, that apply to prohibited exports apply to the export of any dairy products in contravention of this Act in all respects as if the export of those dairy products were prohibited under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
+(1) All the provisions of the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), and any regulations made under that Act, that apply to prohibited exports apply to the export of any dairy products in contravention of this Act as if the export of the dairy products were prohibited under [subpart 4](../2018/4-customs-and-excise-act-2018.md#DLM7039307) of Part 3 of the Customs and Excise Act 2018.
 
-(2) The penalty for an offence against [section 209(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 is a fine not exceeding $200,000 if the offence is in respect of the export of any dairy products in contravention of this Act.
+(2) The penalty for an offence against [section 388(1)(b)](../2018/4-customs-and-excise-act-2018.md#DLM7039857) of the Customs and Excise Act 2018 is a fine not exceeding $200,000 if the offence is in respect of the export of any dairy products in contravention of this Act.
 
-1999 No 97 s 27
+<details><summary>Amendment history</summary>
+
+- Section 30: replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM108997"></a>
 
@@ -1167,9 +1177,15 @@ For the purpose of determining and monitoring compliance with the rules set out 
 
 (1) In any proceedings for an offence under [section 31](#DLM108997), it is not necessary for the prosecution to prove that the defendant intended to commit the offence.
 
-(2) This section does not limit [section 239(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 if proceedings are taken for an offence under that Act.
+(2) This section does not limit [section 429(4)](../2018/4-customs-and-excise-act-2018.md#DLM7039929) of the Customs and Excise Act 2018 if proceedings are taken for an offence under that Act.
 
 1996 No 88 [s 240](../1996/88-fisheries-act-1996.md#DLM398692); 1999 No 97 s 29
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM108999"></a>
 
@@ -1328,7 +1344,7 @@ The Crown is not liable to any person for—
 
 #### 42 Disclosure of information
 
-(1) The chief executive (or any officer of his or her Ministry authorised in that behalf) and the Comptroller of Customs (or any officer of Customs authorised in that behalf) may, for the purpose of the administration of this Act or the Dairy Industry Act 1952 or the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), disclose to each other, on request, information on exporters of dairy products and dairy products exported or proposed to be exported.
+(1) The chief executive (or any officer of his or her Ministry authorised in that behalf) and the Comptroller of Customs (or any officer of Customs authorised in that behalf) may, for the purpose of the administration of this Act or the Dairy Industry Act 1952 or the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), disclose to each other, on request, information on exporters of dairy products and dairy products exported or proposed to be exported.
 
 (2) Information obtained under subsection (1) must not be disclosed except—
 
@@ -1336,6 +1352,12 @@ The Crown is not liable to any person for—
 - (b) for the purpose of any proceedings that have been commenced or that are reasonably in contemplation and that are connected with a matter in relation to which those persons perform their duties.
 
 (3) No obligation as to secrecy or other restriction on the disclosure of information imposed by any enactment or otherwise prevents a disclosure under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+
+</details>
 
 <a id="DLM109111"></a>
 
@@ -5206,6 +5228,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 [Dairy Industry Restructuring Amendment Act 2018](../2018/2-dairy-industry-restructuring-amendment-act-2018.md#DLM7518502) (2018 No 2)
 
