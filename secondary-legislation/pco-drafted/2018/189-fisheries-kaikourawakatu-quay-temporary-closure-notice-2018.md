@@ -1,0 +1,72 @@
+---
+title: "Fisheries (Kaikōura–Wakatu Quay Temporary Closure) Notice 2018"
+work: "secondary-legislation/pco-drafted/2018/189"
+number: "LI 2018/189"
+made: "2018-10-02"
+gazetted: "2018-10-05"
+---
+
+<a id="LMS91907"></a>
+
+# Fisheries (Kaikōura–Wakatu Quay Temporary Closure) Notice 2018
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/189-fisheries-kaikourawakatu-quay-temporary-closure-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/189-fisheries-kaikourawakatu-quay-temporary-closure-notice-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/189-fisheries-kaikourawakatu-quay-temporary-closure-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/189/en/2018-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Pursuant to [section 186B](../../../act/public/1996/88-fisheries-act-1996.md#DLM397977) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), the Director-General of the Ministry for Primary Industries, after complying with the requirements of that section, gives the following notice.
+
+**Notice**
+
+<a id="LMS91910"></a>
+
+#### 1 Title
+
+This notice is the Fisheries (Kaikōura–Wakatu Quay Temporary Closure) Notice 2018.
+
+<a id="LMS91911"></a>
+
+#### 2 Commencement
+
+This notice comes into force on 9 November 2018.
+
+<a id="LMS91912"></a>
+
+#### 3 Revocation of this notice
+
+This notice is revoked on the close of 31 July 2019.
+
+2019-08-01
+
+[Fisheries (Kaikōura–Wakatu Quay Temporary Closure) Notice 2018](#LMS91907)
+
+<a id="LMS91914"></a>
+
+#### 4 Area closed for taking of fish, aquatic life, or seaweed
+
+(1) A person must not take any species of fish, aquatic life, or seaweed from the Kaikōura–Wakatu Quay closure area.
+
+(2) In this clause, **Kaikōura–Wakatu Quay closure area** means all those South Island fisheries waters enclosed by a line—
+
+- (a) commencing at a point at the North Wharf (at 42°24.79′S and 173°42.19′E); then
+- (b) proceeding in a straight line in a north-easterly direction to a point at Nine Pin Rock (at 42°24.54′S and 173°42.32′E); then
+- (c) proceeding in a straight line in a south-easterly direction to a point at St Kilda Rocks (at 42°24.80′S and 173°42.80′E); then
+- (d) proceeding in a straight line in a south-westerly direction to a point at 42°25.01′S and 173°42.57′E; then
+- (e) proceeding in a straight line in a westerly direction to a point on the coast (at 42°25.02′S and 173°42.50′E); then
+- (f) proceeding in a north-westerly direction along the mean high-water springs mark of the coast of the South Island to the point of commencement.
+
+Dated at Wellington this 2nd day of October 2018.
+
+Dave Scranney,<br>for Director-General of the Ministry for Primary Industries.
+
+<a id="LMS91916"></a>
+
+## Explanatory note
+
+**This note is not part of the notice, but is intended to indicate its general effect.**
+
+This notice prohibits the taking of any species of fish, aquatic life, or seaweed from the Kaikōura–Wakatu Quay closure area. This notice comes into force on 9 November 2018 and is revoked on 31 July 2019.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 5 October 2018.
+
+This notice is administered by the Ministry for Primary Industries.
