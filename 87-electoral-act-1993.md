@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2018-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 4 October 2018
 
 **Assent:** 17 August 1993
 
@@ -1957,6 +1957,7 @@ he or she shall, on the date on which his or her election is so given to his or 
 - (e) if he or she becomes a public servant; or
 - (ea) if he or she is appointed as a Returning Officer, a Registrar of Electors, or a Deputy Registrar of Electors; or
 - (f) if he or she resigns his or her seat by signing a written notice that is addressed and delivered to the Speaker; or
+- (fa) if, under [section 55A](#LMS110142), he or she ceases to be a parliamentary member of the political party for which he or she was elected; or
 - (g) if on an election petition the High Court or Court of Appeal declares his or her election void; or
 - (h) if he or she dies; or
 - (i) if he or she becomes mentally disordered, as provided in [section 56](#DLM308554).
@@ -1975,6 +1976,7 @@ he or she shall, on the date on which his or her election is so given to his or 
 - Section 55(1)(ea): inserted, on 1 October 2010, by [section 13](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469757) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 55(1)(ea): amended, on 21 March 2017, by [section 16](../2017/9-electoral-amendment-act-2017.md#DLM6963374) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 55(1)(f): substituted, on 28 February 2002, by [section 9(1)](../2002/1-electoral-amendment-act-2002.md#DLM130214) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 55(1)(fa): inserted, on 4 October 2018, by [section 4](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7478604) of the Electoral (Integrity) Amendment Act 2018 (2018 No 39).
 - Section 55(1)(j): repealed, on 28 February 2002, by [section 9(2)](../2002/1-electoral-amendment-act-2002.md#DLM130214) of the Electoral Amendment Act 2002 (2002 No 1).
 
 </details>
@@ -1993,6 +1995,117 @@ Despite [section 55(1)(b) and (c)](#DLM308531), the seat of a member of Parliame
 <details><summary>Amendment history</summary>
 
 - Section 55AA: inserted, on 18 September 2005, by [section 6](../2004/99-electoral-amendment-act-2004.md#DLM322667) of the Electoral Amendment Act 2004 (2004 No 99).
+
+</details>
+
+<a id="LMS106819"></a>
+
+#### 55AAB Purpose of sections 55A to 55E
+
+The purpose of [sections 55A to 55E](#DLM308538) is to—
+
+- (a) enhance public confidence in the integrity of the electoral system; and
+- (b) enhance the maintenance of the proportionality of political party representation in Parliament as determined by electors.
+
+<details><summary>Amendment history</summary>
+
+- Section 55AAB: inserted, on 4 October 2018, by [section 5](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7478605) of the Electoral (Integrity) Amendment Act 2018 (2018 No 39).
+
+</details>
+
+<a id="LMS110142"></a>
+
+#### 55A Member of Parliament ceasing to be parliamentary member of political party
+
+(1) This section applies to every member of Parliament, except a member elected as an independent.
+
+(2) The seat of a member of Parliament to whom this section applies becomes vacant if the member of Parliament ceases to be a parliamentary member of the political party for which the member of Parliament was elected.
+
+(3) For the purposes of subsection (2), a member of Parliament ceases to be a parliamentary member of the political party for which the member of Parliament was elected only if—
+
+- (a) the member of Parliament delivers to the Speaker a written notice that complies with [section 55B](#LMS110148); or
+- (b) the parliamentary leader of the political party for which the member of Parliament was elected delivers to the Speaker a written notice that complies with [section 55C](#LMS110149).
+
+<details><summary>Amendment history</summary>
+
+- Section 55A: inserted, on 4 October 2018, by [section 5](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7478605) of the Electoral (Integrity) Amendment Act 2018 (2018 No 39).
+
+</details>
+
+<a id="LMS110148"></a>
+
+#### 55B Notice from member of Parliament
+
+A written notice under [section 55A(3)(a)](#LMS110142) must—
+
+- (a) be signed by the member of Parliament by whom it is given; and
+- (b) be addressed to the Speaker; and
+- (c) notify the Speaker that the member of Parliament—
+  - (i) has resigned from the parliamentary membership of the political party for which the member of Parliament was elected; or
+  - (ii) wishes to be recognised for parliamentary purposes as either an independent member of Parliament or a member of another political party.
+
+<details><summary>Amendment history</summary>
+
+- Section 55B: inserted, on 4 October 2018, by [section 5](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7478605) of the Electoral (Integrity) Amendment Act 2018 (2018 No 39).
+
+</details>
+
+<a id="LMS110149"></a>
+
+#### 55C Notice from parliamentary leader of political party
+
+A written notice under [section 55A(3)(b)](#LMS110142) must—
+
+- (a) be signed by the parliamentary leader of the political party for which the member of Parliament who is the subject of the notice was elected; and
+- (b) be addressed to the Speaker; and
+- (c) be accompanied by a statement that complies with [section 55D](#LMS110150).
+
+<details><summary>Amendment history</summary>
+
+- Section 55C: inserted, on 4 October 2018, by [section 5](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7478605) of the Electoral (Integrity) Amendment Act 2018 (2018 No 39).
+
+</details>
+
+<a id="LMS110150"></a>
+
+#### 55D Form of statement to be made by parliamentary leader
+
+The statement referred to in [section 55C(c)](#LMS110149) must be in writing and signed by the parliamentary leader concerned, and must—
+
+- (a) state that the parliamentary leader reasonably believes that the member of Parliament concerned has acted in a way that has distorted, and is likely to continue to distort, the proportionality of political party representation in Parliament as determined at the last general election; and
+- (b) state that the parliamentary leader has delivered to the member of Parliament concerned written notice—
+  - (i) informing the member that the parliamentary leader considers that paragraph (a) applies to the member and the reasons for that opinion; and
+  - (ii) advising the member that he or she has 21 working days from the date of receiving the notice to respond to the matters raised in the notice by notice in writing addressed to the parliamentary leader; and
+- (c) state that, after consideration of the conduct of the member and his or her response (if any) by the parliamentary members of the political party for which the member was elected, the parliamentary leader of that party confirms that at least two-thirds of the parliamentary members of that party agree that written notice should be given by the parliamentary leader under [section 55A(3)(b)](#LMS110142); and
+- (d) state either—
+  - (i) that all other requirements imposed by the rules of the political party for which the member of Parliament was elected relating to the giving of a notice under [section 55A(3)(b)](#LMS110142) have been satisfied; or
+  - (ii) that there are no other requirements imposed by the rules of the political party for which the member of Parliament was elected relating to the giving of a notice under [section 55A(3)(b)](#LMS110142) to be satisfied.
+
+<details><summary>Amendment history</summary>
+
+- Section 55D: inserted, on 4 October 2018, by [section 5](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7478605) of the Electoral (Integrity) Amendment Act 2018 (2018 No 39).
+
+</details>
+
+<a id="LMS110155"></a>
+
+#### 55E Definitions
+
+For the purposes of [sections 55A to 55D](#LMS110142), unless the context otherwise requires,—
+
+**parliamentary leader**, in relation to a political party, means—
+
+- (a) the member of Parliament recognised for the time being as the parliamentary leader of the political party by the majority of parliamentary members of that party; or
+- (b) the member of Parliament for the time being acting as the parliamentary leader of that party
+
+**political party for which the member of Parliament was elected** means,—
+
+- (a) in the case of a member elected to represent an electoral district, the political party that nominated the member as a constituency candidate; and
+- (b) in the case of a member of Parliament elected from a party list submitted under [section 127](#DLM309429), or declared to be elected under [section 137(4)](#DLM309474) to supply a vacancy, the political party on whose list the member’s name appeared.
+
+<details><summary>Amendment history</summary>
+
+- Section 55E: inserted, on 4 October 2018, by [section 5](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7478605) of the Electoral (Integrity) Amendment Act 2018 (2018 No 39).
 
 </details>
 
@@ -5374,13 +5487,13 @@ Notwithstanding anything in [section 129](#DLM309454), no writ shall be issued f
 
 #### 133 No writ to issue pending election petition
 
-If after a petition has been presented against the return of any member representing an electoral district his or her seat becomes vacant on any of the grounds mentioned in [section 55](#DLM308531), no writ to fill the vacancy shall be issued until after the petition has been disposed of, and not then if the court determines that that member was not duly elected or returned and that some other person was duly elected or returned.
+If after a petition has been presented against the return of any member representing an electoral district his or her seat becomes vacant on any of the grounds mentioned in [section 55](#DLM308531) or [55A](#LMS110142), no writ to fill the vacancy shall be issued until after the petition has been disposed of, and not then if the court determines that that member was not duly elected or returned and that some other person was duly elected or returned.
 
 1956 No 107 s 75
 
 <details><summary>Amendment history</summary>
 
-- Section 133: amended, on 18 September 2005, by section 3 of the Electoral (Integrity) Amendment Act 2001 (2001 No 105).
+- Section 133: amended, on 4 October 2018, by [section 6](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7514012) of the Electoral (Integrity) Amendment Act 2018 (2018 No 39).
 
 </details>
 
@@ -14496,6 +14609,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electoral (Integrity) Amendment Act 2018](../2018/39-electoral-integrity-amendment-act-2018.md#DLM7514001) (2018 No 39)
 
 Statutes Amendment Act 2018 (2018 No 27): [section 40](../2018/27-statutes-amendment-act-2018.md#DLM7227104)
 
