@@ -1,5 +1,5 @@
 ---
-title: "Fisheries (Notification of Tangata Tiaki/Kaitiaki for Mangamaunu, Oaro, and Te Waha o te Marangai Mātaitai) Notice 2014"
+title: "Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mangamaunu and Te Waha o te Marangai Mātaitai) Notice 2014"
 work: "secondary-legislation/pco-drafted/2014/311"
 number: "LI 2014/311"
 made: "2014-09-16"
@@ -8,11 +8,21 @@ gazetted: "2014-09-18"
 
 <a id="DLM6264400"></a>
 
-# Fisheries (Notification of Tangata Tiaki/Kaitiaki for Mangamaunu, Oaro, and Te Waha o te Marangai Mātaitai) Notice 2014
+# Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mangamaunu and Te Waha o te Marangai Mātaitai) Notice 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/311-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-oaro-and-te.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/311-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-oaro-and-te.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/311-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-oaro-and-te.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/311/en/2014-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/311-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-oaro-and-te.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/311-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-oaro-and-te.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/311-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-oaro-and-te.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/311/en/2018-10-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [regulation 22(1)(c)](../1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297645) of the Fisheries (South Island Customary Fishing) Regulations 1999, the Director-General of the Ministry for Primary Industries gives the following notice.
+**Version as at:** 10 October 2018
+
+**Former title:** Fisheries (Notification of Tangata Tiaki/Kaitiaki for Mangamaunu, Oaro, and Te Waha o te Marangai Mātaitai) Notice 2014
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Ministry for Primary Industries.
+
+Pursuant to [regulation 22(1)(c)](../1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297645) of the [Fisheries (South Island Customary Fishing) Regulations 1999](../1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM296892), the Director-General of the Ministry for Primary Industries gives the following notice.
 
 **Notice**
 
@@ -20,7 +30,13 @@ Pursuant to [regulation 22(1)(c)](../1999/342-fisheries-south-island-customary-f
 
 #### 1 Title
 
-This notice is the Fisheries (Notification of Tangata Tiaki/Kaitiaki for Mangamaunu, Oaro, and Te Waha o te Marangai Mātaitai) Notice 2014.
+This notice is the Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mangamaunu and Te Waha o te Marangai Mātaitai) Notice 2014.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1: replaced, on 10 October 2018, by [clause 5](../2018/164-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-and-te-waha-o.md#LMS71396) of the Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mangamaunu and Te Waha o te Marangai Mātaitai) Amendment Notice 2018 (LI 2018/164).
+
+</details>
 
 <a id="DLM6264405"></a>
 
@@ -36,15 +52,19 @@ In this notice, unless the context otherwise requires,—
 
 **Mangamaunu Mātaitai** means the area described in [clause 1](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851265) of Schedule 4 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014
 
-**Oaro Mātaitai** means the area described in [clause 2](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851268) of Schedule 4 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014
-
 **Te Waha o te Marangai Mātaitai** means the area described in [clause 3](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851271) of Schedule 4 of the Kaikōura (Te Tai o Marokura) Marine Management Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **Oaro Mātaitai**: revoked, on 10 October 2018, by [clause 6](../2018/164-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-and-te-waha-o.md#LMS71398) of the Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mangamaunu and Te Waha o te Marangai Mātaitai) Amendment Notice 2018 (LI 2018/164).
+
+</details>
 
 <a id="DLM6264413"></a>
 
-#### 4 Notification of appointment of Tangata Tiaki/Kaitiaki
+#### 4 Notification of appointment of Tāngata Tiaki/Kaitiaki
 
-(1) The Minister for Primary Industries has appointed the following Tangata Tiaki/Kaitiaki for the Mangamaunu Mātaitai, Oaro Mātaitai, and Te Waha o te Marangai Mātaitai:
+(1) The Minister for Primary Industries has appointed the following Tāngata Tiaki/Kaitiaki for the Mangamaunu Mātaitai and Te Waha o te Marangai Mātaitai:
 
 - (a) Brett Cowan:
 - (b) Sharon Hillier:
@@ -64,22 +84,35 @@ In this notice, unless the context otherwise requires,—
 - (a) took effect on 21 August 2014; and
 - (b) expire at the close of 20 August 2019.
 
+<details><summary>Amendment history</summary>
+
+- Clause 4 heading: amended, on 10 October 2018, by [clause 7(1)](../2018/164-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-and-te-waha-o.md#LMS71399) of the Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mangamaunu and Te Waha o te Marangai Mātaitai) Amendment Notice 2018 (LI 2018/164).
+- Clause 4(1): amended, on 10 October 2018, by [clause 7(2)](../2018/164-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-and-te-waha-o.md#LMS71399) of the Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mangamaunu and Te Waha o te Marangai Mātaitai) Amendment Notice 2018 (LI 2018/164).
+
+</details>
+
 Dated at Wellington this 16th day of September 2014.
 
 Dave Turner,<br>for Director-General, Ministry for Primary Industries.
-
-<a id="DLM6264415"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice, which comes into force on the day after the date of its notification in the *Gazette*, is made under [regulation 22(1)(c)](../1999/342-fisheries-south-island-customary-fishing-regulations-1999.md#DLM297645) of the Fisheries (South Island Customary Fishing) Regulations 1999. This notice names 12 Tangata Tiaki/Kaitiaki who were appointed for 3 mātaitai reserves declared under the [Kaikōura (Te Tai o Marokura) Marine Management Act 2014](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851200).
-
-A Tangata Tiaki/Kaitiaki may authorise any individual to take fish, aquatic life, or seaweed managed under the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191) for customary food-gathering purposes from within the whole or any part of the reserves.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 September 2014.
 
-This notice is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mangamaunu and Te Waha o te Marangai Mātaitai) Notice 2014 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mangamaunu and Te Waha o te Marangai Mātaitai) Amendment Notice 2018](../2018/164-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-and-te-waha-o.md#LMS71388) (LI 2018/164)
