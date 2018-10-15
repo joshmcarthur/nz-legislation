@@ -10,7 +10,7 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2018-10-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2018-10-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -5860,7 +5860,7 @@ The following regulations are revoked:
 - (12) [Social Security (Income and Cash Assets Exemptions) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) (SR 2011/287):
 - (13) [Social Security (Jobseeker Support—Medical Examinations) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/259-social-security-sickness-benefitmedical-examinations-regulations-2010.md) (SR 2010/259):
 - (14) [Social Security (Monetary Benefits) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md) (SR 2007/229):
-- (15) [Social Security (Overseas Pension Deduction) Regulations 2103](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/463-social-security-overseas-pension-deduction-regulations-2013.md) (SR 2013/463):
+- (15) [Social Security (Overseas Pension Deduction) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/463-social-security-overseas-pension-deduction-regulations-2013.md) (SR 2013/463):
 - (16) [Social Security (Participation Allowance) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/268-social-security-participation-allowance-regulations-1998.md) (SR 1998/268):
 - (17) [Social Security (Period of Income Assessment) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/128-social-security-period-of-income-assessment-regulations-1996.md) (SR 1996/128):
 - (18) [Social Security (Pre-benefit Activities) Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/269-social-security-pre-benefit-activities-regulations-2012.md) (SR 2012/269):
@@ -6175,7 +6175,7 @@ In this schedule, unless the context otherwise requires,—
 
 **predecessor in title**, in relation to a DHB, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993.
 
-2011/287 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md)
+SR 2011/287 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md)
 
 <a id="LMS97019"></a>
 
