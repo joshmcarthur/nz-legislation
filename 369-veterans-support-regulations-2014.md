@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2018-06-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2018-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 June 2018
+**Version as at:** 18 October 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the New Zealand Defence Force.
 
-Pursuant to [sections 7](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537730), [20](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5959333), [21](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639029), [22](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537944), [31](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639034), [47](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537950), [56](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537958), [66](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537976), [72](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537979), [76](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537980), [81](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537983), [145](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5643936), [148](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618935), [151](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209611), [153](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618938), [154](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618939), [169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031), [174](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538032), [229](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5559128), [247](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538070), [254](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538080), [265](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5551225), [266](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209617), and [269](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5600005) of the [Veterans’ Support Act 2014](#DLM6316600), His Excellency the Governor-General makes the following regulations, acting—
+Pursuant to [sections 7](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537730), [20](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5959333), [21](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639029), [22](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537944), [31](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639034), [47](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537950), [56](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537958), [66](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537976), [72](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537979), [76](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537980), [81](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537983), [145](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5643936), [148](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618935), [151](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209611), [153](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618938), [154](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5618939), [169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031), [174](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538032), [229](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5559128), [247](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538070), [254](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538080), [265](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5551225), [266](../../../act/public/2014/56-veterans-support-act-2014.md#DLM6209617), and [269](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5600005) of the [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) in relation to [regulations 9 to 15](#DLM6316616) and [17](#DLM6316632), on the recommendation of the Minister of Veterans’ Affairs given in accordance with [sections 20](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5959333), [21](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5639029), [22](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537944), and [269](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5600005) of that Act.
@@ -1579,7 +1579,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | benign neoplasm of the eye and adnexa | 41/2016 | 42/2016 |
 | benign paroxysmal positional vertigo | 56/2017 | 57/2017 |
 | benign prostatic hyperplasia | 17/2016 | 18/2016 |
-| bipolar disorder | 27/2009 | 28/2009 |
+| bipolar disorder | 53/2018 | 54/2018 |
 | blepharitis | 63/2010 | 64/2010 |
 | bronchiectasis | 30/2017 | 31/2017 |
 | bronchiolitis obliterans organising pneumonia | 62/2009 | 63/2009 |
@@ -1588,6 +1588,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | cardiomyopathy | 85/2015 | 86/2015 |
 | carotid arterial disease | 37/2012 | 38/2012 |
 | carpal tunnel syndrome | 7/2013 | 8/2013 |
+| central serous chorioretinopathy | 45/2018 | 46/2018 |
 | cerebral meningioma | 1/2018 | 2/2018 |
 | cerebrovascular accident | 65/2015 | 66/2015 |
 | cervical spondylosis | 66/2014 | 67/2014 |
@@ -1609,7 +1610,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | chronic venous insufficiency of the lower limb | 29/2012 | 30/2012 |
 | cirrhosis of the liver | 1/2017 | 2/2017 |
 | clonorchiasis | 47/2016 | 48/2016 |
-| cluster headache | 20/2010 | 21/2010 |
+| cluster headache | 57/2018 | 58/2018 |
 | coeliac disease | 1/2011 | 2/2011 |
 | colorectal adenoma | 35/2013 | 36/2013 |
 | complex regional pain syndrome | 97/2016 | 98/2016 |
@@ -1617,7 +1618,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | conductive hearing loss | 7/2011 | 8/2011 |
 | conjunctivitis | 1/2012 | 2/2012 |
 | Creutzfeldt-Jakob disease | 76/2014 | 77/2014 |
-| Cushing's syndrome | 33/2009 | 34/2009 |
+| Cushing syndrome | 43/2018 | 44/2018 |
 | cut, stab, abrasion and laceration | 53/2016 | 54/2016 |
 | decompression sickness | 13/2015 | 14/2015 |
 | deep vein thrombosis | 54/2012 | 55/2012 |
@@ -1635,7 +1636,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | Dupuytren's disease | 57/2010 | 58/2010 |
 | dysbaric osteonecrosis | 17/2015 | 18/2015 |
 | eating disorder | 13/2016 | 14/2016 |
-| electrical injury | 31/2009 | 32/2009 |
+| electrical injury | 41/2018 | 42/2018 |
 | endometriosis | 41/2012 | 42/2012 |
 | epicondylitis | 7/2015 | 8/2015 |
 | epilepsy | 75/2013 | 76/2013 |
@@ -1676,7 +1677,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | hepatitis D | 11/2017 | 12/2017 |
 | hepatitis E | 112/2015 | 113/2015 |
 | hereditary spherocytosis | 67/2015 | 68/2015 |
-| herpes simplex | 3/2010 | 4/2010 |
+| herpes simplex | 39/2018 | 40/2018 |
 | herpes zoster | 47/2015 | 48/2015 |
 | hiatus hernia | 68/2014 | 69/2014 |
 | Hodgkin's lymphoma | 35/2014 | 36/2014 |
@@ -1704,14 +1705,15 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | ischaemic heart disease | 1/2016 | 2/2016 |
 | joint instability | 32/2010 | 33/2010 |
 | Kaposi's sarcoma | 9/2011 | 10/2011 |
+| knee bursitis | 65/2018 | 66/2018 |
 | labral tear | 36/2017 | 37/2017 |
 | leptospirosis | 94/2014 | 95/2014 |
 | lipoma | 100/2015 | 101/2015 |
-| localised sclerosis | 66/2009 | 67/2009 |
+| localised sclerosis | 61/2018 | 62/2018 |
 | loss of teeth | 124/2015 | 125/2015 |
 | lumbar spondylosis | 62/2014 | 63/2014 |
 | Lyme disease | 25/2016 | 26/2016 |
-| macular degeneration | 13/2009 | 14/2009 |
+| macular degeneration | 59/2018 | 60/2018 |
 | malaria | 46/2017 | 47/2017 |
 | malignant melanoma of the skin | 102/2015 | 103/2015 |
 | malignant neoplasm of bone and articular cartilage | 106/2011 | 107/2011 |
@@ -1747,6 +1749,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | melioidosis | 60/2014 | 61/2014 |
 | Meniere’s disease | 108/2015 | 109/2015 |
 | mesangial IgA glomerulonephritis | 52/2012 | 53/2012 |
+| mesenteric panniculitis | 49/2018 | 50/2018 |
 | mesothelioma | 104/2015 | 105/2015 |
 | methaemoglobinaemia | 47/2010 | 48/2010 |
 | microscopic polyangiitis | 13/2011 | 14/2011 |
@@ -1769,6 +1772,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | non-Hodgkin's lymphoma | 28/2010 | 29/2010 |
 | non-melanotic malignant neoplasm of the skin | 7/2016 | 8/2016 |
 | obstructive and reflux neophropathy | 31/2011 | 32/2011 |
+| olecranon bursitis | 63/2018 | 64/2018 |
 | open-angle glaucoma | 27/2012 | 28/2012 |
 | opisthorchiasis | 45/2016 | 46/2016 |
 | optochiasmatic arachnoiditis | 57/2016 | 58/2016 |
@@ -1781,7 +1785,7 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | otitis media | 51/2014 | 52/2014 |
 | otosclerosis | 61/2016 | 62/2016 |
 | Paget's disease of bone | 49/2015 | 50/2015 |
-| panic disorder | 68/2009 | 69/2009 |
+| panic disorder | 55/2018 | 56/2018 |
 | Parkinson’s disease and secondary parkinsonism | 55/2016 | 56/2016 |
 | patellar tendinopathy | 114/2011 | 115/2011 |
 | periodic limb movement disorder | 26/2014 | 27/2014 |
@@ -1854,7 +1858,8 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 | suicide and attempted suicide | 65/2016 | 66/2016 |
 | systemic lupus erythematosus | 21/2016 | 22/2016 |
 | systemic sclerosis | 25/2018 | 26/2018 |
-| tension-type headache | 1/2010 | 2/2010 |
+| temporomandibular disorder | 47/2018 | 48/2018 |
+| tension-type headache | 37/2018 | 38/2018 |
 | thoracic spondylosis | 64/2014 | 65/2014 |
 | thromboangiitis obliterans | 28/2017 | 29/2017 |
 | tinea | 11/2015 | 12/2015 |
@@ -1877,6 +1882,9 @@ The amount of the allowance payable under [section 29A](https://github.com/joshm
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 18 October 2018, by [regulation 4(1)](../2018/167-veterans-support-amendment-regulations-no-3-2018.md#LMS79332) of the Veterans' Support Amendment Regulations (No 3) 2018 (LI 2018/167).
+- Schedule 1: amended, on 18 October 2018, by [regulation 4(2)](../2018/167-veterans-support-amendment-regulations-no-3-2018.md#LMS79332) of the Veterans' Support Amendment Regulations (No 3) 2018 (LI 2018/167).
+- Schedule 1: amended, on 18 October 2018, by [regulation 4(3)](../2018/167-veterans-support-amendment-regulations-no-3-2018.md#LMS79332) of the Veterans' Support Amendment Regulations (No 3) 2018 (LI 2018/167).
 - Schedule 1: amended, on 29 June 2018, by [regulation 4(1)](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45684) of the Veterans' Support Amendment Regulations (No 2) 2018 (LI 2018/95).
 - Schedule 1: amended, on 29 June 2018, by [regulation 4(2)](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45684) of the Veterans' Support Amendment Regulations (No 2) 2018 (LI 2018/95).
 - Schedule 1: amended, on 29 June 2018, by [regulation 4(3)](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45684) of the Veterans' Support Amendment Regulations (No 2) 2018 (LI 2018/95).
@@ -2348,6 +2356,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Veterans’ Support Amendment Regulations (No 3) 2018](../2018/167-veterans-support-amendment-regulations-no-3-2018.md#LMS79323) (LI 2018/167)
 
 [Veterans' Support Amendment Regulations (No 2) 2018](../2018/95-veterans-support-amendment-regulations-no-2-2018.md#LMS45675) (LI 2018/95)
 
