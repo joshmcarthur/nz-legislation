@@ -9,11 +9,19 @@ assent: "2016-11-21"
 
 # Trans-Pacific Partnership Agreement Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2018-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 22 October 2018
 
 **Assent:** 21 November 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1860,11 +1868,13 @@ OIC
 
 #### 67 New section 8A inserted (Transitional, savings, and related provisions)
 
-After [section 8](../2005/82-overseas-investment-act-2005.md#DLM358000), insert:
+<details><summary>Amendment history</summary>
 
-> #### 8A Transitional, savings, and related provisions
->
-> The transitional, savings, and related provisions set out in Schedule 1AA have effect according to their terms.
+- Section 67: repealed, on 22 October 2018, by [section 51(2)](../2018/25-overseas-investment-amendment-act-2018.md#LMS71200) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6838339"></a>
 
@@ -1897,9 +1907,15 @@ After [section 61](../2005/82-overseas-investment-act-2005.md#DLM358084), insert
 
 <a id="DLM6838342"></a>
 
-#### 70 New Schedule 1AA inserted
+#### 70 Schedule 1AA amended
 
-Insert the Schedule 1AA set out in [Schedule 3](#DLM6838474) of this Act as the first schedule to appear after the last section of the principal Act.
+In Schedule 1AA, after Part 1, insert the Part 2 set out in [Schedule 3](#DLM6838474) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 70: replaced, on 22 October 2018, by [section 51(3)](../2018/25-overseas-investment-amendment-act-2018.md#LMS71200) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+
+</details>
 
 <a id="DLM6838343"></a>
 
@@ -2696,42 +2712,52 @@ The heading to [section 188B](../1994/143-copyright-act-1994.md#DLM4039134)
 
 <a id="DLM6838474"></a>
 
-## Schedule 3 New Schedule 1AA of Overseas Investment Act 2005 inserted
+## Schedule 3 Schedule 1AA of Overseas Investment Act 2005 amended
 
 [s 70](#DLM6838342)
 
-> ## Schedule 1AA Transitional, savings, and related provisions
+<details><summary>Amendment history</summary>
+
+- Schedule 3 heading: replaced, on 22 October 2018, by [section 51(4)](../2018/25-overseas-investment-amendment-act-2018.md#LMS71200) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+
+</details>
+
+> ## Part 2 Provisions relating to Trans-Pacific Partnership Agreement Amendment Act 2016
 >
-> s 8A
->
-> ## Part 1 Provisions relating to Trans-Pacific Partnership Agreement Amendment Act 2016
->
-> #### 1 Application
+> #### 11 Application
 >
 > The amendments to the Act made by the Trans-Pacific Partnership Agreement Amendment Act 2016, and the regulations made under section 61A, apply only to the acquisition of rights or interests in securities or of other property, or the establishment of any business, after the commencement of the Trans-Pacific Partnership Agreement Amendment Act 2016.
 >
-> #### 2 No refunds
+> #### 12 No refunds
 >
 > No person is entitled to a refund of any fee or charge paid to the regulator for a matter under Schedule 2 of the Overseas Investment Regulations 2005 on the ground that regulations made under section 61A mean that the matter is no longer relevant (for example, that a consent that had been applied for is no longer required).
 >
-> #### 3 Validation of exemptions for Australian investors
+> #### 13 Validation of exemptions for Australian investors
 >
 > Nothing in the Trans-Pacific Partnership Agreement Amendment Act 2016 affects the validity of the Overseas Investment (Australia) Amendment Regulations 2013, which are also declared to have been lawfully made and to be and always have been valid.
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-2016-05-09 Introduction (Bill 133–1)
+- Schedule 3: amended, on 22 October 2018, by [section 51(5)(a)](../2018/25-overseas-investment-amendment-act-2018.md#LMS71200) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Schedule 3: amended, on 22 October 2018, by [section 51(5)(b)](../2018/25-overseas-investment-amendment-act-2018.md#LMS71200) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Schedule 3: amended, on 22 October 2018, by [section 51(5)(c)](../2018/25-overseas-investment-amendment-act-2018.md#LMS71200) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 
-2016-05-12 First reading and referral to Foreign Affairs, Defence and Trade Committee
+</details>
 
-2016-10-27 Reported from Foreign Affairs, Defence and Trade Committee (Bill 133–2)
+**Reprints notes**
 
-2016-11-03 Second reading
+### 1 General
 
-2016-11-08 Committee of the whole House (Bill 133–3)
+This is a reprint of the Trans-Pacific Partnership Agreement Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-11-15 Third reading
+### 2 Legal status
 
-2016-11-21 Royal assent
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-This Act is administered by the Ministry of Foreign Affairs and Trade.
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Overseas Investment Amendment Act 2018 (2018 No 25): [section 51](../2018/25-overseas-investment-amendment-act-2018.md#LMS71200)
