@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2018-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2018-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2018
+**Version as at:** 22 October 2018
 
 **Assent:** 13 August 1996
 
@@ -2625,7 +2625,7 @@ The purpose of the overseas investment fishing provisions is to acknowledge that
 - (b) when consent is required and the criteria for consent are stated in [sections 57B to 57I](#DLM396300):
 - (c) the procedure for obtaining consent and imposing conditions of consent is set out in [subpart 2](../2005/82-overseas-investment-act-2005.md#DLM358032) of Part 2 of the Overseas Investment Act 2005:
 - (d) who administers those provisions is set out in [section 57J](#DLM396321) of this Act and the role of the main regulator is set out in [subpart 3](../2005/82-overseas-investment-act-2005.md#DLM358042) of Part 2 of the Overseas Investment Act 2005:
-- (e) the regulator's monitoring powers are set out in [subpart 4](../2005/82-overseas-investment-act-2005.md#DLM358051) of Part 2 of the Overseas Investment Act 2005:
+- (e) the regulator's information-gathering powers are set out in [subpart 4](../2005/82-overseas-investment-act-2005.md#DLM358051) of Part 2 of the Overseas Investment Act 2005:
 - (f) enforcement matters, including offences, penalties, and the court's powers to make orders for effective enforcement, are set out in [subpart 5](../2005/82-overseas-investment-act-2005.md#DLM358056) of Part 2 of the Overseas Investment Act 2005 and additional forfeiture and other remedies are set out in [sections 57K to 58B](#DLM396323) of this Act:
 - (g) regulations may be made under [subpart 6](../2005/82-overseas-investment-act-2005.md#DLM358083) of Part 2 of the Overseas Investment Act 2005.
 
@@ -2634,6 +2634,7 @@ The purpose of the overseas investment fishing provisions is to acknowledge that
 <details><summary>Amendment history</summary>
 
 - Section 57: substituted, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57(1)(e): amended, on 22 October 2018, by [section 50(2)](../2018/25-overseas-investment-amendment-act-2018.md#LMS47386) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 
 </details>
 
@@ -7663,6 +7664,12 @@ because of the colour, race, or ethnic or national origins of that person or of 
 [Fisheries (Marsden Bank and Mair Bank Temporary Closure) Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/97-fisheries-marsden-bank-and-mair-bank-temporary-closure-notice-2018.md)
 
 Under section 186A(5)(a) of the Fisheries Act 1996, this notice is revoked 2 years after it comes into force \[29 June 2018\] (unless sooner revoked).
+
+2020-12-19
+
+[Fisheries (Umupuia Beach Temporary Closure) Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/268-fisheries-umupuia-beach-temporary-closure-notice-2018.md)
+
+Under section 186A(5)(a) of the Fisheries Act 1996, this notice is revoked 2 years after it comes into force \[19 December 2018\] (unless sooner revoked).
 
 <details><summary>Amendment history</summary>
 
@@ -18989,6 +18996,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Overseas Investment Amendment Act 2018 (2018 No 25): [section 50](../2018/25-overseas-investment-amendment-act-2018.md#LMS47386)
 
 [Fisheries (Schedule 8) Order 2018](../../../secondary-legislation/pco-drafted/2018/145-fisheries-schedule-8-order-2018.md#LMS72472) (LI 2018/145)
 
