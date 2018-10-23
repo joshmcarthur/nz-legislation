@@ -10,7 +10,7 @@ gazetted: "2018-10-25"
 
 # Health Entitlement Cards Amendment Regulations (No 2) 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/205-health-entitlement-cards-amendment-regulations-no-2-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/205-health-entitlement-cards-amendment-regulations-no-2-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/205-health-entitlement-cards-amendment-regulations-no-2-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/205/en/2018-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/205-health-entitlement-cards-amendment-regulations-no-2-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/205-health-entitlement-cards-amendment-regulations-no-2-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/205-health-entitlement-cards-amendment-regulations-no-2-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/205/en/2018-10-23B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -66,9 +66,9 @@ In [regulation 5(2)(a)](../1993/169-health-entitlement-cards-regulations-1993.md
 
 #### 6 Regulation 8 amended (Eligibility for community services cards)
 
-(1) After [regulation 8(1)(a)(ix)](../1993/169-health-entitlement-cards-regulations-1993.md#DLM176710), insert:
+(1) After [regulation 8(1)(a)(vii)](../1993/169-health-entitlement-cards-regulations-1993.md#DLM176710), insert:
 
-> - (x) an accommodation supplement payable under section 61EA of the Social Security Act 1964:
+> - (viii) an accommodation supplement payable under section 61EA of the Social Security Act 1964:
 
 (2) After [regulation 8(1)(b)](../1993/169-health-entitlement-cards-regulations-1993.md#DLM176710), insert:
 
