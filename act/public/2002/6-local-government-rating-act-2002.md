@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 24 October 2018
 
 **Assent:** 30 March 2002
 
@@ -507,7 +507,7 @@ Two or more rating units must be treated as 1 unit for setting a rate if those u
 (2) The rates are—
 
 - (a) uniform annual general charges that are set in accordance with [section 15](#DLM132223); and
-- (b) targeted rates that are set on a uniform basis and are calculated in accordance with [section 18(2)](#DLM132229) or [clause 7](#DLM133537) of Schedule 3.
+- (b) targeted rates that are set on a uniform basis and are calculated in accordance with [section 18(2)](#DLM132229) or [clause 7](#DLM1758658) of Schedule 3.
 
 (3) Subsection (2) does not apply to targeted rates that are set solely for water supply or sewage disposal.
 
@@ -577,7 +577,7 @@ A local authority must state, in the resolution setting a rate,—
 
 #### 25 Regulations relating to rating of educational establishments
 
-(1) The Governor-General may, by Order in Council, make regulations prescribing how local authorities may assess rates for sewage disposal under [section 9](#DLM132209) in relation to the land referred to in [clause 6(a) or (b)](#DLM133513) of Part 1 of Schedule 1.
+(1) The Governor-General may, by Order in Council, make regulations prescribing how local authorities may assess rates for sewage disposal under [section 9](#DLM132209) in relation to the land referred to in [clause 6(a) or (b)](#DLM1733711) of Part 1 of Schedule 1.
 
 (2) Regulations—
 
@@ -3406,13 +3406,13 @@ Land owned or used by, and for the purposes of,—
   - (iii) a special institution under [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
   - (iv) an early childhood education and care centre under [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, excluding any early childhood centres that operate for profit:
   - (v) a school under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, excluding any registered schools that operate for profit:
-  - (vi) a partnership school kura hourua (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989), excluding any partnership school kura hourua that operates for profit:
+  - (vi) *\[Repealed\]*
 - (c) an institution under [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1 clause 6(b)(iv): amended, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Schedule 1 Part 1 clause 6(b)(vi): inserted, on 13 June 2013, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Schedule 1 Part 1 clause 6(b)(vi): repealed, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 
 </details>
 
@@ -4736,6 +4736,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
+
 [Local Government (Rating) Amendment Act 2016](../2016/65-local-government-rating-amendment-act-2016.md#DLM6944176) (2016 No 65)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -4746,8 +4748,6 @@ Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.m
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
-Education Amendment Act 2013 (2013 No 34): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
-
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
 Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476)
@@ -4756,15 +4756,15 @@ Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.
 
 Local Government Act 2002 Amendment Act 2010: [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
-[Local Government (Rating) Amendment Act 2006 (2006 No 28)](../2006/28-local-government-rating-amendment-act-2006.md#DLM373996)
+[Local Government (Rating) Amendment Act 2006](../2006/28-local-government-rating-amendment-act-2006.md#DLM373996) (2006 No 28)
 
 Education Amendment Act 2006 (2006 No 19): [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
 
 Railways Act 2005 (2005 No 37): [section 103(3)](../2005/37-railways-act-2005.md#DLM343101)
 
-[Local Government (Rating) Amendment Act 2004 (2004 No 66)](../2004/66-local-government-rating-amendment-act-2004.md#DLM304027)
+[Local Government (Rating) Amendment Act 2004](../2004/66-local-government-rating-amendment-act-2004.md#DLM304027) (2004 No 66)
 
-[Local Government (Rating) Amendment Act 2003 (2003 No 83)](../2003/83-local-government-rating-amendment-act-2003.md#DLM217659)
+[Local Government (Rating) Amendment Act 2003](../2003/83-local-government-rating-amendment-act-2003.md#DLM217659) (2003 No 83)
 
 Local Government Act 2002 (2002 No 84): [section 262](84-local-government-act-2002.md#DLM174088)
 
