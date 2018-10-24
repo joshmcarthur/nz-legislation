@@ -9,11 +9,19 @@ assent: "2017-05-15"
 
 # Education (Update) Amendment Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/20/en/2017-05-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/20-education-update-amendment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/20/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 October 2018
 
 **Assent:** 15 May 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -41,11 +49,17 @@ This Act is the Education (Update) Amendment Act 2017.
 (5) [Sections 39(4)](#DLM6928716), [41(2) and (5)](#DLM6928729), [43](#DLM6928733), [60](#DLM6928768), [68](#DLM6928781), [95](#DLM6928843), and [158(2)](#DLM6929036) come into force on the earlier of—
 
 - (a) a date appointed by the Governor-General by Order in Council; or
-- (b) 1 January 2019.
+- (b) 1 January 2020.
 
 (6) One or more orders may be made under subsections (4) and (5) bringing different provisions into force on different dates.
 
 (7) The rest of this Act comes into force on 19 May 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(5)(b): amended, on 24 October 2018, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+
+</details>
 
 <a id="DLM6928616"></a>
 
@@ -81,7 +95,7 @@ See section 2(2)
 
 See section 2(3)
 
-2019-01-01
+2020-01-01
 
 [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -961,7 +975,7 @@ Replace [sections 61 to 63B](https://github.com/joshmcarthur/nz-legislation/blob
 > The board of a school must ensure that the school’s principal and staff develop and implement teaching and learning programmes that—
 >
 > - (a) give effect to any foundation curriculum policy statements and national curriculum statements in force under section 60A; and
-> - (b) give effect to any national standards in force under section 60A; and
+> - (b) *\[Repealed\]*
 > - (c) give the school’s students access to a nationally and internationally recognised qualifications system.
 >
 > #### 62 Monitoring of and reporting on student performance
@@ -970,7 +984,7 @@ Replace [sections 61 to 63B](https://github.com/joshmcarthur/nz-legislation/blob
 >
 > (2) Monitoring and evaluating must include, but is not limited to, monitoring and evaluating the performance of the students in relation to—
 >
-> - (a) any national standards in force under section 60A; and
+> - (a) any foundation curriculum policy statements and national curriculum statements in force under section 60A; and
 > - (b) any qualification systems referred to in section 61(c) that are offered at the school.
 >
 > (3) The board must ensure that information about a student’s performance is given to the student’s parents in a timely manner and in a form that is readily understandable.
@@ -978,6 +992,13 @@ Replace [sections 61 to 63B](https://github.com/joshmcarthur/nz-legislation/blob
 > (4) The board must report to the Secretary, to its school community, and to parents on the performance of the school’s students in accordance with any regulations made under section 118A.
 >
 > ### School year, terms, and holidays, etc
+
+<details><summary>Amendment history</summary>
+
+- Section 43: amended, on 24 October 2018, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 43: amended, on 24 October 2018, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+
+</details>
 
 <a id="DLM6928737"></a>
 
@@ -1381,10 +1402,32 @@ Replace [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 >   - (v) the total value of any compensation or other benefits paid or payable to persons who ceased to be trustees, committee members, or employees during the financial year in relation to that cessation and the number of persons to whom all or part of that total was payable:
 > - (e) the statement of variance.
 >
-> (3) In this section, **statement of variance** means a statement that details—
+> (3) In addition, a board that is a parent in a Crown entity group must, to the extent required to do so by generally accepted accounting practice, prepare consolidated financial statements in relation to the group for that financial year.
+>
+> (4) The annual financial statements must be in the form (if any) determined by the Secretary after consultation with the Auditor-General.
+>
+> (5) The annual financial statements must be accompanied by a statement of responsibility that complies with section 155 of the Crown Entities Act 2004 but that is signed by the chair of the board and principal instead of 2 members.
+>
+> (6) The requirements of this section and section 87A as to annual financial statements also apply to a Crown entity subsidiary of a board as if the subsidiary were a board and with all necessary modifications.
+>
+> (7) The rest of the amendments made to this section by Schedule 6 of the Crown Entities Act 2004 apply as provided in section 198 of that Act.
+>
+> (8) In this section,—
+>
+> **statement of variance** means a statement that details—
 >
 > - (a) any variance between the school’s performance and the achievement of the school’s objectives set out in its strategic plan and annual implementation plan; and
-> - (b) any matters required by the regulations made under section 118A.
+> - (b) any matters required by regulations made under section 118A
+>
+> **trustee** and **employee** include a person who was a trustee or an employee at any time during the applicable financial year but who is no longer a trustee or an employee.
+>
+> (9) However, in relation to a 2019 school charter, **statement of variance** means the statement referred to in section 87(2)(e) immediately before the commencement of subsection (8).
+
+<details><summary>Amendment history</summary>
+
+- Section 68: amended, on 24 October 2018, by [section 23(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+
+</details>
 
 <a id="DLM6928782"></a>
 
@@ -1741,12 +1784,13 @@ After [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 >
 > - (a) the form of plans:
 > - (b) matters that must be dealt with in plans:
-> - (c) when plans must be prepared, submitted, or updated:
+> - (c) when plans must be prepared or submitted:
 > - (d) requirements for consultation in the development and implementation of plans:
+> - (da) requirements for how and when plans are amended or expire:
 > - (e) the information that must be included in a statement of variance under section 87(1)(a):
 > - (f) the form of statements of variance:
 > - (g) the information that must be included in an annual report under section 87(2)(a):
-> - (h) the form of annual reports:
+> - (h) the form and contents of annual reports, including financial statements:
 > - (i) the form of reports on the performance of a school’s students:
 > - (j) the information that must be included in reports on the performance of a school’s students:
 > - (k) any other matters contemplated by, or necessary for giving full effect to, any of the following provisions:
@@ -1754,6 +1798,14 @@ After [section 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 >   - (ii) section 62:
 >   - (iii) sections 87 to 87AB:
 >   - (iv) clauses 7 to 11 of Schedule 6.
+
+<details><summary>Amendment history</summary>
+
+- Section 95: amended, on 24 October 2018, by [section 23(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 95: amended, on 24 October 2018, by [section 23(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 95: amended, on 24 October 2018, by [section 23(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+
+</details>
 
 <a id="DLM7167908"></a>
 
@@ -1844,7 +1896,7 @@ Repeal [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 > (1AAA) The Secretary may, by written notice that complies with subsection (1AAB), require any of the following individuals or bodies to provide information:
 >
 > - (a) the board of any State school (within the meaning of section 2(1)):
-> - (b) the sponsor of any partnership school kura hourua:
+> - (b) *\[Repealed\]*
 > - (c) a community of online learning:
 > - (d) the service provider who operates any licensed early childhood service (within the meaning of section 309) or any certificated playgroup:
 > - (e) the managers of any school registered under section 35A.
@@ -1854,6 +1906,12 @@ Repeal [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 > (1) The individual or body concerned must, within the specified time period, provide all information required that is reasonably necessary or desirable for the Secretary to have for the proper administration of this Act.
 
 (2) In [section 144A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “subsection (1)” with “this section”.
+
+<details><summary>Amendment history</summary>
+
+- Section 98(1): amended, on 24 October 2018, by [section 23(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+
+</details>
 
 <a id="DLM6928846"></a>
 
@@ -3327,16 +3385,24 @@ In the heading to [Schedule 5A](https://github.com/joshmcarthur/nz-legislation/b
 >
 > (1) A board must have the following strategic planning documents for its school:
 >
-> - (a) a **strategic plan** for each 4-year period that sets out the board’s strategy for achieving (or making progress towards achieving) its objectives (as set out in clause 5) during that period; and
+> - (a) a **strategic plan**, for each 3-year period or for a shorter period determined by the Secretary, that sets out the board’s strategy for achieving (or making progress towards achieving) its objectives (as set out in clause 5) during that period; and
 > - (b) an **annual implementation plan** for each year that sets out how the board intends to implement that strategy during the year.
 >
 > (2) A board must prepare its first strategic plan and annual implementation plan when required by regulations made under section 118A to do so.
+>
+> (2A) If, at the commencement of this clause, a board has a charter in effect for the 2019 year, the charter will be treated as the board’s first strategic plan.
+>
+> (2B) If a board’s strategic plan is its 2019 school charter, the statement of variance is not required to include a comparison with an annual implementation plan.
+>
+> (2C) However, a board with a 2019 school charter as its strategic plan must continue to update the annually updated sections of its charter until its first annual implementation plan is required under regulations made under section 118A.
+>
+> (2D) The annually updated sections of a 2019 school charter must be updated no later than a date fixed by the Secretary.
 >
 > (3) A board that has been accredited as a community of online learning must fulfil any requirements specified in regulations made under section 35ZN.
 >
 > #### 8 Preparing draft strategic plan
 >
-> (1) A board must prepare a draft strategic plan for every 4-year period and submit it to the Secretary in accordance with regulations made under section 118A.
+> (1) A board must prepare a draft strategic plan for every 3-year period, or for a shorter period determined by the Secretary, and submit it to the Secretary in accordance with regulations made under section 118A.
 >
 > (2) The draft strategic plan must comply with any regulations made under section 118A relating to the form and content of strategic plans.
 >
@@ -3353,6 +3419,8 @@ In the heading to [Schedule 5A](https://github.com/joshmcarthur/nz-legislation/b
 >
 > (4) In preparing a draft strategic plan, the board may consult any person, group, or organisation that it considers ought to be consulted.
 >
+> (5) This clause is subject to clause 7(2A).
+>
 > #### 9 Secretary to review and approve draft strategic plan
 >
 > (1) On receiving a draft strategic plan, the Secretary must review it in accordance with regulations made under section 118A (the **regulations**).
@@ -3366,9 +3434,25 @@ In the heading to [Schedule 5A](https://github.com/joshmcarthur/nz-legislation/b
 >
 > (3) If the draft strategic plan is returned to the board, the board must comply with the Secretary’s directions and then resubmit a revised plan.
 >
-> (4) The Secretary must confirm a draft strategic plan unless satisfied that it does not meet the requirements of the Act and the regulations.
+> (4) The Secretary must, by giving written notice to the board, confirm a draft strategic plan unless satisfied that it does not meet the requirements of the Act and the regulations.
 >
 > (5) If a board fails to comply with the Secretary’s directions, or resubmits a revised draft strategic plan that still does not meet the requirements of the Act or the regulations, the Secretary may revise the plan and confirm it by giving written notice to the board.
+>
+> #### 9A Amending strategic plan
+>
+> (1) A board may amend its strategic plan, but if a proposed amendment is significant the board must obtain the Secretary’s approval of the amendment before amending the plan.
+>
+> (2) Before approving an amendment, the Secretary may require the board to consult the school community, staff, students, or any other person or body the Secretary considers should be consulted.
+>
+> (3) The Secretary may require a board to amend its strategic plan.
+>
+> #### 9B Expiry of strategic plan
+>
+> (1) A strategic plan expires 3 years after the plan takes effect.
+>
+> (2) However, a 2019 school charter (which is a document that is to be treated as a board’s first strategic plan) expires when replaced by a strategic plan adopted in accordance with regulations made under section 118A.
+>
+> (3) If there is no new plan to replace the expired plan, the expired plan will continue to apply for a period approved by the Secretary.
 >
 > #### 10 Preparing annual implementation plan
 >
@@ -3378,6 +3462,10 @@ In the heading to [Schedule 5A](https://github.com/joshmcarthur/nz-legislation/b
 >
 > - (a) contain the information required by the regulations; and
 > - (b) be prepared in accordance with regulations made under section 118A.
+>
+> #### 10A Amending annual implementation plan
+>
+> A board may amend its annual implementation plan.
 >
 > #### 11 Board to monitor performance against strategic planning documents
 >
@@ -3393,6 +3481,18 @@ In the heading to [Schedule 5A](https://github.com/joshmcarthur/nz-legislation/b
 > #### 12 Strategic planning documents to be on Internet site
 >
 > A board must ensure that its strategic plan and annual implementation plan are available to the public on an Internet site maintained by or on behalf of the board.
+
+<details><summary>Amendment history</summary>
+
+- Section 158(2): amended, on 24 October 2018, by [section 23(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 158(2): amended, on 24 October 2018, by [section 23(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 158(2): amended, on 24 October 2018, by [section 23(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 158(2): amended, on 24 October 2018, by [section 23(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 158(2): amended, on 24 October 2018, by [section 23(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 158(2): amended, on 24 October 2018, by [section 23(15)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Section 158(2): amended, on 24 October 2018, by [section 23(16)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+
+</details>
 
 <a id="DLM6929047"></a>
 
@@ -4060,20 +4160,20 @@ In [Schedule 1](../2014/40-vulnerable-children-act-2014.md#DLM6006325), after it
 
 > (27A) education services provided by a community of online learning (as defined in section 2(1) of the Education Act 1989):
 
-**Legislative history**
+**Reprints notes**
 
-2016-08-22 Introduction (Bill 160–1)
+### 1 General
 
-2016-09-13 First reading and referral to Education and Science Committee
+This is a reprint of the Education (Update) Amendment Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2017-03-20 Reported from Education and Science Committee (Bill 160–2)
+### 2 Legal status
 
-2017-04-11 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2017-04-12 Committee of the whole House (Bill 160–3)
+### 3 Editorial and format changes
 
-2017-05-11 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2017-05-15 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Education.
+Education Amendment Act 2018 (2018 No 40): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
