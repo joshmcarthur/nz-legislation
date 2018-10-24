@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 24 October 2018
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -423,7 +423,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 **place of education**—
 
 - (a) means—
-  - (i) a composite school or a secondary school as defined by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or a secondary school registered under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or a secondary partnership school kura hourua or composite partnership school kura hourua (within the meaning of [section 158A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989); and
+  - (i) a composite school or a secondary school as defined by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 or a secondary school registered under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act; and
   - (ii) an institution, such as a polytechnic, teachers college, university or wananga, as defined by [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
   - (iii) a registered establishment as defined by [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
 - (b) includes any other prescribed place of education
@@ -597,7 +597,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **personal injury caused by medical misadventure**: repealed, on 1 July 2005, by [section 3(4)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 6(1) **pharmacist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **physiotherapist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 6(1) **place of education** paragraph (a)(i): replaced, on 13 June 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 6(1) **place of education** paragraph (a)(i): replaced, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 6(1) **podiatrist**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **practising certificate**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **private domestic worker** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -10960,7 +10960,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 (4) If a claimant's weekly earnings are calculated in accordance with subclause (3)(a), the same earnings cannot be used as earnings as an employee for the purposes of any other calculation of an amount of weekly earnings.
 
-(5) If a claimant is not prohibited from doing so by subclause (2) or subclause (4), and would have more than 1 amount of weekly earnings from different employment situations because of the operation of [clause 34](#DLM104833) or [clause 36](#DLM104840) or [clause 38](#DLM104848) or [clause 39](#DLM104860), the claimant's weekly earnings are to be calculated by doing the relevant calculations under those clauses separately and then aggregating the results.
+(5) If a claimant is not prohibited from doing so by subclause (2) or subclause (4), and would have more than 1 amount of weekly earnings from different employment situations because of the operation of [clause 34](#DLM104833) or [clause 36](#DLM100952) or [clause 38](#DLM104848) or [clause 39](#DLM104860), the claimant's weekly earnings are to be calculated by doing the relevant calculations under those clauses separately and then aggregating the results.
 
 (6) However, a claimant's weekly earnings calculated under [clause 34](#DLM104833) or [clause 36](#DLM104840) must not be aggregated with the claimant's weekly earnings under [clause 39](#DLM104860) if the claimant's weekly earnings under clause 39 are his or her earnings under [clause 34](#DLM104833) or [clause 36](#DLM104840).
 
@@ -10987,7 +10987,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 - (a) was, immediately before his or her incapacity commenced,—
   - (i) in the category of earners liable to pay the minimum levy set in regulations made for the purposes of [section 168B](#DLM101883); or
   - (ii) an earner in full-time employment; and
-- (b) had weekly earnings calculated under [clause 41](#DLM104871) or, if that clause does not apply, under any of [clauses 34](#DLM104833), [36](#DLM104840), [38](#DLM104848), or [39](#DLM104860) of less than the minimum weekly earnings as determined under subclause (3); and
+- (b) had weekly earnings calculated under [clause 41](#DLM104871) or, if that clause does not apply, under any of [clauses 34](#DLM104833), [36](#DLM100952), [38](#DLM104848), or [39](#DLM104860) of less than the minimum weekly earnings as determined under subclause (3); and
 - (c) is incapacitated for more than 5 weeks after the incapacity first commenced.
 
 (2) For the purpose of calculating weekly compensation for loss of earnings payable to the claimant for any period after the 5-week period, the claimant is deemed to have had, immediately before his or her incapacity commenced, the minimum weekly earnings as determined under subclause (3).
@@ -11291,7 +11291,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 (3) In [clause 51(2)](#DLM105402), **earnings** includes any payment made on the termination of employment in respect of leave entitlements. The Corporation must treat such a payment as having been derived after the termination of employment for a period that is equal to the total period that the claimant could have taken as leave if the claimant had not received the payment.
 
-(4) In [clause 51(2)](#DLM105402)—
+(4) In [clause 51(2)](#DLM100977)—
 
 - (a) **earnings** includes payments—
   - (i) whether made in New Zealand or overseas:
@@ -13645,6 +13645,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
+
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 408–410](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12396)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
@@ -13680,8 +13682,6 @@ Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](
 Crown Entities Amendment Act 2013 (2013 No 51): [sections 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977), [72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
 
 [Accident Compensation Amendment Act 2013](../2013/44-accident-compensation-amendment-act-2013.md#DLM5300200) (2013 No 44)
-
-Education Amendment Act 2013 (2013 No 34): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md)
 
 Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13): [sections 65(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md), [97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md)
 
