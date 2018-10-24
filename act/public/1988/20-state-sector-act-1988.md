@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2018
+**Version as at:** 24 October 2018
 
 **Assent:** 30 March 1988
 
@@ -109,7 +109,7 @@ In this Act, unless the context otherwise requires,—
 - (a) service in the employment of—
   - (i) any State school; or
   - (ii) any integrated school within the meaning of [Part 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
-  - (iii) any tertiary institution (unless the institution is a sponsor within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and the employment relates to its functions as a sponsor under that Act or to a partnership school contract (as defined in [Part 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act)); or
+  - (iii) any tertiary institution; or
   - (iv) any other educational institution for which a separate employer for the purposes of this Act is designated by any enactment or by the Minister:
 - (b) service as a registered teacher in the employment of any free kindergarten association that controls a free kindergarten within the meaning of [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
 - (c) service as a teacher in the employment of the Secretary under [section 91N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
@@ -215,7 +215,8 @@ An event that could terminate the staff's events-based agreement is Minister Abl
 - Section 2 **departmental agency**: inserted, on 18 July 2013, by [section 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 2 **education service**: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2 **education service** paragraph (a)(ii): amended, on 19 May 2017, by [section 161(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
-- Section 2 **education service** paragraph (a)(iii): replaced, on 29 October 2016, by section 107 of the Education Legislation Act 2016 (2016 No 72).
+- Section 2 **education service** paragraph (a)(iii): replaced, on 29 October 2016, by [section 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 2 **education service** paragraph (a)(iii): amended, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 2 **education service** paragraph (b): amended, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 2 **education service** paragraph (c): added, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 2 **employee** paragraph (b): amended, on 18 July 2013, by [section 6(5)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
@@ -4229,37 +4230,6 @@ The Treasury
 
 #### State Services Salary Order (No 2) 1987 (SR 1987/404)
 
-**State Sector Amendment Act (No 2) 2004**
-
-2004-12-21
-
-see section 2
-
-<a id="LMS6069"></a>
-
-#### 1 Title
-
-(1) This Act is the [State Sector Amendment Act (No 2) 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md).
-
-(2) In this Act, the State Sector Act 1988 is called “the principal Act”.
-
-<a id="LMS6070"></a>
-
-#### 2 Commencement
-
-This Act comes into force on 25 January 2005.
-
-<a id="LMS6071"></a>
-
-#### 16 New sections 84 to 84B substituted
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) The entitlement of an officer or employee in the State services under any superannuation arrangement that applies to that officer or employee at the commencement of this section is not affected by—
-
-- (a) the repeal of sections 84 to 84D of the principal Act by this section; or
-- (b) the amendments to Acts that are contained in Schedule 6 of the Crown Entities Act 2004.
-
 **State Sector (Ministry for Primary Industries) Order 2012**
 
 Jerry Mateparae, Governor-General
@@ -4356,46 +4326,6 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 17 May 2012.
 
-**State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014**
-
-Jerry Mateparae, Governor-General
-
-**Order in Council**
-
-At Wellington this 8th day of December 2014
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to sections 30A, 30C, 30K, and 61AB of the State Sector Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
-
-**Order**
-
-<a id="LMS6080"></a>
-
-#### 1 Title
-
-This order is the [State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/372-state-sector-establishment-of-canterbury-earthquake-recovery-authority-as.md).
-
-<a id="LMS6081"></a>
-
-#### 2 Commencement
-
-This order comes into force on 1 February 2015.
-
-<a id="LMS6082"></a>
-
-#### 3 State Sector Act 1988 amended
-
-(1), (2) *Amendment(s) incorporated in the Act(s)*.
-
-(3) Sections 30E and 30F of the State Sector Act 1988 apply to the transfer of functions from the department Canterbury Earthquake Recovery Authority to the departmental agency Canterbury Earthquake Recovery Authority.
-
-(4) Sections 30H and 30I of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period beginning on 1 February 2015 and ending on 18 April 2016 after the transfer of functions referred to in subclause (3).
-
-Michael Webster,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 11 December 2014.
-
 **State Sector (Ministry for Pacific Peoples) Order 2015**
 
 Jerry Mateparae, Governor-General
@@ -4468,44 +4398,6 @@ Michael Webster,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 29 October 2015.
 
-**State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016**
-
-Jerry Mateparae, Governor-General
-
-**Order in Council**
-
-At Wellington this 15th day of August 2016
-
-Present:<br>His Excellency the Governor-General in Council
-
-This order is made under sections 30A and 30K of the State Sector Act 1988 on the advice and with the consent of the Executive Council.
-
-**Order**
-
-<a id="LMS6089"></a>
-
-#### 1 Title
-
-This order is the [State Sector (Ministry for Vulnerable Children, Oranga Tamariki) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/177-state-sector-ministry-for-vulnerable-children-oranga-tamariki-order-2016.md).
-
-<a id="LMS6090"></a>
-
-#### 2 Commencement
-
-This order comes into force on 1 April 2017.
-
-<a id="LMS6091"></a>
-
-#### 4 Application of consequential changes to reference provisions
-
-(1) This clause applies in respect of all functions that are transferred from the Ministry of Social Development to the Ministry for Vulnerable Children, Oranga Tamariki.
-
-(2) Sections 30H and 30I of the State Sector Act 1988 apply to enactments or other things coming into force, entered into, or created during the transitional period beginning 1 April 2017 and ending on 31 March 2018, after the transfer of functions referred to in subclause (1).
-
-Michael Webster,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 18 August 2016.
-
 **State Sector (Ministry of Housing and Urban Development) Order 2018**
 
 **Order in Council**
@@ -4561,6 +4453,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
 
