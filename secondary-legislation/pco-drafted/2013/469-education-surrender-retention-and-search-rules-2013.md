@@ -10,9 +10,17 @@ gazetted: "2013-11-28"
 
 # Education (Surrender, Retention, and Search) Rules 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/469/en/2013-11-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/469/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to section 139AAH of the Education Act 1989, the Secretary for Education makes the following rules.
+**Version as at:** 24 October 2018
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Ministry of Education.
+
+Pursuant to [section 139AAH](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the Secretary for Education makes the following rules.
 
 **Rules**
 
@@ -36,23 +44,30 @@ In these rules,—
 
 **Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-**authorised staff member** has the same meaning as in section 139AAA(9) of the Act
+**authorised staff member** has the same meaning as in [section 139AAA(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
 **board** means—
 
-- (a) a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act or a delegate of that board; or
-- (b) the sponsor of a partnership school kura hourua or a delegate of that sponsor
+- (a) a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act or a delegate of that board
+- (b) *\[Revoked\]*
 
 **device** means a computer or other electronic device that is not, in itself, an item but on which an item is stored
 
-**item** means an item to which section 139AAA(1) of the Act applies or that is a harmful item within the meaning of section 139AAB(6) of the Act
+**item** means an item to which [section 139AAA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act applies or that is a harmful item within the meaning of [section 139AAB(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
-**taken under the Act** or **taken**, in relation to any item or device, means any item or device that has been surrendered under section 139AAA(2) or (3) of the Act or seized under section 139AAB(4) of the Act
+**taken under the Act** or **taken**, in relation to any item or device, means any item or device that has been surrendered under [section 139AAA(2) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act or seized under [section 139AAB(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
 
 **teacher** means—
 
 - (a) a person employed at a State school or at a partnership school kura hourua in a teaching position (within the meaning of [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act); or
 - (b) a person to whom the sponsor of a partnership school kura hourua has assigned any of the functions of the principal.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3 **board** paragraph (a): amended, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+- Rule 3 **board** paragraph (b): revoked, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
+
+</details>
 
 <a id="DLM5744122"></a>
 
@@ -60,20 +75,20 @@ In these rules,—
 
 Every board must ensure that the following documents are available for inspection at the school:
 
-- (a) any guidelines issued by the Secretary under section 139AAI of the Act; and
+- (a) any guidelines issued by the Secretary under [section 139AAI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; and
 - (b) the names and positions of authorised staff members.
 
 <a id="DLM5744123"></a>
 
 #### 5 Authorisation of staff members who are not teachers
 
-(1) Every authorisation, under section 139AAA of the Act, given by a board to a staff member who is not a teacher must be in writing.
+(1) Every authorisation, under [section 139AAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, given by a board to a staff member who is not a teacher must be in writing.
 
 (2) The authorisation must specify whether the staff member is authorised to exercise the powers—
 
-- (a) under section 139AAA of the Act; or
-- (b) under section 139AAB of the Act; or
-- (c) under both sections 139AAA and 139AAB of the Act.
+- (a) under [section 139AAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
+- (b) under [section 139AAB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
+- (c) under both [sections 139AAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [139AAB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
 
 (3) The board must give the staff member a copy of the authorisation.
 
@@ -150,14 +165,14 @@ Every board must ensure that the following documents are available for inspectio
 
 #### 11 Record of searches of students' clothing, bags, or other containers
 
-(1) The board of each school must ensure that a record is made and kept of every search that is carried out, under section 139AAB of the Act, of a student's clothing, bags, or other containers.
+(1) The board of each school must ensure that a record is made and kept of every search that is carried out, under [section 139AAB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, of a student's clothing, bags, or other containers.
 
 (2) Every record must contain the particulars that the board prescribes from time to time, which must include the following:
 
 - (a) the date on which the search was conducted:
 - (b) the name of the student whose belongings were searched:
 - (c) the name of the teacher or authorised staff member who conducted the search:
-- (d) where applicable, why it was not practicable to comply with the relevant requirements stated in section 139AAC(2) and (3) of the Act in any case where the search—
+- (d) where applicable, why it was not practicable to comply with the relevant requirements stated in [section 139AAC(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act in any case where the search—
   - (i) was not carried out by a teacher or an authorised staff member of the same sex as the student:
   - (ii) was not carried out in the presence of another teacher or authorised staff member of the same sex as the student:
   - (iii) was carried out in the view of any person other than the teacher or authorised staff member carrying out the search, the student, and another teacher or authorised staff member.
@@ -168,28 +183,24 @@ Dated at Wellington this 22nd day of November 2013.
 
 P S Hughes,<br>Secretary for Education.
 
-<a id="DLM5744131"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 January 2014, are made by the Secretary for Education and set out the practice to be followed by schools in respect of things that are dealt with by schools because they are items that endanger the safety of persons or detrimentally affect the learning environment (**items**) or because they are computers or electronic devices **(devices**) on which items are stored. The rules also require records to be made and kept of searches undertaken to locate items that are believed to pose an immediate threat to the physical or emotional safety of persons. The powers to deal with items and devices and to undertake searches are conferred on schools by sections 139AAA and 139AAB of the Education Act 1989 (the **Act**), which also come into force on 1 January 2014.
-
-The rules—
-
-- require boards to keep certain documents for inspection at the school. These are guidelines issued by the Secretary for Education in relation to the retention of items and devices and searches, and also lists of staff members, other than teachers, who are authorised to deal with items and devices or to undertake searches:
-- provide for the manner in which staff members who are not teachers may be authorised to deal with items and devices or to undertake searches:
-- set out the considerations that must be taken into account by persons deciding how an item or a device is to be dealt with. These considerations (the **relevant considerations**) are the health and safety of people, the apparent value of the item or device concerned, and the person believed to be entitled to the possession of the item or device:
-- require every teacher and every authorised staff member who is in possession of an item or a device that is to be retained to take all reasonable care of the item or device while it is in his or her possession or under his or her control and to place the item or device in secure storage if it is to be retained overnight or for a longer period:
-- require an item or a device to be returned to the student from whom it has been taken as soon as practicable after a teacher, an authorised staff member, or the board determines, in light of the relevant considerations, that the item or device can be appropriately returned to the student:
-- provide that, if satisfied that it is appropriate to do so in light of the relevant considerations, a teacher, an authorised staff member, or the board may pass the item or device to another person, such as a parent or caregiver or the person believed to be entitled to the possession of the item or device, or to an agency, such as the New Zealand Police or the New Zealand Customs Service:
-- provide that, if satisfied that it is appropriate to do so in light of the relevant considerations, a teacher or an authorised staff member may dispose of an item, but no item may be disposed of by sale:
-- require each board to make and keep a record of every item or device taken under the Act that is retained for 2 nights (each of which follows a day on which the school is open for instruction) or for a longer period. The record must contain the particulars that the board prescribes, including those set out in *[rule 10(2)](#DLM5744128)*:
-- require each board to make and keep a record of every search that is carried out under section 139AAB of the Act. The record must contain the particulars that the board prescribes, including those set out in *[rule 11(2)](#DLM5744129)*.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 November 2013.
 
-These rules are administered by the Ministry of Education.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Education (Surrender, Retention, and Search) Rules 2013 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
