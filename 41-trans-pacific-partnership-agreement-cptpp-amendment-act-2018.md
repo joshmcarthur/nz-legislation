@@ -9,7 +9,7 @@ assent: "2018-10-25"
 
 # Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/41/en/2018-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/41/en/2018-10-25B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 25 October 2018
 
@@ -439,13 +439,13 @@ In [Schedule 2](../2016/90-trans-pacific-partnership-agreement-amendment-act-201
 
 #### 26 Schedule 3 amended
 
-(1) In [Schedule 3](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838474), new Schedule 1AA, replace the Part 1 heading with:
+(1) In [Schedule 3](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838474), new Schedule 1AA, replace the Part 2 heading with:
 
-> ## Part 1 Provisions relating to Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
+> ## Part 2 Provisions relating to Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 
-(2) In [Schedule 3](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838474), new Schedule 1AA, clause 1, replace “Trans-Pacific Partnership Agreement Amendment Act 2016” with “Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018” in each place.
+(2) In [Schedule 3](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838474), new Schedule 1AA, clause 11, replace “Trans-Pacific Partnership Agreement Amendment Act 2016” with “Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018” in each place.
 
-(3) In [Schedule 3](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838474), new Schedule 1AA, clause 3, replace “Trans-Pacific Partnership Agreement Amendment Act 2016” with “Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018”.
+(3) In [Schedule 3](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838474), new Schedule 1AA, clause 13, replace “Trans-Pacific Partnership Agreement Amendment Act 2016” with “Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018”.
 
 **Legislative history**
 
