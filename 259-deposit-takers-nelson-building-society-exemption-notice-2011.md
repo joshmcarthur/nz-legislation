@@ -10,15 +10,21 @@ gazetted: "2011-07-21"
 
 # Deposit Takers (Nelson Building Society) Exemption Notice 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/259/en/2015-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/259/en/2018-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2015
+**Version as at:** 25 October 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Reserve Bank of New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Deposit Takers (Nelson Building Society) Exemption Notice 2011: revoked, on 25 October 2018, by clause 3 of the Non-bank Deposit Takers (Nelson Building Society) Exemption Revocation Notice 2018 (*Gazette* 2018-go5287).
+
+</details>
 
 Pursuant to [section 157G](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), the Reserve Bank of New Zealand gives the following notice (to which is appended a statement of reasons of the Bank).
 
@@ -128,5 +134,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Non-bank Deposit Takers (Nelson Building Society) Exemption Revocation Notice 2018 (*Gazette* 2018–go5287)
 
 Deposit Takers (Nelson Building Society) Exemption Amendment Notice 2015 (*Gazette* 2015–au6470)
