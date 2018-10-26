@@ -1,5 +1,5 @@
 ---
-title: "Trans-Pacific Partnership Agreement Amendment Act 2016"
+title: "Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018"
 work: "act/public/2016/90"
 number: "2016 No 90"
 assent: "2016-11-21"
@@ -7,11 +7,13 @@ assent: "2016-11-21"
 
 <a id="DLM6838004"></a>
 
-# Trans-Pacific Partnership Agreement Amendment Act 2016
+# Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2018-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/90/en/2018-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2018
+**Version as at:** 26 October 2018
+
+**Former title:** Trans-Pacific Partnership Agreement Amendment Act 2016
 
 **Assent:** 21 November 2016
 
@@ -23,21 +25,47 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This Act is administered by the Ministry of Foreign Affairs and Trade.
 
+<details><summary>Amendment history</summary>
+
+- Act name: amended, on 26 October 2018, by [section 4](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54749) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
 The Parliament of New Zealand enacts as follows:
 
 <a id="DLM6838026"></a>
 
 #### 1 Title
 
-This Act is the Trans-Pacific Partnership Agreement Amendment Act 2016.
+(1) This Act is the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
+
+(2) Every reference in any enactment and in any document to the Trans-Pacific Partnership Agreement Amendment Act 2016 must, unless the context otherwise requires, be read as a reference to the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 1(1): amended, on 26 October 2018, by [section 4](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54749) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 1(2): inserted, on 26 October 2018, by [section 5](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54750) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838027"></a>
 
 #### 2 Commencement
 
-(1) This Act comes into force on a date appointed by the Governor-General by Order in Council.
+(1) This Act comes into force on a date appointed by the Governor-General by Order in Council on the recommendation of the Minister for Trade and Export Growth.
 
-(2) That date must be the date on which the Trans-Pacific Partnership Agreement, done at Auckland on 4 February 2016, enters into force for New Zealand.
+(2) One or more orders may be made bringing different provisions into force on different dates and appointing different dates for different purposes.
+
+(3) However, the date appointed for the following provisions to come into force must not be earlier than the date on which the Trans-Pacific Partnership Agreement, done at Auckland on 4 February 2016, enters into force for New Zealand:
+
+- (a) [sections 4 to 8](#DLM6838041), [28](#DLM6838110), [38](#DLM6838137), [39](#DLM6838160), [40(3) and (4)](#DLM6838167), and [41 to 43](#DLM6838169) (which amend the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)):
+- (b) [sections 73 to 76](#DLM6838347) (which amend the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000)).
+
+<details><summary>Amendment history</summary>
+
+- Section 2: replaced, on 26 October 2018, by [section 6](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54752) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838038"></a>
 
@@ -49,9 +77,17 @@ This Act is the Trans-Pacific Partnership Agreement Amendment Act 2016.
 
 This Part amends the [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) (the **principal Act**).
 
+OIC LI 2018/227 2018-12-30
+
+[Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
+
+Sections 3, 9 to 27, 29 to 37, 37A to 37G, 40(1), (2), (5), and (6), 44(1) to (4), and 44(9) (but only for the purpose of bringing into force the Part 2 heading, the subpart 2 heading, clauses 47 and 48 of Schedule 1, and the cross-headings above those clauses).
+
 OIC
 
 [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633)
+
+Excluding those provisions brought into force on 30 December 2018.
 
 <a id="DLM6838041"></a>
 
@@ -130,9 +166,9 @@ Replace [section 23(1)](../1994/143-copyright-act-1994.md#DLM345933) with:
 
 (1) In [section 135](../1994/143-copyright-act-1994.md#DLM346617), insert in their appropriate alphabetical order:
 
-> **exporter** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
+> **exporter** has the meaning given to it in section 5(1) of the Customs and Excise Act 2018
 >
-> **importer** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
+> **importer** has the meaning given to it in section 5(1) of the Customs and Excise Act 2018
 >
 > **specified item** means an item imported, or to be exported, other than for private and domestic use
 
@@ -141,6 +177,13 @@ Replace [section 23(1)](../1994/143-copyright-act-1994.md#DLM345933) with:
 > - (iii) in circumstances in which the making of the copy—
 >   - (A) constitutes an infringement of copyright under this Act; or
 >   - (B) would, if it had been done in New Zealand, have constituted an infringement of copyright under this Act; and
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended, on 26 October 2018, by [section 7(1)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54757) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 9(1): amended, on 26 October 2018, by [section 7(2)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54757) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838059"></a>
 
@@ -788,6 +831,133 @@ After [section 201](../1994/143-copyright-act-1994.md#DLM346864), insert:
 >
 > (2) A party to the proceedings may apply to the court to require a person whose evidence has been given by affidavit to attend the proceedings for the purposes of cross-examination; and the court may make an order accordingly.
 
+<a id="LMS113822"></a>
+
+#### 37A Section 226 amended (Definitions of TPM terms)
+
+(1) Replace the heading to [section 226](../1994/143-copyright-act-1994.md#DLM346899) with “**Interpretation for sections 226A to 226E**”.
+
+(2) In [section 226](../1994/143-copyright-act-1994.md#DLM346899), insert in their appropriate alphabetical order:
+
+> **issuer of the TPM work** or **issuer of a TPM work** means—
+>
+> - (a) a copyright owner of a TPM work that—
+>   - (i) issued a copy of the TPM work to the public; or
+>   - (ii) communicated the TPM work to the public; or
+> - (b) a person that, under licence from the copyright owner,—
+>   - (i) issued a copy of the TPM work to the public; or
+>   - (ii) communicated the TPM work to the public
+>
+> **permitted act** means an act that—
+>
+> - (a) is permitted under Part 3 or otherwise does not infringe copyright in the TPM work; and
+> - (b) does not infringe any specified performers’ rights in the TPM work
+>
+> **specified performers’ rights** means the rights conferred by section 172, or subpart 4 of Part 9, in respect of a recording that is a sound recording and a TPM work
+
+<details><summary>Amendment history</summary>
+
+- Section 37A: inserted, on 26 October 2018, by [section 8](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54774) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
+<a id="LMS113922"></a>
+
+#### 37B Section 226D amended (When rights of issuer of TPM work do not apply)
+
+In [section 226D(2)(a)](../1994/143-copyright-act-1994.md#DLM1705887), replace “a permitted act under Part 3” with “a permitted act”.
+
+<details><summary>Amendment history</summary>
+
+- Section 37B: inserted, on 26 October 2018, by [section 8](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54774) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
+<a id="LMS113923"></a>
+
+#### 37C Section 226E amended (User’s options if prevented from exercising permitted act by TPM)
+
+(1) In [section 226E(1)](../1994/143-copyright-act-1994.md#DLM1706100), replace “a permitted act under Part 3” with “a permitted act”.
+
+(2) In [section 226E(2)](../1994/143-copyright-act-1994.md#DLM1706100), replace “a permitted act under Part 3” with “a permitted act”.
+
+(3) In [section 226E(2)](../1994/143-copyright-act-1994.md#DLM1706100), replace “copyright owner or the exclusive licensee” with “issuer of the TPM work” in each place.
+
+(4) In [section 226E(3)](../1994/143-copyright-act-1994.md#DLM1706100), replace “if that person” with “if that research is a permitted act and if that person”.
+
+(5) In [section 226E(3)(b)(i)](../1994/143-copyright-act-1994.md#DLM1706100), replace “copyright owner or exclusive licensee of the copyright to the use of” with “issuer of the TPM work to use”.
+
+<details><summary>Amendment history</summary>
+
+- Section 37C: inserted, on 26 October 2018, by [section 8](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54774) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
+<a id="LMS113927"></a>
+
+#### 37D Section 226F replaced (Meaning of copyright management information)
+
+Replace [section 226F](../1994/143-copyright-act-1994.md#DLM1706102) with:
+
+> #### 226F Meaning of copyright management information
+>
+> In sections 226G, 226H, and 226J, **CMI** or **copyright management information** means information attached to, or appearing in connection with communicating or making available, a copy of a copyright work that—
+>
+> - (a) identifies 1 or more of the following:
+>   - (i) the work:
+>   - (ii) the author of the work:
+>   - (iii) the copyright owner:
+>   - (iv) a performer:
+>   - (v) in the case of a film, the director of the film; or
+> - (b) identifies or indicates some or all of the terms and conditions for using the work, or indicates that the use of the work is subject to terms and conditions; or
+> - (c) is a number or code that represents any of the information referred to in paragraph (a) or (b).
+
+<details><summary>Amendment history</summary>
+
+- Section 37D: inserted, on 26 October 2018, by [section 8](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54774) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
+<a id="LMS113928"></a>
+
+#### 37E Section 226G amended (Interference with CMI prohibited)
+
+In [section 226G(1)](../1994/143-copyright-act-1994.md#DLM1706105), replace “, or embodied in,” with “, or appearing in connection with communicating or making available,”.
+
+<details><summary>Amendment history</summary>
+
+- Section 37E: inserted, on 26 October 2018, by [section 8](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54774) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
+<a id="LMS113929"></a>
+
+#### 37F Section 226H amended (Commercial dealing in work subject to CMI interference)
+
+In [section 226H(1) and (2)(c)](../1994/143-copyright-act-1994.md#DLM1706107), replace “, or embodied in,” with “, or appearing in connection with communicating or making available,”.
+
+<details><summary>Amendment history</summary>
+
+- Section 37F: inserted, on 26 October 2018, by [section 8](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54774) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
+<a id="LMS113930"></a>
+
+#### 37G Section 226I amended (Contravention of section 226G or 226H)
+
+In [section 226I](../1994/143-copyright-act-1994.md#DLM1706109), insert as subsections (2) and (3):
+
+> (2) If the copyright management information is or includes information that identifies an author, a director, or a performer (or is a number or code that represents information that identifies that person), the author, director, or performer (or a person entitled to exercise that person’s rights under Part 4 or 9) has the same rights and remedies in relation to a contravention of either of sections 226G and 226H as an author, a director, or a performer has in respect of an infringement of the rights conferred by Part 4 or 9.
+>
+> (3) Subsection (2) does not limit subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 37G: inserted, on 26 October 2018, by [section 8](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54774) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
 <a id="DLM6838137"></a>
 
 #### 38 Section 226 replaced (Definitions of TPM terms)
@@ -1346,7 +1516,7 @@ In [section 228(2)(b)](../1994/143-copyright-act-1994.md#DLM347101), delete “o
 
 (9) In Schedule 1, after [clause 43](../1994/143-copyright-act-1994.md#DLM347404), insert:
 
-> ## Part 2 Provisions relating to Trans-Pacific Partnership Agreement Amendment Act 2016
+> ## Part 2 Provisions relating to Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 >
 > ### Subpart 1 Copyright
 >
@@ -1356,7 +1526,7 @@ In [section 228(2)(b)](../1994/143-copyright-act-1994.md#DLM347101), delete “o
 >
 > **commencement** means the date on which the TPP copyright duration provisions come into force
 >
-> **TPP copyright duration provisions** means the provisions of Part 1 of the Trans-Pacific Partnership Agreement Amendment Act 2016.
+> **TPP copyright duration provisions** means the provisions of Part 1 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
 >
 > #### 45 Duration of copyright in works generally
 >
@@ -1430,17 +1600,17 @@ In [section 228(2)(b)](../1994/143-copyright-act-1994.md#DLM347101), delete “o
 >
 > In this subpart, unless the context otherwise requires,—
 >
-> **commencement** means the date on which the TPP performers’ rights provisions come into force
+> **commencement** means the date on which the WIPO performers’ rights provisions come into force
 >
 > **performer’s rights** means the rights of a performer conferred by Part 9 of this Act
 >
-> **TPP performers’ rights provisions** means the provisions of Part 1 of the Trans-Pacific Partnership Agreement Amendment Act 2016.
+> **WIPO performers’ rights provisions** means the provisions of Part 1 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
 >
 > ### Application
 >
 > #### 48 Application
 >
-> (1) If a performance is given on or after commencement, Part 9 (as amended by the TPP performers’ rights provisions) applies to any act done on or after commencement in relation to that performance.
+> (1) If a performance is given on or after commencement, Part 9 (as amended by the WIPO performers’ rights provisions) applies to any act done on or after commencement in relation to that performance.
 >
 > (2) If a performance is given before commencement, Part 9 (as in force immediately before commencement) continues to apply to any act done on or after commencement in relation to that performance.
 >
@@ -1452,79 +1622,102 @@ In [section 228(2)(b)](../1994/143-copyright-act-1994.md#DLM347101), delete “o
 >
 > #### 49 Duration of performers’ rights generally
 >
-> (1) If a performer’s rights exist immediately before commencement, the duration of the rights is determined in accordance with section 193 of this Act (as amended by the TPP performers’ rights provisions).
+> (1) If a performer’s rights exist immediately before commencement, the duration of the rights is determined in accordance with section 193 of this Act (as amended by the WIPO performers’ rights provisions).
 >
-> (2) If a performer’s rights come into existence on or after commencement, the duration of the rights is determined in accordance with section 193 of this Act (as amended by the TPP performers’ rights provisions).
+> (2) If a performer’s rights come into existence on or after commencement, the duration of the rights is determined in accordance with section 193 of this Act (as amended by the WIPO performers’ rights provisions).
 >
-> (3) If a performer’s rights have expired before commencement, the TPP performers’ rights provisions do not apply to revive the rights.
+> (3) If a performer’s rights have expired before commencement, the WIPO performers’ rights provisions do not apply to revive the rights.
 >
 > (4) Despite subclause (1), the duration of a performer’s rights is determined in accordance with clause 50 if—
 >
 > - (a) the performer’s rights exist immediately before commencement; and
-> - (b) the performer’s rights would, but for the TPP performers’ rights provisions, have expired within 8 years after commencement; and
+> - (b) the performer’s rights would, but for the WIPO performers’ rights provisions, have expired within 8 years after commencement; and
 > - (c) the duration of the performer’s rights would, immediately before commencement, have been determined in accordance with section 193 (as in force immediately before commencement).
 >
 > #### 50 Duration of certain performers’ rights
 >
 > (1) If the conditions of clause 49(4) are satisfied in relation to a performer’s rights, this clause determines the duration of the rights.
 >
-> (2) The duration of the rights is determined in accordance with section 193 (as amended by the TPP performers’ rights provisions) except that each reference to 70 years in that section must be read as a reference to 60 years.
+> (2) The duration of the rights is determined in accordance with section 193 (as amended by the WIPO performers’ rights provisions) except that each reference to 70 years in that section must be read as a reference to 60 years.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(9): amended, on 26 October 2018, by [section 9(1)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54782) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by [section 9(2)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54782) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by [section 9(3)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54782) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by [section 9(4)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54782) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by [section 9(5)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54782) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by [section 9(6)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54782) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by [section 9(7)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54782) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by [section 9(8)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54782) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by [section 9(9)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54782) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 44(9): amended, on 26 October 2018, by [section 9(10)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54782) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838260"></a>
 
 ## Part 2 Amendments to Customs and Excise Act 1996
 
+<details><summary>Amendment history</summary>
+
+- Part 2: repealed, on 26 October 2018, by [section 10](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54784) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
 <a id="DLM6838261"></a>
 
 #### 45 Principal Act
-
-This Part amends the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (the **principal Act**).
 
 OIC
 
 [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+Editorial diary entry has been closed off because of repeal — 261018 (SHR)
+
+<details><summary>Amendment history</summary>
+
+- Section 45: repealed, on 26 October 2018, by [section 10](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54784) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM6838263"></a>
 
 #### 46 Section 119 amended (Application for Customs ruling)
 
-(1) After [section 119(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), insert:
+<details><summary>Amendment history</summary>
 
-> (3A) A person may apply to the chief executive for a Customs ruling on the application of any provision of Schedule 2 (which concerns the valuation of goods for the purposes of the Tariff) to a particular set of facts and circumstances.
+- Section 46: repealed, on 26 October 2018, by [section 10](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54784) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
 
-(2) In [section 119(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), replace “subsection (1) or subsection (3)” with “this section”.
+</details>
 
-(3) After [section 119(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), insert:
-
-> - (ba) in the case of an application under subsection (3A),—
->   - (i) contain, or have attached, sufficient information to allow the chief executive to make a ruling, including information about—
->     - (A) the nature and details of any transactions that are relevant to the application:
->     - (B) the relationship of the parties to those transactions; and
->   - (ii) specify the applicant’s opinion as to what the Customs ruling should be; and
-
-(4) Subsection (5) amends the [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030).
-
-(5) After [regulation 73(a)](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM221273), insert:
-
-> - (ab) in the case of an application made under section 119(3A) of the Act, 150 days; and
+*\[Repealed\]*
 
 <a id="DLM6838264"></a>
 
 #### 47 Section 120 amended (Making of Customs ruling)
 
-(1) In [section 120(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), after “the application”, insert “; or”.
+<details><summary>Amendment history</summary>
 
-(2) After [section 120(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), insert:
+- Section 47: repealed, on 26 October 2018, by [section 10](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54784) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
 
-> - (c) in the case of an application under section 119(3A), make a Customs ruling on the application of a provision of Schedule 2 in relation to the facts and circumstances specified in the application.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6838265"></a>
 
 #### 48 Section 122 amended (Effect of Customs ruling)
 
-After [section 122(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), insert:
+<details><summary>Amendment history</summary>
 
-> (3) Subject to section 125, if a Customs ruling is made under section 120(1)(c) on the application of a provision of Schedule 2, the ruling is conclusive evidence for the purposes of this Act and, where applicable, the Tariff Act 1988 of the application of that provision to goods imported on the facts and in the circumstances specified in the ruling.
+- Section 48: repealed, on 26 October 2018, by [section 10](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54784) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6838266"></a>
 
@@ -1651,7 +1844,7 @@ In Schedule 5B, after [clause 3](../2001/51-dairy-industry-restructuring-act-200
 
 This Part amends the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (the **principal Act**).
 
-OIC
+OIC LI 2018/227 2018-12-30
 
 [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
 
@@ -1661,13 +1854,23 @@ OIC
 
 After [section 59(5)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384091), insert:
 
-> (6) If the relevant TPP provision applies to an application to which subsection (1)(c) applies, the Authority must act under subsection (5) to extend (or further extend) the time limit given by subsection (1)(c) as the Authority considers appropriate to give effect to the relevant TPP provision.
+> (6) If the relevant CPTPP or TPP provision applies to an application to which subsection (1)(c) applies, the Authority must act under subsection (5) to extend (or further extend) the time limit given by subsection (1)(c) as the Authority considers appropriate to give effect to the relevant CPTPP or TPP provision.
 >
 > (7) An extension given for the purposes of subsection (6) applies for all submissions.
 >
-> (8) In subsection (6), **relevant TPP provision** means Article 8.7.14 of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) (technical barriers to trade: transparency: periods to comment on proposals).
+> (8) In subsection (6), **relevant CPTPP or TPP provision** means—
+>
+> - (a) Article 8.7.14 of the Trans-Pacific Partnership Agreement (done at Auckland on 4 February 2016) (technical barriers to trade: transparency: periods to comment on proposals):
+> - (b) that provision as incorporated into the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018, by Article 1.1 of that agreement.
 >
 > (9) Subsection (4) does not apply where the Authority is acting under subsection (5) for the purposes of subsection (6).
+
+<details><summary>Amendment history</summary>
+
+- Section 58: amended, on 26 October 2018, by [section 11(1)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54787) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 58: amended, on 26 October 2018, by [section 11(2)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54787) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838295"></a>
 
@@ -1679,7 +1882,7 @@ After [section 59(5)](../1996/30-hazardous-substances-and-new-organisms-act-1996
 
 This Part amends the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (the **principal Act**).
 
-OIC
+OIC LI 2018/227 2018-12-30
 
 [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
@@ -1731,9 +1934,9 @@ After [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 >
 > (2) This Part—
 >
-> - (a) requires copies of the instruments to be published on the administrator’s website, if no other enactment requires that; and
+> - (a) requires copies of the instruments to be published on the maker’s website, if no other enactment requires that; and
 > - (b) requires to be in or with the copies, as so published, all the details necessary or desirable for meeting all applicable international transparency obligations; and
-> - (c) requires links to them, as so published, to be forwarded to the Chief Parliamentary Counsel, and published on the legislation website.
+> - (c) requires links to them, as so published, to be forwarded to the Chief Parliamentary Counsel, and published on the central website.
 >
 > (3) This section is only a general guide to this Part.
 >
@@ -1748,10 +1951,6 @@ After [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 >
 > (2) In this Part, unless the context otherwise requires,—
 >
-> **administrator**, for an instrument, means the administrator of the empowering enactment
->
-> **administrator’s website**, for an instrument, means an Internet site (other than the legislation website) maintained by or on behalf of the administrator
->
 > **central government entity** means any of the following (or a decision-making person or body in or related to, or acting through or for, any of the following):
 >
 > - (a) a government department named in Schedule 1 of the State Sector Act 1988, including any departmental agency that, under section 27A and Schedule 1A of that Act, is part of that department:
@@ -1759,76 +1958,115 @@ After [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 > - (c) the Reserve Bank of New Zealand:
 > - (d) any other instrument of the Crown prescribed, for the purposes of this paragraph, by an order made under subsection (3)
 >
+> **central website** means an Internet site maintained by or on behalf of the New Zealand Government
+>
 > **details**, for an instrument at any time, means all information necessary or desirable for meeting, for that instrument at that time, all applicable international transparency obligations
 >
-> **international transparency obligations** means obligations under paragraph 5 of Article 26.2 (publication) of Chapter 26 (transparency and anti-corruption) of the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016
+> **international transparency obligations** means obligations—
 >
-> **legislation website** means the Internet site required by section 9
+> - (a) under paragraph 5 of Article 26.2 (publication) of Chapter 26 (transparency and anti-corruption) of the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016; or
+> - (b) under that provision as incorporated into the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018, by Article 1.1 of that agreement
 >
-> **links**, for an instrument at any time, means all information necessary or desirable to enable a user at that time to access, using the legislation website, the instrument as published and made available on the administrator’s website
+> **links**, in relation to an instrument at any time, means all information necessary or desirable to enable a user at that time to access, using the central website, the instrument as published and made available on the maker’s website
+>
+> **maker**, in relation to an instrument, means the person empowered to make the instrument
+>
+> **maker’s website**, in relation to an instrument, means an Internet site (other than the central website) maintained by or on behalf of the maker
 >
 > **published and made available**, for copies of or links to an instrument and an Internet site, means that the copies or links are published electronically on, and so far as practicable able to accessed at, or downloaded from, the site.
 >
 > (3) The Governor-General may, by Order in Council, prescribe any other instrument of the Crown for the purposes of paragraph (d) of the definition of central government entity in subsection (2).
 >
-> ### Duty to publish and make available copies on administrator’s website
+> ### Duty to publish and make available copies on maker’s website
 >
-> #### 36D Administrator must ensure instrument is published and made available
->
-> (1) This section applies to an instrument—
->
-> - (a) made after the commencement of Part 5 (amendments to Legislation Act 2012) of the Trans-Pacific Partnership Agreement Amendment Act 2016; and
-> - (b) unless an enactment other than this section requires a copy of the instrument to be published and made available on the administrator’s website.
->
-> (2) The administrator must ensure that a copy of the instrument is as soon as practicable published and made available on the administrator’s website.
->
-> ### Duty to ensure details are in or with copies as on administrator’s website
->
-> #### 36E Administrator must ensure details are in or with instrument
+> #### 36D Maker must ensure instrument is published and made available
 >
 > (1) This section applies to an instrument—
 >
-> - (a) made after the commencement of Part 5 (amendments to Legislation Act 2012) of the Trans-Pacific Partnership Agreement Amendment Act 2016; and
-> - (b) a copy of which is published and made available on the administrator’s website.
+> - (a) made after the commencement of Part 5 (amendments to Legislation Act 2012) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018; and
+> - (b) unless an enactment other than this section requires a copy of the instrument to be published and made available on the maker’s website.
 >
-> (2) The administrator must ensure that the instrument’s details are in or with a copy of the instrument as published and made available on the administrator’s website.
+> (2) The maker must ensure that a copy of the instrument is as soon as practicable published and made available on the maker’s website.
 >
-> (3) However, details of an instrument are taken to be in or with a copy of the instrument as published and made available on the administrator’s website if—
+> ### Duty to ensure details are in or with copies as on maker’s website
+>
+> #### 36E Maker must ensure details are in or with instrument
+>
+> (1) This section applies to an instrument—
+>
+> - (a) made after the commencement of Part 5 (amendments to Legislation Act 2012) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018; and
+> - (b) a copy of which is published and made available on the maker’s website.
+>
+> (2) The maker must ensure that the instrument’s details are in or with a copy of the instrument as published and made available on the maker’s website.
+>
+> (3) However, details of an instrument are taken to be in or with a copy of the instrument as published and made available on the maker’s website if—
 >
 > - (a) the instrument amends (without also replacing wholly) a principal instrument; and
 > - (b) the details relate to the amendments the instrument makes to the principal instrument; and
-> - (c) the details are in or with a compilation of the principal instrument published and made available on the administrator’s website.
+> - (c) the details are in or with a compilation of the principal instrument published and made available on the maker’s website.
 >
-> (4) The Chief Parliamentary Counsel must give all or any administrators, and ensure there is or are in force for all instruments, a direction or directions setting out, in general terms, the nature of their details.
+> (4) The Chief Parliamentary Counsel must give all or any makers, and ensure there is or are in force for all instruments, a direction or directions setting out, in general terms, the nature of their details.
 >
 > (5) A direction given under this section—
 >
-> - (a) must as soon as practicable be published and made available on an Internet site maintained by or on behalf of the New Zealand Government:
+> - (a) must as soon as practicable be published and made available on the central website:
 > - (b) is not a legislative instrument, or a disallowable instrument, for the purposes of this Act, and does not have to be presented to the House of Representatives under section 41.
 >
-> (6) The administrator must, if required to do so by a document given by the Chief Parliamentary Counsel, republish a copy of the instrument promptly on the administrator’s website in a form that complies with this section.
+> (6) The maker must, if required to do so by a document given by the Chief Parliamentary Counsel, republish a copy of the instrument promptly on the maker’s website in a form that complies with this section.
 >
-> ### Links to be forwarded and made available on legislation website
+> ### Links to be forwarded and made available on central website
 >
 > #### 36F Links to be forwarded as directed
 >
 > (1) This section applies to an instrument—
 >
-> - (a) made after the commencement of Part 5 (amendments to Legislation Act 2012) of the Trans-Pacific Partnership Agreement Amendment Act 2016; and
-> - (b) a copy of which is published and made available on the administrator’s website.
+> - (a) made after the commencement of Part 5 (amendments to Legislation Act 2012) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018; and
+> - (b) a copy of which is published and made available on the maker’s website.
 >
-> (2) The administrator must forward the instrument’s links to the Chief Parliamentary Counsel, without delay and in line with all applicable directions given under this section.
+> (2) The maker must forward the instrument’s links to the Chief Parliamentary Counsel, without delay and in line with all applicable directions given under this section.
 >
-> (3) The Chief Parliamentary Counsel must give all or any administrators, and ensure there is or are in force for all instruments, a direction or directions setting out, in general terms, the nature of their links and the form and manner in which they are to be forwarded.
+> (3) The Chief Parliamentary Counsel must give all or any makers, and ensure there is or are in force for all instruments, a direction or directions setting out, in general terms, the nature of their links and the form and manner in which they are to be forwarded.
 >
 > (4) A direction given under this section—
 >
-> - (a) must as soon as practicable be published and made available on an Internet site maintained by or on behalf of the New Zealand Government:
+> - (a) must as soon as practicable be published and made available on the central website:
 > - (b) is not a legislative instrument, or a disallowable instrument, for the purposes of this Act, and does not have to be presented to the House of Representatives under section 41.
 >
-> #### 36G Links forwarded must be published and made available
+> #### 36G Links forwarded and other instruments must be published and made available
 >
-> The Chief Parliamentary Counsel must ensure that links forwarded under section 36F are as soon as practicable published and made available on the legislation website.
+> The Chief Parliamentary Counsel must ensure that the following are as soon as practicable published and made available on the central website:
+>
+> - (a) links forwarded under section 36F:
+> - (b) legislative instruments published under section 6 (including instruments published under section 14).
+
+<details><summary>Amendment history</summary>
+
+- Section 63: amended, on 26 October 2018, by [section 12(1)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(2)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(3)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(4)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(5)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(6)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(7)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(8)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(9)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(10)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(11)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(12)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(13)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(14)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(15)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(16)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(17)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(18)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(19)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(20)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(21)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(22)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(23)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 63: amended, on 26 October 2018, by [section 12(24)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54805) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838333"></a>
 
@@ -1860,7 +2098,7 @@ In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 This Part amends the [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) (the **principal Act**).
 
-OIC
+OIC LI 2018/227 2018-12-30
 
 [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880)
 
@@ -1882,6 +2120,18 @@ OIC
 
 In [section 13(1)(a)(ii)](../2005/82-overseas-investment-act-2005.md#DLM358019), (b)(ii), and (c), after “$100 million”, insert “or an alternative monetary threshold that applies in accordance with regulations made under section 61A”.
 
+<a id="LMS113892"></a>
+
+#### 68A Section 61 amended (Regulations)
+
+In [section 61(1)(i)](../2005/82-overseas-investment-act-2005.md#DLM358084) (as replaced by [section 46(4)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7513032) of the Overseas Investment Amendment Act 2018), replace “either or both of overseas investments in sensitive land and overseas investments in significant business assets” with “overseas investments in sensitive land”.
+
+<details><summary>Amendment history</summary>
+
+- Section 68A: inserted, on 26 October 2018, by [section 13](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS82500) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
 <a id="DLM6838340"></a>
 
 #### 69 New section 61A inserted (Regulations regarding alternative monetary thresholds for overseas investments in significant business assets)
@@ -1892,24 +2142,36 @@ After [section 61](../2005/82-overseas-investment-act-2005.md#DLM358084), insert
 >
 > (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations in order to implement obligations in all or any of the following international agreements in respect of certain overseas investments in New Zealand in significant business assets by certain investors:
 >
+> - (aaa) the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018:
 > - (a) the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016:
 > - (b) the Free Trade Agreement between New Zealand and the Republic of Korea done at Seoul on 23 March 2015:
 > - (c) the Agreement between New Zealand and the Separate Customs Territory of Taiwan, Penghu, Kinmen and Matsu on Economic Cooperation done at Wellington on 10 July 2013:
 > - (d) the Protocol on Investment to the New Zealand–Australia Closer Economic Relations Trade Agreement done at Wellington on 16 February 2011:
 > - (e) the New Zealand–Hong Kong, China Closer Economic Partnership Agreement done at Hong Kong on 29 March 2010:
-> - (f) the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
+> - (f) the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008:
+> - (g) the Trans-Pacific Strategic Economic Partnership Agreement, done at Wellington on 18 July 2005.
 >
 > (2) Regulations made under subsection (1) may provide for alternative monetary thresholds under section 13 that apply, on terms and conditions (if any), to 1 or more classes of transactions, persons, interests, rights, and assets.
 >
 > (3) The Minister must be satisfied, before making a recommendation under this section, that the regulations do not provide for an alternative monetary threshold that is higher than the amount provided for in the relevant international agreement referred to in subsection (1), but the text of the regulations may otherwise differ from the text of an agreement.
 >
 > (4) Regulations made under subsection (1) may incorporate by reference any provisions of an international agreement referred to in that subsection.
+>
+> (5) Regulations made under subsection (1) may be made only to implement obligations in an international agreement that has entered into force for New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 69: amended, on 26 October 2018, by [section 14(1)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54807) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 69: amended, on 26 October 2018, by [section 14(2)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54807) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 69: amended, on 26 October 2018, by [section 14(3)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54807) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838342"></a>
 
 #### 70 Schedule 1AA amended
 
-In Schedule 1AA, after Part 1, insert the Part 2 set out in [Schedule 3](#DLM6838474) of this Act.
+In [Schedule 1AA](../2005/82-overseas-investment-act-2005.md#LMS111985), after Part 1, insert the Part 2 set out in [Schedule 3](#DLM6838474) of this Act.
 
 <details><summary>Amendment history</summary>
 
@@ -1930,6 +2192,14 @@ This Part amends the [Patents Act 2013](../2013/68-patents-act-2013.md#DLM141900
 OIC
 
 [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000)
+
+Excluding sections 71 and 72, and section 77 (only for as it applies to bringing into force the Part 2 heading and clause 4 of Schedule 1AA, which commence on 30 December 2018).
+
+OIC LI 2018/227 2018-12-30
+
+[Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000)
+
+Sections 71 and 72, and section 77 (only for the purpose of bringing into force the Part 2 heading and clause 4 of Schedule 1AA).
 
 <a id="DLM6838346"></a>
 
@@ -2260,21 +2530,30 @@ After [section 146](../2013/68-patents-act-2013.md#DLM2843024), insert:
 
 #### 77 Schedule 1AA amended
 
-In Schedule 1AA, after Part 1 (as inserted by [section 6](89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636733) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016), insert:
+In [Schedule 1AA](../2013/68-patents-act-2013.md#DLM7123505), after Part 1 (as inserted by [section 6](89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636733) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016), insert:
 
-> ## Part 2 Transitional and savings provisions arising from Trans-Pacific Partnership Agreement Amendment Act 2016
+> ## Part 2 Transitional and savings provisions arising from Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 >
 > #### 4 New 1-year grace period applies only to public disclosures that occur on or after commencement
 >
-> Section 9(1)(f) applies only to disclosures that occur on or after the commencement of section 72 of the Trans-Pacific Partnership Agreement Amendment Act 2016.
+> Section 9(1)(f) applies only to disclosures that occur on or after the commencement of section 72 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
 >
 > #### 5 Sections 111A and 111B apply only if patent date is on or after commencement
 >
-> Sections 111A and 111B (extension of term if unreasonable delay in granting patent) apply only to a patent with a patent date that is on or after the commencement of section 75 of the Trans-Pacific Partnership Agreement Amendment Act 2016.
+> Sections 111A and 111B (extension of term if unreasonable delay in granting patent) apply only to a patent with a patent date that is on or after the commencement of section 75 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
 >
 > #### 6 Sections 111C to 111G apply only if marketing approval application is made on or after commencement
 >
-> Sections 111C to 111G (extension of term if unreasonable curtailment of effective patent term as result of marketing approval process) apply only if the marketing approval application is made on or after the commencement of section 75 of the Trans-Pacific Partnership Agreement Amendment Act 2016.
+> Sections 111C to 111G (extension of term if unreasonable curtailment of effective patent term as result of marketing approval process) apply only if the marketing approval application is made on or after the commencement of section 75 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 77: amended, on 26 October 2018, by [section 15(1)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54810) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 77: amended, on 26 October 2018, by [section 15(2)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54810) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 77: amended, on 26 October 2018, by [section 15(3)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54810) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 77: amended, on 26 October 2018, by [section 15(4)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54810) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838393"></a>
 
@@ -2286,7 +2565,7 @@ In Schedule 1AA, after Part 1 (as inserted by [section 6](89-patents-trans-tasma
 
 This Part amends the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767) (the **principal Act**).
 
-OIC
+OIC LI 2018/227 2018-12-30
 
 [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767)
 
@@ -2296,9 +2575,19 @@ OIC
 
 In [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773), insert in their appropriate alphabetical order:
 
+> **CPTPP** means the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, done at Santiago, Chile, on 8 March 2018
+>
+> **specified CPTPP party** means a country that is for the time being declared by Order in Council under section 7A(1)(baa) to be a specified CPTPP party for the purposes of this Act
+>
 > **specified TPP party** means a country that is for the time being declared by Order in Council under section 7A(1)(ba) to be a specified TPP party for the purposes of this Act
 >
 > **TPP** means the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016
+
+<details><summary>Amendment history</summary>
+
+- Section 79: amended, on 26 October 2018, by [section 16](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54817) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838401"></a>
 
@@ -2316,9 +2605,17 @@ In [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773), insert in their app
 
 (1) After [section 7A(1)(b)](../1988/155-tariff-act-1988.md#DLM137084), insert:
 
+> - (baa) declare a country that is a party to the CPTPP to be a specified CPTPP party for the purposes of this Act:
 > - (ba) declare a country that is a party to the TPP to be a specified TPP party for the purposes of this Act:
 
-(2) In [section 7A(3)](../1988/155-tariff-act-1988.md#DLM137084), after “specified TPA party”, insert “, a specified TPP party,”.
+(2) In [section 7A(3)](../1988/155-tariff-act-1988.md#DLM137084), after “specified TPA party”, insert “, a specified CPTPP party, a specified TPP party,”.
+
+<details><summary>Amendment history</summary>
+
+- Section 81(1): amended, on 26 October 2018, by [section 17(1)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54818) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Section 81(2): replaced, on 26 October 2018, by [section 17(2)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54818) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838406"></a>
 
@@ -2327,7 +2624,8 @@ In [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773), insert in their app
 (1) In [section 15A](../1988/155-tariff-act-1988.md#DLM137500), definition of **free trade agreement**, replace paragraph (e) with:
 
 > - (e) the Republic of Korea FTA; or
-> - (f) the TPP
+> - (f) the CPTPP; or
+> - (g) the TPP
 
 (2) In [section 15A](../1988/155-tariff-act-1988.md#DLM137500), insert in their appropriate alphabetical order:
 
@@ -2337,6 +2635,12 @@ In [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773), insert in their app
 >
 > **transitional safeguard investigation** means a transitional safeguard investigation started under section 15B(1)
 
+<details><summary>Amendment history</summary>
+
+- Section 82(1): amended, on 26 October 2018, by [section 18](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54820) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
+
 <a id="DLM6838414"></a>
 
 #### 83 Section 15B amended (Chief executive may undertake transitional safeguard investigation)
@@ -2345,7 +2649,7 @@ In [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773), insert in their app
 
 (2) After [section 15B(1)](../1988/155-tariff-act-1988.md#DLM137516), insert:
 
-> (1A) The chief executive may undertake an emergency action investigation to ascertain whether textile or apparel goods that have been subject to tariff reduction or removal after the entry into force of the TPP—
+> (1A) The chief executive may undertake an emergency action investigation to ascertain whether textile or apparel goods that have been subject to tariff reduction or removal after the entry into force of the CPTPP or the TPP—
 >
 > - (a) are being imported in increased quantities (in absolute terms or relative to the domestic market); and
 > - (b) are causing, or threatening to cause, serious damage to an industry producing a like or directly competitive good.
@@ -2354,6 +2658,12 @@ In [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773), insert in their app
 
 - (a) after “safeguard investigation”, insert “or an emergency action investigation”; and
 - (b) after “safeguard measure”, insert “or an emergency action measure”.
+
+<details><summary>Amendment history</summary>
+
+- Section 83(2): amended, on 26 October 2018, by [section 19](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54821) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838415"></a>
 
@@ -2410,7 +2720,13 @@ In [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773), insert in their app
 
 (8) After [section 15F(6)](../1988/155-tariff-act-1988.md#DLM137524), insert:
 
-> (7) If the Minister applies an emergency action measure under this section, the chief executive must, in respect of each year or part of a year that the measure remains in force, provide a report to the affected TPP party on the action.
+> (7) If the Minister applies an emergency action measure under this section, the chief executive must, in respect of each year or part of a year that the measure remains in force, provide a report to the affected CPTPP or TPP party, as the case may be, on the action.
+
+<details><summary>Amendment history</summary>
+
+- Section 86(8): amended, on 26 October 2018, by [section 20](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54822) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838418"></a>
 
@@ -2426,7 +2742,13 @@ In [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773), insert in their app
 
 After [section 15H(7)](../1988/155-tariff-act-1988.md#DLM137528), insert:
 
-> (8) No provisional transitional safeguard measure may be applied under the TPP.
+> (8) No provisional transitional safeguard measure may be applied under the CPTPP or the TPP.
+
+<details><summary>Amendment history</summary>
+
+- Section 88: amended, on 26 October 2018, by [section 21](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54823) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838420"></a>
 
@@ -2442,17 +2764,37 @@ This Part, in accordance with [section 9F(1)](../1988/155-tariff-act-1988.md#DLM
 
 #### 90 Tariff, note 2 amended
 
-In the notes to the Tariff, note 2, penultimate paragraph, after “TPA”, insert “, TPP”.
+(1) In the notes to the Tariff, note 2, penultimate paragraph, after “TPA”, insert “, TPP”.
+
+(2) In the notes to the Tariff, note 2, penultimate paragraph, after “CN”, insert “, CPT”.
+
+<details><summary>Amendment history</summary>
+
+- Section 90(2): inserted, on 26 October 2018, by [section 22](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54825) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838423"></a>
 
 #### 91 Tariff, note 3 amended
 
-In the notes to the Tariff, note 3, after the item relating to a country that is a specified TPA party, insert:
+(1) In the notes to the Tariff, note 3, after the item relating to a country that is a specified TPA party, insert:
 
 > |  |  |
 > | --- | --- |
 > | Country that is a specified TPP party | TPP |
+
+(2) In the notes to the Tariff, note 3, after the item relating to China, insert:
+
+> |  |  |
+> | --- | --- |
+> | Country that is a specified CPTPP party | CPT |
+
+<details><summary>Amendment history</summary>
+
+- Section 91(2): inserted, on 26 October 2018, by [section 23](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54827) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838425"></a>
 
@@ -2464,7 +2806,7 @@ In the notes to the Tariff, note 3, after the item relating to a country that is
 
 This Part amends the [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) (the **principal Act**).
 
-OIC
+OIC LI 2018/227 2018-12-30
 
 [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239)
 
@@ -2626,21 +2968,27 @@ In [section 157(1)](../2002/49-trade-marks-act-2002.md#DLM165085), replace “se
 
 This Part amends the [Wine Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md) (the **principal regulations**).
 
-OIC
+OIC LI 2018/227 2018-12-30
 
 [Wine Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md)
 
 <a id="DLM6838455"></a>
 
-#### 106 New regulation 8A inserted (Labelling of grape ice wine for export following entry into force of Trans-Pacific Partnership Agreement)
+#### 106 New regulation 8A inserted (Labelling of grape ice wine for export)
 
 After [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/147-wine-regulations-2006.md), insert:
 
-> #### 8A Labelling of grape ice wine for export following entry into force of Trans-Pacific Partnership Agreement
+> #### 8A Labelling of grape ice wine for export
 >
-> (1) After the expiry of the TPP transitional period, no person may export grape wine that is labelled as Icewine, ice wine, ice-wine, or a similar variation of those terms unless the grape wine is made exclusively from grapes naturally frozen on the vine.
+> (1) After the expiry of the transitional period, no person may export grape wine that is labelled as Icewine, ice wine, ice-wine, or a similar variation of those terms unless the grape wine is made exclusively from grapes naturally frozen on the vine.
 >
-> (2) In subclause (1), **TPP transitional period** means the period of 3 years beginning with the date on which section 106 of the Trans-Pacific Partnership Agreement Amendment Act 2016 (which inserts this regulation) comes into force.
+> (2) In subclause (1), **transitional period** means the period of 3 years beginning with the date on which section 106 of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (which inserts this regulation) comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 106: replaced, on 26 October 2018, by [section 24](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54832) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838458"></a>
 
@@ -2700,7 +3048,7 @@ The heading to [section 188B](../1994/143-copyright-act-1994.md#DLM4039134)
 >
 > s 5A
 >
-> ## Part 1 Provisions relating to Trans-Pacific Partnership Agreement Amendment Act 2016
+> ## Part 1 Provisions relating to Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 >
 > #### 1 Applying Article 2.30.2 of Trans-Pacific Partnership Agreement
 >
@@ -2709,6 +3057,12 @@ The heading to [section 188B](../1994/143-copyright-act-1994.md#DLM4039134)
 > (2) Export licences in respect of the rights are to be allocated for the part of the quota year (despite clause 6 of Schedule 5B).
 >
 > (3) In this Act, references to an allocation period are to be read, in the case of those export licences, as references to the part of the quota year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 26 October 2018, by [section 25](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54835) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+
+</details>
 
 <a id="DLM6838474"></a>
 
@@ -2722,11 +3076,11 @@ The heading to [section 188B](../1994/143-copyright-act-1994.md#DLM4039134)
 
 </details>
 
-> ## Part 2 Provisions relating to Trans-Pacific Partnership Agreement Amendment Act 2016
+> ## Part 2 Provisions relating to Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018
 >
 > #### 11 Application
 >
-> The amendments to the Act made by the Trans-Pacific Partnership Agreement Amendment Act 2016, and the regulations made under section 61A, apply only to the acquisition of rights or interests in securities or of other property, or the establishment of any business, after the commencement of the Trans-Pacific Partnership Agreement Amendment Act 2016.
+> The amendments to the Act made by the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018, and the regulations made under section 61A, apply only to the acquisition of rights or interests in securities or of other property, or the establishment of any business, after the commencement of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018.
 >
 > #### 12 No refunds
 >
@@ -2734,12 +3088,14 @@ The heading to [section 188B](../1994/143-copyright-act-1994.md#DLM4039134)
 >
 > #### 13 Validation of exemptions for Australian investors
 >
-> Nothing in the Trans-Pacific Partnership Agreement Amendment Act 2016 affects the validity of the Overseas Investment (Australia) Amendment Regulations 2013, which are also declared to have been lawfully made and to be and always have been valid.
+> Nothing in the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 affects the validity of the Overseas Investment (Australia) Amendment Regulations 2013, which are also declared to have been lawfully made and to be and always have been valid.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 26 October 2018, by [section 26(1)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54837) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Schedule 3: amended, on 26 October 2018, by [section 26(2)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54837) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
+- Schedule 3: amended, on 26 October 2018, by [section 26(3)](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54837) of the Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018 (2018 No 41).
 - Schedule 3: amended, on 22 October 2018, by [section 51(5)(a)](../2018/25-overseas-investment-amendment-act-2018.md#LMS71200) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Schedule 3: amended, on 22 October 2018, by [section 51(5)(b)](../2018/25-overseas-investment-amendment-act-2018.md#LMS71200) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Schedule 3: amended, on 22 October 2018, by [section 51(5)(c)](../2018/25-overseas-investment-amendment-act-2018.md#LMS71200) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 
 </details>
@@ -2748,7 +3104,7 @@ The heading to [section 188B](../1994/143-copyright-act-1994.md#DLM4039134)
 
 ### 1 General
 
-This is a reprint of the Trans-Pacific Partnership Agreement Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -2759,5 +3115,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Trans-Pacific Partnership Agreement (CPTPP) Amendment Act 2018](../2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md#LMS54735) (2018 No 41)
 
 Overseas Investment Amendment Act 2018 (2018 No 25): [section 51](../2018/25-overseas-investment-amendment-act-2018.md#LMS71200)
