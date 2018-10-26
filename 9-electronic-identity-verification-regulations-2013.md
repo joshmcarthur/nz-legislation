@@ -10,9 +10,9 @@ gazetted: "2013-02-21"
 
 # Electronic Identity Verification Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2017-03-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2018-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 March 2017
+**Version as at:** 26 October 2018
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Department of Internal Affairs.
 
-Pursuant to [sections 67(1)](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777916), [69(1)](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM3967946), and [70](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM4529016) of the Electronic Identity Verification Act 2012, His Excellency the Governor-General makes the following regulations, acting—
+Pursuant to [sections 67(1)](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777916), [69(1)](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM3967946), and [70](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM4529016) of the [Electronic Identity Verification Act 2012](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777800), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister of Internal Affairs made after consulting the Privacy Commissioner in accordance with [section 70(4)](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM4529016) of that Act.
@@ -57,7 +57,7 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 
 #### 4 Participating agencies
 
-The following are declared to be participating agencies for the purposes of the [Act](../../../act/public/2012/123-electronic-identity-verification-act-2012.md#DLM1777800):
+(1) The following are declared to be participating agencies for the purposes of the Act:
 
 - (a) every organisation that is a public entity within the meaning of [section 5(1)](../../../act/public/2001/10-public-audit-act-2001.md#DLM88578) of the Public Audit Act 2001:
 - (b) every Office of Parliament within the meaning of [section 2(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989:
@@ -70,19 +70,52 @@ The following are declared to be participating agencies for the purposes of the 
 - (i) every qualifying financial entity within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008:
 - (j) every registered establishment within the meaning of [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
 - (k) every industry training organisation within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992:
-- (l) each of the bodies listed in [Schedule 1](#DLM5025513).
+- (l) every conveyancing practitioner within the meaning of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006:
+- (m) every incorporated conveyancing firm within the meaning of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006:
+- (n) every law firm within the meaning of [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009:
+- (o) every accounting practice within the meaning of [section 5(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 at least 1 director or senior manager of which is a specified accountant:
+- (p) every agent within the meaning of [section 4(1)](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008:
+- (q) each of the bodies listed in [Schedule 1](#DLM5025513).
+
+(2) For the purposes of subclause (1)(o),—
+
+**accounting body**, in relation to a specified accountant, means—
+
+- (a) an approved association within the meaning of [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013; or
+- (b) an accredited body within the meaning of [section 6(1)](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011, including the New Zealand Institute of Chartered Accountants constituted under the [New Zealand Institute of Chartered Accountants Act 1996](../../../act/public/1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391363); or
+- (c) an approved advisor group within the meaning of [section 20B(5)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM350419) of the Tax Administration Act 1994
+
+**director**, in relation to an accounting practice, means,—
+
+- (a) in the case of a company, any person occupying the position of director of the company by whatever name called:
+- (b) in the case of a partnership (other than a limited partnership), any partner:
+- (c) in the case of a limited partnership, any general partner:
+- (d) in the case of a body corporate or unincorporate, other than a company or partnership, any person occupying a position that is comparable with that of a director of a company
+
+**senior manager**, in relation to an accounting practice, means a principal or other person who is not a director but occupies a position that allows that person to exercise significant influence over the management or administration of the practice
+
+**specified accountant** means an accountant in public practice who is—
+
+- (a) a member of an accounting body and permitted by that body to offer accounting services to the public; or
+- (b) recognised as a qualified statutory accountant under [section 36S](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM6521253) of the Financial Reporting Act 2013.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(d): inserted, on 22 November 2013, by [regulation 4](455-electronic-identity-verification-amendment-regulations-2013.md#DLM5717008) of the Electronic Identity Verification Amendment Regulations 2013 (SR 2013/455).
-- Regulation 4(e): replaced, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
-- Regulation 4(f): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
-- Regulation 4(g): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
-- Regulation 4(h): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
-- Regulation 4(i): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
-- Regulation 4(j): replaced, on 30 September 2016, by [regulation 4](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962818) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
-- Regulation 4(k): inserted, on 30 September 2016, by [regulation 4](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962818) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
-- Regulation 4(l): inserted, on 30 September 2016, by [regulation 4](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962818) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
+- Regulation 4(1)(d): inserted, on 22 November 2013, by [regulation 4](455-electronic-identity-verification-amendment-regulations-2013.md#DLM5717008) of the Electronic Identity Verification Amendment Regulations 2013 (SR 2013/455).
+- Regulation 4(1)(e): replaced, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
+- Regulation 4(1)(f): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
+- Regulation 4(1)(g): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
+- Regulation 4(1)(h): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
+- Regulation 4(1)(i): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
+- Regulation 4(1)(j): replaced, on 30 September 2016, by [regulation 4](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962818) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
+- Regulation 4(1)(k): inserted, on 30 September 2016, by [regulation 4](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962818) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
+- Regulation 4(1)(l): replaced, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
+- Regulation 4(1)(m): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
+- Regulation 4(1)(n): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
+- Regulation 4(1)(o): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
+- Regulation 4(1)(p): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
+- Regulation 4(1)(q): inserted, on 26 October 2018, by [regulation 4(1)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
+- Regulation 4(2): inserted, on 26 October 2018, by [regulation 4(2)](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104945) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
 
 </details>
 
@@ -181,6 +214,8 @@ Medi-map Limited
 
 Nest Kids and Co Limited
 
+New Zealand Law Society, within the meaning of [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
+
 New Zealand Racing Board
 
 Ngāti Whātua Ōrākei Whai Maia Limited
@@ -227,12 +262,15 @@ Talentwire Limited
 
 The Tenancy Practice Service Limited
 
+Trade Me Limited
+
 Trustworks New Zealand Limited
 
 Youchooze IT Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 26 October 2018, by [regulation 5](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104946) of the Electronic Identity Verification Amendment Regulations 2018 (LI 2018/207).
 - Schedule 1: amended, on 17 March 2017, by [regulation 4](../2017/45-electronic-identity-verification-amendment-regulations-2017.md#DLM7128808) of the Electronic Identity Verification Amendment Regulations 2017 (LI 2017/45).
 - Schedule 1: amended, on 30 September 2016, by [regulation 6](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962805) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
 - Schedule 1: amended, on 28 August 2015, by [regulation 4](../2015/203-electronic-identity-verification-amendment-regulations-no-2-2015.md#DLM6557308) of the Electronic Identity Verification Amendment Regulations (No 2) 2015 (LI 2015/203).
@@ -282,6 +320,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electronic Identity Verification Amendment Regulations 2018](../2018/207-electronic-identity-verification-amendment-regulations-2018.md#LMS104930) (LI 2018/207)
 
 [Electronic Identity Verification Amendment Regulations 2017](../2017/45-electronic-identity-verification-amendment-regulations-2017.md#DLM7128800) (LI 2017/45)
 
