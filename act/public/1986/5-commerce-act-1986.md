@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2018-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 26 October 2018
 
 **Assent:** 28 April 1986
 
@@ -97,8 +97,6 @@ The purpose of this Act is to promote competition in markets for the long-term b
 - (a) means the Commerce Commission established under [Part 1](#DLM87969); or
 - (b) for the purposes of determining any matter or class of matter specified in a direction under [section 16(1)](#DLM88215), means the Division of the Commission specified in the direction in accordance with section 16(5)
 
-**Commissioner** means a Commissioner appointed under [section 74AA(1)](#DLM89404)
-
 **court** means the High Court of New Zealand
 
 **covenant** means a covenant (including a promise not under seal) annexed to or running with an estate or interest in land (whether at law or in equity and whether or not for the benefit of other land); and **proposed covenant** has a corresponding meaning
@@ -160,6 +158,12 @@ The purpose of this Act is to promote competition in markets for the long-term b
 **price fixing** has the meaning given in [section 30A(2)](#DLM7416018)
 
 **provision**, in relation to an understanding or arrangement, means any matter forming part of or relating to the understanding or arrangement
+
+**publicly available**, in relation to making a document or information available, means that—
+
+- (a) the document or information is available for inspection, free of charge, on an Internet site that is publicly accessible at all reasonable times; and
+- (b) a copy of the document or information is available for inspection at all reasonable times, free of charge, at the head office of the person that is required to make it publicly available or, if the person is the Minister, at the head office of the department responsible for the administration of this Act; and
+- (c) copies of the document may be purchased by any person at a reasonable price
 
 **restricting output** has the meaning given in [section 30A(3)](#DLM7416018)
 
@@ -282,7 +286,7 @@ and **interconnected bodies corporate** has a corresponding meaning.
 - Section 2(1) **chairperson**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **collaborative activity**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(1) **Commission**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 2(1) **Commissioner**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) **Commissioner**: repealed, on 26 October 2018, by [section 17(1)](../2018/42-commerce-amendment-act-2018.md#LMS25579) of the Commerce Amendment Act 2018 (2018 No 42).
 - Section 2(1) **covenant**: amended, on 15 August 2017, by [section 32(2)(d)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090094) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(1) **deputy chairman**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **deputy chairperson**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -295,6 +299,7 @@ and **interconnected bodies corporate** has a corresponding meaning.
 - Section 2(1) **officer of the Commission**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **place**: inserted, on 1 July 1990, by [section 2(2)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 2(1) **price fixing**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 2(1) **publicly available**: inserted, on 26 October 2018, by [section 17(2)](../2018/42-commerce-amendment-act-2018.md#LMS25579) of the Commerce Amendment Act 2018 (2018 No 42).
 - Section 2(1) **restricting output**: inserted, on 15 August 2017, by [section 4](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090016)of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 2(1) **services** paragraph (a)(iv): added, on 8 July 2003, by [section 3(2)](../2003/32-commerce-amendment-act-2003.md#DLM198904) of the Commerce Amendment Act 2003 (2003 No 32).
 - Section 2(1) **share**: inserted, on 1 January 1991, by [section 2(3)](../1990/41-commerce-amendment-act-1990.md#DLM210454) of the Commerce Amendment Act 1990 (1990 No 41).
@@ -323,7 +328,7 @@ and **interconnected bodies corporate** has a corresponding meaning.
 
 (1) In this Act, **competition** means workable or effective competition.
 
-(1A) Every reference in this Act, except the reference in [section 36A(2)(b)](#DLM88284) and [(c)](#DLM88284), to the term **market** is a reference to a market in New Zealand for goods or services as well as other goods or services that, as a matter of fact and commercial common sense, are substitutable for them.
+(1A) Every reference in this Act, except the reference in [section 36A(2)(b) and (c)](#DLM88284), to the term **market** is a reference to a market in New Zealand for goods or services as well as other goods or services that, as a matter of fact and commercial common sense, are substitutable for them.
 
 (1B) The reference in [section 36A(2)(b)](#DLM88284) to the term **market**, in relation to a market in Australia, is a reference to a market in Australia for goods or services as well as other goods or services that, as a matter of fact and commercial common sense, are substitutable for them.
 
@@ -1092,11 +1097,12 @@ In this Act, in relation to a cartel provision,—
 
 (1) No cartel provision is enforceable.
 
-(2) However, nothing in subsection (1) affects the enforceability of a cartel provision in any contract to which [section 31](#DLM88272), [32](#DLM88273), [33](#DLM88274), 44A(4) and (5), or 44B applies.
+(2) However, nothing in subsection (1) affects the enforceability of a cartel provision in any contract to which [section 31](#DLM88272), [32](#DLM88273), [33](#DLM88274), 44A(4) or (5), or 44B applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 30C: inserted, on 15 August 2017, by [section 8](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090025) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 30C(2): amended, on 26 October 2018, by [section 18](../2018/42-commerce-amendment-act-2018.md#LMS25580) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -1120,7 +1126,7 @@ In this Act, in relation to a cartel provision,—
 
 (3) Nothing in [section 30(b)](#DLM88271) applies to a person in relation to a cartel provision that constitutes a restraint of trade if—
 
-- (a) the person and 1 or more other parties to the contract, arrangement, or understanding were involved in a collaborative activity that has ended; and
+- (a) the person and 1 or more other parties to the contract, arrangement, or understanding that contains the provision were involved in a collaborative activity that has ended; and
 - (b) the cartel provision was reasonably necessary for the purpose of the collaborative activity; and
 - (c) the collaborative activity did not end because the lessening of competition between any 2 or more parties became its dominant purpose.
 
@@ -1136,6 +1142,7 @@ In this Act, in relation to a cartel provision,—
 <details><summary>Amendment history</summary>
 
 - Section 31: replaced, on 15 August 2017, by [section 8](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090025) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
+- Section 31(3)(a): amended, on 26 October 2018, by [section 19](../2018/42-commerce-amendment-act-2018.md#LMS72426) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -1680,6 +1687,203 @@ Trade Practices Act 1974 s 50 (Aust)
 
 *\[Repealed\]*
 
+<a id="LMS114479"></a>
+
+## Part 3A Competition studies
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS114481"></a>
+
+#### 48 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**competition report** means a report prepared by the Commission under [section 51B](#LMS114552)
+
+**competition study** means a study of any factors that may affect competition for the supply or acquisition of goods or services
+
+**department** means a department of the public service specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+
+**organisation** means any of the following:
+
+- (a) an organisation named in Part 2 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975:
+- (b) an organisation named in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) of the Official Information Act 1982:
+- (c) the Auditor-General.
+
+<details><summary>Amendment history</summary>
+
+- Section 48: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS114542"></a>
+
+#### 49 Functions of Commission under this Part
+
+The functions of the Commission under this Act include carrying out competition studies, and preparing competition reports, under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 49: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS114544"></a>
+
+#### 50 Commission may carry out competition study
+
+(1) The Commission may carry out a competition study if the Commission considers it to be in the public interest to do so.
+
+(2) Before carrying out a competition study, the Commission must, by notice in the *Gazette*,—
+
+- (a) prescribe the terms of reference for the study; and
+- (b) specify the date by which the Commission will make the final competition report for the study publicly available.
+
+(3) A copy of the notice must be made publicly available.
+
+(4) The Commission may amend the notice in the manner set out in subsections (1) to (3).
+
+(5) The Commission may revoke the notice by further notice in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 50: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS114546"></a>
+
+#### 51 Minister may require Commission to carry out competition study
+
+(1) The Minister may, by notice in the *Gazette*, require the Commission to carry out a competition study if the Minister considers it to be in the public interest to do so.
+
+(2) The notice must—
+
+- (a) prescribe the terms of reference for the study; and
+- (b) specify the date by which the Commission must make the final report for the study publicly available.
+
+(3) A copy of the notice must be made publicly available.
+
+(4) Before issuing the notice, the Minister must consult the Commission on a draft of the notice.
+
+(5) The Minister may amend the notice in the manner set out in subsections (1) to (4).
+
+(6) The Minister, having first consulted with the Commission, may revoke the notice by further notice in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Section 51: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS114548"></a>
+
+#### 51A Competition study terms of reference
+
+(1) The terms of reference for a competition study must—
+
+- (a) specify the goods or services, or both, to which the study relates; and
+- (b) describe the scope of the study.
+
+(2) If the study is required by the Minister, the terms of reference may require the Commission to consult any of the following as part of the study:
+
+- (a) departments:
+- (b) organisations:
+- (c) persons:
+- (d) classes of persons.
+
+(3) If the Commission is carrying out the study on its own initiative, the terms of reference may name any of the following that it intends to consult as part of the study:
+
+- (a) departments:
+- (b) organisations:
+- (c) persons:
+- (d) classes of persons.
+
+(4) The Commission—
+
+- (a) must carry out the competition study in accordance with the terms of reference; and
+- (b) may exercise its discretion in relation to any ancillary matters that are related to, but not explicitly covered by, the terms of reference.
+
+<details><summary>Amendment history</summary>
+
+- Section 51A: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS114552"></a>
+
+#### 51B Preparation of competition report
+
+(1) The Commission must prepare a competition report that records its findings from the competition study.
+
+(2) The Commission may make recommendations in the report but it is not required to do so.
+
+(3) The recommendations may, without limitation, include 1 or more of the following:
+
+- (a) changes to legislation or other instruments:
+- (b) changes to the policies or practices of central or local government:
+- (c) changes to the policies or practices of a person or an organisation responsible for the oversight or regulation of a specified industry:
+- (d) changes to the amount or type of information made available by a person or an organisation in relation to a specified industry:
+- (e) that a person or an organisation research or monitor a specified matter:
+- (f) that persons within a specified industry change their behaviour.
+
+<details><summary>Amendment history</summary>
+
+- Section 51B: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS114565"></a>
+
+#### 51C Consultation on draft competition report
+
+(1) Before a competition report is finalised, the Commission must—
+
+- (a) make a draft report publicly available; and
+- (b) allow a reasonable time for comments on the draft.
+
+(2) In preparing its final report, the Commission must have regard to any comments received on the draft report within the time allowed.
+
+<details><summary>Amendment history</summary>
+
+- Section 51C: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS114569"></a>
+
+#### 51D Publication and status of competition report
+
+(1) The Commission must—
+
+- (a) provide the final competition report to the Minister; and
+- (b) at least 5 working days later, make the final competition report publicly available.
+
+(2) To avoid doubt, a competition report is not a determination of the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 51D: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS114574"></a>
+
+#### 51E Minister must respond to competition report
+
+The Minister must respond to the final competition report within a reasonable time after the report is made publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Section 51E: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
 <a id="DLM88433"></a>
 
 ## Part 4 Regulated goods or services
@@ -1776,7 +1980,10 @@ In this Part, unless the context otherwise requires,—
 
 **input methodology** means a description of any methodology, process, rule, or matter that includes any of the matters listed in [section 52T](#DLM1685460) and that is published by the Commission under [section 52W](#DLM1685463); and, in relation to particular goods or services, means any input methodology, or all input methodologies, that relate to the supply, or to suppliers, of those goods or services
 
-**inquiry** means an inquiry by the Commission carried out in accordance with [sections 52H to 52J](#DLM1685444)
+**inquiry** means,—
+
+- (a) for the purposes of [subpart 11](#DLM1685735), an inquiry by the Commission into the regulation of specified airport services that is carried out in accordance with [sections 56F to 56H](#DLM1685746); and
+- (b) for all other purposes, an inquiry by the Commission that is carried out in accordance with [sections 52H to 52J](#DLM1685444)
 
 **price**—
 
@@ -1784,12 +1991,6 @@ In this Part, unless the context otherwise requires,—
 - (b) includes any related terms of payment
 
 **pricing methodologies** means methodologies for setting the prices of individual goods or services, or classes of goods or services, and includes methodologies for setting different prices for different customer groups
-
-**publicly available**, in relation to making a document or information available, means that—
-
-- (a) the document or information is available for inspection, free of charge, on an Internet site that is publicly accessible at all reasonable times; and
-- (b) a copy of the document or information is available for inspection at all reasonable times, free of charge, at the head office of the person that is required to make it publicly available or, if the person is the Minister, at the head office of the department responsible for the administration of this Act; and
-- (c) copies of the document may be purchased by any person at a reasonable price
 
 **publicly disclose**, in relation to information required to be disclosed under information disclosure regulation, means to disclose information to the public in the manner required by a [section 52P](#DLM1685455) determination
 
@@ -1807,6 +2008,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 52C: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 52C **inquiry**: replaced, on 26 October 2018, by [section 5(1)](../2018/42-commerce-amendment-act-2018.md#LMS25531) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 52C **publicly available**: repealed, on 26 October 2018, by [section 5(2)](../2018/42-commerce-amendment-act-2018.md#LMS25531) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -2137,7 +2340,8 @@ In this Part, unless the context otherwise requires,—
 (2) Determinations must be made,—
 
 - (a) in the case of goods or services declared to be regulated by an Order in Council under [section 52N](#DLM1685451), as soon as practicable after the Order in Council is made; and
-- (b) in the case of goods or services declared to be regulated under any of [subparts 9 to 11](#DLM1686200), in accordance with [sections 54I](#DLM1940045), [54J](#DLM1940046), [54K](#DLM1940047), [55E](#DLM1685724), and [56E](#DLM1685744).
+- (b) in the case of goods or services declared to be regulated under [subparts 9](#DLM1686200) and [10](#DLM1685705), in accordance with [sections 54I](#DLM1940045), [54J](#DLM1940046), [54K](#DLM1940047), and [55E](#DLM1685724); and
+- (c) in the case of regulation being imposed on specified airport services under [section 56K](#LMS117267), in accordance with [section 56L](#LMS117276).
 
 (3) Determinations must—
 
@@ -2165,6 +2369,9 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 52P: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 52P(2)(b): amended, on 26 October 2018, by [section 6(1)(a)](../2018/42-commerce-amendment-act-2018.md#LMS25532) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 52P(2)(b): amended, on 26 October 2018, by [section 6(1)(b)](../2018/42-commerce-amendment-act-2018.md#LMS25532) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 52P(2)(c): inserted, on 26 October 2018, by [section 6(2)](../2018/42-commerce-amendment-act-2018.md#LMS25532) of the Commerce Amendment Act 2018 (2018 No 42).
 - Section 52P(9): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -2270,15 +2477,17 @@ Every relevant input methodology relating to the supply of particular goods or s
 
 #### 52U When input methodologies must be determined
 
-(1) The Commission must determine input methodologies for the goods or services regulated under [subparts 9 to 11](#DLM1686200) no later than 30 June 2010.
+(1) *\[Repealed\]*
 
-(2) The Minister may, on the written request of the Commission, extend the deadline referred to in subsection (1) once, by a period of up to 6 months, in which case notice of the extension must be given in the *Gazette*.
+(2) *\[Repealed\]*
 
 (3) The Commission must determine input methodologies for any goods or services that are the subject of an inquiry as soon as practicable after the Commission is satisfied that the parts of the test for the regulation of goods or services set out in paragraphs (a) and (b) of [section 52G(1)](#DLM1685442) are satisfied.
 
 <details><summary>Amendment history</summary>
 
 - Section 52U: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 52U(1): repealed, on 26 October 2018, by [section 7](../2018/42-commerce-amendment-act-2018.md#LMS25533) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 52U(2): repealed, on 26 October 2018, by [section 7](../2018/42-commerce-amendment-act-2018.md#LMS25533) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -2475,9 +2684,12 @@ The purpose of information disclosure regulation is to ensure that sufficient in
 - (a) may monitor and analyse all information disclosed in accordance with the information disclosure requirements; and
 - (b) must, as soon as practicable after any information is publicly disclosed, publish a summary and analysis of that information for the purpose of promoting greater understanding of the performance of individual regulated suppliers, their relative performance, and the changes in performance over time.
 
+(3) To avoid doubt, the Commission may, as part of a summary and analysis, include an analysis of how effective the information disclosure requirements imposed on the goods or services are in promoting the purpose of this Part.
+
 <details><summary>Amendment history</summary>
 
 - Section 53B: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 53B(3): inserted, on 26 October 2018, by [section 8](../2018/42-commerce-amendment-act-2018.md#LMS25534) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -2897,7 +3109,7 @@ A supplier that makes a proposal to the Commission—
 
 (3) If the supplier fails to provide any additional information requested by the Commission under subsection (2)(b), the Commission may discontinue any consideration of the proposal.
 
-(4) If a proposal is discontinued under subsection (2) or (3), [section 53Q(3)](#DLM1685456) does not apply and the supplier may make another proposal within the regulatory period (except in the 12 months before the default price-quality path is due to be reset).
+(4) If a proposal is discontinued under subsection (2) or (3), [section 53Q(3)](#DLM1685624) does not apply and the supplier may make another proposal within the regulatory period (except in the 12 months before the default price-quality path is due to be reset).
 
 <details><summary>Amendment history</summary>
 
@@ -3118,7 +3330,7 @@ The time frames specified in [sections 53S](#DLM1685626) and [53T](#DLM1685627) 
 
 #### 53ZD Powers of Commission under this Part
 
-For the purpose of carrying out its functions and exercising its powers under this Part, the Commission may, in addition to exercising its powers under [section 98](#DLM89917), do any of the following:
+(1) For the purpose of carrying out its functions and exercising its powers under this Part, the Commission may, in addition to exercising its powers under [section 98](#DLM89917), do any of the following:
 
 - (a) consult with any person the Commission considers may assist it:
 - (b) investigate any of the following:
@@ -3134,9 +3346,12 @@ For the purpose of carrying out its functions and exercising its powers under th
   - (ii) to answer any questions about any matter that the Commission has reason to believe may be relevant to the investigation, audit, or inquiry:
 - (f) by notice in writing, require any supplier of the goods or services, at the time and place specified in the notice, to produce or supply to the Commission an expert opinion from an appropriately qualified person, or from a member of a class of appropriately qualified persons, as determined by the Commission in relation to the matters in paragraph (b), (c), (d), or (e)(i).
 
+(2) In subsection (1)(e), **inquiry** also means an inquiry carried out in accordance with [sections 56F to 56H](#DLM1685746).
+
 <details><summary>Amendment history</summary>
 
 - Section 53ZD: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 53ZD(2): inserted, on 26 October 2018, by [section 9](../2018/42-commerce-amendment-act-2018.md#LMS25536) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -4158,7 +4373,7 @@ Gas pipeline services are subject to default/customised price-quality regulation
 
 <details><summary>Amendment history</summary>
 
-- Subpart 11 heading: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Subpart 11: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -4166,7 +4381,7 @@ Gas pipeline services are subject to default/customised price-quality regulation
 
 <details><summary>Amendment history</summary>
 
-- Heading: substituted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Heading: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -4174,56 +4389,52 @@ Gas pipeline services are subject to default/customised price-quality regulation
 
 #### 56 Overview of subpart
 
-(1) This subpart provides—
+(1) This subpart provides that—
 
-- (a) that specified airport services (at Auckland, Wellington, and Christchurch airports) are subject to information disclosure under this Part; and
-- (b) for the transition to the new regime provided for in this Part; and
-- (c) for a review of the new regime as soon as any new price is set in 2012 for specified airport services.
+- (a) specified airport services are subject to information disclosure regulation under this Part; and
+- (b) negotiate/arbitrate regulation, default/customised price-quality regulation, or individual price-quality regulation may be imposed on specified airport services after an inquiry; and
+- (c) other services may be declared specified airport services by Order in Council.
 
 (2) This section is only a guide.
 
 <details><summary>Amendment history</summary>
 
-- Section 56: substituted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 56: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
 <a id="DLM1685738"></a>
 
-#### 56A Meaning of specified airport services
+#### 56A Interpretation
 
-(1) In this Part, unless the context otherwise requires, **specified airport services** means all of the services supplied by the companies referred to in subsection (2) in markets directly related to the following activities (whether for international and domestic flights):
+(1) In this subpart,—
+
+**specified airport company** means—
+
+- (a) the company (as defined in [section 2](../1987/195-auckland-airport-act-1987.md#DLM125376) of the Auckland Airport Act 1987) that operates Auckland International Airport or any subsidiary of, or successor to, that company that operates all or part of the airport; and
+- (b) the company (as defined in [section 2](../1990/56-wellington-airport-act-1990.md#DLM211896) of the Wellington Airport Act 1990) that operates Wellington International Airport or any subsidiary of, or successor to, that company that operates all or part of the airport; and
+- (c) the airport company (as defined in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966) that operates Christchurch International Airport or any subsidiary of, or successor to, that company that operates all or part of the airport
+
+**specified airport services** means all of the services supplied by specified airport companies in markets directly related to the following activities (whether for international or domestic flights):
 
 - (a) aircraft and freight activities:
 - (b) airfield activities:
 - (c) specified passenger terminal activities:
-- (d) any other services that are determined by the Governor-General, by Order in Council made on the recommendation of the Minister under subsection (4), to be specified airport services for the purposes of this Part.
+- (d) any other services declared to be specified airport services by Order in Council made under [section 56M](#LMS117280).
 
-(2) The companies are—
-
-- (a) the company (as defined in [section 2](../1987/195-auckland-airport-act-1987.md#DLM125376) of the Auckland Airport Act 1987) that operates Auckland International Airport or any subsidiary of, or successor to, that company that operates all or part of the airport:
-- (b) the company (as defined in [section 2](../1990/56-wellington-airport-act-1990.md#DLM211896) of the Wellington Airport Act 1990) that operates Wellington International Airport or any subsidiary of, or successor to, that company that operates all or part of the airport:
-- (c) the airport company (as defined in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966) that operates Christchurch International Airport or any subsidiary of, or successor to, that company that operates all or part of the airport.
-
-(3) Terms used in subsection (1)(a) to (c) have the same meanings as in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966.
-
-(4) The Minister may recommend that an Order in Council be made under subsection (1)(d) only if the Minister is satisfied that—
-
-- (a) the Commission has made a recommendation to the same effect; and
-- (b) the services are supplied in a market where any or all of the companies referred to in subsection (2) have a substantial degree of market power; and
-- (c) the Commission has consulted (without necessarily holding an inquiry) with interested parties.
+(2) In subsection (1), **aircraft and freight activities**, **airfield activities**, and **specified passenger terminal activities** have the same meanings as in [section 2](../1966/51-airport-authorities-act-1966.md#DLM379829) of the Airport Authorities Act 1966.
 
 <details><summary>Amendment history</summary>
 
-- Section 56A: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 56A: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
-### Imposition of regulation under this Part
+### Specified airport services regulated under this Part
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Heading: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -4235,87 +4446,278 @@ Specified airport services are regulated under this Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 56B: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 56B: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
 <a id="DLM1685742"></a>
 
-#### 56C Specified airport services are subject to information disclosure regulation
+#### 56C Specified airport services subject to information disclosure regulation
 
 Specified airport services are subject to information disclosure regulation under this Part.
 
 <details><summary>Amendment history</summary>
 
-- Section 56C: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 56C: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
 <a id="DLM1685743"></a>
 
-#### 56D Duty to also disclose to Secretary of Transport
+#### 56D Specified airport services subject to additional regulation if imposed by Order in Council
 
-Each supplier of specified airport services must supply to the Secretary of Transport a copy of any information disclosed under this Part, as soon as practicable after so disclosing it.
+In addition to information disclosure regulation, specified airport services are subject to the type of regulation (if any) imposed by Order in Council made under [section 56K](#LMS117267).
 
 <details><summary>Amendment history</summary>
 
-- Section 56D: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 56D: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+### Duty to supply information to Secretary
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
 <a id="DLM1685744"></a>
 
-#### 56E Commission must make determination specifying how subpart applies
+#### 56E Duty to supply information to Secretary
 
-The [section 52P](#DLM1685455) determinations that specify how information disclosure regulation applies to each supplier of specified airport services must be made no later than 1 July 2010 (or, if the deadline for determining input methodologies is extended under [section 52U(2)](#DLM1685461), no later than the day after the date to which that deadline is extended).
+A specified airport company must, as soon as practicable after disclosing information under this Part, supply a copy of the information to the Secretary (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990).
 
 <details><summary>Amendment history</summary>
 
-- Section 56E: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 56E: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
-### How information disclosure regulation applies
+### Commission inquiry into regulation of specified airport services
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Heading: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
 <a id="DLM1685746"></a>
 
-#### 56F Transitional provision until Commission publishes information disclosure requirements
+#### 56F How inquiry triggered
 
-(1) The [Airport Authorities (Airport Companies Information Disclosure) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/242-airport-authorities-airport-companies-information-disclosure-regulations-1999.md#DLM290139) continue to apply to each supplier of specified airport services in respect of every financial year that precedes the first financial year to which a determination made by the Commission under [section 56E](#DLM1685744) applies to that supplier.
+(1) The Commission—
 
-(2) After that, no regulations made under [section 9A](../1966/51-airport-authorities-act-1966.md#DLM380065) of the Airport Authorities Act 1966 apply to that supplier.
+- (a) must hold an inquiry into the regulation of specified airport services if required to do so by the Minister; and
+- (b) may hold an inquiry on its own initiative.
 
-(3) Each supplier of specified airport services must supply to the Commission a copy of any information disclosed under those regulations, as soon as practicable after so disclosing.
+(2) Any requirement by the Minister must—
 
-(4) The Commission may monitor and analyse any information supplied to it under this section.
+- (a) be in writing; and
+- (b) specify the date by which the Commission must make a recommendation to the Minister under [section 56H](#LMS117216).
 
 <details><summary>Amendment history</summary>
 
-- Section 56F: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 56F: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
 <a id="DLM1685747"></a>
 
-#### 56G Transitional provision requiring review after new prices set
+#### 56G Commission inquiry
 
-(1) As soon as practicable after any new price for a specified airport service is set in or after 2012 by a supplier of the service, the Commission must—
+(1) In conducting an inquiry into the regulation of specified airport services, the Commission must consider—
 
-- (a) review the information that has been disclosed by suppliers of specified airport services under [subpart 4](#DLM1685601); and
-- (b) consult (without necessarily holding an inquiry) with interested parties; and
-- (c) report to the Ministers of Commerce and Transport as to how effectively information disclosure regulation under this Part is promoting the purpose in [section 52A](#DLM1685404) in respect of the specified airport services.
+- (a) whether, in addition to information disclosure regulation, 1 of the following types of regulation should be imposed on the services:
+  - (i) negotiate/arbitrate regulation:
+  - (ii) default/customised price-quality regulation:
+  - (iii) individual price-quality regulation; and
+- (b) if so, how that type of regulation should apply to specified airport companies.
 
-(2) To avoid doubt, subsection (1) applies regardless of whether or not any new price for a specified airport service is set before 2012.
+(2) As part of the inquiry, the Commission must—
+
+- (a) determine or amend (and then apply) input methodologies for the supply of the services, in accordance with [subpart 3](#DLM1685457); and
+- (b) when considering whether a type of regulation might be imposed, assess the benefits of imposing different types of regulation in meeting the purpose of this Part against the costs of imposing those types of regulation.
+
+(3) The input methodologies must be determined or amended as soon as practicable after the inquiry is triggered.
+
+(4) During an inquiry, the Commission may have regard to any other matters it considers necessary or desirable for the purpose of the inquiry.
+
+(5) An inquiry under this section must follow the process set out in [section 52J](#DLM1685446).
 
 <details><summary>Amendment history</summary>
 
-- Section 56G: inserted, on 14 October 2008, by [section 4](../2008/70-commerce-amendment-act-2008.md#DLM1194520) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 56G: replaced, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS117216"></a>
+
+#### 56H Commission’s recommendations following inquiry
+
+(1) At the end of an inquiry, having considered the matters in [section 56G](#DLM1685747), the Commission must make a recommendation to the Minister on whether 1 of the following should be imposed on specified airport services:
+
+- (a) negotiate/arbitrate regulation:
+- (b) default/customised price-quality regulation:
+- (c) individual price-quality regulation.
+
+(2) If the Commission recommends imposing a type of regulation specified in subsection (1), its recommendation must state the following:
+
+- (a) the type of regulation that is recommended:
+- (b) what input methodologies apply:
+- (c) if negotiate/arbitrate regulation is recommended, the material provisions of the negotiation process and arbitration process:
+- (d) if default/customised price-quality regulation is recommended, the default price path and quality standards:
+- (e) if individual price-quality regulation is recommended, the material provisions to apply.
+
+(3) The Minister must publish the Commission’s recommendation, and may do so in whatever way the Minister considers appropriate.
+
+(4) To avoid doubt, a recommendation by the Commission is not a determination of the Commission.
+
+<details><summary>Amendment history</summary>
+
+- Section 56H: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+### Order in Council imposing additional type of regulation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS117220"></a>
+
+#### 56I Minister must consider Commission’s recommendation
+
+(1) The Minister must consider any recommendation of the Commission made under [section 56H](#LMS117216).
+
+(2) When considering the recommendation, the Minister—
+
+- (a) must consult with the Minister of Transport; and
+- (b) may request further information or advice from the Commission.
+
+(3) If the Minister proposes a different type of regulation to the type that the Commission recommends, the Minister must request written advice from the Commission on what the material provisions of a [section 52P](#DLM1685455) determination would be likely to be under the Minister’s proposal.
+
+(4) Any request by the Minister under subsection (3), and the Commission’s advice on it, must be made publicly available.
+
+(5) If the Commission receives a request under subsection (3), it may, at its discretion,—
+
+- (a) consult with interested parties; or
+- (b) reopen its inquiry, in which case [section 52J](#DLM1685446) applies with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 56I: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS117265"></a>
+
+#### 56J Minister’s decision and recommendation
+
+(1) Having considered the Commission’s recommendation in accordance with [section 56I](#LMS117220) and any written advice given following a request under section 56I(3), the Minister must—
+
+- (a) decide whether, in addition to information disclosure regulation, 1 of the following types of regulation should be imposed on specified airport services:
+  - (i) negotiate/arbitrate regulation:
+  - (ii) default/customised price-quality regulation:
+  - (iii) individual price-quality regulation; and
+- (b) if so, make a recommendation to the Governor-General specifying the type of regulation that should be imposed.
+
+(2) The Minister’s decision may be the same as, or different from, the Commission’s recommendation under [section 56H](#LMS117216).
+
+(3) If the Minister’s decision is different from the Commission’s recommendation, the Minister must set out the reasons for the decision and make the decision, with the reasons, publicly available.
+
+<details><summary>Amendment history</summary>
+
+- Section 56J: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS117267"></a>
+
+#### 56K Order in Council imposing additional type of regulation
+
+(1) The Governor-General may, on the recommendation of the Minister made under [section 56J](#LMS117265), make an Order in Council imposing 1 of the following types of regulation on specified airport services:
+
+- (a) negotiate/arbitrate regulation:
+- (b) default/customised price-quality regulation:
+- (c) individual price-quality regulation.
+
+(2) The order must include an expiry date (which must be no later than 20 years after the commencement date) at the close of which the order is revoked.
+
+(3) Despite subsection (2), the order may be earlier revoked in the manner in which it was made.
+
+(4) The order is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 56K: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS117276"></a>
+
+#### 56L Commission determination about how regulation applies
+
+(1) As soon as practicable after an Order in Council is made under [section 56K](#LMS117267), the Commission must make a [section 52P](#DLM1685455) determination specifying how the type of regulation imposed by the order will apply to specified airport services.
+
+(2) The determination must not differ in any material respect from the recommendation under [section 56H](#LMS117216), or (if applicable) from any advice given to the Minister under [section 56I(3)](#LMS117220).
+
+<details><summary>Amendment history</summary>
+
+- Section 56L: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+### Declaring services to be specified airport services
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS117280"></a>
+
+#### 56M Order in Council declaring specified airport services
+
+(1) The Governor-General may, on the recommendation of the Minister, make an Order in Council declaring 1 or more services to be specified airport services for the purposes of this subpart.
+
+(2) Before recommending that an Order in Council be made, the Minister must be satisfied that—
+
+- (a) the Commission has made a recommendation to the same effect; and
+- (b) the Commission has consulted (without necessarily holding an inquiry) with interested parties.
+
+(3) Before making a recommendation under subsection (2)(a), the Commission—
+
+- (a) must assess the benefits, in meeting the purpose of this Part, of declaring the services to be specified airport services against the costs of declaring the services to be specified airport services; and
+- (b) must be satisfied that the services are supplied in a market where 1 or more of the specified airport companies have a substantial degree of market power.
+
+<details><summary>Amendment history</summary>
+
+- Section 56M: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+### Subpart 2 not limited
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS117284"></a>
+
+#### 56N Subpart 2 not limited
+
+This subpart does not limit [subpart 2](#DLM1685439), which allows for regulation to be imposed on particular goods or services.
+
+<details><summary>Amendment history</summary>
+
+- Section 56N: inserted, on 26 October 2018, by [section 10](../2018/42-commerce-amendment-act-2018.md#LMS25565) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -5584,9 +5986,12 @@ Nothing in [section 27](#DLM88263), [47](#DLM88421), or [47A](#DLM7415526) appli
 
 (3) An undertaking given to the Commission under subsection (1) is deemed to form part of the clearance given or the authorisation granted in relation to the acquisition to which the undertaking relates.
 
+(4) This section overrides [section 74A](#DLM89406).
+
 <details><summary>Amendment history</summary>
 
 - Section 69A: inserted, on 1 January 1991, by [section 23](../1990/41-commerce-amendment-act-1990.md#DLM210477) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 69A(4): inserted, on 26 October 2018, by [section 11](../2018/42-commerce-amendment-act-2018.md#LMS76636) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -5790,109 +6195,92 @@ Nothing in [section 27](#DLM88263), [47](#DLM88421), or [47A](#DLM7415526) appli
 
 ## Part 6 Enforcement, remedies, and appeals
 
-### Cease and desist orders
+### Power to accept undertakings
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 April 2002, by [section 15(1)](../2001/32-commerce-amendment-act-2001.md#DLM92279) of the Commerce Amendment Act 2001 (2001 No 32).
+- Heading: replaced, on 26 October 2018, by [section 12](../2018/42-commerce-amendment-act-2018.md#LMS25571) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
 <a id="DLM89404"></a>
 
-#### 74AA Cease and desist Commissioners
-
-(1) The Governor-General, on the recommendation of the Minister (which recommendation may be given only after consultation by the Minister with the Attorney-General), must appoint 2 persons as Commissioners for the sole purpose of hearing cease and desist applications in accordance with [sections 74A to 74C](#DLM89406).
-
-(2) The Minister may not recommend a person for appointment as a Commissioner unless that person—
-
-- (a) is a barrister or solicitor; and
-- (b) would qualify for appointment as a member of the Commission under [section 9(4)(a)](#DLM87976) of this Act and [sections 29(2)](../2004/115-crown-entities-act-2004.md#DLM329955) and [30(2)](../2004/115-crown-entities-act-2004.md#DLM329956) of the Crown Entities Act 2004.
-
-(3) The notice of appointment must—
-
-- (a) state—
-  - (i) the date on which the appointment takes effect; and
-  - (ii) the term of appointment, which may be 5 years or any shorter period that is stated in the notice; and
-- (b) be published by the Minister in the *Gazette* as soon as practicable after being given.
-
-(4) [Section 106](#DLM89961) of this Act and [sections 31](../2004/115-crown-entities-act-2004.md#DLM329958), [32(2) to (4)](../2004/115-crown-entities-act-2004.md#DLM329959), [34](../2004/115-crown-entities-act-2004.md#DLM329961), [35](../2004/115-crown-entities-act-2004.md#DLM329962), [39 to 45](../2004/115-crown-entities-act-2004.md#DLM329966), [47](../2004/115-crown-entities-act-2004.md#DLM329975), [48](../2004/115-crown-entities-act-2004.md#DLM329976), [62 to 68](../2004/115-crown-entities-act-2004.md#DLM329995), [122 to 126](../2004/115-crown-entities-act-2004.md#DLM330374) (as applied by [section 106(3B)](#DLM89961) of this Act), and [188 to 190](../2004/115-crown-entities-act-2004.md#DLM330598) of the Crown Entities Act 2004 apply to a Commissioner, with any necessary modification, as if he or she were a member of the Commission.
-
-(5) A Commissioner must act independently of the Commission in carrying out his or her functions under this Act.
-
-(6) The Commission must include in its annual report under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 the information in [section 152(1)(a) and (d) to (f)](../2004/115-crown-entities-act-2004.md#DLM330554) of that Act, in respect of each Commissioner.
+#### 74AA Commission may accept undertakings
 
 <details><summary>Amendment history</summary>
 
-- Section 74AA: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 74AA: repealed, on 26 October 2018, by [section 12](../2018/42-commerce-amendment-act-2018.md#LMS25571) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM89406"></a>
 
-#### 74A Commissioner may make cease and desist orders
+#### 74A Commission may accept undertakings
 
-(1) A Commissioner may make a cease and desist order, by consent or following a hearing held under [section 74C](#DLM89411), if the Commissioner is satisfied that—
+(1) The Commission may accept a written undertaking given by, or on behalf of, a person in connection with any matter relating to the enforcement of this Act.
 
-- (a) a prima facie case has been made out that a person has engaged in any conduct referred to in [section 80(1)](#DLM89442) or [section 83(1)](#DLM89473); and
-- (b) it is necessary to act urgently—
-  - (i) to prevent a particular person or consumers from suffering serious loss or damage:
-  - (ii) in the interests of the public.
+(2) The person may withdraw or vary the undertaking with the consent of the Commission.
 
-(2) Subject to subsection (3)(a), the effect of a cease and desist order is to restrain conduct for any period and on any terms that are specified in the order.
+(3) *See* [section 69A](#DLM89072), which overrides this section in respect of undertakings relating to clearances or authorisations for business acquisitions.
 
-(3) A cease and desist order made under subsection (1)—
-
-- (a) may require a person to do something only if the Commissioner is satisfied that restraining the person from engaging in the conduct will not restore competition, or the potential for competition, in a market:
-- (b) must be in writing with the facts and reasons for it clearly set out:
-- (c) is deemed to be a determination of the Commission that is subject to appeal in accordance with [sections 91 to 97](#DLM89498).
+1986 No 121 [s 46A](121-fair-trading-act-1986.md#DLM5838502)
 
 <details><summary>Amendment history</summary>
 
-- Section 74A: inserted, on 1 April 2002, by [section 15(1)](../2001/32-commerce-amendment-act-2001.md#DLM92279) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 74A: replaced, on 26 October 2018, by [section 12](../2018/42-commerce-amendment-act-2018.md#LMS25571) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
 <a id="DLM89408"></a>
 
-#### 74B Investigation, notice, and opportunity to be heard
+#### 74B Matters included in undertakings
 
-A cease and desist order may be made under [section 74A](#DLM89406) only if—
+(1) An undertaking under [section 74A](#DLM89406) may, without limitation, include either or both of the following:
 
-- (a) an investigation has been conducted into the alleged contravention of this Act and a report has been submitted to the Commission recommending that a cease and desist order be sought; and
-- (b) the Commission agrees with the recommendation in the report and directs an employee of the Commission to make an application for a cease and desist order; and
-- (c) the person against whom an order is sought is served with notice in writing of the following matters:
-  - (i) the nature of the alleged contravention:
-  - (ii) the terms of the proposed order:
-  - (iii) the reasons for the order; and
-- (d) the person against whom an order is sought has an opportunity to—
-  - (i) access the relevant information held by the Commission:
-  - (ii) make a written submission:
-  - (iii) consent to the terms of the proposed order or have the matter determined by a Commissioner following a hearing.
+- (a) an undertaking to pay compensation to any person or otherwise take action to avoid, remedy, or mitigate any actual or likely adverse effects arising from a contravention, or possible contravention, of this Act:
+- (b) an undertaking to pay to the Commission all or part of the Commission’s costs incurred in investigating, or bringing proceedings in relation to, a contravention, or possible contravention, of this Act.
+
+(2) However, the Commission may accept an undertaking relating to the enforcement of [section 47](#DLM88421) only if the undertaking is to dispose of assets or shares specified in the undertaking.
+
+(3) If the Commission accepts an undertaking that involves payment of compensation to any person, or payment of the Commission’s costs, the Commission must make the following information publicly available:
+
+- (a) the amount of the compensation, or of the Commission’s costs, that has been undertaken to be paid; and
+- (b) a brief description of the circumstances and nature of the contravention or possible contravention of this Act to which the undertaking relates.
+
+(4) In this section, a **contravention** means any of the following:
+
+- (a) an actual contravention:
+- (b) aiding, abetting, counselling, or procuring a contravention:
+- (c) inducing a contravention, whether by threats, promises, or otherwise:
+- (d) being in any way, directly or indirectly, knowingly concerned in, or party to, a contravention:
+- (e) conspiring with any other person in a contravention.
 
 <details><summary>Amendment history</summary>
 
-- Section 74B: inserted, on 1 April 2002, by [section 15(1)](../2001/32-commerce-amendment-act-2001.md#DLM92279) of the Commerce Amendment Act 2001 (2001 No 32).
-- Section 74B(b): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 74B: replaced, on 26 October 2018, by [section 12](../2018/42-commerce-amendment-act-2018.md#LMS25571) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
 <a id="DLM89411"></a>
 
-#### 74C Procedure at cease and desist hearing
+#### 74C Enforcement of undertakings
 
-(1) At every hearing for a cease and desist order, the Commissioner presiding over the hearing—
+(1) If the Commission considers that a person has breached an undertaking given under [section 74A](#DLM89406), the Commission may apply to the High Court for an order under subsection (2).
 
-- (a) must provide for as little formality and technicality as the requirements of this Act and a proper consideration of the matter permits:
-- (b) must permit the Commission and the person against whom an order is sought to appear and give evidence, to be represented by counsel, to call witnesses, and to cross-examine witnesses:
-- (c) has the necessary incidental powers in relation to the hearing of evidence, including the power to exclude irrelevant or repetitive evidence and the powers set out in [sections 99](#DLM89937) and [100](#DLM89944).
+(2) The court may make any 1 or more of the following orders if it is satisfied that the person has breached a term of the undertaking:
 
-(2) For the purposes of conducting a hearing for a cease and desist order, a Commissioner may exercise the powers in [section 98](#DLM89917) as if he or she were the Commission.
+- (a) an order directing the person to comply with the term:
+- (b) an order directing the person to pay to the Crown an amount not exceeding the amount of any financial benefit that the person has obtained directly or indirectly and that is reasonably attributable to the breach:
+- (c) any order that the court thinks appropriate that directs the person to compensate any other person who has suffered loss or damage as a result of the breach:
+- (d) an order for any consequential relief that the court thinks appropriate.
+
+1986 No 121 [s 46B](121-fair-trading-act-1986.md#DLM5838503)
 
 <details><summary>Amendment history</summary>
 
-- Section 74C: inserted, on 1 April 2002, by [section 15(1)](../2001/32-commerce-amendment-act-2001.md#DLM92279) of the Commerce Amendment Act 2001 (2001 No 32).
-- Section 74C(2): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 74C: replaced, on 26 October 2018, by [section 12](../2018/42-commerce-amendment-act-2018.md#LMS25571) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -5900,23 +6288,13 @@ A cease and desist order may be made under [section 74A](#DLM89406) only if—
 
 #### 74D Pecuniary penalties for contravention of cease and desist order
 
-(1) If the court is satisfied on the application of the Commission that a person has acted in contravention of an order made under [section 74A](#DLM89406), the court may order the person to pay to the Crown any pecuniary penalty that the court determines to be appropriate.
-
-(2) The amount of any pecuniary penalty must not exceed $500,000.
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) Proceedings under this section may be commenced within 3 years after the matter giving rise to the contravention was discovered or ought reasonably to have been discovered. However, no proceedings under this section may be commenced 10 years or more after the matter giving rise to the contravention.
-
 <details><summary>Amendment history</summary>
 
-- Section 74D: inserted, on 1 April 2002, by [section 15(1)](../2001/32-commerce-amendment-act-2001.md#DLM92279) of the Commerce Amendment Act 2001 (2001 No 32).
-- Section 74D(3): repealed, on 14 October 2008, by [section 12(2)(a)](../2008/70-commerce-amendment-act-2008.md#DLM1432010) of the Commerce Amendment Act 2008 (2008 No 70).
-- Section 74D(4): repealed, on 14 October 2008, by [section 12(2)(a)](../2008/70-commerce-amendment-act-2008.md#DLM1432010) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 74D: repealed, on 26 October 2018, by [section 12](../2018/42-commerce-amendment-act-2018.md#LMS25571) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
+
+*\[Repealed\]*
 
 ### Jurisdiction of courts
 
@@ -5924,9 +6302,9 @@ A cease and desist order may be made under [section 74A](#DLM89406) only if—
 
 #### 75 Jurisdiction of High Court
 
-(1) In accordance with this Part, the High Court shall hear and determine the following matters:
+(1) In accordance with this Part, the High Court must hear and determine the following matters:
 
-- (aa) applications for orders under [section 74D](#DLM89414):
+- (aa) applications for orders under [section 74C](#DLM89411) to enforce undertakings:
 - (a) in the case of contraventions of [Part 2](#DLM88261),—
   - (i) proceedings for the recovery of pecuniary penalties under [section 80](#DLM89442):
   - (ii) applications for injunctions under [section 81](#DLM89466):
@@ -5951,7 +6329,8 @@ A cease and desist order may be made under [section 74A](#DLM89406) only if—
 
 <details><summary>Amendment history</summary>
 
-- Section 75(1)(aa): inserted, on 26 May 2001, by [section 16(1)](../2001/32-commerce-amendment-act-2001.md#DLM92286) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 75(1): amended, on 26 October 2018, by [section 13(1)](../2018/42-commerce-amendment-act-2018.md#LMS25572) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 75(1)(aa): replaced, on 26 October 2018, by [section 13(2)](../2018/42-commerce-amendment-act-2018.md#LMS25572) of the Commerce Amendment Act 2018 (2018 No 42).
 - Section 75(1)(b)(i): substituted, on 1 January 1991, by [section 25](../1990/41-commerce-amendment-act-1990.md#DLM210479) of the Commerce Amendment Act 1990 (1990 No 41).
 - Section 75(1)(b)(iia): inserted, on 2 September 1996, by section 5 of the Commerce Amendment Act 1996 (1996 No 113).
 - Section 75(1)(c): substituted, on 14 October 2008, by [section 9(1)](../2008/70-commerce-amendment-act-2008.md#DLM1432007) of the Commerce Amendment Act 2008 (2008 No 70).
@@ -5966,12 +6345,14 @@ A cease and desist order may be made under [section 74A](#DLM89406) only if—
 
 <a id="DLM89424"></a>
 
-#### 76 Jurisdiction of District Courts
+#### 76 Jurisdiction of District Court
 
-In accordance with this Part, the District Court shall hear and determine proceedings for offences against [sections 86B](#DLM1688027), [87B](#DLM1688042), [100](#DLM89944), and [103](#DLM89951).
+In accordance with this Part, the District Court must hear and determine proceedings for offences against [sections 86B](#DLM1688027), [87B](#DLM1688042), [100](#DLM89944), and [103](#DLM89951).
 
 <details><summary>Amendment history</summary>
 
+- Section 76 heading: amended, on 26 October 2018, by [section 14(1)](../2018/42-commerce-amendment-act-2018.md#LMS25573) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 76: amended, on 26 October 2018, by [section 14(2)](../2018/42-commerce-amendment-act-2018.md#LMS25573) of the Commerce Amendment Act 2018 (2018 No 42).
 - Section 76: amended, on 14 October 2008, by [section 10](../2008/70-commerce-amendment-act-2008.md#DLM1432008) of the Commerce Amendment Act 2008 (2008 No 70).
 
 </details>
@@ -6746,13 +7127,15 @@ For the purposes of [sections 85A](#DLM1688003) and [85B](#DLM1688004), the cour
 (1) If the court is satisfied that goods or services that are subject to price-quality regulation are being supplied, or are likely to be supplied, in contravention of any price-quality requirement applying with respect to those goods or services, the court may do either or both of the following:
 
 - (a) grant an injunction restraining any supplier of those goods or services from supplying them in contravention of the price-quality requirement:
-- (b) requiring the supplier to supply the goods or services in accordance with the price-quality requirement applying to them.
+- (b) make an order requiring the supplier to supply the goods or services in accordance with the price-quality requirement applying to them.
 
-(2) An application for an order under this section may be made by any person.
+(2) An application for an injunction or an order under this section may be made by any person.
 
 <details><summary>Amendment history</summary>
 
 - Section 87C: inserted, on 14 October 2008, by [section 15](../2008/70-commerce-amendment-act-2008.md#DLM1432018) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 87C(1)(b): amended, on 26 October 2018, by [section 20(1)](../2018/42-commerce-amendment-act-2018.md#LMS45487) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 87C(2): amended, on 26 October 2018, by [section 20(2)](../2018/42-commerce-amendment-act-2018.md#LMS45487) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -6915,7 +7298,7 @@ The following persons may exercise the right of appeal pursuant to [section 91](
   - (ii) any person whose assets, or the shares in which, are proposed to be acquired pursuant to the clearance:
 - (d) in the case of an appeal against a determination made under [section 52P](#DLM1685455), any supplier or consumer (as defined in [section 52C](#DLM1685406)) of goods or services to which the determination relates:
 - (e) *\[Repealed\]*
-- (f) in the case of an appeal against a determination of a Commissioner under [section 74A](#DLM89406), any person against whom a cease and desist order was made.
+- (f) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -6925,7 +7308,7 @@ The following persons may exercise the right of appeal pursuant to [section 91](
 - Section 92(c): replaced, on 15 August 2017, by [section 28(3)](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090090) of the Commerce (Cartels and Other Matters) Amendment Act 2017 (2017 No 40).
 - Section 92(d): substituted, on 14 October 2008, by [section 18](../2008/70-commerce-amendment-act-2008.md#DLM1432035) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 92(e): repealed, on 14 October 2008, by [section 18](../2008/70-commerce-amendment-act-2008.md#DLM1432035) of the Commerce Amendment Act 2008 (2008 No 70).
-- Section 92(f): added, on 1 April 2002, by [section 15(2)](../2001/32-commerce-amendment-act-2001.md#DLM92279) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 92(f): repealed, on 26 October 2018, by [section 15](../2018/42-commerce-amendment-act-2018.md#LMS25574) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -7530,10 +7913,13 @@ The Commission must not provide information to an overseas regulator that the Co
 
 (4) Every person who, contrary to any order made by the Commission under subsection (1), publishes or communicates any information or document or evidence commits an offence and is liable, on conviction, to a fine not exceeding $4,000 in the case of a person not being a body corporate, and $12,000 in the case of a body corporate.
 
+(5) For the purposes of this section, an **inquiry** includes a competition study (as defined in [section 48](#LMS114481)).
+
 <details><summary>Amendment history</summary>
 
 - Section 100: substituted, on 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 100(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 100(5): inserted, on 26 October 2018, by [section 16](../2018/42-commerce-amendment-act-2018.md#LMS74770) of the Commerce Amendment Act 2018 (2018 No 42).
 
 </details>
 
@@ -8020,6 +8406,89 @@ s 33 of the Commerce (Cartels and Other Matters) Amendment Act 2017 (PCO 14455) 
 - (b) commencing or completing proceedings for an offence or a contravention to which this clause applies:
 - (c) imposing a penalty, or making an order, in relation to an offence or a contravention to which this clause applies.
 
+<a id="LMS118820"></a>
+
+## Part 2 Provisions relating to Commerce Amendment Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 26 October 2018, by [section 21](../2018/42-commerce-amendment-act-2018.md#LMS25581) of the Commerce Amendment Act 2018 (2018 No 42).
+
+</details>
+
+<a id="LMS118813"></a>
+
+#### 6 Interpretation
+
+(1) In this Part,—
+
+**Amendment Act 2018** means the [Commerce Amendment Act 2018](../2018/42-commerce-amendment-act-2018.md#LMS25494)
+
+**commencement date** means the date on which [section 12](../2018/42-commerce-amendment-act-2018.md#LMS25571) of the Amendment Act 2018 comes into force
+
+**Commissioner** has the meaning given in former [section 2(1)](#DLM87631)
+
+**outstanding application** means an application for a cease and desist order under former [section 74B(b)](#DLM89408) that was—
+
+- (a) made by an employee of the Commission before the commencement date; but
+- (b) not determined by a Commissioner (either by making, or declining to make, an order) before the commencement date.
+
+(2) In this Part, a reference to a former section (for example, former section 74B(b)) is a reference to that section as in force immediately before the commencement date.
+
+### Cease and desist orders
+
+<a id="LMS118815"></a>
+
+#### 7 Term of appointment of cease and desist Commissioners
+
+(1) If there are no outstanding applications, the Commissioners cease to hold office on the commencement date.
+
+(2) If there are 1 or more outstanding applications, the Commissioners continue in office under the notice of appointment made under former [section 74AA](#DLM89404).
+
+<a id="LMS118816"></a>
+
+#### 8 Applications for cease and desist orders made before commencement
+
+Former [sections 74A to 74C](#DLM89406) remain in force for the purposes of allowing a Commissioner to consider and determine an outstanding application.
+
+<a id="LMS118817"></a>
+
+#### 9 Cease and desist orders continued
+
+(1) The following continue in force on and from the commencement date:
+
+- (a) cease and desist orders made before the commencement date:
+- (b) cease and desist orders made on or after the commencement date in accordance with [clause 8](#LMS118816).
+
+(2) Former [section 74D](#DLM89414) continues to apply in relation to the orders described in subclause (1).
+
+(3) The High Court, on an application by the Commission or a person subject to a cease and desist order, may amend or revoke an order continued by subclause (1).
+
+<a id="LMS118818"></a>
+
+#### 10 Entitlement to appeal cease and desist order
+
+(1) Former [section 92(f)](#DLM89905) remains in force for the purpose of allowing a person to appeal against a determination of a Commissioner under former [section 74A](#DLM89406).
+
+(2) Subclause (1) applies irrespective of whether the determination was made—
+
+- (a) before the commencement date; or
+- (b) in accordance with [clause 8](#LMS118816), on or after the commencement date.
+
+<a id="LMS118819"></a>
+
+#### 11 Court may not refer appeals back for reconsideration
+
+(1) This clause applies if—
+
+- (a) the Commissioners have ceased to hold office, either under [clause 7(1)](#LMS118815) or because the term of appointment referred to in former [section 74AA(3)(a)(ii)](#DLM89404) has expired; but
+- (b) an appeal against a determination of a Commissioner under former [section 74A](#DLM89406) is being considered by the High Court.
+
+(2) The High Court—
+
+- (a) must determine the appeal under [section 93](#DLM89908); and
+- (b) despite [section 94](#DLM89910), must not refer any matter relating to the appeal back to the Commissioners to reconsider.
+
 <a id="DLM90400"></a>
 
 ## Schedule 1 Classes of merger or takeover proposals requiring prior clearance or authorisation by the Commission
@@ -8411,7 +8880,7 @@ see section 1
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Commerce Amendment Act 1990 and shall be read together with and deemed part of the Commerce Act 1986 (hereinafter referred to as “the principal Act”).
+(1) This Act may be cited as the [Commerce Amendment Act 1990](../1990/41-commerce-amendment-act-1990.md#DLM210448) and shall be read together with and deemed part of the Commerce Act 1986 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided in subsection (3), this Act shall come into force on 1 July 1990.
 
@@ -8516,6 +8985,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Commerce Amendment Act 2018](../2018/42-commerce-amendment-act-2018.md#LMS25494) (2018 No 42)
+
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 1](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962177)
 
 [Commerce (Cartels and Other Matters) Amendment Act 2017](../2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md#DLM4090002) (2017 No 40)
@@ -8554,27 +9025,27 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 Electricity Industry Act 2010 (2010 No 116): [sections 146–156](../2010/116-electricity-industry-act-2010.md#DLM2634577)
 
-Commerce Amendment Act 2008 (2008 No 70)
+[Commerce Amendment Act 2008](../2008/70-commerce-amendment-act-2008.md#DLM1194500) (2008 No 70)
 
-Commerce Amendment Act (No 2) 2005 (2005 No 95)
+[Commerce Amendment Act (No 2) 2005](../2005/95-commerce-amendment-act-no-2-2005.md#DLM361149) (2005 No 95)
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
 Employment Relations Amendment Act (No 2) 2004 (2004 No 86): [section 72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477)
 
-Commerce Amendment Act (No 2) 2004 (2004 No 82)
+[Commerce Amendment Act (No 2) 2004](../2004/82-commerce-amendment-act-no-2-2004.md#DLM315174) (2004 No 82)
 
-Commerce Amendment Act 2004 (2004 No 23)
+[Commerce Amendment Act 2004](../2004/23-commerce-amendment-act-2004.md#DLM244109) (2004 No 23)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
-Commerce Amendment Act 2003 (2003 No 32)
+[Commerce Amendment Act 2003](../2003/32-commerce-amendment-act-2003.md#DLM198398) (2003 No 32)
 
 Trade Marks Act 2002 (2002 No 49): [section 201](../2002/49-trade-marks-act-2002.md#DLM165256)
 
 Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
 
-Commerce Amendment Act 2001 (2001 No 32)
+[Commerce Amendment Act 2001](../2001/32-commerce-amendment-act-2001.md#DLM92214) (2001 No 32)
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
