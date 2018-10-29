@@ -10,9 +10,17 @@ gazetted: "2016-12-08"
 
 # Takeovers Code (Small Code Companies) Exemption Notice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/298/en/2016-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/298-takeovers-code-small-code-companies-exemption-notice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/298/en/2018-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [sections 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) and [45A](../../../act/public/1993/107-takeovers-act-1993.md#DLM5539106) of the Takeovers Act 1993, the Takeovers Panel, being satisfied of the matters set out in section 45(6) of that Act, gives the following notice.
+**Version as at:** 29 October 2018
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Takeovers Panel.
+
+Pursuant to [sections 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) and [45A](../../../act/public/1993/107-takeovers-act-1993.md#DLM5539106) of the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508), the Takeovers Panel, being satisfied of the matters set out in section 45(6) of that Act, gives the following notice.
 
 **Notice**
 
@@ -79,14 +87,21 @@ The exemption in [clause 4](#DLM7045910) is subject to the conditions that—
 - (a) the board of the small code company has previously resolved—
   - (i) to opt out of the Code in respect of the relevant transaction; and
   - (ii) that, in its opinion, it is in the best interests of the company to do so; and
-- (b) before the expiry of 28 days after the date of the board resolution, the company has sent to each holder of voting securities in the company, and to the Panel, a disclosure document for the relevant transaction that complies with [clause 6](#DLM7045912); and
+- (b) before the expiry of 20 working days after the date of the board resolution, the company has sent to each holder of voting securities in the company, and to the Panel, a disclosure document for the relevant transaction that complies with [clause 6](#DLM7045912); and
 - (c) the company has not, during the objection period stated in the disclosure document, received written notices objecting to the opt out from the Code from holders of 5% or more of the voting rights in the company that are not held or controlled by an exempt person or an exempt person’s associates; and
 - (d) the relevant transaction is made—
   - (i) after the end of the objection period; but
-  - (ii) before the expiry of 90 days after the date of the board resolution; and
+  - (ii) before the expiry of 60 working days after the date of the board resolution; and
 - (e) after the board resolution is made and before the relevant transaction is made,—
   - (i) the board has not ceased to have the opinion referred to in paragraph (a)(ii); and
   - (ii) A has not increased A’s voting control in the company by a means other than the relevant transaction.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(b): amended, on 29 October 2018, by [clause 14(2)](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100226) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
+- Clause 5(d)(ii): amended, on 29 October 2018, by [clause 14(3)](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100226) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
+
+</details>
 
 <a id="DLM7045912"></a>
 
@@ -113,9 +128,15 @@ The exemption in [clause 4](#DLM7045910) is subject to the conditions that—
   - (iv) the aggregate control percentage of the person and the person’s associates as a result of the transaction or, if the aggregate control percentage is not known, the maximum aggregate control percentage; and
 - (i) provide a form of written notice of objection, clear instructions for submitting the form, and reasonable means to facilitate submissions of those forms (including a prepaid reply envelope if sent by post).
 
-(2) The objection period stated under subclause (1)(b)(iv) must be a period of at least 21 days after the date on which the disclosure document is sent to holders.
+(2) The objection period stated under subclause (1)(b)(iv) must be a period of at least 15 working days after the date on which the disclosure document is sent to holders.
 
 (3) The disclosure document must not be longer than 2 A4 pages when printed by the company (excluding the form of notice of objection).
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(2): amended, on 29 October 2018, by [clause 14(4)](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100226) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
+
+</details>
 
 <a id="DLM7045944"></a>
 
@@ -131,9 +152,18 @@ See 1.30 Confluence — Commencement dates explained — Warning: If an amendmen
 
 <a id="DLM7045945"></a>
 
-#### 8 Transitional provision
+#### 8 Transitional provisions
 
-In relation to an allotment of voting securities in a small code company that takes place on or after 1 December 2016, any step carried out by the board or the company under [clause 5(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/178-takeovers-code-small-code-companies-exemption-notice-2015.md) of the Takeovers Code (Small Code Companies) Exemption Notice 2015 is deemed to have been carried out under [clause 5(a) or (b)](#DLM7045905) of this notice.
+(1) In relation to an allotment of voting securities in a small code company that takes place on or after 1 December 2016, any step carried out by the board or the company under [clause 5(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/178-takeovers-code-small-code-companies-exemption-notice-2015.md) of the Takeovers Code (Small Code Companies) Exemption Notice 2015 is deemed to have been carried out under [clause 5(a) or (b)](#DLM7045905) of this notice.
+
+(2) [Clauses 5](#DLM7045905) and [6](#DLM7045912), as in force immediately before the commencement of the [Takeovers Code (Class Exemptions) Amendment Notice 2018](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100191), continue to apply as if that notice had not been made to a relevant transaction in respect of which a resolution under clause 5(a) is made before that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8 heading: amended, on 29 October 2018, by [clause 14(5)](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100226) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
+- Clause 8(2): inserted, on 29 October 2018, by [clause 14(6)](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100226) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
+
+</details>
 
 Dated at Auckland this 30th day of November 2016.
 
@@ -142,6 +172,10 @@ Richard Andrew Coupe,<br>Chairperson.
 <a id="DLM7045947"></a>
 
 ## Statement of reasons
+
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Takeovers Code (Class Exemptions) Amendment Notice 2018**
 
 This notice applies to acts or omissions occurring on or after 1 December 2016.
 
@@ -157,8 +191,28 @@ The Takeovers Panel considers it appropriate to grant the exemption, and conside
 - the conditions of the exemption ensure that shareholders are treated fairly in the transaction and are provided with sufficient information so that they can decide for themselves whether to opt back into full Code compliance:
 - by ensuring that shareholders are treated fairly, but at lower cost to the company, the exemption maintains a proper relationship between the costs of compliance with the Code and the benefits resulting from it.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Takeovers Code (Class Exemptions) Amendment Notice 2018**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 December 2016.
 
-This notice is administered by the Takeovers Panel.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Takeovers Code (Small Code Companies) Exemption Notice 2016 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210): [clause 14](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100226)
