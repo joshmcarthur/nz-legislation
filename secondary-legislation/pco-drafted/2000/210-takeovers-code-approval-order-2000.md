@@ -1,5 +1,5 @@
 ---
-title: "Takeovers Code Approval Order 2000"
+title: "Takeovers Regulations 2000"
 work: "secondary-legislation/pco-drafted/2000/210"
 number: "SR 2000/210"
 made: "2000-10-16"
@@ -8,11 +8,13 @@ gazetted: "2000-10-19"
 
 <a id="DLM10100"></a>
 
-# Takeovers Code Approval Order 2000
+# Takeovers Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2017-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/210/en/2018-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2017
+**Version as at:** 29 October 2018
+
+**Former title:** Takeovers Code Approval Order 2000
 
 Michael Hardie Boys, Governor-General
 
@@ -20,7 +22,7 @@ Michael Hardie Boys, Governor-General
 
 At Wellington this 16th day of October 2000
 
-Present:<br> His Excellency the Governor-General in Council
+Present:<br>His Excellency the Governor-General in Council
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -28,7 +30,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 28(3)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325874) of the Takeovers Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister makes the following order.
+<details><summary>Amendment history</summary>
+
+- Regulations name: replaced, on 29 October 2018, by [regulation 4(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86874) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+Pursuant to [section 28(3)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325874) of the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and on the advice of the Minister makes the following order.
 
 **Order**
 
@@ -36,7 +44,23 @@ Pursuant to [section 28(3)](../../../act/public/1993/107-takeovers-act-1993.md#D
 
 #### 1 Title
 
-This order is the Takeovers Code Approval Order 2000.
+These regulations are the Takeovers Regulations 2000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 1: replaced, on 29 October 2018, by [regulation 4(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86874) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS114606"></a>
+
+## Part 1 Takeovers code
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: inserted, on 29 October 2018, by [regulation 5](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86876) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10105"></a>
 
@@ -44,11 +68,112 @@ This order is the Takeovers Code Approval Order 2000.
 
 The takeovers code recommended to the Minister by the Takeovers Panel and set out in the [Schedule](#DLM10106) is approved.
 
+<a id="LMS114617"></a>
+
+## Part 2 Fees
+
+<details><summary>Amendment history</summary>
+
+- Part 2: inserted, on 29 October 2018, by [regulation 6](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86887) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS114612"></a>
+
+#### 3 Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**Act** means the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508)
+
+**code** means the Takeovers Code under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: inserted, on 29 October 2018, by [regulation 6](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86887) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS114613"></a>
+
+#### 4 Fees payable to Panel for applications
+
+(1) The Panel may require payment to it of—
+
+- (a) a fee of $100 for an application referred to in subclause (2); and
+- (b) a fee calculated at the following hourly rates in respect of any of those applications:
+  - (i) for work carried out by a member of the Panel, an hourly rate of $200:
+  - (ii) for work carried out by an officer or employee of the Panel who holds a qualification in accountancy, business, commerce, economics, or law, an hourly rate of $145; and
+- (c) the costs incurred by the Panel for any of those applications in obtaining expert advice or expert assistance.
+
+(2) The fees and amounts set out in subclause (1) apply in respect of—
+
+- (a) an application for an exemption under [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Act:
+- (b) considering an application for an order under [section 236(1)](../../../act/public/1993/105-companies-act-1993.md#DLM321187) of the Companies Act 1993 that affects the voting rights of a code company (within the meaning of that term in [section 236A](../../../act/public/1993/105-companies-act-1993.md#DLM6183122) of that Act), and indicating whether or not the Panel has an objection to the order:
+- (c) an application for a determination under [section 48(2)(b)](../../../act/public/1993/107-takeovers-act-1993.md#DLM326766) or [49(2)(b)](../../../act/public/1993/107-takeovers-act-1993.md#DLM326769) of the Act:
+- (d) an application for approval under [rule 39(c)](#DLM10507) of the code:
+- (e) an application for approval to act as an independent adviser under the code:
+- (f) an application for consent to withdraw an offer under [rule 26(1)](#DLM10377) of the code:
+- (g) an application for the appointment of an independent person under [rule 58(1)](#DLM10590) of the code.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4: inserted, on 29 October 2018, by [regulation 6](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86887) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS114614"></a>
+
+#### 5 Fees payable to Panel for meetings held under section 32 of Act
+
+(1) The Panel may require payment to it of—
+
+- (a) a fee of $1,000 in respect of a meeting that is requested by a third party to be held under [section 32](../../../act/public/1993/107-takeovers-act-1993.md#DLM326180) of the Act; and
+- (b) a fee calculated at the following hourly rates in respect of a meeting held under [section 32](../../../act/public/1993/107-takeovers-act-1993.md#DLM326180) of the Act and in respect of the exercise of any of the Panel's powers under that section:
+  - (i) for work carried out by a member of the Panel, an hourly rate of $200:
+  - (ii) for work carried out by an officer or employee of the Panel who holds a qualification in accountancy, business, commerce, economics, or law, an hourly rate of $145; and
+- (c) the costs incurred by the Panel in obtaining, in respect of a meeting held under [section 32](../../../act/public/1993/107-takeovers-act-1993.md#DLM326180) of the Act and in respect of the exercise of any of the Panel's powers under that section, expert advice or expert assistance.
+
+(2) The fees and amounts set out in subclause (1) are payable, at the discretion of the Panel, either by—
+
+- (a) a third party who has requested that the Panel hold a meeting under [section 32](../../../act/public/1993/107-takeovers-act-1993.md#DLM326180) of the Act; or
+- (b) a person against whom the Panel has made a determination under [section 32(3)(b)](../../../act/public/1993/107-takeovers-act-1993.md#DLM326180) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: inserted, on 29 October 2018, by [regulation 6](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86887) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS114615"></a>
+
+#### 6 Costs payable to Panel
+
+The Panel may require payment to it of the costs incurred by it in the publication in the *Gazette* of a notice under the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of an exemption notice under [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: inserted, on 29 October 2018, by [regulation 6](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86887) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS114616"></a>
+
+#### 7 Fees exclusive of GST
+
+The fees prescribed in [regulations 4](#LMS114613) and [5](#LMS114614) are exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: inserted, on 29 October 2018, by [regulation 6](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86887) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
 <a id="DLM10106"></a>
 
 ## Schedule Takeovers code
 
-[cl 2](#DLM10105)
+[r 2](#DLM10105)
 
 <a id="DLM10109"></a>
 
@@ -105,6 +230,8 @@ This code comes into force on 1 July 2001.
 
 **dominant owner** has the meaning set out in [rule 50](#DLM10549)
 
+**electronic** has the same meaning as in [section 209](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md#DLM6844433) of the Contract and Commercial Law Act 2017
+
 **engaging in conduct** means doing or refusing to do an act, and includes,—
 
 - (a) omitting to do an act; or
@@ -145,6 +272,8 @@ This code comes into force on 1 July 2001.
 - (a) a condition referred to in [rule 23](#DLM10362); or
 - (b) any condition to which an offer is subject that relates to the offeror receiving a specified minimum level of acceptances in respect of voting securities
 
+**non-electronic form** means paper or another non-electronic form
+
 **offer** means an offer to which this code applies for voting securities and any other financial products to which the offer is required to extend under this code
 
 **offer document** means the offer and all accompanying information referred to in [rule 44](#DLM10531)
@@ -164,6 +293,8 @@ This code comes into force on 1 July 2001.
 
 **outstanding security holders** has the meaning set out in [rule 50](#DLM10549)
 
+**overseas company** has the same meaning as in [section 2(1)](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
+
 **Panel** means the Takeovers Panel established under [Part 1](../../../act/public/1993/107-takeovers-act-1993.md#DLM325580) of the Act
 
 **partial offer** means an offer under [rule 9](#DLM10324)
@@ -175,6 +306,8 @@ This code comes into force on 1 July 2001.
 **related company** has the same meaning as in [section 2(3)](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
 **relevant interest** has the meaning set out in [sections 235 to 238](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091299) of the Financial Markets Conduct Act 2013
+
+**senior manager**, in relation to a person (**A**), means a person who is not a director but occupies a position that allows that person to exercise significant influence over the management or administration of A (for example, a chief executive or a chief financial officer)
 
 **specified holder** has the meaning set out in [rule 14A](#DLM5267702)
 
@@ -201,6 +334,8 @@ This code comes into force on 1 July 2001.
 
 **underlying** has the meaning set out in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
+**URL** means a World Wide Web uniform resource locator
+
 **variation notice** means the notice referred to in [rule 28](#DLM10383)
 
 **voluntary sale** has the meaning set out in [rule 50](#DLM10549)
@@ -218,14 +353,14 @@ This code comes into force on 1 July 2001.
 
 **voting security** means an equity security that confers a voting right.
 
-(2) If, under this code, the time within which or the day on which any thing is to be done expires or falls on a day other than a working day as defined in [section 2](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, the time so limited is extended to, and such thing may be done, on the next day that is a working day as so defined.
+(2) *\[Revoked\]*
 
 (3) *\[Revoked\]*
 
 (4) A requirement in this code for an offeror (including, for the purposes of this rule, a dominant owner under [Part 7](#DLM10548) of this code) to send or pay or provide consideration is fulfilled if the offeror—
 
 - (a) vests the consideration in the offeree (for example, by electronically vesting financial products or electronically transferring money); and
-- (b) sends or provides written notice to the offeree that this has been done.
+- (b) sends written notice to the offeree that this has been done.
 
 <details><summary>Amendment history</summary>
 
@@ -238,6 +373,7 @@ This code comes into force on 1 July 2001.
 - Schedule rule 3(1) **director** paragraph (d): replaced, on 3 July 2014, by [section 32(3)](../../../act/public/2014/46-companies-amendment-act-2014.md#DLM4928828) of the Companies Amendment Act 2014 (2014 No 46).
 - Schedule rule 3(1) **director** paragraph (d): amended, on 1 December 2014, by [regulation 4(3)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **director** paragraph (f): replaced, on 3 July 2014, by [section 32(4)](../../../act/public/2014/46-companies-amendment-act-2014.md#DLM4928828) of the Companies Amendment Act 2014 (2014 No 46).
+- Schedule rule 3(1) **electronic**: inserted, on 29 October 2018, by [regulation 9(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86902) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 3(1) **engaging in conduct**: inserted, on 25 October 2006, by [section 27(2)](../../../act/public/2006/48-takeovers-amendment-act-2006.md#DLM384832) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Schedule rule 3(1) **entitled voter**: inserted, on 1 June 2013, by [regulation 4(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **equity security** paragraph (a): replaced, on 1 June 2013, by [regulation 4(5)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
@@ -248,30 +384,36 @@ This code comes into force on 1 July 2001.
 - Schedule rule 3(1) **listed**: revoked, on 1 December 2014, by [regulation 4(5)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **listed issuer**: inserted, on 1 December 2014, by [regulation 4(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **minimum acceptance condition**: inserted, on 1 December 2014, by [regulation 4(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 3(1) **non-electronic form**: inserted, on 29 October 2018, by [regulation 9(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86902) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 3(1) **offer**: amended, on 1 December 2014, by [regulation 4(6)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **offer period**: replaced, on 1 July 2007, by [regulation 4(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 3(1) **offeree**: replaced, on 1 June 2013, by [regulation 4(6)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **offeree** paragraph (a): amended, on 1 December 2014, by [regulation 4(7)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **offeror**: replaced, on 1 June 2013, by [regulation 4(7)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 3(1) **overseas company**: inserted, on 29 October 2018, by [regulation 9(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86902) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 3(1) **quoted**: inserted, on 1 December 2014, by [regulation 4(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **record date**: replaced, on 1 July 2007, by [regulation 4(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436612) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 3(1) **registered exchange**: revoked, on 1 December 2014, by [regulation 4(5)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **registered exchange's securities market**: revoked, on 1 December 2014, by [regulation 4(5)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **relevant interest**: inserted, on 1 December 2014, by [regulation 4(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 3(1) **senior manager**: inserted, on 29 October 2018, by [regulation 9(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86902) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 3(1) **specified holder**: inserted, on 1 June 2013, by [regulation 4(8)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **specified percentage**: amended, on 1 June 2013, by [regulation 4(9)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **specified person**: inserted, on 1 June 2013, by [regulation 4(8)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **stock exchange**: inserted, on 1 December 2014, by [regulation 4(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **target security**: inserted, on 1 June 2013, by [regulation 4(10)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **underlying**: inserted, on 1 December 2014, by [regulation 4(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 3(1) **URL**: inserted, on 29 October 2018, by [regulation 9(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86902) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 3(1) **voting period**: inserted, on 1 June 2013, by [regulation 4(10)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **voting right**: replaced, on 1 June 2013, by [regulation 4(11)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(1) **voting right**: amended, on 1 December 2014, by [regulation 4(8)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **voting right** paragraph (a): amended, on 1 December 2014, by [regulation 4(9)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 3(1) **voting right** paragraph (b): amended, on 1 December 2014, by [regulation 4(9)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 3(2): revoked, on 29 October 2018, by [regulation 9(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86902) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 3(3): revoked, on 31 August 2012, by [section 8(2)](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444816) of the Takeovers Amendment Act 2012 (2012 No 68).
 - Schedule rule 3(4): inserted, on 1 June 2013, by [regulation 4(12)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148407) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 3(4)(a): amended, on 1 December 2014, by [regulation 4(10)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288550) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 3(4)(b): amended, on 29 October 2018, by [regulation 9(3)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86902) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -313,6 +455,33 @@ This code comes into force on 1 July 2001.
 
 (2) A director of a company or other body corporate is not an associate of that company or body corporate merely because he or she is a director of that company or body corporate.
 
+<a id="LMS116711"></a>
+
+#### 4AA General provision relating to statements
+
+(1) This rule applies if this code requires a statement to be—
+
+- (a) included in a document; or
+- (b) provided to another person.
+
+(2) A statement that is included or provided is not invalid just because it contains minor differences from the statement required by these rules as long as the statement still has the same effect and is not misleading.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 4AA: inserted, on 29 October 2018, by [regulation 10](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86905) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS116714"></a>
+
+##### Transitional, savings, and related provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 October 2018, by [regulation 10](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86905) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
 <a id="DLM5265811"></a>
 
 #### 4A Transitional, savings, and related provisions
@@ -338,6 +507,96 @@ This code has effect despite any provision to the contrary in any agreement, con
 <details><summary>Amendment history</summary>
 
 - Schedule rule 5: amended, on 1 December 2014, by [regulation 7](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288582) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+
+</details>
+
+<a id="LMS116716"></a>
+
+##### How information or documents are given or sent
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 October 2018, by [regulation 11](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86914) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS116719"></a>
+
+#### 5A Information or documents must be given electronically to Panel
+
+Any information or document that a person must or may give or send to the Panel under this code must be sent to the Panel by—
+
+- (a) emailing it to the Panel at an email address that is used by the Panel; or
+- (b) using an information management facility (if any) that is provided by the Panel for this purpose and that is available on an Internet site maintained by or on behalf of the Panel; or
+- (c) any other electronic means approved by the Panel.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 5A: inserted, on 29 October 2018, by [regulation 11](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86914) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS116741"></a>
+
+#### 5B Information or documents must be given electronically or non-electronically to financial product holder
+
+(1) Any information or document that a relevant person must or may give or send to a financial product holder under this code must be sent to the financial product holder as follows:
+
+- (a) in the case of an e-shareholder, by sending it by electronic means to the e-shareholder (for example, an email with an attachment or an email containing a URL for the information or document); or
+- (b) in the case of a financial product holder that is a company but is not an e-shareholder, by emailing it to the company at an email address that is used by the company; or
+- (c) in the case of a financial product holder that is an overseas company but is not an e-shareholder, by emailing it to the overseas company at an email address that is used by the overseas company; or
+- (d) in any other case, by sending it to the financial product holder in a non-electronic form.
+
+(2) Subclause (1)(d) applies (instead of subclause (1)(a), (b), or (c)) if the relevant person—
+
+- (a) does not have—
+  - (i) an electronic address for the e-shareholder (in the case of subclause (1)(a)); or
+  - (ii) an email address for the company or overseas company (in the case of subclause (1)(b) or (c)); or
+- (b) has an address referred to in paragraph (a) but knows that it is not correct.
+
+(3) If the information or document is sent under subclause (1)(a), (b), or (c), the relevant person—
+
+- (a) may also send the information or document in a non-electronic form (free of charge); and
+- (b) must send the information or document in a non-electronic form (free of charge) within 1 working day after receiving a request from the financial product holder to send it in a non-electronic form.
+
+(4) In this rule,—
+
+**e-shareholder**, in relation to information or a document that must or may be given or sent to a financial product holder under this code, means a person who—
+
+- (a) is recorded in the code company’s financial products register as being a holder of financial products to which the information or document relates; and
+- (b) has notified the code company under [section 391(3A)](../../../act/public/1993/105-companies-act-1993.md#DLM323276) of the Companies Act 1993 (whether or not that notification applies to the information or document that must or may be given or sent)
+
+**relevant person** means—
+
+- (a) a code company:
+- (b) an offeror:
+- (c) a dominant owner:
+- (d) any person acting on behalf of any person referred to in paragraphs (a) to (c).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 5B: inserted, on 29 October 2018, by [regulation 11](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86914) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS116742"></a>
+
+#### 5C Information or documents must be given electronically to code company and offeror
+
+(1) This rule applies if any information or document must, under this code, be given or sent by—
+
+- (a) an offeror to a code company (for example, a takeover notice under [rule 41](#DLM10510)); or
+- (b) a code company to an offeror (for example, a target company statement under [rule 46](#DLM10540)); or
+- (c) a dominant owner to a code company (for example, a notice under [rule 51](#DLM10563)).
+
+(2) The information or document must be sent by—
+
+- (a) emailing it to the recipient at an email address that is used by the recipient; or
+- (b) any other electronic means agreed to by the parties.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 5C: inserted, on 29 October 2018, by [regulation 11](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86914) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -368,7 +627,7 @@ A person may become the holder or controller of an increased percentage of the v
 
 - (a) by an acquisition under a full offer (the main provisions are contained in [rule 8](#DLM10321), [Parts 4 to 6](#DLM10353), and [Schedules 1 to 3](#DLM10702)):
 - (b) by an acquisition under a partial offer (the main provisions are contained in [rules 9 to 14](#DLM10324), [Parts 4 to 6](#DLM10353), and [Schedules 1 to 3](#DLM10702)):
-- (c) by an acquisition by a person of voting securities in the code company or in any other body corporate from 1 or more other persons if the acquisition has been approved by an ordinary resolution of the code company in accordance with this code (the main provisions are contained in [rules 15](#DLM10339) and [17 to 19A](#DLM10344)):
+- (c) by an acquisition by a person of voting securities in the code company or in any other body corporate from 1 or more other persons if the acquisition has been approved by an ordinary resolution of the code company in accordance with this code (the main provisions are contained in [rules 15](#DLM10339), [16A](#LMS116733), and [17 to 19A](#DLM10344)):
 - (d) by an allotment to a person of voting securities in the code company or in any other body corporate if the allotment has been approved by an ordinary resolution of the code company in accordance with this code (the main provisions are contained in [rules 16 to 19B](#DLM10341)):
 - (e) if—
   - (i) the person holds or controls more than 50%, but less than 90%, of the voting rights in the code company; and
@@ -379,6 +638,7 @@ A person may become the holder or controller of an increased percentage of the v
 
 - Schedule rule 7(a): amended, on 1 July 2007, by [regulation 5(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 7(b): amended, on 1 July 2007, by [regulation 5(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 7(c): amended, on 29 October 2018, by [regulation 12](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86915) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 7(c): amended, on 1 July 2007, by [regulation 5(3)(a)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 7(c): amended, on 1 July 2007, by [regulation 5(3)(b)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436619) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 7(d): amended, on 1 June 2013, by [regulation 6](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148436) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
@@ -467,12 +727,12 @@ A person may become the holder or controller of an increased percentage of the v
 - (a) those persons recorded on the target company's financial products register (as at the end of the voting period) as holders of voting securities to which the offer relates; but
 - (b) not the offeror or its associates
 
-**voting period** is a period that commences with the date of the offer and ends with a date that is—
+**voting period** is a period that commences with the date of the offer and ends—
 
-- (a) no later than 7 days before the date first specified in the offer (under [rule 24(2)](#DLM10363)) as the end of the offer period; and
-- (b) at least 14 days after the date on which the offer document is sent in accordance with [rule 43B](#DLM10529).
+- (a) on or before the fifth working day before the date first specified in the offer (under [rule 24(2)](#DLM10363)) as the end of the offer period; and
+- (b) on or after the tenth working day after the date on which the offer document is sent in accordance with [rule 43B](#DLM10529).
 
-(2) A target company, or its agent, that receives an approval or objection before the expiration of the voting period must, if requested by the offeror, send a copy of the approval or objection to the offeror within 2 days of its receipt.
+(2) A target company, or its agent, that receives an approval or objection before the expiration of the voting period must, if requested by the offeror, send a copy of the approval or objection to the offeror within 2 working days after its receipt.
 
 <details><summary>Amendment history</summary>
 
@@ -486,6 +746,8 @@ A person may become the holder or controller of an increased percentage of the v
 - Schedule rule 10(1)(b)(vi): inserted, on 1 June 2013, by [regulation 8(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 10(1A): inserted, on 1 June 2013, by [regulation 8(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 10(1A) **entitled voters** paragraph (a): amended, on 1 December 2014, by [regulation 8](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288583) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 10(1A) **voting period**: replaced, on 29 October 2018, by [regulation 13(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86919) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 10(2): amended, on 29 October 2018, by [regulation 13(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86919) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 10(2): amended, on 1 June 2013, by [regulation 8(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148440) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
@@ -674,8 +936,8 @@ The notice of meeting sent by the code company containing the proposed resolutio
   - (ii) the percentage of the total voting securities of the code company that that number represents; and
 - (d) the consideration for the acquisition or the manner in which the consideration will be determined and when the consideration is payable; and
 - (e) the reasons for the transaction; and
-- (f) a statement to the effect that the acquisition, if approved, will be permitted under [rule 7(c)](#DLM10311) of the Takeovers Code as an exception to [rule 6](#DLM10310) of the Takeovers Code; and
-- (g) a statement by the person acquiring the voting securities setting out particulars of any agreement or arrangement (whether or not legally enforceable) that has been, or is intended to be, entered into between the person and any other person (other than between that person and the person disposing of the voting securities in respect of the matters referred to in paragraphs (a) to (e)) relating to the acquisition, holding, or control of the voting securities to be acquired, or to the exercise of voting rights in the code company; and
+- (f) a statement that the acquisition, if approved, will be permitted under [rule 7(c)](#DLM10311) of the Takeovers Code as an exception to [rule 6](#DLM10310) of the Takeovers Code; and
+- (g) a statement by each person identified under paragraph (a)(i) and (ii) setting out particulars of any agreement or arrangement (whether or not legally enforceable) that has been, or is intended to be, entered into between the person and any other person (other than between that person and the person disposing of the voting securities in respect of the matters referred to in paragraphs (a) to (e)) relating to the acquisition, holding, or control of the voting securities to be acquired, or to the exercise of voting rights in the code company; and
 - (h) the report from an independent adviser that complies with [rule 18](#DLM10346); and
 - (i) the statement by the directors of the code company referred to in [rule 19](#DLM10348).
 
@@ -684,6 +946,8 @@ The notice of meeting sent by the code company containing the proposed resolutio
 - Schedule rule 15: amended, on 1 June 2013, by [regulation 10(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148460) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 15(a): replaced, on 1 June 2013, by [regulation 10(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148460) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 15(b)(iv): inserted, on 1 July 2007, by [regulation 7](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436621) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 15(f): amended, on 29 October 2018, by [regulation 14(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86920) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 15(g): amended, on 29 October 2018, by [regulation 14(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86920) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -693,7 +957,9 @@ The notice of meeting sent by the code company containing the proposed resolutio
 
 The notice of meeting sent by the code company containing the proposed resolution in respect of an allotment or allotments of voting securities referred to in [rule 7(d)](#DLM10311) must contain, or be accompanied by,—
 
-- (a) the identity of the allottee and, if different from the allottee, the identity of any person who will become a controller of an increased percentage of voting securities in the code company as a result of the allotment or allotments; and
+- (a) the identity of the following:
+  - (i) the allottee; and
+  - (ii) (if different from the allottee) any person who will become a controller of an increased percentage of voting securities in the code company as a result of the allotment or allotments; and
 - (b) particulars of the voting securities to be allotted, including—
   - (i) the particulars required by [Schedule 4](#DLM5269933); or
   - (ii) if the particulars required by [Schedule 4](#DLM5269933) are not ascertainable, the particulars required by [Schedule 5](#DLM5269934) (note that [rule 19B](#DLM5267735) applies); and
@@ -702,8 +968,8 @@ The notice of meeting sent by the code company containing the proposed resolutio
   - (ii) the percentage of the total voting securities of the code company that that number represents; and
 - (d) the issue price for the voting securities to be allotted and when it is payable; and
 - (e) the reasons for the allotment or allotments; and
-- (f) a statement to the effect that the allotment or allotments, if approved, will be permitted under rule 7(d) of the Takeovers Code as an exception to [rule 6](#DLM10310) of the Takeovers Code; and
-- (g) a statement by the allottee setting out particulars of any agreement or arrangement (whether legally enforceable or not) that has been, or is intended to be, entered into between the allottee and any other person (other than between the allottee and the code company in respect of the matters referred to in paragraphs (a) to (e)) relating to the allotment or allotments, holding, or control of the voting securities to be allotted, or to the exercise of voting rights in the code company; and
+- (f) a statement that the allotment or allotments, if approved, will be permitted under rule 7(d) of the Takeovers Code as an exception to [rule 6](#DLM10310) of the Takeovers Code; and
+- (g) a statement by each person identified under paragraph (a)(i) and (ii) setting out particulars of any agreement or arrangement (whether legally enforceable or not) that has been, or is intended to be, entered into between the person and any other person (other than between that person and the code company in respect of the matters referred to in paragraphs (a) to (e)) relating to the allotment or allotments, holding, or control of the voting securities to be allotted, or to the exercise of voting rights in the code company; and
 - (h) the report from an independent adviser that complies with [rule 18](#DLM10346); and
 - (i) the statement by the directors of the code company referred to in [rule 19](#DLM10348).
 
@@ -711,13 +977,81 @@ The notice of meeting sent by the code company containing the proposed resolutio
 
 - Schedule rule 16: amended, on 1 June 2013, by [regulation 11(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 16: amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 16(a): amended, on 1 June 2013, by [regulation 11(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 16(a): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 16(a): replaced, on 29 October 2018, by [regulation 15(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86921) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 16(b): replaced, on 1 June 2013, by [regulation 11(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 16(b)(iv): inserted, on 1 July 2007, by [regulation 8](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436622) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 16(e): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 16(f): amended, on 29 October 2018, by [regulation 15(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86921) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 16(f): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
-- Schedule rule 16(g): amended, on 1 June 2013, by [regulation 11(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148461) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 16(g): replaced, on 29 October 2018, by [regulation 15(3)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86921) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS116731"></a>
+
+##### Copy of financial products register
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 October 2018, by [regulation 16](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86929) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS116733"></a>
+
+#### 16A Holder may request copy of financial products register
+
+(1) A holder of voting securities to which an acquisition or allotment referred to in [rule 7(c) or (d)](#DLM10311) relates may request that the code company send to the holder a copy of its financial products register relating to those voting securities.
+
+(2) The request may be made only during the period beginning on the day on which the notice of meeting is sent under [rule 15](#DLM10339) or [16](#DLM10341) and ending immediately before the date of the meeting.
+
+(3) The request must include a statement confirming that—
+
+- (a) the request is made under this rule; and
+- (b) the holder will only use the information supplied under [rule 16B](#LMS116746) for the purpose of communicating, before the date of the meeting, with other holders of the voting securities about the acquisition or allotment referred to in [rule 7(c) or (d)](#DLM10311).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 16A: inserted, on 29 October 2018, by [regulation 16](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86929) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS116746"></a>
+
+#### 16B Code company must send copy of financial products register
+
+(1) The code company must, within 1 working day after receiving a request from a holder under [rule 16A](#LMS116733), send to the holder—
+
+- (a) a copy of the code company’s financial products register relating to the voting securities to which the acquisition or allotment relates; and
+- (b) a list of e-shareholders and an electronic address for each of those e-shareholders; and
+- (c) for every company (**A**) or overseas company (**A**) that is recorded in the code company’s financial products register as being a holder of voting securities to which the acquisition or allotment relates (but is not an e-shareholder), the last known email address (if any) that is used by A.
+
+(2) The information sent under subclause (1) must be prepared as at the close of the date on which the request is received.
+
+(3) The code company must send to the Panel a copy of the request made by the holder at the same time as it sends the copy of the register to the holder under this rule.
+
+(4) In this rule, **e-shareholder** means a person who—
+
+- (a) is recorded in the code company’s financial products register as being a holder of voting securities to which the acquisition or allotment relates; and
+- (b) has notified the code company under [section 391(3A)](../../../act/public/1993/105-companies-act-1993.md#DLM323276) of the Companies Act 1993 (whether or not that notification applies to information or documents that must or may be given or sent by another holder of voting securities to which the acquisition or allotment relates).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 16B: inserted, on 29 October 2018, by [regulation 16](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86929) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS116747"></a>
+
+#### 16C Restriction on holder’s use of financial products register information
+
+(1) The holder may only use the information that is sent under [rule 16B](#LMS116746) in good faith, in a reasonable manner, and for the purpose of communicating, before the date of the meeting, with other holders of the voting securities about the acquisition or allotment referred to in [rule 7(c) or (d)](#DLM10311).
+
+(2) The holder must not disclose the information to another person unless the holder believes, on reasonable grounds, that disclosure is for the purpose set out in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 16C: inserted, on 29 October 2018, by [regulation 16](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86929) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -754,7 +1088,8 @@ The notice of meeting sent by the code company containing the proposed resolutio
 (3) If only a summary of the independent adviser's full report is contained in, or accompanies, the notice of meeting,—
 
 - (a) the full report must be available for inspection at the registered office of the code company on and after the date of the notice of meeting; and
-- (b) a copy of the full report must be provided to any person entitled to attend the meeting on request.
+- (b) a copy of the full report must be provided to any person entitled to attend the meeting on request; and
+- (c) a copy of the full report must, on and after the date of the notice of meeting, be made available on an Internet site maintained by or on behalf of the code company, and a URL for the report on that site must be included in the notice of meeting.
 
 (4) The full report and any summary report of an independent adviser must include—
 
@@ -764,6 +1099,15 @@ The notice of meeting sent by the code company containing the proposed resolutio
   - (i) the summary report is a fair summary and not misleading; and
   - (ii) the full report is available for inspection at the registered office of the code company on and after the date of the notice of meeting; and
   - (iii) a copy of the full report will be sent to any person entitled to attend the meeting on request.
+
+(5) The copy of the full report that is made available under subclause (3)(c) may be removed from the Internet site after the date that is 60 working days after the date of the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 18(3)(c): inserted, on 29 October 2018, by [regulation 17(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86930) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 18(5): inserted, on 29 October 2018, by [regulation 17(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86930) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10347"></a>
 
@@ -794,13 +1138,15 @@ The notice of meeting sent by the code company containing the proposed resolutio
 
 #### 19A Documents for Panel in respect of shareholder meetings
 
-(1) A code company that sends a notice of meeting for the purposes of [rule 15](#DLM10339) or [16](#DLM10341) must at the same time send to the Panel, in hard copy and (if possible) electronic form, a copy of that notice and any document accompanying it that relates to the meeting to be held for the purposes of [rule 7(c) or 7(d)](#DLM10311).
+(1) A code company that sends a notice of meeting for the purposes of [rule 15](#DLM10339) or [16](#DLM10341) must at the same time send to the Panel a copy of that notice and any document accompanying it that relates to the meeting to be held for the purposes of [rule 7(c) or 7(d)](#DLM10311).
 
-(2) A person who publishes or sends to any holder of voting securities, in respect of a meeting held for the purposes of [rule 7(c) or (d)](#DLM10311), a statement or information that is not required to be published or sent by the rules of this code must at the same time send to the Panel, in hard copy and (if possible) in electronic form, a copy of that statement or information.
+(2) A person who publishes or sends to any holder of voting securities, in respect of a meeting held for the purposes of [rule 7(c) or (d)](#DLM10311), a statement or information that is not required to be published or sent by the rules of this code must at the same time send to the Panel a copy of that statement or information.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 19A: inserted, on 1 July 2007, by [regulation 9](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436623) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 19A(1): amended, on 29 October 2018, by [regulation 18(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86931) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 19A(2): amended, on 29 October 2018, by [regulation 18(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86931) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -964,7 +1310,7 @@ The directors of a target company must obtain a report from an independent advis
 (2) The offer period must—
 
 - (a) commence with the date of the offer; and
-- (b) be not shorter than 30 days, and not longer than 90 days.
+- (b) be not shorter than 20 working days from that date, and not longer than 60 working days from that date.
 
 (3) *\[Revoked\]*
 
@@ -972,6 +1318,7 @@ The directors of a target company must obtain a report from an independent advis
 
 <details><summary>Amendment history</summary>
 
+- Schedule rule 24(2): replaced, on 29 October 2018, by [regulation 19](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86932) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 24(3): revoked, on 1 July 2007, by [regulation 11](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436627) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 24(4): revoked, on 1 July 2007, by [regulation 11](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436627) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
@@ -987,13 +1334,14 @@ The directors of a target company must obtain a report from an independent advis
 
 (3) The additional period for which an offer is extended under subclause (1) or (2) or [rule 24B](#DLM10370) or [24C](#DLM5267750) is deemed to be included in the offer period for the purposes of this code unless otherwise expressly provided.
 
-(4) In this rule and in [rules 24B](#DLM10370) and [25(3A)](#DLM10372), **maximum period** means the period of 90 days beginning with the date of the offer.
+(4) In this rule and in [rules 24B](#DLM10370) and [25(3A)](#DLM10372), **maximum period** means the period of 60 working days beginning from the date of the offer.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 24A: inserted, on 1 July 2007, by [regulation 12](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436628) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 24A(1): amended, on 1 June 2013, by [regulation 13(1)](#DLM10335) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 24A(3): amended, on 1 June 2013, by [regulation 13(2)](#DLM10335) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 24A(4): amended, on 29 October 2018, by [regulation 20](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86933) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1006,11 +1354,12 @@ The directors of a target company must obtain a report from an independent advis
 - (a) the offer at its outset was subject to a condition or conditions as to a minimum level of acceptances; and
 - (b) the condition or conditions have been satisfied or waived before the end of the offer period.
 
-(2) The offer period in respect of an offer to which this rule applies may be extended beyond the maximum period by a period of up to 60 days beginning on the day on which the offer becomes unconditional as to a minimum level of acceptances.
+(2) The offer period in respect of an offer to which this rule applies may be extended beyond the maximum period by a period of up to 40 working days beginning from the day on which the offer becomes unconditional as to a minimum level of acceptances.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 24B: inserted, on 1 July 2007, by [regulation 12](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436628) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 24B(2): amended, on 29 October 2018, by [regulation 21](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86934) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1021,9 +1370,9 @@ The directors of a target company must obtain a report from an independent advis
 (1) This rule applies if—
 
 - (a) the offer is subject to a minimum acceptance condition; and
-- (b) that condition is satisfied or waived in the period that begins 7 days before the end of the offer period.
+- (b) that condition is satisfied or waived in the period that begins 5 working days before the end of the offer period.
 
-(2) If this rule applies, the offer period is extended for 14 days from the day on which the condition referred to in subclause (1) is satisfied or waived.
+(2) If this rule applies, the offer period is extended for 10 working days from the day on which the condition referred to in subclause (1) is satisfied or waived.
 
 (3) *See* [rule 49B](#DLM5267780).
 
@@ -1031,6 +1380,8 @@ The directors of a target company must obtain a report from an independent advis
 
 - Schedule rule 24C: inserted, on 1 June 2013, by [regulation 14](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148470) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 24C(1)(a): amended, on 1 December 2014, by [regulation 13](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288588) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 24C(1)(b): amended, on 29 October 2018, by [regulation 22(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86935) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 24C(2): amended, on 29 October 2018, by [regulation 22(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86935) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1049,7 +1400,7 @@ The directors of a target company must obtain a report from an independent advis
 
 (3) The specified date referred to in subclause (2) may be changed to a later specified date if the offer is varied under [rule 27(e)](#DLM10380).
 
-(3A) The latest specified date referred to in subclause (2) or (3) must not be later than 14 days, or, if the acquisition requires statutory approval, 30 days, after the end of the offer period (excluding any part of the offer period that is extended beyond the maximum period under [rule 24B](#DLM10370) or [24C](#DLM5267750)).
+(3A) The latest specified date referred to in subclause (2) or (3) must be within 10 working days, or, if the acquisition requires statutory approval, 20 working days, after the end of the offer period (excluding any part of the offer period that is extended beyond the maximum period under [rule 24B](#DLM10370) or [24C](#DLM5267750)).
 
 (4) No condition contained in the offer has effect beyond the specified date referred to in subclause (3A), and the offer lapses if it does not become unconditional by that specified date.
 
@@ -1060,6 +1411,7 @@ The directors of a target company must obtain a report from an independent advis
 - Schedule rule 25(1A): inserted, on 1 June 2013, by [regulation 15(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148472) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 25(3): replaced, on 1 July 2007, by [regulation 13(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436632) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 25(3A): inserted, on 1 July 2007, by [regulation 13(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436632) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 25(3A): amended, on 29 October 2018, by [regulation 23](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86936) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 25(3A): amended, on 1 June 2013, by [regulation 15(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148472) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 25(4): amended, on 1 July 2007, by [regulation 13(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436632) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 25(5): replaced, on 1 June 2013, by [regulation 15(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148472) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
@@ -1142,9 +1494,9 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 #### 29 Timing of variation
 
-(1) An offer may not be varied, and a variation notice may not be sent, later than 14 days before the end of the offer period.
+(1) An offer may not be varied, and a variation notice may not be sent, later than the tenth working day before the end of the offer period.
 
-(2) The offer must remain open for at least 14 days after a variation notice has been sent.
+(2) The offer must remain open for at least 10 working days after a variation notice has been sent.
 
 (3) Subclause (1) does not apply in the case of a full offer if—
 
@@ -1155,6 +1507,8 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 <details><summary>Amendment history</summary>
 
+- Schedule rule 29(1): replaced, on 29 October 2018, by [regulation 24(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86937) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 29(2): amended, on 29 October 2018, by [regulation 24(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86937) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 29(3): replaced, on 1 July 2007, by [regulation 16](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436635) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 
 </details>
@@ -1212,13 +1566,14 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 #### 32 Procedure on variation of consideration and consideration alternatives
 
-(1) If [rule 31(1)](#DLM10392) applies after the consideration has been sent to offerees who have accepted the offer, the additional consideration must be sent, no later than 7 days after the date on which the offer is varied, to every offeree to whom the consideration under the offer was sent before the variation.
+(1) If [rule 31(1)](#DLM10392) applies after the consideration has been sent to offerees who have accepted the offer, the additional consideration must be sent, within 5 working days after the date on which the offer is varied, to every offeree to whom the consideration under the offer was sent before the variation.
 
 (2) If [rule 31(2) or (3)](#DLM10392) applies after the consideration has been sent to offerees who have accepted the offer, and an offeree accepts a different consideration alternative, the acceptance by that offeree of a different consideration alternative is not valid unless the offeree repays or returns, with the form of acceptance of the different consideration alternative, the consideration already sent by the offeror and any documents necessary to revest the returned consideration in the offeror.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 32: replaced, on 1 July 2007, by [regulation 18](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436637) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 32(1): amended, on 29 October 2018, by [regulation 25](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86938) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1232,7 +1587,7 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 (1) The offer must specify a date by which the consideration for the offer must be sent to the persons whose financial products are taken up under the offer.
 
-(2) The date referred to in subclause (1) must not be later than 7 days after the later of—
+(2) The date referred to in subclause (1) must be within 5 working days after the latest of—
 
 - (a) the date on which the offer becomes unconditional; or
 - (b) the date on which an acceptance is received; or
@@ -1241,6 +1596,7 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 <details><summary>Amendment history</summary>
 
 - Schedule rule 33(1): amended, on 1 December 2014, by [regulation 17](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288592) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 33(2): amended, on 29 October 2018, by [regulation 26](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86939) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1248,16 +1604,16 @@ The offeror may vary the offeror's offer only if the variation is to do any of t
 
 #### 34 Withdrawal of acceptance for non-payment of consideration
 
-(1) If the consideration is not sent within the period specified in the offer to any person whose financial products are taken up under the offer, the person may withdraw acceptance of the offer—
+(1) If the consideration is not sent within the period specified in the offer to any person whose financial products are taken up under the offer, the person may withdraw acceptance of the offer by—
 
-- (a) by notice in writing to the offeror; but only
-- (b) after the expiration of 7 days' written notice to the offeror of the person's intention to do so.
+- (a) giving written notice to the offeror of the person’s intention to withdraw acceptance of the offer; and
+- (b) no less than 5 working days after giving notice under paragraph (a), giving written notice to the offeror withdrawing acceptance of the offer.
 
-(2) However, the right to withdraw acceptance of the offer does not apply if the person receives the consideration during the 7-day period referred to in subclause (1)(b).
+(2) The right to withdraw acceptance of the offer does not apply if the person receives the consideration before the written notice is given under subclause (1)(b).
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 34(1): amended, on 1 December 2014, by [regulation 18](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288593) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 34: replaced, on 29 October 2018, by [regulation 27](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86941) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1288,14 +1644,14 @@ During the offer period, neither the offeror nor any person acting jointly or in
 (1) During the offer period, the offeror, any related company of the offeror, any person acting jointly or in concert with the offeror, or any of the directors of any of them, must not acquire any equity securities in the target company otherwise than under the offer unless—
 
 - (a) the offeror has made a full offer for cash, or a full offer with a cash alternative; and
-- (b) the acquisition is made no later than 14 days before the end of the offer period; and
+- (b) the acquisition is made on or before the tenth working day before the end of the offer period; and
 - (c) the acquisition is made only for cash; and
 - (d) the acquisition of any equity securities will not result in the offeror and the offeror's associates holding or controlling in total more than 20% of the voting rights in the target company (excluding any equity securities in respect of which the offeror has received acceptances of the offeror's offer), unless the offer has become unconditional; and
 - (e) notice is given under subclause (2) by the offeror.
 
 (2) Notice of the acquisition of securities under subclause (1) must—
 
-- (a) be given no later than the day after the date of acquisition,—
+- (a) be given within 1 working day after the date of acquisition,—
   - (i) if any of the offeror, any holding company of the offeror, or the target company is a listed issuer, to the target company, the licensed market operator, and the Panel; or
   - (ii) if none of the offeror, any holding company of the offeror, or the target company is a listed issuer, to the target company and the Panel; and
 - (b) state, in respect of the date of acquisition of the securities,—
@@ -1305,7 +1661,9 @@ During the offer period, neither the offeror nor any person acting jointly or in
 <details><summary>Amendment history</summary>
 
 - Schedule rule 36: replaced, on 1 July 2007, by [regulation 19](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436640) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 36(1)(b): amended, on 29 October 2018, by [regulation 28(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86942) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 36(2)(a): replaced, on 1 December 2014, by [regulation 19](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288594) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 36(2)(a): amended, on 29 October 2018, by [regulation 28(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86942) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1395,13 +1753,14 @@ The notice of meeting containing the proposed resolution for the approval of the
 
 (2) The offeror must send the documents to the licensed market operator at the same time that the offeror sends the documents under [rule 41](#DLM10510).
 
-(3) The offeror must send (electronically, if possible and if requested) within 1 day of receipt of the request, free of charge, a copy of the takeover notice and any of the documents that accompanied it under [rule 41](#DLM10510) to any person who requests them.
+(3) Within 1 working day after receiving a request, the offeror must send (electronically, if possible, and free of charge) a copy of the takeover notice and of any of the documents that accompanied it under [rule 41](#DLM10510) to any person who requests them.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 41A: inserted, on 1 July 2007, by [regulation 21](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436644) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 41A(1): replaced, on 1 December 2014, by [regulation 21(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288597) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 41A(2): amended, on 1 December 2014, by [regulation 21(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288597) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 41A(3): replaced, on 29 October 2018, by [regulation 29](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86943) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1411,7 +1770,7 @@ The notice of meeting containing the proposed resolution for the approval of the
 
 (1) If it is a listed issuer, the target company must, immediately on receipt of a takeover notice,—
 
-- (a) notify the licensed market operator in writing that a takeover notice has been received; and
+- (a) send to the licensed market operator notice that a takeover notice has been received; and
 - (b) send (electronically, if possible) to the licensed market operator a copy of the notice and the documents that accompanied it under [rule 41](#DLM10510).
 
 (2) If it is not a listed issuer, the target company must, immediately on receipt of a takeover notice, do all that is reasonably practicable to ensure that every person to whom the offer will be made is given a notice in writing that states—
@@ -1421,13 +1780,15 @@ The notice of meeting containing the proposed resolution for the approval of the
 - (c) the main terms and conditions of the proposed offer; and
 - (d) that a copy of the notice and any of the documents that accompanied it under [rule 41](#DLM10510) are available from the target company and the offeror free of charge on request.
 
-(3) The target company must send (electronically, if possible and if requested) within 1 day of receipt of the request, free of charge, a copy of the takeover notice and of any of the documents that accompanied it under [rule 41](#DLM10510) to any person who requests them.
+(3) Within 1 working day after receiving a request, the target company must send (electronically, if possible, and free of charge) a copy of the takeover notice and of any of the documents that accompanied it under [rule 41](#DLM10510) to any person who requests them.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 42: replaced, on 1 July 2007, by [regulation 22](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436646) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 42(1): replaced, on 1 December 2014, by [regulation 22(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288598) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 42(1)(a): amended, on 29 October 2018, by [regulation 30(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86944) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 42(2): amended, on 1 December 2014, by [regulation 22(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288598) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 42(3): replaced, on 29 October 2018, by [regulation 30(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86944) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1440,7 +1801,7 @@ The notice of meeting containing the proposed resolution for the approval of the
 - (a) in the case of a full offer, each class of its equity securities whether voting or non-voting; or
 - (b) in the case of a partial offer, each class of its voting securities.
 
-(2) Not later than 2 days after receiving a takeover notice, the target company must send the offeror a class notice.
+(2) Within 2 working days after receiving a takeover notice, the target company must send the offeror a class notice.
 
 (3) The class notice must contain sufficient information about each class of equity security (in the case of a full offer) or voting security (in the case of a partial offer) to enable—
 
@@ -1452,6 +1813,7 @@ The notice of meeting containing the proposed resolution for the approval of the
 <details><summary>Amendment history</summary>
 
 - Schedule rule 42A: inserted, on 1 July 2007, by [regulation 22](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436646) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 42A(2): amended, on 29 October 2018, by [regulation 31](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86945) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1459,14 +1821,73 @@ The notice of meeting containing the proposed resolution for the approval of the
 
 #### 42B Target company must send offeror copy of financial products register
 
-Not later than 2 days after the record date, the target company must send to the offeror, in electronic form (or in such other form as the target company and the offeror may agree), a copy of the target company's financial products register relating to the financial products to which the offer relates as at the record date.
+(1) The target company must, within 2 working days after the record date, send to the offeror—
+
+- (a) a copy of the target company’s financial products register relating to the financial products to which the offer relates as at the record date; and
+- (b) a list of e-shareholders and an electronic address for each of those e-shareholders; and
+- (c) for every company (**A**) or overseas company (**A**) that is recorded in the target company’s financial products register as being a holder of financial products to which the offer relates (but is not an e-shareholder), the last known email address (if any) that is used by A.
+
+(2) In this rule and [rules 42C](#LMS116893) and [42D](#LMS116900), **e-shareholder** means a person who—
+
+- (a) is recorded in the target company’s financial products register as being a holder of financial products to which the offer relates; and
+- (b) has notified the target company under [section 391(3A)](../../../act/public/1993/105-companies-act-1993.md#DLM323276) of the Companies Act 1993 (whether or not that notification applies to information or documents that must or may be given or sent by the offeror or another holder of financial products to which the offer relates).
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 42B: inserted, on 1 July 2007, by [regulation 22](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436646) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 42B heading: amended, on 1 December 2014, by [regulation 23(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288599) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
-- Schedule rule 42B: amended, on 1 December 2014, by [regulation 23(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288599) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
-- Schedule rule 42B: amended, on 1 December 2014, by [regulation 23(3)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288599) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 42B: replaced, on 29 October 2018, by [regulation 32](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86956) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS116893"></a>
+
+#### 42C Holder may request copy of financial products register
+
+(1) A holder of financial products to which an offer relates may request that the target company send to the holder a copy of its financial products register relating to those financial products.
+
+(2) The request may be made only during the period (the **request period**) that starts when the takeover notice is sent and ends at the end of the offer period.
+
+(3) The request must include a statement confirming that—
+
+- (a) the request is made under this rule; and
+- (b) the holder will only use the information supplied under [rule 42D](#LMS116900) for the purpose of communicating, during the request period, with other holders of the financial products to which the offer relates about the offer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 42C: inserted, on 29 October 2018, by [regulation 32](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86956) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS116900"></a>
+
+#### 42D Target company must send copy of financial products register
+
+(1) The target company must, within 1 working day after receiving a request from a holder under [rule 42C](#LMS116893), send to the holder—
+
+- (a) a copy of the target company’s financial products register relating to the financial products to which the offer relates; and
+- (b) a list of e-shareholders and an electronic address for each of those e-shareholders; and
+- (c) for every company (**A**) or overseas company (**A**) that is recorded in the target company’s financial products register as being a holder of financial products to which the offer relates (but is not an e-shareholder), the last known email address (if any) that is used by A.
+
+(2) The information sent under subclause (1) must be prepared as at the close of the date on which the request is received.
+
+(3) The target company must send to the Panel a copy of the request made by the holder at the same time as it sends the copy of the register to the holder under this rule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 42D: inserted, on 29 October 2018, by [regulation 32](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86956) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS116901"></a>
+
+#### 42E Restriction on holder’s use of financial products register information
+
+(1) The holder may only use the information that is sent under [rule 42D](#LMS116900) in good faith, in a reasonable manner, and for the purpose of allowing the holder to communicate, during the request period, with other holders of the financial products to which the offer relates about the offer.
+
+(2) The holder must not disclose the information to another person unless the holder believes, on reasonable grounds, that disclosure is for the purpose set out in subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 42E: inserted, on 29 October 2018, by [regulation 32](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86956) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1495,15 +1916,17 @@ Not later than 2 days after the record date, the target company must send to the
 
 (1) The offeror must send to the target company a notice in writing that specifies the record date for the purposes of the offer.
 
-(2) The record date must not be more than 10 days before the date of the offer.
+(2) The record date must be on or after the eighth working day before the date of the offer.
 
-(3) The notice referred to in subclause (1) must be sent no later than 2 days before the record date.
+(3) The notice referred to in subclause (1) must be sent on or before the second working day before the record date.
 
 (4) Before the offeror has sent the offer in accordance with [rule 43(1)](#DLM10525), the offeror may change the record date to a later record date by giving a further notice or notices under subclause (1), and in that case subclauses (2) and (3) apply to that notice or those notices as well.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 43A: inserted, on 1 July 2007, by [regulation 23](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436652) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 43A(2): amended, on 29 October 2018, by [regulation 33(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86957) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 43A(3): amended, on 29 October 2018, by [regulation 33(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86957) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 43A(4): amended, on 1 June 2013, by [regulation 18](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148475) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
@@ -1514,13 +1937,12 @@ Not later than 2 days after the record date, the target company must send to the
 
 The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a date that is—
 
-- (a) no later than 3 days after the date of the offer specified under [rule 44(1)(c)](#DLM10531); and
-- (b) during the period beginning 14 days, and ending 30 days, after the takeover notice relating to the offer has been sent to the target company.
+- (a) within 3 working days after the date of the offer specified under [rule 44(1)(c)](#DLM10531); and
+- (b) during the period beginning on the day that is 10 working days, and ending 20 working days, after the takeover notice relating to the offer has been sent to the target company.
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 43B: inserted, on 1 July 2007, by [regulation 23](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436652) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 43B: amended, on 1 June 2013, by [regulation 19](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148476) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 43B: replaced, on 29 October 2018, by [regulation 34](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86959) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1535,6 +1957,7 @@ The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a 
   - (i) conditions that have been satisfied or waived; and
   - (ii) any variations to which the directors of the target company have given their prior written approval; and
   - (iii) any variation or amendment made in accordance with subclause (3); and
+  - (iiia) any variation that is made in accordance with subclause (4) to correct an obvious technical error that is minor in nature; and
   - (iv) consequential amendments; and
 - (c) be dated; and
 - (d) contain, or be accompanied by,—
@@ -1546,6 +1969,13 @@ The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a 
   - (i) in unreasonable reliance on a condition of the offer; or
   - (ii) in reliance on a condition of the offer that restricts the target company's activities in the ordinary course of the target company's business during the period that begins with the sending of the takeover notice and ends on the specified date referred to in [rule 25(2)](#DLM10372) (or on the latest specified date referred to in rule 25(3A), whichever is later).
 
+(1A) If the additional information referred to in subclause (1)(d)(iii) contains an error or is otherwise false or misleading or is likely to mislead,—
+
+- (a) that information must be amended to correct the defect, including by updating any outdated information and making any reasonable consequential amendments; and
+- (b) the offer must contain, or be accompanied by, a statement—
+  - (i) that the information has been changed from the information that was contained in, or that accompanied, the takeover notice; and
+  - (ii) of the reasons for the change.
+
 (2) The offer may contain, or be accompanied by, additional information of the kind described in [rule 41(4)](#DLM10510).
 
 (3) The offer may be varied to extend the offer to an additional class or classes of financial product, or to amend the terms or conditions of the offer relating to a class or classes of financial product, without the approval of the directors of the target company if—
@@ -1553,24 +1983,37 @@ The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a 
 - (a) the class or classes were included in the class notice given under [rule 42A](#DLM10519) but—
   - (i) were not included in the terms or conditions contained in or accompanying the takeover notice; or
   - (ii) were included in the terms or conditions contained in or accompanying the takeover notice but those terms or conditions did not accurately or completely account for the information in the class notice; and
-- (b) the offeror has sent a notice of the variation referred to in subclause (1)(b)(iii) to the target company not less than 7 days before the date of the offer; and
+- (b) the offeror has sent a notice of the variation referred to in subclause (1)(b)(iii) to the target company on or before the fifth working day before the date of the offer; and
 - (c) the offeror has obtained a report or an amended report under [rule 22](#DLM10357) if any of [rules 8(3) or 8(4)](#DLM10321) or [9(5)](#DLM10324) apply in relation to the offer as varied under subclause (1)(b)(iii); and
 - (d) the notice of variation referred to in paragraph (b) is accompanied by a report or an amended report (as the case may be) under [rule 22](#DLM10357).
+
+(4) The offer may be varied under subclause (1)(b)(iiia) only if—
+
+- (a) the offeror has requested the prior written approval of the directors of the target company for the variation; and
+- (b) the directors of the target company have not, within 1 working day after the request is made, given their written approval for the variation under subclause (1)(b)(ii); and
+- (c) the Panel has given its prior written approval for the variation.
+
+(5) Subclause (1)(d)(iii) is subject to subclause (1A).
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 44(1)(b): replaced, on 1 July 2007, by [regulation 24(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 44(1)(b)(iii): replaced, on 1 June 2013, by [regulation 20(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 44(1)(b)(iiia): inserted, on 29 October 2018, by [regulation 35(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86960) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 44(1)(d)(ii): replaced, on 1 December 2014, by [regulation 25(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288601) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 44(1)(d)(iii): replaced, on 1 July 2007, by [regulation 24(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 44(1)(d)(iv): inserted, on 1 July 2007, by [regulation 24(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 44(1)(d)(iv): amended, on 1 June 2013, by [regulation 20(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 44(1)(e): inserted, on 1 June 2013, by [regulation 20(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 44(1A): inserted, on 29 October 2018, by [regulation 35(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86960) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 44(2): amended, on 1 July 2007, by [regulation 24(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 44(3): inserted, on 1 July 2007, by [regulation 24(4)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436656) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 44(3): amended, on 1 December 2014, by [regulation 25(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288601) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 44(3): amended, on 1 June 2013, by [regulation 20(4)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 44(3)(a): replaced, on 1 June 2013, by [regulation 20(5)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148477) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 44(3)(b): amended, on 29 October 2018, by [regulation 35(3)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86960) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 44(4): inserted, on 29 October 2018, by [regulation 35(4)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86960) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 44(5): inserted, on 29 October 2018, by [regulation 35(4)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86960) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1608,8 +2051,8 @@ The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a 
 (1) The target company must—
 
 - (a) either,—
-  - (i) within 14 days after it receives the takeover notice (or any longer period as the offeror may allow), send to the offeror a statement containing, or accompanied by, the information specified in [Schedule 2](#DLM10736) to accompany the offer; or
-  - (ii) within 14 days after it receives the despatch notice, send the statement referred to in subparagraph (i) to—
+  - (i) within 10 working days after it receives the takeover notice (or any longer period as the offeror may allow), send to the offeror a statement containing, or accompanied by, the information specified in [Schedule 2](#DLM10736) to accompany the offer; or
+  - (ii) within 10 working days after it receives the despatch notice, send the statement referred to in subparagraph (i) to—
     - (A) those persons recorded in the target company's financial products register (as at the record date) as holders of financial products to which the offer relates; and
     - (B) the offeror; and
     - (C) the licensed market operator (if the voting securities of the target company or the offeror are quoted on a licensed market that is operated by the operator); and
@@ -1619,14 +2062,22 @@ The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a 
 
 (2) Nothing in subclause (1) prevents the target company from sending the target company statement to persons who acquire financial products in the target company to which the offer relates after the record date.
 
+(3) The target company must send, within 1 working day after receiving a request referred to in [clause 18(1) or (3A)(c)](#DLM10760) of Schedule 2, a non-electronic copy of the document that is requested (free of charge).
+
+(4) If, under [clause 19(1)](#DLM10771) of Schedule 2, only a summary of the full report under [rule 21](#DLM10356) is provided, a copy of the full report must be made available on an Internet site maintained by or on behalf of the target company until the date that is 60 working days after the date on which the target company statement is sent to the offeror.
+
 <details><summary>Amendment history</summary>
 
+- Schedule rule 46(1)(a)(i): amended, on 29 October 2018, by [regulation 36(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86961) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 46(1)(a)(ii): amended, on 29 October 2018, by [regulation 36(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86961) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 46(1)(a)(ii)(A): amended, on 1 December 2014, by [regulation 27(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288603) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 46(1)(a)(ii)(A): amended, on 1 December 2014, by [regulation 27(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288603) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 46(1)(a)(ii)(A): amended, on 1 June 2013, by [regulation 22(1)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148479) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 46(1)(a)(ii)(C): replaced, on 1 December 2014, by [regulation 27(3)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288603) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 46(2): inserted, on 1 June 2013, by [regulation 22(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148479) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 46(2): amended, on 1 December 2014, by [regulation 27(4)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288603) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 46(3): inserted, on 29 October 2018, by [regulation 36(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86961) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 46(4): inserted, on 29 October 2018, by [regulation 36(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86961) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1634,18 +2085,22 @@ The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a 
 
 #### 47 Documents that must be sent to Panel or that Panel may require
 
-(1) A copy of a notice, statement, or other document that must be given or sent under [rules 41 to 46](#DLM10510) (excluding [rule 42B](#DLM10523)) and [rule 48](#DLM10544) must at the same time be given or sent to the Panel in hard copy and (if possible) in electronic form.
+(1) A copy of a notice, statement, or other document that must be given or sent under [rules 41 to 46](#DLM10510) (excluding [rule 42B](#DLM10523)) and [rule 48](#DLM10544) must at the same time be sent to the Panel.
 
-(2) The notice, statement, or other document must be given or sent to the Panel by or on behalf of the person who is responsible for giving or sending it under the relevant rule.
+(2) The notice, statement, or other document must be sent to the Panel by or on behalf of the person who is responsible for giving or sending it under the relevant rule.
 
-(3) On request by the Panel the target company must send to the Panel a copy of the financial products register that the target company must send to the offeror under [rule 42B](#DLM10523), and in that case the Panel's copy must be in the same form as the offeror's copy.
+(3) On request by the Panel the target company must send to the Panel a copy of the financial products register that the target company must send to the offeror under [rule 42B](#DLM10523), and in that case the Panel's copy must be in the same format as the offeror's copy.
 
-(4) An offeror or target company or person acting on behalf of any of them who, in relation to an offer or a takeover notice, publishes or sends to any offeree any statement or information that is not required to be published or sent by the rules of this code must, at the same time that the statement or information is published or sent, also send a copy of it to the Panel in hard copy and (if possible) in electronic form.
+(4) An offeror or target company or person acting on behalf of any of them who, in relation to an offer or a takeover notice, publishes or sends to any offeree any statement or information that is not required to be published or sent by the rules of this code must, at the same time that the statement or information is published or sent, also send a copy of it to the Panel.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 47: replaced, on 1 July 2007, by [regulation 25](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436657) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 47(1): amended, on 29 October 2018, by [regulation 37(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86962) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 47(2): amended, on 29 October 2018, by [regulation 37(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86962) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 47(3): amended, on 29 October 2018, by [regulation 37(3)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86962) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 47(3): amended, on 1 December 2014, by [regulation 28](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288604) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 47(4): amended, on 29 October 2018, by [regulation 37(4)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86962) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 47(4): amended, on 1 June 2013, by [regulation 23](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148480) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 
 </details>
@@ -1654,11 +2109,11 @@ The offeror must send the offer in accordance with [rule 43(1)](#DLM10525) on a 
 
 #### 48 Notification of altered offer document
 
-The offeror must notify the target company, as soon as practicable before it sends the offer document in accordance with [rule 43(1)](#DLM10525), of all information to be included in the offer document that is altered from, or additional to, the information that was contained in, or accompanied, the takeover notice.
+The offeror must send to the target company, as soon as practicable before it sends the offer document in accordance with [rule 43(1)](#DLM10525), notice of all information to be included in the offer document that is altered from, or additional to, the information that was contained in, or accompanied, the takeover notice.
 
 <details><summary>Amendment history</summary>
 
-- Schedule rule 48: amended, on 1 June 2013, by [regulation 24](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148481) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 48: amended, on 29 October 2018, by [regulation 38](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86963) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1678,14 +2133,16 @@ The offeror must notify the target company, as soon as practicable before it sen
 
 #### 49A Offeror must notify Panel, etc, of increases in acceptances of offer
 
-(1) The offeror must as soon as practicable notify the Panel and the target company in writing on each occasion when the total level of acceptances received for each class of equity securities subject to the offer increases by 1% or more of the total issued equity securities in each class in the target company.
+(1) The offeror must as soon as practicable send to the Panel and the target company notice on each occasion when the total level of acceptances received for each class of equity securities subject to the offer increases by 1% or more of the total issued equity securities in each class in the target company.
 
-(2) If the target company or the offeror or any holding company of the offeror is a listed issuer, the offeror must provide the licensed market operator with the same notification that is required under subclause (1).
+(2) If the target company or the offeror or any holding company of the offeror is a listed issuer, the offeror must send to the licensed market operator the same notice that is required under subclause (1).
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 49A: inserted, on 1 July 2007, by [regulation 26](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436659) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 49A(1): amended, on 29 October 2018, by [regulation 39(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86964) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 49A(2): replaced, on 1 December 2014, by [regulation 29](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288605) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 49A(2): amended, on 29 October 2018, by [regulation 39(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86964) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1715,14 +2172,19 @@ The offeror must notify the target company, as soon as practicable before it sen
 
 <a id="DLM5267781"></a>
 
-#### 49C Notice of conditions to which offer subject 14 days before end of offer period
+#### 49C Notice of conditions to which offer subject 10 working days before end of offer period
 
-(1) If an offer is still subject to 1 or more conditions, the offeror must, not earlier than 14 days before the end of the offer period and not later than 7 days before the end of the offer period, send a written notice that includes the following information:
+(1) If an offer is still subject to 1 or more conditions, the offeror must, on a relevant day, send a written notice that includes the following information:
 
 - (a) that the offer is still subject to conditions (which are set out in the offer document):
 - (b) whether the offeror has the right to waive any of the conditions to which the offer remains subject as at the date of the notice and, if so, which conditions:
 - (c) whether, to the best knowledge and belief of the offeror, after making proper inquiry, any (and, if so, which) conditions have been satisfied or waived as at the date of the notice:
 - (d) the percentage of voting rights in the target company in respect of which the offeror has received acceptances as at the date of the notice together with any percentage of voting rights already held or controlled by the offeror.
+
+(1A) In subclause (1), **relevant day** means a day that is—
+
+- (a) on or after the tenth working day before the end of the offer period; but
+- (b) on or before the fifth working day before the end of the offer period.
 
 (2) If the offer period is extended after a notice has been sent under subclause (1), a new notice must be given in accordance with subclause (1).
 
@@ -1737,6 +2199,9 @@ The offeror must notify the target company, as soon as practicable before it sen
 <details><summary>Amendment history</summary>
 
 - Schedule rule 49C: inserted, on 1 June 2013, by [regulation 25](#DLM10372) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 49C heading: amended, on 29 October 2018, by [regulation 40(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86966) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 49C(1): amended, on 29 October 2018, by [regulation 40(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86966) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 49C(1A): inserted, on 29 October 2018, by [regulation 40(3)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86966) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 49C(3): amended, on 1 December 2014, by [regulation 31(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288607) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule rule 49C(4)(c): replaced, on 1 December 2014, by [regulation 31(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288607) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 
@@ -1802,9 +2267,9 @@ The outstanding security holders have the right to sell their outstanding securi
 
 (1) The dominant owner must send to the outstanding security holders a notice in writing (the **acquisition notice**) that complies with [rule 55](#DLM10572).
 
-(2) If the dominant owner becomes the dominant owner by reason of acceptances of an offer (whether or not the dominant owner has also acquired equity securities under [rule 36](#DLM10502)), the acquisition notice must be sent not later than 30 days after the end of the offer period.
+(2) If the dominant owner becomes the dominant owner by reason of acceptances of an offer (whether or not the dominant owner has also acquired equity securities under [rule 36](#DLM10502)), the acquisition notice must be sent within 20 working days after the end of the offer period.
 
-(3) If subclause (2) does not apply, the acquisition notice must be sent not later than 30 days after the dominant owner becomes the dominant owner.
+(3) If subclause (2) does not apply, the acquisition notice must be sent within 20 working days after the dominant owner becomes the dominant owner.
 
 (4) A copy of the acquisition notice must be—
 
@@ -1814,7 +2279,9 @@ The outstanding security holders have the right to sell their outstanding securi
 <details><summary>Amendment history</summary>
 
 - Schedule rule 54: replaced, on 1 July 2007, by [regulation 27](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436661) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
-- Schedule rule 54(a): replaced, on 1 December 2014, by [regulation 33](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288610) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 54(2): amended, on 29 October 2018, by [regulation 41](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86967) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 54(3): amended, on 29 October 2018, by [regulation 41](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86967) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule rule 54(4)(a): replaced, on 1 December 2014, by [regulation 33](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288610) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 
 </details>
 
@@ -1903,7 +2370,7 @@ The outstanding security holders have the right to sell their outstanding securi
 
 (1A) The consideration specified under subclause (1) is the consideration payable for the outstanding securities.
 
-(2) Subclause (1A) does not apply if, within 14 days after sending the acquisition notice, the dominant owner receives written objections to the specified consideration from outstanding security holders who hold the lesser of—
+(2) Subclause (1A) does not apply if, within 10 working days after sending the acquisition notice, the dominant owner receives written objections to the specified consideration from outstanding security holders who hold the lesser of—
 
 - (a) 2% or more of a class of equity securities; or
 - (b) 10% or more of the outstanding securities of a class.
@@ -1918,22 +2385,25 @@ The outstanding security holders have the right to sell their outstanding securi
 (5) On receipt of the independent adviser's certificate required under subclause (1)(a), the dominant owner must send a copy of it free of charge—
 
 - (a) immediately to the Panel and, if the target company is a listed issuer, to the licensed market operator; and
-- (b) on request to any other person within 1 day of receipt of the request.
+- (b) on request to any other person within 1 working day after receipt of the request.
 
 (6) On receipt of the expert determination required under subclause (3), the dominant owner must send a copy of it free of charge—
 
 - (a) immediately to the Panel and, if the target company is a listed issuer, to the licensed market operator; and
-- (b) on request to any other person within 1 day of receipt of the request.
+- (b) on request to any other person within 1 working day after receipt of the request.
 
 <details><summary>Amendment history</summary>
 
 - Schedule rule 57(1): replaced, on 1 July 2007, by [regulation 31(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 57(1A): inserted, on 1 July 2007, by [regulation 31(1)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 57(2): amended, on 29 October 2018, by [regulation 42(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86968) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 57(2): amended, on 1 July 2007, by [regulation 31(2)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 57(5): replaced, on 1 July 2007, by [regulation 31(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 57(5)(a): replaced, on 1 December 2014, by [regulation 34(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288611) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 57(5)(b): amended, on 29 October 2018, by [regulation 42(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86968) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 57(6): inserted, on 1 July 2007, by [regulation 31(3)](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436669) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 57(6)(a): replaced, on 1 December 2014, by [regulation 34(2)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288611) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule rule 57(6)(b): amended, on 29 October 2018, by [regulation 42(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86968) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1947,7 +2417,13 @@ The outstanding security holders have the right to sell their outstanding securi
 
 (3) The dominant owner must pay the costs of the expert determination.
 
-(4) The independent person must make the expert determination within 28 days after the date of his or her appointment to make the expert determination.
+(4) The independent person must make the expert determination within 20 working days after the date of his or her appointment to make the expert determination.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 58(4): amended, on 29 October 2018, by [regulation 43](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86969) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10591"></a>
 
@@ -1957,15 +2433,21 @@ The outstanding security holders have the right to sell their outstanding securi
 
 #### 59 Return of instrument of transfer
 
-(1) An outstanding security holder who receives an acquisition notice accompanied by an instrument of transfer may, within 21 days after the date on which the acquisition notice is sent, return to the dominant owner, at the address specified in the acquisition notice, the duly executed instrument of transfer along with any other documents that are necessary to enable the dominant owner to be registered as the holder of the securities belonging to the outstanding security holder.
+(1) An outstanding security holder who receives an acquisition notice accompanied by an instrument of transfer may, within 15 working days after the date on which the acquisition notice is sent, return to the dominant owner, at the address specified in the acquisition notice, the duly executed instrument of transfer along with any other documents that are necessary to enable the dominant owner to be registered as the holder of the securities belonging to the outstanding security holder.
 
 (2) Subclause (1) applies whether or not the outstanding security holder has objected to the specified consideration under [rule 57(2)](#DLM10583).
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 59(1): amended, on 29 October 2018, by [regulation 44](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86970) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10593"></a>
 
 #### 60 Payment of consideration if documents returned
 
-(1) If an outstanding security holder returns to the dominant owner the documents referred to in [rule 59](#DLM10592), the dominant owner must, within 7 days after the dominant owner receives those documents, send to the outstanding security holder—
+(1) If an outstanding security holder returns to the dominant owner the documents referred to in [rule 59](#DLM10592), the dominant owner must, within 5 working days after the dominant owner receives those documents, send to the outstanding security holder—
 
 - (a) the consideration specified in the acquisition notice; or
 - (b) if [rule 56A](#DLM10580) applies, the consideration that is payable under that rule.
@@ -1976,6 +2458,7 @@ The outstanding security holders have the right to sell their outstanding securi
 
 - Schedule rule 60 heading: amended, on 1 June 2013, by [regulation 26](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148485) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 60(1): replaced, on 1 July 2007, by [regulation 32](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436670) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule rule 60(1): amended, on 29 October 2018, by [regulation 45](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86971) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -1983,7 +2466,7 @@ The outstanding security holders have the right to sell their outstanding securi
 
 #### 61 Payment of consideration if documents not returned
 
-(1) If an outstanding security holder does not return to the dominant owner the documents referred to in [rule 59](#DLM10592), then, in the case of a compulsory sale, the dominant owner must, within 7 days after the expiration of the 21-day period referred to in rule 59,—
+(1) If an outstanding security holder does not return to the dominant owner the documents referred to in [rule 59](#DLM10592), then, in the case of a compulsory sale, the dominant owner must, within 5 working days after the expiry of the 15-working-day period referred to in rule 59,—
 
 - (a) deal with in accordance with subclause (2) or (3) (whichever applies)—
   - (i) the consideration specified in the acquisition notice; or
@@ -2006,6 +2489,7 @@ The outstanding security holders have the right to sell their outstanding securi
 
 - Schedule rule 61 heading: amended, on 1 June 2013, by [regulation 27(1)(a)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 61 heading: amended, on 1 June 2013, by [regulation 27(1)(b)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule rule 61(1): amended, on 29 October 2018, by [regulation 46](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86972) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule rule 61(1)(a): replaced, on 1 July 2007, by [regulation 33](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436671) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule rule 61(1)(a): amended, on 1 June 2013, by [regulation 27(2)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule rule 61(1)(b): amended, on 1 June 2013, by [regulation 27(3)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148486) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
@@ -2136,6 +2620,22 @@ The outstanding security holders have the right to sell their outstanding securi
 
 ### Transitional provisions relating to Takeovers Code Approval Amendment Regulations 2014
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 29 October 2018, by [regulation 47(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86974) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS117003"></a>
+
+## Part 1 Transitional provisions relating to Takeovers Code Approval Amendment Regulations 2014
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 1AA Part 1 heading: inserted, on 29 October 2018, by [regulation 47(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86974) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
 <a id="DLM6358920"></a>
 
 #### 1 Transitional provisions for matters before commencement of Takeovers Code Approval Amendment Regulations 2014
@@ -2158,11 +2658,31 @@ The takeovers code that is in force immediately before the commencement of the [
 
 [Rule 44(1)(d)(ii)](#DLM10531), as in force immediately before the commencement of this clause, continues to apply to an offer of securities to which the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) applies as if the [Takeovers Code Approval Amendment Regulations 2014](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288543) had not been made.
 
+<a id="LMS117009"></a>
+
+## Part 2 Provision relating to Takeovers Code Approval Amendment Regulations 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 1AA Part 2: inserted, on 29 October 2018, by [regulation 47(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86974) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
+
+<a id="LMS117008"></a>
+
+#### 4 Matters before commencement of Takeovers Code Approval Amendment Regulations 2018
+
+The takeovers code that is in force immediately before the commencement of the [Takeovers Code Approval Amendment Regulations 2018](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86866) (the **pre-2018 amendment code**) continues to apply, and the takeovers code as amended by the Takeovers Code Approval Amendment Regulations 2018 does not apply, to—
+
+- (a) any offer made pursuant to a takeover notice that has been sent to a target company before the commencement of the [Takeovers Code Approval Amendment Regulations 2018](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86866):
+- (b) any compulsory sale or voluntary sale pursuant to an acquisition notice that is sent by the dominant owner who becomes the dominant owner by reason of acceptances of an offer to which paragraph (a) applies:
+- (c) any notice of meeting of shareholders to be held for the purposes of [rule 7(c) or (d)](#DLM10311) of the pre-2018 amendment code that has been sent to shareholders before the commencement of the [Takeovers Code Approval Amendment Regulations 2018](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86866).
+
 <a id="DLM10702"></a>
 
 ## Schedule 1 Information that must be contained in, or must accompany, takeover notice and offer document
 
-[r 41](#DLM10508)
+[r 41](#DLM10510)
 
 <details><summary>Amendment history</summary>
 
@@ -2180,9 +2700,18 @@ The date of the offer.
 
 #### 2 Offeror and its directors
 
-(1) The name and address of the offeror.
+(1) The name, postal address, and electronic address of the offeror.
 
-(2) The names of every director of the offeror (if the offeror is not an individual).
+(2) If the offeror is not an individual, the name of—
+
+- (a) every director of the offeror; and
+- (b) every person who will become a controller of an increased percentage of voting securities in the target company as a result of the acquisition under the offer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 1 clause 2: replaced, on 29 October 2018, by [regulation 48(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86976) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10706"></a>
 
@@ -2202,13 +2731,14 @@ A statement in the following form, to be set out in a prominent position at the 
 
 “If you have sold all your shares in \[*name of target company*\] to which this offer applies, you should immediately hand this offer document and the accompanying acceptance form to the purchaser or the agent (eg the broker) through whom the sale was made, to be passed to the purchaser.
 
-“\[*Name of target company*\]'s target company statement, together with an independent adviser's report on the merits of this offer \[and another independent adviser's report on the fairness and reasonableness of the consideration and terms of this offer as between classes of financial products\]\* either accompanies this offer or will be sent to you within 14 days and should be read in conjunction with this offer.
+“\[*Name of target company*\]'s target company statement, together with an independent adviser's report on the merits of this offer \[and another independent adviser's report on the fairness and reasonableness of the consideration and terms of this offer as between classes of financial products\]\* either accompanies this offer or will be sent to you within 10 working days and should be read in conjunction with this offer.
 
 *\*omit if rule 22 report not required*”.
 
 <details><summary>Amendment history</summary>
 
 - Schedule Schedule 1 clause 4: replaced, on 1 July 2007, by [regulation 35](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436673) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 1 clause 4: amended, on 29 October 2018, by [regulation 48(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86976) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule Schedule 1 clause 4: amended, on 1 December 2014, by [regulation 38](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288614) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 
 </details>
@@ -2275,7 +2805,10 @@ All the terms and conditions of the offer.
 
 - (a) the total number and the designation of each class of the equity securities acquired or disposed of; and
 - (b) in the case of a single transaction on any day to which this subclause applies, the number of securities, the consideration per security, and the date of the transaction; and
-- (c) in the case of multiple transactions on any day to which this subclause applies, the total number of securities acquired or disposed of on that day, in each class, and the weighted average consideration per security per class.
+- (c) in the case of multiple transactions on any day to which this subclause applies,—
+  - (i) the total number of securities acquired or disposed of on that day, in each class; and
+  - (ii) the weighted average consideration per security per class; and
+  - (iii) the date of the transactions.
 
 (2) If no person referred to in [clause 6(1)(a) to (d)](#DLM10712) has, during the 6-month period referred to in subclause (3), acquired or disposed of any equity securities of the target company, a statement to that effect.
 
@@ -2295,6 +2828,7 @@ All the terms and conditions of the offer.
 <details><summary>Amendment history</summary>
 
 - Schedule Schedule 1 clause 7: replaced, on 1 July 2007, by [regulation 37](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436676) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 1 clause 7(1)(c): replaced, on 29 October 2018, by [regulation 48(3)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86976) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule Schedule 1 clause 7(4): inserted, on 1 December 2014, by [regulation 41](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288617) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule Schedule 1 clause 7(5): inserted, on 1 December 2014, by [regulation 41](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288617) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 
@@ -2422,9 +2956,16 @@ Particulars of any agreement or arrangement (whether legally enforceable or not)
 
 <a id="DLM10721"></a>
 
-#### 11 Arrangements between offeror, and directors and officers of target company
+#### 11 Arrangements between offeror, and directors and senior managers of target company
 
-Particulars of any agreement or arrangement (whether legally enforceable or not) made, or proposed to be made, between the offeror or any associates of the offeror, and any of the directors or senior officers of the target company or of any related company of the target company (including particulars of any payment or other benefit proposed to be made or given by way of compensation for loss of office, or as to their remaining in or retiring from office) in connection with, in anticipation of, or in response to, the offer.
+Particulars of any agreement or arrangement (whether legally enforceable or not) made, or proposed to be made, between the offeror or any associates of the offeror, and any of the directors or senior managers of the target company or of any related company of the target company (including particulars of any payment or other benefit proposed to be made or given by way of compensation for loss of office, or as to their remaining in or retiring from office) in connection with, in anticipation of, or in response to, the offer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 1 clause 11 heading: amended, on 29 October 2018, by [regulation 48(4)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86976) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 1 clause 11: amended, on 29 October 2018, by [regulation 48(5)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86976) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10722"></a>
 
@@ -2457,7 +2998,10 @@ Particulars of any agreement or arrangement made, or proposed to be made, under 
 
 (2) If the offeror has no intentions in respect of the particulars listed in subclause (1), a statement to that effect.
 
-(3) A statement that statements made under this clause are consistent with any information that has been given by the offeror to any regulatory body (in New Zealand or in an overseas jurisdiction) in relation to the offer.
+(3) A statement that—
+
+- (a) statements made under this clause are consistent with any information that has been given by the offeror to any regulatory body (in New Zealand or in an overseas jurisdiction) in relation to the offer; or
+- (b) the offeror is not required to give, and has not given, any information to any regulatory body (in New Zealand or in an overseas jurisdiction), other than the Panel, in relation to the offer.
 
 (4) The statements referred to in subclauses (1) to (3) are not required if—
 
@@ -2467,6 +3011,7 @@ Particulars of any agreement or arrangement made, or proposed to be made, under 
 <details><summary>Amendment history</summary>
 
 - Schedule Schedule 1 clause 14: replaced, on 1 June 2013, by [regulation 31](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148494) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
+- Schedule Schedule 1 clause 14(3): replaced, on 29 October 2018, by [regulation 48(6)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86976) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -2578,7 +3123,13 @@ A brief identification of the offer to which the statement relates.
 
 #### 3 Target company
 
-The name of the target company.
+The name, postal address, and electronic address of the target company.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 2 clause 3: replaced, on 29 October 2018, by [regulation 49(1)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10741"></a>
 
@@ -2592,7 +3143,7 @@ The names of the directors of the target company.
 
 (1) The number, designation, and the percentage of equity securities of any class of the target company held or controlled by—
 
-- (a) each director or senior officer of the target company and their associates; and
+- (a) each director or senior manager of the target company and their associates; and
 - (b) any other person holding or controlling 5% or more of the class, to the knowledge of the target company.
 
 (2) If any of the persons referred to in subclause (1) do not hold or control equity securities of the target company, a statement to that effect.
@@ -2601,8 +3152,8 @@ The names of the directors of the target company.
 
 (3) The number of equity securities of the target company—
 
-- (a) that have, during the period specified in subclause (5), been issued to the directors and senior officers of the target company or their associates; or
-- (b) in which the directors and senior officers or their associates have, during the period specified in subclause (5), obtained a beneficial interest under any employee share scheme or other remuneration arrangement.
+- (a) that have, during the period specified in subclause (5), been issued to the directors and senior managers of the target company or their associates; or
+- (b) in which the directors and senior managers or their associates have, during the period specified in subclause (5), obtained a beneficial interest under any employee share scheme or other remuneration arrangement.
 
 (4) The price at which the securities in subclause (3) were issued or provided.
 
@@ -2610,8 +3161,11 @@ The names of the directors of the target company.
 
 <details><summary>Amendment history</summary>
 
+- Schedule Schedule 2 clause 5(1)(a): amended, on 29 October 2018, by [regulation 49(2)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule Schedule 2 clause 5(1)(b): amended, on 1 July 2007, by [regulation 43](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436684) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
 - Schedule Schedule 2 clause 5(2A): inserted, on 1 December 2014, by [regulation 44](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288633) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
+- Schedule Schedule 2 clause 5(3)(a): amended, on 29 October 2018, by [regulation 49(3)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 2 clause 5(3)(b): amended, on 29 October 2018, by [regulation 49(3)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -2751,22 +3305,41 @@ The name of every person referred to in [clause 5(1)(a)](#DLM10742) who has acce
 
 <a id="DLM10747"></a>
 
-#### 8 Ownership of equity securities of offeror
+#### 8 Ownership of equity securities of offeror or of related company
 
-(1) If the offeror is a company, the number, designation, and percentage of equity securities of any class of the offeror held or controlled by the target company and each director and senior officer of the target company and their associates.
+(1) If the offeror is a company, the number, designation, and percentage of equity securities of any class of the offeror held or controlled by the target company and each director and senior manager of the target company and their associates.
 
-(2) If none of the persons referred to in subclause (1) hold or control any equity securities of the offeror, a statement to that effect.
+(2) If the offeror is a company, the number, designation, and percentage of equity securities of any class of each related company of the offeror held or controlled by the target company and each director and senior manager of the target company and their associates.
+
+(3) If none of the persons referred to in subclauses (1) and (2) hold or control any equity securities of the offeror or any related company of the offeror, a statement to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 2 clause 8 heading: amended, on 29 October 2018, by [regulation 49(4)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 2 clause 8(1): amended, on 29 October 2018, by [regulation 49(5)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 2 clause 8(2): replaced, on 29 October 2018, by [regulation 49(6)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 2 clause 8(3): inserted, on 29 October 2018, by [regulation 49(6)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10748"></a>
 
-#### 9 Trading in equity securities of offeror
+#### 9 Trading in equity securities of offeror or of related company
 
 (1) If the offeror is a company,—
 
 - (a) the number and designation of any equity securities of the offeror that were acquired or disposed of by the persons referred to in [clause 8](#DLM10747) during the 6-month period referred to in [clause 6(1)](#DLM10744); and
+- (ab) the number and designation of any equity securities of any related company of the offeror that were acquired or disposed of by the persons referred to in [clause 8](#DLM10747) during the 6-month period referred to in [clause 6(1)](#DLM10744); and
 - (b) the consideration for, and the date of, every such transaction.
 
 (2) If no such securities were acquired or disposed of, a statement to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 2 clause 9 heading: amended, on 29 October 2018, by [regulation 49(7)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 2 clause 9(1)(ab): inserted, on 29 October 2018, by [regulation 49(8)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10749"></a>
 
@@ -2776,23 +3349,38 @@ Particulars of any agreement or arrangement (whether legally enforceable or not)
 
 <a id="DLM10750"></a>
 
-#### 11 Relationship between offeror, and directors and officers of target company
+#### 11 Relationship between offeror, and directors and senior managers of target company
 
-(1) Particulars of any agreement or arrangement (whether legally enforceable or not) made, or proposed to be made, between the offeror or any associates of the offeror, and any of the directors or senior officers of the target company or any related company of the target company (including particulars of any payment or other benefit proposed to be made or given by way of compensation for loss of office, or as to their remaining in or retiring from office) in connection with, in anticipation of, or in response to, the offer.
+(1) Particulars of any agreement or arrangement (whether legally enforceable or not) made, or proposed to be made, between the offeror or any associates of the offeror, and any of the directors or senior managers of the target company or any related company of the target company (including particulars of any payment or other benefit proposed to be made or given by way of compensation for loss of office, or as to their remaining in or retiring from office) in connection with, in anticipation of, or in response to, the offer.
 
-(2) A statement as to whether any directors or senior officers of the target company are also directors or senior officers of the offeror, or any related company of the offeror, and to identify those persons.
+(2) A statement as to whether any directors or senior managers of the target company are also directors or senior managers of the offeror, or any related company of the offeror, and to identify those persons.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 2 clause 11 heading: amended, on 29 October 2018, by [regulation 49(9)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 2 clause 11(1): amended, on 29 October 2018, by [regulation 49(10)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 2 clause 11(2): amended, on 29 October 2018, by [regulation 49(10)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10751"></a>
 
-#### 12 Agreement between target company, and directors and officers
+#### 12 Agreement between target company, and directors and senior managers
 
-Particulars of any agreement or arrangement (whether legally enforceable or not) made, or proposed to be made, between the target company or any related company of the target company, and any of the directors or senior officers or their associates of the target company or its related companies, under which a payment or other benefit may be made or given by way of compensation for loss of office, or as to their remaining in or retiring from office in connection with, in anticipation of, or in response to, the offer.
+Particulars of any agreement or arrangement (whether legally enforceable or not) made, or proposed to be made, between the target company or any related company of the target company, and any of the directors or senior managers or their associates of the target company or its related companies, under which a payment or other benefit may be made or given by way of compensation for loss of office, or as to their remaining in or retiring from office in connection with, in anticipation of, or in response to, the offer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 2 clause 12 heading: amended, on 29 October 2018, by [regulation 49(11)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 2 clause 12: amended, on 29 October 2018, by [regulation 49(12)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10752"></a>
 
-#### 13 Interests of directors and officers of target company in contracts of offeror or related company
+#### 13 Interests of directors and senior managers of target company in contracts of offeror or related company
 
-(1) A statement as to whether any director or senior officer of the target company or their associates has an interest in any contract to which the offeror, or any related company of the offeror, is a party.
+(1) A statement as to whether any director or senior manager of the target company or their associates has an interest in any contract to which the offeror, or any related company of the offeror, is a party.
 
 (2) Particulars of the nature of any interest referred to in subclause (1).
 
@@ -2803,6 +3391,8 @@ Particulars of any agreement or arrangement (whether legally enforceable or not)
 <details><summary>Amendment history</summary>
 
 - Schedule Schedule 2 clause 13: replaced, on 1 July 2007, by [regulation 45](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436687) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 2 clause 13 heading: amended, on 29 October 2018, by [regulation 49(13)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 2 clause 13(1): amended, on 29 October 2018, by [regulation 49(14)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 
 </details>
 
@@ -2810,7 +3400,7 @@ Particulars of any agreement or arrangement (whether legally enforceable or not)
 
 #### 13A Interests of target company's substantial security holders in material contracts of offeror or related company
 
-(1) A statement as to whether any person who, to the knowledge of the directors or the senior officers of the target company holds or controls 5% or more of any class of equity securities of the target company, has an interest in any material contract to which the offeror, or any related company of the offeror, is a party.
+(1) A statement as to whether any person who, to the knowledge of the directors or the senior managers of the target company holds or controls 5% or more of any class of equity securities of the target company, has an interest in any material contract to which the offeror, or any related company of the offeror, is a party.
 
 (2) Particulars of the nature of any interest referred to in subclause (1).
 
@@ -2823,6 +3413,7 @@ Particulars of any agreement or arrangement (whether legally enforceable or not)
 <details><summary>Amendment history</summary>
 
 - Schedule Schedule 2 clause 13A: inserted, on 1 July 2007, by [regulation 45](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436687) of the Takeovers Code Approval Amendment Regulations 2007 (SR 2007/122).
+- Schedule Schedule 2 clause 13A(1): amended, on 29 October 2018, by [regulation 49(15)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule Schedule 2 clause 13A(5): inserted, on 1 December 2014, by [regulation 47](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288649) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 
 </details>
@@ -2844,7 +3435,13 @@ If, in the opinion of the directors of the target company, any information in th
 
 (2) If any of the directors dissent from a recommendation or from any statement under subclause (1)(b) made by the directors or abstain from making a recommendation or any statement under subclause (1)(b), their names and their reasons for dissenting or abstaining.
 
-(3) If no recommendation is made, but all or any of the directors of the target company propose to make a recommendation, or to reconsider their decision not to make a recommendation, a statement to that effect and, if the directors consider it appropriate, a statement to the effect that offerees should not accept the offer in the meantime.
+(3) If no recommendation is made, but all or any of the directors of the target company propose to make a recommendation, or to reconsider their decision not to make a recommendation, a statement to that effect and, if the directors consider it appropriate, a statement that offerees should not accept the offer in the meantime.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 2 clause 15(3): amended, on 29 October 2018, by [regulation 49(16)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10758"></a>
 
@@ -2871,11 +3468,17 @@ If, in the opinion of the directors of the target company, any information in th
 
 #### 18 Financial information
 
-(1) A statement that the offeree is entitled to obtain from the target company a copy of the most recent annual report of the target company.
+(1) A statement that the offeree may request from the target company a non-electronic copy of the most recent annual report of the target company.
 
 (2) A copy of the most recent half-yearly report of the target company, if any, since the annual report referred to in subclause (1).
 
-(3) A copy of the most recent interim report of the target company, if any, since the annual report referred to in subclause (1), or, if a copy of a half-yearly report has been disclosed under subclause (2), a copy of any interim report of the target company relating to a period after that half-yearly report, if any.
+(3) A copy of the most recent interim report of the target company, if any, since the annual report referred to in subclause (1), or, if a copy of a half-yearly report has been disclosed under subclause (2) (or made available under subclause (3A)), a copy of any interim report of the target company relating to a period after that half-yearly report, if any.
+
+(3A) If the half-yearly report or interim report required under subclause (2) or (3) is published on an Internet site maintained by or on behalf of the target company, the target company statement may, instead of including a copy of that report under subclause (2) or (3), include a statement—
+
+- (a) that a copy of the half-yearly report or the interim report (as the case may be) is available on that Internet site; and
+- (b) of the URL for the copy of the report on that site; and
+- (c) that a non-electronic copy of the half-yearly report or the interim report (as the case may be) will be sent to any offeree on request.
 
 (4) All material changes in the financial or trading position, or prospects, of the target company since the annual report referred to in subclause (1) or a statement that there are no known material changes.
 
@@ -2897,6 +3500,9 @@ If, in the opinion of the directors of the target company, any information in th
 
 <details><summary>Amendment history</summary>
 
+- Schedule Schedule 2 clause 18(1): replaced, on 29 October 2018, by [regulation 49(17)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 2 clause 18(3): amended, on 29 October 2018, by [regulation 49(18)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+- Schedule Schedule 2 clause 18(3A): inserted, on 29 October 2018, by [regulation 49(19)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
 - Schedule Schedule 2 clause 18(6) **annual report** paragraph (a): replaced, on 1 December 2014, by [regulation 48(1)](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288650) of the Takeovers Code Approval Amendment Regulations 2014 (LI 2014/340).
 - Schedule Schedule 2 clause 18(6) **annual report** paragraph (b): amended, on 1 June 2013, by [regulation 33(2)(a)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148497) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
 - Schedule Schedule 2 clause 18(6) **annual report** paragraph (b): amended, on 1 June 2013, by [regulation 33(2)(b)](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148497) of the Takeovers Code Approval Amendment Regulations 2013 (SR 2013/120).
@@ -2914,6 +3520,7 @@ If, in the opinion of the directors of the target company, any information in th
 (2) If only a summary of the full report is provided under subclause (1),—
 
 - (a) a statement that the full report is available for inspection at a specified address; and
+- (ab) a statement that a copy of the full report is available on an Internet site maintained by or on behalf of the target company, and of the URL for that report made available under [rule 46(4)](#DLM10540); and
 - (b) a statement that a copy of the full report will be sent to any offeree on request; and
 - (c) a statement that the summary report is a fair summary and not misleading.
 
@@ -2921,6 +3528,12 @@ If, in the opinion of the directors of the target company, any information in th
 
 - (a) a statement of the qualifications and expertise of the adviser; and
 - (b) a statement that the adviser has no conflict of interest that could affect the adviser's ability to provide an unbiased report.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Schedule 2 clause 19(2)(ab): inserted, on 29 October 2018, by [regulation 49(20)](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86978) of the Takeovers Code Approval Amendment Regulations 2018 (LI 2018/183).
+
+</details>
 
 <a id="DLM10772"></a>
 
@@ -3010,7 +3623,7 @@ To the best of our knowledge and belief, after making proper enquiry, the inform
 
 ## Schedule 3 Information that must be contained in reports required under rule 22
 
-[cls 22(4)](#DLM10357), [30(1)(b)](#DLM10388)
+[rr 22(4)](#DLM10357), [30(1)(b)](#DLM10388)
 
 <details><summary>Amendment history</summary>
 
@@ -3131,7 +3744,7 @@ Date of notification in *Gazette*: 19 October 2000.
 
 ### 1 General
 
-This is a reprint of the Takeovers Code Approval Order 2000 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a reprint of the Takeovers Regulations 2000 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -3143,19 +3756,21 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Takeovers Code Approval Amendment Regulations 2018](../2018/183-takeovers-code-approval-amendment-regulations-2018.md#LMS86866) (LI 2018/183)
+
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [section 135](../../../act/public/2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971865)
 
 [Takeovers Code Approval Amendment Regulations 2014](../2014/340-takeovers-code-approval-amendment-regulations-2014.md#DLM6288543) (LI 2014/340)
 
 Companies Amendment Act 2014 (2014 No 46): [section 32](../../../act/public/2014/46-companies-amendment-act-2014.md#DLM4928828)
 
+[Takeovers Code Approval Amendment Regulations 2013](../2013/120-takeovers-code-approval-amendment-regulations-2013.md#DLM5148400) (SR 2013/120)
+
 Takeovers Amendment Act 2012 (2012 No 68): [sections 8](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444816), [9](../../../act/public/2012/68-takeovers-amendment-act-2012.md#DLM4444819)
 
 Financial Advisers Amendment Act 2010 (2010 No 40): [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md)
 
 Securities Markets Amendment Act 2009 (2009 No 54): [section 23(2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/54-securities-markets-amendment-act-2009.md)
-
-[Takeovers Amendment Act 2006 Commencement Order 2007](../2007/368-takeovers-amendment-act-2006-commencement-order-2007.md#DLM1061122) (SR 2007/368)
 
 [Takeovers Code Approval Amendment Regulations 2007](../2007/122-takeovers-code-approval-amendment-regulations-2007.md#DLM436602) (SR 2007/122)
 
