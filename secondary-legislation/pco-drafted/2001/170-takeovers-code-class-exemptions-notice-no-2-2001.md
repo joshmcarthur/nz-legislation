@@ -10,9 +10,9 @@ gazetted: "2001-06-29"
 
 # Takeovers Code (Class Exemptions) Notice (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2018-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2018-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 February 2018
+**Version as at:** 29 October 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This notice is administered by the Takeovers Panel.
 
-Pursuant to [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the Takeovers Act 1993, the Takeovers Panel gives the following notice (to which is appended a statement of reasons of the Takeovers Panel).
+Pursuant to [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508), the Takeovers Panel gives the following notice (to which is appended a statement of reasons of the Takeovers Panel).
 
 **Notice**
 
@@ -65,7 +65,7 @@ This notice comes into force on 1 July 2001.
 
 **broker** has the same meaning as in [section 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
 
-**Code** means the [Takeovers Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10106) approved by the Takeovers Code Approval Order 2000 (SR 2000/210)
+**Code** means the [Takeovers Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10106) under the Act
 
 **control percentage** means the percentage of voting rights in a code company that a person holds or controls
 
@@ -98,6 +98,7 @@ This notice comes into force on 1 July 2001.
 - Clause 3(1) **aggregate associate increase**: replaced, on 17 February 2017, by [clause 4(1)](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099520) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
 - Clause 3(1) **beneficiary** paragraph (c): substituted, on 29 July 2011, by [clause 4(1)](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893624) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
 - Clause 3(1) **broker**: inserted, on 29 July 2011, by [clause 4(2)](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893624) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
+- Clause 3(1) **Code**: replaced, on 29 October 2018, by [clause 4](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100201) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
 - Clause 3(1) **overseas shareholder**: inserted, on 17 February 2017, by [clause 4(2)](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099520) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017 (LI 2017/17).
 - Clause 3(1) **sharebroker**: revoked, on 29 July 2011, by [clause 4(3)](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893624) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011 (SR 2011/262).
 - Clause 3(1) **underwriter**: revoked, on 27 May 2004, by [clause 6(a)](../2004/138-takeovers-code-professional-underwriters-exemption-notice-2004.md#DLM259029) of the Takeovers Code (Professional Underwriters) Exemption Notice 2004 (SR 2004/138).
@@ -621,58 +622,37 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 #### 25C Exemptions relating to information given to regulatory bodies
 
-(1) Every person is exempted from [rule 41(1)(b)](../2000/210-takeovers-code-approval-order-2000.md#DLM10510) of the Code to the extent that it relates to the information specified in [clause 14(3)](../2000/210-takeovers-code-approval-order-2000.md#DLM10725) of Schedule 1 of the Code.
-
-(2) The exemption in subclause (1) is subject to the conditions that—
-
-- (a) the person is not required to give, and has not given, any information to any regulatory body (in New Zealand or in an overseas jurisdiction), other than the Panel, in relation to the offer; and
-- (b) the notice required by [rule 41(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10510) of the Code contains, or is accompanied by, a statement by the person to the effect that the person is not required to give, and has not given, any information to any regulatory body (in New Zealand or in an overseas jurisdiction), other than the Panel, in relation to the offer.
-
-(3) Every person is exempted from [rule 44(1)(d)(i)](../2000/210-takeovers-code-approval-order-2000.md#DLM10531) of the Code to the extent that it relates to the information specified in [clause 14(3)](../2000/210-takeovers-code-approval-order-2000.md#DLM10725) of Schedule 1 of the Code.
-
-(4) The exemption in subclause (3) is subject to the conditions that—
-
-- (a) the person is not required to give, and has not given, any information to any regulatory body (in New Zealand or in an overseas jurisdiction), other than the Panel, in relation to the offer; and
-- (b) the offer referred to in [rule 44(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10531) of the Code contains, or is accompanied by, a statement by the person to the effect that the person is not required to give, and has not given, any information to any regulatory body (in New Zealand or in an overseas jurisdiction), other than the Panel, in relation to the offer.
-
 <details><summary>Amendment history</summary>
 
-- Clause 25C: inserted, on 16 October 2015, by [clause 4](../2015/237-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2015.md#DLM6619216) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015 (LI 2015/237).
+- Clause 25C: revoked, on 29 October 2018, by [clause 5](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100202) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7314800"></a>
 
 #### 25D Exemption relating to additional information contained in takeover notice that is erroneous or outdated
 
-Every person is exempted from [rule 44(1)(d)(iii)](../2000/210-takeovers-code-approval-order-2000.md#DLM10531) of the Code to the extent that it relates to information—
-
-- (a) that is erroneous or outdated; or
-- (b) that it is reasonable to omit in consequence of the omission of information to which paragraph (a) applies.
-
 <details><summary>Amendment history</summary>
 
-- Clause 25D: inserted, on 12 June 2017, by [clause 4](../2017/115-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2017.md#DLM7271608) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017 (LI 2017/115).
+- Clause 25D: revoked, on 29 October 2018, by [clause 6](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100203) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7314801"></a>
 
 #### 25E Exemption relating to variation of terms and conditions contained in takeover notice
 
-(1) Every person is exempted from [rule 44(1)(b)](../2000/210-takeovers-code-approval-order-2000.md#DLM10531) of the Code in respect of a variation to correct an obvious technical error that is minor in nature.
-
-(2) The exemption is subject to the conditions that—
-
-- (a) the person has requested the prior written approval of the directors of the target company for the variation; and
-- (b) the directors of the target company have not, within 1 working day of the request being made, given their prior written approval for the variation under [rule 44(1)(b)(ii)](../2000/210-takeovers-code-approval-order-2000.md#DLM10531); and
-- (c) the Panel has given its prior written approval for the variation.
-
 <details><summary>Amendment history</summary>
 
-- Clause 25E: inserted, on 12 June 2017, by [clause 4](../2017/115-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2017.md#DLM7271608) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017 (LI 2017/115).
+- Clause 25E: revoked, on 29 October 2018, by [clause 7](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100204) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS15604"></a>
 
@@ -682,12 +662,12 @@ Every person is exempted from [rule 44(1)(d)(iii)](../2000/210-takeovers-code-ap
 
 (2) The exemption in subclause (1) is subject to the conditions that,—
 
-- (a) within 14 days after it receives the despatch notice, the target company must—
+- (a) within 10 working days after it receives the despatch notice, the target company must—
   - (i) make the statement referred to in [rule 46(1)(a)(i)](../2000/210-takeovers-code-approval-order-2000.md#DLM10540) of the Code available in a prominent position on its Internet site; and
   - (ii) include a prominent direct link to the statement on the Internet site’s home page; and
 - (b) the target company must continue to make the statement and link available as referred to in paragraph (a) until the end of the offer period; and
 - (c) as soon as practicable after the statement is first made available under paragraph (a), the target company must send the statement to each e-shareholder; and
-- (d) within 3 days after the statement is first made available under paragraph (a), the target company must send the statement to all other persons recorded in the target company’s financial products register (as at the record date) as being holders of financial products to which the offer relates.
+- (d) within 3 working days after the statement is first made available under paragraph (a), the target company must send the statement to all other persons recorded in the target company’s financial products register (as at the record date) as being holders of financial products to which the offer relates.
 
 (3) Every person that is relying on subclause (1) is also exempted from—
 
@@ -707,6 +687,8 @@ Every person is exempted from [rule 44(1)(d)(iii)](../2000/210-takeovers-code-ap
 <details><summary>Amendment history</summary>
 
 - Clause 25F: inserted, on 26 February 2018, by [clause 4](../2018/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2018.md#LMS11277) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2018 (LI 2018/17).
+- Clause 25F(2)(a): amended, on 29 October 2018, by [clause 8(1)](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100205) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
+- Clause 25F(2)(d): amended, on 29 October 2018, by [clause 8(2)](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100205) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
 
 </details>
 
@@ -749,6 +731,24 @@ The Takeovers Code (Class Exemptions) Notice 2001 (SR 2001/133) is revoked.
 #### 1 Transitional provision relating to offers made before amendments commence
 
 [Clauses 8B](#DLM7119422) and [9(1)(c)](#DLM59519), as in force immediately before the amendments made by [clauses 5](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428122) and [6](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428132) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017, continue to apply in relation to offers that are made before the commencement of those amendments as if those amendments had not been made.
+
+<a id="LMS114422"></a>
+
+## Part 2 Provision relating to Takeovers Code (Class Exemptions) Amendment Notice 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 29 October 2018, by [clause 9](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100206) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
+
+</details>
+
+<a id="LMS114421"></a>
+
+#### 2 Transitional provision relating to matters before commencement
+
+(1) [Clauses 25C to 25E](#DLM6630008), as in force immediately before the commencement of the [Takeovers Code (Class Exemptions) Amendment Notice 2018](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100191), continue to apply as if that notice had not been made to offers that are made before that commencement.
+
+(2) [Clause 25F](#LMS15604), as in force immediately before the commencement of the [Takeovers Code (Class Exemptions) Amendment Notice 2018](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100191), continues to apply as if that notice had not been made to offers in respect of which the despatch notice is received before that commencement.
 
 <a id="DLM3463304"></a>
 
@@ -848,9 +848,16 @@ During the buyback period, person P must not hold or control a percentage of the
 
 #### 6 Standard provisions consistent with rule 19A of Code
 
-(1) At the same time that the notice of meeting containing the proposed resolution is sent to shareholders of the Company, the Company must send to the Panel, in hard copy and (if possible) in electronic form, a copy of the notice and any documents accompanying it that relate to the meeting.
+(1) At the same time that the notice of meeting containing the proposed resolution is sent to shareholders of the Company, the Company must send to the Panel a copy of the notice and any documents accompanying it that relate to the meeting.
 
-(2) If, before the meeting to approve the buyback, a person publishes or sends to shareholders of the Company a statement or information that relates to the meeting but that was not required by the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10106) to be published or sent, the person must send to the Panel, in hard copy and (if possible) in electronic form, a copy of that statement or information.
+(2) If, before the meeting to approve the buyback, a person publishes or sends to shareholders of the Company a statement or information that relates to the meeting but that was not required by the [Code](../2000/210-takeovers-code-approval-order-2000.md#DLM10106) to be published or sent, the person must send to the Panel a copy of that statement or information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6(1): amended, on 29 October 2018, by [clause 10](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100207) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
+- Schedule 1 clause 6(2): amended, on 29 October 2018, by [clause 10](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100207) of the Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210).
+
+</details>
 
 <a id="DLM3463337"></a>
 
@@ -960,16 +967,17 @@ J C King,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2018](../2018/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2018.md#LMS11268)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428112)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017](../2017/115-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2017.md#DLM7271600)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099512)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015](../2015/237-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2015.md#DLM6619208)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015](../2015/123-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2015.md#DLM6481607)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011](../2011/406-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2011.md#DLM4115807)**
-- **[Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/271-takeovers-code-class-exemptionspartial-offers-amendment-notice-2011.md)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617)**
-- **[Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900)**
+- **Takeovers Code (Class Exemptions) Amendment Notice 2018**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2018**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011**
+- **Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011**
+- **Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010**
 
 The Takeovers Panel has granted exemptions for certain classes of persons, transactions, and offers from compliance with [rule 6(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10310) of the Takeovers Code. These exemptions, which are set out in this notice, come into force on 1 July 2001. The terms and conditions of the exemptions are designed to ensure that the underlying purpose and intent of the Code is fulfilled.
 
@@ -1021,16 +1029,17 @@ The exemption in *[clause 26](#DLM59538)* is appropriate and is consistent with 
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2018](../2018/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2018.md#LMS11268)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428112)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017](../2017/115-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2017.md#DLM7271600)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099512)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015](../2015/237-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2015.md#DLM6619208)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015](../2015/123-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2015.md#DLM6481607)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011](../2011/406-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2011.md#DLM4115807)**
-- **[Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/271-takeovers-code-class-exemptionspartial-offers-amendment-notice-2011.md)**
-- **[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011](../2011/262-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2011.md#DLM3893617)**
-- **[Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010](../2010/451-takeovers-code-class-exemptionsbuybacks-and-rule-16-b-amendment-notice-2010.md#DLM3384900)**
+- **Takeovers Code (Class Exemptions) Amendment Notice 2018**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2018**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011**
+- **Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011**
+- **Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2011**
+- **Takeovers Code (Class Exemptions—Buybacks and Rule 16(b)) Amendment Notice 2010**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
@@ -1052,15 +1061,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Takeovers Code (Class Exemptions) Amendment Notice 2018 (LI 2018/210): [Part 1](../2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md#LMS100208)
+
 [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2018](../2018/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2018.md#LMS11268) (LI 2018/17)
 
 [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 3) 2017](../2017/266-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-3-2017.md#DLM7428112) (LI 2017/266)
 
-[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2017](../2017/115-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2017.md#DLM7271600) (LI 2017/115)
-
 [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2017](../2017/17-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2017.md#DLM7099512) (LI 2017/17)
-
-[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015](../2015/237-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2015.md#DLM6619208) (LI 2015/237)
 
 [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015](../2015/123-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2015.md#DLM6481607) (LI 2015/123)
 
