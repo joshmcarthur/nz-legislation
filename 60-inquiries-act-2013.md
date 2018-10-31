@@ -9,9 +9,9 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2018-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 31 October 2018
 
 **Assent:** 26 August 2013
 
@@ -706,7 +706,6 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 | Social Security Act 1964 | [s 12M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
 | Soil Conservation and Rivers Control Act 1941 | [s 33A](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM231045) |
 | Soil Conservation and Rivers Control Amendment Act 1946 | [s 9](../1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md#DLM240839) |
-| State Sector Act 1988 | [ss 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) |
 | Taupiri Drainage and River District Act 1929 | [ss 3](../1929/23-taupiri-drainage-and-river-district-act-1929.md#DLM207688), [11](../1929/23-taupiri-drainage-and-river-district-act-1929.md#DLM207698) |
 | Taxation Review Authorities Act 1994 | [s 15](../1994/165-taxation-review-authorities-act-1994.md#DLM347487) |
 | Temporary Safeguard Authority Act 1987 | [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md) |
@@ -717,6 +716,7 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 31 October 2018, by [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Schedule 1: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Schedule 1: amended, on 3 June 2017, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md) of the Statutes Repeal Act 2017 (2017 No 23).
 
@@ -730,7 +730,7 @@ The Acts specified in [Schedule 2](#DLM1566193) are amended in the manner indica
 
 <a id="DLM1566194"></a>
 
-#### [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130) (1908 No 25)
+#### Commissions of Inquiry Act 1908 (1908 No 25)
 
 New section 2A: insert after [section 2](../1908/25-commissions-of-inquiry-act-1908.md#DLM139140):
 
@@ -743,7 +743,7 @@ New section 2A: insert after [section 2](../1908/25-commissions-of-inquiry-act-1
 
 <a id="DLM2555203"></a>
 
-#### [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) (1994 No 143)
+#### Copyright Act 1994 (1994 No 143)
 
 [Section 27(1)](../1994/143-copyright-act-1994.md#DLM345939): add “; or” and the following paragraph:
 
@@ -751,7 +751,7 @@ New section 2A: insert after [section 2](../1908/25-commissions-of-inquiry-act-1
 
 <a id="DLM1566196"></a>
 
-#### [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056) (2006 No 38)
+#### Coroners Act 2006 (2006 No 38)
 
 Definition of **other investigating authority** in [section 9](../2006/38-coroners-act-2006.md#DLM377069): add:
 
@@ -759,7 +759,7 @@ Definition of **other investigating authority** in [section 9](../2006/38-corone
 
 <a id="DLM1566197"></a>
 
-#### [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) (2003 No 48)
+#### Health Practitioners Competence Assurance Act 2003 (2003 No 48)
 
 Definition of **investigation** in [section 53](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203835): insert after paragraph (a):
 
@@ -771,7 +771,7 @@ Definition of **investigation** in [section 53](../2003/48-health-practitioners-
 
 <a id="DLM1566199"></a>
 
-#### [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) (1987 No 176)
+#### Maori Language Act 1987 (1987 No 176)
 
 Paragraph (c) of the definition of **legal proceedings** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md): repeal and substitute:
 
@@ -782,7 +782,7 @@ Paragraph (c) of the definition of **legal proceedings** in [section 2](https://
 
 <a id="DLM1566200"></a>
 
-#### [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) (2000 No 91)
+#### New Zealand Public Health and Disability Act 2000 (2000 No 91)
 
 [Clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of Schedule 5: add:
 
@@ -790,7 +790,7 @@ Paragraph (c) of the definition of **legal proceedings** in [section 2](https://
 
 <a id="DLM1566201"></a>
 
-#### [New Zealand Sign Language Act 2006](../2006/18-new-zealand-sign-language-act-2006.md#DLM372753) (2006 No 18)
+#### New Zealand Sign Language Act 2006 (2006 No 18)
 
 Paragraph (c) of the definition of **legal proceedings** in [section 4](../2006/18-new-zealand-sign-language-act-2006.md#DLM372761): repeal and substitute:
 
@@ -801,7 +801,7 @@ Paragraph (c) of the definition of **legal proceedings** in [section 4](../2006/
 
 <a id="DLM1566202"></a>
 
-#### [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (1982 No 156)
+#### Official Information Act 1982 (1982 No 156)
 
 Definition of **official information** in [section 2(1)](../1982/156-official-information-act-1982.md#DLM64790): insert after paragraph (h):
 
@@ -815,7 +815,7 @@ Definition of **official information** in [section 2(1)](../1982/156-official-in
 
 <a id="DLM1566203"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 Paragraph (b) of the definition of **agency** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): add:
 
@@ -832,7 +832,7 @@ Paragraph (b) of the definition of **agency** in [section 2(1)](https://github.c
 
 <a id="DLM1566204"></a>
 
-#### [Transport Accident Investigation Commission Act 1990](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219710) (1990 No 99)
+#### Transport Accident Investigation Commission Act 1990 (1990 No 99)
 
 Definition of **proceedings** in [section 14A](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221853): add “; and” and the following paragraph:
 
@@ -853,6 +853,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+State Sector and Crown Entities Reform Act 2018 (2018 No 31): [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
