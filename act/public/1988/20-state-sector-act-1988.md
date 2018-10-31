@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2018-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2018
+**Version as at:** 31 October 2018
 
 **Assent:** 30 March 1988
 
@@ -268,6 +268,18 @@ An event that could terminate the staff's events-based agreement is Minister Abl
 
 </details>
 
+<a id="LMS117925"></a>
+
+#### 2B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS117974) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2B: inserted, on 31 October 2018, by [section 8](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11211) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+
+</details>
+
 <a id="DLM129437"></a>
 
 ## Part 1 State Services Commissioner
@@ -421,6 +433,113 @@ The Commissioner shall have all such powers as are reasonably necessary or exped
 
 </details>
 
+<a id="LMS117928"></a>
+
+#### 9A Application of Inquiries Act 2013
+
+(1) This section applies if the Commissioner—
+
+- (a) exercises a power to investigate or inquire into any matter in the course of performing his or her functions and duties under this Act or any other Act (whether acting under a requirement imposed by or under the relevant enactment or on his or her own initiative); and
+- (b) has certified, in accordance with [section 9B](#LMS117977), that he or she is satisfied that, in order to perform those functions and duties, it is reasonably necessary that the provisions specified in subsection (2) apply in relation to the investigation or inquiry.
+
+(2) The following provisions of the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100) apply in relation to an investigation or inquiry to which this section applies:
+
+- (a) [section 10](../2013/60-inquiries-act-2013.md#DLM1566142) (which relates to the duty of an inquiry to act independently, impartially, and fairly):
+- (b) [section 14](../2013/60-inquiries-act-2013.md#DLM1566149) (which relates to the regulation of inquiry procedure):
+- (c) [section 15](../2013/60-inquiries-act-2013.md#DLM1566150) (which relates to the power to impose restrictions on access to an inquiry):
+- (d) [section 16](../2013/60-inquiries-act-2013.md#DLM1566151) (which relates to the power to postpone or temporarily suspend an inquiry):
+- (e) [section 17](../2013/60-inquiries-act-2013.md#DLM1566154) (which relates to the designation of core participants of an inquiry):
+- (f) [sections 19 to 22](../2013/60-inquiries-act-2013.md#DLM1566159) (which relate to evidential matters):
+- (g) [sections 23 to 26](../2013/60-inquiries-act-2013.md#DLM1566163) (which relate to witnesses and immunities):
+- (h) [section 29](../2013/60-inquiries-act-2013.md#DLM1566174) (which relates to offences):
+- (i) [section 30](../2013/60-inquiries-act-2013.md#DLM1566175) (which relates to penalties for offences):
+- (j) [section 31](../2013/60-inquiries-act-2013.md#DLM1566177) (which relates to contempt proceedings):
+- (k) [sections 32](../2013/60-inquiries-act-2013.md#DLM1566180) and [33](../2013/60-inquiries-act-2013.md#DLM2555201) (which relate to the application of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528)):
+- (l) [section 34](../2013/60-inquiries-act-2013.md#DLM1566183) (which provides for questions of law to be referred to the High Court).
+
+(3) The provisions of the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100) applied by subsection (2) must be read—
+
+- (a) as if the Commissioner were an inquiry established under that Act and the relevant Minister referred to in [section 11](#DLM129464) were the appointing Minister; and
+- (b) as if the terms document, information, and officer of an inquiry had the same meanings as in [section 4](../2013/60-inquiries-act-2013.md#DLM1566113) of that Act; and
+- (c) with the other necessary modifications.
+
+(4) A delegation under [section 21](../2013/60-inquiries-act-2013.md#DLM1566161) of the Inquiries Act 2013 must be made in accordance with [section 23](#DLM129495) of this Act.
+
+(5) In exercising any powers of the [Inquiries Act 2013](../2013/60-inquiries-act-2013.md#DLM1566100) under this section, the Commissioner—
+
+- (a) has no power to determine the civil, criminal, or disciplinary liability of any person:
+- (b) may make—
+  - (i) findings of fault:
+  - (ii) recommendations that further steps be taken to determine the civil, criminal, or disciplinary liability of any person:
+  - (iii) findings or recommendations for the improvement and benefits of the wider State services relevant to the findings of the investigation:
+- (c) may receive a report from any person, make a report to any person, or make any public report regarding the matters investigated.
+
+<details><summary>Amendment history</summary>
+
+- Section 9A: inserted, on 31 October 2018, by [section 9](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11213) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+
+</details>
+
+<a id="LMS117977"></a>
+
+#### 9B Commissioner’s certificate under section 9A(1)
+
+(1) A certificate made under [section 9A(1)](#LMS117928) must—
+
+- (a) be in writing and signed by the Commissioner; and
+- (b) specify the person or persons who will be conducting the investigation or the inquiry; and
+- (c) summarise the subject matter of the investigation or the inquiry; and
+- (d) set out the reason or reasons why the Commissioner is satisfied that, in order to perform his or her functions and duties, it is reasonably necessary that the provisions specified in [section 9A(2)](#LMS117928) apply in relation to the investigation or inquiry.
+
+(2) The Commissioner may not delegate the power to make a certificate under [section 9A(1)](#LMS117928).
+
+(3) The Commission’s annual report, required by [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989, must include—
+
+- (a) a statement as to the number of certificates made by the Commissioner under [section 9A(1)(b)](#LMS117928) during the year that is the subject of the report; and
+- (b) for each certificate, a summary description of the matter that was the subject of the investigation or inquiry.
+
+<details><summary>Amendment history</summary>
+
+- Section 9B: inserted, on 31 October 2018, by [section 9](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11213) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+
+</details>
+
+<a id="LMS117980"></a>
+
+#### 9C Information privacy principles 6 and 7 do not apply during inquiry or investigation in accordance with section 9A
+
+(1) Information privacy principles 6 and 7 do not apply in respect of personal information contained in evidence given or submissions made to an inquiry or investigation conducted in accordance with [section 9A](#LMS117928), until the Commissioner publishes a final report or otherwise concludes the inquiry or investigation.
+
+(2) In subsection (1), **information privacy principle** and **personal information** have the meanings given to them in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+
+1993 No 28 [s 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 9C: inserted, on 31 October 2018, by [section 9](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11213) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+
+</details>
+
+<a id="LMS117981"></a>
+
+#### 9D Immunities and privileges of participants in inquiry or investigation in accordance with section 9A
+
+(1) Witnesses and other persons (other than counsel) participating in an inquiry or investigation conducted in accordance with [section 9A](#LMS117928) have the same immunities and privileges as if they were appearing in civil proceedings, and [subpart 8](../2006/69-evidence-act-2006.md#DLM393646) of Part 2 of the Evidence Act 2006 applies to the inquiry or investigation, to the extent that it is relevant, as if the inquiry or investigation were a civil proceeding.
+
+(2) In addition to a Judge’s powers under the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462) as provided in subsection (1), the Commissioner may make any order or direction that a Judge may make under [section 52](../2006/69-evidence-act-2006.md#DLM393656), [53](../2006/69-evidence-act-2006.md#DLM393658), [69](../2006/69-evidence-act-2006.md#DLM393690), or [70](../2006/69-evidence-act-2006.md#DLM393692)  of that Act.
+
+(3) An order or a direction made by the Commissioner under subsection (2) has effect as if it were an order or a direction of a Judge under the [Evidence Act 2006](../2006/69-evidence-act-2006.md#DLM393462).
+
+(4) Counsel appearing before an inquiry or investigation have the same immunities and privileges as they would have if appearing before a court.
+
+2013 No 60 [s 27](../2013/60-inquiries-act-2013.md#DLM1566168)
+
+<details><summary>Amendment history</summary>
+
+- Section 9D: inserted, on 31 October 2018, by [section 9](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11213) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+
+</details>
+
 <a id="DLM129462"></a>
 
 #### 10 Power to enter premises
@@ -440,11 +559,13 @@ The Commissioner shall have all such powers as are reasonably necessary or exped
 (3) The power to enter premises pursuant to subsection (1) shall be subject to the following conditions:
 
 - (a) entry shall be made only by the Commissioner or by a person specifically or generally authorised in writing by the Commissioner:
+- (aa) entry shall be made only if the Commissioner has first obtained the agreement of the Minister:
 - (b) reasonable notice of the intention to enter shall be given:
 - (c) entry shall be made at reasonable times:
 - (d) the person entering shall carry—
   - (i) evidence of that person's identity; and
   - (ii) either evidence that that person is the Commissioner or that person's written authorisation under subsection (1):
+  - (iii) evidence of the agreement referred to in paragraph (aa):
 - (e) the person entering shall, on first entering the premises, and, if requested, at any subsequent time, produce to a representative of the department the evidence referred to in paragraph (d).
 
 (4) Every person shall have the same privileges in relation to—
@@ -465,34 +586,33 @@ under this section as witnesses have in courts of law.
 <details><summary>Amendment history</summary>
 
 - Section 10: substituted, on 19 December 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 10(3)(aa): inserted, on 31 October 2018, by [section 10(1)](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS55107) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Section 10(3)(d)(iii): inserted, on 31 October 2018, by [section 10(2)](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS55107) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 
 </details>
 
 <a id="DLM129464"></a>
 
-#### 11 Exercise of functions and powers in respect of other State services
+#### 11 Functions and powers can be exercised in relation to other State services
 
-(1) The Prime Minister may from time to time direct the Commissioner in writing, to carry out, in respect of any part of the State services that does not form part of the Public Service, any of the functions and powers conferred on the Commissioner by any provision of [sections 6 to 10](#DLM129446).
+(1) The Commissioner must, if directed in writing by the Prime Minister, perform or exercise in relation to any part of the State services that does not form part of the Public Service any of the functions and powers specified in the direction that the Commissioner has under [sections 6 to 10](#DLM129446).
 
-(2) [Sections 6 to 10](#DLM129446) shall apply, for the purposes of any direction under subsection (1), with all necessary modifications and as if the part of the State services to which the direction relates were a department.
+(2) The Commissioner may, in performing any function under [section 6(h) or (i)](#DLM129446), [57(2) or (4)](#DLM129724), or [57A](#DLM129727), exercise any of the powers in [sections 7 to 10](#DLM129454) in relation to an agency in the State services as if it were a department.
 
-(3) The Commissioner shall comply with that direction and shall have all necessary powers to enable the Commissioner to do so.
+(3) The Commissioner may, if requested by the head of any part of the State services, and must, if requested by the Minister in charge of, or responsible for, any part of the State services, perform or exercise any of the functions and powers that the Commissioner has under [sections 6 to 10](#DLM129446).
 
-(4) The Commissioner may, if requested by the head of any part of the State services, and must, if requested by the Minister in charge of, or responsible for, any part of the State services, exercise in respect of that part of the State services any of the functions and powers that the Commissioner may exercise in respect of departments under any provision of [sections 6 to 8](#DLM129446).
+(4) The Commissioner may, if requested by the head of any part of the State services that does not form part of the Public Service, or of any corporation listed in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986, provide assistance in respect of the conditions of employment of its employees.
 
-(5) Nothing in this section—
+(5) For the purpose of this section, [sections 6 to 10](#DLM129446) apply as if the relevant part of the State services or agency were a department and with the other necessary modifications.
+
+(6) Nothing in this section—
 
 - (a) limits or affects any provision of this or any other Act; or
-- (b) affects or prevents the exercise by any part of the State services that does not form part of the Public Service, or by any officer or employee of any such part of the State services, of any function or power conferred on or belonging to any such part of the State services or any such officer or employee.
-
-(6) The Commissioner may, if requested by the head of any part of the State services that does not form part of the Public Service, or of any corporation listed in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986, provide assistance in respect of the conditions of employment of its employees.
+- (b) affects or prevents the performance or exercise by any part of the State services that does not form part of the Public Service, or by any officer or employee of that part of the State services, of any function or power conferred on or belonging to that part of the State services or officer or employee.
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 19 December 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 11(4): substituted, on 25 January 2005, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 11(5)(a): amended, on 25 January 2005, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 11(6): added, on 25 January 2005, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 11: replaced, on 31 October 2018, by [section 11](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11215) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 
 </details>
 
@@ -705,6 +825,11 @@ The Commissioner may incorporate in his or her report under [section 19](#DLM129
 
 (1) The Commissioner may from time to time, either generally or particularly, delegate to any person or persons any of the functions or powers of the Commissioner under this Act or any other Act, including functions or powers delegated to the Commissioner under any Act.
 
+(1A) The power conferred by subsection (1) includes (without limitation) power to delegate to any person, either generally or particularly,—
+
+- (a) the conduct of any investigation or inquiry that the Commissioner is required or empowered to conduct under this Act or any other Act:
+- (b) all or any of the functions and powers that the Commissioner has under this Act or that other Act in relation to the investigation or inquiry.
+
 (2) Every delegation under this section shall be in writing.
 
 (3) No delegation under this section shall include—
@@ -728,6 +853,7 @@ The Commissioner may incorporate in his or her report under [section 19](#DLM129
 <details><summary>Amendment history</summary>
 
 - Section 23: substituted, on 19 December 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 23(1A): inserted, on 31 October 2018, by [section 12](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11216) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Section 23(3)(c): amended, on 18 July 2013, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 23(3)(d): repealed, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 23(3)(e): repealed, on 25 January 2005, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
@@ -752,27 +878,25 @@ The Commissioner may incorporate in his or her report under [section 19](#DLM129
 
 #### 25 Power to summon witnesses
 
-(1) For the purposes of carrying out the duties and functions imposed on the Commissioner by this Act or any other Act, the Commissioner shall have the same powers and authority to summon witnesses and receive evidence as are conferred upon commissions of inquiry by the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), and the provisions of that Act, except [sections 11](../1908/25-commissions-of-inquiry-act-1908.md#DLM139172) and [12](../1908/25-commissions-of-inquiry-act-1908.md#DLM139174) (which relate to costs), shall apply accordingly.
-
-(2) Any investigation or inquiry that the Commissioner is empowered to conduct under this Act or any other Act may be conducted by the Commissioner or by any person specifically appointed by the Commissioner to conduct the investigation or inquiry and to report thereon to the Commissioner; and, for the purposes of any such investigation or inquiry, the powers and authority conferred on the Commissioner by subsection (1) shall attach to and may be exercised by such other persons so appointed.
-
 <details><summary>Amendment history</summary>
 
-- Section 25: substituted, on 19 December 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 25: repealed, on 31 October 2018, by [section 13](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11217) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM129502"></a>
 
 #### 26 Fees and expenses in connection with investigation or inquiry
 
-Notwithstanding anything in the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), the Commissioner may authorise the payment, out of money appropriated by Parliament for the purpose, of fees and expenses incurred in connection with any such investigation or inquiry.
-
 <details><summary>Amendment history</summary>
 
-- Section 26: substituted, on 19 December 1989, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 26: repealed, on 31 October 2018, by [section 13](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11217) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM129504"></a>
 
@@ -1886,9 +2010,19 @@ The Commissioner has the following functions in relation to this subpart:
 - (c) the Parliamentary Counsel Office:
 - (d) the Parliamentary Service.
 
-(2) The Commissioner may set those minimum standards by issuing a code of conduct and applying it to any agency referred to in subsection (1), by written notice to the agency.
+(2) The Commissioner may set those minimum standards by issuing a code of conduct and applying it in accordance with subsection (3), by written notice to the agency or to those concerned.
 
-(3) The Commissioner may apply a code to any agency or agencies referred to in subsection (1), or to any particular persons or groups of persons undertaking particular functions in such an agency or agencies, with any variations that the Commissioner thinks appropriate in light of the legal, commercial, or operational context of the agency or agencies or of the persons or groups of persons.
+(3) The Commissioner may apply a code, with any variations that the Commissioner thinks appropriate in light of the legal, commercial, or operational context, to any of the following:
+
+- (a) any agency or agencies referred to in subsection (1):
+- (b) any particular persons or groups of persons in relation to an agency or agencies referred to in subsection (1) who—
+  - (i) are undertaking particular functions, duties, or powers:
+  - (ii) are the board:
+  - (iii) are board members:
+  - (iv) are office holders:
+  - (v) are chief executives:
+  - (vi) are employees:
+  - (vii) are individuals working as contractors or secondees.
 
 (4) The Commissioner's functions include providing advice and guidance to the State services (except Crown Research Institutes and their subsidiaries) on matters, or at times, that affect the integrity and conduct of those within the State services (including, for example, on the interpretation of relevant standards and on the application of a code of conduct in specific cases).
 
@@ -1899,7 +2033,8 @@ The Commissioner has the following functions in relation to this subpart:
 - Section 57: substituted, on 25 January 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 57(1)(b): amended, on 18 July 2013, by [section 46(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 57(1)(ba): inserted, on 18 July 2013, by [section 46(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 57(3): replaced, on 18 July 2013, by [section 46(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 57(2): amended, on 31 October 2018, by [section 14(1)](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11218) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Section 57(3): replaced, on 31 October 2018, by [section 14(2)](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11218) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Section 57(4): inserted, on 18 July 2013, by [section 46(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 57 compare note: inserted, on 18 July 2013, by [section 46(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 
@@ -1909,19 +2044,24 @@ The Commissioner has the following functions in relation to this subpart:
 
 #### 57A Agencies must comply with minimum standards except in particular circumstances
 
-(1) An agency (including its employees and individuals working as contractors or secondees in relation to a function, duty, or power of the agency) must comply with any standards that apply to it under [section 57](#DLM129724).
+(1) Agencies, persons, and groups of persons must comply with any standards that apply to them under [section 57(3)](#DLM129724).
 
 (2) However, an agency referred to in [section 57(1)(b) to (d)](#DLM129724) may derogate from a particular standard if the agency has—
 
 - (a) obtained the prior written approval of its responsible Minister to the derogation; and
 - (b) sent a copy of the approval to the Commissioner.
 
-(3) This section does not prevent an agency from applying additional or detailed standards that are consistent with the standards applied to the agency.
+(3) This section does not prevent an agency or a person or a group from applying additional or detailed standards that are consistent with the standards that apply under [section 57(3)](#DLM129724).
+
+(4) Nothing in this section limits or affects any provision of this or any other Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 57A: inserted, on 25 January 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 57A(1): amended, on 18 July 2013, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 57A(1): replaced, on 31 October 2018, by [section 15(1)](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11219) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Section 57A(3): amended, on 31 October 2018, by [section 15(2)(a)](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11219) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Section 57A(3): amended, on 31 October 2018, by [section 15(2)(b)](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11219) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Section 57A(4): inserted, on 31 October 2018, by [section 15(3)](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11219) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 
 </details>
 
@@ -1929,28 +2069,25 @@ The Commissioner has the following functions in relation to this subpart:
 
 #### 57B Breaches of minimum standards
 
-The Commissioner may advise the responsible Minister if, in the opinion of the Commissioner, a serious breach of any minimum standard applied to an agency under [section 57](#DLM129724) has occurred, or is likely to occur.
-
 <details><summary>Amendment history</summary>
 
-- Section 57B: inserted, on 25 January 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 57B: repealed, on 31 October 2018, by [section 16](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11220) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM129731"></a>
 
 #### 57C Commissioner's powers when setting and enforcing minimum standards
 
-(1) The Commissioner may, when acting under [sections 57 to 57B](#DLM129724) in respect of any agency referred to in section 57(1)(b) to (d), exercise the powers in [sections 7 to 9](#DLM129454) that the Commissioner may exercise in respect of departments, including the powers in [section 25](#DLM129500).
-
-(2) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 57C: inserted, on 25 January 2005, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 57C(2): repealed, on 18 July 2013, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 57C: repealed, on 31 October 2018, by [section 16](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11220) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM129733"></a>
 
@@ -2962,11 +3099,12 @@ A Council may reappoint its existing chief executive for a further term without 
 
 (2) Every chief executive shall be eligible for reappointment from time to time.
 
-(3) Except where specific conditions of employment for a chief executive are provided in this Act, the conditions of employment of a chief executive shall be determined in each case by agreement between the Council of the institution and the chief executive, but the Council shall obtain the written concurrence of the State Services Commissioner to the conditions of employment before finalising the conditions of employment with the chief executive.
+(3) Except where specific conditions of employment for a chief executive are provided in this Act, the conditions of employment of a chief executive shall be determined in each case by agreement between the Council of the institution and the chief executive, but the Council shall obtain the written concurrence of the State Services Commissioner to the conditions of employment before finalising the conditions of employment with the chief executive or amending any or all of the conditions once they have been finalised.
 
 <details><summary>Amendment history</summary>
 
 - Section 77ID: inserted, on 19 December 1989, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 77ID(3): amended, on 31 October 2018, by [section 17](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11221) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Section 77ID(3): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
@@ -3594,6 +3732,38 @@ shall continue to apply for the purposes of this Act only to the extent that the
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS117974"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2B](#LMS117925)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 31 October 2018, by [section 18](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11222) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+
+</details>
+
+<a id="LMS117973"></a>
+
+## Part 1 Provision relating to State Sector and Crown Entities Reform Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 31 October 2018, by [section 18](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11222) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+
+</details>
+
+<a id="LMS117972"></a>
+
+#### 1 Transitional provision relating to investigations or inquiries
+
+(1) This clause applies to any investigation or inquiry begun by the Commissioner under this Act or any other Act, but not completed, before [section 9A](#LMS117928) (as inserted by the amendment Act) comes into force.
+
+(2) The investigation or inquiry must be completed or otherwise dealt with as if the amendment Act had not been enacted.
+
+(3) In this clause, **amendment Act** means the [State Sector and Crown Entities Reform Act 2018](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11196).
 
 <a id="DLM130706"></a>
 
@@ -4457,6 +4627,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
+
+State Sector and Crown Entities Reform Act 2018 (2018 No 31): [Part 2](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11224)
 
 [State Sector (Ministry of Housing and Urban Development) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/105-state-sector-ministry-of-housing-and-urban-development-order-2018.md) (LI 2018/105)
 
