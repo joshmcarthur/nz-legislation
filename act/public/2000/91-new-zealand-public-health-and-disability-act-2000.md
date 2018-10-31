@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2018-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 31 October 2018
 
 **Assent:** 14 December 2000
 
@@ -594,7 +594,7 @@ to consider matters specified by the Minister and to report to the Minister or a
 - (e) [section 78](../2004/115-crown-entities-act-2004.md#DLM330314) (provisions in [Schedule 5](../2004/115-crown-entities-act-2004.md#DLM1992925)):
 - (f) [section 96](../2004/115-crown-entities-act-2004.md#DLM330341) (acquisition of subsidiaries):
 - (g) [section 100](../2004/115-crown-entities-act-2004.md#DLM330345) (acquisition of shares or other interests):
-- (h) [sections 116](../2004/115-crown-entities-act-2004.md#DLM330366) and [117](../2004/115-crown-entities-act-2004.md#DLM330367) (employment of employees and chief executives):
+- (h) [sections 116](../2004/115-crown-entities-act-2004.md#DLM330366) and [117(2) to (3)](../2004/115-crown-entities-act-2004.md#DLM330367) (employment of employees and chief executives):
 - (i) [sections 120 to 126](../2004/115-crown-entities-act-2004.md#DLM330372) (immunities, indemnities, and insurance):
 - (j) [section 161](../2004/115-crown-entities-act-2004.md#DLM330566) (in relation to shares and interests covered by [section 28](../2004/115-crown-entities-act-2004.md#DLM329954)):
 - (k) *\[Repealed\]*
@@ -603,6 +603,7 @@ to consider matters specified by the Minister and to report to the Minister or a
 <details><summary>Amendment history</summary>
 
 - Section 21: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 21(3)(h): replaced, on 31 October 2018, by [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Section 21(3)(k): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
@@ -3980,7 +3981,7 @@ The following provisions apply when all or any part of a meeting of a board is r
 
 (4) In respect of any DHB, matters relating to decisions on individual employees (for example, relating to the appointment, promotion, demotion, transfer, personal grievances, disciplining, or cessation of employment, of an employee) are the independent responsibility of the individual for the time being acting as chief executive of that DHB, without any interference from the board of the DHB or from committees of the board (or from members of the board or of committees of the board).
 
-(5) This clause applies despite [sections 25](../2004/115-crown-entities-act-2004.md#DLM329949) and [117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004.
+(5) This clause applies despite [sections 25](../2004/115-crown-entities-act-2004.md#DLM329949) and [117(2) to (3)](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004, but section 117(1) of that Act applies to a chief executive of a DHB.
 
 (6) Despite [section 116(2)](../2004/115-crown-entities-act-2004.md#DLM330366) of the Crown Entities Act 2004, the Governor-General may not make an Order in Council under section 116(1) of that Act in relation to a DHB.
 
@@ -3988,7 +3989,7 @@ The following provisions apply when all or any part of a meeting of a board is r
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 44(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 44(5): replaced, on 31 October 2018, by [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Schedule 3 clause 44(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -4795,7 +4796,7 @@ The following provisions apply when all or any part of a meeting of a committee 
 
 (2) No levy is payable under this Act in respect of any alcohol that is not subject to or is exempt from Customs duty under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920).
 
-(3) If any person may be allowed, under the Customs and Excise Act 2018, any drawback in respect of any alcohol, that person may also be allowed a refund of any levy paid by that person under this Act in respect of that alcohol.
+(3) If any person may be allowed, under the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920), any drawback in respect of any alcohol, that person may also be allowed a refund of any levy paid by that person under this Act in respect of that alcohol.
 
 (4) In this section, **Customs duty** has the meaning given to the term duty by [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018.
 
@@ -5497,7 +5498,7 @@ In this schedule, unless the context otherwise requires, **organisation** means 
 - (a) exempt any organisation, or any organisation specified in the order, from the requirement to consult in subclause (3); or
 - (b) revoke any order made under paragraph (a) in order to end an exemption from that requirement for the organisations or organisation concerned.
 
-(5) This clause applies despite [section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004.
+(5) This clause applies despite [section 117(2) to (3)](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004, but section 117(1) of that Act applies to a chief executive of an organisation.
 
 (6) Despite [section 116(2)](../2004/115-crown-entities-act-2004.md#DLM330366) of the Crown Entities Act 2004, the Governor-General may not make an Order in Council under section 116(1) of that Act in relation to an organisation.
 
@@ -5506,7 +5507,7 @@ In this schedule, unless the context otherwise requires, **organisation** means 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 clause 29(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 6 clause 29(5): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 6 clause 29(5): replaced, on 31 October 2018, by [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Schedule 6 clause 29(6): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -6049,8 +6050,8 @@ This Act is the [New Zealand Public Health and Disability Amendment Act 2010](ht
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 1 to 3, 4(2), 5(2) and (3), 8(1), 9, 17 to 20, 24 to 26, and 28 to 30 brought into force, on 9 November 2010, by the [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/390-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) (SR 2010/390).
-- Section 2(1): sections 4(1), 5(1), 8(2) and (3), 10 to 15, 22, 23, and 27 brought into force, on 24 February 2011, by the [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/7-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) (SR 2011/7).
+- Section 2(1): sections 1 to 3, 4(2), 5(2) and (3), 8(1), 9, 17 to 20, 24 to 26, and 28 to 30 brought into force, on 9 November 2010, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/390-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) of the New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010 (SR 2010/390).
+- Section 2(1): sections 4(1), 5(1), 8(2) and (3), 10 to 15, 22, 23, and 27 brought into force, on 24 February 2011, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/7-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) of the New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011 (SR 2011/7).
 
 </details>
 
@@ -6312,6 +6313,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+State Sector and Crown Entities Reform Act 2018 (2018 No 31): [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
