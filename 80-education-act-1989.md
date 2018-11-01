@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2018
+**Version as at:** 1 November 2018
 
 **Assent:** 29 September 1989
 
@@ -5444,7 +5444,7 @@ A board must ensure that its annual report is available to the public on an Inte
 
 (1) In this Part, unless the context otherwise requires,—
 
-**application period** means the period commencing on the commencement of the Education Amendment Act 1992, and ending with 31 December 2018 (as from time to time extended under [section 91M(1)](#DLM180444))
+**application period** means the period commencing on the commencement of the Education Amendment Act 1992, and ending with 31 December 2021 (as from time to time extended under [section 91M(1)](#DLM180444))
 
 **board** means a board of trustees constituted under [Part 9](#DLM180448); and, in relation to a school, means the school's board
 
@@ -5478,7 +5478,7 @@ A board must ensure that its annual report is available to the public on an Inte
 <details><summary>Amendment history</summary>
 
 - Section 91A: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
-- Section 91A(1) **application period**: the application period is extended to 31 December 2018, on 1 November 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/191-education-extension-of-application-period-order-2015.md) of the Education (Extension of Application Period) Order 2015 (LI 2015/191).
+- Section 91A(1) **application period**: the application period is extended to 31 December 2021, on 1 November 2018, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/128-education-extension-of-application-period-order-2018.md) of the Education (Extension of Application Period) Order 2018 (LI 2018/128).
 - Section 91A(1) **employment-based trainee teacher**: inserted, on 29 October 2016, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 91A(1) **employment-based trainee teaching position**: inserted, on 29 October 2016, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 91A(1) **initial teacher education programme**: inserted, on 29 October 2016, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
@@ -29122,6 +29122,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) (2018 No 35)
 
+Education (Extension of Application Period) Order 2018 (LI 2018/128): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/128-education-extension-of-application-period-order-2018.md)
+
 [Education (Tertiary Education and Other Matters) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) (2018 No 6)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
@@ -29137,8 +29139,6 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
-
-Education (Extension of Application Period) Order 2015 (LI 2015/191): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/191-education-extension-of-application-period-order-2015.md)
 
 [Education (Specified Institutions) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) (LI 2015/78)
 
