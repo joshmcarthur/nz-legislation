@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2018-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2018
+**Version as at:** 5 November 2018
 
 **Former title:** Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Regulations 1995
 
@@ -36,7 +36,7 @@ These regulations are administered by the Department of Internal Affairs.
 
 </details>
 
-Pursuant to [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the [Births, Deaths, and Marriages Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -325,7 +325,8 @@ A notification of death for registration under [section 47](https://github.com/j
   - (xiia) in respect of each time (if any) that the person entered a civil union, the person's age at the time of the civil union, the place of solemnisation of the civil union, the civil union partner's full name at that time, and the sex and age of the partner when the person died (if still living at that time):
   - (xiib) in respect of each time (if any) that the person married, the person's age at the time of the marriage, the place of solemnisation of the marriage, the spouse's full name at that time, and the sex and age of the spouse when the person died (if still living at that time):
   - (xiic) in respect of each time (if any) that the person entered a de facto relationship, the partner's full name, and the sex and age of the partner when the person died (if still living at that time):
-  - (xiid) the sex and age of the person's children when the person died (if still living at that time):
+  - (xiid) the sex and age of any children of the person who were still living when the person died:
+  - (xiie) the sex and age at death of any children of the person who were deceased when the person died (and an indication that they are deceased):
   - (xiii) the cause or causes of the person's death, and (if more than 1, in respect of each) the interval between onset and death:
   - (xiv) the name of the health practitioner who gave the certificate of cause of death and, if applicable, the date on which the person was last attended by that health practitioner:
   - (xv) the date on which and place where the person's body was buried, cremated, or otherwise disposed of; and
@@ -351,7 +352,8 @@ A notification of death for registration under [section 47](https://github.com/j
 - Regulation 7(1)(a)(xiia): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 - Regulation 7(1)(a)(xiib): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
 - Regulation 7(1)(a)(xiic): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
-- Regulation 7(1)(a)(xiid): inserted, on 26 April 2005, by [regulation 6(2)](../2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md#DLM322446) of the Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005 (SR 2005/82).
+- Regulation 7(1)(a)(xiid): replaced, on 5 November 2018, by [regulation 4](../2018/182-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS86772) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2018 (LI 2018/182).
+- Regulation 7(1)(a)(xiie): inserted, on 5 November 2018, by [regulation 4](../2018/182-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS86772) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2018 (LI 2018/182).
 - Regulation 7(1)(a)(xiv): replaced, on 31 January 2018, by [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
 - Regulation 7(1)(a)(xv): amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Regulation 7(1)(c)(iv): amended, on 24 January 2009, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -508,6 +510,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2018](../2018/182-births-deaths-marriages-and-relationships-registration-prescribed-information.md#LMS86765) (LI 2018/182)
 
 Burial and Cremation Amendment Act 2016 (2016 No 74): [section 11](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983832)
 
