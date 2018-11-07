@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2018
+**Version as at:** 7 November 2018
 
 **Assent:** 29 September 1989
 
@@ -47,12 +47,12 @@ An Act to reform the administration of education
 
 #### 1A Minister may issue statement of National Education and Learning Priorities
 
-(1) The Minister may, by notice in the *Gazette*, issue a statement of National Education and Learning Priorities for the early childhood and compulsory education sectors.
+(1) The Minister may, by notice in the *Gazette*, issue a statement of National Education and Learning Priorities for the early childhood and compulsory education sectors. The notice may contain the statement in full or describe the statement in general terms and indicate where the full text can be obtained.
 
 (2) A statement issued under this section—
 
 - (a) must be consistent with the objectives set out in subsection (3); and
-- (b) may include statements of the diversity of education provision; and
+- (b) *\[Repealed\]*
 - (c) must specify the date on which it comes into effect; and
 - (d) remains in effect for a period of 5 years unless earlier withdrawn or replaced by notice in the *Gazette*; and
 - (e) must be published on an Internet site maintained by the Ministry.
@@ -71,12 +71,29 @@ An Act to reform the administration of education
   - (iii) cultural knowledge, identity, and the different official languages:
   - (iv) the Treaty of Waitangi and te reo Māori.
 
-(4) Before issuing a statement under this section, the Minister must consult with those stakeholders in the early childhood and compulsory education sectors that he or she considers ought to be consulted.
+(4) Before issuing a statement under this section, the Minister must comply with subsection (4A) and consult with those stakeholders in the early childhood and compulsory education sectors that he or she considers ought to be consulted.
+
+(4A) The Minister must make reasonable efforts to consult—
+
+- (a) children and young people; and
+- (b) national bodies representing the interests of teachers; and
+- (c) national bodies representing the interests of principals; and
+- (d) national bodies representing the interests of governing bodies of schools; and
+- (e) national bodies representing the interests of early childhood services; and
+- (f) national bodies representing the interests of parents; and
+- (g) national bodies representing the interests of the disability community; and
+- (h) national bodies representing the interests of support staff in schools and early childhood services; and
+- (i) national bodies representing the interests of Māori education organisations; and
+- (j) national bodies representing the interests of Pacific education organisations; and
+- (k) national bodies representing the interests of proprietors of State integrated schools; and
+- (l) national bodies with a particular role in respect of the character of designated character schools.
 
 (5) Minor changes to a statement issued under this section—
 
-- (a) may be made without fulfilling the consultation requirements in subsection (4); and
+- (a) may be made without fulfilling the consultation requirements in subsections (4) and (4A); and
 - (b) do not, for the purposes of subsection (2)(d), constitute a withdrawal or replacement of the statement being changed.
+
+(5A) A minor change under subsection (5) is limited to a technical, short, and uncontroversial amendment that does not change or extend the policy of the statement of National Education and Learning Priorities.
 
 (6) A statement issued under this section is neither a legislative instrument nor a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), and does not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
@@ -87,6 +104,12 @@ An Act to reform the administration of education
 <details><summary>Amendment history</summary>
 
 - Section 1A: inserted, on 19 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) of the Education (Update) Amendment Act 2017 (2017 No 20).
+- Section 1A(1): amended, on 7 November 2018, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) of the Education (National Education and Learning Priorities) Amendment Act 2018 (2018 No 43).
+- Section 1A(2)(b): repealed, on 7 November 2018, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) of the Education (National Education and Learning Priorities) Amendment Act 2018 (2018 No 43).
+- Section 1A(4): amended, on 7 November 2018, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) of the Education (National Education and Learning Priorities) Amendment Act 2018 (2018 No 43).
+- Section 1A(4A): inserted, on 7 November 2018, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) of the Education (National Education and Learning Priorities) Amendment Act 2018 (2018 No 43).
+- Section 1A(5)(a): amended, on 7 November 2018, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) of the Education (National Education and Learning Priorities) Amendment Act 2018 (2018 No 43).
+- Section 1A(5A): inserted, on 7 November 2018, by [section 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) of the Education (National Education and Learning Priorities) Amendment Act 2018 (2018 No 43).
 
 </details>
 
@@ -29117,6 +29140,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Education (National Education and Learning Priorities) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) (2018 No 43)
 
 [Education Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) (2018 No 40)
 
