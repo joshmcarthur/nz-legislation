@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2018-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 7 November 2018
 
 **Assent:** 8 December 1998
 
@@ -166,8 +166,6 @@ An Act—
 
 **design**, in relation to a motor vehicle, refers to the construction of the motor vehicle, and not its use or intended use; and **designed** has a corresponding meaning
 
-**doctor's surgery** means a medical practitioner's surgery or any other place where a medical examination or medical care or treatment is carried out or given
-
 **drink** means alcoholic drink
 
 **driver**, in relation to a vehicle, includes the rider of the motorcycle or moped or bicycle; and **drive** has a corresponding meaning
@@ -315,15 +313,13 @@ An Act—
 
 **mass**, in relation to a vehicle, means the quantity of material contained in or on that vehicle that, when subjected to acceleration due to gravity, will exert downwards on a level surface a force that can be measured as the weight of the vehicle
 
-**medical expenses** means the expenses incurred by a medical practitioner or medical officer in taking a blood specimen
+**medical centre** means any place where a medical examination or medical care or treatment is carried out or given
+
+**medical expenses** means the expenses incurred by a health practitioner or medical officer in taking a blood specimen
 
 **medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
 
-**medical officer** means—
-
-- (a) a person acting in a hospital and who, in the normal course of the person's duties, takes blood specimens; or
-- (b) a nurse; or
-- (c) a medical laboratory technologist
+**medical officer** means a person acting in a hospital and who, in the normal course of the person's duties, takes blood specimens
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
@@ -389,8 +385,6 @@ An Act—
 **offence against this Act** includes an offence against or prescribed by the regulations
 
 **operate**, in relation to a vehicle, means to drive or use the vehicle on a road, or to cause or permit the vehicle to be on a road or to be driven on a road, whether or not the person is present with the vehicle; and **operator** has a corresponding meaning
-
-**optometrist** means a health practitioner who is, or is deemed to be, registered with the Optometrists and Dispensing Opticians Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of optometry
 
 **organised criminal activity** means an activity that—
 
@@ -795,7 +789,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **cumulative work day**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **cumulative work period**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) **doctor's surgery**: amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **doctor’s surgery**: repealed, on 7 November 2018, by [section 4(1)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) **driver licence stop order**: inserted, on 1 November 2013, by [section 4](../2011/31-land-transport-amendment-act-2011.md#DLM3556207) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 2(1) **enforcement authority**: substituted, on 28 June 2006, by [section 4(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) **enforcement authority**: amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -844,10 +838,12 @@ used on a road for the purpose of traffic control
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **logbook**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **logbook**: amended, on 1 October 2007, by [section 4(8)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) **medical centre**: inserted, on 7 November 2018, by [section 4(2)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) **medical expenses**: inserted, on 1 November 2009, by [section 5(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014910) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) **medical expenses**: amended, on 7 November 2018, by [section 4(3)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) **medical laboratory technologist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **medical laboratory technologist**: amended, on 1 August 2011, by [clause 8(2)](../../../secondary-legislation/pco-drafted/2011/227-health-practitioners-competence-assurance-designation-of-anaesthetic-technology.md#DLM3825715) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
-- Section 2(1) **medical officer**: substituted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **medical officer**: replaced, on 7 November 2018, by [section 4(4)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **member**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **member**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -868,7 +864,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **national land transport strategy** or **strategy**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **non-serviced area**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) **optometrist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) **optometrist**: repealed, on 7 November 2018, by [section 4(5)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) **organised criminal activity**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **outputs**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **over-dimension offence**: inserted, on 11 August 2017, by [section 46(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -1199,7 +1195,7 @@ A person may not drive or attempt to drive a motor vehicle while under the influ
 
 (2) A person must comply with all lawful requirements, directions, and requests made by an enforcement officer under any of [sections 68](#DLM434827), [69](#DLM434828), [70](#DLM434829), [71A](#DLM2507824), [72](#DLM434833), and [73](#DLM434836).
 
-(3) A person must comply with all lawful requirements and requests made by a medical practitioner or medical officer under [section 72](#DLM434833) or [section 73](#DLM434836) (which relate to the administration of blood tests).
+(3) A person must comply with all lawful requirements and requests made by a health practitioner or medical officer under [section 72](#DLM434833) or [section 73](#DLM434836) (which relate to the administration of blood tests).
 
 (4) A person may not—
 
@@ -1216,6 +1212,7 @@ A person may not drive or attempt to drive a motor vehicle while under the influ
 - Section 13(1AA): amended, on 10 May 2011, by [section 7](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231148) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 13(1): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 13(2): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 13(3): amended, on 7 November 2018, by [section 5](../2016/77-land-transport-amendment-act-2016.md#DLM6984117) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 13(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 13(4)(a): amended, on 2 May 2003, by [section 4](../2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md#DLM187880) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
 
@@ -1314,18 +1311,18 @@ A person may not, with intent to cause a false record of the distance travelled 
 
 <a id="DLM434534"></a>
 
-#### 18 Doctors and optometrists to give Agency medical reports of persons unfit to drive
+#### 18 Health practitioners to give Agency medical reports of persons unfit to drive
 
-(1) This section applies if a medical practitioner or optometrist, who has attended or been consulted in respect of a driver licence holder, considers that—
+(1) This section applies if a health practitioner, who has attended or been consulted in respect of a driver licence holder, considers that—
 
 - (a) the mental or physical condition of the licence holder is such that, in the interests of public safety, the licence holder—
   - (i) should not be permitted to drive motor vehicles of a specified class or classes; or
   - (ii) should only be permitted to drive motor vehicles subject to such limitations as may be warranted by the mental or physical condition of the licence holder; and
 - (b) the licence holder is likely to drive a motor vehicle.
 
-(2) If this section applies, the medical practitioner or optometrist must as soon as practicable give the Agency written notice of the opinion under subsection (1)(a) and the grounds on which it is based.
+(2) If this section applies, the health practitioner must as soon as practicable give the Agency written notice of the opinion under subsection (1)(a) and the grounds on which it is based.
 
-(3) A medical practitioner or optometrist who gives a notice under subsection (2) in good faith is not liable to civil or professional liability because of any disclosure of personal medical information in that notice.
+(3) A health practitioner who gives a notice under subsection (2) in good faith is not liable to civil or professional liability because of any disclosure of personal medical information in that notice.
 
 (4) *\[Repealed\]*
 
@@ -1333,10 +1330,14 @@ A person may not, with intent to cause a false record of the distance travelled 
 
 <details><summary>Amendment history</summary>
 
+- Section 18 heading: amended, on 7 November 2018, by [section 6(1)](../2016/77-land-transport-amendment-act-2016.md#DLM6984118) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 18 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18(1): amended, on 7 November 2018, by [section 6(2)](../2016/77-land-transport-amendment-act-2016.md#DLM6984118) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 18(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 18(2): amended, on 7 November 2018, by [section 6(3)](../2016/77-land-transport-amendment-act-2016.md#DLM6984118) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 18(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 18(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 18(3): amended, on 7 November 2018, by [section 6(4)](../2016/77-land-transport-amendment-act-2016.md#DLM6984118) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 18(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 18(4): repealed, on 10 May 2011, by [section 9](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231152) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
@@ -4241,8 +4242,8 @@ A court may impose a fine for an infringement offence, other than an overloading
 (1) A person commits an offence if the person—
 
 - (a) fails or refuses to permit a blood specimen to be taken after having been required to do so under [section 72](#DLM434833) by an enforcement officer; or
-- (b) fails or refuses to permit a blood specimen to be taken without delay after having been requested to do so under [section 72](#DLM434833) by a medical practitioner or medical officer; or
-- (c) is a person from whom a medical practitioner or medical officer may take a blood specimen under [section 73](#DLM434836) and refuses or fails to permit such a person to take a blood specimen; or
+- (b) fails or refuses to permit a blood specimen to be taken without delay after having been requested to do so under [section 72](#DLM434833) by a health practitioner or medical officer; or
+- (c) is a person from whom a health practitioner or medical officer may take a blood specimen under [section 73](#DLM434836) and refuses or fails to permit such a person to take a blood specimen; or
 - (d) fails or refuses to undergo a compulsory impairment test under [section 71A](#DLM2507824).
 
 (2) If a person is convicted of a first or second offence against subsection (1),—
@@ -4281,7 +4282,9 @@ A court may impose a fine for an infringement offence, other than an overloading
 <details><summary>Amendment history</summary>
 
 - Section 60 heading: amended, on 1 November 2009, by [section 10(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014932) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 60(1)(b): amended, on 7 November 2018, by [section 7(1)](../2016/77-land-transport-amendment-act-2016.md#DLM6984119) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 60(1)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 60(1)(c): amended, on 7 November 2018, by [section 7(2)](../2016/77-land-transport-amendment-act-2016.md#DLM6984119) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 60(1)(c): amended, on 1 November 2009, by [section 10(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014932) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 60(1)(c): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 60(1)(d): added, on 1 November 2009, by [section 10(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014932) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -4434,7 +4437,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 #### 64 Defences
 
-(1) It is a defence to proceedings for an offence against [section 60](#DLM434802) (which relates to failing or refusing to supply a blood specimen) if the court is satisfied, on the evidence of a medical practitioner, that the taking of a blood specimen from the defendant would have been prejudicial to the defendant's health.
+(1) It is a defence to proceedings for an offence against [section 60](#DLM434802) (which relates to failing or refusing to supply a blood specimen) if the court is satisfied, on the evidence of a health practitioner, that the taking of a blood specimen from the defendant would have been prejudicial to the defendant's health.
 
 (1AA) Subsection (1) is subject to [section 60(3B) and (3C)](#DLM434802).
 
@@ -4482,6 +4485,7 @@ A court may impose a fine for an infringement offence, other than an overloading
 
 <details><summary>Amendment history</summary>
 
+- Section 64(1): amended, on 7 November 2018, by [section 8](../2016/77-land-transport-amendment-act-2016.md#DLM6984120) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 64(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 64(1AA): inserted, on 1 December 2014, by [section 7](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM6158701) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 64(1A): inserted, on 1 November 2009, by [section 13](../2009/17-land-transport-amendment-act-2009.md#DLM2014934) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -4891,7 +4895,7 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
   - (i) the driver of the vehicle at the time of the accident; or
   - (ii) if the enforcement officer is unable to ascertain who the driver of the motor vehicle was at the time of the accident, a person whom the officer has good cause to suspect was in the motor vehicle at the time of the accident.
 
-(2) An enforcement officer may not require a person who is in a hospital or doctor's surgery as a result of an accident involving a motor vehicle to undergo a breath screening test.
+(2) An enforcement officer may not require a person who is in a hospital or medical centre as a result of an accident involving a motor vehicle to undergo a breath screening test.
 
 (3) A person who has undergone a breath screening test under this section must remain at the place where the person underwent the test until after the result of the test is ascertained, and an enforcement officer may arrest the person without warrant if the person refuses or fails to remain at that place.
 
@@ -4900,6 +4904,12 @@ If this section applies because an exception described in [section 65AB(2)](#LMS
 (5) The use or non-use of a passive breath-testing device does not of itself affect the validity of a breath screening test.
 
 1962 No 135 [s 58A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 68(2): amended, on 7 November 2018, by [section 9](../2016/77-land-transport-amendment-act-2016.md#DLM6984121) of the Land Transport Amendment Act 2016 (2016 No 77).
+
+</details>
 
 <a id="DLM434828"></a>
 
@@ -4943,7 +4953,7 @@ an enforcement officer may require the person to undergo without delay at that p
 
 (6) An enforcement officer may arrest without warrant a person who contravenes subsection (5).
 
-(7) An enforcement officer may not require a person who is in a hospital or doctor's surgery as a result of an accident involving a motor vehicle to undergo an evidential breath test.
+(7) An enforcement officer may not require a person who is in a hospital or medical centre as a result of an accident involving a motor vehicle to undergo an evidential breath test.
 
 1962 No 135 [s 58B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
@@ -4956,6 +4966,7 @@ an enforcement officer may require the person to undergo without delay at that p
 - Section 69(1)(ab): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 69(1)(b): repealed, on 7 August 2011, by [section 32(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231197) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 69(4A): inserted, on 1 December 2014, by [section 9](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735717) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 69(7): amended, on 7 November 2018, by [section 10](../2016/77-land-transport-amendment-act-2016.md#DLM6984122) of the Land Transport Amendment Act 2016 (2016 No 77).
 
 </details>
 
@@ -5038,9 +5049,9 @@ an enforcement officer may require the person to undergo without delay at that p
 
 <a id="DLM434833"></a>
 
-#### 72 Who must give blood specimen at places other than hospital or surgery
+#### 72 Who must give blood specimen at places other than hospital or medical centre
 
-(1) A person must permit a medical practitioner or medical officer to take a blood specimen from the person when required to do so by an enforcement officer if—
+(1) A person must permit a health practitioner or medical officer to take a blood specimen from the person when required to do so by an enforcement officer if—
 
 - (a) the person fails or refuses to undergo without delay an evidential breath test after having been required to do so by an enforcement officer under [section 69](#DLM434828); or
 - (b) the person has undergone an evidential breath test under [section 69(4)](#DLM434828), and—
@@ -5048,8 +5059,8 @@ an enforcement officer may require the person to undergo without delay at that p
   - (ii) within 10 minutes of being advised by an enforcement officer of the matters specified in [section 77(3)(a)](#DLM434850) (which sets out the conditions of the admissibility of the test), the person advises the officer that the person wishes to undergo a blood test; or
 - (c) an evidential breath testing device is not readily available at the place to which the person has accompanied an enforcement officer under [section 69](#DLM434828) (whether or not at the time the requirement was made it was likely that the person could undergo an evidential breath test at that place) or to which the person has been taken under arrest (as the case may be), or for any reason an evidential breath test cannot then be carried out at that place; or
 - (d) the officer has arrested the person under [section 120(1)](#DLM435115) and has good cause to suspect that the person has committed an offence against any of [sections 56 to 62](#DLM434692), and either—
-  - (i) a medical practitioner has examined the person and believes that the person may be under the influence of drink or a drug, or both; or
-  - (ii) the person has refused to be examined by a medical practitioner for the purposes of this paragraph; or
+  - (i) a health practitioner has examined the person and believes that the person may be under the influence of drink or a drug, or both; or
+  - (ii) the person has refused to be examined by a health practitioner for the purposes of this paragraph; or
 - (e) the person does not complete a compulsory impairment test in a manner satisfactory to an enforcement officer, who is trained to give the test, when required to do so by an enforcement officer under [section 71A](#DLM2507824).
 
 (1AA) Subsection (1)(b) does not apply in the case of a person (other than a person who is apparently younger than 20 or who holds an alcohol interlock licence or a zero alcohol licence) if the result of the evidential breath test under [section 69(4)](#DLM434828) indicates that the proportion of alcohol in the person's breath exceeds 250 micrograms of alcohol per litre of breath but does not exceed 400 micrograms of alcohol per litre of breath.
@@ -5064,27 +5075,31 @@ an enforcement officer may require the person to undergo without delay at that p
 
 (1E) An enforcement officer who requires a person to permit the taking of a blood specimen under subsection (1)(c), (d), or (e) must advise the person that the person may be liable to pay a blood test fee and associated medical costs, whether or not the result of the blood test establishes that the person has committed an offence against this Act.
 
-(2) A person who has been required by an enforcement officer under subsection (1) to permit the taking of a blood specimen must, without delay after being requested to do so by a medical practitioner or medical officer, permit that practitioner or medical officer to take a blood specimen from that person.
+(2) A person who has been required by an enforcement officer under subsection (1) to permit the taking of a blood specimen must, without delay after being requested to do so by a health practitioner or medical officer, permit that practitioner or medical officer to take a blood specimen from that person.
 
-(3) If it is not practicable for a blood specimen to be taken from a person by a medical practitioner or medical officer at a place where the person has been required under this section to permit the taking of a blood specimen, the person must accompany an enforcement officer to any other place where it is likely that a blood specimen can be taken from the person by a medical practitioner or medical officer if the officer requires the person to do so.
+(3) If it is not practicable for a blood specimen to be taken from a person by a health practitioner or medical officer at a place where the person has been required under this section to permit the taking of a blood specimen, the person must accompany an enforcement officer to any other place where it is likely that a blood specimen can be taken from the person by a health practitioner or medical officer if the officer requires the person to do so.
 
 (4) If a blood specimen taken under this section is insufficient for the purposes of the relevant blood specimen collecting procedure,—
 
-- (a) the person from whom the specimen was taken must permit a medical practitioner or medical officer to take a further blood specimen immediately after being requested to do so by the medical practitioner or medical officer; and
+- (a) the person from whom the specimen was taken must permit a health practitioner or medical officer to take a further blood specimen immediately after being requested to do so by the health practitioner or medical officer; and
 - (b) a further blood specimen so taken is to be treated as part of the original blood specimen taken from the person.
 
 (5) An enforcement officer may arrest a person without warrant if the person—
 
 - (a) fails or refuses to accompany an enforcement officer to a place when required to do so under this section; or
-- (b) having accompanied an enforcement officer to a place under this section, fails or refuses to remain at that place until requested by a medical practitioner or medical officer to permit a blood specimen to be taken under this section.
+- (b) having accompanied an enforcement officer to a place under this section, fails or refuses to remain at that place until requested by a health practitioner or medical officer to permit a blood specimen to be taken under this section.
 
 1962 No 135 [s 58C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 72 heading: amended, on 7 November 2018, by [section 11(1)](../2016/77-land-transport-amendment-act-2016.md#DLM6984123) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 72(1): amended, on 7 November 2018, by [section 11(2)](../2016/77-land-transport-amendment-act-2016.md#DLM6984123) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 72(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(1)(b): amended, on 29 December 2001, by [section 7](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128660) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 72(1)(d)(i): amended, on 7 November 2018, by [section 11(2)](../2016/77-land-transport-amendment-act-2016.md#DLM6984123) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 72(1)(d)(i): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 72(1)(d)(ii): amended, on 7 November 2018, by [section 11(2)](../2016/77-land-transport-amendment-act-2016.md#DLM6984123) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 72(1)(d)(ii): amended, on 1 November 2009, by [section 16(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1)(d)(ii): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(1)(e): added, on 1 November 2009, by [section 16(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -5094,47 +5109,51 @@ an enforcement officer may require the person to undergo without delay at that p
 - Section 72(1C): inserted, on 1 November 2009, by [section 16(2)](../2009/17-land-transport-amendment-act-2009.md#DLM2014938) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(1D): inserted, on 1 December 2014, by [section 11(2)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735720) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 72(1E): inserted, on 1 December 2014, by [section 11(2)](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735720) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
+- Section 72(2): amended, on 7 November 2018, by [section 11(3)](../2016/77-land-transport-amendment-act-2016.md#DLM6984123) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 72(2): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 72(3): amended, on 7 November 2018, by [section 11(4)](../2016/77-land-transport-amendment-act-2016.md#DLM6984123) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 72(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(4): amended, on 5 November 2011, by [section 33(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231198) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 72(4)(a): amended, on 7 November 2018, by [section 11(5)](../2016/77-land-transport-amendment-act-2016.md#DLM6984123) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 72(4)(a): amended, on 5 November 2011, by [section 33(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231198) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 72(4)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 72(5)(b): amended, on 7 November 2018, by [section 11(6)](../2016/77-land-transport-amendment-act-2016.md#DLM6984123) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 72(5)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
 
 <a id="DLM434836"></a>
 
-#### 73 Who must give blood specimen in hospital or surgery
+#### 73 Who must give blood specimen in hospital or medical centre
 
-(1) A person who is under examination, care, or treatment in a hospital or doctor's surgery must permit a blood specimen to be taken from the person by—
+(1) A person who is under examination, care, or treatment in a hospital or medical centre must permit a blood specimen to be taken from the person by—
 
-- (a) the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
-- (b) another medical practitioner or a medical officer.
+- (a) the health practitioner who is in immediate charge of the examination, care, or treatment of the person; or
+- (b) another health practitioner or a medical officer.
 
-(2) If a person under examination, care, or treatment in a hospital or doctor's surgery is unconscious, a blood specimen may be taken from the person under this section by—
+(2) If a person under examination, care, or treatment in a hospital or medical centre is unconscious, a blood specimen may be taken from the person under this section by—
 
-- (a) the medical practitioner who is in immediate charge of the examination, care, or treatment of the person; or
-- (b) another medical practitioner or a medical officer.
+- (a) the health practitioner who is in immediate charge of the examination, care, or treatment of the person; or
+- (b) another health practitioner or a medical officer.
 
-(3) The medical practitioner who is in immediate charge of the examination, care, or treatment of the person in a hospital or doctor's surgery—
+(3) The health practitioner who is in immediate charge of the examination, care, or treatment of the person in a hospital or medical centre—
 
-- (a) may take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer; and
-- (b) must either take a blood specimen or cause a blood specimen to be taken by another medical practitioner or a medical officer, if an enforcement officer requests him or her to do so,—
+- (a) may take a blood specimen or cause a blood specimen to be taken by another health practitioner or a medical officer; and
+- (b) must either take a blood specimen or cause a blood specimen to be taken by another health practitioner or a medical officer, if an enforcement officer requests him or her to do so,—
 
 whether or not the person has consented to the taking of the specimen and whether or not the person is capable of giving consent.
 
-(4) If the specimen originally taken is insufficient for the purposes of the relevant blood specimen collecting procedure, the medical practitioner who is in immediate charge of the examination, care, or treatment of the person may take or cause to be taken by another medical practitioner or a medical officer a further blood specimen (which further specimen is for the purposes of this Act to be treated as a part of the original blood specimen taken from the person), whether or not the person has consented to the taking of the specimen and whether or not the person is capable of giving consent.
+(4) If the specimen originally taken is insufficient for the purposes of the relevant blood specimen collecting procedure, the health practitioner who is in immediate charge of the examination, care, or treatment of the person may take or cause to be taken by another health practitioner or a medical officer a further blood specimen (which further specimen is for the purposes of this Act to be treated as a part of the original blood specimen taken from the person), whether or not the person has consented to the taking of the specimen and whether or not the person is capable of giving consent.
 
-(5) Despite subsection (3), a blood specimen may be taken under any provision of this section only if the medical practitioner—
+(5) Despite subsection (3), a blood specimen may be taken under any provision of this section only if the health practitioner—
 
-- (a) has reasonable grounds to suspect that the person is in the hospital or doctor's surgery as a result of—
+- (a) has reasonable grounds to suspect that the person is in the hospital or medical centre as a result of—
   - (i) an accident or incident involving a motor vehicle:
   - (ii) an injury or a medical condition arising subsequent to an accident or incident involving a motor vehicle; and
 - (b) has examined the person and is satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
 - (c) tells the person (unless the person is unconscious) that the blood specimen is being or was taken under this section for evidential purposes.
 
-(6) If a blood specimen is taken under this section from a person who is unconscious, the medical practitioner or medical officer who took the specimen must notify the person in writing as soon as practicable that the specimen was taken under this section for evidential purposes.
+(6) If a blood specimen is taken under this section from a person who is unconscious, the health practitioner or medical officer who took the specimen must notify the person in writing as soon as practicable that the specimen was taken under this section for evidential purposes.
 
 (7) No civil or criminal proceedings may be taken against the Crown, a district health board, or any other person in respect of the taking of a blood specimen under this section, or in respect of the sending of a blood specimen to an approved laboratory, on the ground of lack of consent of a person whose consent to the taking of the blood specimen would have been otherwise required by law if this section had not been enacted.
 
@@ -5144,21 +5163,36 @@ whether or not the person has consented to the taking of the specimen and whethe
 
 <details><summary>Amendment history</summary>
 
+- Section 73 heading: amended, on 7 November 2018, by [section 12(1)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 73(1): amended, on 7 November 2018, by [section 12(2)(a)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 73(1)(a): amended, on 7 November 2018, by [section 12(2)(b)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(1)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(1)(b): amended, on 7 November 2018, by [section 12(2)(b)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(1)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(2): amended, on 7 November 2018, by [section 12(3)(a)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 73(2)(a): amended, on 7 November 2018, by [section 12(3)(b)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(2)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(2)(b): amended, on 7 November 2018, by [section 12(3)(b)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(2)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(3): amended, on 7 November 2018, by [section 12(4)(a)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 73(3): amended, on 7 November 2018, by [section 12(4)(b)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(3)(a): amended, on 7 November 2018, by [section 12(4)(a)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(3)(a): amended, on 5 November 2011, by [section 34(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231199) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 73(3)(a): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(3)(b): amended, on 7 November 2018, by [section 12(4)(a)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(3)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(4): amended, on 7 November 2018, by [section 12(5)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(4): amended, on 5 November 2011, by [section 34(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231199) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 73(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 73(5): amended, on 7 November 2018, by [section 12(6)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(5): amended, on 5 November 2011, by [section 34(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231199) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 73(5): amended, on 22 June 2005, by [section 37(a)](../2005/77-land-transport-amendment-act-2005.md#DLM352571) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 73(5): amended, on 22 June 2005, by [section 37(b)](../2005/77-land-transport-amendment-act-2005.md#DLM352571) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 73(5): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 73(5)(a): substituted, on 1 November 2009, by [section 17](../2009/17-land-transport-amendment-act-2009.md#DLM2014939) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 73(5)(a): amended, on 7 November 2018, by [section 12(7)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 73(6): amended, on 7 November 2018, by [section 12(8)](../2016/77-land-transport-amendment-act-2016.md#DLM6984124) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 73(7): amended, on 5 November 2011, by [section 34(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231199) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 73(7): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 
@@ -5186,7 +5220,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 (3) In the case of a blood specimen taken under [section 72](#DLM434833), an enforcement officer must, within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post by registered post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure.
 
-(4) In the case of a blood specimen taken under [section 73](#DLM434836), the medical practitioner or medical officer by whom the specimen was taken must,—
+(4) In the case of a blood specimen taken under [section 73](#DLM434836), the health practitioner or medical officer by whom the specimen was taken must,—
 
 - (a) within 7 days after the date on which the specimen was taken, deliver or cause to be delivered (whether by courier or otherwise), or post or cause to be posted by registered post, the blood specimen to an approved laboratory for its analysis and custody in accordance with the relevant blood specimen collecting procedure; and
 - (b) if, at the time the blood specimen is taken, there is more than 1 approved laboratory, give the Commissioner a written notification—
@@ -5221,6 +5255,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - Section 74(1): substituted, on 5 November 2011, by [section 35(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(2): repealed, on 5 November 2011, by [section 35(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(3): amended, on 5 November 2011, by [section 35(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 74(4): amended, on 7 November 2018, by [section 13](../2016/77-land-transport-amendment-act-2016.md#DLM6984125) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 74(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 74(4)(a): amended, on 5 November 2011, by [section 35(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 74(4)(b): amended, on 5 November 2011, by [section 35(4)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231200) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -5244,7 +5279,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 (1) Except as provided in [section 79](#DLM434855), production of a certificate to which this section applies in proceedings for an offence against this Part is sufficient evidence, in the absence of proof to the contrary, of such of the matters as are stated in the certificate and of the sufficiency of the authority and qualifications of the person by whom the certificate is made and, in the case of a certificate referred to in subsection (5), of the person who carried out the analysis.
 
-(2) This section applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying that—
+(2) This section applies to a certificate purporting to be signed by a health practitioner or medical officer and certifying that—
 
 - (a) a specimen of venous blood was taken by the practitioner or medical officer in accordance with the blood specimen collecting procedure specified in the certificate from a person named in the certificate; and
 - (b) for the purposes of the specified blood specimen collecting procedure,—
@@ -5254,11 +5289,11 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 - (d) each such container was received by the practitioner or medical officer in a sealed blood specimen collecting kit; and
 - (e) the practitioner or medical officer handed each such container to an enforcement officer named in the certificate.
 
-(3) This section also applies to a certificate purporting to be signed by a medical practitioner and certifying that—
+(3) This section also applies to a certificate purporting to be signed by a health practitioner and certifying that—
 
-- (a) the person named in the certificate was in a hospital or doctor's surgery; and
-- (b) the practitioner, being a medical practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other medical practitioner or any medical officer from the person under [section 73](#DLM434836); and
-- (c) the practitioner has reasonable grounds to suspect that the person is in the hospital or doctor’s surgery as a result of—
+- (a) the person named in the certificate was in a hospital or medical centre; and
+- (b) the practitioner, being a health practitioner in immediate charge of the examination, care, or treatment of that person, took a blood specimen or caused a blood specimen to be taken by any other health practitioner or any medical officer from the person under [section 73](#DLM434836); and
+- (c) the practitioner has reasonable grounds to suspect that the person is in the hospital or medical centre as a result of—
   - (i) an accident or incident involving a motor vehicle:
   - (ii) an injury or a medical condition arising subsequent to an accident or incident involving a motor vehicle; and
 - (d) before taking the blood specimen or causing the blood specimen to be taken from the person, the practitioner examined the person and was satisfied that the taking of the blood specimen would not be prejudicial to the person's proper care or treatment; and
@@ -5266,7 +5301,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
   - (i) told the person that the blood specimen was being or had been taken under [section 73](#DLM434836) for evidential purposes; or
   - (ii) if the person was unconscious when the specimen was taken, notified the person in writing as soon as practicable that the blood specimen was taken under [section 73](#DLM434836) for evidential purposes.
 
-(4) This section also applies to a certificate purporting to be signed by a medical practitioner or medical officer and certifying—
+(4) This section also applies to a certificate purporting to be signed by a health practitioner or medical officer and certifying—
 
 - (a) all the matters referred to in paragraphs (a) to (d) of subsection (2); and
 - (b) that the practitioner or medical officer sent or caused to be sent by registered post, personal delivery, or delivery by courier, on a specified date, the specimen to a specified approved laboratory in accordance with [section 74](#DLM434841); and
@@ -5287,9 +5322,15 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 <details><summary>Amendment history</summary>
 
 - Section 75(2): substituted, on 5 November 2011, by [section 36(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 75(2): amended, on 7 November 2018, by [section 14(1)](../2016/77-land-transport-amendment-act-2016.md#DLM6984126) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 75(3): amended, on 7 November 2018, by [section 14(2)(a)](../2016/77-land-transport-amendment-act-2016.md#DLM6984126) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(3): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 75(3)(a): amended, on 7 November 2018, by [section 14(2)(b)](../2016/77-land-transport-amendment-act-2016.md#DLM6984126) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 75(3)(b): amended, on 7 November 2018, by [section 14(2)(a)](../2016/77-land-transport-amendment-act-2016.md#DLM6984126) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(3)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(3)(c): substituted, on 5 November 2011, by [section 36(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 75(3)(c): amended, on 7 November 2018, by [section 14(2)(b)](../2016/77-land-transport-amendment-act-2016.md#DLM6984126) of the Land Transport Amendment Act 2016 (2016 No 77).
+- Section 75(4): amended, on 7 November 2018, by [section 14(3)](../2016/77-land-transport-amendment-act-2016.md#DLM6984126) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 75(4): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 75(4)(b): amended, on 5 November 2011, by [section 36(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231201) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 75(4)(b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -5339,7 +5380,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 - (a) if a certificate referred to in [section 75](#DLM434844) names a person having the same name, address, and occupation as the defendant as the person from whom the specimen of blood was taken, the specimen was taken from the defendant:
 - (b) every approved analyst who signed a certificate referred to in section 75(5) was duly authorised to sign it:
-- (c) if the container in which a blood specimen (or part of a blood specimen) was placed was received by a medical practitioner or medical officer in a sealed blood specimen collecting kit, the container contained a substance (whether or not a combination or mixture of 2 or more substances) and that substance was a preservative and anti-coagulant.
+- (c) if the container in which a blood specimen (or part of a blood specimen) was placed was received by a health practitioner or medical officer in a sealed blood specimen collecting kit, the container contained a substance (whether or not a combination or mixture of 2 or more substances) and that substance was a preservative and anti-coagulant.
 
 (2) On the request of a person from whom a blood specimen has been taken under [section 72](#DLM434833) or [section 73](#DLM434836), or of the person's solicitor or counsel, copies of any certificates referred to in subsection (1) that relate to that blood specimen must be supplied by the prosecutor to the person making the request.
 
@@ -5347,6 +5388,7 @@ Evidence of a controlled drug in a blood sample taken under [section 72](#DLM434
 
 <details><summary>Amendment history</summary>
 
+- Section 76(1)(c): amended, on 7 November 2018, by [section 15](../2016/77-land-transport-amendment-act-2016.md#DLM6984127) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 76(1)(c): amended, on 5 November 2011, by [section 37](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231202) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 76(1)(c): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
@@ -5408,7 +5450,7 @@ If a certificate referred to in [section 143](#DLM435162) is produced in proceed
 
 #### 79 Circumstances in which certificate not admissible in proceedings
 
-(1) No certificate referred to in subsection (2) or subsection (3) or subsection (4) of [section 75](#DLM434844) (which certificates relate to the taking of a blood specimen by a medical practitioner or medical officer) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that the medical practitioner or medical officer who gave the certificate ought to appear as a witness at the hearing.
+(1) No certificate referred to in subsection (2) or subsection (3) or subsection (4) of [section 75](#DLM434844) (which certificates relate to the taking of a blood specimen by a health practitioner or medical officer) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that the health practitioner or medical officer who gave the certificate ought to appear as a witness at the hearing.
 
 (2) No certificate referred to in [section 75(5)](#DLM434844) (which certificate is given by an approved analyst and relates to the presence or proportion of alcohol, a drug, or both, found to be in a blood specimen) is admissible in evidence in proceedings for an offence against this Act if—
 
@@ -5441,6 +5483,7 @@ but this subsection does not apply in respect of a specimen destroyed under the 
 
 <details><summary>Amendment history</summary>
 
+- Section 79(1): amended, on 7 November 2018, by [section 16](../2016/77-land-transport-amendment-act-2016.md#DLM6984128) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 79(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 79(2): amended, on 1 November 2009, by [section 20(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2014943) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(2)(a): amended, on 5 November 2011, by [section 39(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231204) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -7426,7 +7469,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - (a) whether or not the opportunity to attend a programme approved under [section 99A](#DLM435062) was reasonably available to the applicant; and
 - (b) whether or not the applicant attended that approved programme; and
 - (c) any report of a person conducting such an approved programme on the conduct of the applicant, and on the applicant's awareness of the responsibilities of drivers and suitability to hold or obtain a driver licence; and
-- (d) any report which relates to the medical condition of the applicant and which is from a medical practitioner attached to an assessment centre attended by the person other than under an order made under [section 65](#DLM434820).
+- (d) any report which relates to the medical condition of the applicant and which is from a health practitioner attached to an assessment centre attended by the person other than under an order made under [section 65](#DLM434820).
 
 (4) If an application under this section is refused,—
 
@@ -7453,6 +7496,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 - Section 99(3)(a): substituted, on 16 January 2006, by [section 53(4)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(3)(b): amended, on 16 January 2006, by [section 53(5)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(3)(c): amended, on 16 January 2006, by [section 53(6)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(3)(d): amended, on 7 November 2018, by [section 17](../2016/77-land-transport-amendment-act-2016.md#DLM6984129) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 99(3)(d): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 99(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 99(5): amended, on 16 January 2006, by [section 53(7)](../2005/77-land-transport-amendment-act-2005.md#DLM352936) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -7484,7 +7528,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 (1) If an order has been made under [section 65](#DLM434820) in respect of a person (**the applicant**), the Agency must make an order removing the disqualification of the applicant from holding or obtaining a driver licence, if satisfied that—
 
 - (a) the applicant is a fit person to hold a driver licence, having regard to—
-  - (i) a report which is from a medical practitioner attached to an assessment centre and which is made available to the Agency by the applicant or the assessment centre; and
+  - (i) a report which is from a health practitioner attached to an assessment centre and which is made available to the Agency by the applicant or the assessment centre; and
   - (ii) any other evidence submitted by the applicant or otherwise available to the Agency relating to the medical condition of the applicant.
 - (b) *\[Repealed\]*
 
@@ -7500,6 +7544,7 @@ the storage provider may apply to an enforcement officer authorised for the purp
 
 - Section 100 heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 100(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 100(1)(a)(i): amended, on 7 November 2018, by [section 18](../2016/77-land-transport-amendment-act-2016.md#DLM6984130) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 100(1)(a)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 100(1)(a)(i): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48)
 - Section 100(1)(a)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -11022,7 +11067,7 @@ The functions of the Minister under this Act are—
 
 #### 209 Taking of blood specimens for statistical or research purposes
 
-(1) Despite anything in any Act or rule of law, a medical practitioner or medical officer employed by an approved health authority—
+(1) Despite anything in any Act or rule of law, a health practitioner or medical officer employed by an approved health authority—
 
 - (a) may, with the general or special approval of that health authority, take for statistical or research purposes, whether in the hospital at which the practitioner or officer is employed or otherwise, a blood specimen from a person who the practitioner or officer believes is in the hospital at which the practitioner or officer is employed for examination, care, or treatment as a result of an accident involving a motor vehicle:
 - (b) may, with the consent of a person from whom such a blood specimen may be taken under this subsection, take for such purposes a specimen of breath, saliva, urine, perspiration, or eye vapour from that person.
@@ -11043,6 +11088,7 @@ The functions of the Minister under this Act are—
 
 <details><summary>Amendment history</summary>
 
+- Section 209(1): amended, on 7 November 2018, by [section 20](../2016/77-land-transport-amendment-act-2016.md#DLM6984132) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 209(1): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 209(2): amended, on 1 August 2007, by [section 216](../2006/69-evidence-act-2006.md#DLM394552) of the Evidence Act 2006 (2006 No 69).
 - Section 209(2A): repealed, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
@@ -11247,7 +11293,7 @@ Without limiting the powers conferred by [section 167](#DLM435407), the Governor
 
 (1) The following regulations are to be treated as regulations made under this Act:
 
-- (a) the Goods Service Vehicle (Constructional) Regulations 1936 (Reprinted SR 1961/94):
+- (a) the [Goods Service Vehicle (Constructional) Regulations 1936](../../../secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md#DLM1987) (Reprinted SR 1961/94):
 - (b) the [Transport (Vehicular Traffic Road Closure) Regulations 1965](../../../secondary-legislation/pco-drafted/1965/63-transport-vehicular-traffic-road-closure-regulations-1965.md#DLM21321) (SR 1965/63):
 - (c) the [Heavy Motor Vehicle Regulations 1974](../../../secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md#DLM43788) (SR 1974/218):
 - (d) the [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037) (SR 1976/227).
@@ -13343,6 +13389,8 @@ Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-f
 Intelligence and Security Act 2017 (2017 No 10): [sections 281](../2017/10-intelligence-and-security-act-2017.md#DLM6921389), [282](../2017/10-intelligence-and-security-act-2017.md#DLM6921399)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 16](../2016/104-statutes-amendment-act-2016.md#DLM6623825)
+
+[Land Transport Amendment Act 2016](../2016/77-land-transport-amendment-act-2016.md#DLM6984100) (2016 No 77)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
