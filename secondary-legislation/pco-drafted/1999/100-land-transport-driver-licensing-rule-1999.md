@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2017-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2018-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2017
+**Version as at:** 7 November 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -1543,7 +1543,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 (1) An applicant for a driver licence or an endorsement, or for the renewal of a driver licence or an endorsement, must either—
 
 - (a) have the applicant's eyesight tested by a licensing agent; or
-- (b) provide a licensing agent with a certificate issued by a optometrist or medical practitioner within 60 days of the date that it is produced to the licensing agent stating that the applicant's eyesight complies with the standards specified in subclause (2).
+- (b) provide a licensing agent with a certificate issued by a health practitioner within 60 days of the date that it is produced to the licensing agent stating that the applicant's eyesight complies with the standards specified in subclause (2).
 
 (2) An applicant to whom subclause (1) applies must,—
 
@@ -1565,6 +1565,7 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 <details><summary>Amendment history</summary>
 
+- Clause 38(1)(b): amended, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Clause 38(1)(b): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Clause 38(2)(a)(i): amended, on 1 October 2011, by [clause 22](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956727) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
 
@@ -1622,8 +1623,8 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 (1) A medical examination required under [clause 40(1)](#DLM281515) must be carried out by—
 
-- (a) a medical practitioner, a optometrist, or a occupational therapist, nominated by the applicant; or
-- (b) a medical practitioner, or a optometrist, or a occupational therapist, nominated by the Agency.
+- (a) a health practitioner nominated by the applicant; or
+- (b) a health practitioner nominated by the Agency.
 
 (2) The Agency may nominate a person under subclause (1)(b) only if—
 
@@ -1636,7 +1637,9 @@ A person who drives a vehicle recovery service vehicle while it is being used in
 
 <details><summary>Amendment history</summary>
 
+- Clause 41(1)(a): amended, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Clause 41(1)(a): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Clause 41(1)(b): amended, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Clause 41(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 41(1)(b): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Clause 41(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2009,18 +2012,20 @@ A person undertaking a test required under this Part must present to the person 
   - (i) the person's physical or mental condition at the time of application; or
   - (ii) the outcome of a review of the person's fitness to drive under [clause 77(1)](#DLM281931); or
 - (c) the vehicle is specially adapted or has specified features; or
-- (d) the person consults with a medical practitioner, optometrist, or occupational therapist at intervals specified by the Agency.
+- (d) the person consults with a health practitioner who is a member of a designated class of health practitioners at intervals specified by the Agency.
 
 (2) The Agency must notify a person on whose driver licence or endorsement conditions have been imposed under subclause (1) of the rights of appeal given by [section 106](../../../act/public/1998/110-land-transport-act-1998.md#DLM435083) of the Act.
+
+(3) In subclause (1)(d), **designated class of health practitioners** means a class of health practitioners designated by the Agency.
 
 <details><summary>Amendment history</summary>
 
 - Clause 56(1): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 56(1)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 56(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 56(1)(d): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 56(1)(d): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Clause 56(1)(d): replaced, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Clause 56(2): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 56(3): inserted, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
 
 </details>
 
@@ -2714,7 +2719,7 @@ the replacement licence may be issued with an expiry date as if the person had a
 - (b) produce any certificate that the person would be required to produce as an applicant for the class of licence or type of endorsement held:
 - (c) undergo any other medical examination, pass any other test, or successfully complete any other course approved under [clause 93](#DLM281990) that the Agency considers to be relevant and reasonable in the circumstances, having regard to the classes of licence and types of endorsement (if any) held by the person.
 
-(2) A test, medical examination, or course required under subclause (1) must be carried out by a medical practitioner, optometrist, occupational therapist, testing officer, or approved course provider nominated by—
+(2) A test, medical examination, or course required under subclause (1) must be carried out by a health practitioner, testing officer, or approved course provider nominated by—
 
 - (a) the applicant or holder of the driver licence or endorsement; or
 - (b) the Agency.
@@ -2736,6 +2741,7 @@ the replacement licence may be issued with an expiry date as if the person had a
 - Clause 77(1)(c): substituted, on 1 June 2006, by [clause 29(3)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 77(1)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 77(2): substituted, on 1 June 2006, by [clause 29(4)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
+- Clause 77(2): amended, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Clause 77(2)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 77(3): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 77(3)(a): amended, on 1 June 2006, by [clause 29(5)](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376122) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
@@ -2843,7 +2849,7 @@ the replacement licence may be issued with an expiry date as if the person had a
 - (a) the person fails to comply with a requirement under [clause 77](#DLM281931) in the manner specified in [clause 78(1)(b)](#DLM281941); or
 - (b) the person fails to pass a test or successfully complete an approved course that the Agency has required the person to undergo or complete; or
 - (c) the Agency is satisfied that the person has ceased to be a fit and proper person to hold an endorsement; or
-- (d) in the opinion of a optometrist, a medical practitioner, or a occupational therapist, the person is one whose physical or mental condition is such that, in the interests of public safety, the person—
+- (d) in the opinion of a health practitioner, the person is one whose physical or mental condition is such that, in the interests of public safety, the person—
   - (i) should not be permitted to drive motor vehicles of a specified class or classes; or
   - (ii) should only be permitted to drive motor vehicles subject to such limitations as may be warranted by the mental or physical condition of the licence holder; or
 - (e) the person is the holder of a driving instructor endorsement and fails to comply with [clause 25](#DLM281371); or
@@ -2873,6 +2879,7 @@ the replacement licence may be issued with an expiry date as if the person had a
 - Clause 82(1)(b): substituted, on 1 June 2006, by [clause 32](../2006/84-land-transport-driver-licensing-amendment-rule-2006.md#DLM376125) of the Land Transport (Driver Licensing) Amendment Rule 2006 (SR 2006/84).
 - Clause 82(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 82(1)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Clause 82(1)(d): amended, on 7 November 2018, by [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Clause 82(1)(d): amended, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Clause 82(1)(f): amended, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Clause 82(1)(g): added, on 1 October 2007, by [section 95(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -2999,7 +3006,7 @@ The holder of a driver licence or an endorsement may surrender 1 or more classes
 - Clause 86(1)(a): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 86(1)(ab): inserted, on 4 December 2006, by [clause 13(1)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386154) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
 - Clause 86(1)(b): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Clause 86(2)(a): replaced, on 1 December 2014, by [clause 31](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216944) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
+- Clause 86(2)(a): replaced, on 1 December 2014, by [clause 31](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216945) of the Land Transport (Driver Licensing) Amendment Rule 2014 (LI 2014/265).
 - Clause 86(2)(b): amended, on 4 October 1999, by [clause 19](302-land-transport-driver-licensing-amendment-rule-1999.md#DLM293688) of the Land Transport (Driver Licensing) Amendment Rule 1999 (SR 1999/302).
 - Clause 86(2)(c): amended, on 1 August 2008, by [section 50(2)](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Clause 86(2)(d)(ii): amended, on 4 December 2006, by [clause 13(2)](../2006/152-land-transport-driver-licensing-amendment-rule-no-2-2006.md#DLM386154) of the Land Transport (Driver Licensing) Amendment Rule (No 2) 2006 (SR 2006/152).
@@ -4217,17 +4224,25 @@ Pursuant to sections 152, 154, and 158 of the Land Transport Act 1998, and after
 
 **Rule**
 
+<a id="LMS119341"></a>
+
 #### 1 Title
 
 This rule is the [Land Transport (Driver Licensing) Amendment Rule (No 2) 2013](../2013/131-land-transport-driver-licensing-amendment-rule-no-2-2013.md#DLM5159800).
+
+<a id="LMS119342"></a>
 
 #### 2 Commencement
 
 This rule comes into force on 1 July 2013.
 
+<a id="LMS119343"></a>
+
 #### 3 Principal rule
 
 This rule amends the Land Transport (Driver Licensing) Rule 1999 (the **principal rule**).
+
+<a id="LMS119344"></a>
 
 #### 10 Transitional provision for applicants holding licences issued in Hong Kong or Republic of Korea
 
@@ -4269,6 +4284,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Land Transport Amendment Act 2016 (2016 No 77): [section 21](../../../act/public/2016/77-land-transport-amendment-act-2016.md#DLM6984133)
 
 [Land Transport (Driver Licensing) Amendment Rule 2014](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216900) (LI 2014/265)
 
