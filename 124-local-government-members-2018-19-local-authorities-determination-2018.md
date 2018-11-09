@@ -10,9 +10,9 @@ gazetted: "2018-07-26"
 
 # Local Government Members (2018/19) (Local Authorities) Determination 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/124/en/2018-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/124/en/2018-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 November 2018
+**Version as at:** 9 November 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -219,12 +219,31 @@ For the purposes of payment of allowances under [clauses 11 to 13](#LMS68320), *
   - (ii) on local authority business; and
   - (iii) by the most direct route that is reasonable in the circumstances.
 
-(3) The allowance payable to a member is,—
+(3) The allowance payable to a member for eligible travel before 1 December 2018 is,—
 
 - (a) for the first 10 000 kilometres of eligible travel in the determination term,—
   - (i) if the member uses an electric vehicle, $0.81 per kilometre; and
   - (ii) in any other case, $0.73 per kilometre; and
 - (b) for any distance over 10 000 kilometres of eligible travel in the determination term, $0.37 per kilometre.
+
+(4) The allowance payable to a member for eligible travel on and after 1 December 2018 is,—
+
+- (a) for a petrol or diesel vehicle,—
+  - (i) 76 cents per kilometre for the first 14,000 kilometres of eligible travel during the term of this determination; and
+  - (ii) 26 cents per kilometre after the first 14,000 kilometres of eligible travel during the term of this determination:
+- (b) for a petrol hybrid vehicle,—
+  - (i) 76 cents per kilometre for the first 14,000 kilometres of eligible travel during the term of this determination; and
+  - (ii) 18 cents per kilometre after the first 14,000 kilometres of eligible travel during the term of this determination:
+- (c) for an electric vehicle,—
+  - (i) 76 cents per kilometre for the first 14,000 kilometres of eligible travel during the term of this determination; and
+  - (ii) 9 cents per kilometre after the first 14,000 kilometres of eligible travel during the term of this determination.
+
+<details><summary>Amendment history</summary>
+
+- Clause 11(3): amended, on 9 November 2018, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/221-local-government-members-2018-19-local-authorities-amendment-determination-2018.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018 (LI 2018/221).
+- Clause 11(4): inserted, on 9 November 2018, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/221-local-government-members-2018-19-local-authorities-amendment-determination-2018.md) of the Local Government Members (2018/19) (Local Authorities) Amendment Determination 2018 (LI 2018/221).
+
+</details>
 
 <a id="LMS68321"></a>
 
