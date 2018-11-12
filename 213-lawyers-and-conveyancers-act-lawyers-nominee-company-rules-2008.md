@@ -10,9 +10,9 @@ gazetted: "2008-07-24"
 
 # Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/213/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/213-lawyers-and-conveyancers-act-lawyers-nominee-company-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/213/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 12 November 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 The rules are administered by the Ministry of Justice.
 
-Pursuant to [section 96](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366124) of the Lawyers and Conveyancers Act 2006, the New Zealand Law Society, with the approval of the Minister of Justice and after consultation in accordance with [section 100](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366128) of that Act, makes the following rules.
+Pursuant to [section 96](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366124) of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), the New Zealand Law Society, with the approval of the Minister of Justice and after consultation in accordance with [section 100](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366128) of that Act, makes the following rules.
 
 **Rules**
 
@@ -238,7 +238,13 @@ A responsible lawyer must not permit a lawyers nominee company to advance money 
 
 (11.1) Each responsible lawyer must ensure that every security which is legally required to be registered is so registered, as soon as practicable after the principal sum secured or any part thereof is advanced.
 
-(11.2) Without limiting sub-rule 11.1, every mortgage of land granted to a lawyers nominee company must be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(11.2) Without limiting sub-rule 11.1, every mortgage of land granted to a lawyers nominee company must be registered under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002).
+
+<details><summary>Amendment history</summary>
+
+- Rule 11.2: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1439183"></a>
 
@@ -360,7 +366,7 @@ A barrister sole is not permitted to operate or to be a director of a lawyers no
 
 **regulation** means one of the regulations contained in this Constitution
 
-**rules** means the [Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008](#DLM1439125).
+**rules** means the Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008.
 
 (1.2) *Definitions in Act*: Any expression not defined in this Constitution but defined in the Act has the same meaning in this Constitution as in the Act.
 
@@ -490,7 +496,7 @@ The directors must comply and ensure that the company complies with the provisio
 
 ###### **To** the New Zealand Law Society
 
-In accordance with the [Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008](#DLM1439125), I/we\* apply for your consent to—
+In accordance with the Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008, I/we\* apply for your consent to—
 
 - (a) my/our\* forming a lawyers nominee company:
 - (b) the use of the name “\[*name of nominee company*\] Lawyers Nominee Company Limited”:
@@ -500,7 +506,7 @@ In accordance with the [Lawyers and Conveyancers Act (Lawyers: Nominee Company) 
 | --- |
 | \*Select one. |
 
-I/We\* undertake that the Constitution will be in the form prescribed by the [Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008](#DLM1439125).
+I/We\* undertake that the Constitution will be in the form prescribed by the Lawyers and Conveyancers Act (Lawyers: Nominee Company) Rules 2008.
 
 |  |
 | --- |
@@ -641,7 +647,7 @@ Signature of responsible lawyer:
 - 1 The name and address of the registered valuer and a brief description of the registered valuer's qualifications.
 - 2 A statement that the valuation report is made by the registered valuer as an independent registered valuer within the meaning of sub-rule 3.1.
 - 3 The situation, description, and area of the land that is, or is to be, charged as security for the mortgage.
-- 4 A list of encumbrances appearing on the certificate of title for the land as at the date of the valuation report and, if the registered valuer has been instructed by the lawyer or the mortgagor that any of the encumbrances are to be discharged before registration of the mortgage, a statement to that effect.
+- 4 A list of encumbrances appearing on the record of title for the land as at the date of the valuation report and, if the registered valuer has been instructed by the lawyer or the mortgagor that any of the encumbrances are to be discharged before registration of the mortgage, a statement to that effect.
 - 5 The land value and the capital value of the land as shown on the most recent valuation on the district valuation roll of the land and the date of the valuation.
 - 6 The present use of the land and, if known to the registered valuer, the proposed use of the land.
 - 7 The opinion of the registered valuer as to the land value and the capital value of the land free of encumbrances.
@@ -655,6 +661,12 @@ Signature of responsible lawyer:
   - (b) the registered valuer has consented to the distribution of the report to the intending lenders and that, as at the date of the valuation report, the registered valuer has not withdrawn the consent.
 - 14 The date as at which the report is prepared.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 5 item 4: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 Dated at Wellington this 18th day of July 2008.
 
 The Common Seal of the New Zealand Law Society affixed in the presence of:
@@ -664,14 +676,6 @@ The Common Seal of the New Zealand Law Society affixed in the presence of:
 John Marshall,<br>President.
 
 C Grice,<br>Executive Director.
-
-<a id="DLM1439221"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 August 2008, are the rules relating to the formation and operation of lawyers nominee companies.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
@@ -692,6 +696,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
