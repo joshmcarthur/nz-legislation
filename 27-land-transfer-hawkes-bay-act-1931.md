@@ -9,17 +9,15 @@ assent: "1931-11-09"
 
 # Land Transfer (Hawke's Bay) Act 1931
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/27/en/2005-05-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1931/27-land-transfer-hawkes-bay-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/27/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 May 2005
+**Version as at:** 12 November 2018
 
 **Assent:** 9 November 1931
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by the Ministry of Justice.
 
@@ -29,12 +27,13 @@ An Act to authorise the making of a new land transfer register for the Land Regi
 
 #### 1 Short Title and commencement
 
-(1) This Act may be cited as the Land Transfer (Hawke's Bay) Act 1931, and is part of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) (the **principal Act**).
+(1) This Act may be cited as the Land Transfer (Hawke's Bay) Act 1931, and is part of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) (the **principal Act**).
 
 (2) This Act shall be deemed to have come into force on 4 February 1931.
 
 <details><summary>Amendment history</summary>
 
+- Section 1(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 1(1): amended, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 
 </details>
@@ -57,7 +56,7 @@ In this Act, if not inconsistent with the context,—
 
 **old register** means the register for the district in existence immediately prior to 3 February 1931, and includes the provisional register
 
-**Registrar** means the Registrar-General
+**Registrar** means the Registrar-General of Land
 
 The expressions **transfer**, **mortgage**, and **lease** mean respectively memorandum of transfer, memorandum of mortgage, and memorandum of lease
 
@@ -68,6 +67,7 @@ The expressions **transfer**, **mortgage**, and **lease** mean respectively memo
 <details><summary>Amendment history</summary>
 
 - Section 2 **Registrar**: replaced, on 1 February 1999, by section 43(3) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+- Section 2 **Registrar**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -458,19 +458,19 @@ Justice of the Peace
 
 (**Note**—A plan to be endorsed or annexed, as full and accurate as the case will permit without making a new survey. Distances to be shown in links. Commencing point to be fixed by reference to some known position such as a street corner, or original section or allotment boundary.)
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Land Transfer (Hawke's Bay) Act 1931. The eprint incorporates all the amendments to the Act as at 17 May 2005. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 4 February 1931.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Land Transfer (Hawke's Bay) Act 1931 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Land Transfer Amendment Act 2005 (2005 No 58): [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md)
 
