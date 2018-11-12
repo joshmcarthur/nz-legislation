@@ -9,17 +9,17 @@ assent: "1991-10-03"
 
 # Harbour Boards Dry Land Endowment Revesting Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/104/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/104-harbour-boards-dry-land-endowment-revesting-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/104/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2003
+**Version as at:** 12 November 2018
 
 **Assent:** 3 October 1991
 
 **Commencement:** 3 October 1991
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of Conservation.
 
@@ -172,34 +172,46 @@ that is, immediately before the commencement of that order, in effect in respect
 
 <a id="DLM249310"></a>
 
-#### 8 Provisions relating to existing certificates of title
+#### 8 Provisions relating to existing records of title
 
-(1) Every existing certificate of title in respect of any land revested in the Crown by an Order in Council made under [section 4](#DLM249300) that is not subject to any current registered lease or registered licence shall, on the request in writing of the Minister and without further authority than this subsection, be cancelled by the appropriate District Land Registrar.
+(1) Every existing record of title in respect of any land revested in the Crown by an Order in Council made under [section 4](#DLM249300) that is not subject to any current registered lease or registered licence shall, on the request in writing of the Minister and without further authority than this subsection, be cancelled by the Registrar-General of Land.
 
-(2) Where the certificate of title for any such land is subject to such a lease or licence, the appropriate District Land Registrar shall, on the request in writing of the Minister and without further authority than this subsection, make any necessary endorsements on the certificate of title, and the certificate of title shall thereafter enure the name of Her Majesty the Queen in right of New Zealand for the purposes of this Act until the expiration or sooner determination of the lease or licence, and shall then be cancelled by the District Land Registrar.
+(2) Where the record of title for any such land is subject to such a lease or licence, the Registrar-General of Land shall, on the request in writing of the Minister and without further authority than this subsection, make any necessary endorsements on the record of title, and the record of title shall thereafter enure the name of Her Majesty the Queen in right of New Zealand for the purposes of this Act until the expiration or sooner determination of the lease or licence, and shall then be cancelled by the Registrar-General of Land.
 
-(3) Where the Minister makes any request under subsection (1) or subsection (2), the Minister shall also—
-
-- (a) produce the duplicate of the certificate of title concerned to the District Land Registrar for cancellation or endorsement, as the case may require; or
-- (b) certify that the duplicate is unavailable by reason of loss or damage.
-
-<a id="DLM249311"></a>
-
-#### 9 Minister may apply for new certificates of title
-
-(1) The Minister may cause a plan of survey of any land revested in the Crown by an Order in Council made under [section 4](#DLM249300) to be made by a licensed cadastral surveyor and approved by the Chief Surveyor, and lodge it for deposit at the office of the appropriate District Land Registrar.
-
-(2) On or after the deposit of a plan of survey approved by the Chief Surveyor, the District Land Registrar shall, notwithstanding anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), issue to Her Majesty the Queen in right of New Zealand for the purposes of this Act a certificate of title under that Act in respect of the area to which the plan relates.
-
-(3) Where a new certificate of title is issued for the purposes of this Act, the District Land Registrar shall cancel any other certificate of title in respect of the land concerned or partially cancel that other certificate of title, as the case may require.
-
-(4) The District Land Registrar shall record against every such new certificate of title the order of priority of any registered leases or registered licences in respect of the land to which the certificate of title relates.
-
-(5) Nothing in this section shall prevent the Minister applying in accordance with the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) for the issue of a new certificate of title in respect of any area revested in the Crown by any Order in Council made under [section 4(1)](#DLM249300).
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 8 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 8(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 8(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 8(3): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="DLM249311"></a>
+
+#### 9 Minister may apply for new records of title
+
+(1) The Minister may cause a plan of survey of any land revested in the Crown by an Order in Council made under [section 4](#DLM249300) to be made by a licensed cadastral surveyor and approved by the Chief Surveyor, and lodge it with the Registrar-General of Land.
+
+(2) On or after the deposit of a plan of survey approved by the Chief Surveyor, the Registrar-General of Land shall, notwithstanding anything in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), issue to Her Majesty the Queen in right of New Zealand for the purposes of this Act a record of title under that Act in respect of the area to which the plan relates.
+
+(3) Where a new record of title is issued for the purposes of this Act, the Registrar-General of Land shall cancel any other record of title in respect of the land concerned or partially cancel that other record of title, as the case may require.
+
+(4) The Registrar-General of Land shall record against every such new record of title the order of priority of any registered leases or registered licences in respect of the land to which the record of title relates.
+
+(5) Nothing in this section shall prevent the Minister applying in accordance with the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) for the issue of a new record of title in respect of any area revested in the Crown by any Order in Council made under [section 4(1)](#DLM249300).
+
+<details><summary>Amendment history</summary>
+
+- Section 9 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 9(1): amended, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 9(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -207,7 +219,13 @@ that is, immediately before the commencement of that order, in effect in respect
 
 #### 10 Other Acts affected
 
-The provisions of this Act shall have effect notwithstanding the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment or rule of law relating to land.
+The provisions of this Act shall have effect notwithstanding the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any other enactment or rule of law relating to land.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM249314"></a>
 
@@ -260,7 +278,7 @@ Every person who commits an offence against this Act is liable,—
 
 ## Part A Description of land that may be revested in the Crown for conservation purposes or declared to be reserve
 
-*Blacksmith Creek Sandspit:* All that land containing 2.6911 hectares, more or less, and being all the land comprised and described in certificate of title No 46C/105, North Auckland Registry.
+*Blacksmith Creek Sandspit:* All that land containing 2.6911 hectares, more or less, and being all the land comprised and described in record of title No 46C/105, North Auckland Registry.
 
 *Busby Head:* All that land described in [section 5(2)](../1942/13-reserves-and-other-lands-disposal-act-1942.md#DLM235158) of the Reserves and Other Lands Disposal Act 1942.
 
@@ -269,7 +287,7 @@ Every person who commits an offence against this Act is liable,—
 - (a) Part Block A and Section 34 Block XII, Wakamarina Survey District, as shown on SO Plan 6186; and
 - (b) the approaches to the Port of Havelock.
 
-*Jess Road Saltmarsh:* All that land containing 10.9430 hectares, more or less, and being all the land comprised and described in certificate of title No 21D/1031, South Auckland Registry.
+*Jess Road Saltmarsh:* All that land containing 10.9430 hectares, more or less, and being all the land comprised and described in record of title No 21D/1031, South Auckland Registry.
 
 *Kerikeri Wharf:* All that land described in the Schedule of the Proclamation published in the *Gazette*, 1941, No 80, at p 3189.
 
@@ -280,44 +298,44 @@ Every person who commits an offence against this Act is liable,—
 - (a) described in relation to the Port of Motueka in the *Gazette*, 1882, No 74, at p 1225:
 - (b) referred to in section 5(b) of the Motueka Harbour Board Act 1905.
 
-*Napier Harbour lands:* All that land described in [Schedule 2](../../local/1887/7-napier-harbour-board-amendment-and-endowment-improvement-act-1887.md#DLM20342) of the Napier Harbour Board Amendment and Endowment Improvement Act 1887, and known as Ahuriri Lagoon.
+*Napier Harbour lands:* All that land described in [Schedule 2](../../local/1887/7-napier-harbour-board-amendment-and-endowment-improvement-act-1887.md#DLM20343) of the Napier Harbour Board Amendment and Endowment Improvement Act 1887, and known as Ahuriri Lagoon.
 
-*Nelson Harbour lands:* All those portions of the land referred to in [section 4(a)](../../local/1905/36-nelson-harbour-act-1905.md#DLM30669) of the Nelson Harbour Act 1905 and described in [Schedule 1](../../local/1905/36-nelson-harbour-act-1905.md#DLM30686) of that Act, known as the Boulder Bank, No-Mans Island, and Wakapuaka Sandflat (the last-mentioned land being all the land comprised and described in certificate of title No 8B/1147, Nelson Registry).
+*Nelson Harbour lands:* All those portions of the land referred to in [section 4(a)](../../local/1905/36-nelson-harbour-act-1905.md#DLM30669) of the Nelson Harbour Act 1905 and described in [Schedule 1](../../local/1905/36-nelson-harbour-act-1905.md#DLM30686) of that Act, known as the Boulder Bank, No-Mans Island, and Wakapuaka Sandflat (the last-mentioned land being all the land comprised and described in record of title No 8B/1147, Nelson Registry).
 
 *New Plymouth Harbour lands:* All that land—
 
-- (a) comprised and described in certificate of title, Volume 144, folio 101, Taranaki Registry:
-- (b) being all the dry land comprised and described in certificate of title, Volume 102, folio 148, Taranaki Registry.
+- (a) comprised and described in record of title, Volume 144, folio 101, Taranaki Registry:
+- (b) being all the dry land comprised and described in record of title, Volume 102, folio 148, Taranaki Registry.
 
-*Northland Harbour lands, Reotahi:* All that land containing 21.0465 hectares, more or less, and being all the land comprised and described in certificate of title No 26C/701, North Auckland Registry.
+*Northland Harbour lands, Reotahi:* All that land containing 21.0465 hectares, more or less, and being all the land comprised and described in record of title No 26C/701, North Auckland Registry.
 
 *Otago Harbour lands:* All that land—
 
 - (a) described in the Schedule of the Otago Harbour Board Indemnity and Lands Vesting Act 1888:
-- (b) described in Schedules [1](../../local/1910/27-otago-harbour-board-lands-vesting-act-1910.md#DLM36491) and [2](../../local/1910/27-otago-harbour-board-lands-vesting-act-1910.md#DLM36492) of the Otago Harbour Board Lands Vesting Act 1910.
+- (b) described in [Schedules 1](../../local/1910/27-otago-harbour-board-lands-vesting-act-1910.md#DLM36491) and [2](../../local/1910/27-otago-harbour-board-lands-vesting-act-1910.md#DLM36492) of the Otago Harbour Board Lands Vesting Act 1910.
 
 *Patea Harbour lands:* All that land—
 
-- (a) comprised and described in certificate of title, Volume 141, folio 232, Wellington Registry:
+- (a) comprised and described in record of title, Volume 141, folio 232, Wellington Registry:
 - (b) vested in the Corporation of the County of Patea by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/4-taranaki-harbours-act-1965.md) of the Taranaki Harbours Act 1965, being land for the time being vested in the South Taranaki District Council.
 
-*Tauranga Harbour lands:* All that land containing 1.6 hectares, more or less, and being all the land comprised and described in certificate of title No 21D/1033, South Auckland Registry.
+*Tauranga Harbour lands:* All that land containing 1.6 hectares, more or less, and being all the land comprised and described in record of title No 21D/1033, South Auckland Registry.
 
 *Wairoa Harbour lands:* All that land—
 
-- (a) containing 136.9427 hectares, more or less, and being all the land comprised and described in certificate of title No M3/248, Hawke's Bay Registry:
-- (b) containing 2.3478 hectares, more or less, and being all the land comprised and described in certificate of title No M3/249, Hawke's Bay Registry:
+- (a) containing 136.9427 hectares, more or less, and being all the land comprised and described in record of title No M3/248, Hawke's Bay Registry:
+- (b) containing 2.3478 hectares, more or less, and being all the land comprised and described in record of title No M3/249, Hawke's Bay Registry:
 
-*Walker Island:* All that land containing 7.1831 hectares, more or less, and being all the land comprised and described in certificate of title, Volume 975, folio 107, Auckland Registry.
+*Walker Island:* All that land containing 7.1831 hectares, more or less, and being all the land comprised and described in record of title, Volume 975, folio 107, Auckland Registry.
 
-*Whakatane Harbour lands:* All that land containing 8.1300 hectares, more or less, and being all the land comprised and described in certificate of title No 18B/587, South Auckland Registry.
+*Whakatane Harbour lands:* All that land containing 8.1300 hectares, more or less, and being all the land comprised and described in record of title No 18B/587, South Auckland Registry.
 
 *Whangarei Harbour lands:* All that land—
 
-- (a) containing 38.4451 hectares, more or less, and being all the land comprised and described in certificate of title, Volume 80, folio 128, Auckland Registry:
-- (b) containing 40.9053 hectares, more or less, and being all the land comprised and described in certificate of title, Volume 117, folio 222, Auckland Registry:
-- (c) containing 18.6155 hectares, more or less, and being all the land comprised and described in certificate of title, Volume 80, folio 132, Auckland Registry:
-- (d) containing 5 513 square metres, more or less, and being all the land comprised and described in certificate of title No 43B/945, North Auckland Registry:
+- (a) containing 38.4451 hectares, more or less, and being all the land comprised and described in record of title, Volume 80, folio 128, Auckland Registry:
+- (b) containing 40.9053 hectares, more or less, and being all the land comprised and described in record of title, Volume 117, folio 222, Auckland Registry:
+- (c) containing 18.6155 hectares, more or less, and being all the land comprised and described in record of title, Volume 80, folio 132, Auckland Registry:
+- (d) containing 5 513 square metres, more or less, and being all the land comprised and described in record of title No 43B/945, North Auckland Registry:
 - (e) described in Schedule 3 of the Whangarei Harbour Board Vesting and Empowering Act 1962:
 - (f) described in Schedule 2 of the Whangarei Harbour Act 1907:
 - (g) all that land known as Pirate Island and Knight Island, situated in Whangarei Harbour, and being all the land comprised and described in the Schedule of the Whangarei Harbour Board Vesting and Empowering Act 1919.
@@ -327,13 +345,19 @@ Every person who commits an offence against this Act is liable,—
 - (a) described in Schedule 2 of the Whangarei Harbour Board Vesting Act 1928, as shown on SO Plan 24847:
 - (b) described in [section 3(3)](../1944/22-reserves-and-other-lands-disposal-act-1944.md#DLM236944) of the Reserves and Other Lands Disposal Act 1944, as shown on SO Plan 30999:
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part A: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM2728008"></a>
 
 ## Part B Description of land that may be revested in the Crown for any purposes
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part B: repealed, on 12 March 1993, by [section 12(3)(b)](../1993/1-reserves-and-other-lands-disposal-act-1993.md#DLM289877) of the Reserves and Other Lands Disposal Act 1993 (1993 No 1).
+- Schedule Part B: repealed, on 12 March 1993, by [section 12(3)(b)](../1993/1-reserves-and-other-lands-disposal-act-1993.md#DLM289877) of the Reserves and Other Lands Disposal Act 1993 (1993 No 1).
 
 </details>
 
@@ -345,21 +369,21 @@ Every person who commits an offence against this Act is liable,—
 
 *Chapel Street lands, Tauranga:* A strip of land of 20 metres in width along the mark of mean high water springs of the sea situated within any of that land—
 
-- (a) containing 3 253 square metres, more or less, and being all the land comprised and described in certificate of title No 19A/358, South Auckland Registry:
-- (b) containing 2 480 square metres, more or less, and being all the land comprised and described in certificate of title No 19A/359, South Auckland Registry:
-- (c) containing 1 087 square metres, more or less, and being all the land comprised and described in certificate of title No 17B/894, South Auckland Registry:
-- (d) containing 657 square metres, more or less, and being all the land comprised and described in certificate of title No 17B/977, South Auckland Registry:
-- (e) containing 354 square metres, more or less, and being all the land comprised and described in certificate of title No 12A/179, South Auckland Registry:
-- (f) containing 2.2637 hectares, more or less, and being all the land comprised and described in certificate of title, Volume 1224, folio 47, South Auckland Registry.
+- (a) containing 3 253 square metres, more or less, and being all the land comprised and described in record of title No 19A/358, South Auckland Registry:
+- (b) containing 2 480 square metres, more or less, and being all the land comprised and described in record of title No 19A/359, South Auckland Registry:
+- (c) containing 1 087 square metres, more or less, and being all the land comprised and described in record of title No 17B/894, South Auckland Registry:
+- (d) containing 657 square metres, more or less, and being all the land comprised and described in record of title No 17B/977, South Auckland Registry:
+- (e) containing 354 square metres, more or less, and being all the land comprised and described in record of title No 12A/179, South Auckland Registry:
+- (f) containing 2.2637 hectares, more or less, and being all the land comprised and described in record of title, Volume 1224, folio 47, South Auckland Registry.
 
 *Greymouth Harbour lands:* All that land described in [section 13(16)](../1982/133-reserves-and-other-lands-disposal-act-1982.md#DLM64740) of the Reserves and Other Lands Disposal Act 1982.
 
 *Grey River Mouth land:* All that land—
 
-- (a) containing 2 acres and 8.1 perches, more or less, and being all the land comprised and described in certificate of title No 2A/817, Westland Registry:
-- (b) containing 3.9580 hectares, more or less, and being all the land comprised and described in certificate of title No 5C/707, Westland Registry.
+- (a) containing 2 acres and 8.1 perches, more or less, and being all the land comprised and described in record of title No 2A/817, Westland Registry:
+- (b) containing 3.9580 hectares, more or less, and being all the land comprised and described in record of title No 5C/707, Westland Registry.
 
-*Invercargill Harbour lands:* All that land containing 14.2730 hectares, more or less, and being all the land comprised and described in certificate of title No 7C/868, Southland Registry.
+*Invercargill Harbour lands:* All that land containing 14.2730 hectares, more or less, and being all the land comprised and described in record of title No 7C/868, Southland Registry.
 
 *Lyttelton Harbour lands:* All that land described in the Schedule of the Lyttelton Harbour Board Reclamation and Empowering Act 1910.
 
@@ -367,39 +391,39 @@ Every person who commits an offence against this Act is liable,—
 
 *Mount Drury Signal Station Reserve:* All that land containing 7 acres, 3 roods, and 24 perches, more or less, being Section 1, Block VII, Tauranga Survey District, and being Part of the land described in the *Gazette*, 1941, at page 2620.
 
-*Napier Foreshore lands:* All that land containing 221.5766 hectares, more or less, and being all the land comprised and described in certificate of title No M2/729, Hawke's Bay Registry.
+*Napier Foreshore lands:* All that land containing 221.5766 hectares, more or less, and being all the land comprised and described in record of title No M2/729, Hawke's Bay Registry.
 
 *Tauranga City Marginal Strips:* All that land—
 
-- (a) containing 1 011 square metres, more or less, and being all the land comprised and described in certificates of title Nos 13B/964 and 13B/965, South Auckland Registry:
-- (b) containing 3 135 square metres, more or less, and being all the land comprised and described in certificate of title No 13B/967, South Auckland Registry:
-- (c) containing 775 square metres, more or less, and being all the land comprised and described in certificate of title No 27D/136, South Auckland Registry:
-- (d) containing 582 square metres, more or less, and being all the land comprised and described in certificate of title No 13B/966, South Auckland Registry.
+- (a) containing 1 011 square metres, more or less, and being all the land comprised and described in records of title Nos 13B/964 and 13B/965, South Auckland Registry:
+- (b) containing 3 135 square metres, more or less, and being all the land comprised and described in record of title No 13B/967, South Auckland Registry:
+- (c) containing 775 square metres, more or less, and being all the land comprised and described in record of title No 27D/136, South Auckland Registry:
+- (d) containing 582 square metres, more or less, and being all the land comprised and described in record of title No 13B/966, South Auckland Registry.
 
 *Tauranga Harbour lands:* All that land—
 
-- (a) containing 3.83 hectares, more or less, and being all the land comprised and described in certificate of title No 37A/439, South Auckland Registry:
+- (a) containing 3.83 hectares, more or less, and being all the land comprised and described in record of title No 37A/439, South Auckland Registry:
 - (b) being Allotment 108, Tawhai Parish, situated in Block II, Katikati Survey District (SO Plan 24628):
 - (c) being Section 10A, Tawhai Parish, situated in Block IX, Katikati Survey District (SO Plan 414):
-- (d) containing 1 012 square metres, more or less, and being all the land comprised and described in certificate of title, Volume 375, folio 41, Auckland Registry:
+- (d) containing 1 012 square metres, more or less, and being all the land comprised and described in record of title, Volume 375, folio 41, Auckland Registry:
 - (e) being Allotment 31A, Te Mania Parish, situated in Block II, Aongatete Survey District (SO Plan 18315):
-- (f) containing 19.9307 hectares, more or less, and being all the land comprised and described in certificate of title No 7A/904, South Auckland Registry:
-- (g) containing 1.2949 hectares, more or less, being all the land comprised and described in certificate of title No 29A/262, South Auckland Registry:
-- (h) containing 708 square metres, more or less, and being all the land comprised and described in certificate of title, Volume 149, folio 270:
+- (f) containing 19.9307 hectares, more or less, and being all the land comprised and described in record of title No 7A/904, South Auckland Registry:
+- (g) containing 1.2949 hectares, more or less, being all the land comprised and described in record of title No 29A/262, South Auckland Registry:
+- (h) containing 708 square metres, more or less, and being all the land comprised and described in record of title, Volume 149, folio 270:
 - (i) being Allotment 133, Apata Parish, situated in Block VI, Aongatete Survey District (SO Plan 18315):
 - (j) being Allotment 216, Apata Parish, situated in Block III, Aongatete Survey District (SO Plan 18315):
-- (k) containing 18.98 hectares, more or less, and being all the land comprised and described in certificates of title Nos 14A/15 and 23B/280, South Auckland Registry:
-- (l) containing 2.8353 hectares, more or less, and being all the land comprised and described in certificate of title No 14C/983, South Auckland Registry:
+- (k) containing 18.98 hectares, more or less, and being all the land comprised and described in records of title Nos 14A/15 and 23B/280, South Auckland Registry:
+- (l) containing 2.8353 hectares, more or less, and being all the land comprised and described in record of title No 14C/983, South Auckland Registry:
 - (m) being Allotment 237, Te Puna Parish, situated in Block VIII, Tauranga Survey District:
-- (n) containing 13.0196 hectares, more or less, and being all the land comprised and described in certificate of title No 37C/668, South Auckland Registry:
-- (o) containing 0.4047 hectares, more or less, and being all the land comprised and described in certificate of title, Volume 575, folio 24, Auckland Registry:
+- (n) containing 13.0196 hectares, more or less, and being all the land comprised and described in record of title No 37C/668, South Auckland Registry:
+- (o) containing 0.4047 hectares, more or less, and being all the land comprised and described in record of title, Volume 575, folio 24, Auckland Registry:
 - (p) all that land being landing reserve (*Gazette*, 1902, at page 1909) and Part Allotment 181, Te Puna Parish, situated in Block II, Tauranga Survey District.
 
 *Waimakariri Harbour lands:* All that land described in [Schedule 1](../../local/1946/8-waimakariri-harbour-act-1946.md#DLM52790) of the Waimakariri Harbour Act 1946.
 
 *Wairoa Harbour lands:* All that land—
 
-- (a) containing 18.24 hectares, more or less, and being all the lands comprised and described in certificate of title, Volume 30, folio 168, Hawke's Bay Registry:
+- (a) containing 18.24 hectares, more or less, and being all the lands comprised and described in record of title, Volume 30, folio 168, Hawke's Bay Registry:
 - (b) containing 23 acres 1 rood 37 perches, being river margins, and being Part Section 9, Block II, Clyde Survey District:
 - (c) being Section 1, Block V, Clyde Survey District:
 - (d) being Section 831, Borough of Wairoa, Township of Clyde:
@@ -407,57 +431,36 @@ Every person who commits an offence against this Act is liable,—
 
 *Wanganui Harbour lands:* All that land—
 
-- (a) containing 7.7 hectares, more or less, and being all the land comprised and described in certificate of title No 5D/124, Wellington Registry:
+- (a) containing 7.7 hectares, more or less, and being all the land comprised and described in record of title No 5D/124, Wellington Registry:
 - (b) described in [section 53](../1876/86-wanganui-harbour-and-river-conservators-board-act-1876.md#DLM131970) of the Wanganui Harbour and River Conservators Board Act 1876, and in the Schedule of that Act.
 
-*Whakatane Harbour lands:* All that land containing 4 055 square metres, more or less, and being part of the land comprised and described in certificate of title No 47B/472, South Auckland Registry.
+*Whakatane Harbour lands:* All that land containing 4 055 square metres, more or less, and being part of the land comprised and described in record of title No 47B/472, South Auckland Registry.
 
-*Whatipu Endowment:* All that land containing 384.4513 hectares, more or less, and being all the land comprised and described in certificate of title, Volume 945, folio 245, Auckland Registry.
+*Whatipu Endowment:* All that land containing 384.4513 hectares, more or less, and being all the land comprised and described in record of title, Volume 945, folio 245, Auckland Registry.
 
-**Notes**
+<details><summary>Amendment history</summary>
+
+- Schedule Part C: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Harbour Boards Dry Land Endowment Revesting Act 1991. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Harbour Boards Dry Land Endowment Revesting Act 1991 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
