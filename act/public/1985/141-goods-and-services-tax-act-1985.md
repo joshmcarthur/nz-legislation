@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 3 December 1985
 
@@ -181,7 +181,7 @@ provided that nothing in this definition shall apply to any insurance specified 
   - (i) an estate or interest in land:
   - (ii) a right that gives rise to an interest in land:
   - (iii) an option to acquire land or an estate or interest in land:
-  - (iv) a share in the share capital of a flat-owning or office-owning company, as defined in [section 121A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952:
+  - (iv) a share in the share capital of a flat or office owning company to which [subpart 6](../2017/30-land-transfer-act-2017.md#DLM6731274) of Part 3 of the Land Transfer Act 2017 applies:
 - (b) does not include—
   - (i) a mortgage:
   - (ii) a lease of a dwelling:
@@ -446,6 +446,7 @@ where—
 - Section 2(1) **input tax**: repealed, on 10 October 2000 (applying on 10 October 2000), by [section 82(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **land**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **land**: amended (with effect on 1 April 2011), on 2 November 2012, by [section 207(2)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 2(1) **land** paragraph (a)(iv): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) **land** paragraph (b)(iii): repealed (with effect on 1 April 2011), on 2 November 2012, by [section 207(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) **late payment penalty**: inserted, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(3)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) **licence to occupy**: inserted, on 1 August 1990 (applying to supplies made on or after 1 August 1990), by [section 2(2)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM212698) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
@@ -690,7 +691,7 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 
 - (a) a life insurance contract or any other contract of insurance:
 - (b) *\[Repealed\]*
-- (c) a share in the share capital of a flat-owning or office-owning company (as defined in [section 121A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952):
+- (c) a share in the share capital of a flat or office owning company to which [subpart 6](../2017/30-land-transfer-act-2017.md#DLM6731274) of Part 3 of the Land Transfer Act 2017 applies:
 - (d) an interest in a retirement scheme.
 
 (3B) Despite subsection (2), a person who is a party to an arrangement that is a credit contract but is not a credit contract under [section 7](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212734) of the Credit Contracts and Consumer Finance Act 2003 may elect that the arrangement be treated under this section as not being a credit contract in relation to the person.
@@ -725,7 +726,7 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 - Section 3(2) **retirement scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(2) **superannuation scheme**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(3)(b): repealed, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by [section 284(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(3)(c): amended (with effect on 1 July 1994), on 25 November 2003, by [section 142](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232928) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 3(3)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 3(3)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 3(3B): inserted (with effect on 1 April 2005), on 3 April 2006, by [section 284(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(3C): inserted (with effect on 1 April 2005), on 3 April 2006, by [section 284(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370719) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -1788,7 +1789,7 @@ amounts received from residents − prizes paid to residents.
   - (ii) a fishing ship outside, or going outside, New Zealand fisheries waters; or
   - (iib) a ship, other than a pleasure craft, carrying consumable stores to a foreign-going ship or to a fishing ship that meets the requirements in subparagraph (ii); or
   - (iii) a foreign-going ship; or
-  - (iv) a pleasure craft that is a temporary import within the meaning of [section 136](../2018/4-customs-and-excise-act-2018.md#DLM7039204) of the Customs and Excise Act 2018 going to a destination outside New Zealand fisheries waters; or
+  - (iv) a pleasure craft that is a temporary import within the meaning of [section 136](../2018/4-customs-and-excise-act-2018.md#DLM7039403) of the Customs and Excise Act 2018 going to a destination outside New Zealand fisheries waters; or
 - (m) the supply to a registered person of a taxable activity, or part of a taxable activity, that is a going concern at the time of the supply, if—
   - (i) the supplier and the recipient agree that the supply is the supply of a going concern, and their agreement is recorded in a document; and
   - (ii) the supplier and the recipient intend that the supply is of a taxable activity, or part of a taxable activity, that is capable of being carried on as a going concern by the recipient; or
@@ -7620,6 +7621,8 @@ Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 396–402](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175855)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
