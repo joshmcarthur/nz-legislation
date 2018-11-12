@@ -10,9 +10,17 @@ gazetted: "2008-08-07"
 
 # Lawyers and Conveyancers Act (Conveyancing Practitioners: Conduct and Client Care) Rules 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/244-lawyers-and-conveyancers-act-conveyancing-practitioners-conduct-and-client-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/244-lawyers-and-conveyancers-act-conveyancing-practitioners-conduct-and-client-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/244-lawyers-and-conveyancers-act-conveyancing-practitioners-conduct-and-client-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/244/en/2008-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/244-lawyers-and-conveyancers-act-conveyancing-practitioners-conduct-and-client-care.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/244-lawyers-and-conveyancers-act-conveyancing-practitioners-conduct-and-client-care.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/244-lawyers-and-conveyancers-act-conveyancing-practitioners-conduct-and-client-care.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/244/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122), [95](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366123), and [99](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366127) of the Lawyers and Conveyancers Act 2006, the New Zealand Society of Conveyancers, with the approval of the Minister of Justice and after consultation in accordance with [section 100](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366128) of that Act, makes the following rules.
+**Version as at:** 12 November 2018
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Ministry of Justice.
+
+Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122), [95](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366123), and [99](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366127) of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), the New Zealand Society of Conveyancers, with the approval of the Minister of Justice and after consultation in accordance with [section 100](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366128) of that Act, makes the following rules.
 
 **Rules**
 
@@ -115,17 +123,29 @@ A conveyancing practitioner must ensure that written records are kept of all of 
 
 - (a) confirming verbal instructions in writing:
 - (b) keeping written records of all dialogue, phone conversations, inquiries, correspondence (including emails), and other exchanges arising in the context of each transaction:
-- (c) complying with all obligations under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) concerning electronic registration.
+- (c) complying with all obligations under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) concerning electronic registration.
+
+<details><summary>Amendment history</summary>
+
+- Rule 8(c): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1445843"></a>
 
 #### 9 Certification
 
-(1) Every conveyancing practitioner must take all reasonable steps to ensure that any certificate given by him or her under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is correct and complies with all relevant statutory requirements.
+(1) Every conveyancing practitioner must take all reasonable steps to ensure that any certificate given by him or her under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) is correct and complies with all relevant statutory requirements.
 
 (2) If a conveyancing practitioner subsequently discovers that a certificate given by the conveyancing practitioner was or has become inaccurate or incomplete to a material extent, he or she must immediately take reasonable steps to correct the certificate.
 
 (3) No conveyancing practitioner may allow any other person to use his or her digital certificate or its associated password.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9(1): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1445844"></a>
 
@@ -595,16 +615,24 @@ Lester Dempster,<br>President.
 
 Kim Matheson,<br>Councillor.
 
-<a id="DLM1445894"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 August 2008, are the rules for conveyancing practitioners relating to the conduct of conveyancing practitioners and the obligations conveyancing practitioners owe to their clients.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 August 2008.
 
-These rules are administered by the  Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Lawyers and Conveyancers Act (Conveyancing Practitioners: Conduct and Client Care) Rules 2008 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2018 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
