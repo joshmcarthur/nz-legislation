@@ -9,9 +9,9 @@ assent: "1949-10-10"
 
 # Forests Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 12 November 2018
 
 **Assent:** 11 October 1949
 
@@ -1663,38 +1663,38 @@ the beech coupe size provisions in a sustainable forest management plan, and tha
 
 <a id="DLM256647"></a>
 
-#### 67K Sustainable forest management plan to be recorded against certificate of title
+#### 67K Sustainable forest management plan to be recorded against record of title
 
-(1) Every owner of land specified in a sustainable forest management plan shall, as soon as practicable after the plan has been approved, request the appropriate District Land Registrar to record the plan in accordance with this section.
+(1) Every owner of land specified in a sustainable forest management plan shall, as soon as practicable after the plan has been approved, request the Registrar-General of Land to record the plan in accordance with this section.
 
-(2) The District Land Registrar for the land registration district in which the land concerned is situated shall, at the request of the owner, enter in the appropriate folium of the register relating to the land a notification of the plan.
+(2) The Registrar-General of Land must, at the request of the owner, note the plan in the register.
 
-(3) Where no certificate of title for the land has been issued, the District Land Registrar shall constitute a notification of the plan a separate folium of the register.
+(3) If no record of title for the land has been issued, the Registrar-General of Land must create a record of title for the plan.
 
-(4) No sustainable forest management plan shall be received for notification as a separate folium of the register unless there is endorsed thereon a certificate by a licensed cadastral surveyor to the effect that the land specified in that plan is within the boundaries of a parcel of land identified on a plan lodged in the office of the Chief Surveyor or District Land Registrar for the district in which the land is situated.
+(4) No sustainable forest management plan may be received for the issue of a record of title under subsection (3) unless it has endorsed on it a certificate by a licensed cadastral surveyor certifying that the land specified in that plan is within the boundaries of a parcel of land identified on a plan lodged with the Surveyor-General or the Registrar-General of Land.
 
 (5) Where the land concerned is Maori land (as defined in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993) and that land is not within the boundaries of a parcel of land identified on a plan lodged in terms of subsection (4), the owner shall request the appropriate District Registrar of the Maori Land Court to enter on the memorial schedule of the Title Binder relating to the land a notification of the sustainable forest management plan; and the Registrar shall make the entry on that schedule accordingly and that entry shall be sufficient compliance with the requirements of this section.
 
-(6) Notwithstanding any rule of law or equity to the contrary, every sustainable forest management plan shall run with and bind the land specified in the plan and shall be deemed to be an interest in land for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(6) Notwithstanding any rule of law or equity to the contrary, every sustainable forest management plan shall run with and bind the land specified in the plan and shall be deemed to be an interest in land for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(7) Where any of the land to which the plan relates comprises part of land in a certificate or instrument of title, the owner may, instead of complying with [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, indicate the boundaries of the land by reference to a diagram or an aerial photograph.
+(7) Where any of the land to which the plan relates comprises part of land in a record or instrument of title, the owner may, instead of complying with [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017, indicate the boundaries of the land by reference to a diagram or an aerial photograph.
 
-(8) No action shall lie against the Crown under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 in respect of any such boundary not defined in accordance with the said [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(8) No action shall lie against the Crown under [subpart 3](../2017/30-land-transfer-act-2017.md#DLM6731188) of Part 2 of the Land Transfer Act 2017 in respect of any such boundary not defined in accordance with [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of that Act.
 
-(9) The owner may at any time, in accordance with [section 167(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and in accordance with the regulations for the time being in force in that behalf, deposit a plan which shall—
+(9) The owner may at any time, in accordance with [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017 and in accordance with the regulations for the time being in force in that behalf, deposit a plan which shall—
 
 - (a) define such area or areas as may be mutually agreed upon by the Secretary and the owner; and
 - (b) for all purposes supersede the diagram or aerial photograph or relevant part of the diagram or aerial photograph; and
 - (c) when deposited, be deemed to be incorporated in the interest in land comprising the plan.
 
-(10) On the deposit of such plan, the District Land Registrar shall, if necessary, amend the description of the parcels included in the plan and shall endorse on any relevant certificate of title, lease, licence, or profit a memorial to the effect that the boundaries or such of the boundaries as are defined, have been surveyed.
+(10) On the deposit of such plan, the Registrar-General of Land shall, if necessary, amend the description of the parcels included in the plan and shall endorse on any relevant record of title, lease, licence, or profit a memorial to the effect that the boundaries or such of the boundaries as are defined, have been surveyed.
 
 (11) Where—
 
 - (a) the Secretary and an owner agree to vary or cancel any notification of a plan under this section; or
 - (b) pursuant to [section 67I](#DLM256642), the Secretary (with or without the agreement of the owner) amends or renews a sustainable forest management plan,—
 
-the Secretary may issue a certificate to the appropriate District Land Registrar or District Registrar of the Maori Land Court, as the case may require, stating the effect of the agreement or amendment or renewal; and, upon receipt of the certificate, the appropriate District Land Registrar or District Registrar shall—
+the Secretary may issue a certificate to the Registrar-General of Land or the appropriate District Registrar of the Maori Land Court, as the case may require, stating the effect of the agreement or amendment or renewal; and, upon receipt of the certificate, the Registrar-General of Land or the appropriate District Registrar must—
 
 - (c) record the certificate in accordance with this section as if it were a plan; and
 - (d) vary or cancel the notification to the extent necessary to give effect to the agreement or amendment or renewal stated in the certificate.
@@ -1702,14 +1702,23 @@ the Secretary may issue a certificate to the appropriate District Land Registrar
 <details><summary>Amendment history</summary>
 
 - Section 67K: inserted, on 1 July 1993, by [section 3](../1993/7-forests-amendment-act-1993.md#DLM293067) of the Forests Amendment Act 1993 (1993 No 7).
+- Section 67K heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67K(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 67K(1): amended, on 20 May 2004, by [section 13(a)](../2004/49-forests-amendment-act-2004.md#DLM294819) of the Forests Amendment Act 2004 (2004 No 49).
-- Section 67K(4): amended, on 20 May 2004, by [section 13(b)](../2004/49-forests-amendment-act-2004.md#DLM294819) of the Forests Amendment Act 2004 (2004 No 49).
-- Section 67K(4): amended, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 67K(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67K(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67K(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 67K(5): amended, on 30 March 1995, by section 5(1)(a) of the Forests Amendment Act 1995 (1995 No 10).
 - Section 67K(5): amended, on 30 March 1995, by section 5(1)(b) of the Forests Amendment Act 1995 (1995 No 10).
 - Section 67K(5): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 67K(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 67K(6): amended, on 20 May 2004, by [section 13(c)](../2004/49-forests-amendment-act-2004.md#DLM294819) of the Forests Amendment Act 2004 (2004 No 49).
+- Section 67K(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67K(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67K(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67K(10): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 67K(11): inserted, on 30 March 1995, by section 5(2) of the Forests Amendment Act 1995 (1995 No 10).
+- Section 67K(11): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2157,47 +2166,58 @@ Nothing in [sections 316 to 318](../2007/91-property-law-act-2007.md#DLM969553) 
 
 #### 67ZD Registrar-General of Land to register forest sink covenants
 
-(1) A landowner who has entered into a forest sink covenant must, within 180 days of that covenant being agreed, submit that covenant to the Registrar-General of Land for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(1) A landowner who has entered into a forest sink covenant must, within 180 days of that covenant being agreed, submit that covenant to the Registrar-General of Land for registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(2) If a forest sink covenant relates to land for which no computer freehold register has been created, the Registrar-General of Land must create a computer interest register for the covenant if—
+(2) If a forest sink covenant relates to land for which no record of title has been created, the Registrar-General of Land must—
 
-- (a) there is endorsed on the register a certificate by a licensed cadastral surveyor to the effect that the land to which the covenant relates is within the boundaries of an identified parcel of land; and
-- (b) the Registrar-General of Land is satisfied that the certificate is correct.
+- (a) create a record of title for the covenant if—
+  - (i) a licensed cadastral surveyor has certified that the land to which the covenant relates is within the boundaries of an identified parcel of land; and
+  - (ii) the Registrar-General of Land is satisfied that the certificate is correct; and
+- (b) record the certificate of the licensed cadastral surveyor on the record of title issued for the covenant.
 
 (3) If a forest sink covenant relates to Maori land (within the meaning of [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993) for which no computer freehold register or provisional register has been created, the Registrar of the Maori Land Court must enter on the memorial schedule of the Title Binder relating to the Maori land a notification of the forest sink covenant.
 
-(4) If, in respect of a forest sink covenant, the Registrar-General of Land receives a submission under subsection (1) or a notice from the Minister under [section 67ZG](#DLM257132), the Registrar-General of Land must enter in the computer register for the district in which the affected land is located notification of—
+(4) If, in respect of a forest sink covenant, the Registrar-General of Land receives a submission under subsection (1) or a notice from the Minister under [section 67ZG](#DLM257132), the Registrar-General of Land must enter in the record of title notification of—
 
 - (a) that forest sink covenant; or
 - (b) the variation, cancellation, or termination of that forest sink covenant.
 
-(5) For the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), a forest sink covenant, or an agreement to vary a forest sink covenant, is an instrument that—
+(5) For the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), a forest sink covenant, or an agreement to vary a forest sink covenant, is an instrument that—
 
 - (a) may be registered; and
 - (b) if registered, creates an interest in land that runs with that land.
 
-(6) If a forest sink covenant is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and any provision of that covenant has terminated, or has been varied or cancelled by an agreement,—
+(6) If a forest sink covenant is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and any provision of that covenant has terminated, or has been varied or cancelled by an agreement,—
 
-- (a) the Registrar-General of Land must, if satisfied that the provision has terminated, or has been varied or cancelled, make an entry in the computer register noting that the provision has terminated, or has been varied or cancelled; and
+- (a) the Registrar-General of Land must, if satisfied that the provision has terminated, or has been varied or cancelled, make an entry on the record of title noting that the provision has terminated, or has been varied or cancelled; and
 - (b) the forest sink covenant takes effect as varied or ceases to have effect (as the case may be).
 
 (7) The landowner must provide the Registrar-General of Land with—
 
 - (a) a diagram or an aerial photo that shows the boundaries of the land to which the forest sink covenant applies; and
-- (b) if required by the Registrar-General of Land, a deposit plan.
+- (b) if required by the Registrar-General of Land, a plan capable of deposit under [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
 
-(8) A landowner subject to a registered forest sink covenant may, at any time, deposit a plan in accordance with [section 167(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and any relevant regulations that,—
+(8) A landowner subject to a registered forest sink covenant may, at any time, deposit a plan in accordance with [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017 and any relevant regulations that,—
 
 - (a) with the agreement of the Minister, redefines the boundaries of the land subject to the covenant; and
 - (b) supercedes any previously submitted diagram or aerial photograph, or any part of any previously submitted diagram or aerial photograph.
 
-(9) If a plan is deposited under [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 with respect to a forest sink covenant, the Registrar-General of Land must, if necessary, endorse, on any relevant computer register, a memorial that indicates that the boundaries of the land subject to the covenant, as defined, have been surveyed.
+(9) If a plan is deposited under [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017 with respect to a forest sink covenant, the Registrar-General of Land must, if necessary, endorse, on any relevant record of title, a memorial that indicates that the boundaries of the land subject to the covenant, as defined, have been surveyed.
 
 (10) A forest sink covenant may not be treated as a subdivision of land for the purposes of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
 <details><summary>Amendment history</summary>
 
 - Section 67ZD: inserted, on 14 November 2006, by [section 31(4)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390495) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67ZD(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67ZD(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67ZD(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67ZD(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67ZD(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67ZD(6)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67ZD(7)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67ZD(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67ZD(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2205,7 +2225,7 @@ Nothing in [sections 316 to 318](../2007/91-property-law-act-2007.md#DLM969553) 
 
 #### 67ZE The Crown may register charges with respect to land subject to forest sink covenants in certain circumstances
 
-(1) The Minister may register a charge under the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) against land subject to a forest sink covenant if—
+(1) The Minister may register a charge under [subpart 5](../2017/30-land-transfer-act-2017.md#DLM6731268) of Part 3 of the Land Transfer Act 2017 against land subject to a forest sink covenant if—
 
 - (a) liabilities are owed to the Crown by an owner of a landholding arising from the emission of greenhouse gases in relation to the forest sink on that land:
 - (b) penalties are imposed for breaches by an owner of a landholding of the harvesting restrictions in relation to the forest sink on that land:
@@ -2221,7 +2241,7 @@ Nothing in [sections 316 to 318](../2007/91-property-law-act-2007.md#DLM969553) 
 
 (3) If the owner of a landholding pays the statutory debt (including any deemed increase) or the Crown releases the owner of the landholding from the obligation to pay the debt, the Minister must release the relevant charge on the land (if any).
 
-(4) For the purposes of this section, a charge that is registered by the Minister under the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) against land subject to a forest sink covenant—
+(4) For the purposes of this section, a charge that is registered by the Minister under [subpart 5](../2017/30-land-transfer-act-2017.md#DLM6731268) of Part 3 of the Land Transfer Act 2017 against land subject to a forest sink covenant—
 
 - (a) has priority over any subsequently registered mortgages, charges, and encumbrances with respect to that land; but
 - (b) does not have priority over any prior registered mortgages, charges, and encumbrances with respect to that land.
@@ -2229,6 +2249,8 @@ Nothing in [sections 316 to 318](../2007/91-property-law-act-2007.md#DLM969553) 
 <details><summary>Amendment history</summary>
 
 - Section 67ZE: inserted, on 14 November 2006, by [section 31(4)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390495) of the Climate Change Response Amendment Act 2006 (2006 No 59).
+- Section 67ZE(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67ZE(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2991,17 +3013,25 @@ The plan shall specify—
 
 see section 2
 
+<a id="LMS78390"></a>
+
 #### 1 Title
 
 (1) This Act is the [Forests Amendment Act 2004](../2004/49-forests-amendment-act-2004.md#DLM294391).
 
 (2) In this Act, the Forests Act 1949 is called “the principal Act”.
 
+<a id="LMS78391"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS78410"></a>
+
 ## Part 2 Miscellaneous provisions
+
+<a id="LMS78392"></a>
 
 #### 19 Compensation
 
@@ -3013,6 +3043,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (2) This section is subject to section 20.
 
+<a id="LMS78394"></a>
+
 #### 20 Power to specify criteria and method of assessment in relation to payment of assistance
 
 (1) The Governor-General may, by Order in Council, specify the criteria and methods of assessment that must be applied by the Crown in determining any claim for financial losses suffered in relation to a specified contract as a direct result of the enactment of section 4.
@@ -3022,6 +3054,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 - (a) relates to the export of indigenous timber harvested from specified Maori land; and
 - (b) was entered into before 13 July 1999, being the date on which this Act was introduced as a Bill into the House of Representatives.
 
+<a id="LMS78396"></a>
+
 #### 21 Power to specify payment of money in relation to conservation covenant not gross income of recipient
 
 (1) The Governor-General may, by Order in Council, made in accordance with a recommendation of the Minister of Finance, specify that a payment of money made in consideration of the entering into of a conservation covenant over specified Maori land is not gross income of the recipient.
@@ -3029,6 +3063,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 (2) An Order in Council under this section may relate to a payment of money that is made in any income year, beginning with the 2002–03 income year.
 
 (3) In this section **gross income** has the same meaning as in section BD 1 of the Income Tax Act 1994.
+
+<a id="LMS78409"></a>
 
 #### 22 Certain payments of money under deed of settlement relating to Waitutu Block not assessable income or gross income
 
@@ -3071,6 +3107,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Forests Amendment Act 2015](../2015/12-forests-amendment-act-2015.md#DLM6402600) (2015 No 12)
@@ -3100,8 +3138,6 @@ Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-pub
 [Forests Amendment Act 2004](../2004/49-forests-amendment-act-2004.md#DLM294391) (2004 No 49)
 
 Biosecurity Amendment Act 2003 (2003 No 38): [section 28](../2003/38-biosecurity-amendment-act-2003.md#DLM199762)
-
-Cadastral Survey Act 2002 (2002 No 12): [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638)
 
 Ministry of Agriculture and Forestry (Restructuring) Act 1998 (1998 No 106): [section 9(1), (2)](../1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md#DLM433428)
 
