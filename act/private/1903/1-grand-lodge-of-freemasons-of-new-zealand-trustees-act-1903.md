@@ -9,9 +9,13 @@ assent: "1903-08-29"
 
 # Grand Lodge of Freemasons of New Zealand Trustees Act 1903
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1903/1-grand-lodge-of-freemasons-of-new-zealand-trustees-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1903/1-grand-lodge-of-freemasons-of-new-zealand-trustees-act-1903.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1903/1-grand-lodge-of-freemasons-of-new-zealand-trustees-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/private/1903/1/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1903/1-grand-lodge-of-freemasons-of-new-zealand-trustees-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1903/1-grand-lodge-of-freemasons-of-new-zealand-trustees-act-1903.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1903/1-grand-lodge-of-freemasons-of-new-zealand-trustees-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/private/1903/1/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 **Assent:** 29 August 1903
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 An Act to provide for the Holding of Real and Personal Property by Trustees on behalf of the Grand Lodge of Antient Free and Accepted Masons of New Zealand and Lodges subject to such Grand Lodge, and to provide for the Succession of Title thereto.
 
@@ -21,11 +25,9 @@ An Act to provide for the Holding of Real and Personal Property by Trustees on b
 
 <details><summary>Amendment history</summary>
 
-- The Preamble was repealed, as from 19 November 1907, by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
+- The Preamble was repealed, as from 19 November 1907, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1907/40-statutes-repeal-act-1907.md) Statutes Repeal Act 1907 (1907 No 40).
 
 </details>
-
-BE IT THEREFORE ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
 <a id="DLM92374"></a>
 
@@ -37,7 +39,7 @@ The Short Title of this Act is The Grand Lodge of Freemasons of New Zealand Trus
 
 #### 2 Interpretation
 
-In the interpretation of this Act the following terms shall have the meanings hereinafter respectively assigned to them, unless inconsistent with the subject or context: —
+In the interpretation of this Act the following terms shall have the meanings hereinafter respectively assigned to them, unless inconsistent with the subject or context:
 
 **Grand Lodge** means the Grand Lodge of Antient Free and Accepted Masons of New Zealand
 
@@ -95,7 +97,13 @@ The authorised representative for the time being of the Grand Lodge shall keep o
 
 #### 9 Legal estate to pass to new trustees without conveyance
 
-On the insertion as aforesaid in the said Register of Trustees of the name or names of any new trustee or trustees of any such lands not under the operation of the Land Transfer Act held subject to the provisions of this Act, the estate in such lands of the trustee or trustees in whose place such new trustee or trustees shall be appointed shall forthwith vest in such new trustee or trustees, solely or jointly as the case may be with the old continuing trustee or trustees (if any), for the same estate and interest as the former trustee or trustees had therein, and subject to the same trusts, without any conveyance or assignment whatsoever; and on the insertion as aforesaid in the said Register of Trustees of the name or names of any new trustee or trustees of lands under the operation of the said Land Transfer Act held as aforesaid, such new trustee or trustees, together with the former or continuing trustees (if any), shall be deemed the proprietor or proprietors thereof within the meaning of the said Land Transfer Act, as if the name or names of such new trustee or trustees appeared or was or were entered as such proprietor or proprietors in the register-book kept under the provisions of such Land Transfer Act, and as if a certificate of title had been duly issued to him or them, solely or jointly as the case may be with the former continuing proprietor or proprietors (if any), for all the same estate and interest as the former proprietor or proprietors had therein, and subject to the same trusts, without any transfer being made for the purpose; and as to lands under the operation of the Land Transfer Act, the trustees for the time being thereof registered aforesaid in the said Register of Trustees shall be deemed the proprietors thereof within the meaning of the same Act, as if the names of such trustees appeared or were entered as such proprietors in such register-book, and as if certificates of title had been duly issued to them, but subject to the provisions of this Act, and to any then subsisting mortgage, lien, encumbrance, or lease.
+On the insertion as aforesaid in the said Register of Trustees of the name or names of any new trustee or trustees of any such lands not under the operation of the Land Transfer Act held subject to the provisions of this Act, the estate in such lands of the trustee or trustees in whose place such new trustee or trustees shall be appointed shall forthwith vest in such new trustee or trustees, solely or jointly as the case may be with the old continuing trustee or trustees (if any), for the same estate and interest as the former trustee or trustees had therein, and subject to the same trusts, without any conveyance or assignment whatsoever; and on the insertion as aforesaid in the said Register of Trustees of the name or names of any new trustee or trustees of lands under the operation of the said Land Transfer Act held as aforesaid, such new trustee or trustees, together with the former or continuing trustees (if any), shall be deemed the owner or owners thereof within the meaning of the said Land Transfer Act, as if the name or names of such new trustee or trustees appeared or was or were entered as such owner or owners in the register-book kept under the provisions of such Land Transfer Act, and as if a record of title had been duly issued to him or them, solely or jointly as the case may be with the former continuing owner or owners (if any), for all the same estate and interest as the former owner or owners had therein, and subject to the same trusts, without any transfer being made for the purpose; and as to lands under the operation of the Land Transfer Act, the trustees for the time being thereof registered aforesaid in the said Register of Trustees shall be deemed the owners thereof within the meaning of the same Act, as if the names of such trustees appeared or were entered as such owners in such register-book, and as if records of title had been duly issued to them, but subject to the provisions of this Act, and to any then subsisting mortgage, lien, encumbrance, or lease.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM92395"></a>
 
@@ -107,19 +115,45 @@ On the insertion as aforesaid in the said Register of Trustees of the name or na
 
 #### 11 Production of Register sufficient evidence
 
-A book purporting to be the Register of Trustees hereinbefore referred to shall, on production thereof by the authorised representative for the time being, or the acting authorised representative for the time being, or by any person appointed for that purpose by either of such persons in writing, be received and taken in all legal proceedings and on all occasions whatsoever as sufficient evidence (except in case of fraud or collusion) for and against not only the immediate parties but for and against third persons, purchasers, and all others whom it may concern as to who are or were the trustees of such lands, property, or funds, and also of the vacancies which occurred in the trusteeship, and of the appointment of new trustees to supply such vacancies, and of the date of the insertion of their names as aforesaid in such Register of Trustees, and of their consent to act, and of all other matters recorded therein in pursuance of section [four](#DLM92389) hereof, and judicial notice shall be taken of such book and of the signatures of the authorised representative therein; and any extract purporting to be an extract from such Register of Trustees, and certified under the hand of such authorised representative or acting authorised representative for the time being as aforesaid, and bearing what purports to be the seal of Grand Lodge, shall be received and taken in all legal proceedings and in all dealings with Masonic lands before any District Land Registrar, and on all occasions whatsoever, as sufficient evidence of the several extracted matters comprised in such extract so far as the same may relate to any particular Masonic land, property, or funds without the production of such Register of Trustees, and judicial notice shall be taken of the signature of the authorised representative or acting authorised representative to every such extract, and of such seal of Grand Lodge: And in case of the decease, illness, absence, or temporary incapacity of such authorised representative as aforesaid, some other person may be appointed by the Grand Master for the time being of Grand Lodge to act in the place of such authorised representative, but not for a longer period than the next annual meeting of Grand Lodge, and such other person shall be designated the “acting authorised representative of Grand Lodge”; and such acting authorised representative during the time for which he shall be so appointed shall have, perform, and execute all the powers, authorities, and duties of such authorised representative, and shall underneath his signature in the columns of the said Register of Trustees insert the word “Acting,” and shall underneath his signature to any extract to be made by him from such Register of Trustees insert the words “Acting Authorised Representative of Grand Lodge”; and a copy of the New Zealand Gazette containing a notification by the Grand Master for the time being of Grand Lodge of the appointment of such authorised representative or of such acting authorised representative as aforesaid, shall be sufficient evidence of the due appointment of such authorised representative and acting authorised representative respectively.
+A book purporting to be the Register of Trustees hereinbefore referred to shall, on production thereof by the authorised representative for the time being, or the acting authorised representative for the time being, or by any person appointed for that purpose by either of such persons in writing, be received and taken in all legal proceedings and on all occasions whatsoever as sufficient evidence (except in case of fraud or collusion) for and against not only the immediate parties but for and against third persons, purchasers, and all others whom it may concern as to who are or were the trustees of such lands, property, or funds, and also of the vacancies which occurred in the trusteeship, and of the appointment of new trustees to supply such vacancies, and of the date of the insertion of their names as aforesaid in such Register of Trustees, and of their consent to act, and of all other matters recorded therein in pursuance of [section 4](#DLM92389) hereof, and judicial notice shall be taken of such book and of the signatures of the authorised representative therein; and any extract purporting to be an extract from such Register of Trustees, and certified under the hand of such authorised representative or acting authorised representative for the time being as aforesaid, and bearing what purports to be the seal of Grand Lodge, shall be received and taken in all legal proceedings and in all dealings with Masonic lands before the Registrar-General of Land, and on all occasions whatsoever, as sufficient evidence of the several extracted matters comprised in such extract so far as the same may relate to any particular Masonic land, property, or funds without the production of such Register of Trustees, and judicial notice shall be taken of the signature of the authorised representative or acting authorised representative to every such extract, and of such seal of Grand Lodge: And in case of the decease, illness, absence, or temporary incapacity of such authorised representative as aforesaid, some other person may be appointed by the Grand Master for the time being of Grand Lodge to act in the place of such authorised representative, but not for a longer period than the next annual meeting of Grand Lodge, and such other person shall be designated the “acting authorised representative of Grand Lodge”; and such acting authorised representative during the time for which he shall be so appointed shall have, perform, and execute all the powers, authorities, and duties of such authorised representative, and shall underneath his signature in the columns of the said Register of Trustees insert the word “Acting,” and shall underneath his signature to any extract to be made by him from such Register of Trustees insert the words “Acting Authorised Representative of Grand Lodge”; and a copy of the New Zealand Gazette containing a notification by the Grand Master for the time being of Grand Lodge of the appointment of such authorised representative or of such acting authorised representative as aforesaid, shall be sufficient evidence of the due appointment of such authorised representative and acting authorised representative respectively.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM92397"></a>
 
-## Schedule The Grand Lodge of Freemasons Register of Trustees for New Zealand.
+## Schedule The Grand Lodge of Freemasons Register of Trustees for New Zealand
 
-Folio 1. \[*Words of description, such as* “Ulster Lodge-room, Adelaide Road, Wellington”, *comprised in conveyance*\] registered in the Deeds Registration Office at as Number . \[*If under the Land Transfer Act*, “comprised in certificate of title entered in Register-book, Vol , folio”.\]
+Folio 1. \[*Words of description, such as* “Ulster Lodge-room, Adelaide Road, Wellington”, *comprised in conveyance*\] registered in the Deeds Registration Office at as Number . \[*If under the Land Transfer Act*, “comprised in record of title entered in Register-book, Vol , folio”.\]
 
-| Number of Trustees \[*State number*\]:<br>Name of Trustee. | Address and Occupation of Trustee. | Date of Appointment of New Trustee. | Date of Insertion of Name of New Trustee herein. | Signature of Authorised Representative. | How Vacancy occurred in Trust, such as Death or the like. | Signature of Authorised Representative. |
+| **Number of Trustees** \[*State number*\]:<br>**Name of Trustee.** | **Address and Occupation of Trustee.** | **Date of Appointment of New Trustee.** | **Date of Insertion of Name of New Trustee herein.** | **Signature of Authorised Representative.** | **How Vacancy occurred in Trust, such as Death or the like.** | **Signature of Authorised Representative.** |
 | --- | --- | --- | --- | --- | --- | --- |
-| A B \_\_\_\_ | Grey Street, Wellington | \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | Deceased | \_\_\_\_ |
-| C D \_\_\_\_ | Ditto \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | Incapacitated | \_\_\_\_ |
-| E F \_\_\_\_ | ‥ \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | Refusal to act | \_\_\_\_ |
-| G H \_\_\_\_ | ‥ \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | Resignation | \_\_\_\_ |
-| I J \_\_\_\_ | ‥ \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | Withdrawal from Grand Lodge | \_\_\_\_ |
-| K L \_\_\_\_ | ‥ \_\_\_\_ | Jan 31, 1903 | Feb 1, 1903 | \_\_\_\_ | \_\_\_\_ | \_\_\_\_ |
+| A B | Grey Street, Wellington |  |  |  | Deceased |  |
+| C D | Ditto |  |  |  | Incapacitated |  |
+| E F |  |  |  |  | Refusal to act |  |
+| G H |  |  |  |  | Resignation |  |
+| I J |  |  |  |  | Withdrawal from Grand Lodge |  |
+| K L |  | 31 Jan 1903 | 1 Feb 1903 |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Grand Lodge of Freemasons of New Zealand Trustees Act 1903 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
