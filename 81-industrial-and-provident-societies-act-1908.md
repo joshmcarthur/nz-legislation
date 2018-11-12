@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 4 August 1908
 
@@ -176,9 +176,9 @@ With respect to the registry of societies the following provisions shall have ef
 
 - Section 5(b): amended, on 20 September 2007, by [section 4](../2007/65-industrial-and-provident-societies-amendment-act-2007.md#DLM968364) of the Industrial and Provident Societies Amendment Act 2007 (2007 No 65).
 - Paragraph (b) was amended, as from 16 October 1957, by section 7(2)(a) Industrial and Provident Societies Amendment Act 1957 by substituting the figure “3” for the figure “2”.
-- Paragraph (c) was substituted, as from 22 October 1952, by [section 2](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266525) Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
+- Paragraph (c) was substituted, as from 22 October 1952, by section 2 Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
 - Paragraph (ca) was inserted, as from 14 October 1981, by section 2 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
-- Paragraph (d) was substituted , as from 22 October 1952, by [section 3](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266526) Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
+- Paragraph (d) was substituted , as from 22 October 1952, by section 3 Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
 - Paragraph (e) was substituted, as from 1 July 1994, by [section 2](../1994/39-industrial-and-provident-societies-amendment-act-1994.md#DLM331817) Industrial and Provident Societies Amendment Act 1994 (1994 No 39).
 - Paragraphs (f) and (g) were repealed, as from 14 October 1981, by section 7 Industrial and Provident Societies Amendment Act 1981 (1981 No 42).
 
@@ -571,10 +571,10 @@ Registered societies shall be entitled to the following privileges:
 - Paragraph (e) proviso was amended, as from 23 December 1977, by section 2(2) Industrial and Provident Societies Amendment Act 1977 (1977 No 155) by substituting the words “the amount specified by or under section 2(1) of the Industrial and Provident Societies Amendment Act 1923” for the expression “$2,000”.
 - Paragraph (e) proviso was amended, as from 22 October 2003, by [section 4(1)(a)](../2003/78-industrial-and-provident-societies-amendment-act-2003.md#DLM217097) Industrial and Provident Societies Amendment Act 2003 (2003 No 78) by substituting the words “section 4(2) of the principal Act” for the words “section 2(1) of the Industrial and Provident Societies Amendment Act 1923”.
 - Paragraph (e) was amended, as from 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) Relationships (Statutory References) Act 2005 (2005 No 3) by inserting the words “civil union partner, de facto partner,” after the word “wife,”.
-- Paragraph (f) was amended, as from 22 October 1952, by [section 5(c)](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266528) Industrial and Provident Societies Amendment Act 1952 (1952 No 45) by omitting the words “intestate and” as indicated by the first set of points of omission.
+- Paragraph (f) was amended, as from 22 October 1952, by section 5(c) Industrial and Provident Societies Amendment Act 1952 (1952 No 45) by omitting the words “intestate and” as indicated by the first set of points of omission.
 - Paragraph (f) was amended, as from 3 November 1964, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/24-administration-amendment-act-1964.md) Administration Amendment Act 1964 (1964 No 24) by omitting the words “or payable” as indicated by the second set of points of omission..
 - Paragraph (f) was amended, as from 18 November 1964, by section 2(1)(b) Industrial and Provident Societies Amendment Act 1964 by substituting the expression “$600” for the expression “$400”. This paragraph was further amended, as from 23 November 1967, by section 2(1)(a) Industrial and Provident Societies Amendment Act 1967 by substituting the expression “$1,000” for the expression “$600”.
-- Paragraph (f) was amended, as from 22 October 1952, by [section 5(d)](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266528) Industrial and Provident Societies Amendment Act 1952 (1952 No 45) by inserting the words “probate or”.
+- Paragraph (f) was amended, as from 22 October 1952, by section 5(d) Industrial and Provident Societies Amendment Act 1952 (1952 No 45) by inserting the words “probate or”.
 - In paragraph (h) the words “mentally defective person” were substituted for the word “lunatic”, as from 1 March 1912, pursuant to section 134 Mental Defectives Act 1911 (1911 No 6).
 - Paragraph (h) was further amended, as from 1 April 1970, by section 129(4) Mental Health Act 1969 (1969 No 16) by substituting the words “mentally disordered person” for the words “mentally defective person”.
 - Paragraph (j) was amended, as from 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) Age of Majority Act 1970 (1970 No 137) by substituting the expression “20” for the figure “21”.
@@ -598,7 +598,7 @@ With respect to the property and funds of registered societies the following pro
 - (e) in the rules or any schedules thereto may be set forth the forms of conveyance, surrender, mortgage, transfer, agreement, bond, or other instrument necessary for carrying the purposes of the society into effect:
 - (f) the profits of the society may be applied to any lawful purpose:
 - (g) a receipt under the hands of 3 members of the committee, countersigned by the secretary, in the [form numbered (2)](#DLM144685) in Schedule 3, or in any form specified by the rules of the society or any schedule thereto, for all money secured to the society by any mortgage or other assurance shall vacate the same, and vest the property therein comprised in the persons entitled to the equity of redemption of the same without reconveyance or resurrender:
-- (h) every society shall from time to time forward to the District Land Registrar of any district to which its operations extend a return setting forth the names of every member of the committee and of the secretary; and also notice in writing of the death, resignation, or removal of existing, and the appointment of new, members and secretary respectively; also a copy of the rules and of every amendment thereof. Every such return and notice shall be accompanied by a statutory declaration made by the secretary or a member of the committee stating that the declarant is the secretary or a member of the committee and verifying the statement contained in such return or notice. When any instrument is presented for registration affecting the land included in any mortgage or encumbrance registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and purports to be signed by 4 persons, 3 of whom appear to the District Land Registrar to be members of the committee and the other the secretary of the society at the time of the execution of such instrument, he shall register the same, and no person claiming under any such instrument shall be affected by notice, direct or constructive, that the persons signing the same were not such members or secretary respectively, nor that such instrument was executed in contravention of the rules of the society or the terms of the mortgage or encumbrance, and no claim on the assurance fund shall arise from the fact that such persons were not members of the committee or secretary respectively:
+- (h) every society shall from time to time forward to the Registrar-General of Land a return setting forth the names of every member of the committee and of the secretary; and also notice in writing of the death, resignation, or removal of existing, and the appointment of new, members and secretary respectively; also a copy of the rules and of every amendment thereof. Every such return and notice shall be accompanied by a statutory declaration made by the secretary or a member of the committee stating that the declarant is the secretary or a member of the committee and verifying the statement contained in such return or notice. When any instrument is presented for registration affecting the land included in any mortgage or encumbrance registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and purports to be signed by 4 persons, 3 of whom appear to the Registrar-General of Land to be members of the committee and the other the secretary of the society at the time of the execution of such instrument, he shall register the same, and no person claiming under any such instrument shall be affected by notice, direct or constructive, that the persons signing the same were not such members or secretary respectively, nor that such instrument was executed in contravention of the rules of the society or the terms of the mortgage or encumbrance, and no claim on the assurance fund shall arise from the fact that such persons were not members of the committee or secretary respectively:
 - (i) *\[Repealed\]*
 
 1877 No 11 s 11
@@ -608,7 +608,7 @@ With respect to the property and funds of registered societies the following pro
 - Paragraph (a)(ii) was substituted, as from 21 November 1973, by section 2 Industrial and Provident Societies Amendment Act 1973 (1973 No 68).
 - Paragraph (c) was substituted, as from 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 10(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Paragraph (h) was amended, as from 1 January 1953, by substituting the Land Transfer Act 1952 (1952 No 52) for the repealed Land Transfer Act 1908.
+- Section 10(h): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 10(i): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -649,7 +649,7 @@ With respect to the property and funds of registered societies the following pro
 
 (5) In this section and in [section 10B](#DLM144604)—
 
-**creditor** includes every person who has a claim that in the liquidation of a registered society would be admitted as a claim in accordance with [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 (as applied by [section 14](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266552) of the Industrial and Provident Societies Amendment Act 1952)
+**creditor** includes every person who has a claim that in the liquidation of a registered society would be admitted as a claim in accordance with [Part 16](../1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 (as applied by section 14 of the Industrial and Provident Societies Amendment Act 1952)
 
 **officer of the registered society who is in default** means any officer of the registered society who—
 
@@ -1044,7 +1044,7 @@ Where a society is registered as a company, or amalgamates with, or transfers al
 
 - This section was substituted, as from 3 December 1948, by [section 20(1)](../1948/77-statutes-amendment-act-1948.md#DLM255069) Statutes Amendment Act 1948 (1948 No 77).
 - Section 19(1): amended, on 1 April 2014, by [section 102(1)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740546) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Subsection (1A) was inserted, as from 22 October 1952, by [section 6](../1952/45-industrial-and-provident-societies-amendment-act-1952.md#DLM266530) Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
+- Subsection (1A) was inserted, as from 22 October 1952, by section 6 Industrial and Provident Societies Amendment Act 1952 (1952 No 45).
 - Section 19(1A): amended, on 1 April 2014, by [section 102(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740546) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 19(2): repealed, on 1 April 2014, by [section 102(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740546) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 19(2A): repealed, on 1 April 2014, by [section 102(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740546) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -1322,7 +1322,9 @@ This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by the [Financial Reporting Legislation Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927500) (LI 2014/52).
+- Section 2(1): sections 18–22 of this Act brought into force, on 1 April 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
+- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
+-
 
 </details>
 
@@ -1355,6 +1357,8 @@ This is an eprint of the Industrial and Provident Societies Act 1908 that incorp
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
