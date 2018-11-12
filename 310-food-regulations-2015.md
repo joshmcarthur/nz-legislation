@@ -10,9 +10,9 @@ gazetted: "2015-12-10"
 
 # Food Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/310/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 12 November 2018
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -2755,11 +2755,80 @@ This Part applies to any person who trades in food.
 
 #### 157 Exemption relating to hemp seed oil
 
-Subsections (5)(a) and (6)(e) of Standard 1.1.1–10 of the Australia New Zealand Food Standards Code do not apply to oil extracted from hemp seed.
+<details><summary>Amendment history</summary>
+
+- Regulation 157: revoked, on 12 November 2018, by [regulation 4](../2018/218-food-hemp-seeds-and-hemp-seed-food-products-amendment-regulations-2018.md#LMS117345) of the Food (Hemp Seeds and Hemp Seed Food Products) Amendment Regulations 2018 (LI 2018/218).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS130767"></a>
+
+## Part 9 Declarations relating to food
 
 <details><summary>Amendment history</summary>
 
-- Regulation 157: inserted, on 1 July 2017, by [regulation 16](../2017/99-food-amendment-regulations-2017.md#DLM7247799) of the Food Amendment Regulations 2017 (LI 2017/99).
+- Part 9: inserted, on 12 November 2018, by [regulation 5](../2018/218-food-hemp-seeds-and-hemp-seed-food-products-amendment-regulations-2018.md#LMS117366) of the Food (Hemp Seeds and Hemp Seed Food Products) Amendment Regulations 2018 (LI 2018/218).
+
+</details>
+
+<a id="LMS130748"></a>
+
+#### 158 Outline
+
+(1) This Part declares certain things to be food under [sections 9](../../../act/public/2014/32-food-act-2014.md#DLM2996074) and [393](../../../act/public/2014/32-food-act-2014.md#DLM2996535) of the Act.
+
+(2) This regulation is intended only as a guide to the general scheme and effect of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 158: inserted, on 12 November 2018, by [regulation 5](../2018/218-food-hemp-seeds-and-hemp-seed-food-products-amendment-regulations-2018.md#LMS117366) of the Food (Hemp Seeds and Hemp Seed Food Products) Amendment Regulations 2018 (LI 2018/218).
+
+</details>
+
+<a id="LMS130766"></a>
+
+#### 159 Hemp seeds and hemp seed food products declared food
+
+(1) Hemp seeds and hemp seed food products are declared to be food for the purposes of the Act.
+
+(2) In this regulation,—
+
+**hemp seed food products** means any of the following products, provided that any cannabinoids in the product are those that were naturally present in or on the seeds from which the product was extracted or derived:
+
+- (a) oil that—
+  - (i) is extracted from seeds of low THC *Cannabis sativa*; and
+  - (ii) contains not more than 10 mg/kg of total THC:
+- (b) a beverage that—
+  - (i) is derived from seeds of low THC *Cannabis sativa*; and
+  - (ii) contains not more than 0.2 mg/kg of total THC:
+- (c) any product (that is not oil or a beverage) that—
+  - (i) is extracted or derived from seeds of low THC *Cannabis sativa*; and
+  - (ii) contains not more than 5 mg/kg of total THC
+
+**hemp seeds** means *Cannabis sativa* seeds that—
+
+- (a) are seeds of low THC *Cannabis sativa*; and
+- (b) contain not more than 5 mg/kg of total THC; and
+- (c) if the seeds are for retail sale, are non-viable and hulled; and
+- (d) have only naturally present cannabinoids in or on them
+
+**hulled**, in relation to seeds of low THC *Cannabis sativa*, means seeds from which the outer coat or hull of seeds has been removed
+
+**low THC Cannabis sativa** means *Cannabis sativa*, the leaves and flowering heads of which do not contain more than 1% delta 9-tetrahydrocannabinol
+
+**non-viable** means not able to germinate
+
+**seeds** includes a part of a seed
+
+**seeds of low THC Cannabis sativa** include, for the purposes of the definition of **hemp seed food products** only, viable and unhulled seeds
+
+**total THC** means the total amount of delta 9-tetrahydrocannabinol and delta 9-tetrahydrocannabinolic acid.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 159: inserted, on 12 November 2018, by [regulation 5](../2018/218-food-hemp-seeds-and-hemp-seed-food-products-amendment-regulations-2018.md#LMS117366) of the Food (Hemp Seeds and Hemp Seed Food Products) Amendment Regulations 2018 (LI 2018/218).
 
 </details>
 
@@ -3257,6 +3326,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Food (Hemp Seeds and Hemp Seed Food Products) Amendment Regulations 2018](../2018/218-food-hemp-seeds-and-hemp-seed-food-products-amendment-regulations-2018.md#LMS117338) (LI 2018/218)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
