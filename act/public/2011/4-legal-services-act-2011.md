@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 11 April 2011
 
@@ -39,7 +39,7 @@ This Act comes into force on a date appointed by the Governor-General by Order i
 
 <details><summary>Amendment history</summary>
 
-- Section 2: this Act (except sections 9, 18(7)(g), 21(7), and 114(1)(s), (t), and (u)) brought into force, on 1 July 2011, by the [Legal Services Act 2011 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/143-legal-services-act-2011-commencement-order-2011.md#DLM3740136) (SR 2011/143).
+- Section 2: this Act (except sections 9, 18(7)(g), 21(7), and 114(1)(s), (t), and (u)) brought into force, on 1 July 2011, by [clause 2](../../../secondary-legislation/pco-drafted/2011/143-legal-services-act-2011-commencement-order-2011.md#DLM3740141) of the Legal Services Act 2011 Commencement Order 2011 (SR 2011/143).
 
 </details>
 
@@ -683,7 +683,7 @@ If the Commissioner has declined an application for legal aid under this Act, th
 
 (3) A grant of legal aid may be subject to the condition that the aided person must authorise a charge to be registered in favour of the Commissioner over specified property of the aided person as security for the interim repayment or the repayment, or both.
 
-(4) The Commissioner may lodge a caveat under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 on property over which a charge could be registered in favour of the Commissioner, regardless of whether the aided person has complied with any condition imposed under subsection (3).
+(4) The Commissioner may lodge a caveat under [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017 on property over which a charge could be registered in favour of the Commissioner, regardless of whether the aided person has complied with any condition imposed under subsection (3).
 
 (5) Subsection (1), the provisions of subsection (3) relating to a charge as security for payment of an interim repayment required by a condition referred to in subsection (1), and subsection (4)—
 
@@ -704,6 +704,7 @@ If the Commissioner has declined an application for legal aid under this Act, th
 
 <details><summary>Amendment history</summary>
 
+- Section 18(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(7): replaced, on 2 September 2013, by [section 9](../2013/43-legal-services-amendment-act-2013.md#DLM4841665) of the Legal Services Amendment Act 2013 (2013 No 43).
 
 </details>
@@ -1114,12 +1115,18 @@ At any time, the total amount payable to the Commissioner by an aided person in 
 
 (4) A charge created by this section may be registered,—
 
-- (a) in the case of land, against that land in accordance with the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md); or
+- (a) in the case of land, against that land in accordance with [subpart 5](../2017/30-land-transfer-act-2017.md#DLM6731268) of Part 3 of the Land Transfer Act 2017; or
 - (b) in the case of any other property, against that property in accordance with the Chattels Transfer Act 1924, the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), or the Motor Vehicle Securities Act 1989, as appropriate.
 
 (5) Subsection (1) does not apply to property returned, transferred, or granted to an aided person as a result of proceedings before the Waitangi Tribunal.
 
 2000 No 42 [s 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 36(4)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3142856"></a>
 
@@ -3756,7 +3763,7 @@ This Act is the [Legal Services Amendment Act 2013](../2013/43-legal-services-am
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act brought into force, on 2 September 2013, by the [Legal Services Amendment Act 2013 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/308-legal-services-amendment-act-2013-commencement-order-2013.md#DLM5383018) (SR 2013/308).
+- Section 2(1): this Act brought into force, on 2 September 2013, by [clause 2](../../../secondary-legislation/pco-drafted/2013/308-legal-services-amendment-act-2013-commencement-order-2013.md#DLM5383023) of the Legal Services Amendment Act 2013 Commencement Order 2013 (SR 2013/308).
 
 </details>
 
@@ -3805,6 +3812,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4): [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286)
 
