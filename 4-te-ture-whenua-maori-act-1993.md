@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 12 November 2018
 
 **Other title:** Maori Land Act 1993
 
@@ -131,8 +131,6 @@ In this Act, unless the context otherwise requires,—
 **court** means, as the case may require, the Maori Land Court or the Maori Appellate Court or both
 
 **Crown land** means land that, in terms of [Part 6](#DLM291286), has the status of Crown land
-
-**District Land Registrar** means the District Land Registrar of the land registration district under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) within which any land to be dealt with or affected is situated
 
 **financial statements**,—
 
@@ -260,6 +258,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **Chief Justice**: inserted, on 1 March 2017, by [section 4](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944808) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 4 **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 4 **financial statements**: replaced, on 12 May 2017, by [section 19(1)](../2017/18-maori-purposes-act-2017.md#DLM6982921) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 **forestry right**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **General land owned by Maori**: amended, on 1 July 2002, by [section 5(3)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
@@ -2078,11 +2077,18 @@ SR 1948/197 r 230(1), (3), (8); 1953 No 94 s 28; 1961 No 129 [s 4](../1961/129-m
 
 (3) Every such duplicate shall have the word “Duplicate” written or stamped on it, and shall have the same evidentiary value as the order of which it is a duplicate.
 
-(4) All consequential amendments required to be made in any order, record, or document made, issued, or kept by the court, because of any order made by the Chief Judge under [section 44](#DLM290911), or made by the Maori Appellate Court on appeal from any such order, may be made by any Judge of the court; and where it becomes necessary to correct the Land Transfer Register, a copy of the order and a note of the consequential amendments made pursuant to this subsection shall be transmitted by the Registrar of the court to the District Land Registrar, who shall thereupon make all necessary amendments in the register of the title to the land affected.
+(4) All consequential amendments required to be made in any order, record, or document made, issued, or kept by the court, because of any order made by the Chief Judge under [section 44](#DLM290911), or made by the Maori Appellate Court on appeal from any such order, may be made by any Judge of the court; and where it becomes necessary to correct the Land Transfer Register, a copy of the order and a note of the consequential amendments made pursuant to this subsection shall be transmitted by the Registrar of the court to the Registrar-General of Land, who shall thereupon make all necessary amendments in the register of the title to the land affected.
 
-(5) No fee shall be payable under this Act or the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in respect of the making of any necessary amendments in the register of the title to any land under subsection (4).
+(5) No fee shall be payable under this Act or the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in respect of the making of any necessary amendments in the register of the title to any land under subsection (4).
 
 1953 No 92 s 452(10), (13); 1958 No 41 [s 8](../1958/41-maori-purposes-act-1958.md#DLM320063)
+
+<details><summary>Amendment history</summary>
+
+- Section 47(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 47(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM290917"></a>
 
@@ -2673,9 +2679,9 @@ to which the person liable to pay the money is entitled.
 
 (5) Nothing in [section 123](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101801) of the Accident Compensation Act 2001 applies to any charge constituted under this section.
 
-(6) Where a charging order is made in respect of a registered estate or interest in any land, a duplicate or copy of the order under the seal of the court may be delivered for registration to the appropriate District Land Registrar if the title to the land is under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or to the appropriate Registrar of Deeds if the title to the land is not under that Act, or, in the case of a mining privilege within the meaning of the Mining Act 1971, may be delivered for recording to the District Land Registrar in whose office the mining privilege is recorded.
+(6) Where a charging order is made in respect of a registered estate or interest in any land, a duplicate or copy of the order under the seal of the court may be delivered for registration to the Registrar-General of Land if the title to the land is under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), or to the Registrar of Deeds if the title to the land is not under that Act, or, in the case of a mining privilege within the meaning of the Mining Act 1971, may be delivered for recording to the Registrar-General of Land.
 
-(7) The Registrar to whom the duplicate or copy is delivered shall, without fee, record it in the register against the appropriate folium of the register book and against any relevant instrument of title, or record it and note its particulars on the filed copy of the mining privilege to which it relates, as the case may require.
+(7) The Registrar to whom the duplicate or copy is delivered shall, without fee, record it in the register against the appropriate record of title, or in the Deeds Register Office, or record it and note its particulars on the filed copy of the mining privilege to which it relates, as the case may require.
 
 (8) An order discharging or varying a charging order may be registered or recorded in the same manner as the charging order.
 
@@ -2683,6 +2689,8 @@ to which the person liable to pay the money is entitled.
 
 - Section 82(5): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 82(5): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 82(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 82(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2709,7 +2717,7 @@ the court may at any time and from time to time, for the purpose of enforcing th
 
 (6) Notwithstanding any of the provisions of this Act as to the alienation of Maori land, a receiver appointed under this section for the purpose of enforcing a charge may, in the receiver’s own name and with the leave of the court, grant leases of any land so charged, or licences to remove timber, flax, kauri gum, minerals, or other substances from the land, for any term not exceeding 21 years (including any term or terms of renewal), on such conditions and for such rent or other consideration as the receiver thinks fit.
 
-(7) Any lease or licence so granted in respect of land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) may be registered under that Act, and the District Land Registrar may register the same accordingly without requiring the production of any certificate of title.
+(7) Any lease or licence so granted in respect of land subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) may be registered under that Act.
 
 (8) Where a receiver has performed the functions for which he or she was appointed, or where the court is satisfied for any other reason that the receiver should be discharged, the court may make an order for the discharge of the receiver, and may, if necessary, appoint some other person to be a receiver in place of the receiver so discharged.
 
@@ -2723,6 +2731,7 @@ the court may at any time and from time to time, for the purpose of enforcing th
 - Section 83(2): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 83(3): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 83(6): amended, on 11 April 2001, by [section 8](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89691) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 83(7): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 83(9): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -2781,9 +2790,15 @@ On the application of an owner of Maori freehold land, the Registrar may by orde
 
 (1) Where, whether pursuant to any provision of [section 86](#DLM290983) or [section 87](#DLM290984) or otherwise, any order, warrant, record, or other document is amended or cancelled, the amendment or cancellation shall not take away or affect any right or interest acquired in good faith and for value before the making of the amendment or cancellation.
 
-(2) If any order or other document so amended or cancelled has previously been registered by a District Land Registrar, the order of amendment or cancellation shall be transmitted to that Registrar, who shall make all necessary consequential amendments in the registration of the title to any land affected by the amendment or cancellation.
+(2) If any order or other document so amended or cancelled has previously been registered by the Registrar-General of Land, the order of amendment or cancellation shall be transmitted to the Registrar-General of Land, who shall make all necessary consequential amendments in the registration of the title to any land affected by the amendment or cancellation.
 
 1953 No 94 s 61
+
+<details><summary>Amendment history</summary>
+
+- Section 88(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Contempt of court
 
@@ -2924,7 +2939,7 @@ The principal function of the Rules Committee shall be to review and keep under 
 - (j) authorising a Registrar to hear and determine any uncontested proceedings, or to conduct and report upon any inquiry:
 - (k) prescribing the class or classes of proceedings in which the jurisdiction and powers of the court may be exercised by a Registrar in accordance with [section 39](#DLM290902):
 - (l) prescribing, according to the nature of the proceedings and the amount involved, the costs and charges to be paid by any party in any proceedings before the court to any other party, in addition to the money paid out of pocket:
-- (m) providing for the drawing up in writing, sealing, and signing of orders of the court, or the minuting and other evidencing of any such orders or class of order, and the issuing of duplicate orders for evidentiary and registration purposes; and prohibiting the formal issuing of any order until the time for appeal has expired and any conditions attached to the order have been fulfilled or security for the performance of any such conditions has been given to the satisfaction of the court, or until any necessary plan sufficient for the purposes of registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) has been prepared:
+- (m) providing for the drawing up in writing, sealing, and signing of orders of the court, or the minuting and other evidencing of any such orders or class of order, and the issuing of duplicate orders for evidentiary and registration purposes; and prohibiting the formal issuing of any order until the time for appeal has expired and any conditions attached to the order have been fulfilled or security for the performance of any such conditions has been given to the satisfaction of the court, or until any necessary plan sufficient for the purposes of registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) has been prepared:
 - (n) prescribing the terms and conditions on which appeals to the Maori Appellate Court may be brought, prosecuted, or withdrawn:
 - (o) requiring any appellant to give security for the costs of the appeal, and providing for the dismissal of an appeal by the Maori Land Court or by a Judge of that court on the ground of the failure of the appellant to conform to any such requirement, or to prosecute the appeal in accordance with the rules:
 - (p) prescribing the classes of person before whom affidavits, declarations, or affirmations to be used in any proceedings before the court may be sworn or made within or outside New Zealand.
@@ -2937,6 +2952,7 @@ The principal function of the Rules Committee shall be to review and keep under 
 
 - Section 95(3)(b): substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 95(3)(b): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 95(3)(m): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 95(3)(m): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
@@ -3445,9 +3461,15 @@ The High Court may, in respect of any estate of which a grant of administration 
 
 (2) An application under subsection (1) may be dealt with by the court on such conditions as to notice as the court thinks fit, and the court may dispense with the appearance of any party.
 
-(3) An order made by the court under subsection (1) may be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) An order made by the court under subsection (1) may be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 1953 No 94 s 134; 1967 No 124 s 81
+
+<details><summary>Amendment history</summary>
+
+- Section 112(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM291251"></a>
 
@@ -3687,21 +3709,21 @@ This Part applies to every order made by the Maori Land Court or the Maori Appel
 
 #### 123 Orders affecting title to Maori freehold land to be registered
 
-(1) Subject to subsection (7A), every order to which this Part applies shall, in accordance with the succeeding provisions of this Part, be registered against the title to that land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or (as the case may require) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
+(1) Subject to subsection (7A), every order to which this Part applies shall, in accordance with the succeeding provisions of this Part, be registered against the title to that land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or (as the case may require) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
 
-(2) For the purposes of registration, the order shall be transmitted by the Registrar of the court to the District Land Registrar or (as the case may require) the Registrar of Deeds; and the District Land Registrar or the Registrar of Deeds shall, except as otherwise provided in this Act, register the same accordingly.
+(2) For the purposes of registration, the order shall be transmitted by the Registrar of the court to the Registrar-General of Land or (as the case may require) the Registrar of Deeds; and the Registrar-General of Land or the Registrar of Deeds shall, except as otherwise provided in this Act, register the same accordingly.
 
-(3) Notwithstanding anything in [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, the production of the outstanding instrument of title shall not be necessary for the purposes of any such registration under that Act.
+(3) *\[Repealed\]*
 
-(4) No fee shall be payable under this Act or the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in respect of any order to which this Part applies.
+(4) No fee shall be payable under this Act or the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in respect of any order to which this Part applies.
 
-(5) Until registration has been effected, an order of the court in respect of land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) shall affect only the equitable title to the land.
+(5) Until registration has been effected, an order of the court in respect of land subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) shall affect only the equitable title to the land.
 
-(6) Notwithstanding anything in this section or in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), no separate certificate of title shall be issued under that Act in respect of any undivided interest in any Maori freehold land.
+(6) Notwithstanding anything in this section or in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), no separate record of title shall be issued under that Act in respect of any undivided interest in any Maori freehold land.
 
-(6A) Nothing in subsection (6) shall prevent the issue of a separate certificate of title in respect of any cross lease within the meaning of [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
+(6A) Nothing in subsection (6) shall prevent the issue of a separate record of title in respect of any cross lease within the meaning of [section 2](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991.
 
-(7) In the case of an aggregation order made under [section 308](#DLM292596), the District Land Registrar shall enter on each instrument of title affected by the order a memorial to the effect that alienation of the interests comprised in that instrument is restricted by [section 148(4)](#DLM291522).
+(7) In the case of an aggregation order made under [section 308](#DLM292596), the Registrar-General of Land shall enter on each instrument of title affected by the order a memorial to the effect that alienation of the interests comprised in that instrument is restricted by [section 148(4)](#DLM291522).
 
 (7A) Where an order to which this Part applies has not been registered in accordance with subsection (1), the registration of that order against the title to the land may, if its effect has been incorporated into a consolidated order, be effected by registering the consolidated order against the title to the land; and subsections (2) to (4) shall, with all necessary modifications, apply in relation to the registration of the consolidated order.
 
@@ -3711,8 +3733,16 @@ This Part applies to every order made by the Maori Land Court or the Maori Appel
 
 <details><summary>Amendment history</summary>
 
+- Section 123(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(1): amended, on 24 June 1996, by section 2(1) of Te Ture Whenua Maori Amendment Act 1996 (1996 No 35).
+- Section 123(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 123(3): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 123(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 123(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 123(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(6A): inserted, on 1 July 1994, by [section 4](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332842) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 123(6A): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 123(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 123(7A): inserted, on 24 June 1996, by section 2(2) of Te Ture Whenua Maori Amendment Act 1996 (1996 No 35).
 - Section 123(7A): amended, on 2 September 1996, by section 2 of Te Ture Whenua Maori Amendment Act (No 2) 1996 (1996 No 153).
 
@@ -3722,13 +3752,13 @@ This Part applies to every order made by the Maori Land Court or the Maori Appel
 
 #### 124 Special provisions where insufficient survey plan
 
-(1) Where any order to which this Part applies is presented for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar shall, if the order is not supported by a plan defining the land affected by the order and sufficient for the purposes of the registration of that order under that Act, embody the order in the provisional register as a separate folium, and, subject to subsection (2), all the provisions of that Act relating to provisional registration shall thereupon apply accordingly.
+(1) If any order to which this Part applies is presented for registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must, if the order is not supported by a plan that defines the land affected by the order and that is sufficient for the purposes of the registration of that order under that Act, register the order by issuing a qualified record of title for the land.
 
-(2) Where any order to which this Part applies is, in accordance with subsection (1), embodied in the provisional register as a separate folium, any person in whom the beneficial ownership of land or any interest in land is vested by that order may, in accordance with [section 167(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, and in accordance with the regulations in force in that behalf, deposit a plan in relation to the land or interest in land to which the order relates, which plan shall define the pieces of land affected.
+(2) If any order to which this Part applies is registered in accordance with subsection (1), any person in whom the beneficial ownership of land or any interest in land is vested by that order may, in accordance with [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017, deposit a plan in relation to the land or interest in land to which the order relates, which plan must define the pieces of land affected.
 
 <details><summary>Amendment history</summary>
 
-- Section 124: substituted, on 28 September 1993, by section 2 of Te Ture Whenua Maori Amendment Act (No 2) 1993 (1993 No 104).
+- Section 124: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3736,9 +3766,15 @@ This Part applies to every order made by the Maori Land Court or the Maori Appel
 
 #### 125 Alterations in registration of title
 
-If any order that is annulled or revoked or varied, or if any other order or any instrument affected by the annulment or variation, has been registered by the District Land Registrar in respect of the title to any land, the later order shall be transmitted to that Registrar for registration, and all necessary consequential amendments in the registration of any title shall be made by the Registrar accordingly.
+If any order that is annulled or revoked or varied, or if any other order or any instrument affected by the annulment or variation, has been registered by the Registrar-General of Land in respect of the title to any land, the later order shall be transmitted to the Registrar-General of Land for registration, and all necessary consequential amendments in the registration of any title shall be made by the Registrar-General of Land accordingly.
 
 1953 No 49 s 67
+
+<details><summary>Amendment history</summary>
+
+- Section 125: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM291279"></a>
 
@@ -3786,10 +3822,11 @@ If any order that is annulled or revoked or varied, or if any other order or any
 
 #### 126 No registration without prior confirmation
 
-The District Land Registrar shall not register any instrument affecting Maori land (other than an instrument not required to be confirmed or an order of the court or of the Registrar) unless the instrument has been confirmed by the court, or the Registrar of the court has issued a certificate of confirmation in respect of the instrument, in accordance with the relevant provisions of [Part 8](#DLM291539).
+The Registrar-General of Land shall not register any instrument affecting Maori land (other than an instrument not required to be confirmed or an order of the court or of the Registrar) unless the instrument has been confirmed by the court, or the Registrar of the court has issued a certificate of confirmation in respect of the instrument, in accordance with the relevant provisions of [Part 8](#DLM291539).
 
 <details><summary>Amendment history</summary>
 
+- Section 126: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 126: amended, on 28 September 1993, by section 3 of Te Ture Whenua Maori Amendment Act (No 2) 1993 (1993 No 104).
 
 </details>
@@ -3818,7 +3855,7 @@ The District Land Registrar shall not register any instrument affecting Maori la
 
 #### 128 Court may issue declaratory consolidated order
 
-(1) This section applies to any case where any instrument of title (whether or not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)) issued with respect to any Maori freehold land does not fully disclose the names of the several persons for the time being entitled to any estate or interest in that land and the several shares and interests to which they are so entitled as a result of changes of ownership effected or evidenced by subsequent orders of the court or of a Registrar, or certificates or other documents recorded in the records of the court or in the Land Transfer Office.
+(1) This section applies to any case where any instrument of title (whether or not registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)) issued with respect to any Maori freehold land does not fully disclose the names of the several persons for the time being entitled to any estate or interest in that land and the several shares and interests to which they are so entitled as a result of changes of ownership effected or evidenced by subsequent orders of the court or of a Registrar, or certificates or other documents recorded in the records of the court or in the Land Transfer Office.
 
 (2) In any case to which this section applies, the court may, in accordance with the provisions of this section, make a consolidated order declaring, as at the date of the order, the names of the persons who, by virtue of the instrument of title or the subsequent orders, certificates, or other documents referred to in subsection (1), are then entitled to any estate or interest in the land and the several shares and interests to which they are so entitled.
 
@@ -3827,6 +3864,12 @@ The District Land Registrar shall not register any instrument affecting Maori la
 (4) The consolidated order shall be made to incorporate the effect of any order affecting the ownership of any interest made by the court subsequent to the drawing up of the draft consolidated order.
 
 1953 No 94 s 445(1), (4), (11); 1957 No 81 [s 6(2)](../1957/81-maori-purposes-act-1957.md#DLM310726); 1967 No 124 s 126(3)(b); 1982 No 124 [s 9](../1982/124-maori-purposes-act-1982.md#DLM63934)
+
+<details><summary>Amendment history</summary>
+
+- Section 128(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM291286"></a>
 
@@ -3885,11 +3928,17 @@ No land shall acquire or lose the status of Maori customary land or of Maori fre
 
 (1) The Maori Land Court shall have jurisdiction to determine and declare, by a status order, the particular status of any parcel of land, whether or not that matter may involve a question of law.
 
-(2) Without limiting the classes of person who may apply to the court for the exercise of its jurisdiction, the District Land Registrar for the Land District in which any land is situated may apply to the court for the exercise of its jurisdiction under this section in respect of that land.
+(2) Without limiting the classes of person who may apply to the court for the exercise of its jurisdiction, the Registrar-General of Land may apply to the court for the exercise of its jurisdiction under this section in respect of that land.
 
 (3) Nothing in subsection (1) shall limit or affect the jurisdiction of the High Court to determine any question relating to the particular status of any land.
 
 1953 No 94 s 30(1)(h), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 131(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM291293"></a>
 
@@ -3917,7 +3966,7 @@ No land shall acquire or lose the status of Maori customary land or of Maori fre
 
 (1) The Maori Land Court shall have jurisdiction in accordance with the succeeding provisions of this section to make a status order declaring that any land shall cease to be General land or General land owned by Maori and shall become Maori freehold land.
 
-(2) Without limiting the classes of person who may apply to the court for the exercise of its jurisdiction, the District Land Registrar for the land district in which any land that is beneficially owned by more than 10 Maori is situated may apply to the court for the exercise of its jurisdiction under this section in respect of that land.
+(2) Without limiting the classes of person who may apply to the court for the exercise of its jurisdiction, the Registrar-General of Land may apply to the court for the exercise of its jurisdiction under this section in respect of any land that is beneficially owned by more than 10 Māori.
 
 (3) The court shall not make a status order under this section unless it is satisfied that—
 
@@ -3934,6 +3983,7 @@ No land shall acquire or lose the status of Maori customary land or of Maori fre
 
 - Section 133 heading: amended, on 1 July 2002, by [section 20(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143888) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 133(1): amended, on 1 July 2002, by [section 20(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143888) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 133(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -4003,13 +4053,14 @@ The Maori Land Court may make a status order under [section 135](#DLM291299) whe
 
 - (a) the land is beneficially owned by not more than 10 persons as tenants in common; and
 - (b) neither the land nor any interest is subject to any trust (other than a trust imposed by [section 250(4)](#DLM292158)); and
-- (c) the title to the land is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or is capable of being so registered; and
+- (c) the title to the land is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or is capable of being so registered; and
 - (d) the land can be managed or utilised more effectively as General land; and
 - (e) the owners have had adequate opportunity to consider the proposed change of status and a sufficient proportion of the owners agree to it.
 
 <details><summary>Amendment history</summary>
 
 - Section 136: amended, on 1 July 1994, by [section 22](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332861) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 136(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -4020,7 +4071,7 @@ The Maori Land Court may make a status order under [section 135](#DLM291299) whe
 (1) The Maori Land Court may make a status order under [section 135(1)](#DLM291299) where it is satisfied that—
 
 - (a) the legal estate in fee simple in the land is vested in a Maori incorporation or the trustees of a trust constituted under [Part 12](#DLM291869); and
-- (b) the title to the land is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or is capable of being so registered; and
+- (b) the title to the land is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or is capable of being so registered; and
 - (c) the alienation of the land is clearly desirable for the purpose of a rationalisation of the land base or of any commercial operation of the Maori incorporation in which or the trustees in whom the legal estate in fee simple in the land is vested; and
 - (d) the rationalisation referred to in paragraph (c) will involve the acquisition of other land by the Maori incorporation in which or the trustees in whom the legal estate in fee simple in the land is vested; and
 - (e) the quorum and voting requirements imposed by regulations made under this Act in relation to the resolution necessary to authorise the alienation referred to in paragraph (c) are impractical.
@@ -4034,6 +4085,12 @@ The Maori Land Court may make a status order under [section 135](#DLM291299) whe
 - (b) being held in trust for the purposes of the acquisition of other land pursuant to a land acquisition plan approved by the court or for the purposes of the improvement of land pursuant to a land improvement plan approved by the court; or
 - (c) both.
 
+<details><summary>Amendment history</summary>
+
+- Section 137(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM291503"></a>
 
 #### 138 Alternative or additional power of court
@@ -4046,23 +4103,38 @@ Instead of making a vesting order under this Part, or in addition to any such or
 
 #### 139 Registration of vesting orders where land formerly Maori customary land
 
-(1) The land to which any vesting order made under [section 132](#DLM291293) applies shall, on the making of the order, become subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(1) The land to which any vesting order made under [section 132](#DLM291293) applies shall, on the making of the order, become subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(2) Every such order, when sealed, shall be transmitted to the District Land Registrar of the district in which the land is situated.
+(2) Every such order, when sealed, shall be transmitted to the Registrar-General of Land.
 
-(3) If the land is situated in 2 or more districts, duplicates or certified copies of the order shall be transmitted to the District Land Registrar of each such district, and shall be dealt with by each such Registrar, so far as the order relates to land in that Registrar’s district, in accordance with subsection (4).
+(3) *\[Repealed\]*
 
-(4) On receipt of the order, the District Land Registrar shall embody the order as a folium in the provisional register, and all the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) as to provisional registration shall, subject to this Act, apply accordingly.
+(4) On receipt of the order, the Registrar-General of Land must issue a qualified record of title for the land, and all the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) as to qualified records of title, subject to this Act, apply accordingly.
 
 1953 No 94 ss 164, 165(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 139(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 139(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 139(3): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 139(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM291505"></a>
 
 #### 140 Registration of other orders
 
-Every status order made under this Part, and every vesting order made under [section 134](#DLM291297), shall be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in accordance with [Part 5](#DLM291269) of this Act.
+Every status order made under this Part, and every vesting order made under [section 134](#DLM291297), shall be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in accordance with [Part 5](#DLM291269) of this Act.
 
 1953 No 94 ss 433(4), 433A(3), 436(6), 437(6); 1973 No 106 [s 13(1)](../1973/106-maori-purposes-act-no-2-1973.md#DLM411109); 1974 No 73 s 57
+
+<details><summary>Amendment history</summary>
+
+- Section 140: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM291506"></a>
 
@@ -4456,7 +4528,7 @@ A person with a life interest or a determinable life interest in Maori freehold 
 
 (1) No instrument of alienation that is required to be confirmed under this Part shall have any force or effect until it is confirmed by the court under this Part.
 
-(2) Subject to subsection (3), on confirmation being granted, an instrument of alienation shall (if otherwise valid) take effect according to its terms, subject to the requirements (if any) of registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), as from the date on which it would have taken effect had confirmation not been required.
+(2) Subject to subsection (3), on confirmation being granted, an instrument of alienation shall (if otherwise valid) take effect according to its terms, subject to the requirements (if any) of registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), as from the date on which it would have taken effect had confirmation not been required.
 
 (3) The confirmation of a resolution of assembled owners shall not—
 
@@ -4466,6 +4538,12 @@ A person with a life interest or a determinable life interest in Maori freehold 
 (4) For the purposes of the [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728), the date of the certificate or of each successive certificate of confirmation shall be deemed to be the date of the execution of the instrument of alienation.
 
 1953 No 94 ss 224(1), 226(2), (3), 322; 1967 No 124 s 98(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 156(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM291559"></a>
 
@@ -4477,9 +4555,9 @@ A person with a life interest or a determinable life interest in Maori freehold 
 
 (3) Every instrument of alienation executed by the Māori Trustee or the court appointed agent as the agent of the owners shall, without further confirmation under this Part, have the same force and effect, and may be registered in like manner, as if it had been lawfully executed by all of the owners or their trustees, and as if those owners or trustees had been fully competent to execute it.
 
-(4) The production of any certificate of title issued in respect of the land affected by the instrument of alienation shall not be necessary for the registration of that instrument.
+(4) The production of any record of title issued in respect of the land affected by the instrument of alienation shall not be necessary for the registration of that instrument.
 
-(5) Every instrument of alienation so executed by the Māori Trustee or the court appointed agent shall contain a statement or recital that the Māori Trustee or agent is duly authorised under this section to execute the instrument as the agent of the owners; and every such statement or recital shall be accepted by the District Land Registrar and by all courts as prima facie evidence of the facts so stated or recited.
+(5) Every instrument of alienation so executed by the Māori Trustee or the court appointed agent shall contain a statement or recital that the Māori Trustee or agent is duly authorised under this section to execute the instrument as the agent of the owners; and every such statement or recital shall be accepted by the Registrar-General of Land and by all courts as prima facie evidence of the facts so stated or recited.
 
 (6) The foregoing provisions of this section shall extend and apply with all necessary modifications to any case in which the land to be alienated is vested in the Māori Trustee otherwise than as administrator or executor.
 
@@ -4492,6 +4570,8 @@ A person with a life interest or a determinable life interest in Maori freehold 
 - Section 157(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 157(2): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 157(3): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 157(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 157(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 157(5): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 157(6): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 157(7): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
@@ -5303,15 +5383,17 @@ to execute an instrument of renewal in accordance with the terms of the lease.
 
 (1) Every instrument executed for the purposes of this Part by the Māori Trustee or the court appointed agent shall have the same force and effect, and may be registered in like manner, as if it had been lawfully executed by all the owners or their trustees, and as if those owners or trustees had been fully competent to execute it.
 
-(2) The production of any certificate of title issued in respect of the land affected by the instrument shall not be necessary for the registration of that instrument.
+(2) *\[Repealed\]*
 
-(3) Every instrument so executed by the Māori Trustee or the court appointed agent shall contain a statement or recital that the Māori Trustee or the court appointed agent is duly authorised to execute the same as the agent of the owners under this Part, and every such statement or recital shall be accepted by the District Land Registrar and by all courts as prima facie evidence of the facts so stated or recited.
+(3) Every instrument so executed by the Māori Trustee or the court appointed agent shall contain a statement or recital that the Māori Trustee or the court appointed agent is duly authorised to execute the same as the agent of the owners under this Part, and every such statement or recital shall be accepted by the Registrar-General of Land and by all courts as prima facie evidence of the facts so stated or recited.
 
 1953 No 94 s 240
 
 <details><summary>Amendment history</summary>
 
 - Section 200(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 200(2): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 200(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 200(3): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -5803,7 +5885,13 @@ In this Part, unless the context otherwise requires,—
 
 (1) The court shall, by order, set out the terms of any trust constituted under this Part.
 
-(2) Notwithstanding anything in this Act or the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), no trust order made under this Part shall be capable of registration under that Act.
+(2) Notwithstanding anything in this Act or the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), no trust order made under this Part shall be capable of registration under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 219(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM291895"></a>
 
@@ -5813,11 +5901,21 @@ In this Part, unless the context otherwise requires,—
 
 (2) The vesting order shall take effect according to its terms to vest the land or other assets in the person or persons named in the order, solely or as joint tenants, as the case may require, without any conveyance, transfer, or other instrument of assurance, together with all rights and remedies (if any) to which the owners were entitled in respect of the land immediately before the vesting but subject to any lease, licence, mortgage, charge, or other encumbrance to which the land or assets may be subject at the date of the making of the order, and the fact that the land or other assets is or are held by that person or those persons on trust shall be stated in the vesting order.
 
-(3) When a vesting order is made under this section in respect of any customary land, the land included in the order shall, on the making of the order, become subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and thereupon the provisions of [section 139](#DLM291504) of this Act shall apply as if the vesting order were made under [section 132](#DLM291293) of this Act.
+(3) When a vesting order is made under this section in respect of any customary land, the land included in the order shall, on the making of the order, become subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and thereupon the provisions of [section 139](#DLM291504) of this Act shall apply as if the vesting order were made under [section 132](#DLM291293) of this Act.
 
 (4) Where the court is satisfied, on the application of the person or persons in whom any land or other assets are vested by an order made under subsection (1), that the whole or part of that land or the whole or part of those assets is to be sold, the court may, if it thinks fit, by order revoke all or any of the trusts in respect of the land or assets to be sold.
 
-(5) The District Land Registrar shall make all such adjustments to the register or the provisional register as are necessary to give effect to any vesting order or order of revocation made by the court under this section, and shall mark the appropriate folium with a notation to the effect that the land is vested in the persons named as trustees or to the effect that the trust on which the land was vested in the persons named as trustees has been revoked.
+(5) The Registrar-General of Land must—
+
+- (a) adjust the register as necessary to give effect to any vesting order or order of revocation made by the court under this section; and
+- (b) note in the register that the land is vested in the persons named as trustees or that the trust on which the land was vested in the persons named as trustees has been revoked.
+
+<details><summary>Amendment history</summary>
+
+- Section 220(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 220(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM291896"></a>
 
@@ -5825,7 +5923,7 @@ In this Part, unless the context otherwise requires,—
 
 (1) This section applies to land or an interest in land that constitutes the whole or part of the property of a trust.
 
-(2) The trustees of a trust may give a direction that land that is registered or registrable under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)—
+(2) The trustees of a trust may give a direction that land that is registered or registrable under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)—
 
 - (a) be registered in the name of—
   - (i) the trust applying to that land; or
@@ -5843,7 +5941,7 @@ In this Part, unless the context otherwise requires,—
 - (b) a certificate executed by the trustees identifying the beneficiaries of the trust; and
 - (c) evidence of a resolution of beneficiaries approving the direction.
 
-(5) Subsections (2) and (3) apply despite anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other Act or rule of law.
+(5) Subsections (2) and (3) apply despite anything in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any other Act or rule of law.
 
 (6) If the documents received under subsection (4) comply with that subsection, the Registrar must—
 
@@ -5870,6 +5968,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 220A: inserted, on 1 July 2002, by [section 31](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144309) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 220A(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 220A(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -6014,19 +6114,23 @@ Where any individual or body is appointed as a custodian trustee of a trust cons
 
 (1A) *\[Repealed\]*
 
-(2) Subject to subsection (3), every instrument to be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) shall be executed by all the trustees.
+(2) Subject to subsection (3), every instrument to be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) shall be executed by all the trustees.
 
-(3) Where the court has, under [section 237](#DLM292127), made an order or given directions in relation to the execution of any instrument (including an instrument to be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)) that instrument shall be executed in accordance with that order or those directions, as the case may require, and the Registrar shall send a copy of every such order and of all such directions to the District Land Registrar or the Registrar of Deeds for registration against the title to that land under the Land Transfer Act 1952 or (as the case may require) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
+(3) Where the court has, under [section 237](#DLM292127), made an order or given directions in relation to the execution of any instrument (including an instrument to be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)) that instrument shall be executed in accordance with that order or those directions, as the case may require, and the Registrar shall send a copy of every such order and of all such directions to the Registrar-General of Land or the Registrar of Deeds for registration against the title to that land under the Land Transfer Act 2017 or (as the case may require) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
 
-(4) The District Land Registrar or the Registrar of Deeds shall register the same accordingly.
+(4) The Registrar-General of Land or the Registrar of Deeds shall register the same accordingly.
 
-(5) Notwithstanding anything in [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, the production of the outstanding instrument of title shall not be necessary for the purposes of any such registration under that Act.
+(5) *\[Repealed\]*
 
 (6) Where any trustee dissents in writing from the majority decision of the trustees before the decision is implemented, that trustee shall be absolved from any personal liability arising out of the implementation of that decision.
 
 <details><summary>Amendment history</summary>
 
 - Section 227(1A): repealed, on 23 May 2008, by [section 4](../2008/35-te-ture-whenua-maori-amendment-act-2008.md#DLM1297559) of Te Ture Whenua Maori Amendment Act 2008 (2008 No 35).
+- Section 227(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 227(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 227(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 227(5): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -6399,13 +6503,14 @@ In this Part, unless the context otherwise requires,—
 
 (6) Subject to any determination made in accordance with [section 256](#DLM292175) and to any order made in accordance with [section 358](#DLM293016), all land vested in an incorporation, whether by virtue of the order of incorporation or by virtue of [section 357](#DLM293015) or otherwise, shall, while so vested, continue to be or be deemed to be Maori freehold land.
 
-(7) The District Land Registrar shall cancel or amend any existing certificate of title that may be necessary to give effect to any order incorporating the owners of any land under this Part.
+(7) The Registrar-General of Land shall cancel or amend any existing record of title that may be necessary to give effect to any order incorporating the owners of any land under this Part.
 
 1953 No 94 ss 275(2), 276(1); 1967 No 124 s 31; 1975 No 135 [s 17(2)](../1975/135-maori-purposes-act-1975.md#DLM437773)
 
 <details><summary>Amendment history</summary>
 
 - Section 250(6): substituted, on 1 July 1994, by [section 14](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332853) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 250(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -6535,7 +6640,7 @@ The shareholders of a Maori incorporation may from time to time, at a general me
 
 (4B) The Registrar of the Maori Land Court shall note the effect of every order on the records held in that court in relation to the incorporation of every Maori incorporation to which the order relates.
 
-(4C) The District Land Registrar is hereby authorised and directed to cancel or amend any existing certificate of title and to issue any new certificate of title that may be necessary to give effect to an order made under subsection (4).
+(4C) The Registrar-General of Land is hereby authorised and directed to cancel or amend any existing record of title and to issue any new record of title that may be necessary to give effect to an order made under subsection (4).
 
 (5) Where a Maori incorporation acquires any land out of the original land of the incorporation (whether in substitution or by way of exchange for any other land belonging to the incorporation or otherwise), the land so acquired shall, unless the court otherwise orders, form part of the corpus of the incorporation.
 
@@ -6545,6 +6650,7 @@ The shareholders of a Maori incorporation may from time to time, at a general me
 - Section 256(4A): inserted, on 1 July 1994, by [section 15(1)](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332854) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
 - Section 256(4B): inserted, on 1 July 1994, by [section 15(1)](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332854) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
 - Section 256(4C): inserted, on 1 July 1994, by [section 15(1)](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332854) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 256(4C): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 256(5): amended, on 1 July 1994, by [section 15(2)](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332854) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
 
 </details>
@@ -6812,9 +6918,15 @@ and the court, on being satisfied that sufficient cause has been shown, may remo
 
 (3) No person lending money to a Maori incorporation shall be concerned to inquire as to the necessity for the loan or as to the application of the proceeds of it.
 
-(4) Where any instrument of alienation purporting to be executed on behalf of a Maori incorporation is presented for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Registrar shall not be concerned to inquire whether the alienation has been authorised by a resolution of the shareholders duly passed and confirmed by the court in accordance with this Act.
+(4) Where any instrument of alienation purporting to be executed on behalf of a Maori incorporation is presented for registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar shall not be concerned to inquire whether the alienation has been authorised by a resolution of the shareholders duly passed and confirmed by the court in accordance with this Act.
 
 1967 No 124 ss 48(2), 49(2), 56, 57(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 271(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM292503"></a>
 
@@ -7456,7 +7568,7 @@ If, on the partition of any land, the share or interest of any person in the lan
 
 (1) When a partition order is made, the court may, in that order or in any subsequent order made on the application of any person interested, or of its own motion, apportion or adjust, as between the several parcels into which the land has been partitioned, all rights, obligations, or liabilities arising from any lease, licence, mortgage, or charge to which the land is subject at the date of the partition.
 
-(2) Every such order of apportionment or adjustment shall have effect according to its tenor in the same manner in all respects as if all necessary transfers, releases, covenants, and other dispositions or agreements had been duly made in that behalf by all persons concerned, and may be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) accordingly.
+(2) Every such order of apportionment or adjustment shall have effect according to its tenor in the same manner in all respects as if all necessary transfers, releases, covenants, and other dispositions or agreements had been duly made in that behalf by all persons concerned, and may be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) accordingly.
 
 (3) Subject to subsection (4), the court may exercise its powers of apportionment or adjustment under this section in such manner as it thinks equitable.
 
@@ -7466,6 +7578,7 @@ If, on the partition of any land, the share or interest of any person in the lan
 
 <details><summary>Amendment history</summary>
 
+- Section 295(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 295(2): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
@@ -7531,29 +7644,36 @@ If, on the partition of any land, the share or interest of any person in the lan
 
 (4) Where, by a partition order under this section, any General land is acquired by a Maori in severalty or in common with any other person or persons (whether or not Maori), it shall, unless otherwise specified in the order, become Maori freehold land.
 
-(5) For the purpose of giving effect to any order of partition under this section, the court may cancel or vary any existing partition order or other order, although that order has already been registered or provisionally registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(5) For the purpose of giving effect to any order of partition under this section, the court may cancel or vary any existing partition order or other order, although that order has already been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(6) The provisions of [section 88](#DLM290985) shall apply with respect to the cancellation or variation of any partition order or other order under this section, and to any consequential amendments required to be made in the register by the District Land Registrar.
+(6) The provisions of [section 88](#DLM290985) shall apply with respect to the cancellation or variation of any partition order or other order under this section, and to any consequential amendments required to be made in the register by the Registrar-General of Land.
 
 1953 No 94 s 182; 1967 No 124 s 137; 1975 No 135 [s 16](../1975/135-maori-purposes-act-1975.md#DLM437772)
+
+<details><summary>Amendment history</summary>
+
+- Section 298(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 298(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM292566"></a>
 
 #### 299 Registration of partition orders
 
-(1) When a partition order affects land that is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the following provisions shall apply in respect of the registration of the order under that Act:
+(1) When a partition order affects land that is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the following provisions apply in respect of the registration of the order under that Act:
 
-- (a) the Registrar of the court shall forward the order to the District Land Registrar:
-- (b) if, when the order is received by the District Land Registrar, the title to the land so partitioned is already on the register as finally constituted under that Act, the order shall be registered against the title in accordance with that Act:
-- (c) if, when the order is received by the District Land Registrar, the title to the land partitioned is on the provisional register, the order may either be registered against the title in accordance with that Act or embodied in the provisional register as a separate folio of it; in which latter case—
-  - (i) it shall be numbered accordingly, and when so numbered shall, as provided in [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, be deemed duly registered; and
-  - (ii) the original folium relating to the land partitioned shall thereupon be cancelled so far as it relates to the parcel or any parcel included in the partition order; and
-  - (iii) all entries and memorials affecting the title to any such parcel shall be transferred to the folium so constituted:
-- (d) if, when the order is received by the District Land Registrar, the title to the land partitioned has not been registered either finally or provisionally, the partition order shall be embodied in the provisional register, and shall form a separate folium of it, and shall be numbered accordingly, and when so numbered shall be deemed duly registered:
-- (e) all the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) as to provisional registration shall, subject to this Act and as far as they are applicable, apply to provisional registration under this section:
-- (f) the District Land Registrar may retain on the provisional register any title that has been entered on it under this section, so long as the number of owners exceeds 10.
+- (a) the Registrar of the court must forward the order to the Registrar-General of Land:
+- (b) if, when the order is received by the Registrar-General of Land, there is an unqualified record of title to the land so partitioned, the order must be registered against the title in accordance with that Act:
+- (c) if, when the order is received by the Registrar-General of Land, the title to the land partitioned is in a qualified record of title, the Registrar-General of Land may either register the order against that qualified record of title in accordance with that Act or as a separate qualified record of title; in which latter case—
+  - (i) the partition order is, as provided in [section 17](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017, duly registered; and
+  - (ii) the original qualified record of title relating to the land partitioned must then be cancelled so far as it relates to the parcel or any parcel included in the partition order; and
+  - (iii) all entries and memorials affecting the record of title to any such parcel must be transferred to the qualified record of title:
+- (d) if, when the order is received by the Registrar-General of Land, the title to the land partitioned has not been registered, the partition order must be registered as a qualified record of title:
+- (e) the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) as to qualified records of title, subject to this Act and as far as they are applicable, apply to registration as a qualified record of title under this section:
+- (f) the Registrar-General of Land may continue under this section to record in a record of title that the title is qualified, so long as the number of owners exceeds 10.
 
-(2) The provisions of subsection (1) shall, as far as they are applicable and with any necessary modifications, extend and apply to any partition order that affects the legal title to any land that is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(2) The provisions of subsection (1) shall, as far as they are applicable and with any necessary modifications, extend and apply to any partition order that affects the legal title to any land that is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (3) For the purposes of subsection (1), a partition order shall be deemed to affect the legal title to land notwithstanding that any other person named in the order is so named as a trustee under the terms of a will.
 
@@ -7563,7 +7683,8 @@ If, on the partition of any land, the share or interest of any person in the lan
 
 <details><summary>Amendment history</summary>
 
-- Section 299(1)(a): substituted, on 28 September 1993, by section 14(1) of Te Ture Whenua Maori Amendment Act (No 2) 1993 (1993 No 104).
+- Section 299(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 299(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 299(4): repealed, on 28 September 1993, by section 14(2) of Te Ture Whenua Maori Amendment Act (No 2) 1993 (1993 No 104).
 
 </details>
@@ -7715,7 +7836,7 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 
 #### 306 Cancellation of partition orders
 
-(1) Subject to the provisions of this section, the court may at any time cancel, wholly or in part, any partition order made under this Act or under the corresponding provisions of any former Act, whether or not that order has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(1) Subject to the provisions of this section, the court may at any time cancel, wholly or in part, any partition order made under this Act or under the corresponding provisions of any former Act, whether or not that order has been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (2) If the whole of the land comprised in the order has been acquired by the present owner or that owner’s predecessor in title by any alienation, the court shall not cancel an order under this section without the consent of the present owner.
 
@@ -7726,6 +7847,12 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 (5) Upon the cancellation under this section of a partition order, the court shall, unless it considers such a course unnecessary, issue a declaratory order under [section 128](#DLM291285) declaring the current ownership of the land; and in such a case all the provisions of that section shall apply to the making of any such order, except that no notice of the order under subsection (3) of that section shall be necessary.
 
 1953 No 94 s 184; 1967 No 124 s 138
+
+<details><summary>Amendment history</summary>
+
+- Section 306(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Amalgamation and aggregation
 
@@ -7739,11 +7866,11 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 
 (3) Where the whole of the land comprised in any separate title is subject to any lease, licence, mortgage, charge, or other encumbrance, the court shall not make an amalgamation order without the consent of the lessee, licensee, mortgagee, or other person entitled to the benefit of the encumbrance, unless it is satisfied that the rights and interests of that person would not be detrimentally affected by the making of the order.
 
-(4) Where an order is made in respect of land subject to any lease, licence, mortgage, or other encumbrance, the court may make such order as it thinks proper for the apportionment or adjustment of the rights and obligations of any person under any such lease, licence, mortgage, or other encumbrance; and every order of apportionment or adjustment shall have effect according to its tenor in the same manner in all respects as if all necessary transfers, releases, covenants, and other dispositions or agreements had been duly made in that behalf by all persons concerned, and may be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) accordingly.
+(4) Where an order is made in respect of land subject to any lease, licence, mortgage, or other encumbrance, the court may make such order as it thinks proper for the apportionment or adjustment of the rights and obligations of any person under any such lease, licence, mortgage, or other encumbrance; and every order of apportionment or adjustment shall have effect according to its tenor in the same manner in all respects as if all necessary transfers, releases, covenants, and other dispositions or agreements had been duly made in that behalf by all persons concerned, and may be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) accordingly.
 
 (5) Notwithstanding anything to the contrary in [section 41](#DLM290905), an amalgamation order may be made to take effect on a date specified by the court, which may be a date earlier or later than the date of the minute of the order entered in the records of the court.
 
-(6) Subject to subsection (7), every amalgamation order shall, upon registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), constitute the title to the land included in it, without any transfer or other instrument of assurance.
+(6) Subject to subsection (7), every amalgamation order shall, upon registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), constitute the title to the land included in it, without any transfer or other instrument of assurance.
 
 (7) Where the land is vested in trust for the owners in the Māori Trustee or any other person, the order shall affect only the equitable estate of the beneficial owners.
 
@@ -7760,6 +7887,8 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 <details><summary>Amendment history</summary>
 
 - Section 307(1): amended, on 1 July 1994, by [section 22](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332861) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 307(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 307(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 307(7): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -7770,11 +7899,11 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 
 (1) Where the court is satisfied that any 2 or more areas of land to which this Part applies could be more conveniently worked or dealt with if they were held in common ownership, but that there is no reason to cancel the existing titles, it may make an aggregation order vesting the areas of land in the aggregate of the owners of those areas.
 
-(2) Upon registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), an aggregation order made under this section shall take effect according to its tenor to vest the land described in the order in the persons and in the shares named in the order.
+(2) Upon registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), an aggregation order made under this section shall take effect according to its tenor to vest the land described in the order in the persons and in the shares named in the order.
 
 (3) Any Crown land that, pursuant to this section, is vested in any Maori shall thereupon become Maori freehold land and the aggregation order shall so state.
 
-(4) Subject to subsection (5), the court may at any time cancel any aggregation order made under this section or under the corresponding provisions of any former enactment, whether or not that order has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and, in every such case,—
+(4) Subject to subsection (5), the court may at any time cancel any aggregation order made under this section or under the corresponding provisions of any former enactment, whether or not that order has been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and, in every such case,—
 
 - (a) each area of the land comprised in the order shall be deemed to be held by those persons who held it at the time of the making of the order or by their successors in title, and in the same relative shares; and
 - (b) [section 306(5)](#DLM292592) shall apply, with any necessary modifications, as if the aggregation order were a partition order.
@@ -7794,6 +7923,8 @@ the court may not exercise the power conferred on the court by subsection (5) un
 
 <details><summary>Amendment history</summary>
 
+- Section 308(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 308(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 308(4): amended, on 11 April 2001, by [section 15(1)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89699) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 308(5): added, on 11 April 2001, by [section 15(2)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89699) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 308(6): added, on 11 April 2001, by [section 15(2)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89699) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
@@ -8054,9 +8185,15 @@ the court may not exercise the power conferred on the court by subsection (5) un
 
 (3) The foregoing provisions of this section as to the cancellation of orders shall, as far as they are applicable and with any necessary modifications, apply to the variation pursuant to [section 322](#DLM292819) of an order of the court as to roadways.
 
-(4) Any order made by the court under this section shall, upon production, be registered by the District Land Registrar or the Registrar of Deeds, as the case may be; and the District Land Registrar is hereby authorised to make such amendments in any instrument of title as may be necessary to give effect to any order under this section.
+(4) Any order made by the court under this section shall, upon production, be registered by the Registrar-General of Land or the Registrar of Deeds, as the case may be; and the Registrar-General of Land is hereby authorised to make such amendments in any instrument of title as may be necessary to give effect to any order under this section.
 
 1953 No 94 s 424
+
+<details><summary>Amendment history</summary>
+
+- Section 323(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM292821"></a>
 
@@ -8070,9 +8207,15 @@ the court may not exercise the power conferred on the court by subsection (5) un
 
 (4) The land so included in any instrument of title shall thereupon vest in the owner or owners as if it had been originally included in it, and shall become subject to any reservations, trusts, rights, titles, interests, or encumbrances to which the land comprised in that instrument of title is then subject.
 
-(5) Any order made under this section shall, upon production, be registered by the District Land Registrar or the Registrar of Deeds, as the case may be, and where necessary the District Land Registrar shall amend any certificate of title so as to conform to the amendments made by the court under this section in any existing instrument of title.
+(5) Any order made under this section shall, upon production, be registered by the Registrar-General of Land or the Registrar of Deeds, as the case may be, and where necessary the Registrar-General of Land shall amend any record of title so as to conform to the amendments made by the court under this section in any existing instrument of title.
 
 1953 No 94 s 425; 1978 No 43 [s 3(4)](../1978/43-local-government-amendment-act-1978.md#DLM21254)
+
+<details><summary>Amendment history</summary>
+
+- Section 324(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM292822"></a>
 
@@ -8084,11 +8227,17 @@ the court may not exercise the power conferred on the court by subsection (5) un
 
 (3) The provisions of subsection (1) shall extend to apply in any case where the road was laid out over Crown land, and the land adjoining the road or portion of the road that has been closed is Maori freehold land or General land owned by Maori.
 
-(4) By the same or a subsequent order, the court may amend any existing title to include in it the land comprised in the road or portion of the road that has been closed, and the District Land Registrar is hereby authorised to make all necessary entries or amendments in any certificate of title or register.
+(4) By the same or a subsequent order, the court may amend any existing title to include in it the land comprised in the road or portion of the road that has been closed, and the Registrar-General of Land is hereby authorised to make all necessary entries or amendments in any record of title.
 
 (5) Unless the court otherwise orders, any land that is vested in any Maori pursuant to this section shall thereupon become Maori freehold land.
 
 1953 No 94 s 426; 1964 No 46 [s 11(1)](../1964/46-maori-purposes-act-1964.md#DLM353428); 1975 No 135 [s 16](../1975/135-maori-purposes-act-1975.md#DLM437772); 1978 No 43 [s 3(4)](../1978/43-local-government-amendment-act-1978.md#DLM21254)
+
+<details><summary>Amendment history</summary>
+
+- Section 325(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM292823"></a>
 
@@ -8096,11 +8245,17 @@ the court may not exercise the power conferred on the court by subsection (5) un
 
 (1) Where any roadway that is comprised in a separate instrument of title has, whether before or after the commencement of this Act, been laid out by the court over any Maori freehold land, the transfer by sale or otherwise of any land to which the roadway gives access shall, unless the instrument of alienation expressly provides to the contrary, be and be deemed to have been a transfer by the alienor to the alienee of the alienor’s interest (if any) in the roadway.
 
-(2) If any such instrument of title is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the alienee may apply for registration under that Act of any interest to which the alienee has become entitled under this section, and the District Land Registrar may register the same accordingly.
+(2) If any such instrument of title is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the alienee may apply for registration under that Act of any interest to which the alienee has become entitled under this section, and the Registrar-General of Land may register the same accordingly.
 
 (3) In any case to which subsection (1) does not apply, the alienee of any land to which any roadway gives access (whether or not a separate title exists in respect of the roadway) shall have the same rights of access and be subject to the same obligations as were enjoyed by or imposed on the alienor in respect of the roadway before the transfer.
 
 1953 No 94 s 427
+
+<details><summary>Amendment history</summary>
+
+- Section 326(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Landlocked Maori land
 
@@ -8195,7 +8350,7 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 - (c) the fencing of any land and the upkeep and maintenance of any fence; and
 - (d) the upkeep and maintenance of any land over which an easement is to be granted; and
 - (e) the powers of the court under [Part 16](#DLM292873) as to Maori land; and
-- (f) the carrying out of any survey that may be required by the Registrar-General of Land before the Registrar-General of Land will issue, in respect of any piece of land affected by the order, a certificate of title free of any limitations as to title or parcels within the meaning of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
+- (f) the carrying out of any survey that may be required by the Registrar-General of Land before the Registrar-General of Land will issue, in respect of any piece of land affected by the order, a record of title that is not qualified under [section 17](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017; and
 - (g) the time in which any work necessary to give effect to the order is to be carried out; and
 - (h) the execution, stamping, and delivery of any instrument; and
 - (i) such other matters as the court considers relevant.
@@ -8216,6 +8371,7 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 <details><summary>Amendment history</summary>
 
 - Section 326C: inserted, on 1 July 2002, by [section 51](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144338) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 326C(1)(f): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -8223,7 +8379,7 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 
 #### 326D Additional provisions relating to orders under sections 326B or 326C
 
-(1) Any order made under [section 326B(5)](#DLM292851) must be registered as an instrument under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), or the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), as the case may require.
+(1) Any order made under [section 326B(5)](#DLM292851) must be registered as an instrument under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), or the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), as the case may require.
 
 (2) This section and [sections 326A to 326C](#DLM292826) bind the Crown.
 
@@ -8240,6 +8396,7 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 <details><summary>Amendment history</summary>
 
 - Section 326D: inserted, on 1 July 2002, by [section 51](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144338) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 326D(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 326D(1): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
@@ -8384,11 +8541,17 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 (3) On or after any partition, exchange, alienation, or other disposition of the land so charged, the court may in like manner make a further order varying any former order and apportioning the charge in such manner as it thinks just, and any such subsequent order shall supersede all earlier charging orders so far as it is inconsistent with those earlier orders.
 
-(4) Every charging order under this section shall constitute a charge upon the land or upon the several parcels of the land, according to its tenor, and may be registered against the title to the land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(4) Every charging order under this section shall constitute a charge upon the land or upon the several parcels of the land, according to its tenor, and may be registered against the title to the land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (5) When any charge has been apportioned under this section, each part of that charge shall be deemed to constitute a separate charge.
 
 1953 No 94 s 408
+
+<details><summary>Amendment history</summary>
+
+- Section 333(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM292876"></a>
 
@@ -8616,7 +8779,7 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 (2) Any application under this section shall be dealt with by the court without notification or appearance of any person, and, subject to the provisions of this section, the court shall make the order sought as a matter of course.
 
-(3) Any order made by the court pursuant to this section shall take effect and may be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) Any order made by the court pursuant to this section shall take effect and may be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (4) Notwithstanding any provision to the contrary in the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298), no beneficial freehold interests in Maori freehold land of a bankrupt shall vest or be deemed to have vested in the Official Assignee otherwise than by an order made pursuant to this section, and the Official Assignee shall have no power to disclaim any interest vested in the Official Assignee by such an order.
 
@@ -8627,6 +8790,7 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 <details><summary>Amendment history</summary>
 
 - Section 343(1): amended, on 1 July 1994, by [section 20](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332859) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 343(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 343(4): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 343(5): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 
@@ -8685,9 +8849,15 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 #### 347 Orders in Council and Proclamations affecting title to be registered
 
-Every Order in Council or Proclamation made under the authority of this Act and affecting the title to land that is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) shall, on deposit with the District Land Registrar of a copy of the *Gazette* containing the Order in Council or Proclamation, or a copy of the Order in Council or Proclamation certified under the hand of the chief executive, be registered by the District Land Registrar without fee against the title to that land.
+Every Order in Council or Proclamation made under the authority of this Act and affecting the title to land that is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) shall, on deposit with the Registrar-General of Land of a copy of the *Gazette* containing the Order in Council or Proclamation, or a copy of the Order in Council or Proclamation certified under the hand of the chief executive, be registered by the Registrar-General of Land without fee against the title to that land.
 
 1953 No 94 s 465
+
+<details><summary>Amendment history</summary>
+
+- Section 347: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Transitional and consequential provisions
 
@@ -9340,6 +9510,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Māori Purposes Act 2017 (2017 No 18): [Part 5](../2017/18-maori-purposes-act-2017.md#DLM6982918)
 
