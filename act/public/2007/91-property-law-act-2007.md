@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 4 October 2007
 
@@ -102,8 +102,6 @@ In this Act, unless the context otherwise requires,—
 
 **debenture**, except in the term **mortgage debenture**, means a secured or unsecured debenture
 
-**deed**, in relation to land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), includes an instrument having the effect of a deed under that Act
-
 **default** means—
 
 - (a) a failure—
@@ -141,8 +139,8 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means any use of words, figures, or symbols (for example, an agreement, contract, deed, grant, or memorandum, or some other document that is certified, executed, or otherwise approved by or on behalf of a party or parties, or a judgment, order, or process of a court) that—
   - (i) creates, evidences, modifies, or extinguishes legal or equitable rights, interests, or liabilities (without being lodged, filed, or registered under an enactment, or after being so lodged, filed, or registered, or both); and
-  - (ii) is in a visible and tangible form and medium (for example, in handwriting, print, or both), or is in an electronic form in accordance with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017 or the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md); and
-- (b) includes any instrument as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
+  - (ii) is in a visible and tangible form and medium (for example, in handwriting, print, or both), or is in an electronic form in accordance with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017 or the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and
+- (b) *\[Repealed\]*
 - (c) includes any covenant expressed or implied (under this or any other enactment) in, and any variation of, any instrument as defined in paragraph (a) or (b); but
 - (d) does not include an enactment (though it may be in a form prescribed by one, or have covenants or terms implied in it under one, or both)
 
@@ -152,9 +150,9 @@ In this Act, unless the context otherwise requires,—
 
 **land** includes all estates and interests, whether freehold or chattel, in real property
 
-**land not under the Land Transfer Act 1952** means land other than land referred to in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act
+**land not under the Land Transfer Act 2017** means land other than land referred to in [section 4](../2017/30-land-transfer-act-2017.md#DLM6731039) of that Act
 
-**land under the Land Transfer Act 1952** means all land referred to in [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act
+**land under the Land Transfer Act 2017** means all land referred to in [section 4](../2017/30-land-transfer-act-2017.md#DLM6731039) of that Act
 
 **lease** means a lease of property, whether registered or unregistered, and includes a short-term lease and an agreement to lease
 
@@ -212,7 +210,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) in [subparts 4](#DLM969529) and [5](#DLM969539) of Part 5 and in [Part 6](#DLM969557), in relation to land, means—
   - (i) the holder of an estate in fee simple or a life interest in the land; or
-  - (ii) the holder of a licence to occupy the land within the meaning of [section 121A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; or
+  - (ii) the holder of a licence to occupy the land within the meaning of [section 122](../2017/30-land-transfer-act-2017.md#DLM6731275) of the Land Transfer Act 2017; or
   - (iii) the holder of a deferred payment licence under [section 65](../1948/64-land-act-1948.md#DLM251760) of the Land Act 1948; and
 - (b) in relation to a public reserve, includes the local authority, trustees, or persons having control of the reserve
 
@@ -223,9 +221,12 @@ In this Act, unless the context otherwise requires,—
   - (ii) is in the nature of income (and not in the nature of an instalment of a purchase price, repayment of capital, or capital gain) in the hands of the recipient; but
 - (b) does not include an annual sum payable to a person entitled to it under a policy of assurance of any description
 
-**person bound** means, in relation to an easement, a positive covenant, or a restrictive covenant burdening land, an owner or occupier of the land against whom the easement or covenant is enforceable
+**person bound** means, in relation to an easement, a positive covenant, a restrictive covenant, or a covenant in gross (as defined by [section 307A](#LMS120037)) burdening land, an owner or occupier of the land against whom the easement or covenant is enforceable
 
-**person entitled** means, in relation to an easement, a positive covenant, or a restrictive covenant benefiting land, an owner or occupier of the land who is entitled to enforce the easement or covenant
+**person entitled** means,—
+
+- (a) in relation to an easement, a positive covenant, or a restrictive covenant benefiting land, an owner or occupier of the land who is entitled to enforce the easement or covenant:
+- (b) in relation to a covenant in gross (as defined by [section 307A](#LMS120037)), a person who benefits from and is entitled to enforce the covenant
 
 **person entitled to redeem**, in relation to mortgaged property,—
 
@@ -240,7 +241,7 @@ In this Act, unless the context otherwise requires,—
 - (b) includes any estate or interest in property; and
 - (c) in [subpart 6](#DLM969604) of Part 6, has the extended meaning given to that term in [section 345(2)](#DLM969606)
 
-**proprietor**, in [sections 298](#DLM969523) and [315](#DLM969552) and in relation to an access lot, means a registered proprietor of—
+**proprietor**, in [sections 298](#DLM969523) and [315](#DLM969552) and in relation to an access lot, means a registered owner of—
 
 - (a) 1 or more undivided shares in the access lot; and
 - (b) 1 or more of the allotments served by the access lot
@@ -260,10 +261,8 @@ In this Act, unless the context otherwise requires,—
 
 **registered**,—
 
-- (a) in relation to an instrument concerning land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
-  - (i) means registered under that Act; and
-  - (ii) includes registered under the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md):
-- (b) in relation to an instrument concerning land that is not under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), means registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134):
+- (a) in relation to an instrument concerning land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), means land registered under that Act:
+- (b) in relation to an instrument concerning land that is not under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), means registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134):
 - (c) in relation to an instrument concerning a ship, means—
   - (i) registered in the New Zealand Register of Ships established under the [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026); or
   - (ii) recorded in a financing statement registered in the personal property securities register kept under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599); or
@@ -315,7 +314,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) entitling the owner or occupier of the land benefited by the easement to pass with vehicles over the land burdened by the easement; and
 - (b) created by—
-  - (i) an instrument registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+  - (i) an instrument registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
   - (ii) a contract or arrangement that is otherwise enforceable at law or in equity against the person bound
 
 **vendor mortgagee** means a mortgagee who applies to the Registrar under [section 188](#DLM969372) to conduct the sale of mortgaged land
@@ -331,7 +330,21 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **deed**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **instrument** paragraph (a)(ii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 4 **instrument** paragraph (a)(ii): amended, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
+- Section 4 **instrument** paragraph (b): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **land not under the Land Transfer Act 1952**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **land not under the Land Transfer Act 2017**: inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **land under the Land Transfer Act 1952**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **land under the Land Transfer Act 2017**: inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **owner** paragraph (a)(ii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **person bound**: amended, on 12 November 2018, by [section 238(1)](../2017/30-land-transfer-act-2017.md#DLM6731460) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **person entitled**: replaced, on 12 November 2018, by [section 238(2)](../2017/30-land-transfer-act-2017.md#DLM6731460) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **proprietor**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **registered** paragraph (a): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **registered** paragraph (b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **vehicular right of way** paragraph (b)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 4 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
 </details>
@@ -342,12 +355,18 @@ In this Act, unless the context otherwise requires,—
 
 (1) For the purposes of this Act, a person who acquires, claims, or derives title to property through another person includes a person—
 
-- (a) to whom an estate or interest in land passes under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
+- (a) to whom an estate or interest in land passes under [section 24](../2017/30-land-transfer-act-2017.md#DLM6731137) of the Land Transfer Act 2017; and
 - (b) who succeeds to the estate or interest in the land previously held by the other person, either directly or after the estate or interest has passed to 1 or more intermediate successors.
 
 (2) For the purposes of this Act, a will comes into operation on the death of the person who made the will.
 
 (3) For the purposes of this Act, an obligation that is not made in writing comes into operation at the time at which the obligation is entered into.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969111"></a>
 
@@ -381,12 +400,15 @@ This Act binds the Crown.
 
 (4) If a provision of this Act is inconsistent with a provision in another enactment, the provision in the other enactment prevails.
 
-(5) Without limiting subsection (4), this Act applies subject to—
-
-- (a) the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
-- (b) the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md).
+(5) Without limiting subsection (4), this Act applies subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (6) This section applies subject to any other provision of this Act or of another enactment providing otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3377913"></a>
 
@@ -602,7 +624,7 @@ A disclaimer of land is not valid unless it is made by deed or by order of a cou
 (5) If the power of attorney is an enduring power of attorney within the meaning of [Part 9](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127554) of the Protection of Personal and Property Rights Act 1988,—
 
 - (a) [section 103C](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634907) of that Act applies to it instead of subsections (1) to (4); but
-- (b) if a certificate of non-revocation of the power of attorney was given in respect of the enduring power of attorney before the commencement of [section 18](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126595) of the Protection of Personal and Property Rights Amendment Act 2007, subsections (1) to (4) of this section apply to the certificate instead of [section 103C](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634907) of the Protection of Personal and Property Rights Act 1988.
+- (b) if a certificate of non-revocation of the power of attorney was given in respect of the enduring power of attorney before the commencement of [section 18](90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968941) of the Protection of Personal and Property Rights Amendment Act 2007, subsections (1) to (4) of this section apply to the certificate instead of [section 103C](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM1634907) of the Protection of Personal and Property Rights Act 1988.
 
 1952 No 51 [ss 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
@@ -949,19 +971,23 @@ A term has no effect if it—
 
 <a id="DLM969164"></a>
 
-#### 41 Vendor must ensure register not limited as to title (whether or not register is also limited as to parcels)
+#### 41 Vendor must ensure record of title not limited or qualified as to title (whether or not also limited or qualified as to parcels)
 
-(1) This section applies to an agreement for the sale and purchase of land comprised in a register that—
+(1) This section applies to an agreement for the sale and purchase of land comprised in a register or record of title that—
 
 - (a) was created before the making of the agreement; and
-- (b) is limited as to title under [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (whether or not the register is also limited as to description of parcels under [section 191](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act).
+- (b) is limited as to title under [subpart 4](../2017/30-land-transfer-act-2017.md#DLM6731390) of Part 4 of the Land Transfer Act 2017 or is qualified as to title under [section 17](../2017/30-land-transfer-act-2017.md#DLM6731127) of that Act, whether or not it is also limited as to parcels under subpart 4 of Part 4 of that Act or qualified as described in section 17(1)(a) of that Act.
 
 (2) The vendor must, before the time of settlement, and unless the agreement provides otherwise,—
 
-- (a) do all acts (for example, prove all matters and comply with all requisitions by the Registrar-General) necessary to cause the register to cease to be limited as to title (whether or not the register remains limited as to description of parcels); and
-- (b) meet the expenses of complying with paragraph (a), including payment of any fee prescribed under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (a) do all acts (for example, prove all matters and comply with all requisitions by the Registrar-General) necessary to cause the record of title for the land to cease to be limited or qualified as to title (whether or not it remains limited as to parcels or qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017); and
+- (b) meet the expenses of complying with paragraph (a), including payment of any fee prescribed under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-1952 No 51 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+<details><summary>Amendment history</summary>
+
+- Section 41: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -997,7 +1023,7 @@ A term has no effect if it—
 (1) This subsection applies to an electronic instrument—
 
 - (a) prepared for registration after payment of money or the giving of other consideration for a contract; and
-- (b) that contains a certification that complies with [section 164A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; but
+- (b) that contains a certification that complies with [section 27](../2017/30-land-transfer-act-2017.md#DLM6731143) of the Land Transfer Act 2017; but
 - (c) only if that certification is given by a practitioner acting for the party who, under that contract, is entitled to give a receipt for the payment of that money or the giving of that other consideration.
 
 (2) On the production, through an electronic workspace facility, of an electronic instrument to which subsection (1) applies, the person liable under the contract to pay or give the money or other consideration may, without further authority than the instrument, pay or give the money or other consideration to the practitioner who gave the certification.
@@ -1011,16 +1037,22 @@ A term has no effect if it—
 
 (5) In this section,—
 
-**electronic instrument** and **electronic workspace facility** have the same meanings as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
+**electronic instrument** means an electronic instrument (as defined by [section 5(1)](../2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017) that relates to the transfer of, or other dealing with, land or that evidences title to land
 
-**paper instrument** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
+**electronic workspace facility** has the meaning given to it in [section 5(1)](../2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017
 
-**practitioner** means—
+**paper instrument** means a paper instrument (as defined by [section 5(1)](../2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017) that relates to the transfer of, or other dealing with, land or that evidences title to land
 
-- (a) a practitioner as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006; or
-- (b) a landbroker licensed by the Registrar-General under [section 229](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+**practitioner** means a practitioner as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
 
 1952 No 51 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 44(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 44(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969176"></a>
 
@@ -1342,11 +1374,17 @@ A co-surety, co-contractor, or co-debtor is not entitled to recover from any oth
 
 #### 57 Feudal incidents of estate in fee simple abolished
 
-(1) A Crown grant of land, or a certificate of title or computer register having the force and effect of a Crown grant of land, whether issued before, on, or after 1 January 2008, for an estate in fee simple confers on the person named in the Crown grant or the certificate of title or computer register a right of freehold tenure (free and common socage) without any incident of tenure for the benefit of the Crown.
+(1) A Crown grant of land, or a record of title having the force and effect of a Crown grant of land, whether issued before, on, or after 1 January 2008, for an estate in fee simple confers on the person named in the Crown grant or the record of title a right of freehold tenure (free and common socage) without any incident of tenure for the benefit of the Crown.
 
 (2) An estate in fee simple is transferable, and has always been transferable, without the permission of the Crown or the need to make any payment to the Crown.
 
 (3) An instrument purporting to create, transfer, or assign an estate in fee simple in any land subject to the reservation to the person executing the instrument of an estate in fee simple (subinfeudation) continues to create, transfer, or assign an estate in fee simple without any such reservation.
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969209"></a>
 
@@ -1385,9 +1423,15 @@ A co-surety, co-contractor, or co-debtor is not entitled to recover from any oth
 
 (2) A lessee acquires an estate in the land at the time fixed for the commencement of the lease, whether or not the lessee enters into possession of the land at that time.
 
-(3) Subsection (2) applies subject to [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(3) Subsection (2) applies subject to [sections 24](../2017/30-land-transfer-act-2017.md#DLM6731137) and [36](../2017/30-land-transfer-act-2017.md#DLM6731152) of the Land Transfer Act 2017.
 
 (4) Subsection (3) does not limit [section 8](#DLM969113).
+
+<details><summary>Amendment history</summary>
+
+- Section 60(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969212"></a>
 
@@ -1750,7 +1794,7 @@ A mortgage over land is not created by the deposit of the instruments of title r
 - (b) is executed by the mortgagee in the same manner as a deed is required to be executed; and
 - (c) states that the mortgagee discharges the property from the mortgage wholly or in part, or words to that effect.
 
-(2) A mortgage over land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) may also be wholly or partially discharged by a mortgage discharge instrument that is registered under that Act.
+(2) A mortgage over land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) may also be wholly or partially discharged by a mortgage discharge instrument that is registered under that Act.
 
 (3) A mortgage discharge instrument that is duly executed under subsection (1) or registered under subsection (2)—
 
@@ -1758,6 +1802,12 @@ A mortgage over land is not created by the deposit of the instruments of title r
 - (b) transfers or releases to the current mortgagor the interest of the mortgagee in the mortgaged property to the extent specified in the instrument.
 
 1952 No 51 [s 79(1)(a), (2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 83(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969244"></a>
 
@@ -1769,7 +1819,7 @@ A mortgage over land is not created by the deposit of the instruments of title r
 - (b) is executed by the mortgagee in the same manner as a deed is required to be executed; and
 - (c) states that the mortgagee assigns to the assignee all the amounts and all the benefits of any other obligations secured by the mortgage, and all rights, powers, and remedies of the mortgagee under the mortgage, and the whole of the mortgagee’s interest in the mortgaged property, or words to that effect.
 
-(2) The interest of a mortgagee under a mortgage over land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) may also be assigned by a transfer instrument that is registered under that Act.
+(2) The interest of a mortgagee under a mortgage over land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) may also be assigned by a transfer instrument that is registered under that Act.
 
 (3) An instrument that is duly executed under subsection (1) or registered under subsection (2) operates as if it were a deed and transfers to the assignee—
 
@@ -1779,6 +1829,12 @@ A mortgage over land is not created by the deposit of the instruments of title r
 - (d) all rights, powers, and remedies of the mortgagee under the mortgage.
 
 1952 No 51 [s 79(1)(b), (2), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 84(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969245"></a>
 
@@ -1817,9 +1873,15 @@ A mortgage over land is not created by the deposit of the instruments of title r
 - (a) be endorsed on, or attached to, the mortgage instrument, or have its existence recorded on or with the mortgage instrument; and
 - (b) be executed in the same manner as a deed is required to be executed.
 
-(6) A mortgage over land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) may also be varied by a mortgage variation instrument that is registered under that Act.
+(6) A mortgage over land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) may also be varied by a mortgage variation instrument that is registered under that Act.
 
 1952 No 51 [s 79(1)(c)–(f), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 85(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969246"></a>
 
@@ -1958,7 +2020,7 @@ In [sections 91](#DLM969255) and [92](#DLM969256)—
 
 (2) Subsection (1) applies unless a contrary intention is expressed (whether in the mortgage or otherwise) in accordance with [section 279(2)](#DLM969494).
 
-(3) Every registered mortgage over land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that comes into operation before 1 January 2008 contains an implied power of the mortgagee, upon the mortgagor’s default, to enter into possession of the mortgaged land.
+(3) Every registered mortgage over land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) that comes into operation before 1 January 2008 contains an implied power of the mortgagee, upon the mortgagor’s default, to enter into possession of the mortgaged land.
 
 (4) The power under subsection (3) may be exercised only—
 
@@ -1968,6 +2030,12 @@ In [sections 91](#DLM969255) and [92](#DLM969256)—
 (5) Subsection (4) is subject to [sections 127](#DLM969298) and [175](#DLM969356).
 
 1952 No 51 [s 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1952 No 52 [s 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 95(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969265"></a>
 
@@ -2120,10 +2188,16 @@ A term has no effect if it—
 - (c) on the mortgagee under any other mortgage, and the holder of any other encumbrance, over the mortgaged property (whether or not it has priority over the mortgage in question) if that mortgage or other encumbrance—
   - (i) is registered; or
   - (ii) is unregistered, but the person applying to the court under this section has actual notice of it; and
-- (d) in the case of mortgaged land, on any person who has lodged a caveat under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the land or any part of it; and
+- (d) in the case of mortgaged land, on any person who has lodged a caveat under [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the land or any part of it; and
 - (e) on every person, except the applicant, who would have been entitled to apply to the court under subsection (1).
 
 1952 No 51 [s 86(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 107(3)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969278"></a>
 
@@ -2182,7 +2256,7 @@ A court may, in a circumstance referred to in [section 109(1)](#DLM969279), make
 
 (1) A certificate by the Registrar that the amount ordered to be paid into court under [section 110](#DLM969280) was so paid, or a sealed copy of an order of a court declaring that all amounts secured by the mortgage have been paid in full, has effect as if it were a duly executed mortgage discharge instrument under [section 83](#DLM969243).
 
-(2) If the mortgage referred to in subsection (1) is over land and is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
+(2) If the mortgage referred to in subsection (1) is over land and is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002),—
 
 - (a) the Registrar-General must, on the registration of the certificate or order referred to in subsection (1), make an entry in the register relating to the certificate or order; and
 - (b) when an entry is made in the register under paragraph (a), the mortgage is discharged.
@@ -2213,6 +2287,12 @@ A court may, in a circumstance referred to in [section 109(1)](#DLM969279), make
 - (b) had been registered under [section 160](../1999/126-personal-property-securities-act-1999.md#DLM47187) of the Personal Property Securities Act 1999.
 
 1952 No 51 [s 87(2), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 111(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969282"></a>
 
@@ -2368,7 +2448,7 @@ Any rule of law entitling a mortgagee to foreclose the equity of redemption in m
 - (c) any mortgagee under a subsequent mortgage, and any holder of any other subsequent encumbrance, over the mortgaged land if—
   - (i) the subsequent mortgage or other subsequent encumbrance is registered; or
   - (ii) the subsequent mortgage or other subsequent encumbrance is unregistered, but either the mortgagee or receiver has actual notice of it; and
-- (d) any person who has lodged a caveat under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the mortgaged land or any part of it.
+- (d) any person who has lodged a caveat under [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the mortgaged land or any part of it.
 
 (2) A failure to comply with this section does not prevent—
 
@@ -2380,6 +2460,12 @@ Any rule of law entitling a mortgagee to foreclose the equity of redemption in m
 (3) However, if there is a failure to comply with this section, the mortgagee is liable in damages for any loss arising from that failure.
 
 1952 No 51 [s 92(4), (4A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 121(1)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969293"></a>
 
@@ -2758,9 +2844,15 @@ A term has no effect if it—
 
 (1) The Registrar-General or any other person need not inquire whether or not an occasion has arisen authorising a mortgagee to enter into a lease of land in accordance with [sections 142 to 145](#DLM969316).
 
-(2) No action lies under [section 172](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 for any loss, damage, or deprivation caused by the improper exercise by a mortgagee of a power conferred by [sections 142 to 145](#DLM969316).
+(2) No action lies under [section 58](../2017/30-land-transfer-act-2017.md#DLM6731190) or [59](../2017/30-land-transfer-act-2017.md#DLM6731191) of the Land Transfer Act 2017 for any loss, damage, or deprivation caused by the improper exercise by a mortgagee of a power conferred by [sections 142 to 145](#DLM969316).
 
 1952 No 51 [s 91(13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 146(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969321"></a>
 
@@ -2956,7 +3048,7 @@ A mortgagee in possession of mortgaged land is liable in damages to the followin
   - (i) every former mortgagor:
   - (ii) every covenantor:
   - (iii) every mortgagee under a subsequent mortgage, and every holder of any other subsequent encumbrance, over the mortgaged land or goods:
-  - (iv) every person who has lodged a caveat under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the mortgaged land or any part of it; and
+  - (iv) every person who has lodged a caveat under [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the mortgaged land or any part of it; and
 - (c) must, if the current mortgagor is a body corporate registered under an enactment, send a copy of the public notice to the Registrar within 5 working days after the date of entry into possession.
 
 (2) A notice given under subsection (1) must include—
@@ -2972,6 +3064,7 @@ A mortgagee in possession of mortgaged land is liable in damages to the followin
 
 <details><summary>Amendment history</summary>
 
+- Section 156(1)(b)(iv): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 156(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3119,7 +3212,7 @@ The Registrar may, on the application of a mortgagee or other person who is requ
   - (i) every former mortgagor:
   - (ii) every covenantor:
   - (iii) every mortgagee under a subsequent mortgage, and every holder of any other subsequent encumbrance, over the mortgaged land or goods:
-  - (iv) every person who has lodged a caveat under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the mortgaged land or any part of it.
+  - (iv) every person who has lodged a caveat under [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the mortgaged land or any part of it.
 
 (2) A mortgagee or other person required to prepare a report under [section 162](#DLM969339) or [163](#DLM969340) must, within 15 working days after receiving a written request for a copy of the report from any of the following persons, and on payment of the reasonable costs of making and sending the copy, send a copy of the report to the person requesting it:
 
@@ -3137,6 +3230,7 @@ The Registrar may, on the application of a mortgagee or other person who is requ
 
 <details><summary>Amendment history</summary>
 
+- Section 165(1)(b)(iv): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 165(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3364,12 +3458,19 @@ Law of Property Act 1925, 15 Geo 5, c 20 s 101 (UK)
 - (b) the mortgagee may execute all assurances and do all other things necessary to effect the transfer or assignment of the property; and
 - (c) the mortgagee must account for the proceeds of the sale as though the property had been sold by the mortgagee.
 
-(3) The mortgagee’s powers under subsection (2)(b) include, in the case of a mortgage over land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the power to do either or both of the following as if the land had been sold by the mortgagee:
+(3) The mortgagee’s powers under subsection (2)(b) include, in the case of a mortgage over land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the power to do either or both of the following as if the land had been sold by the mortgagee:
 
-- (a) execute a transfer instrument that may be registered under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act:
+- (a) execute a transfer instrument that may be registered under [section 103](../2017/30-land-transfer-act-2017.md#DLM6731246) of that Act:
 - (b) register a transfer instrument under that Act.
 
 (4) The adoption of an agreement for the sale and purchase of property by a mortgagee does not affect any liability in respect of the agreement of the current mortgagor, or any former mortgagor, who entered into or is otherwise bound by the agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 179(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 179(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969363"></a>
 
@@ -3420,9 +3521,9 @@ A mortgagee’s or receiver’s power to sell mortgaged land, or to sell mines o
 - (a) the mortgagee’s written receipt is a sufficient discharge to the purchaser for payment of the purchase money or other consideration; and
 - (b) the mortgagee may execute all assurances and do all other things necessary to transfer or assign the property to the purchaser.
 
-(2) The mortgagee’s powers under subsection (1)(b) include, in the case of a mortgage over land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the power to do either or both of the following:
+(2) The mortgagee’s powers under subsection (1)(b) include, in the case of a mortgage over land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the power to do either or both of the following:
 
-- (a) execute a transfer instrument that may be registered under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act:
+- (a) execute a transfer instrument that may be registered under [section 103](../2017/30-land-transfer-act-2017.md#DLM6731246) of that Act:
 - (b) register a transfer instrument under that Act.
 
 (3) However, if the mortgagee is the purchaser, the transfer or assignment must be executed or registered by the Registrar under [section 196](#DLM969382) or in accordance with an order of a court made under [section 200](#DLM969386).
@@ -3439,6 +3540,13 @@ A mortgagee’s or receiver’s power to sell mortgaged land, or to sell mines o
 (5) Subsection (4) is, in the case of an executed transfer instrument or other instrument, subject to the need for its registration under any enactment.
 
 1952 No 51 [s 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 183(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 183(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969367"></a>
 
@@ -3567,9 +3675,15 @@ The Registrar may, in accordance with [sections 188 to 198](#DLM969372), conduct
   - (iv) the mortgagee under any other mortgage or encumbrance over the land proposed to be sold (whether or not it has priority over the vendor mortgagee’s mortgage), if that other mortgage or encumbrance—
     - (A) is registered; or
     - (B) is unregistered but the vendor mortgagee has actual notice of it:
-  - (v) any person who has lodged a caveat under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the land or any part of it.
+  - (v) any person who has lodged a caveat under [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the land or any part of it.
 
 1952 No 51 [s 99(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 188(2)(b)(v): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969373"></a>
 
@@ -3730,13 +3844,19 @@ The Registrar may, at any time before the sale, consent to the correction of any
 
 #### 198 Registration of transfer instrument
 
-(1) A transfer instrument for land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), executed under [section 196](#DLM969382), may be registered.
+(1) A transfer instrument for land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), executed under [section 196](#DLM969382), may be registered.
 
 (2) The Registrar-General must, on the registration of a transfer instrument executed under [section 196](#DLM969382) or on a transfer instrument being otherwise registered under that section, make any entry in the register that is necessary to show that every registered mortgage or encumbrance over the land referred to in [section 197(1)(a)](#DLM969383) has been discharged.
 
 (3) Subsection (2) is subject to [section 197(1)(b)](#DLM969383).
 
 1952 No 51 [s 101(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 198(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969385"></a>
 
@@ -3796,7 +3916,13 @@ An application under [section 200](#DLM969386) must, unless the court orders oth
 - (d) on the mortgagee under any other mortgage, and on the holder of any other encumbrance, over the mortgaged property (whether or not the mortgage or encumbrance has priority over the mortgagee’s mortgage) if—
   - (i) the mortgage or encumbrance is registered; or
   - (ii) the mortgage or encumbrance is unregistered, but the mortgagee applying to the court under [section 200](#DLM969386) has actual notice of it; and
-- (e) in the case of mortgaged land, on any person who has lodged a caveat under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the land or any part of it.
+- (e) in the case of mortgaged land, on any person who has lodged a caveat under [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017, or a notice under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976 having the effect of a caveat, against the title to the land or any part of it.
+
+<details><summary>Amendment history</summary>
+
+- Section 201(e): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969388"></a>
 
@@ -3928,7 +4054,7 @@ A short-term lease may be made orally or in writing.
 
 (1) A lessee who occupies land under a short-term lease has a legal interest in the land.
 
-(2) However, subsection (1) is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(2) However, subsection (1) is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (3) The legal interest in the land of a lessee under a short-term lease who has given valuable consideration has priority in relation to any unregistered interest in the land—
 
@@ -3936,6 +4062,12 @@ A short-term lease may be made orally or in writing.
   - (i) the lessee entered into occupation of the land in good faith and without actual notice of the unregistered interest; and
   - (ii) no caveat for the unregistered interest was lodged against the title to the land at the time when the lessee entered into occupation of the land; or
 - (b) that is created after the lessee has entered into occupation of the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 209(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969410"></a>
 
@@ -3974,7 +4106,13 @@ If [section 210(1)(b)](#DLM969410) applies, all the obligations of the lessee un
 - (a) is fixed in the lease; and
 - (b) is later than the tenth anniversary date.
 
-(4) A lease that is valid only because of the application of this section cannot be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) but is to be treated for all purposes as creating an equitable estate in the land.
+(4) A lease that is valid only because of the application of this section cannot be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) but is to be treated for all purposes as creating an equitable estate in the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 212(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969414"></a>
 
@@ -4014,7 +4152,7 @@ If [section 210(1)(b)](#DLM969410) applies, all the obligations of the lessee un
 (3) If the term of a sublease to which this section applies will expire later than the expiry of the term of the superior lease,—
 
 - (a) the term of the sublease is reduced and will expire at the same time as the term of the superior lease; and
-- (b) the sublease cannot be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) but is to be treated for all purposes as creating an equitable estate in the land.
+- (b) the sublease cannot be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) but is to be treated for all purposes as creating an equitable estate in the land.
 
 (4) Subsection (3) does not affect any remedy that the sublessee may have for the reduction, in accordance with that subsection, of the term of the sublease.
 
@@ -4024,6 +4162,12 @@ If [section 210(1)(b)](#DLM969410) applies, all the obligations of the lessee un
 - (b) the term of the sublease is expressed to expire.
 
 (6) Although the term of a sublease to which this section applies (as expressed, reduced, or extended by this section) expires at the same time as the term of the superior lease, the sublessor must be treated as having a reversion expectant on the sublease.
+
+<details><summary>Amendment history</summary>
+
+- Section 215(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969417"></a>
 
@@ -4040,9 +4184,15 @@ If [section 210(1)(b)](#DLM969410) applies, all the obligations of the lessee un
 
 (4) For the purposes of this section, a sublease in respect of lease A includes any sublease entered into by a person deriving title through the lessee under lease A.
 
-(5) For the purposes of [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, a sublease in respect of lease A is an interest to which lease B is deemed to be subject.
+(5) For the purposes of [section 95](../2017/30-land-transfer-act-2017.md#DLM6731236) of the Land Transfer Act 2017, a sublease in respect of lease A is an interest to which lease B is deemed to be subject.
 
 Landlord and Tenant Act 1730, 4 Geo 2, c 28 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1730/28-landlord-and-tenant-act-1730.md) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 216(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969420"></a>
 
@@ -4694,7 +4844,7 @@ Landlord and Tenant Act 1730, 4 Geo 2, c 28 [s 4](https://github.com/joshmcarthu
 
 (1) An order of a court granting relief against the cancellation, or proposed cancellation, of a lease may be registered as an instrument under—
 
-- (a) the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+- (a) the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
 - (b) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
 
 (2) On and after the making of the order,—
@@ -4702,11 +4852,19 @@ Landlord and Tenant Act 1730, 4 Geo 2, c 28 [s 4](https://github.com/joshmcarthu
 - (a) the lessee and any sublessee continue to hold the land under the terms of the lease, without any need for a new lease or sublease to be entered into; and
 - (b) any right or interest deriving from any sublease is reinstated.
 
-(3) Subsection (2) is subject to subsection (4), but otherwise applies despite anything to the contrary in [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(3) Subsection (2) is subject to subsection (4), but otherwise applies despite anything to the contrary in [section 98](../2017/30-land-transfer-act-2017.md#DLM6731240) of the Land Transfer Act 2017.
 
-(4) If the Registrar-General has, under [section 121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, notified the re-entry of the lessor on the register, subsection (2) has effect only from the time at which the order granting relief is registered.
+(4) If the Registrar-General has, under [section 98](../2017/30-land-transfer-act-2017.md#DLM6731240) of the Land Transfer Act 2017, noted the re-entry of the lessor on the register, subsection (2) has effect only from the time at which the order granting relief is registered.
 
 Landlord and Tenant Act 1730, 4 Geo 2, c 28 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/imperial/1730/28-landlord-and-tenant-act-1730.md) (UK); 1952 No 51 [s 118](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 257(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 257(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 257(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969465"></a>
 
@@ -5361,8 +5519,8 @@ Prescription Act 1832, 2 and 3 Will 4, c 71 [ss 1](https://github.com/joshmcarth
 - (a) the instrument, contract, or arrangement creating the vehicular right of way; or
 - (b) the express terms of any other instrument; or
 - (c) a written memorandum executed, as the instrument creating the vehicular right of way was required to be executed, by the parties to that instrument; or
-- (d) an easement instrument registered under [section 90A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; or
-- (e) an easement variation instrument registered under [section 90C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+- (d) an easement instrument registered under [section 108](../2017/30-land-transfer-act-2017.md#DLM6731258) of the Land Transfer Act 2017; or
+- (e) an easement variation instrument registered under [section 112](../2017/30-land-transfer-act-2017.md#DLM6731262) of the Land Transfer Act 2017.
 
 (3) As between a person (**person A**) entitled to enforce those implied covenants and a person (**person B**) bound by them, a provision to which this subsection applies must be taken as negativing, varying, or extending any of those implied covenants only so long as the provision remains enforceable by person A against person B.
 
@@ -5370,14 +5528,23 @@ Prescription Act 1832, 2 and 3 Will 4, c 71 [ss 1](https://github.com/joshmcarth
 
 (5) The provisions of this section are in addition to, and not in derogation of, the provisions of—
 
-- (a) [section 90D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
+- (a) [section 111](../2017/30-land-transfer-act-2017.md#DLM6731261) of the Land Transfer Act 2017; and
 - (b) [section 27(3)](../1955/51-housing-act-1955.md#DLM291320) of the Housing Act 1955.
 
-(6) Rights and powers implied under [section 90D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 prevail if, and to the extent that, they are inconsistent with any covenants implied by this section.
+(6) Rights and powers implied under [section 111](../2017/30-land-transfer-act-2017.md#DLM6731261) of the Land Transfer Act 2017 prevail if, and to the extent that, they are inconsistent with any covenants implied by this section.
 
 (7) Subsection (6) does not limit [section 8](#DLM969113).
 
 1952 No 51 [s 126B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 297(2)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 297(2)(e): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 297(5)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 297(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Access lots
 
@@ -5406,18 +5573,25 @@ Prescription Act 1832, 2 and 3 Will 4, c 71 [ss 1](https://github.com/joshmcarth
 
 (2) The first condition is that the easement is granted on or after 24 November 1927 (which is the date on which the Property Law Amendment Act 1927 came into force).
 
-(3) The second condition is that the easement is granted by deed, or by an instrument registrable under the Land Transfer Act 1915 or the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) The second condition is that the easement is granted by deed, or by an instrument registrable under the Land Transfer Act 1915, the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (4) The third condition is that the deed or instrument referred to in subsection (3)—
 
 - (a) accurately defines the area on and over the burdened land in respect of which the right to access of light or air is intended to be provided; and
-- (b) if it is an instrument registrable under the Land Transfer Act 1915 or the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), is duly registered under the relevant Act within 12 months after the date on which it is executed by the grantor.
+- (b) if it is an instrument registrable under the Land Transfer Act 1915, the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), is duly registered under the relevant Act within 12 months after the date on which it is executed by the grantor.
 
 (5) This section does not limit or affect easements or rights of access to or use of light or air existing or acquired, by prescription or otherwise, before 27 July 1894 (which is the date on which the Light and Air Act 1894 came into force).
 
 (6) In this section and [section 300](#DLM969526), a reference to light or air includes a reference to both.
 
 1952 No 51 [ss 123–125](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 299(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 299(4)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969526"></a>
 
@@ -5434,6 +5608,14 @@ Prescription Act 1832, 2 and 3 Will 4, c 71 [ss 1](https://github.com/joshmcarth
 <a id="DLM969529"></a>
 
 ### Subpart 4 Covenants: operation
+
+### Positive and restrictive covenants (benefiting land)
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 November 2018, by [section 239](../2017/30-land-transfer-act-2017.md#DLM6731465) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969530"></a>
 
@@ -5496,7 +5678,7 @@ Prescription Act 1832, 2 and 3 Will 4, c 71 [ss 1](https://github.com/joshmcarth
 
 #### 304 Whether, and to what extent, administrator bound by covenant to which section 303 applies
 
-(1) This section applies to an administrator of the estate of a person who was bound, at the time of that person’s death, by a positive covenant to which [section 303](#DLM969532) applies.
+(1) This section applies to an administrator of the estate of a person who was bound, at the time of that person’s death, by a covenant to which [section 303](#DLM969532) applies.
 
 (2) The administrator is bound by the covenant—
 
@@ -5505,35 +5687,53 @@ Prescription Act 1832, 2 and 3 Will 4, c 71 [ss 1](https://github.com/joshmcarth
 
 1952 No 51 [s 64A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 304(1): amended, on 12 November 2018, by [section 240](../2017/30-land-transfer-act-2017.md#DLM6731467) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM969534"></a>
 
 #### 305 How rights under covenant to which section 303 applies rank in relation to other unregistered interests
 
 (1) The rights under a covenant to which [section 303](#DLM969532) applies rank, in relation to all other unregistered interests affecting the same land, as if the covenant were an equitable and not a legal interest.
 
-(2) The ranking, under subsection (1), of rights under a covenant is subject to the effect of the notification of the covenant, under [section 307](#DLM969536), in the register (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952).
+(2) The ranking, under subsection (1), of rights under a covenant is subject to the effect of the notation of the covenant, under [section 307](#DLM969536), in the register kept under [section 9](../2017/30-land-transfer-act-2017.md#DLM6731117) of the Land Transfer Act 2017.
 
 1952 No 51 [s 64A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 305(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969535"></a>
 
 #### 306 Certain duties under, and law on, restrictive covenants not limited or affected by section 303
 
-[Section 303](#DLM969532) does not limit or affect the following:
+[Sections 303](#DLM969532) and [307C](#LMS120039) do not limit or affect the following:
 
 - (a) the duty owed by a person holding an interest in land (other than the occupier of the land) to observe the terms of any restrictive covenant burdening the land:
 - (b) the law relating to restrictive covenants in gross.
 
 1952 No 51 [s 64A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 306: amended, on 12 November 2018, by [section 241](../2017/30-land-transfer-act-2017.md#DLM6731468) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM969536"></a>
 
-#### 307 Notification of covenants
+#### 307 Notation of covenants
 
 (1) This section applies to a covenant that—
 
 - (a) is a positive covenant or a restrictive covenant; and
-- (b) burdens land under the Land Transfer Act 1952; and
+- (b) burdens land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and
 - (c) benefits other land (whether under that Act or not); and
 - (d) is expressed in an instrument coming into operation on or after the relevant date.
 
@@ -5542,25 +5742,177 @@ Prescription Act 1832, 2 and 3 Will 4, c 71 [ss 1](https://github.com/joshmcarth
 - (a) for a restrictive covenant, 1 January 1953 (which is the date on which the [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) came into force); and
 - (b) for a positive covenant, 1 January 1987 (which is the application date specified in [section 64A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the Property Law Act 1952, as inserted by section 3 of the Property Law Amendment Act 1986).
 
-(3) The Registrar-General may enter in the register (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952) relating to the burdened land, the benefited land, or both, a notification of all or any of the following:
+(3) The Registrar-General may note on the record of title created under [section 12](../2017/30-land-transfer-act-2017.md#DLM6731121) of the Land Transfer Act 2017 for the burdened land, the benefited land, or both, a notation of all or any of the following:
 
 - (a) a covenant to which this section applies:
-- (b) an instrument purporting to affect the operation of a covenant notified under paragraph (a):
-- (c) a modification or revocation of a covenant notified under paragraph (a).
+- (b) an instrument purporting to affect the operation of a covenant noted under paragraph (a):
+- (c) a modification or revocation of a covenant noted under paragraph (a).
 
-(4) A covenant notified under subsection (3) is an interest notified on the register relating to the burdened land for the purposes of [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(4) A covenant noted under subsection (3) is an interest noted on the register relating to the burdened land to which [section 52(1)(b)](../2017/30-land-transfer-act-2017.md#DLM6731182) of the Land Transfer Act 2017 applies.
 
-(5) Notification of a covenant under subsection (3) makes the covenant an interest of the kind specified in subsection (4), but does not in any other way give the covenant any greater operation than it would otherwise have.
+(5) Notation of a covenant under subsection (3) makes the covenant an interest of the kind specified in subsection (4), but does not in any other way give the covenant any greater operation than it would otherwise have.
 
-(6) **Covenant**, in subsections (4) and (5), includes an instrument purporting to modify the operation, and a modification or revocation, of a covenant notified under subsection (3)(a).
+(6) **Covenant**, in subsections (4) and (5), includes an instrument purporting to modify the operation, and a modification or revocation, of a covenant noted under subsection (3)(a).
 
 1952 No 51 [s 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 307 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 307(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 307(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 307(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 307(3)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 307(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 307(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 307(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+### Covenants in gross
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 November 2018, by [section 242](../2017/30-land-transfer-act-2017.md#DLM6731469) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS120037"></a>
+
+#### 307A Covenants in gross
+
+In [sections 307B to 307F](#LMS120038) and [318A to 318E](#LMS120093), **covenant in gross** means a covenant that—
+
+- (a) is expressed in an instrument coming into operation on or after the commencement of this section; and
+- (b) requires the covenantor to do something, or to refrain from doing something, in relation to the covenantor’s land; and
+- (c) benefits another person, but is not attached to other land.
+
+<details><summary>Amendment history</summary>
+
+- Section 307A: inserted, on 12 November 2018, by [section 242](../2017/30-land-transfer-act-2017.md#DLM6731469) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS120038"></a>
+
+#### 307B Construction of covenant in gross
+
+(1) A covenant in gross is enforceable by—
+
+- (a) the covenantee; and
+- (b) persons claiming through the covenantee.
+
+(2) A covenant in gross binds—
+
+- (a) the covenantor; and
+- (b) the covenantor’s successors in title; and
+- (c) persons claiming through the covenantor or the covenantor’s successors in title.
+
+(3) Subsections (1) and (2) are subject to any contrary intention that appears in the instrument in which the covenant is expressed.
+
+(4) For the purposes of this section,—
+
+- (a) the covenantor’s successors in title include an occupier for the time being of the burdened land:
+- (b) a covenant in gross that requires the covenantor to refrain from doing something may relate to a subject matter not in existence when the covenant is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 307B: inserted, on 12 November 2018, by [section 242](../2017/30-land-transfer-act-2017.md#DLM6731469) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS120039"></a>
+
+#### 307C Legal effect of covenant in gross
+
+(1) A covenant in gross is binding in equity on—
+
+- (a) every person who becomes the owner of the burdened land,—
+  - (i) whether by acquisition from the covenantor or from any of the covenantor's successors in title; and
+  - (ii) whether or not for valuable consideration; and
+  - (iii) whether by operation of law or in any other manner; and
+- (b) every person who is for the time being the occupier of the burdened land.
+
+(2) A covenant in gross ceases to be binding on a person referred to in subsection (1) when that person ceases to be the owner or occupier of the burdened land, but without prejudice to that person's liability for breach of the covenant arising before that person ceased to be the owner or occupier of the land.
+
+(3) Subsections (1) and (2) are subject to any contrary intention that appears in the instrument in which the covenant is expressed.
+
+(4) The benefit of a covenant in gross is capable of being assigned.
+
+(5) This section overrides any other rule of law or equity, but is subject to [sections 307D](#LMS120040) and [307E](#LMS120041).
+
+<details><summary>Amendment history</summary>
+
+- Section 307C: inserted, on 12 November 2018, by [section 242](../2017/30-land-transfer-act-2017.md#DLM6731469) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS120040"></a>
+
+#### 307D Whether, and to what extent, administrator bound by covenant in gross
+
+(1) This section applies to an administrator of the estate of a person who was bound, at the time of that person's death, by a covenant in gross.
+
+(2) The administrator is bound by the covenant—
+
+- (a) only if assets of the estate are available in the administrator's hand for meeting the obligations under the covenant; and
+- (b) if so, only to the extent that they are so available.
+
+<details><summary>Amendment history</summary>
+
+- Section 307D: inserted, on 12 November 2018, by [section 242](../2017/30-land-transfer-act-2017.md#DLM6731469) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS120041"></a>
+
+#### 307E How rights under covenant in gross rank in relation to other unregistered interests
+
+(1) The rights under a covenant in gross rank, in relation to all other unregistered interests affecting the same land, as if the covenant were an equitable and not a legal interest.
+
+(2) The ranking, under subsection (1), of rights under a covenant in gross is subject to the effect of the notation of the covenant, under [section 307F](#LMS120043), in the register kept under [section 9](../2017/30-land-transfer-act-2017.md#DLM6731117) of the Land Transfer Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 307E: inserted, on 12 November 2018, by [section 242](../2017/30-land-transfer-act-2017.md#DLM6731469) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS120043"></a>
+
+#### 307F Notation of covenants in gross
+
+(1) This section applies to a covenant in gross that burdens land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
+
+(2) The Registrar may note on the record of title created under [section 12](../2017/30-land-transfer-act-2017.md#DLM6731121) of the Land Transfer Act 2017 for the land burdened by a covenant in gross all or any of the following:
+
+- (a) a covenant to which this section applies:
+- (b) an instrument purporting to affect the operation of a covenant noted under paragraph (a):
+- (c) a modification or revocation of a covenant noted under paragraph (a).
+
+(3) A covenant noted under subsection (2) is an interest noted on the register to which [section 52(1)(b)](../2017/30-land-transfer-act-2017.md#DLM6731182) of the Land Transfer Act 2017 applies.
+
+(4) Notation of a covenant under subsection (2) makes the covenant an interest of the kind specified in subsection (3), but does not in any other way give the covenant any greater operation than it would otherwise have.
+
+(5) **Covenant**, in subsections (3) and (4), includes an instrument purporting to modify the operation, and a modification or revocation, of a covenant noted under subsection (2)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 307F: inserted, on 12 November 2018, by [section 242](../2017/30-land-transfer-act-2017.md#DLM6731469) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969539"></a>
 
 ### Subpart 5 Easements, covenants, and access lots: enforcement, modification, and extinguishment
 
-### Enforcement of covenants by giving notice of work required
+### Enforcement of covenants benefiting land by giving notice of work required
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 12 November 2018, by [section 243](../2017/30-land-transfer-act-2017.md#DLM6731478) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969541"></a>
 
@@ -5632,7 +5984,13 @@ Every notice served under [section 308](#DLM969541) must—
 
 1952 No 51 [s 126E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
-### Enforcement, modification, and extinguishment of easements, covenants, and access lots by order of court
+### Enforcement, modification, and extinguishment of easements, covenants benefiting land, and access lots by order of court
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 12 November 2018, by [section 244](../2017/30-land-transfer-act-2017.md#DLM6731479) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969549"></a>
 
@@ -5700,31 +6058,157 @@ Every notice served under [section 308](#DLM969541) must—
 - (c) every person entitled who is of full age and capacity—
   - (i) has agreed that the easement or covenant should be modified or extinguished (wholly or in part); or
   - (ii) may reasonably be considered, by his or her or its acts or omissions, to have abandoned, or waived the right to, the easement or covenant, wholly or in part; or
-- (d) the proposed modification or extinguishment will not substantially injure any person entitled.
+- (d) the proposed modification or extinguishment will not substantially injure any person entitled; or
+- (e) in the case of a covenant, the covenant is contrary to public policy or to any enactment or rule of law; or
+- (f) in the case of a covenant, for any other reason it is just and equitable to modify or extinguish the covenant, wholly or partly.
 
 (2) An order under this section modifying or extinguishing the easement or covenant may require any person who made an application for the order to pay to any person specified in the order reasonable compensation as determined by the court.
 
 1952 No 51 [s 126G(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 317(1)(d): amended, on 12 November 2018, by [section 245(1)](../2017/30-land-transfer-act-2017.md#DLM6731480) of the Land Transfer Act 2017 (2017 No 30).
+- Section 317(1)(e): inserted, on 12 November 2018, by [section 245(2)](../2017/30-land-transfer-act-2017.md#DLM6731480) of the Land Transfer Act 2017 (2017 No 30).
+- Section 317(1)(f): inserted, on 12 November 2018, by [section 245(2)](../2017/30-land-transfer-act-2017.md#DLM6731480) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM969556"></a>
 
 #### 318 Registration and recording of orders under section 317
 
-(1) The Registrar-General must enter in the register (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952) relating to the burdened land or the benefited land or both all amendments or entries necessary to give effect to an order under [section 317](#DLM969554) in respect of—
+(1) The Registrar-General must enter on the record of title for the burdened land or the benefited land or both all amendments or entries necessary to give effect to an order under [section 317](#DLM969554) in respect of—
 
-- (a) an easement or covenant registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
-- (b) a covenant notified under [section 307](#DLM969536) of this Act.
+- (a) an easement or covenant registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
+- (b) a covenant noted under [section 307](#DLM969536) of this Act.
 
 (2) Those amendments and entries are, when so entered, binding on every person who is, or who later becomes, a person entitled, whether or not that person—
 
 - (a) was of full age and capacity at the time of the making of the order; or
 - (b) was a party to the proceeding.
 
-(3) If an order is made under [section 317](#DLM969554) in respect of an easement or covenant that is not an easement or covenant referred to in subsection (1)(a) or (b), a court may, on an application for the purpose and by a written direction, require a memorandum of the order to be recorded on any instruments of title or register relating to the burdened or the benefited land.
+(3) If an order is made under [section 317](#DLM969554) in respect of an easement or covenant that is not an easement or covenant referred to in subsection (1)(a) or (b), a court may, on an application for the purpose and by a written direction, require the order to be recorded on any instruments of title or register relating to the burdened or the benefited land.
 
 (4) Every person to whom a written direction under subsection (3) is addressed must comply with that direction.
 
 1952 No 51 [s 126G(6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 318(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 318(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 318(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 318(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+### Enforcement, modification, and extinguishment of covenants in gross
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 12 November 2018, by [section 246](../2017/30-land-transfer-act-2017.md#DLM6731481) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS120093"></a>
+
+#### 318A Application of sections 308 to 312 to positive covenants in gross
+
+(1) [Sections 308 to 312](#DLM969541) apply, with any necessary modifications, to a positive covenant in gross as if it were a covenant to which those sections apply.
+
+(2) In this section, **positive covenant in gross** means a covenant in gross that requires the covenantor to do something in relation to the covenantor’s land.
+
+<details><summary>Amendment history</summary>
+
+- Section 318A: inserted, on 12 November 2018, by [section 246](../2017/30-land-transfer-act-2017.md#DLM6731481) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS120094"></a>
+
+#### 318B Application of section 313 to covenants in gross
+
+[Section 313](#DLM969549) applies, with any necessary modifications, to a covenant in gross as if it were a covenant to which that section applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 318B: inserted, on 12 November 2018, by [section 246](../2017/30-land-transfer-act-2017.md#DLM6731481) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS120095"></a>
+
+#### 318C Application for order under section 318D
+
+(1) A person bound by a covenant in gross may apply to a court for an order under [section 318D](#LMS120096) modifying or extinguishing the covenant.
+
+(2) The application may be made in a proceeding brought by that person for the purpose or in a proceeding brought by any person in relation to, or in relation to land burdened by, that covenant.
+
+(3) The application must be served on—
+
+- (a) the territorial authority in accordance with relevant rules of court, unless the court directs otherwise on an application for the purpose; and
+- (b) any other persons, and in any manner, the court directs on an application for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 318C: inserted, on 12 November 2018, by [section 246](../2017/30-land-transfer-act-2017.md#DLM6731481) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS120096"></a>
+
+#### 318D Court may modify or extinguish covenant in gross
+
+(1) On an application (made and served in accordance with [section 318C](#LMS120095)) for an order under this section, a court may, by order, modify or extinguish (wholly or partly) the covenant to which the application relates if satisfied that—
+
+- (a) the covenant ought to be modified or extinguished (wholly or partly) because of a change since its creation in all or any of the following:
+  - (i) the nature or extent of the use being made of the burdened land:
+  - (ii) the character of the neighbourhood:
+  - (iii) any other circumstances the court considers relevant; or
+- (b) after reasonable inquiries have been made, the covenantee cannot be found; or
+- (c) the continuation of the covenant in its existing form would impede the reasonable use of the burdened land in a different way, or to a different extent, from that which could reasonably have been foreseen by the original covenantor and covenantee at the time of its creation; or
+- (d) every person entitled who is of full age and capacity—
+  - (i) has agreed that the covenant should be modified or extinguished (wholly or partly); or
+  - (ii) may reasonably be considered, by act or omission, to have abandoned, or waived the right to, the covenant, wholly or partly; or
+- (e) the proposed modification or extinguishment will not substantially injure any person entitled; or
+- (f) the covenant is contrary to public policy or to any enactment or rule of law; or
+- (g) for any other reason, it is just and equitable to modify or extinguish the covenant, wholly or partly.
+
+(2) An order under this section modifying or extinguishing the covenant may require the applicant for the order to pay to any other person specified in the order reasonable compensation as determined by the court.
+
+(3) Nothing in this section limits or affects the operation of any other enactment or rule of law under which a covenant in gross may be—
+
+- (a) declared void or voidable; or
+- (b) set aside, cancelled, or extinguished; or
+- (c) modified or varied.
+
+<details><summary>Amendment history</summary>
+
+- Section 318D: inserted, on 12 November 2018, by [section 246](../2017/30-land-transfer-act-2017.md#DLM6731481) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS120097"></a>
+
+#### 318E Registration and recording of orders under section 318D
+
+(1) If an order is made under [section 318D](#LMS120096) in respect of a covenant in gross that is noted (in accordance with [section 307F](#LMS120043)) on the record of title for the land burdened by the covenant, the Registrar must enter on the record of title all amendments or entries necessary to give effect to the order.
+
+(2) The amendments and entries are, when entered, binding on every person who is, or who later becomes, a person entitled, whether or not that person—
+
+- (a) was of full age and capacity at the time the order was made; or
+- (b) was a party to the proceeding.
+
+(3) If an order is made under [section 318D](#LMS120096) in respect of a covenant in gross to which subsection (1) does not apply, a court may, on an application for the purpose and by a written direction, require the order to be noted on any instruments of title or register relating to the burdened land.
+
+(4) Every person to whom a written direction under subsection (3) is addressed must comply with that direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 318E: inserted, on 12 November 2018, by [section 246](../2017/30-land-transfer-act-2017.md#DLM6731481) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969557"></a>
 
@@ -5908,7 +6392,7 @@ In this subpart,—
 
 (6) An order under subsection (1) may be registered as an instrument under, as the case requires,—
 
-- (a) the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+- (a) the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
 - (b) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134); or
 - (c) the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
@@ -5916,6 +6400,7 @@ In this subpart,—
 
 <details><summary>Amendment history</summary>
 
+- Section 325(6)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 325(6)(c): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
@@ -6026,7 +6511,7 @@ In determining an application for an order under [section 328](#DLM969585), the 
 
 (5) An order made under [section 328](#DLM969585) may be registered as an instrument under, as the case requires,—
 
-- (a) the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+- (a) the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
 - (b) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134); or
 - (c) the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
@@ -6034,6 +6519,7 @@ In determining an application for an order under [section 328](#DLM969585), the 
 
 <details><summary>Amendment history</summary>
 
+- Section 330(5)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 330(5)(c): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
@@ -6208,7 +6694,7 @@ This subpart applies to—
 
 (2) An order under subsection (1) (and any related order under subsection (4)) may be made—
 
-- (a) despite anything to the contrary in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); but
+- (a) despite anything to the contrary in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); but
 - (b) only if it does not contravene [section 340(1)](#DLM969600); and
 - (c) only on an application made and served in the manner required by or under [section 341](#DLM969601); and
 - (d) only after having regard to the matters specified in [section 342](#DLM969602).
@@ -6221,7 +6707,7 @@ This subpart applies to—
 
 (6) An order under subsection (1)(b) (and any related order under subsection (4)) may be registered as an instrument under—
 
-- (a) the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+- (a) the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
 - (b) the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134); or
 - (c) the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
@@ -6229,6 +6715,8 @@ This subpart applies to—
 
 <details><summary>Amendment history</summary>
 
+- Section 339(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 339(6)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 339(6)(c): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
@@ -6439,15 +6927,27 @@ The purpose of this subpart is to enable a court to order that property acquired
 - (c) the distribution of assets available to the trustee; and
 - (d) any other relevant matters.
 
-(4) This section overrides the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(4) This section overrides the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 1952 No 51 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 350(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969619"></a>
 
 ## Part 7 Miscellaneous provisions
 
-### Land not owned by the Crown and not under Land Transfer Act 1952
+### Land not owned by the Crown and not under Land Transfer Act 2017
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969621"></a>
 
@@ -6457,10 +6957,16 @@ The purpose of this subpart is to enable a court to order that property acquired
 
 - (a) land that is—
   - (i) not owned by the Crown; and
-  - (ii) not under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+  - (ii) not under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and
 - (b) instruments relating to land to which paragraph (a) applies.
 
 1952 No 51 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 351(a)(ii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Service of notices and other documents
 
@@ -6694,7 +7200,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 2008-01-01
 
-[Property Law Act 2007](#DLM969757)
+[Property Law Act 2007](#DLM968961)
 
 All items relating to Insolvency Act 1967 repealed by Insolvency Act 2006 coming in force on 3 December 2007. Schedule 7 amended accordingly.
 
@@ -6793,7 +7299,7 @@ The following are repealed:
 
 (7) Subsections (5) and (6) do not limit subsections (3) and (4); but subsections (1) to (6) are subject to express provision to the contrary in this Act or any other enactment.
 
-(8) Nothing in [section 365](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) or this section limits or affects the application of the Interpretation Act 1999.
+(8) Nothing in [section 365](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) or this section limits or affects the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
 
 1952 No 51 [s 155(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
 
@@ -7088,11 +7594,17 @@ If the mortgagor fails to pay any amounts secured by the mortgage on the due dat
   - (v) the formation of access ways and rights of way:
   - (vi) the creation of easements:
   - (vii) the execution of any bonds, covenants, or consent notices:
-- (c) to survey the mortgaged land and deposit a plan of subdivision under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (c) to survey the mortgaged land and deposit a plan of subdivision under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (3) The mortgagor irrevocably appoints the mortgagee as the attorney of the mortgagor to execute documents and do things that may be reasonably necessary or incidental to the exercise of the powers conferred by subclauses (1) and (2).
 
 (4) The mortgagee, as attorney of the mortgagor, has power from time to time to appoint and remove 1 or more substitute attorneys, and the mortgagor agrees to ratify and confirm anything that the mortgagee or a substitute attorney lawfully does or causes to be done under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 clause 14(2)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969672"></a>
 
@@ -7178,13 +7690,19 @@ If the mortgagor fails to pay any amounts secured by the mortgage on the due dat
 - (c) execute a new mortgage over any new or renewed lease or reversion in substitution for this mortgage on terms, covenants, and conditions as like or similar to those of the present mortgage as the circumstances will permit:
 - (d) enforce the rights of the mortgagor to any compensation, damages, or other amounts for any cause, including compensation for the value of improvements and buildings that is or may be payable if any person other than the mortgagor becomes the purchaser at auction of any right to a lease of the land, or otherwise:
 - (e) receive the compensation, damages, or other amounts referred to in paragraph (d) on behalf of the mortgagor:
-- (f) enter into, execute, and register any instrument that is necessary or expedient for any of the purposes specified in paragraphs (a) to (e) (including the making of a request to the Registrar-General under [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [118A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952).
+- (f) enter into, execute, and register any instrument that is necessary or expedient for any of the purposes specified in paragraphs (a) to (e) (including the making of an application to the Registrar-General under [section 95](../2017/30-land-transfer-act-2017.md#DLM6731236) or [96](../2017/30-land-transfer-act-2017.md#DLM6731238) of the Land Transfer Act 2017).
 
 (6) The mortgagee, as attorney of the mortgagor, has power from time to time to appoint and remove 1 or more substitute attorneys.
 
 (7) The mortgagor agrees to ratify and confirm anything that the mortgagee or a substitute attorney lawfully does or causes to be done under this clause.
 
 1952 No 51 [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) cls 14, 15
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 clause 17(5)(f): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969675"></a>
 
@@ -7210,7 +7728,13 @@ The mortgagee will, on payment by the mortgagor of all amounts and the performan
 - (c) for the purpose of any dealing concerning the land referred to in [clause 11(1)(c) or (i)](#DLM969668) of these covenants to which the mortgagee has not consented; or
 - (d) until the proper and reasonable costs of their production have first been paid to the mortgagee.
 
-(2) Subclause (1) does not apply if the mortgagee is required to produce the certificate of title or other instruments of title to the mortgaged land or the mortgage by a notice issued by the Registrar-General under [section 211](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 clause 19(2): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969677"></a>
 
@@ -7220,7 +7744,7 @@ The mortgagee will, on payment by the mortgagor of all amounts and the performan
 
 (2) If and as often as the mortgagor fails to pay any amounts secured by the mortgage on the due date, or fails to perform or observe any covenant expressed or implied in the mortgage, the mortgagor will pay the costs of the mortgagee (as between solicitor and client) of and incidental to the enforcement or attempted enforcement by the mortgagee of the mortgagee’s rights, remedies, and powers under the mortgage.
 
-(3) The costs of the mortgagee under subclause (2) include the costs of giving or attempted giving of any notice required by the Property Law Act 2007 and the costs of inspection and valuation of the mortgaged land.
+(3) The costs of the mortgagee under subclause (2) include the costs of giving or attempted giving of any notice required by the [Property Law Act 2007](#DLM968961) and the costs of inspection and valuation of the mortgaged land.
 
 <a id="DLM1409101"></a>
 
@@ -7409,7 +7933,7 @@ The mortgagee will, on payment by the mortgagor of all amounts and the performan
 
 (2) If and as often as the mortgagor fails to pay any amounts secured by the mortgage on the due date, or fails to perform or observe any covenant expressed or implied in the mortgage, the mortgagor will pay the costs of the mortgagee (as between solicitor and client) of and incidental to the enforcement or attempted enforcement by the mortgagee of the mortgagee’s rights, remedies, and powers under the mortgage.
 
-(3) The costs of the mortgagee under subclause (2) include the costs of giving or attempted giving of any notice required by the Property Law Act 2007 and the costs of inspection and valuation of the mortgaged goods.
+(3) The costs of the mortgagee under subclause (2) include the costs of giving or attempted giving of any notice required by the [Property Law Act 2007](#DLM968961) and the costs of inspection and valuation of the mortgaged goods.
 
 <a id="DLM969693"></a>
 
@@ -7767,9 +8291,15 @@ The owners and occupiers of the land for the benefit of which, and the land over
 
 <a id="DLM969741"></a>
 
-## Schedule 6 Provisions applying to land not owned by the Crown and not under Land Transfer Act 1952
+## Schedule 6 Provisions applying to land not owned by the Crown and not under Land Transfer Act 2017
 
 [s 351](#DLM969621)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM969742"></a>
 
@@ -8694,6 +9224,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [sections 238–246](../2017/30-land-transfer-act-2017.md#DLM6731460), [250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
