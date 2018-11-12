@@ -9,9 +9,9 @@ assent: "1975-10-03"
 
 # Domestic Actions Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/53-domestic-actions-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/53-domestic-actions-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/53-domestic-actions-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/53/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/53-domestic-actions-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/53-domestic-actions-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/53-domestic-actions-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/53/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 3 October 1975
 
@@ -208,15 +208,17 @@ Rules regulating the practice and procedure of the courts in proceedings under t
 
 (1) On any application made under [section 8](#DLM434495), such notice as the court directs shall be given to every person having or appearing to have an interest in the property in question, and any such person shall be entitled to appear and be heard in the matter as a party to the application.
 
-(2) An order made by the court pursuant to [section 8](#DLM434495) that a sum of money be paid to any person shall take effect as a judgment of the court in favour of that person for that sum and shall be enforceable accordingly, and a sum of money ordered to be paid in respect of any estate or interest in land shall also constitute a charge against that estate or interest, and may be registered under the provisions of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md).
+(2) An order made by the court pursuant to [section 8](#DLM434495) that a sum of money be paid to any person shall take effect as a judgment of the court in favour of that person for that sum and shall be enforceable accordingly, and a sum of money ordered to be paid in respect of any estate or interest in land shall also constitute a charge against that estate or interest, and may be registered under [subpart 5](../2017/30-land-transfer-act-2017.md#DLM6731268) of Part 3 of the Land Transfer Act 2017.
 
-(3) Where any order made pursuant to [section 8](#DLM434495) affects the ownership of any estate or interest in land which is registered in the office of the  Registrar or the Registrar of Deeds, a copy of the order sealed with the seal of the court shall, upon application by any party to the application and upon payment of the prescribed fee (if any), be registered by the  Registrar or the Registrar of Deeds, as the case may require, and shall thereupon have effect according to its tenor.
+(3) Where any order made pursuant to [section 8](#DLM434495) affects the ownership of any estate or interest in land which is registered in the office of the Registrar-General of Land or the Registrar of Deeds, a copy of the order sealed with the seal of the court shall, upon application by any party to the application and upon payment of the prescribed fee (if any), be registered by the Registrar-General of Land or the Registrar of Deeds, as the case may require, and shall thereupon have effect according to its tenor.
 
 (4) Without limiting the provisions of subsection (2), where under any order made pursuant to [section 8](#DLM434495) a person is or may be liable to pay a sum of money to another person, the court may direct that it be paid either in 1 sum or in instalments and either with or without security and otherwise in such manner and subject to such conditions as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
 - Section 10 heading: replaced, on 13 September 2002, by [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831) of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 10(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 10(3): amended, on 1 June 2002, pursuant to [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 
 </details>
@@ -244,6 +246,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
