@@ -9,7 +9,7 @@ assent: "2018-11-12"
 
 # Family Violence Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2018-11-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 12 November 2018
 
@@ -1418,7 +1418,7 @@ If a protection order is made on an application without notice, the respondent m
 - (b) apply under [section 159](#LMS113233) for the modification or discharge of the standard condition about weapons:
 - (c) apply under [section 108](#LMS113171) for a variation or discharge of any special conditions of the protection order:
 - (d) apply under [section 109](#LMS113172) for the protection order to be discharged:
-- (e) if a direction is made under [section 188](#LMS113294), in respect of the associated respondent, notify the court, under [section 189](#LMS113295), that the associated respondent objects to the direction.
+- (e) if a direction is made under [section 188](#LMS113294), in respect of the respondent, notify the court, under [section 189](#LMS113295), that the respondent objects to the direction.
 
 1995 No 86 [s 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
@@ -1432,7 +1432,7 @@ If a protection order is made on an application without notice and, under [secti
 - (b) apply under [section 160](#LMS113234) for the modification or discharge of the standard condition about weapons, in so far as the standard condition relates to the associated respondent:
 - (c) apply under [section 108](#LMS113171) for a variation or discharge of any special condition of the protection order, in so far as the special condition relates to the associated respondent:
 - (d) apply under [section 109](#LMS113172) for the protection order to be discharged, in so far as the order relates to the associated respondent:
-- (e) if a direction is made under [section 188](#LMS113294), in respect of the respondent, notify the court, under [section 189](#LMS113295), that the respondent objects to the direction.
+- (e) if a direction is made under [section 188](#LMS113294), in respect of the associated respondent, notify the court, under [section 189](#LMS113295), that the associated respondent objects to the direction.
 
 1995 No 86 [s 13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
