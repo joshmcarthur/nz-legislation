@@ -9,9 +9,9 @@ assent: "1969-10-02"
 
 # Administration Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 2 October 1969
 
@@ -458,7 +458,7 @@ Every administration of a will or with a will annexed shall be evidence of that 
 
 (2) *\[Repealed\]*
 
-(3) Every such certificate shall, in the absence of proof to the contrary, be sufficient evidence of the death and the date of death of the testator or intestate and of the grant of administration to the administrator for all purposes including registering the administrator as proprietor of any estate or interest in any land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or of any mining privilege under the Mining Act 1926, or of any securities issued by or property in any bank or company or body or association. No District Land Registrar or Mining Registrar or bank or company or body or association to which any such certificate is produced shall be concerned to inquire concerning the trusts on which the administrator holds any such land or mining privilege or securities or property, or (except where a caveat has been lodged under the authority of the Land Transfer Act 1952) as to his or her authority to transfer or deal with the same.
+(3) Every such certificate shall, in the absence of proof to the contrary, be sufficient evidence of the death and the date of death of the testator or intestate and of the grant of administration to the administrator for all purposes including registering the administrator as proprietor of any estate or interest in any land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), or of any mining privilege under the Mining Act 1926, or of any securities issued by or property in any bank or company or body or association. The Registrar-General of Land, the Mining Registrar, or any bank, company, body, or association to which any such certificate is produced is not concerned to inquire concerning the trusts on which the administrator holds any such land or mining privilege or securities or property, or (except where a caveat has been lodged under the authority of the Land Transfer Act 2017) as to his or her authority to transfer or deal with the same.
 
 (4) The fee payable to the Registrar in respect of each such certificate shall be $30 or such other amount as may from time to time be prescribed by the Governor-General by Order in Council.
 
@@ -468,6 +468,7 @@ Every administration of a will or with a will annexed shall be evidence of that 
 
 - Section 18(1): amended, on 1 January 1986, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/112-judicature-amendment-act-no-2-1985.md) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Section 18(2): repealed, on 24 May 1999, by [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 18(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(4): amended, on 1 July 2013, by [regulation 5(1)](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md#DLM5196144) of the High Court Fees Regulations 2013 (SR 2013/226).
 
 </details>
@@ -2033,6 +2034,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
