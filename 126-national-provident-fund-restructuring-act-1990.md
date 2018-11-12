@@ -9,9 +9,9 @@ assent: "1990-09-07"
 
 # National Provident Fund Restructuring Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 12 November 2018
 
 **Assent:** 7 September 1990
 
@@ -638,7 +638,7 @@ Where any property forming part of any pool or trust fund includes unclaimed mon
 
 #### 33 Registers
 
-(1) No Registrar of Deeds or District Land Registrar or any other person charged with the keeping of any books or registers shall be obliged solely by reason of the foregoing provisions of this Act to change the name of the Board from “National Provident Fund Board” to the “Board of Trustees of the National Provident Fund” in those books or registers or in any document.
+(1) No Registrar of Deeds or Registrar-General of Land or any other person charged with the keeping of any books or registers shall be obliged solely by reason of the foregoing provisions of this Act to change the name of the Board from “National Provident Fund Board” to the “Board of Trustees of the National Provident Fund” in those books or registers or in any document.
 
 (2) The presentation to any registrar or other person of any instrument, whether or not comprising an instrument of transfer, executed or purporting to be executed by the Board or a GAT subsidiary and relating to any property held immediately before the transfer day by the Board and—
 
@@ -646,6 +646,12 @@ Where any property forming part of any pool or trust fund includes unclaimed mon
 - (b) in the case of an instrument executed by a GAT subsidiary, containing a recital that the property is vested in the GAT subsidiary by virtue of the provisions of this Act shall, in the absence of evidence to the contrary, be sufficient proof that the property is vested in the GAT subsidiary.
 
 1986 No 129 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/129-development-finance-corporation-of-new-zealand-act-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM226009"></a>
 
@@ -3136,6 +3142,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
