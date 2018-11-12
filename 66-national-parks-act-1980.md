@@ -9,9 +9,9 @@ assent: "1980-12-17"
 
 # National Parks Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/66-national-parks-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/66-national-parks-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/66-national-parks-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/66/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 17 December 1980
 
@@ -2143,13 +2143,14 @@ the Minister may, at any time after the expiry of the notice, sell the vehicle t
 
 shall, in the absence of proof to the contrary, be sufficient evidence that the property is vested in the Crown.
 
-(6) Except as provided in subsections (3) and (5), nothing in this section shall derogate from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(6) Except as provided in subsections (3) and (5), nothing in this section shall derogate from the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 <details><summary>Amendment history</summary>
 
 - Section 73(2): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 73(3): amended, on 1 June 2002, pursuant to [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 73(5): amended, on 1 June 2002, pursuant to [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 73(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2171,9 +2172,9 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 
 <a id="DLM38520"></a>
 
-#### 76 Certificates of title in respect of national parks
+#### 76 Records of title in respect of national parks
 
-(1) The  Registrar for the Land Registration District in which is situated any land forming part of any national park shall, on completion of such surveys (if any) as may be necessary, and on being requested in writing to do so by the Director-General, issue a certificate or certificates of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in the name of Her Majesty in respect of any such land.
+(1) The  Registrar-General of Land must, on completion of such surveys (if any) as may be necessary, and on being requested in writing to do so by the Director-General, issue a record or records of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of Her Majesty in respect of any such land.
 
 (2) Subsection (1) shall not oblige any person to register any lease or licence granted under this Act.
 
@@ -2181,6 +2182,8 @@ All actions and proceedings by or on behalf of the Crown in connection with any 
 
 <details><summary>Amendment history</summary>
 
+- Section 76 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 76(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 76(1): amended, on 1 June 2002, pursuant to [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 76(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
@@ -2432,6 +2435,8 @@ see section 1
 
 An Act to amend the National Parks Act 1980
 
+<a id="LMS127892"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [National Parks Amendment Act 1996](../1996/4-national-parks-amendment-act-1996.md#DLM373399), and shall be read together with and deemed part of the National Parks Act 1980 (hereinafter referred to as the **principal Act**).
@@ -2439,6 +2444,8 @@ An Act to amend the National Parks Act 1980
 (2) Sections 2, 4, 5, 6, 7, 8, 9, 10, and 12 shall come into force on 1 July 1996.
 
 (3) Except as provided in subsection (2), this Act shall come into force on the day on which it receives the Royal assent.
+
+<a id="LMS127893"></a>
 
 #### 12 Transitional provisions relating to existing leases, etc
 
@@ -2465,6 +2472,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 123](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831742)
 
@@ -2494,7 +2503,7 @@ New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008 (2008 No 30)
 
 Protected Objects Amendment Act 2006 (2006 No 37): [section 35](../2006/37-protected-objects-amendment-act-2006.md#DLM376605)
 
-National Parks Amendment Act 2005 (2005 No 62)
+[National Parks Amendment Act 2005](../2005/62-national-parks-amendment-act-2005.md#DLM348458) (2005 No 62)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
