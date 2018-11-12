@@ -2,20 +2,28 @@
 title: "Land Transfer Amendment Act 1963"
 work: "act/public/1963/61"
 number: "1963 No 61"
-assent: "1963-10-23"
+assent: "1963-10-22"
 ---
 
 <a id="DLM349453"></a>
 
 # Land Transfer Amendment Act 1963
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/61-land-transfer-amendment-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/61-land-transfer-amendment-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/61/en/2008-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/61-land-transfer-amendment-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/61-land-transfer-amendment-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/61-land-transfer-amendment-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/61/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2008
+**Version as at:** 12 November 2018
 
 **Assent:** 23 October 1963
 
-This Act is administered in the Department of Justice
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Land Transfer Amendment Act 1963: repealed, on 12 November 2018, pursuant to [section 248(1)](../2017/30-land-transfer-act-2017.md#DLM6731490) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 An Act to amend the Land Transfer Act 1952
 
@@ -82,7 +90,7 @@ Provided that nothing in this subsection shall apply in any case where at the da
 
 (2) For the purposes of this section, a person shall be deemed to be under a disability while he is an infant or of unsound mind.
 
-(3) For the purposes of subsection [(2)](#DLM349470) of this section, but without prejudice to the generality thereof, a person shall be conclusively presumed to be of unsound mind while he is an inmate (otherwise than as a voluntary inpatient) in a hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
+(3) For the purposes of subsection (2) of this section, but without prejudice to the generality thereof, a person shall be conclusively presumed to be of unsound mind while he is an inmate (otherwise than as a voluntary inpatient) in a hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
 
 <details><summary>Amendment history</summary>
 
@@ -155,7 +163,7 @@ the Registrar shall refuse the application, either wholly or, as the case may be
 
 (1) Any person claiming any estate or interest, whether legal or equitable or beneficial, in the land or any part of the land to which any application relates may, before the expiration of the time fixed or extended pursuant to section [7](#DLM349477) of this Act, lodge a caveat in the prescribed form suitably altered to refer to and forbid the granting of the application in respect of that land or part thereof, as the case may be.
 
-(2) Nothing in section [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or section [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act shall apply to any caveat lodged pursuant to subsection [(1)](#DLM349480) of this section, but, except to the extent that they are inconsistent with the provisions of sections [9 to 12](#DLM349483) of this Act, sections [136(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [137(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act shall, with any necessary modifications, apply to such a caveat.
+(2) Nothing in section [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or section [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act shall apply to any caveat lodged pursuant to subsection (1) of this section, but, except to the extent that they are inconsistent with the provisions of sections [9 to 12](#DLM349483) of this Act, sections [136(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [137(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act shall, with any necessary modifications, apply to such a caveat.
 
 (3) Any caveat under this section may be withdrawn by the caveator or by his attorney or agent under a written authority, and either as to the whole or any part of the land to which it relates.
 
@@ -172,11 +180,11 @@ the Registrar shall refuse the application, either wholly or, as the case may be
 
 (1) Where the Registrar is satisfied that the person executing a caveat lodged pursuant to section [8](#DLM349480) of this Act is the registered proprietor of an estate in fee simple or an estate for life or in remainder, contingent or otherwise, or an estate by way of executory limitation that has not lapsed in the land to which the application relates or in any part of that land, the Registrar shall refuse the application in respect of the land to which the caveat relates.
 
-(2) Where a caveat lodged pursuant to section [8](#DLM349480) of this Act is executed by any person purporting to be the agent of the caveator thereunder, and the caveator is the registered proprietor of any of the estates referred to in subsection [(1)](#DLM349483) of this section, then, unless the Registrar is satisfied by evidence produced to him at the time of the lodging of the caveat that the person executing it has been duly authorised to do so, the Registrar shall give notice to him requiring him to satisfy the Registrar, before a date fixed in the notice, by confirmation of the registered proprietor or otherwise, that he has been duly authorised as aforesaid.
+(2) Where a caveat lodged pursuant to section [8](#DLM349480) of this Act is executed by any person purporting to be the agent of the caveator thereunder, and the caveator is the registered proprietor of any of the estates referred to in subsection (1) of this section, then, unless the Registrar is satisfied by evidence produced to him at the time of the lodging of the caveat that the person executing it has been duly authorised to do so, the Registrar shall give notice to him requiring him to satisfy the Registrar, before a date fixed in the notice, by confirmation of the registered proprietor or otherwise, that he has been duly authorised as aforesaid.
 
-(3) If the Registrar is not so satisfied within the time fixed in the notice given under subsection [(2)](#DLM349483) of this section, or within such extended time as the Registrar, in his discretion, may allow, the caveat shall be deemed to have lapsed at the expiration of that time or extended time, and the Registrar shall mark it as having lapsed under this subsection.
+(3) If the Registrar is not so satisfied within the time fixed in the notice given under subsection (2) of this section, or within such extended time as the Registrar, in his discretion, may allow, the caveat shall be deemed to have lapsed at the expiration of that time or extended time, and the Registrar shall mark it as having lapsed under this subsection.
 
-(4) Where the Registrar is satisfied that the person executing any caveat to which subsection [(2)](#DLM349483) of this section applies has been duly authorised to do so, he shall refuse the application in respect of the land to which the caveat relates.
+(4) Where the Registrar is satisfied that the person executing any caveat to which subsection (2) of this section applies has been duly authorised to do so, he shall refuse the application in respect of the land to which the caveat relates.
 
 <a id="DLM349484"></a>
 
@@ -192,7 +200,7 @@ the Registrar shall, unless he is of the opinion that the estate or interest cla
 - (c) Establish that claim in law and cause himself to be registered as the proprietor of the estate or interest claimed; or
 - (d) Satisfy the Registrar that the claim to that estate or interest is valid but is of such a nature that it is not capable of being converted into a registered estate or interest.
 
-(2) If, within the time fixed by any notice given under subsection [(1)](#DLM349484) of this section, or within such extended time as the Registrar, in his discretion, may allow, the caveator neither causes himself to be registered as the proprietor of the estate or interest claimed nor satisfies the Registrar as aforesaid, the caveat shall be deemed to have lapsed, and the Registrar shall mark it as having lapsed under this subsection.
+(2) If, within the time fixed by any notice given under subsection (1) of this section, or within such extended time as the Registrar, in his discretion, may allow, the caveator neither causes himself to be registered as the proprietor of the estate or interest claimed nor satisfies the Registrar as aforesaid, the caveat shall be deemed to have lapsed, and the Registrar shall mark it as having lapsed under this subsection.
 
 (3) If—
 
@@ -242,14 +250,14 @@ the Registrar shall, unless he is of the opinion that the estate or interest cla
 - (c) Establish that claim in law and cause himself to be registered as the proprietor of the estate or interest claimed; or
 - (d) Satisfy the Registrar that the claim to that estate or interest is valid but is of such a nature that it is not capable of being converted into a registered estate or interest.
 
-(2) If, within the time fixed by any notice given under subsection [(1)](#DLM349487) of this section, or within such extended time as the Registrar, in his discretion, may allow, the caveator neither causes himself to be registered as the proprietor of the estate or interest claimed nor satisfies the Registrar as aforesaid, the caveat shall be deemed to have lapsed, and the Registrar shall mark it as having lapsed under this subsection.
+(2) If, within the time fixed by any notice given under subsection (1) of this section, or within such extended time as the Registrar, in his discretion, may allow, the caveator neither causes himself to be registered as the proprietor of the estate or interest claimed nor satisfies the Registrar as aforesaid, the caveat shall be deemed to have lapsed, and the Registrar shall mark it as having lapsed under this subsection.
 
 (3) If, within the time fixed or extended as aforesaid, the caveator causes himself to be registered as the proprietor of the estate or interest claimed, the provisions of section [11](#DLM349486) of this Act, as far as they are applicable and with any necessary modifications, shall apply as if the caveator had been the registered proprietor of that estate or interest at the date of the lodging of the caveat.
 
 (4) If—
 
 - (a) The Registrar is of the opinion that the estate or interest claimed is sufficiently evidenced by the register; or
-- (b) Within the time fixed by any notice given under subsection [(1)](#DLM349487) of this section, or within such extended time as the Registrar, in his discretion, may allow, the caveator satisfies the Registrar as aforesaid,—
+- (b) Within the time fixed by any notice given under subsection (1) of this section, or within such extended time as the Registrar, in his discretion, may allow, the caveator satisfies the Registrar as aforesaid,—
 
 the provisions of section [11](#DLM349486) of this Act, as far as they are applicable and with any necessary modifications, shall apply as if the registered proprietor of, or, as the case may be, the person shown by the register to be entitled to the benefit of, the estate or interest claimed were the caveator.
 
@@ -284,7 +292,7 @@ Where pursuant to any provision of this Part of this Act the Registrar refuses a
 the Registrar shall give notice to the applicant requiring him to either—
 
 - (d) Supply a certificate by a licensed cadastral surveyor that the occupation boundaries, or such of the occupation boundaries as exist, of the land remaining subject to the application, or, as the case may be, of such part of that land as is not affected by or has ceased to be affected by any caveat lodged as aforesaid, coincide with the title boundaries of the land or of that part, as the case may be; or
-- (e) Deposit under subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of section 167 of the principal Act a plan of survey of so much of that land or of the part thereof as aforesaid as is contained within the boundaries specified in subsection [(3)](#DLM349490) of this section.
+- (e) Deposit under subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of section 167 of the principal Act a plan of survey of so much of that land or of the part thereof as aforesaid as is contained within the boundaries specified in subsection (3) of this section.
 
 (3) The boundaries on any such plan of survey shall be drawn as follows:
 
@@ -360,9 +368,9 @@ Where any application relates to land the registered proprietor of the fee simpl
 - (a) The Registrar shall not proceed with the application until—
   - (i) Where there is provision in any Act authorising the Crown to disclaim the land, the land has been disclaimed by the Crown in manner provided by that Act and the applicant has satisfied the Registrar that no proceedings have been commenced in any Court by any person under that Act to become the registered proprietor of the land; or
   - (ii) Where there is no such provision in any Act, the application is consented to in writing by the Secretary to the Treasury; and
-- (b) Where in any case to which subparagraph [(i)](#DLM349904) of paragraph (a) of this section applies the Registrar is aware that any person intends to commence such proceedings, he shall serve notice on that person that an application has been lodged under this Part of this Act and that he will proceed with the application unless the proceedings are commenced within a time specified in the notice and are duly proceeded with; and
+- (b) Where in any case to which subparagraph (i) of paragraph (a) of this section applies the Registrar is aware that any person intends to commence such proceedings, he shall serve notice on that person that an application has been lodged under this Part of this Act and that he will proceed with the application unless the proceedings are commenced within a time specified in the notice and are duly proceeded with; and
 - (c) Where any such proceedings have been commenced, the Registrar shall not proceed further with the application unless and until the proceedings have failed or been discontinued; and
-- (d) If such proceedings have not been commenced within the time fixed in the notice given under paragraph [(b)](#DLM349904) of this section, or within such further time as the Registrar, in his discretion, may allow, and duly proceeded with, the Registrar shall proceed with the application.
+- (d) If such proceedings have not been commenced within the time fixed in the notice given under paragraph (b) of this section, or within such further time as the Registrar, in his discretion, may allow, and duly proceeded with, the Registrar shall proceed with the application.
 
 <a id="DLM349905"></a>
 
@@ -446,16 +454,18 @@ No application shall be made under section [3](#DLM349467) of this Act—
 
 ## Schedule
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Land Transfer Amendment Act 1963. It incorporates all the amendments to the Land Transfer Amendment Act 1963 as at 1 January 2008. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transfer Amendment Act 1963 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): [section 248(1)](../2017/30-land-transfer-act-2017.md#DLM6731490)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
