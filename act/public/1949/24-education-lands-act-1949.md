@@ -2,22 +2,22 @@
 title: "Education Lands Act 1949"
 work: "act/public/1949/24"
 number: "1949 No 24"
-assent: "1949-10-20"
+assent: "1949-10-19"
 ---
 
 <a id="DLM257454"></a>
 
 # Education Lands Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/24-education-lands-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/24-education-lands-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/24-education-lands-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/24/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/24-education-lands-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/24-education-lands-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/24-education-lands-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/24/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 12 November 2018
 
 **Assent:** 20 October 1949
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -364,7 +364,7 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 
 (1) The Governor-General may, by Order in Council, declare that any land for the time being vested in Her Majesty for an educational purpose shall be vested in any university, agricultural college, board, high school trustees, kindergarten association or union, or other incorporated body named in the order, to be held upon trust for the same educational purpose as that for which the land was vested in Her Majesty; and thereupon the land shall be deemed to have been transferred to the body concerned in trust for the purpose specified in the order.
 
-(2) The District Land Registrar, on registration of any Order in Council under the last preceding subsection, shall make all necessary endorsements on the certificate of title in respect of the land, or, if no such certificate has been issued, shall on the completion of such surveys (if any) as may be necessary, issue a certificate of title in the name of the body concerned.
+(2) The Registrar-General of Land, on registration of any Order in Council under the last preceding subsection, shall make all necessary endorsements on the record of title in respect of the land, or, if no such record has been issued, shall on the completion of such surveys (if any) as may be necessary, issue a record of title in the name of the body concerned.
 
 (3) The Minister may from time to time, by notice in the *Gazette*, grant permission on such terms and for such period as he thinks fit to any kindergarten association to use for the purposes of a kindergarten, or to any playcentre association to use for the purposes of a playcentre, any land vested in Her Majesty for the purposes of pre-school education.
 
@@ -372,7 +372,7 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 
 (5) The Governor-General may from time to time, by Order in Council published in the *Gazette*, vary the trusts on which any land is for the time being held by Her Majesty for educational purposes, and may in like manner declare any such land which is not required for the purposes for which it is held to be Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), freed and discharged from every educational trust affecting the same.
 
-(6) The District Land Registrar, on registration of any Order in Council under the last preceding subsection shall make all necessary endorsements on any certificate of title in respect of the land, or, in the case of an order declaring any such land to be Crown land, shall, subject to the provisions of [section 17](#DLM258278), cancel any certificate of title in respect of the land.
+(6) The Registrar-General of Land, on registration of any Order in Council under the last preceding subsection shall make all necessary endorsements on any record of title in respect of the land, or, in the case of an order declaring any such land to be Crown land, shall, subject to the provisions of [section 17](#DLM258278), cancel any record of title in respect of the land.
 
 1948 No 61 s 9
 
@@ -380,10 +380,12 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 
 - Section 15(1): replaced, on 13 December 1979, by section 3(1) of the Education Lands Amendment Act 1979 (1979 No 86).
 - Section 15(1): amended, on 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Section 15(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 15(3): replaced, on 4 July 1975, by section 5 of the Education Lands Amendment Act 1975 (1975 No 12).
 - Section 15(4): amended, on 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
 - Section 15(4): amended, on 16 October 1957, pursuant to section 3(2)(b) of the New Zealand University Amendment Act 1957 (1957 No 23).
 - Section 15(5): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 15(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -408,23 +410,31 @@ Except in the case of a sale to Her Majesty the Queen under subsection (2) of th
 
 <a id="DLM258278"></a>
 
-#### 17 Cancellation of certificate of title in respect of land transferred to or vested in the Crown
+#### 17 Cancellation of record of title in respect of land transferred to or vested in the Crown
 
-(1) Every certificate of title in respect of any land transferred to or vested in Her Majesty under any of the provisions of this Act or declared to be Crown land under subsection (5) of [section 15](#DLM258268) which is not subject to a registered lease current at the date of transfer or vesting or of the Order in Council or Proclamation, as the case may be, shall, without further authority than this subsection, be cancelled by the District Land Registrar. Where any such land is subject to a registered lease current at the date of transfer or vesting or of the Order in Council or Proclamation, as the case may be, the District Land Registrar shall, without further authority than this subsection, make all necessary endorsements on any certificate of title in respect of the land, and the certificate shall enure in the name of Her Majesty until the expiration or sooner determination of the lease and shall then be cancelled by the District Land Registrar.
+(1) Every record of title in respect of any land transferred to or vested in Her Majesty under any of the provisions of this Act or declared to be Crown land under subsection (5) of [section 15](#DLM258268) which is not subject to a registered lease current at the date of transfer or vesting or of the Order in Council or Proclamation, as the case may be, shall, without further authority than this subsection, be cancelled by the Registrar-General of Land. Where any such land is subject to a registered lease current at the date of transfer or vesting or of the Order in Council or Proclamation, as the case may be, the Registrar-General of Land shall, without further authority than this subsection, make all necessary endorsements on any record of title in respect of the land, and the record shall enure in the name of Her Majesty until the expiration or sooner determination of the lease and shall then be cancelled by the Registrar-General of Land.
 
-(2) No cancellation of a certificate of title under this section shall in any way affect the rights of any person entitled to any lease, encumbrance, lien, or easement in existence at the time of the cancellation over the land comprised in the certificate of title.
+(2) No cancellation of a record of title under this section shall in any way affect the rights of any person entitled to any lease, encumbrance, lien, or easement in existence at the time of the cancellation over the land comprised in the record of title.
+
+<details><summary>Amendment history</summary>
+
+- Section 17 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 17(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 17(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM258279"></a>
 
 #### 18 Director-General of Lands may certify transfers to Crown
 
-Transfers of land to Her Majesty the Queen under any of the provisions of this Act shall be certified as correct for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) by the Director-General of Lands, and any such transfer so certified may be accepted for registration under that Act.
+Transfers of land to Her Majesty the Queen under any of the provisions of this Act shall be certified as correct for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) by the Director-General of Lands, and any such transfer so certified may be accepted for registration under that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 18 heading: amended (with effect on 1 April 1987), on 1 July 1987, pursuant to section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 18: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 18: amended (with effect on 1 April 1987), on 1 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 18: amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
 
 </details>
 
@@ -684,6 +694,7 @@ The enactments specified in [Schedule 2](#DLM258299) are hereby amended in the m
 | Part Lot 63, Plan 1618, Awamoa Estate, being Part Section 44, Block IV, Oamaru Survey District |  | 33 |  | 0 |  | 0 | 265/291 |
 | Section 9, Block XXVI, Town of Palmerston |  | 0 |  | 1 |  | 4 | 4/297 |
 | Section 5A, Block X, Awamoko Survey District |  | 117 |  | 2 |  | 17 | 126/76 |
+|  |  |  |  |  |  |  |  |
 | *Otago Boys' and Girls' High School Reserves* |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | (Otago Registry in each case) |
 | Sections 8, 19 to 29 of Block VI, Sections 5 to 16 and 20 to 31 of Block VII, Sections 5 to 17 and 21 to 33 of Block VIII, Sections 1, 2, 7, 8, 13, 14, 15, 17, 18, 20, 22 to 28, and 31 to 35, of Block IX, Sections 2 to 22 and 25 to 37 of Block X, Town of Arden |  | 29 |  | 1 |  | 38.8 | 69/201 |
@@ -768,6 +779,9 @@ The enactments specified in [Schedule 2](#DLM258299) are hereby amended in the m
 | Run 161A, Blocks V, VI, VIII, X, and XI, Mokoreta Survey District |  | 7 550 |  | 0 |  | 0 | (no certificate of title issued) |
 | Section 23, Block IV, Mokoreta Survey District |  | 130 |  | 1 |  | 24 | 46/186 |
 | Section 1 of Block I, Sections 12 and 13 of Block IV, Sections 6 to 9, 18, and 19 of Block V, Sections 4 to 9 and 13 of Block IX, Sections 2, 11, 12, and 13 and part Sections 9, 10, 14, 15, 16, Block X, Sections 5, 6, and 12 to 17, and part Sections 10, 11, Block XI, Sections 1 to 16, Block XVI, Sections 1 to 16, Block XVII, Sections 1 to 14, Part Sections 15, 16, Block XVIII, Town of Mokoreta |  | 19 |  | 2 |  | 22.2 | 27/65 |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
 | *Southland Boys' and Girls' High Schools Reserves* |  |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | (Southland Registry in each case) |
 | Section 12, Block LII, Town of Invercargill |  | 0 |  | 1 |  | 0 | 97/183 |
@@ -882,13 +896,15 @@ This is a reprint of the Education Lands Act 1949 that incorporates all the amen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
