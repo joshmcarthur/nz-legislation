@@ -9,17 +9,17 @@ assent: "1989-10-25"
 
 # Crown Forest Assets Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/99-crown-forest-assets-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/99/en/1998-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/99-crown-forest-assets-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/99-crown-forest-assets-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/99/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 1998
+**Version as at:** 12 November 2018
 
 **Assent:** 25 October 1989
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Treasury.
 
@@ -132,11 +132,19 @@ All Crown forest land, irrespective of its status before the commencement of thi
 
 <a id="DLM192311"></a>
 
-#### 6 Certificates of title for Crown forest land
+#### 6 Records of title for Crown forest land
 
-(1) Notwithstanding the provisions of any other Act, a District Land Registrar shall, on written application by any person authorised by a responsible Minister and without further authority than this section, in respect of any Crown forest land that is already incorporated in the register or otherwise registered in the land registry office of the land registration district concerned, make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to record that the estate or interest of the Crown in the land is held under this Act.
+(1) Notwithstanding the provisions of any other Act, the Registrar-General of Land shall, on written application by any person authorised by a responsible Minister and without further authority than this section, in respect of any Crown forest land that is already incorporated in the register or otherwise registered, make such entries in the register and generally do all such things as may be necessary to record that the estate or interest of the Crown in the land is held under this Act.
 
-(2) A District Land Registrar shall, subject to the deposit of any plans which may be required, on written application by any person authorised by a responsible Minister, issue a certificate of title for the fee simple estate in Crown forest land in form No 2 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, amended as appropriate. Every such certificate of title shall record that the estate or interest of the Crown is held under this Act.
+(2) The Registrar-General of Land shall, subject to the deposit of any plans which may be required, on written application by any person authorised by a responsible Minister, issue a record of title for the fee simple estate in Crown forest land, amended as appropriate. Every such record of title shall record that the estate or interest of the Crown is held under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 6 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 6(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 6(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM192312"></a>
 
@@ -144,7 +152,13 @@ All Crown forest land, irrespective of its status before the commencement of thi
 
 (1) Every application under [section 6](#DLM192311) shall be accompanied by a certificate from the Chief Surveyor for the district concerned that the land is Crown forest land and containing particulars of every Crown forestry licence relating to that land.
 
-(2) A certificate obtained under subsection (1) shall be conclusive evidence to the District Land Registrar that the land is Crown forest land and is subject to the Crown forestry licence referred to in the certificate.
+(2) A certificate obtained under subsection (1) shall be conclusive evidence to the Registrar-General of Land that the land is Crown forest land and is subject to the Crown forestry licence referred to in the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM192313"></a>
 
@@ -163,19 +177,24 @@ for such consideration, and on such terms and conditions, as the responsible Min
 
 #### 8A Registration of easements
 
-(1) Notwithstanding anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), where an easement is granted or reserved over or in favour of Crown forest land for which no certificate of title has been issued, a District Land Registrar shall, on written application by either of the responsible Ministers, register the instrument granting or reserving the easement by constituting it a folium of the register.
+(1) Despite anything in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), where an easement is granted or reserved over or in favour of Crown forest land for which no record of title has been issued, the Registrar-General of Land must, on written application by either of the responsible Ministers, register the instrument granting or reserving the easement by creating a record of title for the easement.
 
-(2) Before a District Land Registrar registers the instrument, the Chief Surveyor for the land district in which the Crown forest land is situated must issue a certificate as to the correctness of the description of the land contained in the instrument or endorse on the instrument a certificate to that effect.
+(2) Before the Registrar-General of Land registers the instrument, the Chief Surveyor for the land district in which the Crown forest land is situated must issue a certificate as to the correctness of the description of the land contained in the instrument or endorse on the instrument a certificate to that effect.
 
-(3) A certificate in accordance with subsection (2) shall be conclusive evidence to the District Land Registrar of the matters required to be stated therein.
+(3) A certificate in accordance with subsection (2) shall be conclusive evidence to the Registrar-General of Land of the matters required to be stated therein.
 
-(4) Where an instrument granting or reserving an easement over or in favour of Crown forest land is constituted a folium of the register, the easement shall be treated for all purposes, including all subsequent dealings, as if it had been created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(4) Where an instrument granting or reserving an easement over or in favour of Crown forest land is registered, the easement shall be treated for all purposes, including all subsequent dealings, as if it had been created under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(5) Where an instrument granting or reserving an easement over or in favour of Crown forest land is constituted a folium of the register and the land is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), before issuing a certificate of title under that Act in respect of the land, the District Land Registrar shall make all entries necessary to record the registration of the easement.
+(5) Where an instrument granting or reserving an easement over or in favour of Crown forest land has been registered under subsection (1) and the land is later registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must make all entries necessary to record the registration of the easement on the record of title for the land.
 
 <details><summary>Amendment history</summary>
 
 - Section 8A: inserted, on 18 December 1992, by section 2 of the Crown Forest Assets Amendment Act 1992 (1992 No 135).
+- Section 8A(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 8A(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 8A(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 8A(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 8A(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -187,7 +206,7 @@ for such consideration, and on such terms and conditions, as the responsible Min
 
 (2) The responsible Ministers may, on behalf of the Crown, in writing, appoint Crown Forestry Management Limited or any other person to act on behalf of the Crown to manage any contract, not being a contract that is a Crown forestry asset within the meaning of that term in [section 2](#DLM191774), for the supply of timber from Crown forest land whether entered into before or after the commencement of this Act. The appointment may be with or without consideration and may be on such terms and conditions as the responsible Ministers may agree with the appointee.
 
-(3) A copy of any instrument under this section may be lodged with a District Land Registrar or Chief Surveyor and shall, for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), be conclusive evidence of the authority of the person named in the instrument to exercise the powers conferred by it.
+(3) A copy of any instrument under this section may be lodged with the Registrar-General of Land or Surveyor-General and shall, for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be conclusive evidence of the authority of the person named in the instrument to exercise the powers conferred by it.
 
 (4) Where Crown Forestry Management Limited or any other person is appointed to manage any contract pursuant to subsection (1) or subsection (2), every reference in any such contract to the Minister of Forests, the New Zealand Forest Service, the Director-General of Forests, a conservator, or a forestry officer, shall be read as a reference to the manager appointed under this section.
 
@@ -195,6 +214,7 @@ for such consideration, and on such terms and conditions, as the responsible Min
 
 - Section 9(1): amended, on 31 May 1996, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 - Section 9(2): amended, on 31 May 1996, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
+- Section 9(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 9(4): amended, on 31 May 1996, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 
 </details>
@@ -215,12 +235,13 @@ for such consideration, and on such terms and conditions, as the responsible Min
 
 (6) No delegation shall prevent the exercise by the responsible Ministers of any of the functions, duties, and powers conferred by this Act.
 
-(7) A copy of any instrument of delegation or instrument of appointment under this section may be lodged with a District Land Registrar or Chief Surveyor and shall, for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), be conclusive evidence of the authority of the person named in the instrument to exercise the powers delegated or conferred, as the case may be.
+(7) A copy of any instrument of delegation or instrument of appointment under this section may be lodged with the Registrar-General of Land or Surveyor-General and shall, for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be conclusive evidence of the authority of the person named in the instrument to exercise the powers delegated or conferred, as the case may be.
 
 <details><summary>Amendment history</summary>
 
 - Section 10(1): amended, on 1 October 1998, by [section 42](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429713) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 10(1): amended, on 31 May 1996, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
+- Section 10(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -345,14 +366,22 @@ A Crown forestry licence does not transfer to, or confer on, the licensee an est
 
 #### 19 Registration of protective covenants
 
-(1) The terms of every protective covenant shall be incorporated in a certificate which shall be signed by a responsible Minister and shall be registered with the District Land Registrar of the district in which the licensed land is situated.
+(1) The terms of every protective covenant shall be incorporated in a certificate which shall be signed by a responsible Minister and shall be registered with the Registrar-General of Land.
 
 (2) On registration of the certificate,—
 
-- (a) the Registrar shall enter particulars of that certificate and of every protective covenant on the register and on all relevant instruments of title; and
-- (b) where no certificate of title for the land has been issued, the Registrar shall constitute the certificate a separate folium of the register.
+- (a) the Registrar-General of Land must enter particulars of that certificate and of every protective covenant on the relevant records of title; and
+- (b) if no record of title has been issued for the land, the Registrar-General of Land must issue a record of title for the certificate.
 
-(3) No protective covenant shall be registered under this section unless the certificate incorporating the protective covenant is accompanied by a certificate from the Chief Surveyor of the land district in which the licensed land is situated that the covenant is correctly described and relates to the licensed land and containing such other matters as the District Land Registrar requires.
+(3) No protective covenant shall be registered under this section unless the certificate incorporating the protective covenant is accompanied by a certificate from the Chief Surveyor of the land district in which the licensed land is situated that the covenant is correctly described and relates to the licensed land and containing such other matters as the Registrar-General of Land requires.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 19(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 19(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM192335"></a>
 
@@ -369,16 +398,26 @@ A Crown forestry licence does not transfer to, or confer on, the licensee an est
 
 #### 21 Variation and cancellation of protective covenants
 
-(1) Subject to [section 22](#DLM192337), any term or condition of a protective covenant may be varied, or added to, or omitted, by a memorandum signed by a responsible Minister and registered with the District Land Registrar of the district in which the licensed land is situated.
+(1) Subject to [section 22](#DLM192337), any term or condition of a protective covenant may be varied, or added to, or omitted, by a memorandum signed by a responsible Minister and registered with the Registrar-General of Land.
 
-(2) Subject to [section 22](#DLM192337), a protective covenant may be cancelled by a memorandum signed by a responsible Minister and registered with the District Land Registrar of the district in which the land is situated.
+(2) Subject to [section 22](#DLM192337), a protective covenant may be cancelled by a memorandum signed by a responsible Minister and registered with the Registrar-General of Land.
 
 (3) The memorandum shall be registered in the same manner as a certificate under [section 19](#DLM192334).
 
-(4) On the registration of the memorandum of variation or cancellation, as the case may be, the District Land Registrar shall,—
+(4) On the registration of the memorandum of variation or cancellation, as the case may be, the Registrar-General of Land shall,—
 
-- (a) notify particulars of the variation or the cancellation of the covenant, as the case may be, on the register and on any relevant instruments of title; and
-- (b) if no certificate of title has been issued for the land, notify particulars of the variation of the covenant on the folium of the register constituted by the certificate incorporating the terms of the covenant under [section 19](#DLM192334), or cancel that certificate as a folium of the register, as the case may be.
+- (a) notify particulars of the variation or the cancellation of the covenant, as the case may be, on the register and on any relevant records of title; and
+- (b) if no record of title has been issued for the land, record particulars of the variation of the covenant on the record of title issued for the covenant certificate under [section 19(2)(b)](#DLM192334).
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 21(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 21(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 21(4)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 21(4)(b): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM192337"></a>
 
@@ -424,33 +463,53 @@ A Crown forestry licence does not transfer to, or confer on, the licensee an est
 
 #### 25 Registration of public access easements
 
-(1) The terms of every public access easement shall be incorporated in an easement certificate which shall be signed by a responsible Minister and registered with the District Land Registrar of the district in which the licensed land is situated.
+(1) The terms of every public access easement shall be incorporated in an easement certificate which shall be signed by a responsible Minister and registered with the Registrar-General of Land.
 
-(2) On registration of the easement certificate—
+(2) On registration of the easement certificate,—
 
-- (a) the District Land Registrar shall enter particulars of that certificate and of the easements on the register and on all relevant instruments of title; and
-- (b) where no certificate of title for the land has been issued, the District Land Registrar shall constitute the certificate a separate folium of the register.
+- (a) the Registrar-General of Land must enter particulars of that certificate and of the easements on the register and on all relevant records of title; and
+- (b) if no record of title has been issued for the land, the Registrar-General of Land must issue a record of title for the easement.
 
-(3) No easement certificate shall be registered under this section unless it is accompanied by a certificate from the Chief Surveyor of the district in which the licensed land is situated that the easement is correctly described and containing such other matters as the District Land Registrar requires.
+(3) No easement certificate shall be registered under this section unless it is accompanied by a certificate from the Chief Surveyor of the district in which the licensed land is situated that the easement is correctly described and containing such other matters as the Registrar-General of Land requires.
 
-(4) Nothing in [section 90D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 applies to a public access easement.
+(4) Nothing in [section 111](../2017/30-land-transfer-act-2017.md#DLM6731261) of the Land Transfer Act 2017 applies to a public access easement.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 25(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 25(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 25(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM192341"></a>
 
 #### 26 Variation and cancellation of easements
 
-(1) Subject to [section 27](#DLM192342), any term, or covenant, or condition of any public access easement may be varied, or added to, or omitted, by a memorandum signed by a responsible Minister and registered with the District Land Registrar of the district in which the licensed land is situated.
+(1) Subject to [section 27](#DLM192342), any term, or covenant, or condition of any public access easement may be varied, or added to, or omitted, by a memorandum signed by a responsible Minister and registered with the Registrar-General of Land.
 
-(2) Subject to [section 27](#DLM192342), a public access easement may be cancelled by a memorandum signed by a responsible Minister and registered with the District Land Registrar of the district in which the licensed land is situated.
+(2) Subject to [section 27](#DLM192342), a public access easement may be cancelled by a memorandum signed by a responsible Minister and registered with the Registrar-General of Land.
 
 (3) The memorandum shall be registered in the same manner as an easement certificate under [section 25](#DLM192340).
 
-(4) On the registration of a memorandum of variation or cancellation, as the case may be, the Registrar shall—
+(4) On the registration of a memorandum of variation or cancellation, as the case may be, the Registrar-General of Land must—
 
-- (a) notify particulars of the variation or the cancellation of the easement, as the case may be, on the register and on any relevant instruments of title; and
-- (b) if no certificate of title for the land has been issued, shall notify particulars of the variation of the easement on the folium of the register constituted by the easement certificate or cancel that certificate as a folium of the register, as the case may be.
+- (a) notify particulars of the variation or the cancellation of the easement, as the case may be, on the register and on any relevant records of title; and
+- (b) if no record of title has been issued for the land, record particulars of the variation of the easement on the record of title for the easement issued under [section 25(2)(b)](#DLM192340).
 
-(5) Nothing in [section 90E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 applies to a public access easement.
+(5) Nothing in [section 112](../2017/30-land-transfer-act-2017.md#DLM6731262) of the Land Transfer Act 2017 applies to a public access easement.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 26(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 26(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 26(4)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 26(4)(b): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 26(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM192342"></a>
 
@@ -522,27 +581,34 @@ A Crown forestry licence does not transfer to, or confer on, the licensee an est
 
 #### 30 Registration of Crown forestry licences
 
-(1) Notwithstanding anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), a Crown forestry licence may be registered under that Act and the same registration fee shall be payable on any such licence as on a memorandum of lease.
+(1) Notwithstanding anything in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), a Crown forestry licence may be registered under that Act and the same registration fee shall be payable on any such licence as on a memorandum of lease.
 
-(2) If the licensed land is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the Crown forestry licence shall, subject to this section, be registered under that Act by constituting it a folium of the register.
+(2) If the licensed land is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) the Crown forestry licence shall, subject to this section, be registered under that Act by creating a record of title for the licence.
 
-(3) Any such licence may describe the land comprised in it by reference to a diagram or an aerial photograph or in any other way; and, where a copy of that diagram or photograph is deposited in the Land Registry Office of the district where the land is situated or the diagram or photograph is endorsed on or attached to the licence, the District Land Registrar for that district shall, subject to subsection (4), on receipt of the licence in triplicate, register the licence even though a plan of the land has not been deposited in accordance with [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(3) Any such licence may describe the land comprised in it by reference to a diagram or an aerial photograph or in any other way; and, where a copy of that diagram or photograph is lodged with the Registrar-General of Land or the diagram or photograph is endorsed on or attached to the licence, the Registrar-General of Land must, subject to subsection (4), on receipt of the licence, register the licence even though a plan of the land has not been deposited in accordance with [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
 
-(4) No Crown forestry licence shall be registered under this section unless the applicant for registration lodges with the District Land Registrar a certificate from the Chief Surveyor for the district in which the licensed land is situated that the licensed land is Crown forest land.
+(4) No Crown forestry licence shall be registered under this section unless the applicant for registration lodges with the Registrar-General of Land a certificate from the Surveyor-General that the licensed land is Crown forest land.
 
-(5) Where a plan of the licensed land has not been deposited in accordance with [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, the District Land Registrar shall—
+(5) If a plan of the licensed land has not been deposited in accordance with [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017, the Registrar-General of Land must, in accordance with [section 17](../2017/30-land-transfer-act-2017.md#DLM6731127) of that Act,—
 
-- (a) where the licensed land is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), endorse on the instrument of title as part of the memorial relating to the registration of the licence the words “Limited as to parcels”, and endorse on the registered copy and on the outstanding copies of the licence the words “Limited as to parcels”; and
-- (b) where the licensed land is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), after constituting the licence a folium of the register, endorse on it the words “Limited as to parcels”,—
+- (a) if the licensed land is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), record on the record of title for the licensed land that the title is qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of that Act; or
+- (b) if the licensed land is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), record on the record of title for the licence that the title is qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of that Act.
 
-and every registered licence that is so endorsed shall have the same effect as if it were registered against a certificate of title limited as to parcels under [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(6) *\[Repealed\]*
 
-(6) Where a plan is deposited as required by the District Land Registrar under [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 in respect of the land comprised in a licence which is limited as to parcels, the District Land Registrar shall, if necessary, without payment of any further fee,—
+(7) *\[Repealed\]*
 
-- (a) where the land is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), endorse the instrument of title and the registered copy and the outstanding copies of the licence to show that the land to which the licence relates is no longer limited as to parcels; and
-- (b) where the licence has been constituted a folium of the register, correct the description of the land by making an appropriate endorsement on the folium of the register constituted by the licence and endorse that folium to show that the licence is no longer limited as to parcels.
+<details><summary>Amendment history</summary>
 
-(7) Where any Crown forest land that is subject to a Crown forestry licence that constitutes a folium of the register is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar, before issuing a certificate of title under that Act in respect of the land, shall make all entries necessary to record the registration of the licence and every existing registered encumbrance, lien, and interest registered against it in the order of their registered priority.
+- Section 30(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 30(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 30(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 30(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 30(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 30(6): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 30(7): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM192350"></a>
 
@@ -552,15 +618,28 @@ and every registered licence that is so endorsed shall have the same effect as i
 
 (2) The same fee shall be payable on the registration of any transfer, mortgage, transmission, or other disposition of the licence, as on the registration of a similar transfer, mortgage, transmission, or other disposition of a registered lease.
 
-(3) The covenants, conditions, and restrictions contained or implied in a Crown forestry licence registered under [section 30](#DLM192349) may, to the extent permitted by the licence, from time to time, be varied by a memorandum of variation signed by the parties for the time being and registered in a form approved by the District Land Registrar. The same registration fee shall be payable on any such memorandum of variation as on a memorandum of extension of a lease. If the licence is at the time of registration of the memorandum of variation subject to a mortgage, then the memorandum shall not be binding on the mortgagee unless the mortgagee has consented to it in writing on the memorandum.
+(3) The covenants, conditions, and restrictions contained or implied in a Crown forestry licence registered under [section 30](#DLM192349) may, to the extent permitted by the licence, from time to time, be varied by a memorandum of variation signed by the parties for the time being and registered in a form approved by the Registrar-General of Land. The same registration fee shall be payable on any such memorandum of variation as on a memorandum of extension of a lease. If the licence is at the time of registration of the memorandum of variation subject to a mortgage, then the memorandum shall not be binding on the mortgagee unless the mortgagee has consented to it in writing on the memorandum.
 
-(4) Where a Crown forestry licence which has been registered under [section 30](#DLM192349) is rescinded or surrendered, the owner of the land subject to the licence may send a notice of rescission or surrender to the District Land Registrar, who, without further notice or inquiry and without fee, shall enter a memorial of the rescission or surrender on the register.
+(4) Where a Crown forestry licence which has been registered under [section 30](#DLM192349) is rescinded or surrendered, the owner of the land subject to the licence may send a notice of rescission or surrender to the Registrar-General of Land, who, without further notice or inquiry and without fee, shall enter a memorial of the rescission or surrender on the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 31(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM192351"></a>
 
 #### 32 Regulations
 
-The Governor-General may, from time to time, by Order in Council, make regulations prescribing such matters as are necessary or expedient for regulating the registration of Crown forestry licences under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+The Governor-General may, from time to time, by Order in Council, make regulations prescribing such matters as are necessary or expedient for regulating the registration of Crown forestry licences under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
+
+<details><summary>Amendment history</summary>
+
+- Section 32: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM192352"></a>
 
@@ -843,11 +922,15 @@ Payments under this schedule, other than payments made for the purposes of [clau
 
 see section 1(2)
 
+<a id="LMS117896"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Crown Forest Assets Amendment Act 1995](../1995/94-crown-forest-assets-amendment-act-1995.md#DLM372875) and shall be read together with and deemed part of the Crown Forest Assets Act 1989 (in this Act referred to as “the principal Act”).
 
 (2) Sections 2 and 3 shall be deemed to have come into force on 25 October 1989.
+
+<a id="LMS117897"></a>
 
 #### 4 Validation of certain Crown forestry licences
 
@@ -857,50 +940,23 @@ see section 1(2)
 
 (3) This section shall have effect notwithstanding any judgment or determination or order of any court given before or after the commencement of this section in any proceedings commenced before the commencement of this section.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Crown Forest Assets Act 1989. The reprint incorporates all the amendments to the Act as at 1 October 1998, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Crown Forest Assets Act 1989 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): [section 42](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429713)
 
