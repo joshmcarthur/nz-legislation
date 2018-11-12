@@ -9,17 +9,17 @@ assent: "1969-10-23"
 
 # Public Bodies Leases Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/141-public-bodies-leases-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/141-public-bodies-leases-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/141-public-bodies-leases-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/141/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/141-public-bodies-leases-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/141-public-bodies-leases-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/141-public-bodies-leases-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/141/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 12 November 2018
 
 **Assent:** 24 October 1969
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -111,12 +111,13 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Leasing of land to Crown
 
-Notwithstanding anything in this Act or in any other Act, where any local authority or public body, whether or not it is a leasing authority under this Act, has power to lease any land, it may lease the land to Her Majesty the Queen or to any other local authority or public body by private contract for such term, at such rent, and subject to such conditions as it thinks fit.
+Notwithstanding anything in this Act or in any other Act, where any local authority or public body, whether or not it is a leasing authority under this Act, has power to lease any land, it may lease the land to the Sovereign or to any other local authority or public body by private contract for such term, at such rent, and subject to such conditions as it thinks fit.
 
 1943 No 9 s 20
 
 <details><summary>Amendment history</summary>
 
+- Section 5: editorial change made by the PCO, on 30 July 2024, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 5: amended, on 1 April 1978, by [section 7(3)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 
 </details>
@@ -236,7 +237,7 @@ The following provisions shall apply with respect to every lease granted under [
 
 (1) Where—
 
-- (a) the lessee under any lease of farm land granted under [paragraph (b) of section 11](#DLM394887) gives notice to the leasing authority under paragraph (c) of clause 5 of Schedule 1 that he does not desire to accept a renewal lease of the land or does not within the time specified in clause 12 of that schedule give notice to the leasing authority that he desires to accept a renewal lease of the land; or
+- (a) the lessee under any lease of farm land granted under [paragraph (b) of section 11](#DLM394887) gives notice to the leasing authority under [paragraph (c) of clause 5](#DLM4340904) of Schedule 1 that he does not desire to accept a renewal lease of the land or does not within the time specified in [clause 12](#DLM4340911) of that schedule give notice to the leasing authority that he desires to accept a renewal lease of the land; or
 - (b) any such lease is surrendered by the lessee or is determined by the leasing authority by re-entry or forfeiture,—
 
 the lessee shall be entitled in accordance with this section to compensation from the incoming lessee or the leasing authority, as the case may be, for improvements on the land effected or purchased by him.
@@ -245,7 +246,7 @@ the lessee shall be entitled in accordance with this section to compensation fro
 
 (3) As soon as possible after that valuation has been made, the leasing authority shall give to the lessee notice in writing informing him of the amount of that valuation and, except where the lease has been determined by re-entry or forfeiture, requiring him to notify the leasing authority in writing within 2 months whether he agrees to the amount of that valuation or requires that valuation to be determined by arbitration in accordance with subsection (4).
 
-(4) Within 2 months after the giving of that notice to the lessee, he shall give notice in writing to the leasing authority stating whether he agrees to the valuation specified in the notice given to him or requires that valuation to be determined by arbitration. If he so requires, that valuation shall be determined in accordance with the provisions of clauses 7 to 11 of Schedule 1, which shall, with the necessary modifications, apply as if the valuation were being made to determine the rent payable under a renewal lease:
+(4) Within 2 months after the giving of that notice to the lessee, he shall give notice in writing to the leasing authority stating whether he agrees to the valuation specified in the notice given to him or requires that valuation to be determined by arbitration. If he so requires, that valuation shall be determined in accordance with the provisions of [clauses 7 to 11](#LMS128709) of Schedule 1, which shall, with the necessary modifications, apply as if the valuation were being made to determine the rent payable under a renewal lease:
 
 provided that this subsection shall not apply in any case where the lease has been determined by re-entry or forfeiture.
 
@@ -382,7 +383,7 @@ provided that, except where this Act otherwise provides, no such lease shall con
 
 - (a) not earlier than 9 months and not later than 3 months before the expiry by effluxion of time of any such period (not being the last such period of the term of the lease), or as soon thereafter as may be, the leasing authority shall cause a valuation to be made by a person whom the leasing authority reasonably believes to be competent to make the valuation of the fair annual rent of the land for the next ensuing period of the term of the lease, so that the rent so valued shall be uniform throughout the whole of that ensuing period:
 - (b) as soon as possible after that valuation has been made, the leasing authority shall give to the lessee notice in writing informing him of the amount of that valuation and requiring him to notify the leasing authority in writing within 2 months whether he agrees to the amount of that valuation or requires that valuation to be determined by arbitration in accordance with paragraph (c):
-- (c) within 2 months after the giving of that notice to the lessee, he shall give notice in writing to the leasing authority stating whether he agrees to the valuation specified in the notice given to him or requires that valuation to be determined by arbitration. If he so requires, that valuation shall be determined in accordance with the provisions of clauses 7 to 11 of Schedule 1, which shall, with the necessary modifications, apply as if the valuation were being made to determine the rent payable under a renewal lease:
+- (c) within 2 months after the giving of that notice to the lessee, he shall give notice in writing to the leasing authority stating whether he agrees to the valuation specified in the notice given to him or requires that valuation to be determined by arbitration. If he so requires, that valuation shall be determined in accordance with the provisions of [clauses 7 to 11](#LMS128709) of Schedule 1, which shall, with the necessary modifications, apply as if the valuation were being made to determine the rent payable under a renewal lease:
 - (d) if the lessee fails to give to the leasing authority within the time specified in paragraph (c) the notice referred in that paragraph, he shall be deemed to have agreed to the valuation set out in the notice given to him under paragraph (b):
 - (e) the yearly rent agreed to or deemed to have been agreed to by the lessee or determined by arbitration under this subsection shall be the yearly rent payable under the lease for that ensuing period.
 
@@ -402,7 +403,7 @@ provided that, except where this Act otherwise provides, no such lease shall con
 - (a) accept, on such terms as it thinks fit, a surrender of those leases; and
 - (b) without offering the same for public application and ballot or, as the case may be, for sale by public auction or public tender, grant to the former lessee a new lease of all the land comprised in the surrendered leases for the remainder of the term of the surrendered leases where they all have the same expiry date, or, where they do not all have the same expiry date, for a term expiring on a date fixed by the leasing authority, being not later than the latest expiry date under the surrendered leases, at a rent to be fixed by the leasing authority either before or after the surrender, and on any terms and conditions authorised by this Act.
 
-(1B) For the purposes of [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, every new lease granted under subsection (1A) shall, in relation to each part of the land comprised therein that was subject to any such surrendered lease, be deemed to be in substitution for that surrendered lease.
+(1B) For the purposes of [section 95](../2017/30-land-transfer-act-2017.md#DLM6731236) of the Land Transfer Act 2017, every new lease granted under subsection (1A) shall, in relation to each part of the land comprised therein that was subject to any such surrendered lease, be deemed to be in substitution for that surrendered lease.
 
 (2) In this section the term **lease** includes an agreement for a lease, and the term **lessee** has a corresponding meaning.
 
@@ -416,6 +417,7 @@ provided that, except where this Act otherwise provides, no such lease shall con
 
 - Section 23(1A): inserted, on 8 December 1971, by section 2 of the Public Bodies Leases Amendment Act 1971 (1971 No 122).
 - Section 23(1B): inserted, on 8 December 1971, by section 2 of the Public Bodies Leases Amendment Act 1971 (1971 No 122).
+- Section 23(1B): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -583,10 +585,13 @@ Within 2 calendar months after the giving of that notice to the lessee, he shall
 
 If the lessee fails to give to the lessor within the time specified in [clause 5](#DLM4340904) the notice referred to in that clause, he shall be deemed to have agreed to accept a renewal lease at the rent specified in the notice given to him by the lessor.
 
-|  |  |
-| --- | --- |
-| 7 | Where the valuation of the rent payable under a renewal lease is to be determined by arbitration, that valuation shall be made by 2 persons as arbitrators, each such person being reasonably believed by the party appointing him to be competent to make the valuation, one of whom shall be appointed by the lessor and the other by the lessee: |
-|  | provided that where, in the opinion of the lessor, the annual rent payable under a renewal lease would not exceed $400, the lessor shall so advise the lessee and the lessee may agree to accept the renewal lease at such rent as may be agreed upon between the lessor and the lessee or, in default of agreement, as may be fixed by the valuation of one independent person to be appointed by agreement between the lessor and the lessee. In default of agreement on such appointment, the rent shall be fixed by arbitration in the manner provided for in the foregoing provisions of this clause. |
+<a id="LMS128709"></a>
+
+#### 7
+
+Where the valuation of the rent payable under a renewal lease is to be determined by arbitration, that valuation shall be made by 2 persons as arbitrators, each such person being reasonably believed by the party appointing him to be competent to make the valuation, one of whom shall be appointed by the lessor and the other by the lessee:
+
+provided that where, in the opinion of the lessor, the annual rent payable under a renewal lease would not exceed $400, the lessor shall so advise the lessee and the lessee may agree to accept the renewal lease at such rent as may be agreed upon between the lessor and the lessee or, in default of agreement, as may be fixed by the valuation of one independent person to be appointed by agreement between the lessor and the lessee. In default of agreement on such appointment, the rent shall be fixed by arbitration in the manner provided for in the foregoing provisions of this clause.
 
 <details><summary>Amendment history</summary>
 
@@ -916,50 +921,23 @@ The expression **lessor** as herein used includes the successors and assigns of 
 
 *Amendment(s) incorporated in the [Act(s)](../1961/51-victoria-university-of-wellington-act-1961.md#DLM335469).*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Public Bodies Leases Act 1969. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Bodies Leases Act 1969 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
