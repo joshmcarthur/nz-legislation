@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 18 December 1986
 
@@ -565,7 +565,7 @@ made between the owner for the time being of the land and the holder for the tim
 
 #### 24 Provisions relating to transfer of land
 
-(1) Notwithstanding any other provision of this Act, Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) and any lands of the Crown other than lands registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that are to be transferred to a State enterprise pursuant to this Act shall—
+(1) Notwithstanding any other provision of this Act, Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) and any lands of the Crown other than lands registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) that are to be transferred to a State enterprise pursuant to this Act shall—
 
 - (a) be identified by an adequate legal description, or on plans lodged in the office of the Chief Surveyor for the land district in which the land is situated (being plans certified as correct for the purposes of this section by that Chief Surveyor); and
 - (b) vest in the State enterprise—
@@ -589,6 +589,7 @@ shall be transferred to a State enterprise pursuant to [section 23(1)(a)](#DLM98
 
 <details><summary>Amendment history</summary>
 
+- Section 24(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 24(1)(b): substituted, on 10 April 1992, by [section 5(1)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261069) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Section 24(1A): inserted, on 10 April 1992, by [section 5(2)](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261069) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Section 24(2): amended (with effect on 1 April 1987), on 1 July 1987, by section 7(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
@@ -601,24 +602,28 @@ shall be transferred to a State enterprise pursuant to [section 23(1)(a)](#DLM98
 
 #### 25 Title to land
 
-(1) A District Land Registrar shall, on written application by any person authorised by a Minister and on payment of the prescribed fee,—
+(1) The Registrar-General of Land shall, on written application by any person authorised by a Minister and on payment of the prescribed fee,—
 
-- (a) register a State enterprise as the proprietor, in substitution for the Crown, of the estate or the interest of the Crown in any land that is incorporated in the register or otherwise registered in the land registry office of the land registration district concerned and that is transferred to the State enterprise pursuant to this Act; and
+- (a) register a State enterprise as the proprietor, in substitution for the Crown, of the estate or the interest of the Crown in any land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and that is transferred to the State enterprise pursuant to this Act; and
 - (b) make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to give effect to this section.
 
 (1A) The powers conferred by subsection (1) may be exercised in respect of an estate or interest that is incorporated in the register by virtue of a lease or licence that has expired or has been determined.
 
-(2) A District Land Registrar shall, on written application by any person authorised by a Minister and on payment of the prescribed fee, issue a certificate of title for land vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act in form 1 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, amended as appropriate.
+(2) The Registrar-General of Land must, on written application by any person authorised by a Minister and on payment of the prescribed fee, create a record of title for land vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act.
 
-(3) As soon as registration is accomplished in accordance with subsection (1) or a certificate of title is issued in accordance with subsection (2), the State enterprise shall, except where the interest acquired is either an easement in gross or an estate as lessee or mortgagee, be deemed to be seised of an estate in fee simple in possession in respect of that land.
+(3) As soon as registration is accomplished in accordance with subsection (1) or a record of title is issued in accordance with subsection (2), the State enterprise shall, except where the interest acquired is either an easement in gross or an estate as lessee or mortgagee, be deemed to be seised of an estate in fee simple in possession in respect of that land.
 
 (4) Applications in accordance with subsections (1) and (2) shall specify the name of the State enterprise and the date of the agreement, together with a description of the land sufficient to identify it and, in the case of applications under subsection (2), a certificate by the Chief Surveyor for the district concerned as to the correctness of such description.
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 25(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 25(1)(a): amended, on 31 July 1989, by section 2(1) of the State-Owned Enterprises Amendment Act (No 2) 1989 (1989 No 57).
 - Section 25(1A): inserted, on 31 July 1989, by section 2(2) of the State-Owned Enterprises Amendment Act (No 2) 1989 (1989 No 57).
+- Section 25(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 25(3): substituted, on 31 July 1989, by section 2(3) of the State-Owned Enterprises Amendment Act (No 2) 1989 (1989 No 57).
+- Section 25(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -626,20 +631,23 @@ shall be transferred to a State enterprise pursuant to [section 23(1)(a)](#DLM98
 
 #### 26 Land certification
 
-(1) Before a District Land Registrar issues a certificate of title in respect of any land vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act, the District Land Registrar shall either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the District Land Registrar considers appropriate.
+(1) Before the Registrar-General of Land issues a record of title in respect of any land vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act, the Registrar-General of Land shall either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the Registrar-General of Land considers appropriate.
 
-(2) Where any land that has been vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act and for which no certificate of title has been issued in the name of that enterprise, is to be transferred to any other person, the District Land Registrar shall, before issuing a certificate of title, either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land and any other matters that the District Land Registrar considers appropriate.
+(2) Where any land that has been vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act and for which no record of title has been issued in the name of that enterprise, is to be transferred to any other person, the Registrar-General of Land shall, before issuing a record of title, either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land and any other matters that the Registrar-General of Land considers appropriate.
 
-(3) A certificate in accordance with subsection (1) or subsection (2) shall be filed by the District Land Registrar in the Land Registry Office and shall be conclusive evidence to the District Land Registrar of the matters required to be stated therein.
+(3) A certificate in accordance with subsection (1) or subsection (2) shall be filed by the Registrar-General of Land and shall be conclusive evidence to the Registrar-General of Land of the matters required to be stated therein.
 
 <details><summary>Amendment history</summary>
 
+- Section 26(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 26(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 26(1): amended, on 31 July 1989, by section 3(1) of the State-Owned Enterprises Amendment Act (No 2) 1989 (1989 No 57).
 - Section 26(1): amended (with effect on 1 April 1987), on 1 July 1987, by section 8 of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 26(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 26(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 26(2): amended, on 31 July 1989, by section 3(2) of the State-Owned Enterprises Amendment Act (No 2) 1989 (1989 No 57).
 - Section 26(2): amended (with effect on 1 April 1987), on 1 July 1987, by section 8 of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 26(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -647,16 +655,19 @@ shall be transferred to a State enterprise pursuant to [section 23(1)(a)](#DLM98
 
 #### 26A Certification of easements
 
-(1) Where land is vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall include in the certificate given under subsection (1) or subsection (2) of [section 26](#DLM98085) of this Act, as the case may be, a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching thereto.
+(1) Where land is vested in a State enterprise pursuant to [section 24(1)](#DLM98075) of this Act subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall include in the certificate given under subsection (1) or subsection (2) of [section 26](#DLM98085) of this Act, as the case may be, a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching thereto.
 
-(2) The District Land Registrar shall enter a memorial of the easement upon the relevant certificate of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
+(2) The Registrar-General of Land shall enter a memorial of the easement upon the relevant record of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
 
-(3) Where a memorial of an easement is entered upon the relevant certificate of title under subsection (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) Where a memorial of an easement is entered upon the relevant record of title under subsection (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 10 April 1992, by [section 6](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261070) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 26A(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 26A(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 26A(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 26A(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -677,15 +688,17 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 <a id="DLM98097"></a>
 
-#### 27A District Land Registrar to register necessary memorial
+#### 27A Registrar-General of Land to register necessary memorial
 
-(1) Where any land or interest in land is transferred to a State enterprise under [section 23](#DLM98067) or vested in a State enterprise by a notice in the *Gazette* under [section 24](#DLM98075) or by an Order in Council made under [section 28](#DLM98409), the District Land Registrar shall, without fee, note on the certificate of title the words “Subject to section 27B of the State-Owned Enterprises Act 1986 (which provides for the resumption of land on the recommendation of the Waitangi Tribunal and which does not provide for third parties, such as the owner of the land, to be heard in relation to the making of any such recommendation)”.
+(1) Where any land or interest in land is transferred to a State enterprise under [section 23](#DLM98067) or vested in a State enterprise by a notice in the *Gazette* under [section 24](#DLM98075) or by an Order in Council made under [section 28](#DLM98409), the Registrar-General of Land shall, without fee, note on the record of title the words “Subject to section 27B of the State-Owned Enterprises Act 1986 (which provides for the resumption of land on the recommendation of the Waitangi Tribunal and which does not provide for third parties, such as the owner of the land, to be heard in relation to the making of any such recommendation)”.
 
 (2) Subsection (1) shall not apply in relation to any piece of land or interest in land that is excluded from [section 27B](#DLM98400) by subsection (2) or subsection (3) of that section.
 
 <details><summary>Amendment history</summary>
 
 - Section 27A: inserted (with effect on 9 December 1987), on 30 June 1988, by [section 10(1)](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132592) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 27A heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 27A(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 27A(1): amended, on 10 April 1992, by [section 7](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261071) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 
 </details>
@@ -717,13 +730,14 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 (1) Where [section 27B](#DLM98400) requires any land or interest in land to be resumed by the Crown, the Minister of Lands shall acquire that land or interest in land under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 as if it were land or an interest in land required for both government work and a public work and [Parts 2](../1981/35-public-works-act-1981.md#DLM45772), [4](../1981/35-public-works-act-1981.md#DLM46319), [5](../1981/35-public-works-act-1981.md#DLM46329), [6](../1981/35-public-works-act-1981.md#DLM46963), and [7](../1981/35-public-works-act-1981.md#DLM46992) of that Act and [Schedules 1](../1981/35-public-works-act-1981.md#DLM48607), [3](../1981/35-public-works-act-1981.md#DLM48622), [4](../1981/35-public-works-act-1981.md#DLM48630), and [5](../1981/35-public-works-act-1981.md#DLM48634) of that Act shall, subject to the modifications set out in [Schedule 2A](#DLM98652) of this Act and to all other necessary modifications, apply accordingly.
 
-(2) The existence on the certificate of title to any land or interest in land acquired pursuant to subsection (1) of a memorial under [section 27A](#DLM98097) of this Act shall not be taken into account in any assessment of compensation made under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in relation to the acquisition of that land or interest in land.
+(2) The existence on the record of title to any land or interest in land acquired pursuant to subsection (1) of a memorial under [section 27A](#DLM98097) of this Act shall not be taken into account in any assessment of compensation made under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in relation to the acquisition of that land or interest in land.
 
 (3) The power conferred by this section does not include the power to acquire or take and to hold under [section 28](../1981/35-public-works-act-1981.md#DLM46029) of the Public Works Act 1981 any interest in land described in [section 8A(6)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
 
 <details><summary>Amendment history</summary>
 
 - Section 27C: inserted (with effect on 9 December 1987), on 30 June 1988, by [section 10(1)](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132592) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 27C(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1906,69 +1920,6 @@ This Part and the Schedule shall be read together with and deemed part of the St
 
 (2) The rights conferred by sections 27 to 27D of the principal Act (as substituted by subsection (1)) are in substitution for the rights conferred by section 27 of the principal Act (as enacted in 1986) and no land or interest in land transferred to a State enterprise pursuant to this Act shall, after the commencement of this Act, be subject to paragraphs (b) and (c) of subsection (1) of the repealed section 27.
 
-**Finance Act (No 2) 1988**
-
-1988-07-30
-
-see section 1(2)
-
-<a id="LMS84291"></a>
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Finance Act (No 2) 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md).
-
-(2) Except as provided in section 6, this Act shall come into force on the date on which it receives the Royal assent.
-
-<a id="LMS84295"></a>
-
-## Part 2 Other substantive provisions
-
-<a id="LMS84292"></a>
-
-#### 6 Commencement
-
-(1) Subject to subsections (2) to (5), this Part shall come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made under this section bringing different provisions of this Part into force on different dates.
-
-(2) In the case of any provision of sections 8 to 11, a date may be appointed only where the Governor-General in Council is satisfied, at the time of the making of the Order in Council appointing the date for the coming into force of the provision, that at least 50% of the ordinary shares in the capital of Solid Energy New Zealand Limited are no longer held on behalf of Her Majesty the Queen.
-
-(3) In the case of any provision of sections 15 to 18, a date may be appointed only where the Governor-General in Council is satisfied, at the time of the making of the Order in Council appointing the date for the coming into force of the provision, that at least 50% of the ordinary shares in the capital of Government Property Services Limited are no longer held on behalf of Her Majesty the Queen.
-
-(4) In the case of any provision of sections 21 to 24, a date may be appointed only where the Governor-General in Council is satisfied, at the time of the making of the Order in Council appointing the date for the coming into force of the provision, that at least 50% of the ordinary shares in the capital of Crown Forestry Management Limited are no longer held on behalf of Her Majesty the Queen.
-
-(5) In the case of sections 25 and 26, a date may be appointed only where the Governor-General in Council is satisfied, at the time of the making of the Order in Council appointing the date for the coming into force of the section, that at least 50% of the ordinary shares in the capital of Air New Zealand Limited are no longer held on behalf of Her Majesty the Queen.
-
-<details><summary>Amendment history</summary>
-
-- Section 6(1): section 19 (other than subsections (2)–(4)) brought into force, on 1 December 1988, by [clause 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/282-finance-act-commencement-order-1988.md) of the Finance Act Commencement Order 1988 (SR 1988/282).
-- Section 6(1): section 19(2)–(4) brought into force, on 1 January 1989, by [clause 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/282-finance-act-commencement-order-1988.md) of the Finance Act Commencement Order 1988 (SR 1988/282).
-- Section 6(1): sections 25 and 26 brought into force, on 12 May 1989, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/89-finance-act-commencement-order-1989.md) of the Finance Act Commencement Order 1989 (SR 1989/89).
-- Section 6(1): sections 27 and 28 brought into force, on 12 September 1990, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/193-finance-act-commencement-order-no-2-1990.md) of the Finance Act Commencement Order (No 2) 1990 (SR 1990/193).
-- Section 6(1): section 13 brought into force, on 15 May 1998, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/88-finance-act-no-2-1988-commencement-order-1998.md) of the Finance Act (No 2) 1988 Commencement Order 1998 (SR 1998/88).
-- Section 6(1): section 20 brought into force, on 28 May 2001, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/76-finance-act-no-2-1988-commencement-order-2001.md) of the Finance Act (No 2) 1988 Commencement Order 2001 (SR 2001/76).
-- Section 6(1): sections 15, 16, 21 and 22 brought into force, on 1 January 2003, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) of the Finance Act Commencement Order 2002 (SR 2002/386).
-- Section 6(2): amended, on 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
-- Section 6(4): amended, on 31 May 1996, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
-
-</details>
-
-### Government Property Services Limited
-
-<a id="LMS84294"></a>
-
-#### 13 Amendment to State-Owned Enterprises Act 1986
-
-(1) *Amendment(s) incorporated in the Act(s)*.
-
-(2) Notwithstanding the coming into force of subsection (1), sections 22 and 30 of the State-Owned Enterprises Act 1986 shall, so long as Ministers of the Crown continue to hold shares in Government Property Services Limited, continue to apply in relation to Government Property Services Limited as if it were a State enterprise and a company named in Schedule 2 of that Act.
-
-(3) Notwithstanding the coming into force of subsection (1) and whether or not all or any of the shares in Government Property Services Limited are held by Ministers of the Crown on behalf of the Crown, sections 23 to 29 of the State-Owned Enterprises Act 1986 and any Order in Council made at any time pursuant to any of those sections shall continue to apply after the coming into force of subsection (1) as if—
-
-- (a) Government Property Services Limited were a State enterprise named in Schedule 2 of that Act; and
-- (b) the Minister of Finance and the Minister for State-Owned Enterprises were the shareholding Ministers for Government Property Services Limited.
-
-(4) Each Minister of the Crown who holds shares in Government Property Services Limited on behalf of Her Majesty the Queen may exercise all or any of Her Majesty's rights and powers as the holder of those shares.
-
 **Post Office Bank Amendment Act 1988**
 
 1988-12-13
@@ -2141,80 +2092,6 @@ This Act may be cited as the [State-Owned Enterprises Amendment Act (No 3) 1990]
 - Section 4(1): amended, on 31 May 1996, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 
 </details>
-
-**Finance Act 1991**
-
-1991-08-08
-
-see section 1
-
-<a id="LMS84308"></a>
-
-#### 1 Short Title and commencement
-
-(1) This Act may be cited as the [Finance Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md).
-
-(2) Except as provided in subsection (3), this Act shall come into force on the day on which it receives the Royal assent.
-
-(3) Sections 2 to 6, 10 to 13, 15 to 19, and 21 to 26 shall come into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates.
-
-(4) A date may be appointed pursuant to subsection (3) for bringing section 5 and section 6 into force only if the Governor-General is satisfied, at the time of the making of the Order in Council, that at least 50% of the ordinary shares in Forestry Corporation of New Zealand Limited are no longer held by Ministers of the Crown on behalf of the Crown.
-
-(5) *\[Repealed\]*
-
-(6) A date may be appointed pursuant to subsection (3) for bringing section 11 and section 12 into force only if the Governor-General is satisfied, at the time of the making of the Order in Council, that at least 50% of the ordinary shares in Government Supply Brokerage Corporation (N.Z.) Limited are no longer held by Ministers of the Crown on behalf of the Crown.
-
-(7) A date may be appointed pursuant to subsection (3) for bringing section 13 into force only if the Governor-General is satisfied, at the time of the making of the Order in Council, that none of the ordinary shares in the capital of Government Supply Brokerage Corporation (N.Z.) Limited is held by Ministers of the Crown on behalf of the Crown.
-
-(8) A date may be appointed pursuant to subsection (3) for bringing section 18 and section 19 into force only if the Governor-General is satisfied, at the time of the making of the Order in Council, that at least 50% of the ordinary shares in the capital of National Provident Management Company Limited are no longer held by Ministers of the Crown on behalf of the Crown.
-
-(9) *\[Repealed\]*
-
-(10) A date may be appointed pursuant to subsection (3) for bringing section 24 and section 25 into force only if the Governor-General is satisfied, at the time of the making of the Order in Council, that at least 50% of the ordinary shares in Timberlands West Coast Limited are no longer held by Ministers of the Crown on behalf of the Crown.
-
-(11) A date may be appointed pursuant to subsection (3) for bringing section 26 into force only if the Governor-General is satisfied, at the time of the making of the Order in Council, that none of the ordinary shares in the capital of Timberlands West Coast Limited is held by Ministers of the Crown on behalf of the Crown.
-
-<details><summary>Amendment history</summary>
-
-- Section 1(3): sections 15, 17(3), (4), and (5) brought into force, on 10 December 1991, by [clause 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/267-finance-act-commencement-order-1991.md) of the Finance Act Commencement Order 1991 (SR 1991/267).
-- Section 1(3): sections 2, 3, 21, and 22 brought into force, on 13 December 1991, by [clause 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/267-finance-act-commencement-order-1991.md) of the Finance Act Commencement Order 1991 (SR 1991/267).
-- Section 1(3): section 10(3), (4), and (5) brought into force, on 22 January 1992, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/1-finance-act-commencement-order-1992.md) of the Finance Act Commencement Order 1992 (SR 1992/1).
-- Section 1(3): sections 10(1), (2), (6), 11, 12, and 13 brought into force, on 17 March 1992, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/20-finance-act-commencement-order-no-2-1992.md) of the Finance Act Commencement Order (No 2) 1992 (SR 1992/20).
-- Section 1(3): sections 16, 17(1), (2), 18, 19, and 20 brought into force, on 17 April 1992, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) of the Finance Act Commencement Order (No 3) 1992 (SR 1992/79).
-- Section 1(3): section 4 brought into force, on 21 August 1996, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/225-finance-act-commencement-order-1996.md) of the Finance Act Commencement Order 1996 (SR 1996/225).
-- Section 1(3): sections 5, 6, and 7 brought into force, on 1 October 1996, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/290-finance-act-commencement-order-no-2-1996.md) of the Finance Act Commencement Order (No 2) 1996 (SR 1996/290).
-- Section 1(3): section 23 brought into force, on 1 May 2011, by [clause 2](../../../secondary-legislation/pco-drafted/2011/102-finance-act-1991-commencement-order-2011.md#DLM3650805) of the Finance Act 1991 Commencement Order 2011 (SR 2011/102).
-- Section 1(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 1(5): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 1(9): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-
-</details>
-
-<a id="LMS84312"></a>
-
-## Part 1 State-owned enterprises
-
-### Timberlands West Coast Limited
-
-<a id="LMS84311"></a>
-
-#### 23 Provision for Timberlands West Coast Limited to cease to be State enterprise
-
-(1) *Amendment(s) incorporated in the Act(s)*.
-
-(2) Notwithstanding the coming into force of subsection (1), section 22 of the State-Owned Enterprises Act 1986 shall, so long as Ministers of the Crown continue to hold shares in Timberlands West Coast Limited (in this section called **the Corporation**), continue to apply in relation to the Corporation as if—
-
-- (a) the Corporation were a State enterprise; and
-- (b) the Minister of Finance and the Minister for State Owned Enterprises were the shareholding Ministers for the Corporation.
-
-(3) *Amendment(s) incorporated in the Act(s)*.
-
-(4) Notwithstanding the coming into force of subsection (3) and whether or not all or any of the shares in the Corporation are held by Ministers of the Crown on behalf of the Crown, sections 23 to 30 of the State-Owned Enterprises Act 1986 and any Order in Council made at any time pursuant to any of those sections shall continue to apply after the coming into force of subsection (3) if—
-
-- (a) the Corporation were a State enterprise and a company named in Schedule 2 of that Act; and
-- (b) the Minister of Finance and the Minister for State Owned Enterprises were the shareholding Ministers for the Corporation.
-
-(5) Each Minister of the Crown who holds shares in the Corporation on behalf of Her Majesty the Queen may exercise all or any of Her Majesty's rights and powers as the holder of those shares.
 
 **State-Owned Enterprises Amendment Act 1992**
 
@@ -2466,8 +2343,15 @@ This Act comes into force on 1 June 2002.
 
 - (a) a reference to a survey plan:
 - (b) a reference to a plan approved by a Chief Surveyor or the Surveyor-General:
-- (c) a reference to a plan deposited under the Land Transfer Act 1952:
-- (d) a reference to a plan to be noted, notified, registered, or recorded in the register under the Land Transfer Act 1952.
+- (c) a reference to a plan deposited under the Land Transfer Act 2017 or any enactment it replaced:
+- (d) a reference to a plan to be noted, notified, registered, or recorded in the register under the Land Transfer Act 2017 or any enactment it replaced.
+
+<details><summary>Amendment history</summary>
+
+- Section 69(3)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 69(3)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 **Reprints notes**
 
@@ -2486,6 +2370,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 28](../2018/27-statutes-amendment-act-2018.md#DLM7227216)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
