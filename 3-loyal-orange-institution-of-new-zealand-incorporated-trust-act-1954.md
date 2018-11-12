@@ -9,9 +9,9 @@ assent: "1954-09-28"
 
 # Loyal Orange Institution of New Zealand (Incorporated) Trust Act 1954
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/private/1954/3/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/private/1954/3/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 28 September 1954
 
@@ -129,7 +129,13 @@ So far as persons dealing with the Loyal Orange Institution in respect of any of
 
 #### 11 Registration of title to property vested in Loyal Orange Institution
 
-All District Land Registrars and all other persons having charge of any register showing the ownership of any real or personal property shall, on written application under the seal of the Loyal Orange Institution supported by a statutory declaration or statutory declarations made by any 2 members of the Grand Executive of the Loyal Orange Institution of compliance with the provisions of this Act, and accompanied by the relevant documents of title or a statutory declaration or statutory declarations as aforesaid accounting to the satisfaction of the District Land Registrar or other persons as aforesaid for the absence of the said documents of title, register the Loyal Orange Institution as proprietor or owner of all real or personal property vested in the Loyal Orange Institution in accordance with the provisions of this Act.
+The Registrar-General of Land and all other persons having charge of any register showing the ownership of any real or personal property shall, on written application under the seal of the Loyal Orange Institution supported by a statutory declaration or statutory declarations made by any 2 members of the Grand Executive of the Loyal Orange Institution of compliance with the provisions of this Act, and accompanied by the relevant documents of title or a statutory declaration or statutory declarations as aforesaid accounting to the satisfaction of the Registrar-General of Land or other persons as aforesaid for the absence of the said documents of title, register the Loyal Orange Institution as owner of all real or personal property vested in the Loyal Orange Institution in accordance with the provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM101680"></a>
 
@@ -141,7 +147,13 @@ All persons in whom any property vested in the Loyal Orange Institution in accor
 
 #### 13 Entry upon registers
 
-Upon the production to any District Land Registrar appointed for and acting in any district situated under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other Act for the time being in force in New Zealand relating to the transfer and registration of title to land, or to all other persons having charge of any register showing the ownership of any property of any certificate of title, memorandum of mortgage, or other instrument of title under the said Acts or any of them or any other instrument or document of title, as the case may be, together with a statutory declaration or statutory declarations made by any 2 members of the Grand Executive of the Loyal Orange Institution to the effect that the land or other property mentioned and described in the said certificate of title, memorandum of mortgage, or other instrument or document or title, as the case may be, is held by the person or persons mentioned in such certificate of title, memorandum of mortgage, or other instrument or document of title for or on behalf of the Loyal Orange Institution or lodge, such Registrar or other person, as the case may be, shall cause the name of the Loyal Orange Institution to be entered upon such certificate of title, memorandum of mortgage, or other instrument or document of title as the registered proprietor of the estate or interest claimed therein.
+Upon the production to the Registrar-General of Land, or to all other persons having charge of any register showing the ownership of any property of any record of title, mortgage instrument, or other instrument of title under the said Acts or any of them or any other instrument or document of title, as the case may be, together with a statutory declaration or statutory declarations made by any 2 members of the Grand Executive of the Loyal Orange Institution to the effect that the land or other property mentioned and described in the said record of title, mortgage instrument, or other instrument or document or title, as the case may be, is held by the person or persons mentioned in such record of title, mortgage instrument, or other instrument or document of title for or on behalf of the Loyal Orange Institution or lodge, such Registrar or other person, as the case may be, shall cause the name of the Loyal Orange Institution to be entered upon such record of title, mortgage instrument, or other instrument or document of title as the registered owner of the estate or interest claimed therein.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM101682"></a>
 
@@ -153,7 +165,13 @@ Upon the presentation for registration in any Deeds Registry Office constituted 
 
 #### 15 Crown not liable for loss
 
-The Crown shall not under any circumstances be liable for compensation for any loss, damage, or deprivation caused or occasioned by the registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or any Act passed in amendment thereof or substitution therefor, of any application provided for by [section 11](#DLM101679) of this Act.
+The Crown shall not under any circumstances be liable for compensation for any loss, damage, or deprivation caused or occasioned by the registration under the [Land Transfer Act 2017](../../public/2017/30-land-transfer-act-2017.md#DLM6731002), or any Act passed in amendment thereof or substitution therefor, of any application provided for by [section 11](#DLM101679) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM101684"></a>
 
@@ -216,6 +234,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680)
 
