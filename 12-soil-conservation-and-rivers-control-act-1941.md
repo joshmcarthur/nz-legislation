@@ -9,9 +9,9 @@ assent: "1941-09-29"
 
 # Soil Conservation and Rivers Control Act 1941
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 29 September 1941
 
@@ -642,7 +642,7 @@ provided that any loan to a local authority within the meaning of the [Local Gov
 
 (2) Where in the opinion of the Minister such a course is appropriate, any land improvement agreement may relate portions of a grant to specified works, or to specified periods of maintenance, or to the application of particular farming practices during specified periods; and may provide for any sum repayable upon default to be diminished in proportion to the extent to which the agreement has been performed or observed.
 
-(3) Where the owner or occupier of any land has entered into a land improvement agreement, that agreement may be registered against the title of that owner or occupier to the whole or any part of the land to which the agreement relates. Registration of a land improvement agreement may be effected by depositing with the Registrar a duplicate of the agreement, certified under the hand of the authorised officer specified in subsection (14), together with an application for the registration of the agreement, which application shall be signed by the authorised officer and shall specify the land against which it is desired to register the agreement, and shall certify that the agreement is one that may be registered against the land under this section. On receipt of the duplicate agreement and application as aforesaid, and on payment of a fee of 50c, the Registrar shall enter a memorial of the agreement upon the register against the title to the land of the owner or occupier who is a party to the agreement specified in the application. In any such case it shall not be necessary for the Registrar to record the like memorial on the duplicate certificate of title or lease. The memorial may sufficiently describe the agreement as a land improvement agreement under the Soil Conservation and Rivers Control Act 1941.
+(3) Where the owner or occupier of any land has entered into a land improvement agreement, that agreement may be registered against the title of that owner or occupier to the whole or any part of the land to which the agreement relates. Registration of a land improvement agreement may be effected by depositing with the Registrar a duplicate of the agreement, certified under the hand of the authorised officer specified in subsection (14), together with an application for the registration of the agreement, which application shall be signed by the authorised officer and shall specify the land against which it is desired to register the agreement, and shall certify that the agreement is one that may be registered against the land under this section. On receipt of the duplicate agreement and application as aforesaid, and on payment of a fee of 50c, the Registrar shall enter a memorial of the agreement upon the register against the title to the land of the owner or occupier who is a party to the agreement specified in the application. The memorial may sufficiently describe the agreement as a land improvement agreement under the Soil Conservation and Rivers Control Act 1941.
 
 (4) Any land improvement agreement which varies or is in substitution for an earlier land improvement agreement (whether that agreement is registered or not) may be registered under this section.
 
@@ -673,17 +673,19 @@ provided that, in the case of Maori freehold land within the meaning of the Maor
   - (i) the Minister; or
   - (ii) the chief executive of the Catchment Board, or local authority, which is a party to the agreement:
 - (c) **lease** means a registered lease and any lease or licence, registered or unregistered, from the Crown, including a registered or unregistered licence from the Crown to occupy any land pending the completion of the purchase of that land under a system of deferred payment:
-- (d) **Registrar**, in relation to any land (including the land comprised in a mining privilege that is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)), means the District Land Registrar or the Registrar of Deeds, as the case may require, for the land registration district within which the land is situated; and, in relation to any land comprised in a mining privilege that is not registered under the Land Transfer Act 1952, or in relation to a coal mining lease or coal mining right under the Coal Mines Act 1925 that is recorded in the office of a Mining Registrar, means the Mining Registrar in whose office the mining privilege or lease or right is registered or recorded.
+- (d) **Registrar**, in relation to any land (including the land comprised in a mining privilege that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)), means the Registrar-General of Land or the Registrar of Deeds, as the case may require; and, in relation to any land comprised in a mining privilege that is not registered under the Land Transfer Act 2017, or in relation to a coal mining lease or coal mining right under the Coal Mines Act 1925 that is recorded in the office of a Mining Registrar, means the Mining Registrar in whose office the mining privilege or lease or right is registered or recorded.
 
 <details><summary>Amendment history</summary>
 
 - Section 30A: inserted, on 21 October 1959, by [section 10](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 - Section 30A(1): amended, on 1 April 1988, by [section 15](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131639) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 30A(2): amended, on 1 April 1988, by [section 15](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131639) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
+- Section 30A(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 30A(5): replaced, on 23 November 1982, by section 2 of the Soil Conservation and Rivers Control Amendment Act 1982 (1982 No 100).
 - Section 30A(6): amended, on 1 April 1988, by [section 15](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131639) of the Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48).
 - Section 30A(13): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 30A(14)(b): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 30A(14)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2828,7 +2830,7 @@ In addition to any leasing powers conferred on a Board by any special Act, every
 
 #### 145B Procedure in respect of compensation claims
 
-All claims under this Act for compensation shall be made and determined within the time and in the manner provided by the [Public Works Act 1981](../1969/141-public-bodies-leases-act-1969.md#DLM394841) in respect of lands taken under that Act or in respect of damage suffered from the exercise of any powers conferred by that Act, and the provisions of that Act shall apply accordingly:
+All claims under this Act for compensation shall be made and determined within the time and in the manner provided by the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in respect of lands taken under that Act or in respect of damage suffered from the exercise of any powers conferred by that Act, and the provisions of that Act shall apply accordingly:
 
 provided that:
 
@@ -3258,6 +3260,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
