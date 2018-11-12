@@ -9,9 +9,9 @@ assent: "1955-10-20"
 
 # Housing Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2016-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 September 2016
+**Version as at:** 12 November 2018
 
 **Assent:** 21 October 1955
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+This Act is administered by the Ministry of Housing and Urban Development.
 
 An Act to consolidate and amend the Housing Act 1919 and certain other enactments of the Parliament of New Zealand relating to State housing
 
@@ -348,12 +348,13 @@ Subsections (2)–(4) of this section are repealed on 15 September 2026.
 
 #### 17 Licences to occupy
 
-Where any State housing land has been sold (whether before or after the commencement of this Act) and at the date of the sale the land had a dwelling thereon, then, if after all principal, interest, and other money payable in consequence of the sale have been paid in full the Corporation is unable to confer on the purchaser a title to the land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) on account of roads not having been dedicated, surveys not having been completed, or any other reason, the Corporation may issue to the purchaser a licence to occupy the land in such form as the Corporation thinks fit.
+Where any State housing land has been sold (whether before or after the commencement of this Act) and at the date of the sale the land had a dwelling thereon, then, if after all principal, interest, and other money payable in consequence of the sale have been paid in full the Corporation is unable to confer on the purchaser a title to the land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) on account of roads not having been dedicated, surveys not having been completed, or any other reason, the Corporation may issue to the purchaser a licence to occupy the land in such form as the Corporation thinks fit.
 
 1950 No 93 s 24
 
 <details><summary>Amendment history</summary>
 
+- Section 17: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 17: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
 
 </details>
@@ -362,29 +363,36 @@ Where any State housing land has been sold (whether before or after the commence
 
 #### 18 Registration of agreements and licences
 
-(1) Notwithstanding anything to the contrary in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), an agreement for sale or a licence to occupy under [section 16](#DLM291099) or [section 17](#DLM291301) may be registered under the Land Transfer Act 1952 by constituting it a folium of the register book; and the same registration fee shall be payable on any such agreement or licence as on a memorandum of lease.
+(1) Despite anything to the contrary in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), an agreement for sale or a licence to occupy under [section 16](#DLM291099) or [17](#DLM291301) may be registered under the Land Transfer Act 2017 by creating a record of title for it, and the same registration fee is payable on any such agreement or licence as on a lease instrument.
 
-(2) Any such agreement or licence may describe the land comprised therein by reference to the plan thereof held by the Corporation as well as by any other mode of description; and, where a copy of that plan is deposited in the Land Registry Office of the district where the land is situated or a plan of the land is endorsed on the agreement or licence, the District Land Registrar for that district shall register the agreement or licence notwithstanding that a plan of the land has not been deposited as required by the District Land Registrar under [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(2) Any such agreement or licence may describe the land comprised in it by reference to the plan of the land held by the Corporation as well as by any other mode of description; and, where a copy of that plan is deposited with the Registrar-General of Land or a plan of the land is endorsed on the agreement or licence, the Registrar-General of Land must register the agreement or licence even though a plan of the land has not been deposited under [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
 
-(3) Where a plan of the land in any such agreement or licence has not been deposited as required by the District Land Registrar under [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, he may, after constituting the agreement or licence a folium of the register book, endorse thereupon the words “Limited as to parcels”; and where a registered agreement or registered licence is so endorsed it shall have the same effect as if it were registered against a certificate of title limited as to parcels under [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(3) If a plan of the land has not been deposited that adequately defines the land under [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017, the Registrar-General of Land may record in the record of title for the agreement or licence that the title is qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
 
-(4) Where a plan is deposited as required by the District Land Registrar under [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 in respect of the land comprised in any such agreement or licence which is limited as to parcels, the District Land Registrar shall, if necessary, without payment of any further fee, correct the description of the land by making an appropriate endorsement on the folium of the register book constituted by the agreement or licence and shall endorse that folium to show that the agreement or licence is no longer limited as to parcels.
+(4) *\[Repealed\]*
 
 (5) Where any such agreement or licence has been registered as aforesaid (whether before or after the commencement of this Act), every transfer, mortgage, lease, transmission, and other disposition of the land comprised therein may be registered in the same manner, subject to any modifications prescribed by any regulations made under this section, and subject to the provisions of [section 37](#DLM291349), as a similar transfer, mortgage, lease, transmission, or disposition of a registered lease.
 
 (6) The same fee shall be payable on the registration of any transfer, mortgage, lease, transmission, or other disposition of the land comprised in any such agreement or licence, as on the registration of a similar transfer, mortgage, lease, transmission, or other disposition of an estate in fee simple in land.
 
-(7) The covenants, conditions, and restrictions contained or implied in any such agreement or licence registered under this section, and the amount of or allocation of the purchase price or the rate or rates of interest payable thereon, may from time to time be varied by a memorandum of variation thereof signed by the Corporation and the purchaser or licensee for the time being and registered in a form approved by the District Land Registrar. The same registration fee shall be payable on any such memorandum of variation as on a memorandum of extension of a lease. If the land affected by the memorandum of variation is at the time of registration thereof subject to any mortgage, then, except where that mortgage is in favour of the Corporation, the memorandum shall not be binding on the mortgagee unless he has consented thereto in writing upon the memorandum.
+(7) The covenants, conditions, and restrictions contained or implied in any such agreement or licence registered under this section, and the amount of or allocation of the purchase price or the rate or rates of interest payable thereon, may from time to time be varied by a memorandum of variation thereof signed by the Corporation and the purchaser or licensee for the time being and registered in a form approved by the Registrar-General of Land. The same registration fee shall be payable on any such memorandum of variation as on a lease variation instrument. If the land affected by the memorandum of variation is at the time of registration thereof subject to any mortgage, then, except where that mortgage is in favour of the Corporation, the memorandum shall not be binding on the mortgagee unless he has consented thereto in writing upon the memorandum.
 
-(8) Where the Corporation lawfully rescinds or the purchaser surrenders or partially surrenders any such agreement or licence which has been registered under this section, the Corporation may send a notice of rescission or surrender to the District Land Registrar, who, without further notice or inquiry and without fee, shall enter a memorial thereof upon the register.
+(8) Where the Corporation lawfully rescinds or the purchaser surrenders or partially surrenders any such agreement or licence which has been registered under this section, the Corporation may send a notice of rescission or surrender to the Registrar-General of Land, who, without further notice or inquiry and without fee, shall enter a memorial thereof upon the register.
 
-(9) Where the purchaser's estate or interest under any such registered agreement or under any such registered licence is subject to any registered encumbrance, lien, or other interest, the District Land Registrar, before issuing a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in respect of the land, shall make all entries necessary to record on the certificate of title every existing registered encumbrance, lien, and interest, in the order of their registered priority; and the purchaser's estate or interest in the land shall be subject to every such encumbrance, lien, and interest as if it had been created in respect of that estate.
+(9) Where the purchaser's estate or interest under any such registered agreement or under any such registered licence is subject to any registered encumbrance, lien, or other interest, the Registrar-General of Land, before issuing a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in respect of the land, shall make all entries necessary to record on the record of title every existing registered encumbrance, lien, and interest, in the order of their registered priority; and the purchaser's estate or interest in the land shall be subject to every such encumbrance, lien, and interest as if it had been created in respect of that estate.
 
 1950 No 93 s 25
 
 <details><summary>Amendment history</summary>
 
+- Section 18(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(4): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(8): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 18(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -472,7 +480,7 @@ Where any notice rescinding an agreement for sale under this Part has been given
 
 #### 23 Recovery of possession of land
 
-(1) Notwithstanding anything to the contrary in [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 or in any other Act, where the Corporation lawfully rescinds an agreement for sale granted under this Part, the purchaser and all persons claiming through the purchaser shall forthwith vacate the land and yield up possession thereof to the Corporation:
+(1) Notwithstanding anything to the contrary in [sections 51](../2017/30-land-transfer-act-2017.md#DLM6731181) and [52](../2017/30-land-transfer-act-2017.md#DLM6731182) of the Land Transfer Act 2017 or in any other Act, where the Corporation lawfully rescinds an agreement for sale granted under this Part, the purchaser and all persons claiming through the purchaser shall forthwith vacate the land and yield up possession thereof to the Corporation:
 
 provided that this subsection shall not apply to persons who claim by virtue of an instrument approved by the Corporation and who have complied with all the terms and conditions of that approval.
 
@@ -480,6 +488,7 @@ provided that this subsection shall not apply to persons who claim by virtue of 
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(1): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
 - Section 23(1) proviso: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
 
@@ -525,7 +534,7 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 (2) In addition to its powers under subsection (1), the Corporation may at any time issue a pipeline certificate in any case where a section of the pipeline referred to in the certificate has been or is to be constructed over or through land that at the time of the registration of the certificate was not State housing land, if—
 
-- (a) the consent of the owner of that land and of every person having a registered interest therein is endorsed on the certificate in a manner satisfactory to the District Land Registrar or the Registrar of Deeds; or
+- (a) the consent of the owner of that land and of every person having a registered interest therein is endorsed on the certificate in a manner satisfactory to the Registrar-General of Land or the Registrar of Deeds; or
 - (b) the right to construct the pipeline was reserved at the time of the disposal of the land by the Crown; or
 - (c) the pipeline was constructed on the land while it belonged to the Crown.
 
@@ -544,15 +553,17 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
   provided that, where relaying or repairs are rendered necessary by the act or default of any 1 or more of the owners, he or they shall bear the whole cost thereof.
 
-(5) Where it is not practicable to show the true course of any pipeline in any pipeline certificate, its position shall be indicated as nearly as possible in the certificate; and, until the contrary is proved, the course so indicated shall be deemed to be the true course. No action shall lie against the Crown under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 by reason of any pipeline certificate registered under this Part not indicating the true course of any pipeline referred to therein.
+(5) Where it is not practicable to show the true course of any pipeline in any pipeline certificate, its position shall be indicated as nearly as possible in the certificate; and, until the contrary is proved, the course so indicated shall be deemed to be the true course. No action shall lie against the Crown under [subpart 3](../2017/30-land-transfer-act-2017.md#DLM6731188) of Part 2 of the Land Transfer Act 2017 by reason of any pipeline certificate registered under this Part not indicating the true course of any pipeline referred to therein.
 
 1953 No 115 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 26(1)(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 26(3)(b): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
 - Section 26(3)(d): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 26(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -614,9 +625,9 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 
 #### 29 Registration of easement certificates
 
-(1) Any easement certificate issued by the Corporation as aforesaid shall upon presentation for registration be registered by the District Land Registrar or Registrar of Deeds against the title to all land indicated in the certificate as affected thereby; and shall be so registered without production of the duplicate certificate of title or other document of title relating to the land if the Corporation is unable to produce the same. An easement certificate shall not be registered as aforesaid unless there is a registered title to all land indicated in the certificate as affected thereby.
+(1) Any easement certificate issued by the Corporation as aforesaid shall upon presentation for registration be registered by the Registrar-General of Land or Registrar of Deeds against the title to all land indicated in the certificate as affected thereby. An easement certificate shall not be registered as aforesaid unless there is a registered title to all land indicated in the certificate as affected thereby.
 
-(2) Any easement certificate may be registered as aforesaid notwithstanding that Her Majesty the Queen is the sole registered proprietor of all land indicated in the certificate as affected thereby.
+(2) Any easement certificate may be registered as aforesaid notwithstanding that Her Majesty the Queen is the sole registered owner of all land indicated in the certificate as affected thereby.
 
 (3) Any easement certificate may be varied, or may be cancelled in respect of all or any of the land indicated in the certificate as affected thereby,—
 
@@ -627,25 +638,30 @@ Subject to the provisions of this Part, the Corporation may issue the following 
 - (b) by consent of the owners for the time being of all the land against the title to which the certificate is for the time being registered:
 - (c) by order of the High Court made, subject to [section 30](#DLM291326), on application to the High Court in that behalf.
 
-(4) Any certificate, consent, or order to which subsection (3) relates shall, upon presentation for registration, be registered by the Registrar as if it were an easement certificate.
+(4) Any certificate, consent, or order to which subsection (3) relates shall, upon presentation for registration, be registered by the Registrar-General of Land as if it were an easement certificate.
 
 (5) A registration fee of 1 pound shall be payable on any certificate, consent, or order which may be registered under this section.
 
 (6) Notwithstanding any rule of law or enactment to the contrary, any easement certificate registered under this section shall be deemed to be binding on any prior or subsequent mortgagee of any of the land or of any interest in any of the land affected by the certificate, and no consent under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) or otherwise shall be necessary to the issue or registration thereof.
 
-(7) Any person in possession of the certificate of title or other document of title to land affected by any certificate issued under this section shall, upon receiving notice from the Registrar in that behalf, deliver up to him that certificate of title or other document for the entry thereon of an appropriate memorial; and every person who refuses or neglects so to deliver up any such instrument commits an offence against this Act and shall be liable on conviction to a fine not exceeding 50 pounds.
+(7) *\[Repealed\]*
 
-(8) The Registrar shall not be concerned to inquire as to the truth of any statement contained in any certificate presented for registration under this section, and no action shall lie against the Crown or the Registrar or any other person (other than the Corporation) on behalf of the Crown in respect of any such registration.
+(8) The Registrar-General of Land shall not be concerned to inquire as to the truth of any statement contained in any certificate presented for registration under this section, and no action shall lie against the Crown or the Registrar-General of Land or any other person (other than the Corporation) on behalf of the Crown in respect of any such registration.
 
-(9) No person shall have any claim against the Crown under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 by reason of any omission, mistake, or misfeasance of any person other than the Registrar or his officers or clerks in relation to the registration of a certificate under this section.
+(9) No person shall have any claim against the Crown under [subpart 3](../2017/30-land-transfer-act-2017.md#DLM6731188) of Part 2 of the Land Transfer Act 2017 by reason of any omission, mistake, or misfeasance of any person other than the Registrar-General of Land or his officers or clerks in relation to the registration of a certificate under this section.
 
 1953 No 115 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 29(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 29(3)(c): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 29(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 29(6): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 29(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 29(7): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 29(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 29(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -762,9 +778,9 @@ Where the Corporation is of the opinion that the amount of money held by it on b
 
 (2) The Corporation may execute on behalf of the Crown a transfer to any purchaser of the estate or interest of the Crown in any land which has been sold to that purchaser either before or after the commencement of this Act (whether that estate or interest is an estate in fee simple or a lesser estate or interest in the land) if immediately before the sale the land was State housing land.
 
-(3) For the purposes of [section 47](../1981/35-public-works-act-1981.md#DLM46301) of the Public Works Act 1981, any request made by the Corporation to any District Land Registrar shall have the same effect as a like request made by the Minister of Lands.
+(3) For the purposes of [section 47](../1981/35-public-works-act-1981.md#DLM46301) of the Public Works Act 1981, any request made by the Corporation to the Registrar-General of Land shall have the same effect as a like request made by the Minister of Lands.
 
-(4) Notwithstanding anything to the contrary in any Act or rule of law, it shall not be necessary for any memorandum of transfer to the Crown of any land acquired for State housing purposes to be executed by or on behalf of the transferee.
+(4) Notwithstanding anything to the contrary in any Act or rule of law, it shall not be necessary for any transfer instrument to the Crown of any land acquired for State housing purposes to be executed by or on behalf of the transferee.
 
 (5) For the purposes of the Fencing Act 1908, the occupier of any State housing land shall be deemed to include the Corporation and the Minister; and no person shall be concerned to inquire into the validity of any notice purporting to be signed by or on behalf of the Corporation or the Minister.
 
@@ -775,6 +791,8 @@ Where the Corporation is of the opinion that the amount of money held by it on b
 - Section 36(2): amended, on 8 December 1971, by [section 2(a)](../1971/101-housing-amendment-act-1971.md#DLM405335) of the Housing Amendment Act 1971 (1971 No 101).
 - Section 36(2) proviso: repealed, on 8 December 1971, by [section 2(b)](../1971/101-housing-amendment-act-1971.md#DLM405335) of the Housing Amendment Act 1971 (1971 No 101).
 - Section 36(3): replaced, on 1 April 1988, by section 2 of the Housing Amendment Act 1988 (1988 No 66).
+- Section 36(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 36(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -782,7 +800,7 @@ Where the Corporation is of the opinion that the amount of money held by it on b
 
 #### 37 Restriction on registration of instruments
 
-No District Land Registrar shall register any instrument that purports to transfer, lease, or in any other way dispose in whole or in part of the purchaser's interest in any agreement registered under [section 18](#DLM291302) or under the provisions of any corresponding former enactment, unless—
+The Registrar-General of Land must not register any instrument that purports to transfer, lease, or in any other way dispose in whole or in part of the purchaser's interest in any agreement registered under [section 18](#DLM291302) or under the provisions of any corresponding former enactment, unless—
 
 - (a) the instrument is in favour of the Crown or the Corporation, or the Crown or the Corporation is a party to the instrument; or
 - (b) the instrument is an application to register the settlement of the land as a joint family home under the [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254); or
@@ -792,6 +810,7 @@ No District Land Registrar shall register any instrument that purports to transf
 <details><summary>Amendment history</summary>
 
 - Section 37: replaced, on 8 December 1971, by [section 3(1)](../1971/101-housing-amendment-act-1971.md#DLM405336) of the Housing Amendment Act 1971 (1971 No 101).
+- Section 37: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -799,15 +818,15 @@ No District Land Registrar shall register any instrument that purports to transf
 
 #### 38 Cancellation of restrictions imposed under former legislation on freehold titles in respect of dwellings
 
-The District Land Registrar for the land registration district in which is situated any land acquired under the Housing Act 1919 or the Workers' Dwellings Act 1910 or any former Workers' Dwellings Act, on presentation to him of any certificate of title issued pursuant to any such Act and having thereon any endorsement or memorial or any restriction or limitation imposed by virtue of the provisions of any such Act or of section 22 of the State Advances Corporation Act 1936, shall, without requiring the payment of any fee, cancel the endorsement or memorial:
+(1) This section applies when the Registrar-General of Land is presented with a record of title issued pursuant to the Housing Act 1919, the Workers' Dwellings Act 1910, or any former Workers' Dwellings Act.
 
-provided that an easement certificate under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/115-finance-act-no-2-1953.md) of the Finance Act (No 2) 1953, shall not be so cancelled unless the Corporation so requests.
+(2) The Registrar-General of Land must, without requiring the payment of any fee, at the request of the Corporation, cancel any endorsement, memorial, restriction, or limitation imposed by or under any of the Acts listed in subsection (1) or by or under section 22 of the State Advances Corporation Act 1936.
 
-1925 No 7 s 2
+(3) The Registrar-General of Land must not cancel an easement issued under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/81-finance-act-act-no-2-1952.md) of the Finance Act (No 2) 1952 unless the Corporation requests him or her to do so.
 
 <details><summary>Amendment history</summary>
 
-- Section 38 proviso: amended, on 8 December 1971, by [section 3(2)](../1971/101-housing-amendment-act-1971.md#DLM405336) of the Housing Amendment Act 1971 (1971 No 101).
+- Section 38: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1032,11 +1051,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
+
 Housing Legislation Amendment Act 2016 (2016 No 41): [Part 2](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949243)
 
 [Housing Amendment Act 2016](../2016/3-housing-amendment-act-2016.md#DLM6516702) (2016 No 3)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): [section 5(2)(a)](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374680)
 
