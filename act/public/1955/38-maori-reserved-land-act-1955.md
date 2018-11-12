@@ -9,17 +9,17 @@ assent: "1955-10-19"
 
 # Maori Reserved Land Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/38-maori-reserved-land-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/38/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/38-maori-reserved-land-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/38-maori-reserved-land-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/38/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 12 November 2018
 
 **Assent:** 20 October 1955
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -136,14 +136,16 @@ An Act to consolidate and amend the law relating to the administration of the la
 
 #### 6 Registration of Māori Trustee's title
 
-(1) It shall be the duty of the District Land Registrar, upon receiving a certificate by the Māori Trustee to the effect that the land to which the certificate relates is reserved land, to issue to the Māori Trustee 1 or more certificates of title in respect of that land, or to make all such entries in the register as may be necessary for the purpose of registering the title of the Māori Trustee to any reserved land.
+(1) It shall be the duty of the Registrar-General of Land, upon receiving a certificate by the Māori Trustee to the effect that the land to which the certificate relates is reserved land, to issue to the Māori Trustee 1 or more records of title in respect of that land, or to make all such entries in the register as may be necessary for the purpose of registering the title of the Māori Trustee to any reserved land.
 
-(2) Upon a request made to him in writing by the Māori Trustee, the District Land Registrar shall, without the payment of any fee, endorse on the certificate of title to any reserved land a memorial to the effect that the land comprised therein is reserved land and is subject to the provisions of this Act.
+(2) Upon a request made to him in writing by the Māori Trustee, the Registrar-General of Land shall, without the payment of any fee, endorse on the record of title to any reserved land a memorial to the effect that the land comprised therein is reserved land and is subject to the provisions of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 6 heading: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 6(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 6(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 6(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 6(2): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -333,11 +335,12 @@ All reserved land shall, while it remains vested in the Māori Trustee, be deeme
 
 (2) Subject to the provisions of subsection (3), every such partition made by the court shall affect only the equitable estate of the beneficial owners.
 
-(3) Where the land comprised in a partition order is not subject to a lease renewable in perpetuity, or, if being so subject, the lease is held by a person in whose favour the partition order has been made, the District Land Registrar, on the application of the Māori Trustee, may register the order against any existing certificate of title and may issue a new certificate of title, subject to all registered encumbrances, liens, and interests, in the name of the person specified in the partition order. The land comprised in the new certificate of title shall, on the issue of the certificate, cease to be subject to this Act.
+(3) Where the land comprised in a partition order is not subject to a lease renewable in perpetuity, or, if being so subject, the lease is held by a person in whose favour the partition order has been made, the Registrar-General of Land, on the application of the Māori Trustee, may register the order against any existing record of title and may issue a new record of title, subject to all registered encumbrances, liens, and interests, in the name of the person specified in the partition order. The land comprised in the new record of title shall, on the issue of the certificate, cease to be subject to this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 13(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 13(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 13(3): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -350,7 +353,7 @@ All reserved land shall, while it remains vested in the Māori Trustee, be deeme
 
 (2) On the making of any order under this section, the land affected by the order shall cease to be subject to this Act (except [Part 1](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418648) of the Maori Reserved Land Amendment Act 1997), but no order made by the court under this section shall affect any valid lease, mortgage, charge, or other encumbrance to which the land is subject on the date of the making of the order, or the right of any person to enforce any valid contract made in respect of the land before that date.
 
-(3) The District Land Registrar is hereby authorized and directed to make all such alterations and amendments in the register and to issue such new certificates of title as may be necessary to give effect to any order made by the court under this section.
+(3) The Registrar-General of Land is hereby authorized and directed to make all such alterations and amendments in the register and to issue such new records of title as may be necessary to give effect to any order made by the court under this section.
 
 (4) The rights, duties, and obligations of the Māori Trustee under any leases granted or administered by him pursuant to this Act shall, upon the vesting by an order under this section of the land comprised in any such lease, be exercisable by and enforceable against the legal owner or owners for the time being of the land, and all the provisions of the lease and any provisions of this Act incorporated in the lease, either directly or by reference, and relating to the service of notices and the making of applications and the like, upon, to, or by the Māori Trustee shall be read accordingly.
 
@@ -360,6 +363,7 @@ All reserved land shall, while it remains vested in the Māori Trustee, be deeme
 
 - Section 14(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 14(2): amended, on 1 January 1998, by [section 33](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM419020) of the Maori Reserved Land Amendment Act 1997 (1997 No 101).
+- Section 14(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 14(4): inserted, on 10 October 1975, by [section 10](../1975/135-maori-purposes-act-1975.md#DLM437760) of the Maori Purposes Act 1975 (1975 No 135).
 - Section 14(4): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 14(5): inserted, on 10 October 1975, by [section 10](../1975/135-maori-purposes-act-1975.md#DLM437760) of the Maori Purposes Act 1975 (1975 No 135).
@@ -1463,20 +1467,20 @@ In the exercise of his powers of leasing under this Act the Māori Trustee may c
 
 #### 78 Registration of leases
 
-(1) Upon the production of any lease of any reserved land, duly executed by the lessee and the Māori Trustee, and the payment of the appropriate fee, the District Land Registrar shall register the same, and shall, in his discretion, either:
+(1) Upon the production of any lease of any reserved land, duly executed by the lessee and the Māori Trustee, and the payment of the appropriate fee, the Registrar-General of Land must issue a record of title for that leasehold estate.
 
-- (a) embody the lease in the register as a folium thereof; or
-- (b) issue a certificate of title under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, for the lessee's estate or interest.
+(2) Upon the registration of any such lease the estate or interest of the lessee shall be deemed to be land subject to the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(2) Upon the registration of any such lease the estate or interest of the lessee shall be deemed to be land subject to the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) Before registering any lease under this section the Registrar-General of Land may require the deposit of a plan of the land in accordance with [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
 
-(3) Before registering any lease under this section the District Land Registrar may require a plan of the land to be deposited in the Land Registry Office in accordance with the provisions of [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
-
-(4) Any lease granted by the Māori Trustee in respect of any reserved land which is in substitution for a prior lease of the land or is a renewal of any lease shall be deemed to be subject to all existing encumbrances, liens, and interests (if any) registered against that prior lease or the lease to be renewed, and, notwithstanding anything contained in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar shall register against the substituted lease or the certificate of title for the leasehold interest, as the case may be, all such encumbrances, liens, and interests accordingly in order of their registered priority.
+(4) Any lease granted by the Māori Trustee in respect of any reserved land which is in substitution for a prior lease of the land or is a renewal of any lease shall be deemed to be subject to all existing encumbrances, liens, and interests (if any) registered against that prior lease or the lease to be renewed, and, notwithstanding anything contained in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must register against the record of title for the leasehold estate all such encumbrances, liens, and interests accordingly in order of their registered priority.
 
 <details><summary>Amendment history</summary>
 
-- Section 78(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 78(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 78(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 78(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 78(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 78(4): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -1487,13 +1491,14 @@ In the exercise of his powers of leasing under this Act the Māori Trustee may c
 
 (1) Where the lessee of any area of reserved land and the Māori Trustee have agreed that any other area of reserved land should be incorporated in the lease, the Māori Trustee may execute a certificate setting forth particulars of the area of the land to be incorporated in the lease, the increase in rent, and other particulars appropriate to the circumstances, and shall endorse thereon a plan of the area to be incorporated in the lease.
 
-(2) Any such certificate shall have effect as if it were a memorandum of variation under [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, and the provisions of that section shall, with the necessary modifications, extend and apply to any such certificate accordingly.
+(2) Any such certificate shall have effect as if it were a lease variation instrument under [section 92](../2017/30-land-transfer-act-2017.md#DLM6731234) of the Land Transfer Act 2017, and the provisions of that section shall, with the necessary modifications, extend and apply to any such certificate accordingly.
 
 (3) The powers conferred by this section shall not be exercised in respect of a lease which is subject to a mortgage except with the consent of the mortgagee.
 
 <details><summary>Amendment history</summary>
 
 - Section 79(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 79(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1630,12 +1635,13 @@ In respect of the lease of any reserved land which immediately before the commen
 
 (6) No order made by the court under this section shall affect any valid lease, mortgage, charge, or other encumbrance to which the land is subject at the date of the making of the order, or the right of any person to enforce any valid contract made with respect to the land before that date.
 
-(7) The District Land Registrar is hereby authorized and directed to make all such alterations and amendments in the register, and to issue such new certificates of title, as may be necessary to give effect to any order made by the court pursuant to the provisions of this section.
+(7) The Registrar-General of Land is hereby authorized and directed to make all such alterations and amendments in the register, and to issue such new records of title, as may be necessary to give effect to any order made by the court pursuant to the provisions of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 87(3): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 87(3): amended, on 1 April 1978, pursuant to [section 125(1)](../1977/66-reserves-act-1977.md#DLM445092) of the Reserves Act 1977 (1977 No 66).
+- Section 87(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2141,13 +2147,19 @@ Date:
 
 see section 2
 
+<a id="LMS127355"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Maori Reserved Land Amendment Act 1997](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418642), and is part of the Maori Reserved Land Act 1955 (“the principal Act”).
 
 (2) This Act comes into force on 1 January 1998.
 
+<a id="LMS127358"></a>
+
 ## Part 1 Preliminary provisions
+
+<a id="LMS127356"></a>
 
 #### 2 Act to bind the Crown
 
@@ -2184,6 +2196,8 @@ This Act binds the Crown.
 
 </details>
 
+<a id="LMS127357"></a>
+
 #### 4 Application of Act
 
 This Act applies to the following leases:
@@ -2191,7 +2205,11 @@ This Act applies to the following leases:
 - (a) the leases specified in Part A of Schedule 3 and any leases granted in renewal of those leases:
 - (b) any lease to which a lessee is entitled in renewal of, or in substitution for, an expired lease specified in Part B of Schedule 3 and any lease granted in renewal of a lease so renewed or substituted.
 
+<a id="LMS127374"></a>
+
 ## Part 2 Provisions relating to annual rents and right of first refusal implied in certain leases
+
+<a id="LMS127359"></a>
 
 #### 5 Provisions implied in leases to which this Act applies
 
@@ -2211,15 +2229,21 @@ This Act applies to the following leases:
 
 (6) The provisions implied in a lease by subsection (1) apply subject to the provisions relating to the alienation of Maori freehold land in Te Ture Whenua Maori Act 1993.
 
+<a id="LMS127360"></a>
+
 #### 6 Implied provisions to apply to sale by mortgagee or creditor or pursuant to court order
 
 Where land that is subject to a lease to which this Act applies, or a lessee's interest in a lease to which this Act applies, is to be sold by, or on behalf of, a mortgagee or creditor of the lessor or lessee (as the case may be) or pursuant to an order of a court, the provisions in Schedule 1 (as implied in the lease by section 5) apply to the sale, with all necessary modifications, as if references in those provisions to the lessor or lessee were references to the mortgagee, creditor, or other person effecting the sale, as the case may be.
+
+<a id="LMS127361"></a>
 
 #### 7 Transfer or assignment of lessor's or lessee's interest in contravention of implied provisions void
 
 (1) Any transfer of land that is subject to a lease to which this Act applies by a lessor, or any assignment of an interest in a lease to which this Act applies by a lessee, in breach of the provisions in Schedule 1 (as implied in the lease by section 5) is void, unless the party not making the transfer or assignment consents in writing to the transfer or assignment before the transfer or assignment is made.
 
 (2) A transfer or assignment that is void under subsection (1) is not illegal and no contract is, by reason of the fact that it provides for such a transfer or assignment, an illegal contract within the meaning of section 3 of the Illegal Contracts Act 1970.
+
+<a id="LMS127367"></a>
 
 #### 8 Acquisition of relevant interest in lessors or lessees that are companies
 
@@ -2253,6 +2277,8 @@ Where land that is subject to a lease to which this Act applies, or a lessee's i
 
 </details>
 
+<a id="LMS127370"></a>
+
 #### 9 Acquisition of beneficial interests in trusts that are lessors or lessees
 
 (1) After the commencement of this Act, a person must not acquire from a beneficiary a beneficial interest in a trust the trustee of which is a lessor or a lessee of a lease to which this Act applies unless—
@@ -2269,6 +2295,8 @@ Where land that is subject to a lease to which this Act applies, or a lessee's i
 
 - (a) **preferred alienee** means a person that comes within the preferred classes of alienees under Te Ture Whenua Maori Act 1993:
 - (b) **specified assignee** has the same meaning as in clause 2 of Schedule 1.
+
+<a id="LMS127371"></a>
 
 #### 10 Lessees that are executors or administrators
 
@@ -2292,6 +2320,8 @@ are unlikely to be disposed of within that year.
 
 (4) The High Court may make an order under subsection (2)(b) on such terms and conditions as the High Court thinks fit.
 
+<a id="LMS127372"></a>
+
 #### 11 District Land Registrar to note certificate of title and lease
 
 (1) Subject to subsection (2), as soon as reasonably practicable after the commencement of this Act, the District Land Registrar must, in relation to every lease to which this Act applies, make all such entries in the register, and do all such other things as may be necessary to give effect to the provisions of this Act.
@@ -2299,6 +2329,8 @@ are unlikely to be disposed of within that year.
 (2) Subsection (1) applies only where a lease has a number or a certificate of title specified in respect of it in Schedule 3.
 
 (3) Where Schedule 3 is amended pursuant to section 29 to specify a number or certificate of title in respect of a lease to which this Act applies or to add the details (including the number or certificate of title) of a lease to which the principal Act applies, the District Land Registrar must (on being supplied with the Order in Council making the amendment, and without fee) note on the lease and the certificate of title that the lease is subject to this Act.
+
+<a id="LMS127373"></a>
 
 #### 12 District Land Registrar not to register transfer in certain cases
 
@@ -2308,7 +2340,11 @@ The District Land Registrar must not register a transfer of any land that is sub
 - (b) where the transfer is to a third party, the lessor or lessee that is not a party to the transfer consents in writing to the transfer; or
 - (c) the transfer is accompanied by a certificate from the solicitor acting for the transferor that the transfer does not contravene the provisions in Schedule 1.
 
+<a id="LMS127397"></a>
+
 ## Part 3 Compensation
+
+<a id="LMS127376"></a>
 
 #### 13 Compensation payable to lessors
 
@@ -2329,6 +2365,8 @@ The District Land Registrar must not register a transfer of any land that is sub
 (3) The compensation payable to a lessor under subsection (1) or subsection (2) must be determined in accordance with Schedule 2.
 
 (4) In this section, the term **lessor** means, in relation to land under the Land Transfer Act 1952, the registered proprietor of the land.
+
+<a id="LMS127381"></a>
 
 #### 14 Right of lessor to elect to have compensation determined by Land Valuation Tribunal
 
@@ -2366,6 +2404,8 @@ The District Land Registrar must not register a transfer of any land that is sub
 
 **lessor** means, in relation to land under the Land Transfer Act 1952, the registered proprietor of the land.
 
+<a id="LMS127386"></a>
+
 #### 15 Determination of compensation by Land Valuation Tribunal
 
 (1) Where a lessor files an application under section 14(4)(b), the Land Valuation Tribunal has jurisdiction to determine, in accordance with this section, the amount to be paid to the lessor by the Crown as compensation—
@@ -2384,6 +2424,8 @@ The District Land Registrar must not register a transfer of any land that is sub
 **Land Valuation Tribunal** has the meaning given to it by section 2 of the Land Valuation Proceedings Act 1948
 
 **lessor** means, in relation to land under the Land Transfer Act 1952, the registered proprietor of the land.
+
+<a id="LMS127388"></a>
 
 #### 16 Compensation payable to lessees
 
@@ -2406,6 +2448,8 @@ The District Land Registrar must not register a transfer of any land that is sub
 - (a) in relation to a lease registered under the Land Transfer Act 1952, the person registered as the lessee of the lease; and
 - (b) in relation to any other lease, the person entitled to be registered under the Land Transfer Act 1952 as the lessee of the land to which the lease relates.
 
+<a id="LMS127389"></a>
+
 #### 19 Compensation not otherwise payable
 
 (1) Except as provided in sections 13 to 16 and in sections 3 and 4 of the Maori Reserved Land Amendment Act 1998, no compensation is payable to a lessor or lessee of a lease to which this Act applies by reason of the enactment of this Act.
@@ -2417,6 +2461,8 @@ The District Land Registrar must not register a transfer of any land that is sub
 - Section 19(1): amended, on 16 March 1998, by [section 6](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423253) of the Maori Reserved Land Amendment Act 1998 (1998 No 1).
 
 </details>
+
+<a id="LMS127392"></a>
 
 #### 20 No compensation payable to the Crown or Crown entity
 
@@ -2430,9 +2476,13 @@ The District Land Registrar must not register a transfer of any land that is sub
 
 </details>
 
+<a id="LMS127393"></a>
+
 #### 21 Modified compensation payable in respect of certain leases
 
 If the annual rent of the lease is, at the commencement of this Act, no longer determined at 21-year rent reviews or in accordance with section 34 of the principal Act then, for the purposes of calculating the compensation payable under Schedule 2, the estimated prescribed rent for the compensation period must be adjusted to reflect the terms of the current lease.
+
+<a id="LMS127394"></a>
 
 #### 22 Compensation payable by the Crown
 
@@ -2446,6 +2496,8 @@ If the annual rent of the lease is, at the commencement of this Act, no longer d
 - Section 22(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
+
+<a id="LMS127395"></a>
 
 #### 23 Interest payable on compensation
 
@@ -2461,6 +2513,8 @@ If the annual rent of the lease is, at the commencement of this Act, no longer d
 
 </details>
 
+<a id="LMS127396"></a>
+
 #### 24 Claims under Treaty of Waitangi Act 1975 not precluded
 
 Nothing in this Act or the Maori Reserved Land Amendment Act 1998 affects the right of any Maori to bring a claim under section 6 of the Treaty of Waitangi Act 1975.
@@ -2471,7 +2525,11 @@ Nothing in this Act or the Maori Reserved Land Amendment Act 1998 affects the ri
 
 </details>
 
+<a id="LMS127407"></a>
+
 ## Part 4 Solatium payments to lessors and lessees and payments to lessors for purchase of leases
+
+<a id="LMS127399"></a>
 
 #### 25 Solatium payments to lessors
 
@@ -2495,6 +2553,8 @@ Nothing in this Act or the Maori Reserved Land Amendment Act 1998 affects the ri
 (8) In this section, the term **lessor** means, in relation to land under the Land Transfer Act 1952, the registered proprietor of the land.
 
 (9) This section is subject to section 14.
+
+<a id="LMS127401"></a>
 
 #### 26 Solatium payments to lessees
 
@@ -2525,11 +2585,15 @@ Nothing in this Act or the Maori Reserved Land Amendment Act 1998 affects the ri
 
 </details>
 
+<a id="LMS127404"></a>
+
 #### 27 No solatium payable to the Crown or Crown entity
 
 (1) No solatium is payable under section 26 to the lessee of a lease to which this Act applies if that lessee is the Crown or a Crown entity.
 
 (2) In this section and in section 26, the terms **the Crown** and **Crown entity** have the same meanings as in section 2 of the Public Finance Act 1989.
+
+<a id="LMS127406"></a>
 
 #### 28 Payments to lessors for purchase of leases
 
@@ -2549,7 +2613,11 @@ Nothing in this Act or the Maori Reserved Land Amendment Act 1998 affects the ri
 
 (8) In this section, the term **lessor** means, in relation to land under the Land Transfer Act 1952, the registered proprietor of the land.
 
+<a id="LMS127411"></a>
+
 ## Part 5 Miscellaneous provisions
+
+<a id="LMS127408"></a>
 
 #### 29 Power to amend Schedule 3
 
@@ -2561,9 +2629,13 @@ Nothing in this Act or the Maori Reserved Land Amendment Act 1998 affects the ri
 
 (2) An Order in Council may be made under subsection (1)(c) only on the recommendation of the Minister of Maori Affairs, after consultation by that Minister with such persons, including the lessor and lessee of the lease to which the order relates, as that Minister thinks fit.
 
+<a id="LMS127409"></a>
+
 #### 30 Goods and services tax
 
 No payment made under this Act is to be treated, for the purposes of the Goods and Services Tax Act 1985, as consideration for the supply of goods and services.
+
+<a id="LMS127410"></a>
 
 #### 32 Validation of valuations used for purpose of payment of compensation, etc
 
@@ -5470,6 +5542,8 @@ Each lease in this schedule has had a land type and location assigned to it. The
 
 </details>
 
+<a id="LMS127412"></a>
+
 ## Schedule 5
 
 The present Government recognises that Maori for a number of years have not been obtaining fair market rents for their land. This is an issue that has to be addressed by the present Government in the future. It is an issue that will be dealt with by the present Government as part of its consideration of historical grievances
@@ -5480,15 +5554,21 @@ The present Government recognises that Maori for a number of years have not been
 
 see section 1(2)
 
+<a id="LMS127413"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Maori Reserved Land Amendment Act 1998](../1998/1-maori-reserved-land-amendment-act-1998.md#DLM423235), and is part of the Maori Reserved Land Act 1955.
 
 (2) This Act comes into force on the date on which this Act receives the Royal assent.
 
+<a id="LMS127414"></a>
+
 #### 2 Act to bind the Crown
 
 This Act binds the Crown.
+
+<a id="LMS127419"></a>
 
 #### 3 Right of lessee to elect to have compensation determined by Land Valuation Tribunal
 
@@ -5537,6 +5617,8 @@ This Act binds the Crown.
 
 **lessee** has the meaning given to it by section 16(4) of the Maori Reserved Land Amendment Act 1997.
 
+<a id="LMS127424"></a>
+
 #### 4 Determination of compensation by Land Valuation Tribunal
 
 (1) Where a lessee files an application under section 3(5)(b), the Land Valuation Tribunal has jurisdiction to determine, in accordance with this section, the amount to be paid to the lessee by the Crown as compensation for—
@@ -5564,6 +5646,8 @@ This Act binds the Crown.
 
 **lessee** has the meaning given to it by section 16(4) of the Maori Reserved Land Amendment Act 1997.
 
+<a id="LMS127425"></a>
+
 #### 7 Transitional provisions
 
 (1) Every notice given, whether before or after the commencement of this Act, under section 17(1) of the Maori Reserved Land Amendment Act 1997 is deemed to be, and to have always been, of no effect.
@@ -5576,50 +5660,23 @@ This Act binds the Crown.
 
 (5) The Land Valuation Tribunal does not have, and is deemed never to have had, jurisdiction to deal with any application filed under section 17(4)(b) of the Maori Reserved Land Amendment Act 1997.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Maori Reserved Land Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Reserved Land Act 1955 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(1), (2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
