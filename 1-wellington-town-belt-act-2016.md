@@ -9,11 +9,17 @@ assent: "2016-05-09"
 
 # Wellington Town Belt Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/1-wellington-town-belt-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/1/en/2016-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2016/1-wellington-town-belt-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2016/1-wellington-town-belt-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/local/2016/1/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 **Assent:** 9 May 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 <a id="DLM6482847"></a>
 
@@ -133,7 +139,7 @@ In this Act, unless the context otherwise requires,—
 - (a) ensure that the document or other information or a copy of the document or other information is accessible free of charge to the general public; and
 - (b) publicise both the fact that the document or other information is available and the manner in which copies of the document or other information may be obtained
 
-**Registrar-General** means the Registrar-General of Land appointed under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
+**Registrar-General** means the Registrar-General of Land appointed in accordance with [section 231](../../public/2017/30-land-transfer-act-2017.md#DLM6731451) of the Land Transfer Act 2017
 
 **temporary**, in relation to an activity, means an activity that—
 
@@ -146,6 +152,12 @@ In this Act, unless the context otherwise requires,—
 **Wellington Botanic Garden** means the land described in [Schedule 7](#DLM6484715)
 
 **Wellington Zoo** means the land described as the Wellington Zoo in the management plan under [section 12(3)](#DLM6482879).
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **Registrar-General**: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM6482869"></a>
 
@@ -525,30 +537,44 @@ Subject to [sections 23](#DLM6742902) and [27](#DLM6484701), no land may be remo
 
 (1) The Registrar-General must, in accordance with a written application by the Council, do anything that is necessary to give effect to this Act, including, without limitation, subsections (2) to (6).
 
-(2) If part of the Wellington Town Belt is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Registrar-General must, in accordance with a written application by the Council,—
+(2) If part of the Wellington Town Belt is not subject to the [Land Transfer Act 2017](../../public/2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General must, in accordance with a written application by the Council,—
 
 - (a) make an entry in the index book of the Deeds Register Office; and
-- (b) upon registration under paragraph (a) the land becomes subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (b) upon registration under paragraph (a) the land becomes subject to the [Land Transfer Act 2017](../../public/2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(3) To the extent that part of the Wellington Town Belt is not all of the land contained in a computer freehold register, or there is no computer freehold register for part of the Wellington Town Belt, the Registrar-General must, in accordance with a written application by the Council,—
+(3) To the extent that part of the Wellington Town Belt is not all of the land contained in a record of title, or there is no record of title for part of the Wellington Town Belt, the Registrar-General must, in accordance with a written application by the Council,—
 
-- (a) create a computer freehold register for the fee simple estate in the land in the name of the Council; and
-- (b) record on the computer freehold register any interests that are registered, notified, or notifiable and that are described in the application.
+- (a) create a record of title for the fee simple estate in the land in the name of the Council; and
+- (b) record on the record of title any interests that are registered, notified, or notifiable and that are described in the application.
 
-(4) If part of the Wellington Town Belt is all of the land contained in a computer freehold register, the Registrar-General must, in accordance with a written application by the Council,—
+(4) If part of the Wellington Town Belt is all of the land contained in a record of title, the Registrar-General must, in accordance with a written application by the Council,—
 
-- (a) record against the computer freehold register a notification that the land is subject to this Act; and
-- (b) remove from the computer freehold register any notification that the land is subject to the Town Belt Deed or the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304), or held for any purpose that is inconsistent with this Act.
+- (a) record against the record of title a notification that the land is subject to this Act; and
+- (b) remove from the record of title any notification that the land is subject to the Town Belt Deed or the [Reserves Act 1977](../../public/1977/66-reserves-act-1977.md#DLM444304), or held for any purpose that is inconsistent with this Act.
 
-(5) Subsections (2) and (3) are subject to the completion of any survey necessary to make an entry in the index book or create a computer freehold register.
+(5) Subsections (2) and (3) are subject to the completion of any survey necessary to make an entry in the index book or create a record of title.
 
 (6) The Registrar-General must, in accordance with a written application by the Council,—
 
 - (a) register any instrument granting a right under [section 20](#DLM6482892); and
 - (b) comply with subsections (2) to (4) in relation to any land that vests under [section 21](#DLM6482894) in the Council as part of the Wellington Town Belt; and
-- (c) do anything that is necessary to give effect to [section 27](#DLM6484701), including to create computer freehold registers and record anything in, and remove anything from, the register.
+- (c) do anything that is necessary to give effect to [section 27](#DLM6484701), including to create records of title and record anything in, and remove anything from, the record.
 
 (7) [Section 11](../../public/1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../../public/1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 do not apply to any matter required for the purpose of, or incidental to, this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(2): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(2)(b): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(3): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(3)(a): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(3)(b): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(4): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(4)(a): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(4)(b): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(5): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM6484704"></a>
 
@@ -881,18 +907,20 @@ William **SEAL** Fitzherbert
 | 0.1353 ha | Lot 2 DP 55960 | Computer Register WN25B/57 |
 | 0.1862 ha | Sections 1224 and 1225 Town of Wellington | Computer Register WNC2/1321 |
 
-**Legislative history**
+**Reprints notes**
 
-2015-09-07 Introduction (Bill 43–1)
+### 1 General
 
-2015-09-16 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Wellington Town Belt Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-02-26 Reported from Local Government and Environment Committee (Bill 43–2)
+### 2 Legal status
 
-2016-03-16 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-04-06 Committee of the whole House (Bill 43–3)
+### 3 Editorial and format changes
 
-2016-05-04 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-05-09 Royal assent
+### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
