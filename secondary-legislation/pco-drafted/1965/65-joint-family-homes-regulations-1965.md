@@ -10,9 +10,9 @@ gazetted: "1965-05-06"
 
 # Joint Family Homes Regulations 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1965/65/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1965/65/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 12 November 2018
 
 Bernard Fergusson, Governor-General
 
@@ -69,11 +69,12 @@ In these regulations, unless the context otherwise requires,—
 
 (1) Every application to the Registrar under [section 12A](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353055) of the Act to register other land as a joint family home shall be embodied in a statutory declaration in the form numbered 1A.
 
-(2) Where any application is made under [section 12A](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353055) of the Act, to the Registrar of a district other than the district of the previous settlement, on request by the applicants or their solicitor or agent, the Registrar in the district of the previous settlement shall make available copies of the previous application and such other instruments as that Registrar may consider necessary to the Registrar dealing with the current application.
+(2) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3A: inserted, on 31 January 1975, by regulation 3 of the Joint Family Homes Regulations 1965, Amendment No 1 (SR 1975/12).
+- Regulation 3A(2): revoked, on 12 November 2018, by [regulation 4](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89085) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
 
 </details>
 
@@ -87,12 +88,13 @@ In these regulations, unless the context otherwise requires,—
 
 (3) The land referred to in each application shall be described and identified to the satisfaction of the Registrar.
 
-(4) Where an application relates to part only of the land in a certificate of title, the Registrar, before registering the settlement in respect of the land, shall require the registered proprietor to apply for a new certificate of title for that part, and the provisions of [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 shall apply to the application for that certificate.
+(4) If an application relates to only part of the land recorded in a record of title, the Registrar, before registering the settlement in respect of the land, must require the registered proprietor to apply for a new record of title for that part, and [section 224](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017 applies to the application for that record of title.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4(1): revoked, on 31 January 1975, by regulation 6(1)(a) of the Joint Family Homes Regulations 1965, Amendment No 1 (SR 1975/12).
 - Regulation 4(2): amended, on 31 January 1975, by regulation 6(2) of the Joint Family Homes Regulations 1965, Amendment No 1 (SR 1975/12).
+- Regulation 4(4): replaced, on 12 November 2018, by [regulation 5](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89086) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
 
 </details>
 
@@ -106,7 +108,7 @@ As soon as practicable after the receipt of an application under [section 5](../
 
 #### 5A Electronic lodgement of applications under section 5 or 12A of Act
 
-(1) An application to the Registrar under [section 5](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353011) or [12A](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353055) of the Act to register land as a joint family home may be made and lodged as an electronic instrument under the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md).
+(1) An application to the Registrar under [section 5](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353011) or [12A](../../../act/public/1964/45-joint-family-homes-act-1964.md#DLM353055) of the Act to register land as a joint family home may be made and lodged as an electronic instrument under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (2) The application must be supported by a copy of—
 
@@ -116,6 +118,7 @@ As soon as practicable after the receipt of an application under [section 5](../
 <details><summary>Amendment history</summary>
 
 - Regulation 5A: inserted, on 29 September 2008, by [regulation 4](../2008/280-joint-family-homes-amendment-regulations-2008.md#DLM1563546) of the Joint Family Homes Amendment Regulations 2008 (SR 2008/280).
+- Regulation 5A(1): amended, on 12 November 2018, by [regulation 6](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89087) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
 
 </details>
 
@@ -181,7 +184,13 @@ Every application to the Registrar under paragraph (a) of subsection (1) of [sec
 
 #### 14
 
-Where any person applies to the Registrar to cancel the registration of any settlement as to part of the settled property, or lodges with the Registrar a court order requiring him to cancel the settlement as to part of the settled property, the Registrar, before cancelling the settlement in respect of that part, may require the person who makes the application or lodges the order to apply for a new certificate of title for that part, and the provisions of [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 shall apply to the application for that certificate.
+Where any person applies to the Registrar to cancel the registration of any settlement as to part of the settled property, or lodges with the Registrar a court order requiring him to cancel the settlement as to part of the settled property, the Registrar, before cancelling the settlement in respect of that part, may require the person who makes the application or lodges the order to apply for a new record of title for that part, and [section 224](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017 applies to the application for that record of title.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 12 November 2018, by [regulation 7](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89088) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
+
+</details>
 
 <a id="DLM21393"></a>
 
@@ -254,7 +263,7 @@ provided that every original address for service and every substituted address f
 
 #### 20
 
-There shall be payable in respect of all proceedings taken in the High Court or in a District Court pursuant to the provisions of the Act like fees to those fixed by the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) or the District Courts Rules 2009 (as the case may be) in respect of similar proceedings.
+There shall be payable in respect of all proceedings taken in the High Court or in a District Court pursuant to the provisions of the Act like fees to those fixed by the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) or the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) (as the case may be) in respect of similar proceedings.
 
 <details><summary>Amendment history</summary>
 
@@ -368,13 +377,20 @@ Official Assignee:
 
 [r 5](#DLM21382)
 
-Notice is hereby given that \[*full name(s), address(es), and occupation(s)*\] has (*or* have), by application number \[*specify*\], applied under the Joint Family Homes Act 1964 to register as a joint family home the land situated at \[*specify street and general locality*\] and described as \[*full official description, including area and title or index book reference*\]; and that the land will be registered accordingly unless a caveat forbidding the granting of the application is lodged with me under that Act at the District Land Registry Office at \[*specify*\] before \[*specify date*\] by some person claiming either to be a creditor of the applicant(s) or to have some estate or interest in the said land.
+Notice is hereby given that \[*full name(s), address(es), and occupation(s)*\] has (*or* have), by application number \[*specify*\], applied under the Joint Family Homes Act 1964 to register as a joint family home the land situated at \[*specify street and general locality*\] and described as \[*full official description, including area and title or index book reference*\]; and that the land will be registered accordingly unless a caveat forbidding the granting of the application is lodged with me under that Act before \[*specify date*\] by some person claiming either to be a creditor of the applicant(s) or to have some estate or interest in the said land.
 
 Dated:
 
-\[*Signature*\]<br>District Land Registrar; or Registrar of Deeds
+\[*Signature*\]<br>Registrar-General of Land; or Registrar of Deeds
 
 \[*Name of district*\] District.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 2: amended, on 12 November 2018, by [regulation 8(1)](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89089) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
+- Schedule 1 form 2: amended, on 12 November 2018, by [regulation 8(2)](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89089) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
+
+</details>
 
 <a id="DLM21917"></a>
 
@@ -400,9 +416,15 @@ Witness to the signature of Caveator:
 
 (Justice of the Peace, Solicitor, Postmaster, Clergyman, or other person who may witness Land Transfer documents).
 
-###### To the District Land Registrar; or the Registrar of Deeds,
+###### To the Registrar-General of Land; or the Registrar of Deeds,
 
 \[*Name of district*\] District.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 3: amended, on 12 November 2018, by [regulation 8(2)](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89089) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
+
+</details>
 
 <a id="DLM21919"></a>
 
@@ -418,11 +440,17 @@ In the matter of application number:
 
 Dated:
 
-\[*Signature*\]<br>District Land Registrar; or Registrar of Deeds
+\[*Signature*\]<br>Registrar-General of Land; or Registrar of Deeds
 
 \[*Name of district*\] District.
 
 **To** the applicant(s).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 4: amended, on 12 November 2018, by [regulation 8(2)](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89089) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
+
+</details>
 
 <a id="DLM21921"></a>
 
@@ -446,9 +474,15 @@ Witness to the signature of Caveator:
 
 (Justice of the Peace, Solicitor, Postmaster, Clergyman, or other person who may witness Land Transfer documents).
 
-###### To the District Land Registrar; or the Registrar of Deeds,
+###### To the Registrar-General of Land; or the Registrar of Deeds,
 
 \[*Name of district*\] District.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 5: amended, on 12 November 2018, by [regulation 8(2)](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89089) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
+
+</details>
 
 <a id="DLM21923"></a>
 
@@ -472,9 +506,15 @@ Witness to signature(s) of applicant(s):
 
 (Justice of the Peace, Solicitor, Postmaster, Clergyman, or other person who may witness Land Transfer documents).
 
-###### To the District Land Registrar; or the Registrar of Deeds,
+###### To the Registrar-General of Land; or the Registrar of Deeds,
 
 \[*Name of district*\] District.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 6: amended, on 12 November 2018, by [regulation 8(2)](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89089) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
+
+</details>
 
 <a id="DLM21925"></a>
 
@@ -497,7 +537,7 @@ Dated:
 
 \[*Signature*\]
 
-District Land Registrar; or Registrar of Deeds
+Registrar-General of Land; or Registrar of Deeds
 
 \[*Name of district*\] District.
 
@@ -505,6 +545,7 @@ District Land Registrar; or Registrar of Deeds
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 7: amended, on 12 November 2018, by [regulation 8(2)](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89089) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
 - Schedule 1 form 7: amended, on 24 May 1999, by [section 15(2)](../../../act/public/1999/64-estate-duty-repeal-act-1999.md#DLM30504) of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 </details>
@@ -527,9 +568,15 @@ Witness to the signature(s) of applicant(s):
 
 (Justice of the Peace, Solicitor, Postmaster, Clergyman, or other person who may witness Land Transfer documents).
 
-###### To the District Land Registrar; or the Registrar of Deeds,
+###### To the Registrar-General of Land; or the Registrar of Deeds,
 
 \[*Name of district*\] District.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 8: amended, on 12 November 2018, by [regulation 8(2)](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89089) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
+
+</details>
 
 <a id="DLM21930"></a>
 
@@ -561,7 +608,7 @@ Witness to signatures:
 
 (A Solicitor of the High Court of New Zealand)
 
-###### To the District Land Registrar,
+###### To the Registrar-General of Land,
 
 \[*Name of district*\] District.
 
@@ -577,6 +624,7 @@ Witness to signatures:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 9: inserted, on 31 January 1975, by regulation 5(1)(b) of the Joint Family Homes Regulations 1965, Amendment No 1 (SR 1975/12).
+- Schedule 1 form 9: amended, on 12 November 2018, by [regulation 8(2)](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89089) of the Joint Family Homes Amendment Regulations 2018 (LI 2018/190).
 - Schedule 1 form 9: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
@@ -614,6 +662,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Joint Family Homes Amendment Regulations 2018](../2018/190-joint-family-homes-amendment-regulations-2018.md#LMS89078) (LI 2018/190)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
