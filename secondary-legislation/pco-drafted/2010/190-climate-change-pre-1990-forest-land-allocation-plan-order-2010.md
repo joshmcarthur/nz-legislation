@@ -10,7 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Pre-1990 Forest Land Allocation Plan) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/190/en/2010-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/190/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,13 @@ At Wellington this 5th day of July 2010
 
 Present:<br>The Hon Bill English presiding in Council
 
-Pursuant to [sections 70(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662617) and [72](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662625) of the Climate Change Response Act 2002, Her Excellency the Administrator of the Government, acting on the recommendation of the Minister for Climate Change Issues and on the advice and with the consent of the Executive Council, makes the following order.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for Primary Industries.
+
+Pursuant to [sections 70(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662617) and [72](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662625) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), Her Excellency the Administrator of the Government, acting on the recommendation of the Minister for Climate Change Issues and on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order<br>**
 
@@ -146,14 +154,14 @@ As provided in [section 70(3)](../../../act/public/2002/40-climate-change-respon
 (1) For the purposes of [clause 4(1)(b)(i)](#DLM3074931), **transfer**—
 
 - (a) means—
-  - (i) a transfer of land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+  - (i) a transfer of land under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002); or
   - (ii) a transmission of land by operation of law; but
 - (b) does not include an excluded transfer.
 
 (2) For the purposes of [clause 4(1)(b)(i)](#DLM3074931), the date eligible land is to be treated as transferred is—
 
 - (a) the settlement date if the terms of the transfer included a settlement date; or
-- (b) the date of registration of the transfer under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) if the terms of the transfer did not include a settlement date; or
+- (b) the date of registration of the transfer under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) if the terms of the transfer did not include a settlement date; or
 - (c) the date the land was vested if the land was transmitted by operation of law; or
 - (d) despite paragraphs (a) to (c), the date at which the redress value was ascribed to the eligible land, being 1 April 2001, if the eligible land is redress licensed land transferred pursuant to the [Ngāti Awa Claims Settlement Act 2005](../../../act/public/2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760).
 
@@ -196,20 +204,34 @@ As provided in [section 70(3)](../../../act/public/2002/40-climate-change-respon
     - (A) the eligible person is a body corporate; and
     - (B) between the date of transfer of the eligible land to the eligible person and the relevant date, ownership of the shares in the eligible person or, if the eligible person is a wholly owned subsidiary of another body corporate, any holding entity of the eligible person, has changed by more than 51%.
 
+<details><summary>Amendment history</summary>
+
+- Schedule clause 5(1)(a)(i): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule clause 5(2)(b): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM3074938"></a>
 
 #### 6 Meaning of transfer for purposes of clause 4(1)(b)(ii)
 
 (1) For the purpose of [clause 4(1)(b)(ii)](#DLM3074931), **transfer** means—
 
-- (a) a transfer of land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+- (a) a transfer of land under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002); or
 - (b) a transmission of land by operation of law.
 
 (2) For the purposes of [clause 4(1)(b)(ii)](#DLM3074931), the date eligible land is to be treated as transferred is—
 
 - (a) the settlement date if the terms of the transfer included a settlement date; or
-- (b) the date of registration of the transfer under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) if the terms of the transfer did not include a settlement date; or
+- (b) the date of registration of the transfer under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) if the terms of the transfer did not include a settlement date; or
 - (c) the date that the land was vested if the land was transmitted by operation of law.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 6(1)(a): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule clause 6(2)(b): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3074940"></a>
 
@@ -251,7 +273,7 @@ In accordance with [section 72(3)](../../../act/public/2002/40-climate-change-re
 - (c) if the eligible person appoints an agent to make the application on behalf of the eligible person, a copy of the notice of appointment:
 - (d) the legal description of the eligible land:
 - (e) the total area in hectares of eligible land for which an allocation is sought under each of paragraphs (a), (b), and (c) of [clause 4(1)](#DLM3074931):
-- (f) except in the case of a person appointed under [section 73](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662626) of the Act, evidence that the eligible person was the landowner of the eligible land at the relevant date in the form of a copy of the relevant computer freehold registers (titles) or other relevant records such as Maori Land Court records that pertain to the eligible land:
+- (f) except in the case of a person appointed under [section 73](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662626) of the Act, evidence that the eligible person was the landowner of the eligible land at the relevant date in the form of a copy of the relevant records of title or other relevant records such as Maori Land Court records that pertain to the eligible land:
 - (g) if the eligible land is land specified in [clause 4(1)(c)](#DLM3074931), and the land was transferred to the eligible person prior to 1 November 2002, evidence of the eligible person’s ownership of the eligible land at 31 October 2002:
 - (h) the eligible person’s holding account number in the New Zealand Emission Unit Register (as required to be opened by the eligible person under [section 61](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662491) of the Act):
 - (i) geospatial mapping information relating to the eligible land that complies with any format requirements prescribed under [section 90](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662655) of the Act.
@@ -276,6 +298,12 @@ In accordance with [section 72(3)](../../../act/public/2002/40-climate-change-re
 - (a) the total area in hectares of eligible land must be rounded to the nearest whole number for each area of eligible land; and
 - (b) if the total area in hectares for an area of eligible land is a whole number and a half, the hectares must be rounded up to the nearest whole number.
 
+<details><summary>Amendment history</summary>
+
+- Schedule clause 9(1)(f): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM3074943"></a>
 
 #### 10 Record-keeping requirements
@@ -287,16 +315,24 @@ A person to whom New Zealand units are allocated under this allocation plan must
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3074945"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 20 July 2010, issues a pre-1990 forest land allocation plan under [section 70(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662617) of the Climate Change Response Act 2002. Under [section 70(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662617) of that Act, the allocation plan comes into force on the day after the date on which it is presented to the House of Representatives.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 July 2010.
 
-This order is administered by the Ministry of Agriculture and Forestry.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Climate Change (Pre-1990 Forest Land Allocation Plan) Order 2010 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
