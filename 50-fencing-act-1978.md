@@ -9,9 +9,9 @@ assent: "1978-10-15"
 
 # Fencing Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/50-fencing-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/50-fencing-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/50-fencing-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/50/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 16 October 1978
 
@@ -134,17 +134,29 @@ Except as provided in [section 6](#DLM21852), nothing in this Act shall affect a
 
 #### 5 Fencing covenants and agreements registrable
 
-(1) Fencing covenants and fencing agreements relating to land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) may be registered under that Act against the title to that land.
+(1) Fencing covenants and fencing agreements relating to land subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) may be registered under that Act against the title to that land.
 
 (2) Subject to [section 6](#DLM21852), the burden of any fencing covenant or fencing agreement that is registered against the title to the land to which it relates shall run with the land, whether or not assigns are named in the covenant or agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM21852"></a>
 
 #### 6 Registration of fencing covenants to expire after 12 years
 
-(1) Where a fencing covenant is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) after the commencement of this Act, or where a covenant, agreement, or proviso (being a fencing covenant within the meaning of this Act) was registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) before the commencement of this Act by virtue of section 7 of the Fencing Act 1908, the registration of the covenant, agreement, or proviso shall expire after the expiration of 12 years from the date of the registration or the date of the commencement of this Act, whichever is the later.
+(1) Where a fencing covenant is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) after the commencement of this Act, or where a covenant, agreement, or proviso (being a fencing covenant within the meaning of this Act) was registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) before the commencement of this Act by virtue of section 7 of the Fencing Act 1908, the registration of the covenant, agreement, or proviso shall expire after the expiration of 12 years from the date of the registration or the date of the commencement of this Act, whichever is the later.
 
 (2) Nothing in subsection (1) applies in respect of a fencing covenant that protects a local authority from liability to contribute towards any work on a fence between a public reserve vested in or administered by that local authority and any adjoining land.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM21853"></a>
 
@@ -658,6 +670,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
