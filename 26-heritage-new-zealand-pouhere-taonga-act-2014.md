@@ -9,9 +9,9 @@ assent: "2014-05-19"
 
 # Heritage New Zealand Pouhere Taonga Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2016-11-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 November 2016
+**Version as at:** 12 November 2018
 
 **Assent:** 19 May 2014
 
@@ -199,7 +199,7 @@ In this Act, unless the context otherwise requires,—
 
 **registered interest**—
 
-- (a) means an estate or interest in land registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+- (a) means an estate or interest in land registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and
 - (b) includes a mortgage or charge registered under that Act
 
 **scientific investigation** means a physically invasive investigation of any archaeological site undertaken for research purposes, so as to obtain information relating to the history of New Zealand
@@ -232,6 +232,12 @@ In this Act, unless the context otherwise requires,—
 - (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day:
 - (b) if Waitangi Day or Anzac Day falls on a Saturday or Sunday, the following Monday:
 - (c) a day in the period commencing with 20 December in any year and ending with 10 January in the following year.
+
+<details><summary>Amendment history</summary>
+
+- Section 6 **registered interest** paragraph (a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM4005503"></a>
 
@@ -393,7 +399,7 @@ This Act binds the Crown.
 
 (2) The owner, occupier, or applicant must not obstruct any investigation, locating, recording, or inspection of, or the obtaining of information about, a historic place undertaken under subsection (1).
 
-(3) If an application is granted under [section 48(1)](#DLM5034943) subject to a condition of the kind referred to in [section 52](#DLM4005572), an employee of Heritage New Zealand Pouhere Taonga or a person authorised by Heritage New Zealand Pouhere Taonga may enter onto the land to assess the site, with any assistance reasonably necessary, and the owner, occupier, or applicant must not obstruct that assessment.
+(3) If an application is granted under [section 48(1)](#DLM4005568) subject to a condition of the kind referred to in [section 52](#DLM4005572), an employee of Heritage New Zealand Pouhere Taonga or a person authorised by Heritage New Zealand Pouhere Taonga may enter onto the land to assess the site, with any assistance reasonably necessary, and the owner, occupier, or applicant must not obstruct that assessment.
 
 (4) The power conferred by subsections (1) and (3) includes a power to locate, record, or inspect any historic place and to do everything reasonably necessary for the exercise of that power, including affixing any pegs, marks, or poles to the place or taking samples of materials associated with the place.
 
@@ -811,20 +817,29 @@ The acts and proceedings of the Council, or of any person acting as a member of 
 
 (1) A heritage covenant—
 
-- (a) is an instrument that creates an interest in land within the meaning of [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
+- (a) is an instrument that creates an interest in land within the meaning of [section 51](../2017/30-land-transfer-act-2017.md#DLM6731181) of the Land Transfer Act 2017; and
 - (b) may be registered accordingly; and
-- (c) when registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
+- (c) when registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002),—
   - (i) runs with the land; and
   - (ii) binds all subsequent owners of the land.
 
-(2) If a heritage covenant applies to land that comprises part of the land in a certificate of title, the Registrar-General of Land may require the deposit of a plan in accordance with [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(2) If a heritage covenant applies to land that comprises part of the land in a record of title, the Registrar-General of Land may require the deposit of a plan in accordance with [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
 
-(3) If a provision of a heritage covenant registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is varied or cancelled by agreement under [section 39(2)(c)](#DLM4005548), or has expired, the Registrar-General of Land must make an entry in the register noting that the heritage covenant has been varied or cancelled or has expired.
+(3) If a provision of a heritage covenant registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) is varied or cancelled by agreement under [section 39(2)(c)](#DLM4005548), or has expired, the Registrar-General of Land must make an entry in the register noting that the heritage covenant has been varied or cancelled or has expired.
 
 (4) As the case may require, the provisions of the covenant—
 
 - (a) take effect as varied; or
 - (b) cease to have effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 41(1)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 41(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 41(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM4005557"></a>
 
@@ -1208,7 +1223,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 (3) The notice of appeal must—
 
 - (a) state the reasons for the appeal and the relief sought; and
-- (b) state any matters that are prescribed in regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM233844) for appeals under section 120 of that Act; and
+- (b) state any matters that are prescribed in regulations made under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for appeals under [section 120](../1991/69-resource-management-act-1991.md#DLM234891) of that Act; and
 - (c) not later than 15 working days after notice is given of the decision being appealed against,—
   - (i) be lodged with the Environment Court; and
   - (ii) be served on Heritage New Zealand Pouhere Taonga; and
@@ -2198,7 +2213,7 @@ The enactments specified in the [Schedule](#DLM4005647) are consequentially amen
 
 2014-05-20
 
-[Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375500) [Banks Peninsula District Council (Rates Validation, Empowering, and Trust Removal) Act 1994](../../local/1994/2-banks-peninsula-district-council-rates-validation-empowering-and-trust-removal.md#DLM81921) [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) [Building Amendment Act 2012](../2012/23-building-amendment-act-2012.md#DLM3387706) [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) [Central North Island Forests Land Collective Settlement Act 2008](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378400) [Christchurch City Council (Robert McDougall Gallery) Land Act 2003](../../local/2003/4-christchurch-city-council-robert-mcdougall-gallery-land-act-2003.md#DLM87785) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974) [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) [Fiordland (Te Moana o Atawhenua) Marine Management Act 2005](../2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341225) [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) [Maraeroa A and B Blocks Claims Settlement Act 2012](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4328900) [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) [Mauao Historic Reserve Vesting Act 2008](../2008/31-mauao-historic-reserve-vesting-act-2008.md#DLM1037700) [Maungaharuru-Tangitū Hapū Claims Settlement Act 2014](12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5322900) [Methodist Church Withells Road Cemetery Empowering Act 1981](../../private/1981/1-methodist-church-withells-road-cemetery-empowering-act-1981.md#DLM110034) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) [National War Memorial Park (Pukeahu) Empowering Act 2012](../2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md#DLM4680401) [Ngaa Rauru Kiitahi Claims Settlement Act 2005](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359210) [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) [Ngai Tāmanuhiri Claims Settlement Act 2012](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947000) [Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214200) [Ngāti Apa (North Island) Claims Settlement Act 2010](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274700) [Ngāti Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760) [Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954600) [Ngāti Mākino Claims Settlement Act 2012](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062601) [Ngāti Manawa Claims Settlement Act 2012](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276800) [Ngāti Manuhiri Claims Settlement Act 2012](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326600) [Ngāti Mutunga Claims Settlement Act 2006](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391105) [Ngāti Pāhauwera Treaty Claims Settlement Act 2012](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562500) [Ngati Porou Claims Settlement Act 2012](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548700) [Ngāti Rangiteaorere Claims Settlement Act 2014](13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324100) [Ngāti Rangiwewehi Claims Settlement Act 2014](14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992402) [Ngati Ruanui Claims Settlement Act 2003](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192292) [Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714) [Ngati Toa Rangatira Claims Settlement Act 2014](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953602) [Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349701) [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817) [Ngāti Whare Claims Settlement Act 2012](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339901) [Ngāti Whātua o Kaipara Claims Settlement Act 2013](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653000) [Ngāti Whatua Ōrākei Claims Settlement Act 2012](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4324813) [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) [Porirua City Council (Pauatahanui Burial Ground) Act 2007](../../local/2007/1-porirua-city-council-pauatahanui-burial-ground-act-2007.md#DLM967800) [Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525700) [Pouakani Claims Settlement Act 2000](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79573) [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) [Raukawa Claims Settlement Act 2014](7-raukawa-claims-settlement-act-2014.md#DLM5323400) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Riccarton Bush Act 1914](../../local/1914/15-riccarton-bush-act-1914.md#DLM39529) [Rongowhakaata Claims Settlement Act 2012](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321600) [Tapuika Claims Settlement Act 2014](15-tapuika-claims-settlement-act-2014.md#DLM5992902) [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397) [Te Roroa Claims Settlement Act 2008](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132300) [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882) [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) [Waitaha Claims Settlement Act 2013](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732300) [Waitakere Ranges Heritage Area Act 2008](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076033) [Wellington Harbour Board and Wellington City Council Vesting and Empowering Act 1987](../../local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md#DLM78106) [Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) [Māori Land Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md#DLM5188880) [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md#DLM195259) [Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md#DLM2626035)
+[Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375500) [Banks Peninsula District Council (Rates Validation, Empowering, and Trust Removal) Act 1994](../../local/1994/2-banks-peninsula-district-council-rates-validation-empowering-and-trust-removal.md#DLM81921) [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) [Building Amendment Act 2012](../2012/23-building-amendment-act-2012.md#DLM3387706) [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) [Central North Island Forests Land Collective Settlement Act 2008](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378400) [Christchurch City Council (Robert McDougall Gallery) Land Act 2003](../../local/2003/4-christchurch-city-council-robert-mcdougall-gallery-land-act-2003.md#DLM87785) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974) [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) [Fiordland (Te Moana o Atawhenua) Marine Management Act 2005](../2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341225) [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) [Maraeroa A and B Blocks Claims Settlement Act 2012](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4328900) [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) [Mauao Historic Reserve Vesting Act 2008](../2008/31-mauao-historic-reserve-vesting-act-2008.md#DLM1037700) [Maungaharuru-Tangitū Hapū Claims Settlement Act 2014](12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5322900) [Methodist Church Withells Road Cemetery Empowering Act 1981](../../private/1981/1-methodist-church-withells-road-cemetery-empowering-act-1981.md#DLM110034) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) [National War Memorial Park (Pukeahu) Empowering Act 2012](../2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md#DLM4680401) [Ngaa Rauru Kiitahi Claims Settlement Act 2005](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359210) [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) [Ngai Tāmanuhiri Claims Settlement Act 2012](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947000) [Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214200) [Ngāti Apa (North Island) Claims Settlement Act 2010](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274700) [Ngāti Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760) [Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954600) [Ngāti Mākino Claims Settlement Act 2012](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062601) [Ngāti Manawa Claims Settlement Act 2012](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276800) [Ngāti Manuhiri Claims Settlement Act 2012](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326600) [Ngāti Mutunga Claims Settlement Act 2006](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391105) [Ngāti Pāhauwera Treaty Claims Settlement Act 2012](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562500) [Ngati Porou Claims Settlement Act 2012](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548700) [Ngāti Rangiteaorere Claims Settlement Act 2014](13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324100) [Ngāti Rangiwewehi Claims Settlement Act 2014](14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992402) [Ngati Ruanui Claims Settlement Act 2003](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192292) [Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714) [Ngati Toa Rangatira Claims Settlement Act 2014](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953602) [Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349701) [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817) [Ngāti Whare Claims Settlement Act 2012](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339901) [Ngāti Whātua o Kaipara Claims Settlement Act 2013](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653000) [Ngāti Whātua Ōrākei Claims Settlement Act 2012](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4324813) [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) [Porirua City Council (Pauatahanui Burial Ground) Act 2007](../../local/2007/1-porirua-city-council-pauatahanui-burial-ground-act-2007.md#DLM967800) [Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525700) [Pouakani Claims Settlement Act 2000](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79573) [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) [Raukawa Claims Settlement Act 2014](7-raukawa-claims-settlement-act-2014.md#DLM5323400) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Riccarton Bush Act 1914](../../local/1914/15-riccarton-bush-act-1914.md#DLM39529) [Rongowhakaata Claims Settlement Act 2012](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321600) [Tapuika Claims Settlement Act 2014](15-tapuika-claims-settlement-act-2014.md#DLM5992902) [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397) [Te Roroa Claims Settlement Act 2008](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132300) [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882) [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) [Waitaha Claims Settlement Act 2013](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732300) [Waitakere Ranges Heritage Area Act 2008](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076033) [Wellington Harbour Board and Wellington City Council Vesting and Empowering Act 1987](../../local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md#DLM78106) [Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) [Māori Land Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md#DLM5188880) [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md#DLM195259) [Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md#DLM2626035)
 
 <a id="DLM4005647"></a>
 
@@ -2212,7 +2227,7 @@ The enactments specified in the [Schedule](#DLM4005647) are consequentially amen
 
 <a id="DLM4005648"></a>
 
-#### [Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375500) (2008 No 98)
+#### Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98)
 
 Definition of **Historic Places Trust** in [section 10](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375546): repeal.
 
@@ -2249,13 +2264,13 @@ Definition of **Historic Places Trust** in [section 10](../2008/98-affiliate-te-
 
 <a id="DLM6098412"></a>
 
-#### [Banks Peninsula District Council (Rates Validation, Empowering, and Trust Removal) Act 1994](../../local/1994/2-banks-peninsula-district-council-rates-validation-empowering-and-trust-removal.md#DLM81921) (1994 No 2 (L))
+#### Banks Peninsula District Council (Rates Validation, Empowering, and Trust Removal) Act 1994 (1994 No 2 (L))
 
 [Section 12(6)](../../local/1994/2-banks-peninsula-district-council-rates-validation-empowering-and-trust-removal.md#DLM81962): omit “the New Zealand Historic Places Trust (Pouhere Taonga)” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 <a id="DLM4005654"></a>
 
-#### [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) (2004 No 72)
+#### Building Act 2004 (2004 No 72)
 
 [Section 35(1)(f)](../2004/72-building-act-2004.md#DLM306366): omit “the New Zealand Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -2275,37 +2290,37 @@ Heading to [section 39](../2004/72-building-act-2004.md#DLM306374): omit “**Ne
 
 <a id="DLM5283437"></a>
 
-#### [Building Amendment Act 2012](../2012/23-building-amendment-act-2012.md#DLM3387706) (2012 No 23)
+#### Building Amendment Act 2012 (2012 No 23)
 
 [Section 17](../2012/23-building-amendment-act-2012.md#DLM3387780): new section 52B(1)(c): omit “the New Zealand Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 <a id="DLM4005655"></a>
 
-#### [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) (1964 No 75)
+#### Burial and Cremation Act 1964 (1964 No 75)
 
 [Section 45(2A)](../1964/75-burial-and-cremation-act-1964.md#DLM355829): omit “the New Zealand Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 <a id="DLM4005656"></a>
 
-#### [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) (2011 No 12)
+#### Canterbury Earthquake Recovery Act 2011 (2011 No 12)
 
 [Section 71(3)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
 <a id="DLM4005657"></a>
 
-#### [Central North Island Forests Land Collective Settlement Act 2008](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378400) (2008 No 99)
+#### Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99)
 
-[Clause 2(5)](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1598414) of Schedule 2: omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
+[Clause 2(5)](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1598434) of Schedule 2: omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 <a id="DLM6098413"></a>
 
-#### [Christchurch City Council (Robert McDougall Gallery) Land Act 2003](../../local/2003/4-christchurch-city-council-robert-mcdougall-gallery-land-act-2003.md#DLM87785) (2003 No 4 (L))
+#### Christchurch City Council (Robert McDougall Gallery) Land Act 2003 (2003 No 4 (L))
 
 [Section 9](../../local/2003/4-christchurch-city-council-robert-mcdougall-gallery-land-act-2003.md#DLM88304): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
 <a id="DLM4005658"></a>
 
-#### [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (1987 No 65)
+#### Conservation Act 1987 (1987 No 65)
 
 Definition of **historic resource** in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -2315,7 +2330,7 @@ Definition of **historic resource** in [section 2(1)](../1987/65-conservation-ac
 
 <a id="DLM4005660"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 Item relating to the New Zealand Historic Places Trust (Pouhere Taonga) in [Part 2](../2004/115-crown-entities-act-2004.md#DLM331118) of Schedule 1: omit.
 
@@ -2329,7 +2344,7 @@ Item relating to the New Zealand Historic Places Trust (Pouhere Taonga) in [Part
 
 <a id="DLM4005663"></a>
 
-#### [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) (1998 No 65)
+#### Crown Pastoral Land Act 1998 (1998 No 65)
 
 Paragraph (b) of the definition of **protective mechanism** in [section 2](../1998/65-crown-pastoral-land-act-1998.md#DLM426899): omit “section 6 of the Historic Places Act 1993” and substitute “section 39 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -2343,7 +2358,7 @@ Paragraph (b) of the definition of **protective mechanism** in [section 2](../19
 
 <a id="DLM4005665"></a>
 
-#### [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974) (1986 No 127)
+#### Environment Act 1986 (1986 No 127)
 
 Item relating to the Historic Places Act 1980 in the Schedule: omit.
 
@@ -2351,7 +2366,7 @@ Item relating to the Historic Places Act 1980 in the Schedule: omit.
 
 <a id="DLM4005666"></a>
 
-#### [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) (1968 No 35)
+#### Estate and Gift Duties Act 1968 (1968 No 35)
 
 Section 73(2)(a): repeal and substitute:
 
@@ -2359,19 +2374,19 @@ Section 73(2)(a): repeal and substitute:
 
 <a id="DLM5283438"></a>
 
-#### [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) (2012 No 72)
+#### Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72)
 
 [Section 4(1)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955436), definition of **wāhi tapu**, omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
 <a id="DLM4005667"></a>
 
-#### [Fiordland (Te Moana o Atawhenua) Marine Management Act 2005](../2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341225) (2005 No 36)
+#### Fiordland (Te Moana o Atawhenua) Marine Management Act 2005 (2005 No 36)
 
 Item relating to section 20.1 of the Southland Regional Coastal Plan in Schedule 12: omit “the Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 <a id="DLM4005668"></a>
 
-#### [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) (2000 No 1)
+#### Hauraki Gulf Marine Park Act 2000 (2000 No 1)
 
 [Section 35(2)(c)](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53176): omit “section 6 of the Historic Places Act 1993” and substitute “section 39 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -2381,15 +2396,15 @@ Item relating to the [Historic Places Act 1993](https://github.com/joshmcarthur/
 
 <a id="DLM4005672"></a>
 
-#### [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) (2002 No 6)
+#### Local Government (Rating) Act 2002 (2002 No 6)
 
-[Clause 5(a)](../2002/6-local-government-rating-act-2002.md#DLM133593) of Schedule 1: repeal and substitute:
+Clause 5(a) of [Schedule 1](../2002/6-local-government-rating-act-2002.md#DLM133512): repeal and substitute:
 
 > - (a) Heritage New Zealand Pouhere Taonga:
 
 <a id="DLM5283440"></a>
 
-#### [Maraeroa A and B Blocks Claims Settlement Act 2012](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4328900) (2012 No 52)
+#### Maraeroa A and B Blocks Claims Settlement Act 2012 (2012 No 52)
 
 Definition of **Historic Places Trust** in [section 10](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4328935): repeal.
 
@@ -2420,7 +2435,7 @@ Definition of **Historic Places Trust** in [section 10](../2012/52-maraeroa-a-an
 
 <a id="DLM4005673"></a>
 
-#### [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) (2011 No 3)
+#### Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3)
 
 [Section 9](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146): definition of **wāhi tapu** and **wāhi tapu area**: omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -2448,13 +2463,13 @@ Heading to [section 89](../2011/3-marine-and-coastal-area-takutai-moana-act-2011
 
 <a id="DLM4005677"></a>
 
-#### [Mauao Historic Reserve Vesting Act 2008](../2008/31-mauao-historic-reserve-vesting-act-2008.md#DLM1037700) (2008 No 31)
+#### Mauao Historic Reserve Vesting Act 2008 (2008 No 31)
 
 [Section 5(1)(c)](../2008/31-mauao-historic-reserve-vesting-act-2008.md#DLM1037734): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
 <a id="DLM6098414"></a>
 
-#### [Maungaharuru-Tangitū Hapū Claims Settlement Act 2014](12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5322900) (2014 No 12)
+#### Maungaharuru-Tangitū Hapū Claims Settlement Act 2014 (2014 No 12)
 
 Definition of **Historic Places Trust** in section 11: repeal.
 
@@ -2486,19 +2501,19 @@ Paragraphs (a) and (b) of the definition of **protected site** in [section 108](
 
 <a id="DLM6098417"></a>
 
-#### [Methodist Church Withells Road Cemetery Empowering Act 1981](../../private/1981/1-methodist-church-withells-road-cemetery-empowering-act-1981.md#DLM110034) (1981 No 1 (P))
+#### Methodist Church Withells Road Cemetery Empowering Act 1981 (1981 No 1 (P))
 
 [Section 3(1)](../../private/1981/1-methodist-church-withells-road-cemetery-empowering-act-1981.md#DLM110049): omit “Historic Places Act 1980” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
 <a id="DLM4005678"></a>
 
-#### [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) (1980 No 66)
+#### National Parks Act 1980 (1980 No 66)
 
 [Section 77](../1980/66-national-parks-act-1980.md#DLM38521): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
 <a id="DLM5283441"></a>
 
-#### [National War Memorial Park (Pukeahu) Empowering Act 2012](../2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md#DLM4680401) (2012 No 76)
+#### National War Memorial Park (Pukeahu) Empowering Act 2012 (2012 No 76)
 
 [Section 25(2)(b)](../2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md#DLM4680507): omit “the Historic Places Act 1993” and substitute “the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -2506,7 +2521,7 @@ Paragraphs (a) and (b) of the definition of **protected site** in [section 108](
 
 <a id="DLM4005679"></a>
 
-#### [Ngaa Rauru Kiitahi Claims Settlement Act 2005](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359210) (2005 No 84)
+#### Ngaa Rauru Kiitahi Claims Settlement Act 2005 (2005 No 84)
 
 Definition of **archaeological site** in [section 12](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359251): omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -2535,7 +2550,7 @@ Definition of **Historic Places Trust** in [section 12](../2005/84-ngaa-rauru-ki
 
 <a id="DLM4005685"></a>
 
-#### [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) (1998 No 97)
+#### Ngāi Tahu Claims Settlement Act 1998 (1998 No 97)
 
 [Section 8](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429208): insert in its appropriate alphabetical order:
 
@@ -2564,7 +2579,7 @@ Paragraph (b) under the heading “**Purposes of statutory acknowledgement**” 
 
 <a id="DLM5283442"></a>
 
-#### [Ngai Tāmanuhiri Claims Settlement Act 2012](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947000) (2012 No 55)
+#### Ngai Tāmanuhiri Claims Settlement Act 2012 (2012 No 55)
 
 Definition of **Historic Places Trust** in section 10: repeal.
 
@@ -2595,7 +2610,7 @@ Definition of **Historic Places Trust** in section 10: repeal.
 
 <a id="DLM6098418"></a>
 
-#### [Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014](19-ngati-apa-ki-te-ra-to-ngati-kuia-and-rangitane-o-wairau-claims-settlement-act.md#DLM5214200) (2014 No 19)
+#### Ngāti Apa ki te Rā Tō, Ngāti Kuia, and Rangitāne o Wairau Claims Settlement Act 2014 (2014 No 19)
 
 Definition of **Historic Places Trust** in section 18(1): repeal.
 
@@ -2637,7 +2652,7 @@ Paragraphs (a) and (b) of the definition of **protected site** in section 157(1)
 
 <a id="DLM4005690"></a>
 
-#### [Ngāti Apa (North Island) Claims Settlement Act 2010](../2010/129-ngati-apa-north-island-claims-settlement-act-2010.md#DLM2274700) (2010 No 129)
+#### Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129)
 
 Definition of **Historic Places Trust** in section 10: repeal.
 
@@ -2674,7 +2689,7 @@ Definition of **Historic Places Trust** in section 10: repeal.
 
 <a id="DLM4005696"></a>
 
-#### [Ngāti Awa Claims Settlement Act 2005](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM338760) (2005 No 28)
+#### Ngāti Awa Claims Settlement Act 2005 (2005 No 28)
 
 Definition of **archaeological site** in section 12: omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -2709,7 +2724,7 @@ Paragraph (a) under the heading “Purposes of statutory acknowledgement” in S
 
 <a id="DLM6098421"></a>
 
-#### [Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014](20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954600) (2014 No 20)
+#### Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014 (2014 No 20)
 
 Definition of **Historic Places Trust** in section 21(1): repeal.
 
@@ -2749,7 +2764,7 @@ Paragraphs (a) and (b) of the definition of **protected site** in section 177(1)
 
 <a id="DLM5283444"></a>
 
-#### [Ngāti Mākino Claims Settlement Act 2012](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062601) (2012 No 53)
+#### Ngāti Mākino Claims Settlement Act 2012 (2012 No 53)
 
 Definition of **Historic Places Trust** in [section 8](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062637): repeal.
 
@@ -2786,7 +2801,7 @@ Definition of **Historic Places Trust** in [section 8](../2012/53-ngati-makino-c
 
 <a id="DLM5283445"></a>
 
-#### [Ngāti Manawa Claims Settlement Act 2012](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276800) (2012 No 27)
+#### Ngāti Manawa Claims Settlement Act 2012 (2012 No 27)
 
 [Section 10](../2012/27-ngati-manawa-claims-settlement-act-2012.md#DLM3276821): insert in its appropriate alphabetical order:
 
@@ -2813,7 +2828,7 @@ Definition of **Historic Places Trust** in [section 8](../2012/53-ngati-makino-c
 
 <a id="DLM5283446"></a>
 
-#### [Ngāti Manuhiri Claims Settlement Act 2012](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326600) (2012 No 90)
+#### Ngāti Manuhiri Claims Settlement Act 2012 (2012 No 90)
 
 Definition of **Historic Places Trust** in [section 11](../2012/90-ngati-manuhiri-claims-settlement-act-2012.md#DLM4326634): repeal.
 
@@ -2853,7 +2868,7 @@ Section 11: insert in its appropriate alphabetical order:
 
 <a id="DLM4005703"></a>
 
-#### [Ngāti Mutunga Claims Settlement Act 2006](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391105) (2006 No 61)
+#### Ngāti Mutunga Claims Settlement Act 2006 (2006 No 61)
 
 Definition of **archaeological site** in [section 12](../2006/61-ngati-mutunga-claims-settlement-act-2006.md#DLM391132): omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -2884,7 +2899,7 @@ Definition of **Historic Places Trust** in [section 12](../2006/61-ngati-mutunga
 
 <a id="DLM5283449"></a>
 
-#### [Ngāti Pāhauwera Treaty Claims Settlement Act 2012](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562500) (2012 No 30)
+#### Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30)
 
 Definition of **Historic Places Trust** in [section 11](../2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md#DLM3562535): repeal.
 
@@ -2921,7 +2936,7 @@ Definition of **Historic Places Trust** in [section 11](../2012/30-ngati-pahauwe
 
 <a id="DLM5283450"></a>
 
-#### [Ngati Porou Claims Settlement Act 2012](../2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3548700) (2012 No 31)
+#### Ngati Porou Claims Settlement Act 2012 (2012 No 31)
 
 Definition of **Historic Places Trust** in section 10: repeal.
 
@@ -2952,7 +2967,7 @@ Definition of **Historic Places Trust** in section 10: repeal.
 
 <a id="DLM6098426"></a>
 
-#### [Ngāti Rangiteaorere Claims Settlement Act 2014](13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324100) (2014 No 13)
+#### Ngāti Rangiteaorere Claims Settlement Act 2014 (2014 No 13)
 
 Definition of **Historic Places Trust** in [section 13](13-ngati-rangiteaorere-claims-settlement-act-2014.md#DLM5324154): repeal.
 
@@ -2979,7 +2994,7 @@ Definition of **Historic Places Trust** in [section 13](13-ngati-rangiteaorere-c
 
 <a id="DLM6098429"></a>
 
-#### [Ngāti Rangiwewehi Claims Settlement Act 2014](14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992402) (2014 No 14)
+#### Ngāti Rangiwewehi Claims Settlement Act 2014 (2014 No 14)
 
 Definition of **Historic Places Trust** in [section 13](14-ngati-rangiwewehi-claims-settlement-act-2014.md#DLM5992420): repeal.
 
@@ -3011,7 +3026,7 @@ Paragraphs (a) and (b) of the definition of **protected site** in [section 92](1
 
 <a id="DLM4005709"></a>
 
-#### [Ngati Ruanui Claims Settlement Act 2003](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192292) (2003 No 20)
+#### Ngati Ruanui Claims Settlement Act 2003 (2003 No 20)
 
 Definition of **archaeological site** in [section 12](../2003/20-ngati-ruanui-claims-settlement-act-2003.md#DLM192711): omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -3040,7 +3055,7 @@ Paragraph (a) under the heading “*Purposes of statutory acknowledgement*” in
 
 <a id="DLM4005714"></a>
 
-#### [Ngati Tama Claims Settlement Act 2003](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233714) (2003 No 126)
+#### Ngati Tama Claims Settlement Act 2003 (2003 No 126)
 
 Definition of **archaeological site** in [section 9](../2003/126-ngati-tama-claims-settlement-act-2003.md#DLM233730): omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -3071,7 +3086,7 @@ Paragraph (a) under the heading “*Purposes of statutory acknowledgement*” in
 
 <a id="DLM6098432"></a>
 
-#### [Ngati Toa Rangatira Claims Settlement Act 2014](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953602) (2014 No 17)
+#### Ngati Toa Rangatira Claims Settlement Act 2014 (2014 No 17)
 
 Definition of **Historic Places Trust** in [section 12(1)](17-ngati-toa-rangatira-claims-settlement-act-2014.md#DLM5953618): repeal.
 
@@ -3105,7 +3120,7 @@ Paragraphs (a) and (b) of the definition of **protected site** in section 179(1)
 
 <a id="DLM4005720"></a>
 
-#### [Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349701) (2005 No 72)
+#### Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005 (2005 No 72)
 
 Definition of **archaeological site** in [section 12](../2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md#DLM349753): omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -3138,13 +3153,13 @@ Paragraph (a) under the heading “Purposes of statutory acknowledgement” in [
 
 <a id="DLM5283451"></a>
 
-#### [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817) (2010 No 119)
+#### Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010 (2010 No 119)
 
 [Section 18(7)(e)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2922913): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
 <a id="DLM5283452"></a>
 
-#### [Ngāti Whare Claims Settlement Act 2012](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339901) (2012 No 28)
+#### Ngāti Whare Claims Settlement Act 2012 (2012 No 28)
 
 Definition of **Historic Places Trust** in [section 10](../2012/28-ngati-whare-claims-settlement-act-2012.md#DLM4339919): repeal.
 
@@ -3173,7 +3188,7 @@ Definition of **Historic Places Trust** in [section 10](../2012/28-ngati-whare-c
 
 <a id="DLM6098435"></a>
 
-#### [Ngāti Whātua o Kaipara Claims Settlement Act 2013](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653000) (2013 No 37)
+#### Ngāti Whātua o Kaipara Claims Settlement Act 2013 (2013 No 37)
 
 Definition of **Historic Places Trust** in [section 11](../2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md#DLM4653032): repeal.
 
@@ -3206,7 +3221,7 @@ Paragraph (b) of the definition of **protected site** in [section 91](../2013/37
 
 <a id="DLM5283453"></a>
 
-#### [Ngāti Whatua Ōrākei Claims Settlement Act 2012](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4324813) (2012 No 91)
+#### Ngāti Whatua Ōrākei Claims Settlement Act 2012 (2012 No 91)
 
 Definition of **Historic Places Trust** in [section 10](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4324835): repeal.
 
@@ -3235,7 +3250,7 @@ Definition of **Historic Places Trust** in [section 10](../2012/91-ngati-whatua-
 
 <a id="DLM4005726"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 Item relating to the New Zealand Historic Places Trust (Pouhere Taonga) in Part 2 of Schedule 1: omit.
 
@@ -3243,7 +3258,7 @@ Part 2 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204): insert in its
 
 <a id="DLM4005727"></a>
 
-#### [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) (2005 No 82)
+#### Overseas Investment Act 2005 (2005 No 82)
 
 [Section 17(2)(d)(ii)](../2005/82-overseas-investment-act-2005.md#DLM358028): omit “registration” and substitute “the entry on the New Zealand Heritage List/Rārangi Kōrero”.
 
@@ -3263,13 +3278,13 @@ Table 2 in Part 1 of [Schedule 1](../2005/82-overseas-investment-act-2005.md#DLM
 
 <a id="DLM5283454"></a>
 
-#### [Porirua City Council (Pauatahanui Burial Ground) Act 2007](../../local/2007/1-porirua-city-council-pauatahanui-burial-ground-act-2007.md#DLM967800) (2007 No 1 (L))
+#### Porirua City Council (Pauatahanui Burial Ground) Act 2007 (2007 No 1 (L))
 
 [Section 12(4)](../../local/2007/1-porirua-city-council-pauatahanui-burial-ground-act-2007.md#DLM967843): omit “the New Zealand Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
 <a id="DLM4005728"></a>
 
-#### [Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525700) (2009 No 26)
+#### Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26)
 
 Definition of **Historic Places Trust** in [section 7](../2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md#DLM1525730): repeal.
 
@@ -3298,7 +3313,7 @@ Definition of **Historic Places Trust** in [section 7](../2009/26-port-nicholson
 
 <a id="DLM4005734"></a>
 
-#### [Pouakani Claims Settlement Act 2000](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79573) (2000 No 90)
+#### Pouakani Claims Settlement Act 2000 (2000 No 90)
 
 [Section 9](../2000/90-pouakani-claims-settlement-act-2000.md#DLM79589): insert in its appropriate alphabetical order:
 
@@ -3327,7 +3342,7 @@ Paragraph (b) under the heading “Purposes of statutory acknowledgement” in [
 
 <a id="DLM4005739"></a>
 
-#### [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) (1975 No 41)
+#### Protected Objects Act 1975 (1975 No 41)
 
 [Section 11(3)](../1975/41-antiquities-act-1975.md#DLM432422): omit “the New Zealand Historic Places Trust under section 44 of the Historic Places Act 1980” and substitute “Heritage New Zealand Pouhere Taonga under section 48 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -3341,7 +3356,7 @@ Paragraph (b) under the heading “Purposes of statutory acknowledgement” in [
 
 <a id="DLM4005740"></a>
 
-#### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+#### Public Audit Act 2001 (2001 No 10)
 
 [Schedule 2](../2001/10-public-audit-act-2001.md#DLM88987): omit “New Zealand Historic Places Trust”.
 
@@ -3349,7 +3364,7 @@ Paragraph (b) under the heading “Purposes of statutory acknowledgement” in [
 
 <a id="DLM6098438"></a>
 
-#### [Raukawa Claims Settlement Act 2014](7-raukawa-claims-settlement-act-2014.md#DLM5323400) (2014 No 7)
+#### Raukawa Claims Settlement Act 2014 (2014 No 7)
 
 Definition of **Historic Places Trust** in [section 12](7-raukawa-claims-settlement-act-2014.md#DLM5323433): repeal.
 
@@ -3382,7 +3397,7 @@ Paragraph (b) of the definition of **protected site** in [section 86](7-raukawa-
 
 <a id="DLM4005741"></a>
 
-#### [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) (1977 No 66)
+#### Reserves Act 1977 (1977 No 66)
 
 Definition of **New Zealand Historic Places Trust** in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310): repeal.
 
@@ -3418,7 +3433,7 @@ Definition of **New Zealand Historic Places Trust** in [section 2(1)](../1977/66
 
 <a id="DLM4005745"></a>
 
-#### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
+#### Resource Management Act 1991 (1991 No 69)
 
 [Section 11(1)(cc)](../1991/69-resource-management-act-1991.md#DLM231942): omit “the New Zealand Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3438,7 +3453,7 @@ Paragraph (c) of the definition of **heritage protection authority** in [section
 
 <a id="DLM6098444"></a>
 
-#### [Riccarton Bush Act 1914](../../local/1914/15-riccarton-bush-act-1914.md#DLM39529) (1914 No 15 (L))
+#### Riccarton Bush Act 1914 (1914 No 15 (L))
 
 [Section 26(2)(c)](../../local/1914/15-riccarton-bush-act-1914.md#DLM4888412): repeal and substitute:
 
@@ -3446,7 +3461,7 @@ Paragraph (c) of the definition of **heritage protection authority** in [section
 
 <a id="DLM5283455"></a>
 
-#### [Rongowhakaata Claims Settlement Act 2012](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321600) (2012 No 54)
+#### Rongowhakaata Claims Settlement Act 2012 (2012 No 54)
 
 Definition of **Historic Places Trust** in [section 12](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321633): repeal.
 
@@ -3471,7 +3486,7 @@ Definition of **Historic Places Trust** in [section 12](../2012/54-rongowhakaata
 
 <a id="DLM6098445"></a>
 
-#### [Tapuika Claims Settlement Act 2014](15-tapuika-claims-settlement-act-2014.md#DLM5992902) (2014 No 15)
+#### Tapuika Claims Settlement Act 2014 (2014 No 15)
 
 Definition of **Historic Places Trust** in [section 12](15-tapuika-claims-settlement-act-2014.md#DLM5993413): repeal.
 
@@ -3503,7 +3518,7 @@ Paragraphs (a) and (b) of the definition of **protected site** in [section 133](
 
 <a id="DLM4005747"></a>
 
-#### [Te Arawa Lakes Settlement Act 2006](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381397) (2006 No 43)
+#### Te Arawa Lakes Settlement Act 2006 (2006 No 43)
 
 Definition of **Historic Places Trust** in [section 11](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381617): repeal.
 
@@ -3534,7 +3549,7 @@ Definition of **Historic Places Trust** in [section 11](../2006/43-te-arawa-lake
 
 <a id="DLM4005753"></a>
 
-#### [Te Roroa Claims Settlement Act 2008](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132300) (2008 No 100)
+#### Te Roroa Claims Settlement Act 2008 (2008 No 100)
 
 Definition of **Historic Places Trust** in [section 10](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132324): repeal.
 
@@ -3563,7 +3578,7 @@ Definition of **Historic Places Trust** in [section 10](../2008/100-te-roroa-cla
 
 <a id="DLM4005759"></a>
 
-#### [Te Uri o Hau Claims Settlement Act 2002](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM154882) (2002 No 36)
+#### Te Uri o Hau Claims Settlement Act 2002 (2002 No 36)
 
 Definition of **archaeological site** in [section 57(1)](../2002/36-te-uri-o-hau-claims-settlement-act-2002.md#DLM155814): omit “section 2 of the Historic Places Act 1993” and substitute “section 6 of the Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -3592,7 +3607,7 @@ Paragraph (b) under the heading “*Purposes of statutory acknowledgement*” in
 
 <a id="DLM4005764"></a>
 
-#### [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) (2010 No 24)
+#### Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24)
 
 [Section 17(7)(e)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630110): repeal and substitute:
 
@@ -3600,7 +3615,7 @@ Paragraph (b) under the heading “*Purposes of statutory acknowledgement*” in
 
 <a id="DLM6098448"></a>
 
-#### [Waitaha Claims Settlement Act 2013](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732300) (2013 No 38)
+#### Waitaha Claims Settlement Act 2013 (2013 No 38)
 
 Definition of **Historic Places Trust** in [section 9](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732325): repeal.
 
@@ -3631,13 +3646,13 @@ Definition of **Historic Places Trust** in [section 9](../2013/38-waitaha-claims
 
 <a id="DLM5283456"></a>
 
-#### [Waitakere Ranges Heritage Area Act 2008](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076033) (2008 No 1 (L))
+#### Waitakere Ranges Heritage Area Act 2008 (2008 No 1 (L))
 
 [Schedule 3](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076132): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
 <a id="DLM5283457"></a>
 
-#### [Wellington Harbour Board and Wellington City Council Vesting and Empowering Act 1987](../../local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md#DLM78106) (1987 No 5 (L))
+#### Wellington Harbour Board and Wellington City Council Vesting and Empowering Act 1987 (1987 No 5 (L))
 
 [Section 18(1)(d)](../../local/1987/5-wellington-harbour-board-and-wellington-city-council-vesting-and-empowering-act.md#DLM78149): repeal and substitute:
 
@@ -3649,7 +3664,7 @@ Definition of **Historic Places Trust** in [section 9](../2013/38-waitaha-claims
 
 <a id="DLM6098449"></a>
 
-#### [Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) (SR 2011/148)
+#### Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011 (SR 2011/148)
 
 [Clause 8(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md): revoke and substitute:
 
@@ -3657,13 +3672,13 @@ Definition of **Historic Places Trust** in [section 9](../2013/38-waitaha-claims
 
 <a id="DLM6098450"></a>
 
-#### [Māori Land Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md#DLM5188880) (SR 2013/219)
+#### Māori Land Court Fees Regulations 2013 (SR 2013/219)
 
 Item 23(g) in [Part 12](../../../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md#DLM5189216) of the Schedule: omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
 <a id="DLM5283459"></a>
 
-#### [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md#DLM195259) (SR 2003/153)
+#### Resource Management (Forms, Fees, and Procedure) Regulations 2003 (SR 2003/153)
 
 [Regulation 10(2)(g)](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md#DLM195287): omit “the New Zealand Historic Places Trust” and substitute “Heritage New Zealand Pouhere Taonga”.
 
@@ -3673,7 +3688,7 @@ Item 23(g) in [Part 12](../../../secondary-legislation/pco-drafted/2013/219-maor
 
 <a id="DLM5283460"></a>
 
-#### [Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md#DLM2626035) (SR 2009/397)
+#### Resource Management (National Environmental Standards for Electricity Transmission Activities) Regulations 2009 (SR 2009/397)
 
 [Regulation 33(8)](../../../secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md#DLM2626024): omit “Historic Places Act 1993” and substitute “Heritage New Zealand Pouhere Taonga Act 2014”.
 
@@ -3692,5 +3707,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md)
