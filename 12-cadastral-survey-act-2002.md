@@ -9,9 +9,9 @@ assent: "2002-05-16"
 
 # Cadastral Survey Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2016-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2016
+**Version as at:** 12 November 2018
 
 **Assent:** 16 May 2002
 
@@ -876,7 +876,7 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 
 (3) A cadastral surveyor is responsible for a cadastral survey conducted by a person acting under his or her direction.
 
-(4) Subsection (2) applies subject to subsection (5) and [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(4) Subsection (2) applies subject to subsection (5) and [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
 
 (5) If the Surveyor-General considers in a particular case that compliance with the requirements of any standards or rules under this Part is impractical or unreasonable, the Surveyor-General may—
 
@@ -884,6 +884,12 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 - (b) specify alternative requirements.
 
 (6) Compliance with alternative requirements must be treated as compliance with subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 47(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM142499"></a>
 
@@ -981,20 +987,22 @@ Complaints, investigations, hearings, proceedings, and other matters begun but n
 
 #### 52 Correction of errors in survey
 
-(1) If an error is found in a cadastral survey dataset affecting any title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any title or tenure under any other Act, the Surveyor-General may, in writing, require the cadastral surveyor responsible for the error to undertake, or arrange to be undertaken, the work necessary to correct the error within a time that the Surveyor-General considers reasonable.
+(1) If an error is found in a cadastral survey dataset affecting any title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any title or tenure under any other Act, the Surveyor-General may, in writing, require the cadastral surveyor responsible for the error to undertake, or arrange to be undertaken, the work necessary to correct the error within a time that the Surveyor-General considers reasonable.
 
 (2) Subsection (1) does not limit—
 
 - (a) the powers granted in [sections 7](../1908/33-crown-grants-act-1908.md#DLM139519) and [46](../1908/33-crown-grants-act-1908.md#DLM139803) of the Crown Grants Act 1908:
-- (b) the powers of the Registrar under [sections 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, or the provisions of [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act:
+- (b) the powers of the Registrar under [section 21](../2017/30-land-transfer-act-2017.md#DLM6731133) of the Land Transfer Act 2017, or the provisions of [section 226](../2017/30-land-transfer-act-2017.md#DLM6731443) of that Act:
 - (c) the powers of any court under any enactment.
 
 (3) In subsection (1), **cadastral surveyor** includes a former licensed cadastral surveyor and a person who was a registered surveyor under the Survey Act 1986.
 
 <details><summary>Amendment history</summary>
 
+- Section 52(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 52(1): amended, on 27 March 2008, by [section 7(1)(a)](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208616) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
 - Section 52(1): amended, on 27 March 2008, by [section 7(1)(b)](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208616) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
+- Section 52(2)(b): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 52(3): added, on 27 March 2008, by [section 7(2)](../2008/7-cadastral-survey-amendment-act-2008.md#DLM1208616) of the Cadastral Survey Amendment Act 2008 (2008 No 7).
 
 </details>
@@ -1256,7 +1264,7 @@ The Governor-General may, by Order in Council, make regulations prescribing the 
 
 <details><summary>Amendment history</summary>
 
-- Section 65(3): 26 August 2002 date appointed for the purposes of section 65(3) of the Cadastral Survey Act 2002, on 26 July 2002, by the [Cadastral Survey (Dissolution of New Zealand Institute of Surveyors) Order 2002](../../../secondary-legislation/pco-drafted/2002/214-cadastral-survey-dissolution-of-new-zealand-institute-of-surveyors-order-2002.md#DLM139033) (SR 2002/214).
+- Section 65(3): 26 August 2002 date appointed for the purposes of section 65(3) of the Cadastral Survey Act 2002, on 26 July 2002, by [clause 2](../../../secondary-legislation/pco-drafted/2002/214-cadastral-survey-dissolution-of-new-zealand-institute-of-surveyors-order-2002.md#DLM139038) of the Cadastral Survey (Dissolution of New Zealand Institute of Surveyors) Order 2002 (SR 2002/214).
 
 </details>
 
@@ -1307,8 +1315,15 @@ A certificate given by or on behalf of the Board to the effect that a person was
 
 - (a) a reference to a survey plan:
 - (b) a reference to a plan approved by a chief surveyor or the Surveyor-General:
-- (c) a reference to a plan deposited under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
-- (d) a reference to a plan to be noted, notified, registered, or recorded in the register under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (c) a reference to a plan deposited under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any enactment it replaced:
+- (d) a reference to a plan to be noted, notified, registered, or recorded in the register under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any enactment it replaced.
+
+<details><summary>Amendment history</summary>
+
+- Section 69(3)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 69(3)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM142640"></a>
 
@@ -1571,6 +1586,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Canterbury Property Boundaries and Related Matters Act 2016 (2016 No 40): [section 12](../2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md#DLM6634536)
 
