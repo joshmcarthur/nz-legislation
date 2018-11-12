@@ -9,9 +9,9 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 17 September 1965
 
@@ -88,7 +88,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 - (a) all estates or interests, whether freehold or chattel, in real property; and
 - (b) a licensee's interest under—
-  - (i) a licence to occupy (within the meaning of [section 121A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952); or
+  - (i) a licence to occupy (within the meaning of [section 122](../2017/30-land-transfer-act-2017.md#DLM6731275) of the Land Transfer Act 2017); or
   - (ii) a deferred payment licence (within the meaning of [section 2](../1948/64-land-act-1948.md#DLM250592) of the Land Act 1948)
 
 **liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
@@ -148,6 +148,7 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 - Section 2(1) **FMA**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 5(3)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **land**: replaced, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 2(1) **land** paragraph (b)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) **licensed auditor**: repealed, on 1 April 2014, by [section 5(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739911) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **Minister**: replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **participatory security**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -1088,7 +1089,7 @@ whichever is the less.
 
 (4) The registration by the Registrar of notice of the union or transfer shall operate, by virtue of this subsection and without further assurance, as an effectual transfer and assignment, as at the date of the registration, to the united society or, as the case may be, to the society to which the engagements are transferred, of the funds, property, and assets of the relevant society, or, as the case may be, of such part of those funds, property, and assets as are provided for by the resolution to approve the union or to effect the transfer, as the case may be.
 
-(5) Where by virtue of subsection (4) any land or interest in land becomes vested in the united society or, as the case may require, the society to which the engagements are transferred, the District Land Registrar, on the request of the said society and on payment of the appropriate fee, and on being satisfied, by statutory declaration or otherwise, of the title of the said society, shall make such entries in the register and on any outstanding documents of title and generally do such things as may be necessary to give effect to that subsection.
+(5) Where by virtue of subsection (4) any land or interest in land becomes vested in the united society or, as the case may require, the society to which the engagements are transferred, the Registrar-General of Land, on the request of the said society and on payment of the appropriate fee, and on being satisfied, by statutory declaration or otherwise, of the title of the said society, shall make such entries in the register and generally do such things as may be necessary to give effect to that subsection.
 
 (6) The union or transfer of engagements shall not affect the rights of any creditor of the relevant society.
 
@@ -1098,6 +1099,7 @@ whichever is the less.
 
 - Section 34: replaced, on 1 September 1987, by [section 11](../1987/175-building-societies-amendment-act-1987.md#DLM123675) of the Building Societies Amendment Act 1987 (1987 No 175).
 - Section 34(3): replaced, on 20 September 2007, by [section 7](../2007/43-building-societies-amendment-act-2007.md#DLM968067) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 34(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3119,7 +3121,7 @@ For the purposes of the Acts of Parliament specified in the [Schedule](../1994/1
 
 #### 113S Registers
 
-(1) No Registrar of Deeds or District Land Registrar or any other person charged with the keeping of any books or registers shall be obliged solely by reason of the foregoing provisions of this Part to change the name of a society to that of a company in those books or registers or in any document.
+(1) The Registrar-General of Land, the Registrar of Deeds, or any other person charged with the keeping of any books or registers is not obliged solely by reason of the foregoing provisions of this Part to change the name of a society to that of a company in those books or registers or in any document.
 
 (2) The presentation to any registrar or other person of any instrument, whether or not comprising an instrument of transfer by the company,—
 
@@ -3129,7 +3131,7 @@ For the purposes of the Acts of Parliament specified in the [Schedule](../1994/1
 
 shall, in the absence of evidence to the contrary, be sufficient proof that the property is vested in the company.
 
-(3) No fee shall be payable to any District Land Registrar under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any regulations made under that Act for any act, matter, or thing in respect of which a fee is prescribed if the act or thing is done or the matter arises—
+(3) No fee shall be payable to the Registrar-General of Land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any regulations made under that Act for any act, matter, or thing in respect of which a fee is prescribed if the act or thing is done or the matter arises—
 
 - (a) solely by reason of the change of name of a society to that of a company pursuant to this Part; and
 - (b) other than at the request of the society or the company into which the society has become converted.
@@ -3137,6 +3139,8 @@ shall, in the absence of evidence to the contrary, be sufficient proof that the 
 <details><summary>Amendment history</summary>
 
 - Section 113S: inserted, on 1 September 1987, by [section 26](../1987/175-building-societies-amendment-act-1987.md#DLM123690) of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 113S(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 113S(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -4167,11 +4171,15 @@ see section 1(2)
 
 An Act to amend the Building Societies Act 1965
 
+<a id="LMS118732"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Building Societies Amendment Act 1980](../1980/92-building-societies-amendment-act-1980.md#DLM39498), and shall be read together with and deemed part of the Building Societies Act 1965 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided in sections 5(4), 7(6), and 9(2) of this Act, this Act shall come into force on the day on which it receives the Governor-General's assent.
+
+<a id="LMS118733"></a>
 
 #### 8 Minimum subscription by founding members
 
@@ -4187,15 +4195,21 @@ section 1(2)
 
 An Act to amend the Building Societies Act 1965
 
+<a id="LMS118735"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Building Societies Amendment Act 1987](../1987/175-building-societies-amendment-act-1987.md#DLM123660), and shall be read together with and deemed part of the Building Societies Act 1965 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 September 1987.
 
+<a id="LMS118736"></a>
+
 #### 39 Approval of societies for acceptance of deposits from members in home ownership accounts or farm ownership accounts before coming into force of this Act deemed to be approval under new section 56D
 
 Every society which was an approved society for the purposes of section 57A of the principal Act as in force immediately before the commencement of this Act shall be deemed to be an approved society for the purposes of section 56D of the principal Act (as enacted by section 12).
+
+<a id="LMS118737"></a>
 
 #### 42 Application of existing regulations
 
@@ -4209,11 +4223,15 @@ see section 1(2)
 
 An Act to amend the Building Societies Act 1965
 
+<a id="LMS118739"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Building Societies Amendment Act 1993](../1993/111-building-societies-amendment-act-1993.md#DLM327410), and shall be read together with and deemed part of the Building Societies Act 1965 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 July 1994.
+
+<a id="LMS118740"></a>
 
 #### 9 Transitional provisions applying to winding up of societies
 
@@ -4227,9 +4245,13 @@ An Act to amend the Building Societies Act 1965
 
 see section 2
 
+<a id="LMS118741"></a>
+
 #### 1 Title
 
 This Act is the [Building Societies Amendment Act 2007](../2007/43-building-societies-amendment-act-2007.md#DLM968045).
+
+<a id="LMS118742"></a>
 
 #### 2 Commencement
 
@@ -4240,6 +4262,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 #### 3 Principal Act amended
 
 This Act amends the Building Societies Act 1965.
+
+<a id="LMS118743"></a>
 
 #### 9 Transitional provision for register
 
@@ -4260,6 +4284,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 1](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971632)
 
