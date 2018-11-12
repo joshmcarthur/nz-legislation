@@ -10,7 +10,9 @@ gazetted: "2007-11-22"
 
 # Forests (Permanent Forest Sink) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/354/en/2007-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/354-forests-permanent-forest-sink-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/354/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 19th day of November 2007
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [sections 67Y](../../../act/public/1949/19-forests-act-1949.md#DLM257116) and [67ZL](../../../act/public/1949/19-forests-act-1949.md#DLM257143) of the Forests Act 1949, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+Pursuant to [sections 67Y](../../../act/public/1949/19-forests-act-1949.md#DLM257116) and [67ZL](../../../act/public/1949/19-forests-act-1949.md#DLM257143) of the [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md#DLM255625), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -117,7 +125,7 @@ If the basal area for a given hectare is 100 square metres, then 80% of this bas
 
 - (a) a forest sink plan; and
 - (b) information that establishes that the land is Kyoto-compliant land; and
-- (c) for areas greater than 50 hectares, a geospatial data file derived from an orthographically corrected aerial photograph or a survey plan capable of being deposited under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that verifies the boundaries of any proposed forest sink area; and
+- (c) for areas greater than 50 hectares, a geospatial data file derived from an orthographically corrected aerial photograph or a survey plan capable of being deposited under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) that verifies the boundaries of any proposed forest sink area; and
 - (d) for areas less than 50 hectares, either—
   - (i) the information required under paragraph (c); or
   - (ii) GPS co-ordinates from a GPS device that captures bounding co-ordinates of the proposed forest sink area; and
@@ -125,6 +133,12 @@ If the basal area for a given hectare is 100 square metres, then 80% of this bas
 - (f) the landowner's holding account details in the Registry.
 
 (4) The information supplied under subclause (3)(c) or (d) must identify whether the co-ordinate system used was a New Zealand Map Grid projection or a New Zealand Transverse Mercator projection.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(3)(c): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1035047"></a>
 
@@ -314,7 +328,7 @@ The forms set out in [Schedule 2](#DLM1035062) are the forms that must be used, 
 
 ### 1 Variation of forest sink covenant
 
-###### *[Section 67ZG](../../../act/public/1949/19-forests-act-1949.md#DLM257132), Forests Act 1949*
+###### *Section 67ZG, Forests Act 1949*
 
 Land registration district:
 
@@ -364,9 +378,9 @@ Witness address:\*
 
 ###### **Schedule A**
 
-Forest sink covenant: \[*specify computer register or document number*\]
+Forest sink covenant: \[*specify record of title or document number*\]
 
-Land affected by forest sink covenant: \[*specify computer register for land or description of land if land is not in a computer register*\]
+Land affected by forest sink covenant: \[*specify record of title for land or description of land if land is not in a record of title*\]
 
 ###### **Schedule B**
 
@@ -400,11 +414,17 @@ Witness address:\*
 | --- |
 | \*Witness to complete in block letters unless legibly printed. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1 Schedule A: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM1035066"></a>
 
 ### 2 Cancellation of forest sink covenant
 
-###### *[Section 67ZG](../../../act/public/1949/19-forests-act-1949.md#DLM257132), Forests Act 1949*
+###### *Section 67ZG, Forests Act 1949*
 
 Land registration district:
 
@@ -454,9 +474,9 @@ Witness address:\*
 
 ###### **Schedule A**
 
-Forest sink covenant: \[*specify computer register or document number*\]
+Forest sink covenant: \[*specify record of title or document number*\]
 
-Land affected by forest sink covenant: \[*specify computer register for land or description of land if land is not in a computer register*\]
+Land affected by forest sink covenant: \[*specify record of title for land or description of land if land is not in a record of title*\]
 
 ###### Consent to cancellation of forest sink covenant
 
@@ -486,11 +506,17 @@ Witness address:\*
 | --- |
 | \*Witness to complete in block letters unless legibly printed. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2 Schedule A: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM1035069"></a>
 
 ### 3 Termination of forest sink covenant
 
-###### *[Section 67ZG](../../../act/public/1949/19-forests-act-1949.md#DLM257132), Forests Act 1949*
+###### *Section 67ZG, Forests Act 1949*
 
 Land registration district:
 
@@ -532,17 +558,24 @@ Witness address:†
 
 ###### **Schedule A**
 
-Forest sink covenant: \[*specify computer register or document number*\]
+Forest sink covenant: \[*specify record of title or document number*\]
 
 ###### **Schedule B**
 
-Land affected by forest sink covenant: \[*specify computer register for land or description of land if land is not in a computer register*\]
+Land affected by forest sink covenant: \[*specify record of title for land or description of land if land is not in a record of title*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 3 Schedule A: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 form 3 Schedule B: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1035072"></a>
 
 ### 4 Registration of forest sink covenant
 
-###### *[Section 67Y](../../../act/public/1949/19-forests-act-1949.md#DLM257116), Forests Act 1949*
+###### *Section 67Y, Forests Act 1949*
 
 Land registration district:
 
@@ -552,13 +585,13 @@ Grantee: Her Majesty the Queen in right of New Zealand acting by and through the
 
 ###### Grant of forest sink covenant
 
-The grantor, being the registered proprietor of the land set out in Schedule A, enters into a forest sink covenant with the grantee pursuant to [section 67Y](../../../act/public/1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949 over the land, subject to the terms and conditions set out in Schedule B.
+The grantor, being the registered owner of the land set out in Schedule A, enters into a forest sink covenant with the grantee pursuant to [section 67Y](../../../act/public/1949/19-forests-act-1949.md#DLM257116) of the Forests Act 1949 over the land, subject to the terms and conditions set out in Schedule B.
 
-\*The grantor and grantee request under [section 67ZD](../../../act/public/1949/19-forests-act-1949.md#DLM257126) of the Forests Act 1949 that the Registrar-General of Land create a computer register for this covenant. A surveyor’s certificate is attached confirming that the covenant area is within the boundaries of the land set out in Schedule A.
+\*The grantor and grantee request under [section 67ZD](../../../act/public/1949/19-forests-act-1949.md#DLM257126) of the Forests Act 1949 that the Registrar-General of Land create a record of title for this covenant. A surveyor’s certificate is attached confirming that the covenant area is within the boundaries of the land set out in Schedule A.
 
 |  |
 | --- |
-| \*Delete if land is already in a computer register. |
+| \*Delete if land is already in a record of title. |
 
 This covenant has been entered into pursuant to an agreement dated \[*date*\].
 
@@ -600,7 +633,7 @@ Witness address:\*
 
 ###### **Schedule A**
 
-Description of the land of the grantor: \[*specify by reference to any computer register(s) or, if none, by reference to the parcel (lot and plan, etc)*\]
+Description of the land of the grantor: \[*specify by reference to any record(s) of title or, if none, by reference to the parcel (lot and plan, etc)*\]
 
 ###### Forest sink area
 
@@ -642,11 +675,18 @@ Witness address:\*
 | --- |
 | \*Witness to complete in block letters unless legibly printed. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 4: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 form 4 Schedule A: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM1035075"></a>
 
 ### 5 Redefinition of forest sink covenant area
 
-###### *[Section 67ZD](../../../act/public/1949/19-forests-act-1949.md#DLM257126), Forests Act 1949*
+###### *Section 67ZD, Forests Act 1949*
 
 **To** the Registrar-General of Land:
 
@@ -658,7 +698,7 @@ Grantee: Her Majesty the Queen in right of New Zealand acting by and through the
 
 Please take notice that the land identified by diagram or aerial photograph in the forest sink covenant set out in Schedule A has been redefined by the deposited plan set out in Schedule B with the agreement of the Minister of Forestry.
 
-The grantor requests the Registrar-General of Land to update the relevant computer register with a memorial that indicates that the description of the land in the diagram or aerial photograph has been superseded by the description on the deposited plan set out in Schedule B.
+The grantor requests the Registrar-General of Land to update the relevant record of title with a memorial that indicates that the description of the land in the diagram or aerial photograph has been superseded by the description on the deposited plan set out in Schedule B.
 
 Dated:
 
@@ -698,11 +738,11 @@ Witness address:\*
 
 ###### **Schedule A**
 
-Forest sink covenant: \[*specify computer register or document number for covenant*\]
+Forest sink covenant: \[*specify record of title or document number for covenant*\]
 
 ###### **Schedule B**
 
-Land affected by forest sink covenant: \[*computer register for land or description of land if land is not in a computer register*\]
+Land affected by forest sink covenant: \[*record of title for land or description of land if land is not in a record of title*\]
 
 ###### Consent to redefinition of forest sink covenant
 
@@ -732,18 +772,34 @@ Witness address:\*
 | --- |
 | \*Witness to complete in block letters unless legibly printed. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 5: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 form 5 Schedule A: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 form 5 Schedule B: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM1346300"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 December 2007, set out the various requirements in relation to the establishment and maintenance of permanent forest sinks.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 22 November 2007.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Forests (Permanent Forest Sink) Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
