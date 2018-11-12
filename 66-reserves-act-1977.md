@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 23 December 1977
 
@@ -525,7 +525,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
   provided that no Maori land or interest in Maori land may be taken under this paragraph without the consent of the Minister of Maori Affairs:
 
-provided also that, notwithstanding anything in subsection (2) of [section 23](../1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981, where any Maori land in multiple ownership is proposed to be taken under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) for the purposes of a reserve and the title to the land is not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), a copy of the notice and description referred to in subsection (1) of the said [section 23](../1981/35-public-works-act-1981.md#DLM45793) shall be served on the Registrar of the Maori Land Court in accordance with [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993, and the provisions of that Part shall apply accordingly.
+provided also that, notwithstanding anything in subsection (2) of [section 23](../1981/35-public-works-act-1981.md#DLM45793) of the Public Works Act 1981, where any Maori land in multiple ownership is proposed to be taken under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) for the purposes of a reserve and the title to the land is not registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), a copy of the notice and description referred to in subsection (1) of the said [section 23](../1981/35-public-works-act-1981.md#DLM45793) shall be served on the Registrar of the Maori Land Court in accordance with [Part 10](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291803) of Te Ture Whenua Maori Act 1993, and the provisions of that Part shall apply accordingly.
 
 (2) All land or interests in land acquired by way of purchase or gift or taken as aforesaid shall vest in the Sovereign for the purposes of this Act as a reserve or as an addition to or for the purposes of an existing reserve, as the case may require, and all land acquired by the Minister by way of lease under this section shall during the term of the lease be subject to this Act.
 
@@ -545,6 +545,7 @@ provided also that, notwithstanding anything in subsection (2) of [section 23](.
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1) proviso: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 12(1) proviso: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 12(1) proviso: amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 12(1)(b): amended, on 1 February 1982, pursuant to [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
@@ -633,12 +634,7 @@ provided that such a notice of intention shall not be necessary where, in order 
 
 (6) The land acquired by the Crown or by the administering body, as the case may be, by way of that exchange shall be held as a reserve under this Act or as part of an existing reserve, as the case may be, subject to the same control and management and for the same objects and purposes as those for which the land given in exchange was held.
 
-(7) Where—
-
-- (a) for the purpose of giving effect to any exchange under this section a memorandum of transfer affecting the whole or part of the land comprised in any reserve is presented to the District Land Registrar for registration; and
-- (b) there is a certificate of title for the land or any part thereof under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), but pursuant to [section 116](#DLM445066) no duplicate certificate of title has been issued or the duplicate certificate of title has been cancelled—
-
-the District Land Registrar shall, on registration of the memorandum of transfer, issue and deliver to the person entitled to the custody thereof a duplicate certificate of title in respect of the land or part thereof, as the case may be, and shall note the copy in the register accordingly.
+(7) *\[Repealed\]*
 
 (8) Nothing in [section 40](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies to the exchange of land under this section.
 
@@ -648,6 +644,7 @@ the District Land Registrar shall, on registration of the memorandum of transfer
 
 - Section 15 heading: amended, on 19 April 2017, by [section 186(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132720) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 15(2) proviso: amended, on 19 April 2017, by [section 186(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132720) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 15(7): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 15(8): inserted, on 25 November 1994, by section 2 of the Reserves Amendment Act 1994 (1994 No 110).
 
 </details>
@@ -662,7 +659,7 @@ the District Land Registrar shall, on registration of the memorandum of transfer
   - (i) with an application for a resource consent under [section 88(1) and (1A)](../1991/69-resource-management-act-1991.md#DLM233858) of the Resource Management Act 1991 (the **RMA**); or
   - (ii) with a request for a change to a district plan or a regional plan (including a regional coastal plan) under [section 65(4) and (4A)](../1991/69-resource-management-act-1991.md#DLM233613) or [73(2) and (2A)](../1991/69-resource-management-act-1991.md#DLM233667) of the RMA; and
 - (b) the recreation reserve land is vested in the administering body for the reserve; and
-- (c) the administering body of the reserve is also the relevant local authority under the [RMA](../1991/69-resource-management-act-1991.md#DLM230264).
+- (c) the administering body of the reserve is also the relevant local authority under the RMA.
 
 (2) If an application is made under subsection (1)(a)(i), subsection (4) applies if—
 
@@ -672,7 +669,7 @@ the District Land Registrar shall, on registration of the memorandum of transfer
 - (b) the resource consent—
   - (i) has been granted; but
   - (ii) is subject to the granting of the application to exchange the recreation reserve land; and
-- (c) the time allowed under the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) for appeals against the decision to grant the resource consent has expired and any appeals have been determined.
+- (c) the time allowed under the RMA for appeals against the decision to grant the resource consent has expired and any appeals have been determined.
 
 (3) If an application is made under subsection (1)(a)(ii), subsection (4) applies if—
 
@@ -682,7 +679,7 @@ the District Land Registrar shall, on registration of the memorandum of transfer
 - (b) the plan change—
   - (i) has been approved by the local authority; but
   - (ii) is subject to the granting of the application to exchange the recreation reserve land; and
-- (c) the time allowed under the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) for appeals against the decision to change the plan has expired and any appeals have been determined.
+- (c) the time allowed under the RMA for appeals against the decision to change the plan has expired and any appeals have been determined.
 
 (4) If this subsection applies, the administering body must—
 
@@ -692,7 +689,7 @@ the District Land Registrar shall, on registration of the memorandum of transfer
 
 (5) The administering body must not grant the application unless—
 
-- (a) it has had regard to any submissions that were made on the application during the public notification process under the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) and that relate to the exchange; and
+- (a) it has had regard to any submissions that were made on the application during the public notification process under the RMA and that relate to the exchange; and
 - (b) it considers that the exchange would result in a net benefit for recreation opportunities for the community that uses, benefits from, or enjoys the reserve.
 
 (6) If the administering body authorises the exchange, [section 15(3) to (8)](#DLM444484) applies as if the exchange were an exchange effected under section 15.
@@ -839,7 +836,7 @@ provided that the Minister shall not change the name of a reserve that is contro
 (11) Notwithstanding anything in subsections (1) to (10),—
 
 - (a) all reserves which immediately before the commencement of this Act were set apart as racecourse reserves or for racecourse purposes under the Reserves and Domains Act 1953 shall, after the commencement of this Act, and without further notice or gazetting, be held and administered as recreation reserves under [section 17](#DLM444605), subject to [sections 65 to 70](#DLM444778):
-- (b) all reserves created before the commencement of this Act pursuant to Part 28 of the Municipal Corporations Act 1933, Part 25 of the Municipal Corporations Act 1954 or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 shall, after the commencement of this Act, and without further notice or gazetting, be held and administered as follows:
+- (b) all reserves created before the commencement of this Act pursuant to Part 28 of the Municipal Corporations Act 1933, Part 25 of the Municipal Corporations Act 1954 or Part 2 of the Counties Amendment Act 1961 shall, after the commencement of this Act, and without further notice or gazetting, be held and administered as follows:
   - (i) as recreation reserves under [section 17](#DLM444605), if their purpose was recreation:
   - (ii) as historic reserves under [section 18](#DLM444607), if their purpose was historic:
   - (iii) as scenic reserves under [section 19](#DLM444610), if their purpose was scenic or the preservation of scenery:
@@ -1090,7 +1087,7 @@ provided that nothing in paragraph (c) shall authorise the doing of anything wit
 
   provided that nothing in this paragraph shall authorise the doing of anything with respect to fauna that would contravene any provision of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) or any regulations or Proclamation or notification under that Act, or the doing of anything with respect to archaeological features in any reserve that would contravene any provision of the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 
-  provided also that nothing in this paragraph shall authorise the doing of anything with respect to any esplanade reserve created under [section 167](../1948/64-land-act-1948.md#DLM252785) of the Land Act 1948, or section 190(3) or Part 25 of the Municipal Corporations Act 1954 or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 and existing at the commencement of this Act, or any local purpose reserve for esplanade purposes created under the said Part 25 or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) or under [Part 20](../1978/43-local-government-amendment-act-1978.md#DLM21245) of the Local Government Amendment Act 1978 or under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 after the commencement of this Act, that would impede the right of the public freely to pass and repass over the reserve on foot, unless the administering body determines that access should be prohibited or restricted to preserve the stability of the land or the biological values of the reserve:
+  provided also that nothing in this paragraph shall authorise the doing of anything with respect to any esplanade reserve created under [section 167](../1948/64-land-act-1948.md#DLM252785) of the Land Act 1948, or section 190(3) or Part 25 of the Municipal Corporations Act 1954 or Part 2 of the Counties Amendment Act 1961 and existing at the commencement of this Act, or any local purpose reserve for esplanade purposes created under the said Part 25 or [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) or under [Part 20](../1978/43-local-government-amendment-act-1978.md#DLM21245) of the Local Government Amendment Act 1978 or under [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 after the commencement of this Act, that would impede the right of the public freely to pass and repass over the reserve on foot, unless the administering body determines that access should be prohibited or restricted to preserve the stability of the land or the biological values of the reserve:
 
 - (b) to the extent compatible with the principal or primary purpose of the reserve, its value as a soil, water, and forest conservation area shall be maintained.
 
@@ -1143,7 +1140,7 @@ provided that the classification of any government purpose reserve for railway p
 
 (6) Subsection (2) shall not apply to any government purpose reserve, but no change of classification or purpose or revocation of the reservation of such a reserve or any part of such a reserve shall be made without the prior approval of the Minister appointed under [section 22](#DLM444621) or [section 36](#DLM444664) to control and manage that reserve.
 
-(7) Subsection (2) shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/131-counties-amendment-act-1961.md) of the Counties Amendment Act 1961 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or [Part 20](../1974/66-local-government-act-1974.md#DLM419973) of the Local Government Act 1974 (as enacted by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978) or as a condition of any resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+(7) Subsection (2) shall not apply to any local purpose reserve, other than a reserve made on a subdivision of land under section 13 of the Land Subdivision in Counties Act 1946 or a reserve vested in the Corporation of a borough pursuant to the Municipal Corporations Act 1954 or the Corporation of a county pursuant to Part 2 of the Counties Amendment Act 1961 or section 16 of the Land Act 1924 or section 17 of the Land Laws Amendment Act 1920 or [Part 20](../1974/66-local-government-act-1974.md#DLM419973) of the Local Government Act 1974 (as enacted by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978) or as a condition of any resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 
 provided that the Minister may, after considering such evidence as may be submitted to him or her, direct that the proposals be publicly notified, and in that case subsection (2) shall apply.
 
@@ -1274,11 +1271,12 @@ provided that the Minister may, after considering such evidence as may be submit
 
 (2) All land so vested shall be held in trust for the purpose or purposes for which the reserve is classified.
 
-(3) Where any such administering body wishes to have a certificate of title issued to it in respect of any reserve vested in that administering body pursuant to subsection (1), the administering body shall, if the District Land Registrar so requests, provide the District Land Registrar with such evidence as he or she may require of the classification of that reserve and the appointment of that administering body to control and manage that reserve.
+(3) Where any such administering body wishes to have a record of title issued to it in respect of any reserve vested in that administering body pursuant to subsection (1), the administering body shall, if the Registrar-General of Land so requests, provide the Registrar-General of Land with such evidence as he or she may require of the classification of that reserve and the appointment of that administering body to control and manage that reserve.
 
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 1 January 1980, by section 11 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 26A(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1294,11 +1292,17 @@ provided that the Minister may, after considering such evidence as may be submit
 
 (4) If the Minister is of the opinion that the vesting should be cancelled, or if within that period of 2 months the administering body does not show cause as aforesaid, the Minister may, by notice in the *Gazette*, cancel the vesting, and thereupon the reserve shall revest in the Crown subject to the trusts affecting the same and to any valid leases, rights, or easements subsisting thereover at the date of revesting.
 
-(5) On the cancellation as aforesaid of any vesting, any certificate or other instrument of title issued in respect of the reserve shall, upon the written request of the Commissioner, be noted accordingly by the District Land Registrar, who may require the copy of any such instrument then in the possession or control of the former administering body to be delivered up to him or her. Omission so to deliver up any such instrument shall not in any way affect the cancellation.
+(5) On the cancellation of any vesting, any record of title or other instrument of title issued in respect of the reserve must, on the written request of the Commissioner, be noted accordingly by the Registrar-General of Land.
 
 (6) Subsection (1) shall extend and apply with respect to reserves the control of which has been vested in the Minister of Tourism, but subject to the consent of that Minister, and any notice issued cancelling that vesting of control shall have the effect both of removing the land concerned from the control of that Minister and also of removing the land concerned from the operation and provisions of the [Tourist and Health Resorts Control Act 1908](../1908/194-tourist-and-health-resorts-control-act-1908.md#DLM175060).
 
 1953 No 69 s 20
+
+<details><summary>Amendment history</summary>
+
+- Section 27(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM444655"></a>
 
@@ -1794,9 +1798,9 @@ the Minister may authorise it.
 
 by the establishment and lawful exercise of the right of way or other easement.
 
-(4) The District Land Registrar for the land registration district in which is situated any reserve in respect of which any right or easement has been granted under this section shall, on the application of the administering body, register the instrument granting the right or easement against any certificate of title that may have been issued for the reserve, and, if the reserve is held on registered lease or licence, any such instrument may be registered in the same way as any dealing with the lease or licence.
+(4) The Registrar-General of Land must, on the application of the administering body, register the instrument granting the right or easement against any record of title that may have been issued for the reserve, and, if the reserve is held on registered lease or licence, any such instrument may be registered in the same way as any dealing with the lease or licence.
 
-(5) Where no certificate of title has been issued for any reserve over which a right or easement has been granted under this section, the instrument granting the right or easement may be registered with the District Land Registrar in the same manner and with any necessary modifications as any lease or licence of Crown land may be registered under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+(5) Where no record of title has been issued for any reserve over which a right or easement has been granted under this section, the instrument granting the right or easement may be registered with the Registrar-General of Land in the same manner and with any necessary modifications as any lease or licence of Crown land may be registered under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
 (6) Rights of way and other easements may be granted under this section to any person, including, notwithstanding any rule of law to the contrary, the administering body in which the reserve is vested, and, where the right of way or other easement is granted to the administering body, covenants and agreements in respect of any such transaction may be entered into by the administering body in the one capacity so as to bind or benefit the administering body in the other capacity as fully and effectually as if the administering body were a separate person in each capacity.
 
@@ -1804,6 +1808,8 @@ by the establishment and lawful exercise of the right of way or other easement.
 
 - Section 48: replaced, on 1 July 1996, by [section 6(1)](../1996/3-reserves-amendment-act-1996.md#DLM373382) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 48(1)(c): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 48(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 48(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2625,13 +2631,20 @@ provided that in their application to any protected private land [sections 93 to
 
 (4) Unless the agreement between the Minister and the owner or lessee or licensee of the land specifically provides otherwise, the agreement shall, when the notice under subsection (2) has been recorded against the title, be binding on the successors in title of that owner or lessee.
 
-(5) Where an agreement under this section applies to land comprising part of the land in a certificate or instrument of title, the District Land Registrar may require the deposit of a plan in accordance with [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(5) Where an agreement under this section applies to land comprising part of the land in a record or instrument of title, the Registrar-General of Land may require the deposit of a plan under [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
 
-(6) The District Land Registrar, on the application of the Commissioner, shall enter in the appropriate folium of the register relating to the land that is declared to be protected private land a notification thereof.
+(6) On the application of the Commissioner, the Registrar-General of Land must note on the register the declaration that the land is protected private land.
 
 (7) The Minister may, with the consent of the owner or lessee, as the case may be, from time to time take such steps as he or she thinks necessary or desirable for the management and preservation of any protected private land, and cause such steps to be taken as in the Minister's opinion are necessary to make it readily accessible, under proper conditions, to the public.
 
 1953 No 69 ss 58, 65, 68; 1966 No 26 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 76(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 76(6): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM444912"></a>
 
@@ -2647,11 +2660,13 @@ provided that in the case of a Crown lease the consent of the Minister or the Mi
 
 provided that in their application to any such land or interest [sections 93 to 105](#DLM444968) shall be read subject to the terms and conditions set out in the conservation covenant.
 
-(4) Notwithstanding any rule of law or equity to the contrary, every conservation covenant shall run with and bind the land which is subject to the burden of the covenant, and shall be deemed an interest in the land for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md). The District Land Registrar, on the application of the Commissioner in the case of an agreement to which the Minister is a party and of the local authority in the case of an agreement to which a local authority is a party, shall enter in the appropriate folium of the register relating to the land that is subject to the burden of the covenant a notification thereof.
+(4) Notwithstanding any rule of law or equity to the contrary, every conservation covenant runs with and binds the land that is subject to the burden of the covenant, and is deemed to be an interest in the land for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(5) Where the burden of a covenant under this section applies to land comprising part of the land in a certificate or instrument of title, a District Land Registrar shall not enter in any register a notification of the covenant unless—
+(4A) On the application of the Commissioner in the case of an agreement to which the Minister is a party, and of the local authority in the case of an agreement to which a local authority is a party, the Registrar-General of Land must note the covenant on the register.
 
-- (a) the land to which the covenant relates is defined on an existing plan approved under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or a new plan approved under that Act; or
+(5) Where the burden of a covenant under this section applies to land comprising part of the land in a record or instrument of title, the Registrar-General of Land shall not enter in any register a notification of the covenant unless—
+
+- (a) the land to which the covenant relates is defined on an existing plan approved under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or a new plan approved under that Act; or
 - (b) the document incorporating the covenant is accompanied by a certificate given by the Surveyor-General, or the Chief Surveyor of the land district in which the land is situated, to the effect that the covenant is adequately described and properly defined—
   - (i) for the nature of the covenant; and
   - (ii) in relation to existing surveys made in accordance with regulations for the time being in force for the purpose; and
@@ -2665,7 +2680,11 @@ provided that in their application to any such land or interest [sections 93 to 
 
 - Section 77(1): amended, on 1 January 1980, by section 22 of the Reserves Amendment Act 1979 (1979 No 63).
 - Section 77(1) proviso: replaced, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 77(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 77(4A): inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 77(5): replaced, on 25 November 1994, by section 5 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 77(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 77(5)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2683,17 +2702,17 @@ provided that in their application to any such land or interest [sections 93 to 
 
 - (b) a Nga Whenua Rahui kawenata under this section may be in perpetuity or for any specific term or may be in perpetuity subject to a condition that at agreed intervals of not less than 25 years the parties to the Nga Whenua Rahui kawenata shall review the objectives, conditions, and continuance of the Nga Whenua Rahui kawenata; and on such review the parties may mutually agree that the Nga Whenua Rahui kawenata shall be terminated, or the owner or lessee may terminate the Nga Whenua Rahui kawenata on giving such notice (being not less than 6 months) as may be agreed. The Crown shall have regard to the manawhenua of the owner or lessee in any such review:
 - (c) while any Nga Whenua Rahui kawenata under this section remains in force, [sections 93 to 105](#DLM444968), as far as they are applicable and with the necessary modifications, but subject to the terms of the Nga Whenua Rahui kawenata, shall apply to the land affected thereby in all respects as if it were a reserve, notwithstanding that the land or the interest of the lessee may be sold or otherwise disposed of:
-- (d) every such Nga Whenua Rahui kawenata shall run with and bind the land that is subject to the burden of the Nga Whenua Rahui kawenata, and shall be deemed to be an interest in land for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
-- (e) where a Nga Whenua Rahui kawenata is entered into under this section, the District Land Registrar of the land registration district affected, on the application of the Commissioner, shall, without fee, enter in the appropriate folio of the register relating to the land that is subject to the burden of the Nga Whenua Rahui kawenata a notification thereof:
+- (d) every such Nga Whenua Rahui kawenata shall run with and bind the land that is subject to the burden of the Nga Whenua Rahui kawenata, and shall be deemed to be an interest in land for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002):
+- (e) where a Nga Whenua Rahui kawenata is entered into under this section, the Registrar-General of Land, on the application of the Commissioner, shall, without fee, enter on the appropriate record of title relating to the land that is subject to the burden of the Nga Whenua Rahui kawenata a notification thereof:
 - (f) subject to [sections 78](#DLM444920), [82](#DLM444936), [83](#DLM444939), [84](#DLM444940), [89](#DLM444957), [90](#DLM444958), [95](#DLM444984), [105](#DLM445023), and [110](#DLM445038), any money payable as consideration for a Nga Whenua Rahui kawenata shall be paid out of money appropriated by Parliament; and references in those provisions to a conservation covenant shall be read as references to a Nga Whenua Rahui kawenata.
 
 (2) In the case of a Crown lease other than a lease administered by the Department of Conservation, the consent of the Minister of Lands shall be required before a Nga Whenua Rahui kawenata is entered into, and that Minister may give consent subject to the inclusion of any condition in the Nga Whenua Rahui kawenata or conditions, and may agree to a reduction in rent if, having regard to the basis for fixing the rent, it appears fair and equitable to do so.
 
 (3) In the case of a Crown lease administered by the Department of Conservation, the Minister may agree to a reduction in rent if, having regard to the basis for fixing the rent, it appears fair and equitable to do so.
 
-(4) Where the burden of a Nga Whenua Rahui kawenata under this section applies to land comprising part of the land in a certificate or instrument of title, a District Land Registrar shall not enter in any register a notification of the Nga Whenua Rahui kawenata unless—
+(4) Where the burden of a Nga Whenua Rahui kawenata under this section applies to land comprising part of the land in a record or instrument of title, the Registrar-General of Land shall not enter in any register a notification of the Nga Whenua Rahui kawenata unless—
 
-- (a) the land to which the Nga Whenua Rahui kawenata relates is defined on an existing plan approved under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or a new plan approved under that Act; or
+- (a) the land to which the Nga Whenua Rahui kawenata relates is defined on an existing plan approved under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or a new plan approved under that Act; or
 - (b) the document incorporating the Nga Whenua Rahui kawenata is accompanied by a certificate given by the Surveyor-General, or the Chief Surveyor of the land district in which the land is situated, to the effect that the Nga Whenua Rahui kawenata is adequately described and properly defined—
   - (i) for the nature of the Nga Whenua Rahui kawenata; and
   - (ii) in relation to existing surveys made in accordance with regulations for the time being in force for the purpose; and
@@ -2702,7 +2721,11 @@ provided that in their application to any such land or interest [sections 93 to 
 <details><summary>Amendment history</summary>
 
 - Section 77A: inserted, on 24 March 1993, by section 3 of the Reserves Amendment Act 1993 (1993 No 8).
+- Section 77A(1)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 77A(1)(e): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 77A(4): replaced, on 25 November 1994, by section 6 of the Reserves Amendment Act 1994 (1994 No 110).
+- Section 77A(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 77A(4)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3635,21 +3658,35 @@ expressions defined in the [Land Transport Act 1998](../1998/110-land-transport-
 
 #### 111 Road reserve may be dedicated as a road
 
-(1) Where any land is vested in the Crown or in any local authority for the purposes of a road reserve and the land is required for the purposes of a road, the land may be dedicated as a road by notice under the hand of the Minister or, as the case may be, by resolution of the local authority, and lodged with the District Land Registrar.
+(1) Where any land is vested in the Crown or in any local authority for the purposes of a road reserve and the land is required for the purposes of a road, the land may be dedicated as a road by notice under the hand of the Minister or, as the case may be, by resolution of the local authority, and lodged with the Registrar-General of Land.
 
 (2) For the purposes of this section the term **road** includes any road, street, access way, or service lane; and the expression **road reserve** has a corresponding meaning.
 
 1953 No 69 s 98; 1968 No 126 s 2
 
+<details><summary>Amendment history</summary>
+
+- Section 111(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM445045"></a>
 
-#### 112 District Land Registrar not to give effect to dealings not in conformity with trusts
+#### 112 Registrar-General of Land not to give effect to dealings not in conformity with trusts
 
-(1) No District Land Registrar shall without special authority of law register or otherwise give effect under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) to any dealing with any reserve except in conformity with the trusts upon which the reserve is held for the time being.
+(1) The Registrar-General of Land must not without special authority of law register or otherwise give effect under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) to any dealing with any reserve except in conformity with the trusts upon which the reserve is held for the time being.
 
-(2) Subsections (1), (2), (3), and (5) of [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 shall apply not only to land set apart or reserved by the Crown as reserves, but also to any other land that is a reserve as defined in this Act, and the notification provided for by the said subsection (2) shall in the case of that other land be made by the administering body in which that other land is vested, and may be made by its inclusion in any memorandum of transfer of that other land to the administering body, or in any application to bring that land under the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(2) Subsections (1), (2), (3), and (5) of [section 154](../2017/30-land-transfer-act-2017.md#DLM6731334) of the Land Transfer Act 2017 shall apply not only to land set apart or reserved by the Crown as reserves, but also to any other land that is a reserve as defined in this Act, and the notification provided for by the said subsection (2) shall in the case of that other land be made by the administering body in which that other land is vested, and may be made by its inclusion in any memorandum of transfer of that other land to the administering body, or in any application to bring that land under the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 1953 No 69 s 99
+
+<details><summary>Amendment history</summary>
+
+- Section 112 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 112(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 112(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM445046"></a>
 
@@ -3685,9 +3722,7 @@ expressions defined in the [Land Transport Act 1998](../1998/110-land-transport-
 
 (1) Subject to [section 17ZC](../1987/65-conservation-act-1987.md#DLM104664) of the Conservation Act 1987 (in the case of a reserve other than a reserve vested in an administering body), the covenants, terms, conditions, and restrictions expressed or implied in any agreement, concession, lease, or licence under this Act may at any time be expressly varied, negatived, or added to by a memorandum of variation containing such particulars as may be necessary in the circumstances of the case.
 
-(2) The memorandum of variation shall be executed by the administering body and by the lessee or licensee, and, if the lease or licence is registered with the District Land Registrar, shall be registered with the District Land Registrar, who shall enter an appropriate memorial on the register book copy of the lease or licence and on the outstanding copy thereof:
-
-provided that, notwithstanding anything to the contrary in [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, a memorial of variation of any lease in respect of which a certificate of title has been issued under that section shall be entered on all relevant instruments and on that certificate of title, which shall have full validity, subject to that variation.
+(2) The memorandum of variation must be executed by the administering body and by the lessee or licensee, and, if the lease or licence is registered with the Registrar-General of Land, the memorandum of variation must be registered with the Registrar-General of Land, who must record it on the relevant record of title.
 
 (3) If the interest of the lessee or licensee is at the time of registration of the memorandum of variation subject to a mortgage, the memorandum shall not be binding on the mortgagee unless he or she has consented in writing thereto in the memorandum.
 
@@ -3699,7 +3734,7 @@ provided that, notwithstanding anything to the contrary in [section 66](https://
 
 - Section 114(1): amended, on 1 July 1996, by [section 17(1)(a)](../1996/3-reserves-amendment-act-1996.md#DLM373393) of the Reserves Amendment Act 1996 (1996 No 3).
 - Section 114(1): amended, on 1 July 1996, by [section 17(1)(b)](../1996/3-reserves-amendment-act-1996.md#DLM373393) of the Reserves Amendment Act 1996 (1996 No 3).
-- Section 114(2): amended, on 1 July 1996, by [section 17(1)(c)](../1996/3-reserves-amendment-act-1996.md#DLM373393) of the Reserves Amendment Act 1996 (1996 No 3).
+- Section 114(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 114(4): amended, on 1 April 1982, pursuant to [section 120(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) of the New Zealand Railways Corporation Act 1981 (1981 No 119).
 - Section 114(5): repealed, on 26 March 2015, by [section 6](../2015/32-reserves-amendment-act-2015.md#DLM6404710) of the Reserves Amendment Act 2015 (2015 No 32).
 
@@ -3734,27 +3769,42 @@ provided that, notwithstanding anything to the contrary in [section 66](https://
 
 <a id="DLM445066"></a>
 
-#### 116 Certificate of title in respect of reserves
+#### 116 Record of title in respect of reserves
 
-(1) The District Land Registrar for the land registration district in which is situated any reserve vested in the Crown shall, on the written request of the Commissioner, issue a certificate or certificates of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in the name of the Sovereign in respect of any land for the time being comprised in that reserve.
+(1) The Registrar-General of Land must, on the written request of the Commissioner, issue a record or records of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of the Sovereign in respect of any land for the time being comprised in any reserve vested in the Crown.
 
-(2) In any case where the survey of the reserve is inadequate for the issue of an ordinary certificate of title, the District Land Registrar may issue a certificate of title limited as to description of parcels, and the provisions of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 as to certificates of title limited as to description of parcels shall, as far as they are applicable and with any necessary modifications, apply with respect to that certificate of title.
+(2) If the survey of the reserve is inadequate for the purposes of [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017, the Registrar-General of Land may issue a record of title qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
 
-(3) Where any District Land Registrar issues any certificate of title under this section, he or she shall not prepare a duplicate thereof, and the copy of the certificate of title embodied in the register shall be noted accordingly.
+(3) *\[Repealed\]*
 
-(4) Where any land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is acquired by or becomes vested in the Crown for the purposes of this Act, the duplicate certificate of title shall be cancelled by the District Land Registrar. The copy of the certificate of title embodied in the register shall be endorsed to the effect that the duplicate thereof has been cancelled.
+(4) *\[Repealed\]*
 
-(5) Where before the commencement of the Reserves and Domains Act 1953 a certificate of title had been issued for any land which at the commencement of this Act is subject to this Act and vested in the Crown, the District Land Registrar shall, on the written request of the Commissioner and on the surrender to him or her of the duplicate certificate of title, cancel that duplicate certificate. The certificate of title embodied in the register shall be endorsed to the effect that the duplicate thereof has been cancelled.
+(5) *\[Repealed\]*
 
-(6) Every certificate of title referred to in this section shall include a reference to the purpose for which the land is held. Where an existing certificate of title does not include such a reference, the District Land Registrar shall, without fee, upon receipt of a certificate under the hand of the Commissioner stating the purpose for which the land is held, note the register accordingly.
+(6) Every record of title referred to in this section shall include a reference to the purpose for which the land is held. Where an existing record of title does not include such a reference, the Registrar-General of Land shall, without fee, upon receipt of a certificate under the hand of the Commissioner stating the purpose for which the land is held, update the record accordingly.
 
-(7) Any instrument which relates to the land in any such certificate of title and is duly executed by a person having the proper authority may be registered in accordance with the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and the District Land Registrar shall enter a memorial of the interest upon the register against the certificate of title. It shall not be necessary for the Registrar to register the like memorial on any duplicate certificate of title or to demand production or surrender of any duplicate certificate of title.
+(7) Any instrument that relates to the land in any such record of title and is duly executed by a person having the proper authority may be registered in accordance with the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and the Registrar-General of Land must note the interest on the record of title.
 
-(8) A copy of any resolution gazetted under [section 14](#DLM444482) or of any notice by the Minister under this Act and published in the *Gazette* may be forwarded to the District Land Registrar or the Registrar of Deeds, as the case may require, who shall thereupon, without payment of any fee, record the copy of the resolution or notice and register it against the appropriate title (if any).
+(8) A copy of any resolution gazetted under [section 14](#DLM444482) or of any notice by the Minister under this Act and published in the *Gazette* may be forwarded to the Registrar-General of Land or the Registrar of Deeds, as the case may require, who shall thereupon, without payment of any fee, record the copy of the resolution or notice and register it against the appropriate title (if any).
 
-(9) Where upon the revocation of the reservation of any reserve or part of any reserve the land comprised therein or, as the case may be, part of that land becomes Crown land, any certificate of title or other instrument of title in respect of the land shall, on application by the Commissioner to the District Land Registrar or the Registrar of Deeds, as the case may require, be cancelled or, as the case may be, cancelled in so far as it relates to that part of the land.
+(9) Where upon the revocation of the reservation of any reserve or part of any reserve the land comprised therein or, as the case may be, part of that land becomes Crown land, any record of title or other instrument of title in respect of the land shall, on application by the Commissioner to the Registrar-General of Land or the Registrar of Deeds, as the case may require, be cancelled or, as the case may be, cancelled in so far as it relates to that part of the land.
 
 1953 No 69 s 100
+
+<details><summary>Amendment history</summary>
+
+- Section 116 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(3): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(4): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(5): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(7): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM445067"></a>
 
@@ -4260,6 +4310,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [Part 2](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669492)
 
