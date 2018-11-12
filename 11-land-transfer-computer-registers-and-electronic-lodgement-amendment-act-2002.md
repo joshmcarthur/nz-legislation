@@ -9,15 +9,21 @@ assent: "2002-05-16"
 
 # Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/11/en/2015-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/11/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2015
+**Version as at:** 12 November 2018
 
 **Assent:** 16 May 2002
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by Land Information New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002: repealed, on 12 November 2018, pursuant to [section 248(1)](../2017/30-land-transfer-act-2017.md#DLM6731490) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -37,7 +43,7 @@ The Parliament of New Zealand enacts as follows:
 
 #### 2 Commencement
 
-(1) Except as provided in subsections [(2)](#DLM140142) and [(3)](#DLM140142), this Act and Schedules [1](#DLM141900), [3](#DLM141972), and [4](#DLM141986) come into force on 1 June 2002.
+(1) Except as provided in subsections (2) and (3), this Act and Schedules [1](#DLM141900), [3](#DLM141972), and [4](#DLM141986) come into force on 1 June 2002.
 
 (2) Sections [44](#DLM141436), [60](#DLM141480), and [61](#DLM141481) come into force on the day after the date on which this Act receives the Royal assent.
 
@@ -53,7 +59,7 @@ The purposes of this Act are—
   - (i) registering instruments, dealings, and other matters under the principal Act:
   - (ii) recording and storing particulars of instruments, dealings, and other matters relating to land and title to land registered under the principal Act:
   - (iii) preparing and lodging electronic instruments; and
-- (b) to enable the things referred to in paragraph [(a)](#DLM140143) to be done in a manner that—
+- (b) to enable the things referred to in paragraph (a) to be done in a manner that—
   - (i) preserves the integrity and underlying purposes and principles of the principal Act; and
   - (ii) does not affect the right to claim compensation under Part [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act; and
 - (c) otherwise to provide for the more efficient operation of the principal Act.
@@ -283,11 +289,11 @@ A computer register may be held or stored in any medium or combination of media 
 - (b) cancel any other relevant certificate of title relating to the land that is in the Registrar's custody and issue the new certificate in its place; and
 - (c) give the new certificate to the person who would otherwise be entitled to receive the certificate of title.
 
-(3) The Registrar may not issue a certificate of title under subsection [(2)](#DLM140187) unless any previous relevant certificate of title has been produced and cancelled or unless the Registrar has dispensed with production of the previous relevant certificate of title and that dispensation is recorded in the new certificate of title.
+(3) The Registrar may not issue a certificate of title under subsection (2) unless any previous relevant certificate of title has been produced and cancelled or unless the Registrar has dispensed with production of the previous relevant certificate of title and that dispensation is recorded in the new certificate of title.
 
 (4) The format of the certificate of title issued under this section must be determined by the Registrar and must include a representation of the New Zealand Coat of Arms and the seal of the Registrar.
 
-(5) When creating a computer interest register for a lease registered under this Act, the Registrar must issue a leasehold certificate of title, and the provisions of subsection [(2)](#DLM140187) apply with any necessary modifications.
+(5) When creating a computer interest register for a lease registered under this Act, the Registrar must issue a leasehold certificate of title, and the provisions of subsection (2) apply with any necessary modifications.
 
 <a id="DLM140188"></a>
 
@@ -299,12 +305,12 @@ A computer register may be held or stored in any medium or combination of media 
 
 (3) If the Registrar is authorised or directed by any enactment to issue a certificate of title, the Registrar may instead create a computer register and issue a certificate of title under section [15](#DLM140187).
 
-(4) If any enactment contains an authorisation or direction of a type described in subsection [(5)](#DLM140188), the Registrar may instead do either or both of the following:
+(4) If any enactment contains an authorisation or direction of a type described in subsection (5), the Registrar may instead do either or both of the following:
 
 - (a) make an equivalent entry in a computer register:
 - (b) create an appropriate computer register.
 
-(5) Subsection [(4)](#DLM140188) refers to an authorisation or direction to—
+(5) Subsection (4) refers to an authorisation or direction to—
 
 - (a) make an entry in the register; or
 - (b) enter a memorandum in the register or endorse one on a certificate of title or on a duplicate certificate of title; or
@@ -314,7 +320,7 @@ A computer register may be held or stored in any medium or combination of media 
 
 (6) If any enactment contains an authorisation or direction to certify, endorse, note, notify, or record any matter, information, or thing against, in, or on a document held in any Land Registry Office, the Registrar may instead make an appropriate entry in a computer register.
 
-(7) If the Registrar takes action under subsection [(4)](#DLM140188) or subsection [(6)](#DLM140188) in relation to an authorisation or direction, a requirement under any enactment that the Registrar take action in relation to a duplicate or triplicate of a document affected by that authorisation or direction does not apply.
+(7) If the Registrar takes action under subsection (4) or subsection (6) in relation to an authorisation or direction, a requirement under any enactment that the Registrar take action in relation to a duplicate or triplicate of a document affected by that authorisation or direction does not apply.
 
 <a id="DLM140189"></a>
 
@@ -362,12 +368,12 @@ A computer register may be held or stored in any medium or combination of media 
 
 (5) A reference in any enactment for the purpose of describing a parcel of land must be read as a reference with equivalent effect to a computer register.
 
-(6) If any enactment contains an authorisation or direction of a type described in subsection [(7)](#DLM140192), the Registrar may instead do either or both of the following:
+(6) If any enactment contains an authorisation or direction of a type described in subsection (7), the Registrar may instead do either or both of the following:
 
 - (a) make an equivalent entry in a computer register:
 - (b) create an appropriate computer register.
 
-(7) Subsection [(6)](#DLM140192) refers to an authorisation or direction to—
+(7) Subsection (6) refers to an authorisation or direction to—
 
 - (a) make an entry in the register; or
 - (b) enter a memorandum in the register or endorse one on a certificate of title or on a duplicate certificate of title; or
@@ -377,7 +383,7 @@ A computer register may be held or stored in any medium or combination of media 
 
 (8) If any enactment contains an authorisation or direction to certify, endorse, note, notify, or record, any matter, information, or thing against, in, or on a document held in any Land Registry Office, the Registrar may instead make an appropriate entry in a computer register.
 
-(9) If the Registrar takes action under subsection [(6)](#DLM140192) or subsection [(8)](#DLM140192) in relation to an authorisation or direction, any requirement under any enactment that the Registrar take action in relation to a duplicate or triplicate of a document affected by that authorisation or direction does not apply.
+(9) If the Registrar takes action under subsection (6) or subsection (8) in relation to an authorisation or direction, any requirement under any enactment that the Registrar take action in relation to a duplicate or triplicate of a document affected by that authorisation or direction does not apply.
 
 <a id="DLM140193"></a>
 
@@ -422,7 +428,7 @@ A computer register may be held or stored in any medium or combination of media 
 
 (3) The Registrar may monitor activities in any electronic workspace facility for the purpose of detecting fraud or improper dealings.
 
-(4) The Registrar may withdraw approval of any electronic workspace facility at any time if the facility fails to meet the requirements referred to in subsection [(2)](#DLM140197).
+(4) The Registrar may withdraw approval of any electronic workspace facility at any time if the facility fails to meet the requirements referred to in subsection (2).
 
 (5) The chief executive may (but is not required to) provide an approved electronic workspace facility.
 
@@ -504,7 +510,7 @@ A computer register may be held or stored in any medium or combination of media 
 
 (1) An electronic instrument is in an acceptable form only if it is in a form specified by the Registrar.
 
-(2) Without limiting subsection [(1)](#DLM141401), a specification under that subsection may relate to—
+(2) Without limiting subsection (1), a specification under that subsection may relate to—
 
 - (a) the information contained in the form:
 - (b) the electronic format to be used:
@@ -523,18 +529,18 @@ A computer register may be held or stored in any medium or combination of media 
 - (a) produce, as often as the Registrar thinks necessary, a record or copy or image of the instrument or document in any medium determined by the Registrar; and
 - (b) return the instrument or document (and any extra copies presented) to the person who presented it with an indication that it has been copied or imaged under this subsection unless the instrument or document needs to be retained to enable the copy or image to be understood.
 
-(2) When the Registrar produces, under subsection [(1)](#DLM141403), a record or copy or image of an instrument or other document and accepts the record or copy or image for the purposes of registration under section [30](#DLM141406) or the performance of any other statutory function, the record or copy or image must be taken to be the definitive form of the instrument or document on and from the day on which it was presented to the Registrar.
+(2) When the Registrar produces, under subsection (1), a record or copy or image of an instrument or other document and accepts the record or copy or image for the purposes of registration under section [30](#DLM141406) or the performance of any other statutory function, the record or copy or image must be taken to be the definitive form of the instrument or document on and from the day on which it was presented to the Registrar.
 
 (3) The Registrar may produce a record or copy or image of—
 
 - (a) any instrument in respect of which registration has been completed under the principal Act; or
 - (b) any other document that has been deposited under the principal Act.
 
-(4) When the Registrar produces, under subsection [(3)](#DLM141403), a record or copy or image of an instrument or other document, the record or copy or image must be taken to be the definitive form of the instrument or other document.
+(4) When the Registrar produces, under subsection (3), a record or copy or image of an instrument or other document, the record or copy or image must be taken to be the definitive form of the instrument or other document.
 
 (5) In the absence of proof to the contrary, every matter arising under the principal Act or this Act relating to an instrument or other document recorded or copied or imaged under this section must, for all purposes, be effected and determined as if the instrument or other document had been presented in that form.
 
-(6) If the Registrar acts under subsection [(1)](#DLM141403), section [38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act does not apply.
+(6) If the Registrar acts under subsection (1), section [38(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act does not apply.
 
 <a id="DLM141404"></a>
 
@@ -545,9 +551,9 @@ A computer register may be held or stored in any medium or combination of media 
 - (a) in the case of a paper instrument, to properly copy or image it; or
 - (b) in the case of an electronic instrument, to properly capture the data in it.
 
-(2) If subsection [(1)](#DLM141404) applies, the Registrar must notify the person from whom the instrument was received and arrange for it to be resubmitted.
+(2) If subsection (1) applies, the Registrar must notify the person from whom the instrument was received and arrange for it to be resubmitted.
 
-(3) If subsection [(1)](#DLM141404) applies,—
+(3) If subsection (1) applies,—
 
 - (a) the priority of the instrument is not affected so long as the instrument is resubmitted within 2 months or any other period that the Registrar may allow; and
 - (b) the Registrar must contribute, to the extent prescribed, to the costs or expenses incurred in resubmitting the instrument; and
@@ -597,22 +603,22 @@ All information at any time recorded in a computer register must be retained by 
 
 (1) The right to have access to the register for the purpose of inspection under section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act does not apply to computer registers.
 
-(2) The following have effect as provided for in subsections [(3) to (6)](#DLM141409):
+(2) The following have effect as provided for in subsections (3) to (6):
 
 - (a) the power of the Registrar to provide a search copy under section [45A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act:
 - (b) the power of the Registrar to provide a copy of an instrument under any other enactment:
 - (c) the right of a person to receive a copy of an instrument under any enactment.
 
-(3) The right and the powers referred to in subsection [(2)](#DLM141409) have effect individually as a right to receive and a power to provide,—
+(3) The right and the powers referred to in subsection (2) have effect individually as a right to receive and a power to provide,—
 
 - (a) in the case of an instrument recorded or registered in the medium of paper, a paper document that is a copy of that instrument; or
 - (b) in the case of an instrument recorded in a medium other than paper, a paper document that records the content of the instrument and complies with section [35(a)](#DLM141412) and [(b)](#DLM141412).
 
-(4) In addition, the right and the powers referred to in subsection [(2)](#DLM141409) have effect individually as a right to receive and a power to provide information in forms other than in paper document form if the chief executive so determines.
+(4) In addition, the right and the powers referred to in subsection (2) have effect individually as a right to receive and a power to provide information in forms other than in paper document form if the chief executive so determines.
 
-(5) The chief executive may make a determination under subsection [(4)](#DLM141409) subject to conditions specified by him or her.
+(5) The chief executive may make a determination under subsection (4) subject to conditions specified by him or her.
 
-(6) The exercise of the right or of any power referred to in subsection [(2)](#DLM141409) is subject to the payment of any fee or charge prescribed in regulations.
+(6) The exercise of the right or of any power referred to in subsection (2) is subject to the payment of any fee or charge prescribed in regulations.
 
 ### Evidentiary provisions
 
@@ -633,13 +639,13 @@ All information at any time recorded in a computer register must be retained by 
   - (i) the information it contains; and
   - (ii) the recording of that information in the register; and
 - (b) is conclusive evidence that, at the time it was issued, the information shown on it identified all of the interests and other matters in the computer register concerned; and
-- (c) unless the contrary is proved by the production of a statement by the Registrar under subsection [(3)](#DLM141411), is conclusive evidence that—
+- (c) unless the contrary is proved by the production of a statement by the Registrar under subsection (3), is conclusive evidence that—
   - (i) the person named in the certificate or computer register (or in any information forming part of it) as holding an estate or interest in land to which it relates holds that estate or interest as from the date of the certificate or as from the date from which it is expressed to take effect; and
   - (ii) the land to which it relates is subject to the principal Act and this Act.
 
 (3) In the absence of proof to the contrary, a statement certified by or on behalf of the Registrar as to any matters recorded under this Act is conclusive evidence of those matters.
 
-(4) In the absence of proof to the contrary, the fact that a statement relating to any matter referred to in subsection [(3)](#DLM141411) purports to be certified by or on behalf of the Registrar is conclusive evidence that it is certified by or on behalf of the Registrar.
+(4) In the absence of proof to the contrary, the fact that a statement relating to any matter referred to in subsection (3) purports to be certified by or on behalf of the Registrar is conclusive evidence that it is certified by or on behalf of the Registrar.
 
 <a id="DLM141412"></a>
 
@@ -667,7 +673,7 @@ Sections [65 to 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 (1) The offices of Registrar of Deeds and Deputy Registrar of Deeds under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) are abolished.
 
-(2) No compensation is payable to any holder of the office of Registrar of Deeds or Deputy Registrar of Deeds by reason of the abolition of the offices in subsection [(1)](#DLM141416).
+(2) No compensation is payable to any holder of the office of Registrar of Deeds or Deputy Registrar of Deeds by reason of the abolition of the offices in subsection (1).
 
 <a id="DLM141417"></a>
 
@@ -715,7 +721,7 @@ Section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public
 
 <a id="DLM141421"></a>
 
-#### 41 New section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) inserted
+#### 41 New section 47 inserted
 
 The principal Act is amended by inserting, after section [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the following section:
 
@@ -742,7 +748,7 @@ The principal Act is amended by inserting, after section [46](https://github.com
 
 <a id="DLM141424"></a>
 
-#### 42 New section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 42 New section 70 substituted
 
 The principal Act is amended by repealing section [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following section:
 
@@ -772,7 +778,7 @@ The principal Act is amended by repealing section [70](https://github.com/joshmc
 
 <a id="DLM141426"></a>
 
-#### 43 New sections [90 to 90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 43 New sections 90 to 90F substituted
 
 The principal Act is amended by repealing sections [90 to 90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following sections:
 
@@ -926,7 +932,7 @@ The principal Act is amended by repealing sections [90 to 90F](https://github.co
 
 <a id="DLM141436"></a>
 
-#### 44 New heading and section [99B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) inserted
+#### 44 New heading and section 99B inserted
 
 The principal Act is amended by inserting in Part [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), after section [99A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the following heading and section:
 
@@ -943,7 +949,7 @@ The principal Act is amended by inserting in Part [5](https://github.com/joshmca
 
 <a id="DLM141439"></a>
 
-#### 45 New sections [101 to 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 45 New sections 101 to 103 substituted
 
 The principal Act is amended by repealing sections [101 to 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following sections:
 
@@ -1018,7 +1024,7 @@ The principal Act is amended by repealing sections [101 to 103](https://github.c
 
 <a id="DLM141445"></a>
 
-#### 46 New section [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 46 New section 111 substituted
 
 The principal Act is amended by repealing section [111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following section:
 
@@ -1041,7 +1047,7 @@ The principal Act is amended by repealing section [111](https://github.com/joshm
 
 <a id="DLM141447"></a>
 
-#### 47 New sections [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 47 New sections 115 and 116 substituted
 
 The principal Act is amended by repealing sections [115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following sections:
 
@@ -1090,7 +1096,7 @@ The principal Act is amended by repealing sections [115](https://github.com/josh
 
 <a id="DLM141450"></a>
 
-#### 48 New section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 48 New section 120 substituted
 
 The principal Act is amended by repealing section [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following section:
 
@@ -1111,7 +1117,7 @@ The principal Act is amended by repealing section [120](https://github.com/joshm
 
 <a id="DLM141452"></a>
 
-#### 49 New sections [136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 49 New sections 136 and 137 substituted
 
 The principal Act is amended by repealing sections [136 to 139](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following sections:
 
@@ -1173,7 +1179,7 @@ The principal Act is amended by repealing sections [136 to 139](https://github.c
 
 <a id="DLM141456"></a>
 
-#### 51 New section [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 51 New section 142 substituted
 
 The principal Act is amended by repealing section [142](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following section:
 
@@ -1186,7 +1192,7 @@ The principal Act is amended by repealing section [142](https://github.com/joshm
 
 <a id="DLM141458"></a>
 
-#### 52 New section [145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) inserted
+#### 52 New section 145A inserted
 
 The principal Act is amended by inserting, after section [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the following section:
 
@@ -1203,7 +1209,7 @@ The principal Act is amended by inserting, after section [145](https://github.co
 
 <a id="DLM141460"></a>
 
-#### 53 New section [147A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) inserted
+#### 53 New section 147A inserted
 
 The principal Act is amended by inserting, after section [147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the following section:
 
@@ -1213,7 +1219,7 @@ The principal Act is amended by inserting, after section [147](https://github.co
 
 <a id="DLM141462"></a>
 
-#### 54 New sections [148 to 148B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 54 New sections 148 to 148B substituted
 
 The principal Act is amended by repealing section [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following sections:
 
@@ -1233,7 +1239,7 @@ The principal Act is amended by repealing section [148](https://github.com/joshm
 
 <a id="DLM141466"></a>
 
-#### 55 New section [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 55 New section 155 substituted
 
 The principal Act is amended by repealing section [155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following section:
 
@@ -1247,7 +1253,7 @@ The principal Act is amended by repealing section [155](https://github.com/joshm
 
 <a id="DLM141468"></a>
 
-#### 56 New section [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 56 New section 157 substituted
 
 The principal Act is amended by repealing sections [157 to 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following section:
 
@@ -1263,7 +1269,7 @@ The principal Act is amended by repealing sections [157 to 162](https://github.c
 
 <a id="DLM141470"></a>
 
-#### 57 New sections [164A to 164E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) inserted
+#### 57 New sections 164A to 164E inserted
 
 The principal Act is amended by inserting, after section [164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the following sections:
 
@@ -1342,7 +1348,7 @@ The principal Act is amended by inserting, after section [164](https://github.co
 
 <a id="DLM141476"></a>
 
-#### 58 New section [167A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) inserted
+#### 58 New section 167A inserted
 
 The principal Act is amended by inserting, after section [167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the following section:
 
@@ -1380,7 +1386,7 @@ The principal Act is amended by inserting, after section [167](https://github.co
 
 <a id="DLM141478"></a>
 
-#### 59 New section [205](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 59 New section 205 substituted
 
 The principal Act is amended by repealing section [205](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following section:
 
@@ -1411,7 +1417,7 @@ The principal Act is amended by repealing section [205](https://github.com/joshm
 
 (1) The heading of section [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act is amended by adding the words “**or charges**”.
 
-(2) Section [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act is amended by repealing subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following subsection:
+(2) Section [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act is amended by repealing subsection (1), and substituting the following subsection:
 
 > (1) Without limiting section 236, regulations made under this Act may specify—
 >
@@ -1424,7 +1430,7 @@ The principal Act is amended by repealing section [205](https://github.com/joshm
 > - (d) the circumstances in which the payment of the whole or any part of those fees or charges may be remitted or waived:
 > - (e) the manner in which the fees or charges are to be paid.
 
-(3) Section [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act is amended by repealing subsections [(5) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following subsection:
+(3) Section [235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act is amended by repealing subsections (5) to (7), and substituting the following subsection:
 
 > (5) Without limiting subsection (1), fees may be specified by regulations made under this Act having regard to the costs and expenses incurred by the department of State for the time being responsible for the administration of the Cadastral Survey Act 2002 in providing a national survey control system for—
 >
@@ -1433,7 +1439,7 @@ The principal Act is amended by repealing section [205](https://github.com/joshm
 
 <a id="DLM141481"></a>
 
-#### 61 New section [236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 61 New section 236 substituted
 
 The principal Act is amended by repealing section [236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following section:
 
@@ -1476,7 +1482,7 @@ The principal Act is amended by repealing section [236](https://github.com/joshm
 
 <a id="DLM141484"></a>
 
-#### 62 New sections [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [238](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 62 New sections 237 and 238 substituted
 
 The principal Act is amended by repealing sections [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [238](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following sections:
 
@@ -1508,7 +1514,7 @@ The principal Act is amended by repealing sections [237](https://github.com/josh
 
 <a id="DLM141487"></a>
 
-#### 63 New sections [239 to 240D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 63 New sections 239 to 240D substituted
 
 The principal Act is amended by repealing sections [239](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [240](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following sections:
 
@@ -1602,11 +1608,11 @@ The principal Act is amended by repealing sections [239](https://github.com/josh
 
 #### 66 Transitional provisions relating to easements
 
-(1) Despite the repeal of sections [90A to 90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act by section [43](#DLM141426), but subject to subsections [(2)](#DLM141498), [(3)](#DLM141498), and [(4)](#DLM141498), those sections of the principal Act (as they read immediately before the commencement of section [43](#DLM141426)) continue to apply to any easement certificate registered or executed before the commencement of this Act.
+(1) Despite the repeal of sections [90A to 90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act by section [43](#DLM141426), but subject to subsections (2), (3), and (4), those sections of the principal Act (as they read immediately before the commencement of section [43](#DLM141426)) continue to apply to any easement certificate registered or executed before the commencement of this Act.
 
 (2) Despite anything contained in sections [90A to 90D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act (as they read immediately before the commencement of section [43](#DLM141426)) or any other rule of law to the contrary, on the date of the coming into force of this section, any easement specified in an easement certificate registered under the former section [90A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that has not previously been created by registration of an instrument of disposition is deemed to have been created under this subsection as if an instrument of disposition of the land had been registered.
 
-(3) All covenants and conditions contained or implied in any easement certificate referred to in subsection [(2)](#DLM141498) apply to an easement created under subsection [(2)](#DLM141498) as if an instrument of disposition had created the easement.
+(3) All covenants and conditions contained or implied in any easement certificate referred to in subsection (2) apply to an easement created under subsection (2) as if an instrument of disposition had created the easement.
 
 (4) The provisions of section [90E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act (as substituted by section [43](#DLM141426)), so far as they are applicable, apply to any easement created under this section.
 
@@ -1677,7 +1683,7 @@ Omit the words “Land Transfer (Automation) Amendment Act 1998” and substitut
 
 ###### Section [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Repeal paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substitute:
+Repeal paragraph (b), and substitute:
 
 > - (b) create a computer register for the land and, if the land is not electronic transactions land, issue a certificate of title accordingly.
 
@@ -1697,7 +1703,7 @@ Insert, after the word “issued”, the words “or computer register created�
 
 ###### Section [27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Repeal paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and substitute:
+Repeal paragraph (b) and substitute:
 
 > - (b) create a computer register for the land and, if the land is not electronic transactions land, issue a certificate of title accordingly.
 
@@ -1725,7 +1731,7 @@ Insert, before the words “the name”, the words “, if appropriate,”.
 
 ###### Section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Omit from subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the words “Land Transfer (Automation) Amendment Act 1998” and substitute the words “Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002”.
+Omit from subsection (1) the words “Land Transfer (Automation) Amendment Act 1998” and substitute the words “Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002”.
 
 Add:
 
@@ -1746,7 +1752,7 @@ Add:
 
 ###### Section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Repeal subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and substitute:
+Repeal subsection (3) and substitute:
 
 > (3) If any instrument is returned as provided in subsection (1)(a), the Registrar may determine that either—
 >
@@ -1757,7 +1763,7 @@ Repeal subsection [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 ###### Section [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Add, as subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+Add, as subsection (2):
 
 > (2) Nothing in this section applies to electronic transactions land.
 
@@ -1771,7 +1777,7 @@ Omit the words “Land Transfer (Automation) Amendment Act 1998” and substitut
 
 ###### Section [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Add, as subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+Add, as subsection (2):
 
 > (2) The Registrar may cancel or correct any computer register and, if appropriate, create a new computer register in order to correct any error or supply any omission in any computer register.
 
@@ -1789,7 +1795,7 @@ Add:
 
 ###### Section [109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Add, as subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+Add, as subsection (2):
 
 > (2) This section does not apply if the land to which the estate or interest applies is electronic transactions land.
 
@@ -1811,7 +1817,7 @@ Omit the words “Land Transfer (Automation) Amendment Act 1998” and substitut
 
 ###### Section [152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Repeal subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and substitute:
+Repeal subsection (1) and substitute:
 
 > (1) The grantor of any revocable power of attorney that has been deposited with the Registrar may, by notice to the Registrar, revoke the power of attorney in whole or in part.
 
@@ -1837,7 +1843,7 @@ Repeal and substitute:
 
 ###### Section [167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Repeal subsection [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and substitute:
+Repeal subsection (5) and substitute:
 
 > (5) For the purposes of this Act, a plan is deemed to be deposited when the Registrar creates a record to that effect. The date of deposit is the date on which all requirements, statutory or otherwise, precedent or incidental to the deposit of the plan have been complied with to the satisfaction of the Registrar.
 
@@ -1907,7 +1913,7 @@ Insert, after the words “his records”, the words “or any computer register
 
 ###### Section [225(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Repeal paragraph [(ab)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and substitute:
+Repeal paragraph (ab)(i) and substitute:
 
 > - (i) the recording, lodgement, presentation, or registration of any information, instrument, matter or thing under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; or
 
@@ -1919,11 +1925,11 @@ Add the expression “; or” and add:
 
 ###### Section [226](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Omit from paragraphs [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the words “any former Land Transfer Act” and substitute in each case the words “the Land Transfer Acts”.
+Omit from paragraphs (a), (c), and (f) the words “any former Land Transfer Act” and substitute in each case the words “the Land Transfer Acts”.
 
-Omit from paragraphs [(fa)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [(fb)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the words “any information under the Land Transfer (Automation) Amendment Act 1998” and substitute in each case the words “any instrument or other document or information under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002”.
+Omit from paragraphs (fa) and (fb) the words “any information under the Land Transfer (Automation) Amendment Act 1998” and substitute in each case the words “any instrument or other document or information under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002”.
 
-Omit from paragraph [(fc)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the words “Land Transfer (Automation) Amendment Act 1998” and substitute the words “Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002”.
+Omit from paragraph (fc)(i) the words “Land Transfer (Automation) Amendment Act 1998” and substitute the words “Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002”.
 
 Add the expression “; or” and add:
 
@@ -2043,7 +2049,7 @@ Omit the words “by registered letter” and the words “through the post”.
 
 ###### Section [204](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
-Omit from subsection [(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the words “in Form Q in the Second Schedule to this Act” and substitute the words “under section 205”.
+Omit from subsection (1)(a) the words “in Form Q in the Second Schedule to this Act” and substitute the words “under section 205”.
 
 <a id="DLM141969"></a>
 
@@ -2059,13 +2065,13 @@ Repeal forms B to U.
 
 <details><summary>Amendment history</summary>
 
-- The item relating to section 139 was repealed, as from 17 May 2005, by section [17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) Land Transfer Amendment Act 2005 (2005 No 58).
+- The item relating to section 139 was repealed, as from 17 May 2005, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) of the Land Transfer Amendment Act 2005 (2005 No 58).
 
 </details>
 
 <a id="DLM141972"></a>
 
-## Schedule 3 Amendments to [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134)
+## Schedule 3 Amendments to Deeds Registration Act 1908
 
 s [65(3)](#DLM141497)
 
@@ -2227,6 +2233,8 @@ This is an eprint of the Land Transfer (Computer Registers and Electronic Lodgem
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): [section 248(1)](../2017/30-land-transfer-act-2017.md#DLM6731490)
 
 Land Transfer Amendment Act 2015 (2015 No 82): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md)
 
