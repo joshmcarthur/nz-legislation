@@ -9,17 +9,17 @@ assent: "1962-12-04"
 
 # Mining Tenures Registration Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/48-mining-tenures-registration-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/48/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/48-mining-tenures-registration-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/48/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 12 November 2018
 
 **Assent:** 5 December 1962
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -43,8 +43,6 @@ An Act to provide for the registration under the Land Transfer Act 1952 of resid
 
 **Director-General of Lands** means the Director-General of Lands constituted under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585)
 
-**District Land Registrar** means the District Land Registrar for the land registration district within which any land to be dealt with or affected is situated
-
 **licence** means—
 
 - (a) a business site licence or residence site licence in respect of land in a mining district granted under the Mining Act 1926 or any former Mining Act, or under subsection (4) of [section 55](../1948/64-land-act-1948.md#DLM251712) of the Land Act 1948 or the corresponding provisions of any former Land Act, and registered in the office of the Mining Registrar:
@@ -64,7 +62,7 @@ Subject to the provisions of this Act, expressions which are defined in the Mini
 (4) The provisions of this Act shall apply with respect to every licence granted after the commencement of this Act pursuant to—
 
 - (a) subsection (1) of section 6 of the Mining Amendment Act 1953; or
-- (b) subsection (6) of section 6 of the Mining Amendment Act 1953 or subsection (2) of section 2 of the Mining Amendment Act 1961 in renewal of a licence that has not been brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act,—
+- (b) subsection (6) of section 6 of the Mining Amendment Act 1953 or subsection (2) of section 2 of the Mining Amendment Act 1961 in renewal of a licence that has not been brought under [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act,—
 
 as if the licence or renewal licence, as the case may be, had been registered in the office of the Mining Registrar at the commencement of this Act.
 
@@ -74,8 +72,10 @@ as if the licence or renewal licence, as the case may be, had been registered in
 
 - Section 2(1) **Commissioner of Crown Lands** or **Commissioner**: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **Director-General of Lands**: inserted, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) **Land Settlement Board**: repealed, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) **territorial authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(4)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -133,7 +133,7 @@ provided that the term of every renewal to which the licensee is entitled under 
 
 (6) Without limiting the powers of the Warden to make any order under subsection (2), the Warden may under that subsection grant a new licence to any person occupying the whole or part of the land comprised in an existing licence, if he is satisfied that—
 
-- (a) the occupier would, if the land were freehold land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), be entitled if application were made under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) to an order vesting in him the whole or part of the land; or
+- (a) the occupier would, if the land were freehold land subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be entitled if application were made under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) to an order vesting in him the whole or part of the land; or
 - (b) the occupier had been in possession of the land comprised in the licence, or part of that land, as the case may be, for a period of not less than 12 years and that his possession had been adverse to the title of the registered licensee; or
 - (c) it is just and equitable on any ground whatsoever that a licence be granted to the occupier of the whole or part of the land.
 
@@ -153,6 +153,7 @@ provided that the term of every renewal to which the licensee is entitled under 
 
 <details><summary>Amendment history</summary>
 
+- Section 4(6)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 4(11): amended, on 1 April 1978, by section 23 of the Ministry of Energy Act 1977 (1977 No 33).
 
 </details>
@@ -169,7 +170,13 @@ provided that the term of every renewal to which the licensee is entitled under 
 
 (4) For the purposes of this section, the Chief Surveyor may, by notice in writing served on the licensee, call upon him to produce for inspection by the Chief Surveyor any plan, search notes, or other document in his possession or under his control evidencing or tending to evidence in any manner the description, boundaries, extent, or position of the land comprised in the licence.
 
-(5) Subject to the provisions of [sections 10](#DLM340326) and [22](#DLM340353), the description and diagram of the land comprised in any licence as certified by the Chief Surveyor under this section shall for the purposes of this Act and the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) be deemed to be the correct description of the land for which the licence was granted.
+(5) Subject to the provisions of [sections 10](#DLM340326) and [22](#DLM340353), the description and diagram of the land comprised in any licence as certified by the Chief Surveyor under this section shall for the purposes of this Act and the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) be deemed to be the correct description of the land for which the licence was granted.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM340319"></a>
 
@@ -250,38 +257,57 @@ Any person aggrieved by a decision of the Warden under [section 4](#DLM340316) o
 
 #### 9 Mining Registrar to forward licences, etc, to District Land Registrar
 
-(1) Where a certificate in the form in [Schedule 1](#DLM340361) has been issued in respect of any licence under [section 3](#DLM340315), the Mining Registrar shall forward to the District Land Registrar—
+(1) Where a certificate in the form in [Schedule 1](#DLM340361) has been issued in respect of any licence under [section 3](#DLM340315), the Mining Registrar shall forward to the Registrar-General of Land—
 
 - (a) the licence or, as the case may require, the duplicate original or certified copy thereof filed in the office of the Mining Registrar; and
 - (b) the certificate in the form in [Schedule 1](#DLM340361) issued in respect of the licence; and
 - (c) all original instruments, duplicate original instruments, or certified copies of instruments held in the office of the Mining Registrar pursuant to the Mining Act 1926 or any former Mining Act, being current transfers or transmissions or leases or mortgages or encumbrances or other dispositions of or dealings with the licence or any interest therein or any part thereof:
 
-provided that, where any such document is also a grant of a mining privilege that is not a licence within the meaning of this Act or is also a disposition of or dealing with any such mining privilege, the Mining Registrar, instead of forwarding to the District Land Registrar the document filed in the office of the Mining Registrar, shall forward a copy thereof certified by him to be a true copy.
+provided that, where any such document is also a grant of a mining privilege that is not a licence within the meaning of this Act or is also a disposition of or dealing with any such mining privilege, the Mining Registrar, instead of forwarding to the Registrar-General of Land the document filed in the office of the Mining Registrar, shall forward a copy thereof certified by him to be a true copy.
 
-(2) Where the Mining Registrar has, under the provisions of subsection (1), forwarded to the District Land Registrar any original licence or duplicate original licence or certified copy of a licence,—
+(2) Where the Mining Registrar has, under the provisions of subsection (1), forwarded to the Registrar-General of Land any original licence or duplicate original licence or certified copy of a licence,—
 
 - (a) he shall give to the licensee written notice thereof and of the provisions of [sections 15](#DLM340333) and [16](#DLM340339), and also, in the case of a licence comprising any unalienated Crown land (not being Maori ceded land), of [section 18](#DLM340343); and
 - (b) he shall give written notice thereof to the Commissioner of Crown Lands and to every person having any estate or interest in the land comprised in the licence that is evidenced by the licence or by any memorial endorsed thereon.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM340326"></a>
 
 #### 10 Registration of licences under Land Transfer Act
 
-(1) Notwithstanding anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar shall, without fee, register under that Act every licence forwarded to him by the Mining Registrar under the provisions of [section 9](#DLM340325) by constituting as a folium in the register book the original or duplicate original or certified copy thereof, as the case may be, so forwarded to him.
+(1) Despite anything in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must, without fee, issue a record of title under that Act for every licence forwarded to him or her by the Mining Registrar under the provisions of [section 9](#DLM340325).
 
-(2) Every licence brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act shall continue to be subject to all registered encumbrances, liens, and other interests subsisting at the date when the licence is brought under that Act, and shall continue to be entitled to the benefit of all interests to which the licence was entitled at that date; and all such encumbrances, liens, and other interests shall be preserved in the order of their existing priority, and shall thereafter, notwithstanding variation in form, be dealt with as if the same or corresponding interests had been originally created under the Land Transfer Act 1952; and every dealing therewith shall imply all powers, conditions, and covenants incidental to dealings in the like form with land under the Land Transfer Act 1952.
+(2) Every licence brought under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act shall continue to be subject to all registered encumbrances, liens, and other interests subsisting at the date when the licence is brought under that Act, and shall continue to be entitled to the benefit of all interests to which the licence was entitled at that date; and all such encumbrances, liens, and other interests shall be preserved in the order of their existing priority, and shall thereafter, notwithstanding variation in form, be dealt with as if the same or corresponding interests had been originally created under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and every dealing therewith shall imply all powers, conditions, and covenants incidental to dealings in the like form with land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(3) Where any licence has been brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, all dealings with or transmissions of the licence shall be made in a form acceptable for registration under the Land Transfer Act 1952, and shall in all respects be subject thereto:
+(3) Where any licence has been brought under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act, all dealings with or transmissions of the licence shall be made in a form acceptable for registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and shall in all respects be subject thereto:
 
-provided that any instrument (being a dealing with or transmission of any such licence) that might have been registered in the office of the Mining Registrar under the provisions of the Mining Act 1926 and the regulations thereunder if this Act had not been passed may, if the instrument bears date before, or within 6 months after, the date on which the licence is brought under the Land Transfer Act 1952 pursuant to this Act, be registered under the Land Transfer Act 1952, notwithstanding that it is not an instrument in one of the forms prescribed by the last-mentioned Act.
+provided that any instrument (being a dealing with or transmission of any such licence) that might have been registered in the office of the Mining Registrar under the provisions of the Mining Act 1926 and the regulations thereunder if this Act had not been passed may, if the instrument bears date before, or within 6 months after, the date on which the licence is brought under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act, be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), notwithstanding that it is not an instrument in one of the forms prescribed by the last-mentioned Act.
 
-(4) Where the District Land Registrar has constituted any licence a folium of the register book, he may, if the land is not properly defined by survey or cannot for any other reason be fully described, endorse on the licence the words “Limited as to parcels”.
+(4) If the Registrar-General of Land has created a record of title for a licence of land that is not properly defined by survey or cannot for any other reason be fully described, the Registrar-General may record in the record of title that the title is qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
 
-(5) Where a licence is endorsed as provided in subsection (4), the licence shall be limited as to parcels, and the provisions of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, as far as they are applicable and with the necessary modifications, shall apply to the licence as if it were a certificate of title limited as to parcels issued under that Part.
+(5) *\[Repealed\]*
 
-(6) No person claiming any estate or interest in any licence by virtue of any instrument that might have been registered against that licence under the Mining Act 1926 or any former Mining Act shall have any claim or action against the Crown by reason of the deprivation of that estate or interest consequent upon the bringing of that licence under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, unless that instrument had been so registered or unless the Mining Registrar has been served personally with notice in writing of the estate or interest claimed, or has had actual personal knowledge thereof, and has omitted to recognise the same.
+(6) No person claiming any estate or interest in any licence by virtue of any instrument that might have been registered against that licence under the Mining Act 1926 or any former Mining Act shall have any claim or action against the Crown by reason of the deprivation of that estate or interest consequent upon the bringing of that licence under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act, unless that instrument had been so registered or unless the Mining Registrar has been served personally with notice in writing of the estate or interest claimed, or has had actual personal knowledge thereof, and has omitted to recognise the same.
 
-(7) Subject to the provisions of this Act, the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), as far as they are applicable and with the necessary modifications, shall apply with respect to any licence brought under that Act as if the licence were a lease of land subject to that Act.
+(7) Subject to the provisions of this Act, the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), as far as they are applicable and with the necessary modifications, shall apply with respect to any licence brought under that Act as if the licence were a lease of land subject to that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(5): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM340327"></a>
 
@@ -289,26 +315,35 @@ provided that any instrument (being a dealing with or transmission of any such l
 
 Where after the commencement of this Act new licences are issued under the provisions of section 4 of the Mining Amendment Act 1941 on a subdivision of the land comprised in any licence, then—
 
-- (a) in any case where at the time of the issue of the new licences the original licence had not been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act,—
+- (a) in any case where at the time of the issue of the new licences the original licence had not been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act,—
   - (i) the provisions of this Act shall apply with respect to the new licences as if they had been registered in the office of the Mining Registrar at the commencement of this Act; and
   - (ii) subject to the provisions of [section 5](#DLM340318), the Mining Registrar shall, without further inquiry, issue in respect of each of the new licences a certificate in the form in [Schedule 1](#DLM340361):
-- (b) in any case where at the time of the issue of the new licences the original licence had been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, the new licences shall be registered under the Land Transfer Act 1952, and section 4 of the Mining Amendment Act 1941 shall apply as if the reference in subsection (7) to the Mining Registrar were a reference to the District Land Registrar.
+- (b) in any case where at the time of the issue of the new licences the original licence had been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act, the new licences shall be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and section 4 of the Mining Amendment Act 1941 shall apply as if the reference in subsection (7) to the Mining Registrar were a reference to the Registrar-General of Land.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 11(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM340328"></a>
 
 #### 12 Renewal of licences
 
-(1) Notwithstanding anything in the Mining Act 1926, where any residence site licence or business site licence is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act,—
+(1) Notwithstanding anything in the Mining Act 1926, where any residence site licence or business site licence is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act,—
 
 - (a) the licensee shall be entitled, on making application therefor in accordance with the provisions of section 176 of the Mining Act 1926, to a renewal or to a further renewal, as the case may be, of the licence for the same term as the term of the licence being renewed, subject, in the case of a licence granted under the provisions of subsection (2) of [section 4](#DLM340316), to the provisions of subsection (3) of that section and, in the case of a licence granted under the provisions of subsection (2) of [section 7](#DLM340321), to the provisions of that subsection:
 - (b) the licence may be renewed in accordance with the provisions of the Mining Act 1926 or by a memorandum of renewal in the form and in the manner prescribed by regulations made under this Act:
 - (c) the consent of the Minister of Energy shall not be required to any such renewal.
 
-(2) On the registration with the District Land Registrar of any memorandum of renewal under subsection (1), the licence shall be deemed to have been renewed in the same way as if a new licence for the term and subject to the conditions set out in the memorandum of renewal had been duly executed and registered, and shall continue to be subject to the same encumbrances, liens, and other interests to which the licence was subject immediately before the registration of the memorandum of renewal.
+(2) On the registration with the Registrar-General of Land of any memorandum of renewal under subsection (1), the licence shall be deemed to have been renewed in the same way as if a new licence for the term and subject to the conditions set out in the memorandum of renewal had been duly executed and registered, and shall continue to be subject to the same encumbrances, liens, and other interests to which the licence was subject immediately before the registration of the memorandum of renewal.
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 12(1)(c): amended, on 1 April 1978, by section 23 of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 12(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -316,13 +351,14 @@ Where after the commencement of this Act new licences are issued under the provi
 
 #### 13 Director-General of Lands to exercise powers of Warden and Mining Registrar where licence registered under Land Transfer Act
 
-(1) Notwithstanding anything in the Mining Act 1926, but subject to the provisions of this Act, the Director-General of Lands shall exercise with respect to licences brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act all the powers of the Warden or the Mining Registrar conferred by the Mining Act 1926, as if references in the Mining Act 1926 to the Warden or the Mining Registrar were references to the Director-General of Lands.
+(1) Notwithstanding anything in the Mining Act 1926, but subject to the provisions of this Act, the Director-General of Lands shall exercise with respect to licences brought under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act all the powers of the Warden or the Mining Registrar conferred by the Mining Act 1926, as if references in the Mining Act 1926 to the Warden or the Mining Registrar were references to the Director-General of Lands.
 
 (2) The provisions of [section 15](../1948/64-land-act-1948.md#DLM251161) of the Land Act 1948 (which authorises the Director-General of Lands to delegate its powers) shall apply with respect to any powers conferred on the Director-General under subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 13 heading: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 13(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 13(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 13(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 13(2): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
@@ -333,15 +369,17 @@ Where after the commencement of this Act new licences are issued under the provi
 
 #### 14 Application of certain provisions of Mining Act 1926 and Land Act 1948 to licences registered under Land Transfer Act
 
-(1) Where any licence of unalienated Crown land (not being Maori ceded land) has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act,—
+(1) Where any licence of unalienated Crown land (not being Maori ceded land) has been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act,—
 
 - (a) the provisions of the Mining Act 1926 and its amendments which are specified in [Schedule 2](#DLM340364) shall not apply with respect to that licence:
 - (b) the provisions of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) which are specified in [Schedule 3](#DLM340366) shall, as far as they are applicable and with the necessary modifications, apply with respect to that licence as if it were a renewable lease under the Land Act 1948.
 
-(2) Where any licence of Maori land (including Maori ceded land) or private General land has been brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, the provisions of the Mining Act 1926 and its amendments which are specified in [Schedule 4](#DLM340368) shall not apply with respect to that licence.
+(2) Where any licence of Maori land (including Maori ceded land) or private General land has been brought under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act, the provisions of the Mining Act 1926 and its amendments which are specified in [Schedule 4](#DLM340368) shall not apply with respect to that licence.
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 14(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 14(2): amended, on 10 October 1975, pursuant to [section 16(2)](../1975/135-maori-purposes-act-1975.md#DLM437772) of the Maori Purposes Act 1975 (1975 No 135).
 
 </details>
@@ -350,20 +388,21 @@ Where after the commencement of this Act new licences are issued under the provi
 
 #### 15 Rent, etc, under licences to be paid to Land Information New Zealand
 
-(1) Subject to the provisions of subsection (2), as from the date when any licence is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, all rent, licence fees, and other money (not being registration fees) which if this Act had not been passed would have been payable by the licensee to the Mining Registrar or to the Receiver of Gold Revenue in respect of the licence shall be payable to Land Information New Zealand at the Principal Land Office for the land district in which the land is situated, and shall be paid into a Crown Bank Account to the credit of a Crown Bank Account:
+(1) Subject to the provisions of subsection (2), as from the date when any licence is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act, all rent, licence fees, and other money (not being registration fees) which if this Act had not been passed would have been payable by the licensee to the Mining Registrar or to the Receiver of Gold Revenue in respect of the licence shall be payable to Land Information New Zealand, and shall be paid into a Crown Bank Account to the credit of a Crown Bank Account:
 
 provided that the provisions of the Mining Act 1926 shall continue to apply, as if this Act had not been passed, with respect to all rent, licence fees, and other money which became due in respect of the licence before the date when it was so registered, and all such rent, licence fees, and other money shall be paid to the Mining Registrar or to the Receiver of Gold Revenue, as the case may require, and shall be disbursed by him accordingly under the provisions of the Mining Act 1926.
 
 (2) Where any money paid to Land Information New Zealand is in respect of a licence of land other than unalienated Crown land or of any Maori ceded land, that money shall be paid into a deposit account, and, after deducting therefrom such amount as the Minister of Finance from time to time approves for the expenses incidental to the collection thereof, shall be paid by the Department,—
 
 - (a) in the case of land other than Maori land, to the person lawfully entitled to the land from which the revenues accrue by virtue of the payment:
-- (b) in the case of Maori land (including Maori ceded land) to the Māori Trustee for distribution to the persons entitled to receive the same, and the provisions of [section 45](../1953/95-maori-trustee-act-1953.md#DLM282933) of the Maori Trustee Act 1953 shall thereupon apply to the same.
+- (b) in the case of Maori land (including Maori ceded land) to the Māori Trustee for distribution to the persons entitled to receive the same, and the provisions of section 45 of the Maori Trustee Act 1953 shall thereupon apply to the same.
 
 (3) All amounts deducted under the provisions of this section in respect of expenses incidental to the collection of the money shall be paid into a Crown Bank Account to the credit of a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
 - Section 15 heading: amended, on 1 July 1996, pursuant to section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 15(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 15(1): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 15(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 15(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
@@ -376,19 +415,26 @@ provided that the provisions of the Mining Act 1926 shall continue to apply, as 
 
 #### 16 Notice to be given to Commissioner of Crown Lands of transfer of licence
 
-Any licensee who transfers to any other person any licence that has been brought under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act shall forthwith notify the Commissioner of Crown Lands in writing of the full name and address of the transferee, and no such transfer shall be registered by the District Land Registrar unless and until he is satisfied that the notice has been given to the Commissioner, and the former licensee shall continue to be liable under the licence until that notice has been given to the Commissioner.
+Any licensee who transfers to any other person any licence that has been brought under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act shall forthwith notify the Commissioner of Crown Lands in writing of the full name and address of the transferee, and no such transfer shall be registered by the Registrar-General of Land unless and until he is satisfied that the notice has been given to the Commissioner, and the former licensee shall continue to be liable under the licence until that notice has been given to the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM340340"></a>
 
 #### 17 Payments to territorial authorities
 
-(1) Where the Minister of Finance is satisfied that, because of the registration of any licences under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, any territorial authority has suffered an undue loss of the revenue which it would otherwise have received under the provisions of section 447 of the Mining Act 1926, there shall from time to time be paid to the territorial authority out of a Crown Bank Account, from money in that account appropriated by Parliament, such sums as the Minister of Finance determines.
+(1) Where the Minister of Finance is satisfied that, because of the registration of any licences under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act, any territorial authority has suffered an undue loss of the revenue which it would otherwise have received under the provisions of section 447 of the Mining Act 1926, there shall from time to time be paid to the territorial authority out of a Crown Bank Account, from money in that account appropriated by Parliament, such sums as the Minister of Finance determines.
 
 (2) Money paid to a territorial authority under this section shall be deemed to be goldfields revenue for the purposes of any enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 17 heading: amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 17(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 17(1): amended, on 25 January 2005, pursuant to [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167) of the Public Finance Act 1989 (1989 No 44).
 - Section 17(1): amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 17(2): amended, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
@@ -399,7 +445,7 @@ Any licensee who transfers to any other person any licence that has been brought
 
 #### 18 Licensees of Crown land may acquire fee simple
 
-(1) Subject to the provisions of [sections 21](#DLM340352) and [23](#DLM340354), the licensee under a licence that includes any unalienated Crown land (not being Maori ceded land) and is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act (not being a licence of land that is subject to the [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550)) who has paid all rent, licence fees, and other money for the time being payable in respect of his licence may at any time during the currency of that licence acquire the fee simple of any unalienated Crown land (not being Maori ceded land) described in the licence in accordance with the provisions of this section.
+(1) Subject to the provisions of [sections 21](#DLM340352) and [23](#DLM340354), the licensee under a licence that includes any unalienated Crown land (not being Maori ceded land) and is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act (not being a licence of land that is subject to the [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550)) who has paid all rent, licence fees, and other money for the time being payable in respect of his licence may at any time during the currency of that licence acquire the fee simple of any unalienated Crown land (not being Maori ceded land) described in the licence in accordance with the provisions of this section.
 
 (2) Subject to subsection (2A), the purchase price of the land shall be as follows:
 
@@ -426,14 +472,15 @@ Any licensee who transfers to any other person any licence that has been brought
 
 (6) The delivery of that notice shall constitute a contract between the licensee and the Crown for the purchase and sale of the land.
 
-(7) The licensee shall pay to the Commissioner of Crown Lands the purchase price, together with all rent, licence fees, and other money payable under the licence accrued to the date of receipt of that payment by the Commissioner and the fees payable under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) in respect of the issue of the certificate of title, and upon those payments being made in full the purchase shall be deemed to have been completed, and the licensee shall be entitled to a certificate of title in respect of the land.
+(7) The licensee shall pay to the Commissioner of Crown Lands the purchase price, together with all rent, licence fees, and other money payable under the licence accrued to the date of receipt of that payment by the Commissioner and the fees payable under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) in respect of the issue of the record of title, and upon those payments being made in full the purchase shall be deemed to have been completed, and the licensee shall be entitled to a record of title in respect of the land.
 
-(8) Where under this section the licensee acquires the fee simple of any unalienated Crown land comprised in a licence, then, as from the date of the issue of a certificate of title for that land, the licence shall be deemed to be cancelled in respect of that land.
+(8) Where under this section the licensee acquires the fee simple of any unalienated Crown land comprised in a licence, then, as from the date of the issue of a record of title for that land, the licence shall be deemed to be cancelled in respect of that land.
 
 (9) The Te Aroha Crown Leases Act 1920 is hereby repealed.
 
 <details><summary>Amendment history</summary>
 
+- Section 18(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(2): amended, on 7 October 1983, by section 2(1) of the Mining Tenures Registration Amendment Act 1983 (1983 No 26).
 - Section 18(2)(b): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 18(2A): inserted, on 7 October 1983, by section 2(2) of the Mining Tenures Registration Amendment Act 1983 (1983 No 26).
@@ -443,6 +490,8 @@ Any licensee who transfers to any other person any licence that has been brought
 - Section 18(4): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 18(4): amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 18(4): amended, on 23 December 1977, pursuant to [section 6(7A)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
+- Section 18(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -450,9 +499,15 @@ Any licensee who transfers to any other person any licence that has been brought
 
 #### 19 Residence site used as a business site to be treated as a business site
 
-(1) Where the land comprised in any residence site licence registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act has for a continuous period of 3 months at any time after the passing of this Act, or for a continuous period of 3 months during the period of 6 months immediately before the passing of this Act, been used as a business site, the licence shall for the purposes of this Act be deemed to be a business site licence, and the licence fees payable in respect of the licence and any renewal thereof and the purchase price payable on the acquisition of the fee simple of any of the land comprised in the licence shall be calculated as if the site were a business site.
+(1) Where the land comprised in any residence site licence registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act has for a continuous period of 3 months at any time after the passing of this Act, or for a continuous period of 3 months during the period of 6 months immediately before the passing of this Act, been used as a business site, the licence shall for the purposes of this Act be deemed to be a business site licence, and the licence fees payable in respect of the licence and any renewal thereof and the purchase price payable on the acquisition of the fee simple of any of the land comprised in the licence shall be calculated as if the site were a business site.
 
 (2) Where any land comprised in a residence site licence is used principally for farming, agricultural, or horticultural purposes, the land shall be deemed for the purposes of this section not to be used as a business site.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM340349"></a>
 
@@ -506,14 +561,26 @@ the licensee or proprietor of the residence area grant shall not be entitled und
 
 <a id="DLM340353"></a>
 
-#### 22 Issue of certificate of title or renewable lease limited as to parcels
+#### 22 Issue of record of title or renewable lease limited as to parcels
 
 (1) Where under the provisions of this Act the licensee under any licence of unalienated Crown land or the proprietor of a residence area grant acquires the fee simple, or the proprietor of a residence area grant acquires a renewable lease, of the whole or part of the land comprised in the licence or grant, and the land is not properly defined by survey or cannot for any other reason be fully described, then—
 
-- (a) where the fee simple is so acquired, the District Land Registrar may issue to the licensee or to the proprietor of the grant, as the case may be, a certificate of title limited as to parcels, and thereupon the provisions of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, as far as they are applicable and with the necessary modifications, shall apply as if it were a certificate of title limited as to parcels issued under that Part of that Act:
-- (b) where a renewable lease is so acquired, the District Land Registrar may accept the lease for registration, but in such a case he shall endorse on the registered copy of the lease and on the outstanding copy thereof the words “Limited as to parcels”, and thereupon the provisions of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, as far as they are applicable and with the necessary modifications, shall apply to the lease as if it were a certificate of title limited as to parcels issued under that Part of that Act.
+- (a) if the fee simple is so acquired, the Registrar-General of Land may issue to the licensee or to the proprietor of the grant, as the case may be, a record of title for the land that is qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017:
+- (b) if a renewable lease is so acquired, the Registrar-General of Land may accept the lease for registration but must issue a record of title for the lease that is qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
 
-(2) Nothing in subsection (1B) of [section 82](../1948/64-land-act-1948.md#DLM252109) of the Land Act 1948 (as inserted by section 5 of the Land Amendment Act 1954) shall apply with respect to any lease that is limited as to parcels under paragraph (b) of subsection (1) of this section.
+(2) [Section 19](../2017/30-land-transfer-act-2017.md#DLM6731129) of the Land Transfer Act 2017 does not apply to a qualified record of title issued for a renewable lease (meaning that the qualification cannot be removed).
+
+(3) [Section 201](../2017/30-land-transfer-act-2017.md#DLM6731397) of the Land Transfer Act 2017 does not apply to a limited record of title issued for a renewable lease (meaning that the limitation cannot be removed).
+
+<details><summary>Amendment history</summary>
+
+- Section 22 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 22(1)(a): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 22(1)(b): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 22(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 22(3): inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM340354"></a>
 
@@ -538,11 +605,18 @@ Where under the provisions of this Act the licensee under any licence of unalien
 
 <a id="DLM340358"></a>
 
-#### 25 District Land Registrar may enter memorial of licence on certificate of title
+#### 25 Registrar-General of Land may enter memorial of licence on record of title
 
-Where the District Land Registrar has notice that the land included in a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is subject to a licence that is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to this Act, he may, without payment of any fee, enter on the certificate of title a memorial of the existence of the licence:
+Where the Registrar-General of Land has notice that the land included in a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) is subject to a licence that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) pursuant to this Act, he may, without payment of any fee, enter on the record of title a memorial of the existence of the licence:
 
 provided that the failure to enter such a memorial shall not affect the validity of the licence.
+
+<details><summary>Amendment history</summary>
+
+- Section 25 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 25: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM340359"></a>
 
@@ -584,20 +658,33 @@ Rent, licence fees, or other money payable annually under the licence:
 
 Date to which paid:
 
-**To** the District Land Registrar at \[*specify*\]
+**To** the Registrar-General of Land
 
-- (1) I hereby certify that due inquiry has been made with respect to the above-mentioned licence as required by [section 3](#DLM340315) of the Mining Tenures Registration Act 1962, and the licence is in order for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (1) I hereby certify that due inquiry has been made with respect to the above-mentioned licence as required by [section 3](#DLM340315) of the Mining Tenures Registration Act 1962, and the licence is in order for registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 - (2) Forwarded herewith are the following instruments held in this registry, being current dispositions of or dealings with the licence or any interest therein or any part thereof:
 
   \[*Set out details, giving registered number in each case*\]
 
 Date:<br>Signature:<br>(Mining Registrar)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 1 clause 1: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM340364"></a>
 
-## Schedule 2 Provisions of Mining Act 1926 and its amendments that do not apply to licences of unalienated Crown land (not being Maori ceded land) registered under Land Transfer Act 1952
+## Schedule 2 Provisions of Mining Act 1926 and its amendments that do not apply to licences of unalienated Crown land (not being Maori ceded land) registered under Land Transfer Act 2017
 
 [s 14(1)(a)](#DLM340332)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 | **Number of section** | **Subject matter** |
 | --- | --- |
@@ -633,9 +720,15 @@ Date:<br>Signature:<br>(Mining Registrar)
 
 <a id="DLM340366"></a>
 
-## Schedule 3 Provisions of Land Act 1948 that apply to licences of unalienated Crown land (not being Maori ceded land) registered under the Land Transfer Act 1952
+## Schedule 3 Provisions of Land Act 1948 that apply to licences of unalienated Crown land (not being Maori ceded land) registered under the Land Transfer Act 2017
 
 [s 14(1)(b)](#DLM340332)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 | **Number of section** | **Subject matter** |
 | --- | --- |
@@ -654,10 +747,11 @@ Date:<br>Signature:<br>(Mining Registrar)
 | 149 | Reoffering of land after forfeiture |
 | 150 | Improvements to be purchased by incoming lessee or licensee |
 | 151 | Provision where land not again opened for acquisition |
-| 171(1) (2) | Issue of certificate of title where fee simple of several leases acquired; and amalgamation of leases |
+| 171(1) (2) | Issue of record of title where fee simple of several leases acquired; and amalgamation of leases |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 3: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Schedule 3: amended, on 1 April 1987, pursuant to [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Schedule 3: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -666,12 +760,13 @@ Date:<br>Signature:<br>(Mining Registrar)
 
 <a id="DLM340368"></a>
 
-## Schedule 4 Provisions of Mining Act 1926 that do not apply to licences of Maori land (including Maori ceded land) or private General land registered under Land Transfer Act 1952
+## Schedule 4 Provisions of Mining Act 1926 that do not apply to licences of Maori land (including Maori ceded land) or private General land registered under Land Transfer Act 2017
 
 [s 14(2)](#DLM340332)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 4 heading: amended, on 10 October 1975, pursuant to [section 16(2)](../1975/135-maori-purposes-act-1975.md#DLM437772) of the Maori Purposes Act 1975 (1975 No 135).
 
 </details>
@@ -688,50 +783,23 @@ Date:<br>Signature:<br>(Mining Registrar)
 | 336–339 | Jurisdiction of Warden's Court |
 | 353 | Supplementary powers of the court |
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Mining Tenures Registration Act 1962. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mining Tenures Registration Act 1962 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
