@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 8 November 1974
 
@@ -10796,11 +10796,12 @@ and thereupon the respondent shall have the right to pay that amount by instalme
 
 #### 327A Building-line restrictions
 
-Where a building-line restriction has been imposed under this Act or any former enactment, and the council subsequently determines that the building-line restriction be cancelled, the council shall send notice of cancellation to the District Land Registrar or Registrar of Deeds, as the case may require, who shall amend his or her records accordingly.
+Where a building-line restriction has been imposed under this Act or any former enactment, and the council subsequently determines that the building-line restriction be cancelled, the council shall send notice of cancellation to the Registrar-General of Land or Registrar of Deeds, as the case may require, who shall amend his or her records accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 327A: inserted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 327A: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -11326,14 +11327,14 @@ provided also that, in exercising the powers conferred by this subsection in rel
 
 (1A) To avoid doubt, this section does not apply to the common marine and coastal area within the meaning of the [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102).
 
-(2) Where the council pursuant to subsection (1)(a)(i) sells the land to the owner or owners of any adjoining land, it may require, notwithstanding the provisions of any other enactment, the amalgamation of that land with the adjoining land under 1 certificate of title. The District Land Registrar may, if he thinks fit, dispense with any survey that would otherwise be required for the purposes of the issue of a certificate of title under this section, and may issue a certificate of title limited as to parcels.
+(2) If the council pursuant to subsection (1)(a)(i) sells the land to the owner or owners of any adjoining land, it may require, despite the provisions of any other enactment, the amalgamation of that land with the adjoining land under 1 record of title. The Registrar-General of Land may, if he or she thinks fit, dispense with any survey that would otherwise be required for the purposes of the issue of a record of title under this section, and may issue a record of title qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
 
-(2A) Where the council acting under subsection (2) requires the amalgamation of the land sold with the adjoining land under 1 certificate of title—
+(2A) Where the council acting under subsection (2) requires the amalgamation of the land sold with the adjoining land under 1 record of title—
 
-- (a) the separate parcels of land included in the 1 certificate of title by virtue of that requirement shall not be capable of being disposed of individually or of again being held under separate certificates of title, except with the consent of the council:
+- (a) the separate parcels of land included in the 1 record of title by virtue of that requirement shall not be capable of being disposed of individually or of again being held under separate records of title, except with the consent of the council:
 - (b) where that adjoining land is already subject to a registered instrument under which a power to sell, a right of renewal, or a right or obligation is lawfully conferred or imposed, the land sold shall be deemed to be and always have been part of the land that is subject to that instrument, and all rights and obligations in respect of, and encumbrances on that adjoining land shall be deemed also to be rights and obligations in respect of, or encumbrances on, that land sold.
 
-(2B) On the issue of a certificate of title to the land referred to in subsection (2A), the District Land Registrar shall enter on the certificate of title a memorandum that the land to which it relates is subject to paragraph (a) of that subsection, and, if the circumstances so require, that it is subject to paragraph (b) of that subsection.
+(2B) On the issue of a record of title to the land referred to in subsection (2A), the Registrar-General of Land shall enter on the record of title a memorandum that the land to which it relates is subject to paragraph (a) of that subsection, and, if the circumstances so require, that it is subject to paragraph (b) of that subsection.
 
 (3) Where any road or any part of a road along the mark of mean high water springs of the sea, or along the bank of any river with an average width of 3 metres or more, or the margin of any lake with an area of 8 hectares or more is stopped, there shall become vested in the council as an esplanade reserve (as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991) for the purposes specified in [section 229](../1991/69-resource-management-act-1991.md#DLM237253) of the Resource Management Act 1991—
 
@@ -11344,7 +11345,7 @@ whichever is the lesser.
 
 (4) The obligation under subsection (3) to set aside a strip of land not less than 20 metres in width as an esplanade reserve is subject to any rule included in a district plan under [section 77](../1991/69-resource-management-act-1991.md#DLM233695) of the Resource Management Act 1991.
 
-(5) On the issue of any certificate of title for land which has become vested in the council as an esplanade reserve under subsection (3), the District Land Registrar shall enter thereon a memorandum that the land is subject to that subsection.
+(5) On the issue of any record of title for land which has become vested in the council as an esplanade reserve under subsection (3), the Registrar-General of Land shall enter thereon a memorandum that the land is subject to that subsection.
 
 (6) *\[Repealed\]*
 
@@ -11355,11 +11356,16 @@ whichever is the lesser.
 - Section 345: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 345(1)(a): amended, on 7 July 2004, by [section 11](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM303997) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 345(1A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 345(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 345(2A): inserted, on 14 January 1983, by section 22 of the Local Government Amendment Act (No 2) 1982 (1982 No 166).
+- Section 345(2A): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 345(2A)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 345(2B): inserted, on 14 January 1983, by section 22 of the Local Government Amendment Act (No 2) 1982 (1982 No 166).
+- Section 345(2B): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 345(3): replaced, on 7 July 1993, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 345(4): replaced, on 7 July 1993, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 345(5): replaced, on 7 July 1993, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 345(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 345(6): repealed, on 7 July 1993, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -11433,7 +11439,7 @@ The following provisions shall apply in respect of the declaration under [sectio
   - (iv) the boundaries of all other types (if any) of legal access (whether roads, private roads, private ways, rights of way, or any other types whatsoever) connecting the road or part thereof to any other parcel of land:
   - (v) the title references to every parcel of land to which subparagraph (iii) or subparagraph (iv) applies:
 - (b) every such declaration shall indicate where the plan is held and may be inspected:
-- (c) the council shall forward to the District Land Registrar a certificate authenticated by the council (together with a copy of the plan and of any resolution under [section 346D(3)](#DLM420650)), setting out by sufficient descriptions and title references every parcel of land that is affected by that limited access road, either by reason of the parcel of land adjoining the limited access road or by reason of the legal access of the parcel of land to any other road being lost or adversely affected as a result of the creation of the limited access road; and the District Land Registrar shall record it against the titles to all the parcels of land therein described:
+- (c) the council shall forward to the Registrar-General of Land a certificate authenticated by the council (together with a copy of the plan and of any resolution under [section 346D(3)](#DLM420650)), setting out by sufficient descriptions and title references every parcel of land that is affected by that limited access road, either by reason of the parcel of land adjoining the limited access road or by reason of the legal access of the parcel of land to any other road being lost or adversely affected as a result of the creation of the limited access road; and the Registrar-General of Land shall record it against the titles to all the parcels of land therein described:
 - (d) the council shall cause a copy of the certificate to be served on the owner and the occupier (if he is not also the owner) of any land to which the declaration relates, so far as they can be ascertained.
 
 1954 No 76 s 170B(9); 1970 No 89 s 4
@@ -11441,6 +11447,7 @@ The following provisions shall apply in respect of the declaration under [sectio
 <details><summary>Amendment history</summary>
 
 - Section 346C: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 346C(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 346C(c): amended, on 12 December 1979, by [section 7(1)](../1979/59-local-government-amendment-act-1979.md#DLM34671) of the Local Government Amendment Act 1979 (1979 No 59).
 
 </details>
@@ -11515,11 +11522,11 @@ Without restricting any provision of any other Act, it is hereby declared that n
 
 #### 346G Limited access road not a road for purpose of subdivision or sale
 
-(1) Where any provision of this Act or any other Act makes any person's right to erect or use a building of any kind on any land, or to subdivide or sell any land, conditional upon the land having a frontage or vehicle access to a road, or in any other way conditional upon the existence of a road, then, for the purposes of that provision, a limited access road shall be deemed not to be a road, except for such purpose, to such extent, and on such conditions, as may be notified from time to time by the council to the District Land Registrar.
+(1) Where any provision of this Act or any other Act makes any person's right to erect or use a building of any kind on any land, or to subdivide or sell any land, conditional upon the land having a frontage or vehicle access to a road, or in any other way conditional upon the existence of a road, then, for the purposes of that provision, a limited access road shall be deemed not to be a road, except for such purpose, to such extent, and on such conditions, as may be notified from time to time by the council to the Registrar-General of Land.
 
 (2) Any person aggrieved at—
 
-- (a) the refusal of the council to issue a notice to the District Land Registrar under subsection (1); or
+- (a) the refusal of the council to issue a notice to the Registrar-General of Land under subsection (1); or
 - (b) any condition subject to which any such notice is issued—
 
 may object in writing to the Environment Court within 1 month after being notified of that refusal or condition, or within such further time as the Environment Court may allow, and the objection shall be made and determined by the Environment Court in the manner prescribed by the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) and the regulations under that Act.
@@ -11531,8 +11538,10 @@ may object in writing to the Environment Court within 1 month after being notifi
 <details><summary>Amendment history</summary>
 
 - Section 346G: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 346G(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 346G(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 346G(2): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+- Section 346G(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 346G(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 346G(3): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
@@ -11540,11 +11549,11 @@ may object in writing to the Environment Court within 1 month after being notifi
 
 <a id="DLM420664"></a>
 
-#### 346H Certificate of land affected to be forwarded to District Land Registrar
+#### 346H Certificate of land affected to be forwarded to Registrar-General of Land
 
-(1) Where any road is declared to be a limited access road under [section 346A](#DLM420642), the council shall forward to the District Land Registrar a certificate authenticated by the council specifying by sufficient description and title reference every parcel of land that is affected by that limited access road, either by reason of the parcel of land adjoining the limited access road or by reason of the legal access of the parcel of land to any other road being lost or adversely affected as a result of the creation of the limited access road; and the District Land Registrar shall record the certificate against the titles specified therein.
+(1) Where any road is declared to be a limited access road under [section 346A](#DLM420642), the council shall forward to the Registrar-General of Land a certificate authenticated by the council specifying by sufficient description and title reference every parcel of land that is affected by that limited access road, either by reason of the parcel of land adjoining the limited access road or by reason of the legal access of the parcel of land to any other road being lost or adversely affected as a result of the creation of the limited access road; and the Registrar-General of Land shall record the certificate against the titles specified therein.
 
-(2) Where the council revokes the status as a limited access road of any road or part thereof, the council shall forward to the District Land Registrar a certificate authenticated by the council that the status of the road or part thereof as a limited access road has been revoked, and setting out by sufficient descriptions and title references all parcels of land affected by the revocation, and the District Land Registrar shall record the certificate against the titles to all the parcels of land therein described.
+(2) Where the council revokes the status as a limited access road of any road or part thereof, the council shall forward to the Registrar-General of Land a certificate authenticated by the council that the status of the road or part thereof as a limited access road has been revoked, and setting out by sufficient descriptions and title references all parcels of land affected by the revocation, and the Registrar-General of Land shall record the certificate against the titles to all the parcels of land therein described.
 
 (3) The council shall also cause a copy of that certificate to be served on the owner and the occupier (if he is not also the owner) of every parcel of land affected by the revocation, so far as they can be ascertained.
 
@@ -11553,6 +11562,8 @@ may object in writing to the Environment Court within 1 month after being notifi
 <details><summary>Amendment history</summary>
 
 - Section 346H: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 346H(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 346H(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -11627,7 +11638,7 @@ Subject to the [Resource Management Act 1991](../1991/69-resource-management-act
 
 - (a) impose such conditions as to widths, levels, entrances, courses, formation, cost of formation, maximum number of buildings to be erected fronting any such private road or private way, minimum distances between any 2 buildings, position of building line, and otherwise in all respects whatsoever as the council thinks fit; and
 - (b) require the owner or owners to whom permission is given to enter into a bond to comply with any conditions imposed by the council. Every such bond shall be deemed—
-  - (i) to be an instrument creating an interest in each parcel of land to which the conditions apply within the meaning of [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, and may be registered accordingly; and
+  - (i) to be an instrument creating an interest in each parcel of land to which the conditions apply within the meaning of [section 51](../2017/30-land-transfer-act-2017.md#DLM6731181) of the Land Transfer Act 2017, and may be registered accordingly; and
   - (ii) to be a covenant running with each such parcel of land, and shall bind subsequent owners.
 
 (3) Any permission of the council under subsection (1) to lay out or form any private road or private way as aforesaid shall be deemed to lapse on the expiration of 3 years after the grant thereof, unless the work has then been completed to the satisfaction of the council; but may from time to time be extended by the council for a period or periods not exceeding 1 year at any one time.
@@ -11648,6 +11659,7 @@ Subject to the [Resource Management Act 1991](../1991/69-resource-management-act
 
 - Section 348: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 348(1): amended, on 30 March 1985, by [section 39(1)](../1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
+- Section 348(2)(b)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 348(3): amended, on 30 March 1985, by [section 39(1)](../1985/60-local-government-amendment-act-1985.md#DLM75660) of the Local Government Amendment Act 1985 (1985 No 60).
 - Section 348(6): inserted, on 1 August 2003, by [section 98(2)](../2003/23-resource-management-amendment-act-2003.md#DLM197002) of the Resource Management Amendment Act 2003 (2003 No 23).
 
@@ -11699,27 +11711,30 @@ If any person lays out or forms, or permits or allows to be open for use, any pr
 
 #### 351 Illegal private road or private way not to be registered
 
-No plan, deed, or instrument of any kind whatsoever whereby contrary to the provisions of this Part any private road or private way is created, recognised, referred to, granted, or reserved shall be received for deposit or registration under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+No plan, deed, or instrument of any kind whatsoever whereby contrary to the provisions of this Part any private road or private way is created, recognised, referred to, granted, or reserved shall be received for deposit or registration under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 1954 No 76 s 182; 1956 No 64 s 198C; 1961 No 131 s 40
 
 <details><summary>Amendment history</summary>
 
 - Section 351: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 351: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
 <a id="DLM420690"></a>
 
-#### 352 Conditions to be noted on title by Registrar
+#### 352 Conditions to be noted on title by Registrar-General of Land
 
-The District Land Registrar shall enter upon the certificate of title, memorandum of lease, or other proper instrument a note of all conditions imposed under [section 348](#DLM420676) by the council which are contained in or endorsed upon any instrument or plan presented to him for registration or deposit, and the conditions so noted shall be deemed to constitute a registered encumbrance under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+The Registrar-General of Land shall enter upon the record of title, memorandum of lease, or other proper instrument a note of all conditions imposed under [section 348](#DLM420676) by the council which are contained in or endorsed upon any instrument or plan presented to him for registration or deposit, and the conditions so noted shall be deemed to constitute a registered encumbrance under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 1954 No 76 s 183; 1956 No 64 s 198D; 1961 No 131 s 40
 
 <details><summary>Amendment history</summary>
 
 - Section 352: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 352 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 352: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -11757,7 +11772,7 @@ The council shall take all sufficient precautions for the general safety of the 
 
 (2) Where, under subsection (1), the council grants its consent to the construction of any cellar, it may grant its consent subject to a condition that neither the owner nor the occupier nor their successors in title shall be entitled to claim against the council for any damage caused to the cellar or any property therein arising, whether directly or indirectly, from any defect in any water-supply system, sewerage system, or other public-utility service under the control of the council.
 
-(3) As soon as conveniently may be after the passing of a resolution by the council granting its consent to the construction of a cellar subject to the conditions specified in subsection (2), the council shall send a copy of the resolution, authenticated by the council, to the District Land Registrar, or the Registrar of Deeds, as the case may require, who shall deposit the same in his office and register against the title to the land a memorandum under his hand that the land is subject to those conditions.
+(3) As soon as conveniently may be after the passing of a resolution by the council granting its consent to the construction of a cellar subject to the conditions specified in subsection (2), the council shall send a copy of the resolution, authenticated by the council, to the Registrar-General of Land, or the Registrar of Deeds, as the case may require, who shall deposit the same in his office and register against the title to the land a memorandum under his hand that the land is subject to those conditions.
 
 (4) This section shall bind the Crown.
 
@@ -11768,6 +11783,7 @@ The council shall take all sufficient precautions for the general safety of the 
 - Section 354: inserted, on 1 April 1979, by [section 2](../1978/43-local-government-amendment-act-1978.md#DLM21252) of the Local Government Amendment Act 1978 (1978 No 43).
 - Section 354(1): amended, on 31 March 2005, pursuant to [section 415(1)](../2004/72-building-act-2004.md#DLM309091) of the Building Act 2004 (2004 No 72).
 - Section 354(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 354(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -13583,9 +13599,9 @@ provided that the council shall not in any such notice require any pollutant to 
 - (d) a right to contribution from the owners or occupiers of those other lands towards the cost of all necessary relaying of or repairs to the drain; and
 - (e) a right to the recovery from the owners or occupiers of other lands through which that drain passes but which are not served by the drain of the cost of any repairs to the drain necessitated by any wilful or negligent act of those owners or occupiers,—
 
-and those rights, upon a certificate being furnished by the principal administrative officer that any of the lands is actually served by that drain, together with such plans (if any) as the District Land Registrar requires, shall be registered by the District Land Registrar against the titles to all the other lands so served by the drain, and also, in the case of the right to free and uninterrupted use of the drain and the right to enter upon land to effect necessary relaying or repairs, or to recover under paragraph (e) the cost of any repairs to the drain, against the titles to the lands through which the drain passes.
+and those rights, upon a certificate being furnished by the principal administrative officer that any of the lands is actually served by that drain, together with such plans (if any) as the Registrar-General of Land requires, shall be registered by the Registrar-General of Land against the titles to all the other lands so served by the drain, and also, in the case of the right to free and uninterrupted use of the drain and the right to enter upon land to effect necessary relaying or repairs, or to recover under paragraph (e) the cost of any repairs to the drain, against the titles to the lands through which the drain passes.
 
-(2) The District Land Registrar, on the receipt by him of a certificate signed by the principal administrative officer that any of the said lands is actually served by that private drain, shall enter on the register and upon the outstanding duplicate certificate of title for that land, which certificate of title shall be produced to him for that purpose,—
+(2) The Registrar-General of Land, on the receipt by him of a certificate signed by the principal administrative officer that any of the said lands is actually served by that private drain, shall enter on the record of title,—
 
 - (a) particulars of the certificate given by the principal administrative officer; and
 - (b) a memorandum that there are attached to the land the rights specified in subsection (1).
@@ -13597,8 +13613,10 @@ and those rights, upon a certificate being furnished by the principal administra
 <details><summary>Amendment history</summary>
 
 - Section 461: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 461(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 461(1): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 461(1): amended, on 19 January 1981, by [section 39](../1980/82-local-government-amendment-act-1980.md#DLM39451) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 461(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 461(2): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 461(2)(a): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
 - Section 461(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -13615,15 +13633,17 @@ and those rights, upon a certificate being furnished by the principal administra
 
 (3) Where a certificate under [section 461](#DLM421228) in relation to any private drain has been entered on the register pursuant to that section or the corresponding provisions of any former enactment and the drain has been declared to be a public drain pursuant to subsection (1),—
 
-- (a) the principal administrative officer shall send to the District Land Registrar an authenticated copy of the resolution under that subsection; and
-- (b) the District Land Registrar shall enter on the register and on the outstanding certificates of title to the lands served by that drain (which shall be produced to him for the purpose) a memorandum that the drain has become a public drain.
+- (a) the principal administrative officer shall send to the Registrar-General of Land an authenticated copy of the resolution under that subsection; and
+- (b) the Registrar-General of Land must enter on the records of title for the land served by that drain a memorandum that the drain has become a public drain.
 
 1954 No 76 s 228; 1955 No 51 s 13(1); 1956 No 64 s 255
 
 <details><summary>Amendment history</summary>
 
 - Section 462: inserted, on 1 April 1980, by [section 2](../1979/59-local-government-amendment-act-1979.md#DLM34660) of the Local Government Amendment Act 1979 (1979 No 59).
+- Section 462(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 462(3)(a): amended, on 19 January 1981, pursuant to [section 2(2)](../1980/82-local-government-amendment-act-1980.md#DLM38582) of the Local Government Amendment Act 1980 (1980 No 82).
+- Section 462(3)(b): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -15360,20 +15380,20 @@ the scheme owner must indemnify the local authority for that proportion of the l
 
 (1) As soon as is reasonably practicable after the transfer of a land drainage scheme or water race scheme under this Part, the principal administrative officer of the local authority must furnish to the scheme owner a certificate that the rights of entry upon land referred to in [section 517ZC(1)](#DLM421596) apply to land specified in the certificate.
 
-(2) The scheme owner must, upon receipt of the certificate, lodge it, together with such plans, if any, as the Registrar-General of Land requires, in the Land Registry Office for the district in which the land is situated.
+(2) The scheme owner must, upon receipt of the certificate, lodge it with the Registrar-General of Land, together with such plans, if any, as the Registrar-General of Land requires.
 
 (3) The Registrar-General of Land upon receipt of the certificate referred to in subsection (1) must,—
 
-- (a) if the land affected or any part of it is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), cause an entry of the particulars of the certificate to be made under the proper heading or title in the index book of the Deeds Register Office; or
-- (b) if the land affected or any part of it is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), register the particulars of the certificate against the title to the land or part so subject.
+- (a) if the land affected or any part of it is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), cause an entry of the particulars of the certificate to be made under the proper heading or title in the index book of the Deeds Register Office; or
+- (b) if the land affected or any part of it is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), register the particulars of the certificate against the title to the land or part so subject.
 
-(4) If the land affected by the certificate to which this section applies or any part of it is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and dealings with the land or part not so subject are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the person in whose favour the right exists must lodge a true copy of the certificate and memorandum in the office of the Chief Surveyor; and the Chief Surveyor must note the existence of the certificate on plans and records of the land district.
+(4) If the land affected by the certificate to which this section applies or any part of it is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and dealings with the land or part not so subject are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the person in whose favour the right exists must lodge a true copy of the certificate and memorandum in the office of the Chief Surveyor; and the Chief Surveyor must note the existence of the certificate on plans and records of the land district.
 
-(5) No action lies against the Crown or any other person under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 by reason of any certificate registered under this section not indicating the true position or course of those parts of the land drainage scheme or water race scheme to which the right relates.
+(5) No action lies against the Crown or any other person under [subpart 3 of Part 2](../2017/30-land-transfer-act-2017.md#DLM6731188) of the Land Transfer Act 2017 by reason of any certificate registered under this section not indicating the true position or course of those parts of the land drainage scheme or water race scheme to which the right relates.
 
-(6) Notwithstanding any enactment or rule of law to the contrary, any certificate registered under this section is deemed to be binding on any registered proprietor of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the certificate.
+(6) Notwithstanding any enactment or rule of law to the contrary, any certificate registered under this section is deemed to be binding on any registered owner of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the certificate.
 
-(7) Without limiting the provisions of this section, any right referred to in any certificate registered by the Registrar-General of Land under this section may be transferred, by a memorandum of transfer to be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), to any person or group of persons to whom any land drainage scheme or water race scheme has been transferred.
+(7) Without limiting the provisions of this section, any right referred to in any certificate registered by the Registrar-General of Land under this section may be transferred, by a transfer instrument to be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), to any person or group of persons to whom any land drainage scheme or water race scheme has been transferred.
 
 (8) On and after the commencement of this section, nothing in—
 
@@ -15391,6 +15411,13 @@ applies to, or in respect of, any right to which subsection (1) applies.
 <details><summary>Amendment history</summary>
 
 - Section 517ZD: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517ZD(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 517ZD(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 517ZD(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 517ZD(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 517ZD(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 517ZD(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 517ZD(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -15407,23 +15434,27 @@ applies to, or in respect of, any right to which subsection (1) applies.
 - (a) be signed by the local authority; and
 - (b) specify the parcel of land affected; and
 - (c) have endorsed on the notice, or refer to, a diagram or plan showing the position or course of the land drainage works, drainage channels, water race, or other facility to which the easement, agreement, or right relates; and
-- (d) be lodged by the local authority in the Land Registry Office for the district in which the land affected is situated and registered by the Registrar-General of Land against the title to that land.
+- (d) be lodged by the local authority with the Registrar-General of Land, who must register it against the title to that land.
 
 (4) Notwithstanding anything in subsection (3)(c), where it is not practicable to show on the diagram or plan the true position or course of the land drainage works, drainage channels, water race, or other facilities to which the easement, agreement, or right relates, the notice registered in accordance with this section must indicate the position or course as nearly as possible, and, until the contrary is proved, the position or course so indicated is deemed to be the true position or course.
 
 (5) Where any such notice has endorsed on it or refers to a diagram or plan to which subsection (4) applies and it is subsequently shown by a plan deposited by the Registrar-General of Land that the true position or course of the land drainage works, drainage channels, water race, or other facility differs from the position or course shown on the first-mentioned diagram or plan, the Registrar-General of Land must endorse on the notice and on any other appropriate titles, plans, or records a reference to the deposited plan; and the notice is thereupon deemed to have referred to the deposited plan from the date on which it was signed.
 
-(6) No action lies against the Crown under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 by reason of any notice registered under this section not indicating the true position or course of any land drainage works, drainage channel, or water race.
+(6) No action lies against the Crown under [subpart 3 of Part 2](../2017/30-land-transfer-act-2017.md#DLM6731188) of the Land Transfer Act 2017 by reason of any notice registered under this section not indicating the true position or course of any land drainage works, drainage channel, or water race.
 
-(7) Notwithstanding any enactment or rule of law to the contrary, any notice registered under this section is deemed to be binding on any registered proprietor of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the notice.
+(7) Notwithstanding any enactment or rule of law to the contrary, any notice registered under this section is deemed to be binding on any registered owner of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the notice.
 
-(8) Any easement, agreement, or right referred to in any notice registered under this section may be transferred, by a memorandum of transfer registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), to any person or group of persons to whom any land drainage scheme or water race scheme is subsequently sold or otherwise disposed of.
+(8) Any easement, agreement, or right referred to in any notice registered under this section may be transferred, by a transfer instrument registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), to any person or group of persons to whom any land drainage scheme or water race scheme is subsequently sold or otherwise disposed of.
 
 1990 No 52 [s 5](../1990/52-irrigation-schemes-act-1990.md#DLM211829)
 
 <details><summary>Amendment history</summary>
 
 - Section 517ZE: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517ZE(3)(d): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 517ZE(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 517ZE(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 517ZE(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -15451,13 +15482,14 @@ applies to, or in respect of, any right to which subsection (1) applies.
 
 (1) Nothing in [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies to the transfer by the local authority of any land or interest in land under this Part so long as the land or interest in land continues to be used for the purposes of a land drainage scheme or water race scheme, but, if all or any part of the land or interest in land is no longer required for such purposes, sections 40 and 41 of that Act apply to the land or interest no longer so required as if the owner of the land or interest were the local authority and the land or interest had not been transferred under this Part.
 
-(2) The Registrar-General of Land must endorse on every certificate of title transferred to any person or group of persons under this Part, the effect of subsection (1).
+(2) The Registrar-General of Land must endorse on every record of title transferred to any person or group of persons under this Part, the effect of subsection (1).
 
 1990 No 52 [ss 9(4)](../1990/52-irrigation-schemes-act-1990.md#DLM211839), [10(2)](../1990/52-irrigation-schemes-act-1990.md#DLM211840)
 
 <details><summary>Amendment history</summary>
 
 - Section 517ZG: inserted, on 15 October 1999, by [section 11](../1999/125-local-government-amendment-act-no-5-1999.md#DLM45529) of the Local Government Amendment Act (No 5) 1999 (1999 No 125).
+- Section 517ZG(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -23069,7 +23101,13 @@ Two copies of that notice and of the plans hereinbefore referred to shall be tra
 
 #### 10
 
-The Chief Surveyor shall allocate a new description of the land comprising the stopped road, and shall forward to the District Land Registrar or the Registrar of Deeds, as the case may require, a copy of that description and a copy of the notice and the plans transmitted to him by the council, and the Registrar shall amend his records accordingly.
+The Chief Surveyor shall allocate a new description of the land comprising the stopped road, and shall forward to the Registrar-General of Land or the Registrar of Deeds, as the case may require, a copy of that description and a copy of the notice and the plans transmitted to him by the council, and the Registrar shall amend his records accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 10 clause 10: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3082441"></a>
 
@@ -23573,6 +23611,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(3)](../2017/34-land-transport-amendment-act-2017.md#DLM6960929)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
