@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 18 November 2002
 
@@ -658,10 +658,8 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 **registered lease**,—
 
-- (a) in relation to a lease in respect of land registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
-  - (i) means a lease registered under that Act; and
-  - (ii) includes a lease registered under the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md):
-- (b) in relation to a lease in respect of land that is not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), means a lease registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134)
+- (a) in relation to a lease in respect of land registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), means a lease registered under that Act:
+- (b) in relation to a lease in respect of land that is not registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), means a lease registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134)
 
 **Registrar** means the person appointed under [section 11](#DLM159532)
 
@@ -940,7 +938,7 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 - Section 4(1) **recycle**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) **registered**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **registered forestry right**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) **registered lease**: inserted, on 26 September 2008, by [section 6(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1130942) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) **registered lease**: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 4(1) **Registrar**: inserted, on 5 December 2011, by [section 4(2)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718908) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) **Registrar of Motor Vehicles**: inserted, on 1 January 2013, by [section 7(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4676527) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 4(1) **relevant commitment period**: inserted, on 1 August 2003, by [section 5(2)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390421) of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -9007,10 +9005,10 @@ where—
 (1) The EPA must, if required by regulations made under [section 168](#DLM1662745), notify the following persons of the details of the land that the EPA is satisfied is pre-1990 forest land, pre-1990 offsetting forest land, or post-1989 forest land in respect of which a person has registered as a participant under [section 57](#DLM1662487), or that the EPA has declared to be exempt land:
 
 - (a) the Registrar of the Maori Land Court in whose jurisdiction the land is situated in relation to Maori land; and
-- (b) the Registrar-General of Land in relation to land registered or provisionally registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+- (b) the Registrar-General of Land in relation to land registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and
 - (c) the Registrar of Deeds in relation to land that is registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
 
-(2) On receipt of a notice under subsection (1), the Registrar-General of Land or the Registrar of the Maori Land Court or the Registrar of Deeds must record the notice on the appropriate register under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), record of the Maori Land Court, or deeds index under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
+(2) On receipt of a notice under subsection (1), the Registrar-General of Land or the Registrar of the Maori Land Court or the Registrar of Deeds must record the notice on the appropriate register under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), record of the Maori Land Court, or deeds index under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
 
 (3) The Registrar-General of Land or the Registrar of the Maori Land Court or the Registrar of Deeds must cancel any notices recorded under subsection (2) if required under regulations made under [section 168](#DLM1662745).
 
@@ -9019,6 +9017,8 @@ where—
 - Section 195: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 195(1): amended, on 1 January 2013, by [section 88](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677298) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 195(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 195(1)(b): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 195(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -12406,6 +12406,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
