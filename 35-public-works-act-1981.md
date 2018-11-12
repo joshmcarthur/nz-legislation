@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 3 October 1981
 
@@ -59,8 +59,6 @@ In this Act, unless the context otherwise requires,—
 - (b) any arsenal and any other structure or place used for the purpose of constructing, repairing, making, or storing munitions or equipment for or belonging to the Armed Forces:
 - (c) any other fortification, camping ground, training ground, parade ground, rifle, artillery, tank, weapon, or bomb range, or other work however designated which is constructed or intended to be used for the purpose of defence, and all roads or other works which may be requisite for approach to or otherwise necessary or convenient for the purposes of any such defence work
 
-**District Land Registrar** means the District Land Registrar of the district within which any land to be dealt with or affected is situated; and includes the Registrar of Deeds of that district
-
 **drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
 
 **Environment Court** means the Environment Court constituted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
@@ -95,6 +93,8 @@ In this Act, unless the context otherwise requires,—
 - (b) all buildings, erections, wharves, jetties, works, rolling stock, motor vehicles, vessels, plant, machinery, goods, chattels, and other fixed or moveable property of every description or kind capable of being used in respect of a railway, and situated or to be situated on any such land or held or used, or reputed to be held or used in connection with or for the purposes of a railway; and
 - (c) all telephone, electric telegraph, or other communications installations used in connection with a railway
 
+**Registrar-General of Land** means the Registrar-General of Land referred to in [section 231](../2017/30-land-transfer-act-2017.md#DLM6731451) of the Land Transfer Act 2017, and includes the Registrar of Deeds
+
 **road** means a road as defined in [section 121](#DLM47338)
 
 **State highway** means a State highway declared as such under [section 103](../2003/118-land-transport-management-act-2003.md#DLM228055) of the Land Transport Management Act 2003
@@ -117,6 +117,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 2 **airport authority**: inserted, on 18 December 1986, by section 9 of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 2 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2 **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 **essential work**: repealed, on 31 March 1987, by section 2(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Government work**: substituted, on 31 March 1987, by section 2(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
@@ -140,6 +141,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **public work** and **work**: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **public work** and **work** paragraph (c): amended, on 23 July 1990, pursuant to [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2 **railway** paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 2 **Registrar-General of Land**: inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **State highway**: amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment act 2013 (2013 No 35).
 - Section 2 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **Transit New Zealand**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -455,7 +457,7 @@ In this Part, unless the context otherwise requires, **Minister** means the Mini
 
 (1) The Minister or a local authority may enter into an agreement to purchase any land for any public work for which the Crown or local authority, as the case may be, is responsible.
 
-(2) Any agreement to sell land to the Crown or a local authority for public work under this section may be implemented by a declaration under [section 20](#DLM45788) or by a memorandum of transfer under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) for the stated public work.
+(2) Any agreement to sell land to the Crown or a local authority for public work under this section may be implemented by a declaration under [section 20](#DLM45788) or by a transfer instrument under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) for the stated public work.
 
 (3) *\[Repealed\]*
 
@@ -481,6 +483,7 @@ the Minister, or any person authorised generally or particularly in writing by h
 <details><summary>Amendment history</summary>
 
 - Section 17(1): substituted, on 1 April 1988, by section 7 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 17(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 17(3): repealed, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 17(4)(a): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 17(6): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -495,7 +498,7 @@ the Minister, or any person authorised generally or particularly in writing by h
 (1) Where any land is required for any public work the Minister or local authority, as the case may be, shall, before proceeding to take the land under this Act—
 
 - (a) serve notice of his or its desire to acquire the land on every person having a registered interest in the land; and
-- (b) lodge a notice of desire to acquire the land with the District Land Registrar who shall register it, without fee, against the certificate of title affected; and
+- (b) lodge a notice of desire to acquire the land with the Registrar-General of Land who shall register it, without fee, against the record of title affected; and
 - (c) invite the owner to sell the land to him or it, and, following a valuation carried out by a registered valuer, advise the owner of the estimated amount of compensation to which he would be entitled under this Act or the betterment that he may be liable to pay; and
 - (d) make every endeavour to negotiate in good faith with the owner in an attempt to reach an agreement for the acquisition of the land.
 
@@ -519,7 +522,7 @@ the Minister or local authority may, within 1 year after notifying the owner und
 - (a) has been withdrawn by the Minister or local authority under subsection (3)(a); or
 - (b) has been deemed to be withdrawn by virtue of subsection (3)(b)—
 
-the Minister or local authority, as the case may require, shall give notice to that effect to the District Land Registrar who shall register it, without fee, against the title to the land.
+the Minister or local authority, as the case may require, shall give notice to that effect to the Registrar-General of Land who shall register it, without fee, against the title to the land.
 
 (5) If the land required is—
 
@@ -537,7 +540,7 @@ the Minister, or any person authorised generally or particularly in writing by h
 - (b) in the case of land to which subsection (5) relates, an order has not been made within 6 months after the application to the court under that subsection; or
 - (c) the owner of the land has indicated that he does not object to the acquisition but he has no power to sell the land; or
 - (d) the owner of the land is under a legal disability and he has no person to represent him; or
-- (e) the land is subject to a right of way by virtue of [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and the owner of the land has consented to the acquisition—
+- (e) the land is subject to a right of way by virtue of [section 168](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (as it was before the repeal of that Act) and the owner of the land has consented to the acquisition—
 
 the Minister or local authority, as the case may be, may, without complying with the provisions of subsection (1) or subsection (2), proceed to take the land under this Act.
 
@@ -546,8 +549,11 @@ the Minister or local authority, as the case may be, may, without complying with
 <details><summary>Amendment history</summary>
 
 - Section 18(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 18(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 18(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(5): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 18(5)(a): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 18(7)(e): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 18(8): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -556,7 +562,7 @@ the Minister or local authority, as the case may be, may, without complying with
 
 #### 19 Compensation certificate may be registered to protect agreement
 
-(1) Where the Minister or any local authority has entered into an agreement under [section 17](#DLM45778), or entered into an agreement for the payment of compensation under this or any other Act for damaging or injuriously affecting any land, or for the temporary occupation of any land, or for any condition or restriction to be applied in respect of any land, the Minister or local authority may forward a compensation certificate in accordance with this section to the District Land Registrar who shall, without fee, register it against the certificate of title to all land affected by it.
+(1) Where the Minister or any local authority has entered into an agreement under [section 17](#DLM45778), or entered into an agreement for the payment of compensation under this or any other Act for damaging or injuriously affecting any land, or for the temporary occupation of any land, or for any condition or restriction to be applied in respect of any land, the Minister or local authority may forward a compensation certificate in accordance with this section to the Registrar-General of Land who shall, without fee, register it against the record of title to all land affected by it.
 
 (2) Every compensation certificate under this section shall set out—
 
@@ -565,9 +571,9 @@ the Minister or local authority, as the case may be, may, without complying with
 - (c) the name and the address (if any) mentioned in the agreement of each person, other than the Minister or local authority, who is a party to the agreement:
 - (d) the place where, and the hours during which, a copy of the agreement may be inspected, and a reference by which the agreement may be identified.
 
-(3) Notwithstanding anything contained in this section, where the land affected by an agreement comprises or includes part of the land in a certificate of title, and the part is not accurately defined in the agreement, a compensation certificate in respect of the agreement may be registered against the whole of the land in the certificate of title, and it shall not be necessary for the purpose of registering the compensation certificate to define accurately the land affected by the agreement.
+(3) Notwithstanding anything contained in this section, where the land affected by an agreement comprises or includes part of the land in a record of title, and the part is not accurately defined in the agreement, a compensation certificate in respect of the agreement may be registered against the whole of the land in the record of title, and it shall not be necessary for the purpose of registering the compensation certificate to define accurately the land affected by the agreement.
 
-(4) The validity of a compensation certificate shall not be affected by any misdescription in it of the land if sufficient information appears on the face of the compensation certificate to enable the District Land Registrar to satisfy himself of the identity of the land intended to be affected.
+(4) The validity of a compensation certificate shall not be affected by any misdescription in it of the land if sufficient information appears on the face of the compensation certificate to enable the Registrar-General of Land to satisfy himself of the identity of the land intended to be affected.
 
 (5) Every person who acquires an estate or interest in any land in respect of which a compensation certificate under this section has been registered shall be bound by the agreement to which it relates to the same extent as the person from whom he acquired the estate or interest.
 
@@ -578,7 +584,7 @@ the Minister or local authority, as the case may be, may, without complying with
 - (a) that any land against which a compensation certificate is registered is not affected or no longer affected by the agreement to which the compensation certificate refers; or
 - (b) in any other case, as soon as all the requirements of the agreement have been performed or otherwise discharged so far as they affect any piece of land and that piece of land has ceased to be injuriously affected by the agreement and by any act done under the agreement—
 
-the Minister or local authority shall notify the District Land Registrar to that effect who shall, without fee, note that the compensation certificate is discharged against the title to the land.
+the Minister or local authority shall notify the Registrar-General of Land to that effect who shall, without fee, note that the compensation certificate is discharged against the title to the land.
 
 (8) Every compensation certificate, and every notice under subsection (7), shall be signed by the Minister or by some person authorised by the Minister in that behalf or, in the case of a local authority, shall be signed by the chief executive of the local authority.
 
@@ -586,6 +592,10 @@ the Minister or local authority shall notify the District Land Registrar to that
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 19(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 19(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 19(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 19(8): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -645,7 +655,9 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
   - (iv) a period within which objections, other than objections by persons who are served with a copy of the notice under subsection (1)(c), may be made; and
 - (c) serve a notice on the owner of, and persons with a registered interest in, the land of the intention to take the land in the form set out in [Schedule 1](#DLM48607).
 
-(2) The provisions of this section requiring the names of the owners of the land to be shown on the plan of the land shall have no application in respect of any Maori land unless title to the land is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), but instead the plan shall be endorsed with the advice that the names of the owners may be obtained at the appropriate Maori Land Court. Entry on the Provisional Register shall not be deemed to be registration within the meaning of this subsection.
+(2) The provisions of this section requiring the names of the owners of the land to be shown on the plan of the land shall have no application in respect of any Maori land unless title to the land is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), but instead the plan shall be endorsed with the advice that the names of the owners may be obtained at the appropriate Maori Land Court.
+
+(2A) For the purposes of subsection (2), land that is registered with a qualified record of title is not land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (3) Every person having any estate or interest in the land intended to be taken may object to the taking of the land to the Environment Court in accordance with the provisions of the notice.
 
@@ -659,9 +671,9 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 (6) Where any such notice of intention given by the Minister or a local authority has so ceased to have effect, the notice shall not be repeated until at least 6 months after the date on which the original notice or the confirming notice, as the case may require, ceased to have effect.
 
-(7) A copy of the notice under subsection (1)(b) shall be lodged with the District Land Registrar and he shall register it without fee against the certificate of title affected.
+(7) A copy of the notice under subsection (1)(b) shall be lodged with the Registrar-General of Land and he shall register it without fee against the record of title affected.
 
-(8) Any notice under this section may be withdrawn by the Minister or local authority and, if it is withdrawn, a notice to that effect shall be lodged with the District Land Registrar who shall register it without fee against the title to the land.
+(8) Any notice under this section may be withdrawn by the Minister or local authority and, if it is withdrawn, a notice to that effect shall be lodged with the Registrar-General of Land who shall register it without fee against the title to the land.
 
 1928 No 21 s 22
 
@@ -669,8 +681,12 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 - Section 23(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 23(1)(b)(iii): amended, on 31 March 1987, by section 7 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 23(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(2A): inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 23(4)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 23(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -907,11 +923,18 @@ Where any land is taken or set apart for a public work, any subsisting licence, 
 
 For the purposes of [sections 20](#DLM45788), [23](#DLM45793), [26](#DLM46014), [36](#DLM46041), [37](#DLM46045), [52](#DLM46307), and [107](#DLM46969)—
 
-- (a) where it is proposed to deal with the whole or the residue of the land comprised in any certificate of title issued under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), it shall be a sufficient identification of the land to describe it as the whole or the residue of the land in the certificate of title:
+- (a) where it is proposed to deal with the whole or the residue of the land comprised in any record of title issued under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), it shall be a sufficient identification of the land to describe it as the whole or the residue of the land in the record of title:
 - (b) where it is proposed to deal with land previously dealt with and separately described in any Proclamation, declaration, notice, or Order in Council issued, or deemed to have been issued, under any of those sections, the description there used shall be deemed to be a sufficient identification of the land:
-- (c) where it is proposed to deal with the whole of the land comprised in a separate lot or other surveyed subdivision which is shown on a plan lodged in the office of the District Land Registrar in accordance with the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or lodged in the office of the Chief Surveyor of the land district in which the land is situated, it shall be sufficient to identify the land by reference to the lot or subdivision on the plan.
+- (c) where it is proposed to deal with the whole of the land comprised in a separate lot or other surveyed subdivision which is shown on a plan lodged with the Registrar-General of Land in accordance with the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), or lodged in the office of the Chief Surveyor of the land district in which the land is situated, it shall be sufficient to identify the land by reference to the lot or subdivision on the plan.
 
 1952 No 58 s 18
+
+<details><summary>Amendment history</summary>
+
+- Section 32(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 32(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM46035"></a>
 
@@ -948,7 +971,13 @@ Nothing in this Act shall authorise any person to remove any fencing on or near 
 
 #### 35 Acquisition or taking of land not to operate as merger of interests
 
-The acquisition or taking of any land under this Act shall not operate as a merger of interests unless or until the Minister or local authority requests that such merger be noted against the title affected by the District Land Registrar and the merger is so noted.
+The acquisition or taking of any land under this Act shall not operate as a merger of interests unless or until the Minister or local authority requests that such merger be noted against the title affected by the Registrar-General of Land and the merger is so noted.
+
+<details><summary>Amendment history</summary>
+
+- Section 35: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Defining middle line of road or railway
 
@@ -1127,9 +1156,9 @@ the Minister, without complying with any other requirements of this section, may
 - (a) in the case of any lease, tenancy, easement, or *profit à prendre*, be transferred or surrendered in accordance with its terms:
 - (b) in any other case, be administered and disposed of under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) as if it were Crown land subject to that Act.
 
-(6) Any land disposed of under [section 40](#DLM46055) or under this section may be transferred by a memorandum of transfer under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md). Any such memorandum of transfer may contain a recital that the land being transferred shall be amalgamated with any other land in an existing certificate of title; and that recital shall be sufficient authority to the District Land Registrar to amend such certificate of title accordingly, without fee. On such amendment the land transferred shall become subject to and, where applicable, receive the benefit of, all encumbrances, easements, and other interests noted on the certificate of title.
+(6) Any land disposed of under [section 40](#DLM46055) or under this section may be transferred by a transfer instrument under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002). Any such transfer instrument may contain a recital that the land being transferred shall be amalgamated with any other land in an existing record of title; and that recital shall be sufficient authority to the Registrar-General of Land to amend such record of title accordingly, without fee. On such amendment the land transferred shall become subject to and, where applicable, receive the benefit of, all encumbrances, easements, and other interests noted on the record of title.
 
-(7) Within 1 month after the registration of the memorandum of transfer, the transferor shall give to the Chief Surveyor written notice of the registration and of the full name, address, and occupation of the transferee.
+(7) Within 1 month after the registration of the transfer instrument, the transferor shall give to the Chief Surveyor written notice of the registration and of the full name, address, and occupation of the transferee.
 
 1928 No 21 s 35; 1954 No 85 s 4(1)
 
@@ -1143,7 +1172,9 @@ the Minister, without complying with any other requirements of this section, may
 - Section 42(4)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 42(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 42(6): substituted, on 16 December 1983, by section 2 of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 42(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(7): added, on 16 December 1983, by section 2 of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 42(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1277,24 +1308,26 @@ as the case may require.
 
 <a id="DLM46301"></a>
 
-#### 47 Issue of certificates of title to land held for public work
+#### 47 Issue of record of title to land held for public work
 
-(1) Except as provided in subsection (4), where any land has become vested in the Crown or a local authority under this Act or any former Act relating to public works, the District Land Registrar, on the completion of such surveys (if any) as may be necessary, shall at the request of the Minister or local authority issue a certificate of title for the estate in the land or part of the land specified in the request in the name of the Crown or local authority, as the case may require, and that certificate of title shall include a reference to the purposes (if any) for which the land is held, and may be subject to any relevant encumbrances or restrictions.
+(1) Except as provided in subsection (4), where any land has become vested in the Crown or a local authority under this Act or any former Act relating to public works, the Registrar-General of Land, on the completion of such surveys (if any) as may be necessary, shall at the request of the Minister or local authority issue a record of title for the estate in the land or part of the land specified in the request in the name of the Crown or local authority, as the case may require, and that record of title shall include a reference to the purposes (if any) for which the land is held, and may be subject to any relevant encumbrances or restrictions.
 
-(2) Any instrument which relates to the land in any such certificate of title and which is duly executed by a person having the necessary authority may thereafter be registered in accordance with the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(2) Any instrument which relates to the land in any such record of title and which is duly executed by a person having the necessary authority may thereafter be registered in accordance with the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(3) Where any District Land Registrar issues any certificate of title under this section he shall not prepare any duplicate of the certificate of title unless the Minister or local authority so requests; and, where no request is made for the preparation of a duplicate of the certificate of title at the time when the request is made for the issue of the certificate of title—
+(3) *\[Repealed\]*
 
-- (a) the certificate of title shall be held in the register, and for all the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the certificate of title so held shall be deemed to be the duplicate certificate of title, and any duplicate of it thereafter prepared and issued at the request of the Minister or local authority shall be deemed to be the certificate of title:
-- (b) while the held copy of the certificate of title is the only copy of the certificate of title which has been prepared it shall be endorsed to that effect.
-
-(4) Nothing in this section shall apply to any land vested in the Crown in respect of which provision is made by any other Act for the issue of a certificate of title.
+(4) Nothing in this section shall apply to any land vested in the Crown in respect of which provision is made by any other Act for the issue of a record of title.
 
 1952 No 58 s 19
 
 <details><summary>Amendment history</summary>
 
+- Section 47 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 47(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 47(1): amended, on 16 December 1983, by section 3 of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 47(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 47(3): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 47(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1337,7 +1370,7 @@ Every power conferred by this Act on the Minister or a local authority, as the c
 
 (1A) Subsection (1) applies despite any enactment that prescribes a limitation period or other limitation defence.
 
-(2) The provisions of subsection (1) shall be in addition to and not in derogation from the provisions of [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(2) The provisions of subsection (1) shall be in addition to and not in derogation from the provisions of [sections 51](../2017/30-land-transfer-act-2017.md#DLM6731181) and [159](../2017/30-land-transfer-act-2017.md#DLM6731349) of the Land Transfer Act 2017.
 
 1935 No 27 s 12
 
@@ -1345,6 +1378,7 @@ Every power conferred by this Act on the Minister or a local authority, as the c
 
 - Section 51(1): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 - Section 51(1A): inserted, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
+- Section 51(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1432,7 +1466,7 @@ Except as provided in [section 55](#DLM46325), a Proclamation or declaration iss
 
 (2) The former Proclamation or declaration shall thereupon, to the extent to which it has been so revoked, be void and of no effect as from the date on which it was made.
 
-(3) Any registration which in respect of the taking or acquisition of that land has been effected by the District Land Registrar or any other person pursuant to [section 57](#DLM46327), or pursuant to any other authority in that behalf, shall thereupon be cancelled and be deemed to have been of no effect as from the date on which it was made, to the same extent to which the said Proclamation or declaration has been so revoked.
+(3) Any registration which in respect of the taking or acquisition of that land has been effected by the Registrar-General of Land or any other person pursuant to [section 57](#DLM46327), or pursuant to any other authority in that behalf, shall thereupon be cancelled and be deemed to have been of no effect as from the date on which it was made, to the same extent to which the said Proclamation or declaration has been so revoked.
 
 (4) Any person who has or had any interest in the land so acquired or taken and who has, in respect of that interest suffered any loss or damage by reason of the Proclamation or declaration shall be entitled to recover compensation for that loss or damage under this Act in the same manner as if it were compensation payable under this Act.
 
@@ -1445,6 +1479,12 @@ Except as provided in [section 55](#DLM46325), a Proclamation or declaration iss
 
 1928 No 21 s 27
 
+<details><summary>Amendment history</summary>
+
+- Section 54(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM46325"></a>
 
 #### 55 Amending or revoking documents
@@ -1455,42 +1495,59 @@ If any Proclamation, Order in Council, notice, declaration, or other document ex
 
 #### 56 Minor misdescription not to invalidate documents
 
-The validity of any Proclamation, Order in Council, or declaration under this Act shall not be affected by any misdescription in it of the land or of any interest in the land if sufficient information appears on the face of the Proclamation, Order in Council, or declaration, to enable the District Land Registrar to satisfy himself of the land intended to be affected.
+The validity of any Proclamation, Order in Council, or declaration under this Act shall not be affected by any misdescription in it of the land or of any interest in the land if sufficient information appears on the face of the Proclamation, Order in Council, or declaration, to enable the Registrar-General of Land to satisfy himself of the land intended to be affected.
 
 1928 No 21 s 330A; 1973 No 44 s 20
+
+<details><summary>Amendment history</summary>
+
+- Section 56: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM46327"></a>
 
 #### 57 Plan and Proclamation or declaration to be registered
 
-(1) Except as provided in [section 58](#DLM46328), the Minister shall cause a copy of every Proclamation or declaration taking or acquiring or setting apart land and of any plan referred to in it not already held by the District Land Registrar, to be registered without fee in the office of the District Land Registrar.
+(1) Except as provided in [section 58](#DLM46328), the Minister shall cause a copy of every Proclamation or declaration taking or acquiring or setting apart land and of any plan referred to in it not already held by the Registrar-General of Land, to be registered without fee by the Registrar-General of Land.
 
-(2) If the land is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)—
+(2) If the land is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)—
 
-- (a) the District Land Registrar shall cause an entry of the Proclamation or declaration and plan to be made under the proper heading or title in the index book of the Deeds Register Office; and
-- (b) upon such registration the land shall thereupon become subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (a) the Registrar-General of Land shall cause an entry of the Proclamation or declaration and plan to be made under the proper heading or title in the index book of the Deeds Register Office; and
+- (b) upon such registration the land shall thereupon become subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (3) An error in any Proclamation or declaration shall not of itself prevent its registration in respect of the titles to land validly affected.
 
-(4) If the land is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)—
+(4) If the land is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must register the Proclamation or declaration and plan against the land.
 
-- (a) the District Land Registrar shall register the Proclamation or declaration and plan against the land:
-- (b) any person in possession of the Crown grant, certificate of title, or other instrument evidencing the title to the land shall, upon receiving notice from the District Land Registrar or the Minister or local authority in that behalf, deliver up to him such grant, certificate of title, or other instrument to be wholly or partially cancelled, as the case may require; and every person who refuses or neglects so to deliver up any such instrument commits an offence against this Act:
-- (c) the District Land Registrar shall issue free of charge to the registered proprietor of the land not taken a certificate of title for such land, unless—
-  - (i) in the circumstances the District Land Registrar considers such issue to be unwarranted; or
-  - (ii) a Crown grant has not been issued for it.
-
-(5) No person having in his possession any such Crown grant, certificate of title, or other instrument shall be entitled to receive any compensation under this Act until such instrument is delivered up to the District Land Registrar.
+(5) *\[Repealed\]*
 
 1928 No 21 s 28
+
+<details><summary>Amendment history</summary>
+
+- Section 57(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 57(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 57(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 57(2)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 57(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 57(5): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM46328"></a>
 
 #### 58 Proclamation or declaration not registrable to be lodged with Chief Surveyor
 
-In the case of a Proclamation or declaration taking, acquiring, or setting apart any land which is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and dealings with which are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the Minister shall cause a copy of it to be lodged in the office of the Chief Surveyor, and the Chief Surveyor shall cause the land included in the Proclamation or declaration to be shown upon the proper plans and records of the district affected by the Proclamation or declaration in such manner as to prevent the land being disposed of in any manner at variance with the Proclamation or declaration.
+In the case of a Proclamation or declaration taking, acquiring, or setting apart any land which is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and dealings with which are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the Minister shall cause a copy of it to be lodged in the office of the Chief Surveyor, and the Chief Surveyor shall cause the land included in the Proclamation or declaration to be shown upon the proper plans and records of the district affected by the Proclamation or declaration in such manner as to prevent the land being disposed of in any manner at variance with the Proclamation or declaration.
 
 1928 No 21 s 29
+
+<details><summary>Amendment history</summary>
+
+- Section 58: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM46329"></a>
 
@@ -2084,11 +2141,11 @@ is taken or acquired for the public work for which it was notified and the marke
   - (i) was not a willing party to the taking or acquisition of the land; or
   - (ii) was a willing party to the taking or acquisition principally because the land had been notified.
 
-(3) Any money advanced under this section shall constitute a debt due by the person to whom it is paid to the notifying authority who or which paid it, and shall be a charge on the estate or interest of that person in the land acquired by him, or in the land on which a dwelling is constructed by him, with the assistance of such money, and notice of the charge may be registered against that land under the provisions of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md).
+(3) Any money advanced under this section shall constitute a debt due by the person to whom it is paid to the notifying authority who or which paid it, and shall be a charge on the estate or interest of that person in the land acquired by him, or in the land on which a dwelling is constructed by him, with the assistance of such money, and notice of the charge may be registered against that land under the provisions of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017.
 
-(4) Except with the consent of the chief executive of the department within the meaning of section 2 of the Survey Act 1986 (where the notifying authority is the Minister) or the notifying authority (in any other case), a dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered proprietor) shall not be registered while a charge under subsection (3) is registered against the land.
+(4) Except with the consent of the chief executive of the department within the meaning of section 2 of the Survey Act 1986 (where the notifying authority is the Minister) or the notifying authority (in any other case), a dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered owner) shall not be registered while a charge under subsection (3) is registered against the land.
 
-(5) For the purposes of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), notice of any charge under subsection (3) and any certificate releasing any such charge, and any consent under subsection (4), may be signed by the chief executive of the department within the meaning of section 2 of the Survey Act 1986, where the notifying authority is the Minister.
+(5) For the purposes of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017, notice of any charge under subsection (3) and any certificate releasing any such charge, and any consent under subsection (4), may be signed by the chief executive of the department within the meaning of section 2 of the Survey Act 1986, where the notifying authority is the Minister.
 
 (6) Any money advanced under this section shall be repaid to the notifying authority at such reasonable times and on such reasonable terms and conditions (including interest) as may be specified by the notifying authority when making the advance.
 
@@ -2101,7 +2158,10 @@ is taken or acquired for the public work for which it was notified and the marke
 <details><summary>Amendment history</summary>
 
 - Section 73(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 73(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 73(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 73(4): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 73(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 73(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 73(5): amended, on 1 April 1988, by section 22(b) of the Public Works Amendment Act 1988 (1988 No 43).
 
@@ -2123,11 +2183,11 @@ is taken or acquired for the public work for which it was notified, and the mark
 - (a) was not a willing party to the taking or acquisition of the land; or
 - (b) was a willing party to the taking or acquisition principally because the land had been notified.
 
-(3) Any money advanced under this section shall constitute a debt due by the person to whom it is paid to the notifying authority who or which paid it, and shall be a charge on the estate or interest of that person in the land acquired by him with the assistance of such money, and notice of the charge may be registered against that land under the provisions of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md).
+(3) Any money advanced under this section shall constitute a debt due by the person to whom it is paid to the notifying authority who or which paid it, and shall be a charge on the estate or interest of that person in the land acquired by him with the assistance of such money, and notice of the charge may be registered against that land under the provisions of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017.
 
-(4) Except with the consent of the chief executive of the department within the meaning of section 2 of the Survey Act 1986 (where the notifying authority is the Minister) or the notifying authority (in any other case) no dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered proprietor) shall be registered while a charge under this section is registered against the land.
+(4) Except with the consent of the chief executive of the department within the meaning of section 2 of the Survey Act 1986 (where the notifying authority is the Minister) or the notifying authority (in any other case) no dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered owner) shall be registered while a charge under this section is registered against the land.
 
-(5) For the purposes of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), notice of any charge under this section and any certificate releasing any such charge, and any consent under this section, may be signed by the chief executive of the department within the meaning of section 2 of the Survey Act 1986, where the notifying authority is the Minister.
+(5) For the purposes of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017, notice of any charge under this section and any certificate releasing any such charge, and any consent under this section, may be signed by the chief executive of the department within the meaning of section 2 of the Survey Act 1986, where the notifying authority is the Minister.
 
 (6) Any money advanced under this section shall be repaid to the notifying authority at such reasonable times and on such reasonable terms and conditions (including interest) as may be specified by the notifying authority when making the advance.
 
@@ -2136,7 +2196,10 @@ is taken or acquired for the public work for which it was notified, and the mark
 <details><summary>Amendment history</summary>
 
 - Section 74(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 74(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 74(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 74(4): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 74(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 74(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 74(5): amended, on 1 April 1988, by section 23(b) of the Public Works Amendment Act 1988 (1988 No 43).
 
@@ -2712,43 +2775,46 @@ is taken or acquired for the public work for which it was notified, and land rea
 
 (3) Every application under subsection (2) shall be made in accordance with [Part 5](#DLM46329) as if the application were a claim for compensation under that Part; and the said Part 5 shall, with the necessary modifications, apply in respect of every such application accordingly.
 
-(4) Any money agreed under subsection (1) to be so due, or fixed by the Tribunal under subsection (2), shall constitute a debt due to the Crown or the local authority and shall be a charge on the estate or interest in the land so granted to that person, and an instrument of charge may be registered against that land under the provisions of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md).
+(4) Any money agreed under subsection (1) to be so due, or fixed by the Tribunal under subsection (2), shall constitute a debt due to the Crown or the local authority and shall be a charge on the estate or interest in the land so granted to that person, and an instrument of charge may be registered against that land under the provisions of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017.
 
-(5) Except with the consent of the chief executive of the department within the meaning of the Survey Act 1986 or General Manager of Railways (where the money is due to the Crown) or the local authority (where the money is due to the local authority), no dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered proprietor) shall be registered while a charge under subsection (4) is registered against the land.
+(5) Except with the consent of the chief executive of the department within the meaning of the Survey Act 1986 or General Manager of Railways (where the money is due to the Crown) or the local authority (where the money is due to the local authority), no dealing in connection with any such estate or interest (other than a dealing which is not required to be executed by the registered owner) shall be registered while a charge under subsection (4) is registered against the land.
 
-(6) For the purposes of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), notice of any charge under subsection (4) and any certificate releasing any such charge, and any consent under subsection (5), may be signed by the chief executive of the department within the meaning of the Survey Act 1986 or the General Manager of Railways, or local authority, as the case may require.
+(6) For the purposes of [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017, notice of any charge under subsection (4) and any certificate releasing any such charge, and any consent under subsection (5), may be signed by the chief executive of the department within the meaning of the Survey Act 1986 or the General Manager of Railways, or local authority, as the case may require.
 
-(7) On completion of such surveys (if any) as may be necessary, there shall be registered in the office of the District Land Registrar a certificate by the Minister, Minister of Railways, or the local authority, as the case may require, in the form set out in [Schedule 5](#DLM48634).
+(7) On completion of such surveys (if any) as may be necessary, there shall be registered with the Registrar-General of Land a certificate by the Minister, Minister of Railways, or the local authority, as the case may require, in the form set out in [Schedule 5](#DLM48634).
 
-(8) If a certificate of title for the land has not been issued, the certificate issued under this section by the Minister or Minister of Railways shall have the same effect as a warrant issued under the hand of the Governor-General in accordance with [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and shall be deemed to be such a warrant; and the District Land Registrar shall without fee issue a certificate of title for the land in form 1 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act.
+(8) Upon receipt of a certificate from the Minister or the Minister of Railways, the Registrar-General of Land must, without payment of any fee,—
 
-(8A) If a certificate of title for the land has been issued, the certificate issued under this section by the Minister or Minister of Railways shall be deemed to be a memorandum of transfer of the land described in it from the Crown to the person to whom the land is granted; and the District Land Registrar shall register it without fee.
+- (a) if there is no record of title for the land, create a record of title for the land; or
+- (b) if there is a record of title for the land, update the record of title for the land.
 
-(9) Every certificate issued under this section by a local authority shall be deemed to be a memorandum of transfer of the land described in it from the local authority to the person to whom the land is granted; and the District Land Registrar shall register it without fee.
+(8A) *\[Repealed\]*
 
-(9A) Subject to subsection (9C), any certificate issued under this section may contain a recital that the land to which the certificate relates shall be amalgamated with any other land in an existing certificate of title; and that recital shall be sufficient authority to the District Land Registrar to amend such certificate of title accordingly, without fee. On such amendment the land granted shall become subject to and, where applicable, receive the benefit of, all encumbrances, easements, and other interests noted on the certificate of title.
+(9) Every certificate issued under this section by a local authority shall be deemed to be a transfer instrument of the land described in it from the local authority to the person to whom the land is granted; and the Registrar-General of Land shall register it without fee.
 
-(9B) Where any land is so amalgamated, the District Land Registrar may, if he thinks fit, dispense with any survey that would otherwise be required for the purposes of the issue of a certificate of title under this section, and may issue a certificate of title limited as to parcels.
+(9A) Subject to subsection (9C), any certificate issued under this section may contain a recital that the land to which the certificate relates shall be amalgamated with any other land in an existing record of title; and that recital shall be sufficient authority to the Registrar-General of Land to amend such record of title accordingly, without fee. On such amendment the land granted shall become subject to and, where applicable, receive the benefit of, all encumbrances, easements, and other interests noted on the record of title.
 
-(9C) Before including a recital in a certificate under subsection (9A), the Minister, Minister of Railways, or local authority, as the case may be, shall consult with the District Land Registrar as to whether or not it is practicable to amalgamate the land in an existing certificate of title and, if the District Land Registrar advises that it is not practicable to do so, no such recital shall be included in the certificate.
+(9B) Where any land is so amalgamated, the Registrar-General of Land may, if he or she thinks fit, dispense with any survey that would otherwise be required for the purposes of the issuing of a record of title under this section, and may issue a record of title qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
 
-(10) If the Chief Surveyor considers it necessary or expedient or if in any case the District Land Registrar so requests, before any land is granted to any person under this section the Chief Surveyor shall allocate a new description to the land, and shall forward to the District Land Registrar a copy of the description, and the Registrar shall amend his records accordingly.
+(9C) Before including a recital in a certificate under subsection (9A), the Minister, Minister of Railways, or local authority, as the case may be, shall consult with the Registrar-General of Land as to whether or not it is practicable to amalgamate the land in an existing record of title and, if the Registrar-General of Land advises that it is not practicable to do so, no such recital shall be included in the certificate.
 
-(11) The land comprised in any certificate of title issued pursuant to any certificate issued under subsection (8), shall, if not already subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), become subject to that Act as from the date fixed by the last-mentioned certificate as the date of acquisition of title to it, and that date shall for all purposes whatever be deemed the ante-vesting date in the same manner as if the ante-vesting date had been inserted in a Crown grant of the land.
+(10) If the Chief Surveyor considers it necessary or expedient or if in any case the Registrar-General of Land so requests, before any land is granted to any person under this section the Chief Surveyor shall allocate a new description to the land, and shall forward to the Registrar-General of Land a copy of the description, and the Registrar shall amend his records accordingly.
+
+(11) The land comprised in a record of title issued pursuant to a certificate issued under subsection (8), if it is not already subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), becomes subject to that Act as from the date fixed by the certificate as the date of acquisition of title to it, and that date is for all purposes deemed to be the ante-vesting date.
 
 (12) *\[Repealed\]*
 
 (13) *\[Repealed\]*
 
-(14) Where any land acquired under this Act is subject to or has the benefit of any encumbrance, lien, or interest, and land is to be granted in exchange under this section, any certificate of title issued under this section, with the consent of the person to whom the land is to be granted, may show that the land to which the certificate relates is to be subject to or is to have the benefit of any such encumbrance, lien, or interest that is specified in the certificate.
+(14) Where any land acquired under this Act is subject to or has the benefit of any encumbrance, lien, or interest, and land is to be granted in exchange under this section, any record of title issued under this section, with the consent of the person to whom the land is to be granted, may show that the land to which the certificate relates is to be subject to or is to have the benefit of any such encumbrance, lien, or interest that is specified in the certificate.
 
-(15) Every instrument creating or evidencing or affecting any such encumbrance, lien, or interest, and all covenants and other provisions expressed or implied therein, shall be construed as if the land for which the certificate of title is issued were the land, or (as the case may be) part of the land, to which the instrument relates.
+(15) Every instrument creating or evidencing or affecting any such encumbrance, lien, or interest, and all covenants and other provisions expressed or implied therein, shall be construed as if the land for which the record of title is issued were the land, or (as the case may be) part of the land, to which the instrument relates.
 
-(16) On the issue of any such certificate of title so subject to any registered encumbrance, lien, or interest, the District Land Registrar shall enter in the appropriate register, and record on any relevant instrument, memorials showing that the land is affected by subsections (14) and (15) and the certificate.
+(16) The Registrar-General of Land must record on the relevant record of title memorials showing that the land is affected by subsections (14) and (15) and the certificate.
 
 (17) Where any land subject to any reservation or restriction is taken or acquired under this Act and land is to be granted under this section, the land so granted shall, unless the Minister or the Minister of Railways or the local authority otherwise directs, be issued subject to that reservation or restriction.
 
-(18) Every certificate issued under this section shall be conclusive evidence to the District Land Registrar of the matters required or permitted by this section to be therein stated, and that all consents required under this section have been obtained.
+(18) Every certificate issued under this section shall be conclusive evidence to the Registrar-General of Land of the matters required or permitted by this section to be therein stated, and that all consents required under this section have been obtained.
 
 (19) Within 1 month after the registration of a certificate under this section, the grantor shall give to the Chief Surveyor written notice of the registration and of the full name, address, and occupation of the grantee.
 
@@ -2756,18 +2822,31 @@ is taken or acquired for the public work for which it was notified, and land rea
 
 <details><summary>Amendment history</summary>
 
+- Section 107(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 107(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 107(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(6): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 107(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(7): amended, on 16 December 1983, by section 4(1) of the Public Works Amendment Act 1983 (1983 No 150).
-- Section 107(8): amended, on 16 December 1983, by section 4(2) of the Public Works Amendment Act 1983 (1983 No 150).
-- Section 107(8A): inserted, on 16 December 1983, by section 4(3) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 107(8): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 107(8A): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 107(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(9A): inserted, on 16 December 1983, by section 4(4) of the Public Works Amendment Act 1983 (1983 No 150).
-- Section 107(9B): inserted, on 16 December 1983, by section 4(4) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 107(9A): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 107(9B): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(9C): inserted, on 16 December 1983, by section 4(4) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 107(9C): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 107(10): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(10): amended, on 16 December 1983, by section 4(5) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 107(11): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(12): repealed, on 16 December 1983, by section 4(6) of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 107(13): repealed, on 16 December 1983, by section 4(6) of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 107(14): substituted, on 16 December 1983, by section 4(7) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 107(14): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 107(15): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 107(16): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 197(18): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 107(19): added, on 16 December 1983, by section 4(8) of the Public Works Amendment Act 1983 (1983 No 150).
 
 </details>
@@ -2996,7 +3075,7 @@ In this Part, unless the context otherwise requires,—
 - (f) *\[Repealed\]*
 - (g) the New Zealand Transport Agency, in the case of a State highway or proposed State highway:
 - (h) the territorial authority in whose district the land is situated, in the case of a road or proposed road, as defined in [section 315](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974:
-- (i) all other persons who have any registered interest in the land, or any other interest disclosed by a register under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
+- (i) all other persons who have any registered interest in the land, or any other interest disclosed by a register under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
 
 (3) On the date of the publication in the *Gazette* of a notice issued under subsection (1), or on such later date as may be specified in that notice as the date on which it shall take effect, all land to which the notice relates shall—
 
@@ -3010,6 +3089,7 @@ In this Part, unless the context otherwise requires,—
 - Section 114(2)(e): substituted, on 1 April 1988, by section 31(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 114(2)(f): repealed, on 1 April 1988, by section 31(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 114(2)(g): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 114(2)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3017,22 +3097,22 @@ In this Part, unless the context otherwise requires,—
 
 #### 115 Certificate of consent may be registered
 
-(1) Where it is proposed that land shall be declared to be road pursuant to [section 114](#DLM47315), and any consents required under subsection (2) of that section have been given in writing, the Minister or local authority may forward a certificate in accordance with this section to the District Land Registrar who shall, without fee, register it against the title to all land affected.
+(1) Where it is proposed that land shall be declared to be road pursuant to [section 114](#DLM47315), and any consents required under subsection (2) of that section have been given in writing, the Minister or local authority may forward a certificate in accordance with this section to the Registrar-General of Land who shall, without fee, register it against the title to all land affected.
 
 (2) Every certificate under this section shall set out—
 
-- (a) the description of the land affected by the certificate and (unless the whole of the land comprised in a certificate of title or a surveyed lot is to be affected) the description of the portion to be declared to be road by reference to a plan approved by the Chief Surveyor:
+- (a) the description of the land affected by the certificate and (unless the whole of the land comprised in a record of title or a surveyed lot is to be affected) the description of the portion to be declared to be road by reference to a plan approved by the Chief Surveyor:
 - (b) the name of each person who has given his written consent to the declaring of the land to be road:
-- (c) the total area of severed land and closed road that is to be vested in the registered proprietor in exchange or the fact that no such land is to be vested, as the case may require:
+- (c) the total area of severed land and closed road that is to be vested in the registered owner in exchange or the fact that no such land is to be vested, as the case may require:
 - (d) the place where, and the hours during which, the plans and consents (or copies of them) may be inspected, and a reference by which they may be identified.
 
-(3) The validity of a certificate under this section shall not be affected by any misdescription in it of the land if sufficient information appears on the face of the certificate for the District Land Registrar to identify the land intended to be affected by it.
+(3) The validity of a certificate under this section shall not be affected by any misdescription in it of the land if sufficient information appears on the face of the certificate for the Registrar-General of Land to identify the land intended to be affected by it.
 
 (4) Where, after the registration of such a certificate, any person registers an interest in any land affected by it, the consent of that person shall not be required to the Minister making a declaration under [section 114(1)](#DLM47315).
 
-(5) If, before the giving of any notice under [section 114](#DLM47315), any mortgage or charge is registered against the land after the registration of the certificate, and the registered proprietor and the mortgagee or chargeholder stipulate in writing that the land or closed road being vested in the registered proprietor in exchange for the land being declared to be road is to be subject to such new mortgage or charge, the original consents shall be deemed to be varied accordingly.
+(5) If, before the giving of any notice under [section 114](#DLM47315), any mortgage or charge is registered against the land after the registration of the certificate, and the registered owner and the mortgagee or chargeholder stipulate in writing that the land or closed road being vested in the registered owner in exchange for the land being declared to be road is to be subject to such new mortgage or charge, the original consents shall be deemed to be varied accordingly.
 
-(6) If, after such a certificate is registered, a memorandum of transfer of the fee simple of the land affected by the certificate is registered, any consent that is given on the condition that land or closed road shall be vested in the registered proprietor as at the date of the certificate shall be deemed to be given on the condition that such land or closed road shall be vested in the registered proprietor as at the date of the notice declaring the land to be road.
+(6) If, after such a certificate is registered, a transfer instrument of the fee simple of the land affected by the certificate is registered, any consent that is given on the condition that land or closed road shall be vested in the registered owner as at the date of the certificate shall be deemed to be given on the condition that such land or closed road shall be vested in the registered owner as at the date of the notice declaring the land to be road.
 
 (7) Every person who applies at the place and within the hours specified in a certificate under this section for permission to inspect the copy of the consent shall be shown the copy and any plan referred to in it, and shall if he so requests be advised of the extent to which effect has been given to the consents obtained.
 
@@ -3041,12 +3121,19 @@ In this Part, unless the context otherwise requires,—
 - (a) that any land against which a certificate under this section is registered is not affected or is no longer affected by the proposal to which the certificate refers; or
 - (b) in any other case, as soon as the consents have been acted upon so far as they affect the title or titles against which the certificate is registered—
 
-the Minister or territorial authority may notify the District Land Registrar to that effect and the Registrar shall, without fee, note the discharge against the title to the land.
+the Minister or territorial authority may notify the Registrar-General of Land to that effect and the Registrar shall, without fee, note the discharge against the title to the land.
 
 (9) Every certificate or notice of discharge under this section shall be signed by the Minister or by some person authorised by the Minister in that behalf or, in the case of a territorial authority, shall be signed by the chief executive.
 
 <details><summary>Amendment history</summary>
 
+- Section 115(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 115(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 115(2)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 115(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 115(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 115(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 115(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 115(9): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -3092,7 +3179,7 @@ the Minister or territorial authority may notify the District Land Registrar to 
 
 (4) If the land to be vested pursuant to subsection (3) adjoins land that is settled as a joint family home under the [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254), and the land to be so vested is intended to be included in the land so settled, it may be vested in the settlor or settlors of the joint family home.
 
-(5) Before any land is so vested or disposed of, the Chief Surveyor shall allocate a new description to the land comprising the stopped road, and shall forward to the District Land Registrar a copy of that description, and the Registrar shall amend his records accordingly.
+(5) Before any land is so vested or disposed of, the Chief Surveyor shall allocate a new description to the land comprising the stopped road, and shall forward to the Registrar-General of Land a copy of that description, and the Registrar shall amend his records accordingly.
 
 (6) All land disposed of under this section by way of lease or licence in exchange for land held under lease or licence from the Crown shall be deemed to be incorporated in that lease or licence from the Crown, and shall, subject to any consequential adjustment of rent, be held on the same tenure and upon the same terms and conditions, and be subject to the same rights, titles, interests, and encumbrances, as the other land comprised in that lease or licence.
 
@@ -3106,6 +3193,7 @@ the Minister or territorial authority may notify the District Land Registrar to 
 
 <details><summary>Amendment history</summary>
 
+- Section 117(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 117(8): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
 
 </details>
@@ -3135,7 +3223,7 @@ the Minister or territorial authority may notify the District Land Registrar to 
 
 (2) On the declaration of the taking of any land under subsection (1), the land shall vest—
 
-- (a) in the registered proprietor or proprietors of the land comprised in the certificate of title specified in the notice as that in which the land taken is to be incorporated; or
+- (a) in the registered owner or owners of the land comprised in the record of title specified in the notice as that in which the land taken is to be incorporated; or
 - (b) if no such title is specified, in the territorial authority specified in that behalf in the notice; or
 - (c) if no such title or territorial authority is specified, in the Crown—
 
@@ -3150,29 +3238,35 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 1948 No 39 s 29(6), (6A)–(6C)
 
+<details><summary>Amendment history</summary>
+
+- Section 119(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM47333"></a>
 
 #### 120 Registration
 
 (1) The provisions of [sections 57](#DLM46327) and [58](#DLM46328) shall apply in respect of dealings in land under this Part.
 
-(2) On the presentation to him of a copy of any notice stopping any road under this Part, together with a copy of the plan or plans referred to in it, the District Land Registrar shall note the stopping upon the appropriate folio of the proper register book.
+(2) On the presentation to him of a copy of any notice stopping any road under this Part, together with a copy of the plan or plans referred to in it, the Registrar-General of Land must note the stopping on the appropriate record of title.
 
-(3) The recital in any notice under this Part of the certificate of title for any parcel of land with which any land referred to in the notice is to be amalgamated in one certificate of title shall have the effect of vesting that land in the registered proprietor or proprietors for the time being of the land comprised in that certificate of title for an estate in fee simple in possession, and shall be sufficient authority to the District Land Registrar to issue such certificate of title, without fee.
+(3) The recital in any notice under this Part of the record of title for any parcel of land with which any land referred to in the notice is to be amalgamated in one record of title shall have the effect of vesting that land in the registered owner or owners for the time being of the land comprised in that record of title for an estate in fee simple in possession, and shall be sufficient authority to the Registrar-General of Land to issue such record of title, without fee.
 
-(4) Notwithstanding anything in the [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254), the recital in any notice under this Part that any registered proprietor to whom subsection (3) applies is the settlor of any adjoining land as a joint family home under that Act, shall be deemed to be a sufficient application to the District Land Registrar to settle the additional land acquired under the notice as part of the joint family home under [section 4](../1964/45-joint-family-homes-act-1964.md#DLM353005) of that Act, and the provisions of that Act shall apply accordingly.
+(4) Notwithstanding anything in the [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254), the recital in any notice under this Part that any registered owner to whom subsection (3) applies is the settlor of any adjoining land as a joint family home under that Act, shall be deemed to be a sufficient application to the Registrar-General of Land to settle the additional land acquired under the notice as part of the joint family home under [section 4](../1964/45-joint-family-homes-act-1964.md#DLM353005) of that Act, and the provisions of that Act shall apply accordingly.
 
-(5) The recital in any notice under this Part, or a certificate under the hand of the Commissioner of Crown Lands appointed under section 12A of the Survey Act 1986, that any land is to be incorporated in any lease or licence pursuant to this Part shall be sufficient authority to the District Land Registrar to make an appropriate entry without fee in respect of the incorporation on the lease or licence or other instrument of title which is registered in his office, and also upon the outstanding duplicate of it.
+(5) The recital in any notice under this Part, or a certificate under the hand of the Commissioner of Crown Lands appointed under section 12A of the Survey Act 1986, that any land is to be incorporated in any lease or licence pursuant to this Part shall be sufficient authority to the Registrar-General of Land to make an appropriate entry without fee on any relevant record of title.
 
 (6) The publication in the *Gazette* of any notice purporting to be issued under this Part shall be conclusive evidence that all conditions precedent to the issue of the notice have been complied with, and no person shall be concerned to inquire whether any consent has been given or other condition attaching to the issue of the notice has been fulfilled.
 
-(7) The consent of any person having a registered interest in any land in respect of which a notice is proposed to be issued under this Part or having an interest in it disclosed by a register under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), but not being the owner or the lessee or licensee of the land, may be dispensed with in any case if the Minister certifies that the interest of that person will not be prejudicially affected by the issue of such a notice.
+(7) The consent of any person having a registered interest in any land in respect of which a notice is proposed to be issued under this Part or having an interest in it disclosed by a register under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), but not being the owner or the lessee or licensee of the land, may be dispensed with in any case if the Minister certifies that the interest of that person will not be prejudicially affected by the issue of such a notice.
 
 (8) Where, in any case to which [section 117(6)](#DLM47324) does not apply, any land that is subject to any registered encumbrance, lien, or interest is declared road with the consent under paragraph (b), or paragraph (c), or paragraph (i) of [section 114(2)](#DLM47315) of the owner or body or persons in whom the land or its control is vested and with the consent of the person entitled to the registered encumbrance, lien, or interest, and other land is vested or otherwise disposed of in exchange for it, then, unless the notice otherwise directs, the other land shall be granted or disposed of subject to that registered encumbrance, lien, or interest.
 
-(9) On the issue of a certificate of title for any land vested or otherwise disposed of in exchange so subject to any registered encumbrance, lien, or interest, every instrument creating or evidencing or affecting that encumbrance, lien, or interest, and all covenants and other provisions expressed or implied in it, shall be construed as if the land so granted or disposed of were the land or, as the case may be, part of the land to which the instrument relates.
+(9) On the issue of a record of title for any land vested or otherwise disposed of in exchange so subject to any registered encumbrance, lien, or interest, every instrument creating or evidencing or affecting that encumbrance, lien, or interest, and all covenants and other provisions expressed or implied in it, shall be construed as if the land so granted or disposed of were the land or, as the case may be, part of the land to which the instrument relates.
 
-(10) On the issue of a certificate of title for any land vested or otherwise disposed of in exchange so subject to any registered encumbrance, lien, or interest, the District Land Registrar shall enter in the appropriate register and record on any relevant instrument a memorial setting out the effect in the circumstances of subsection (9).
+(10) On the issue of a record of title for any land vested or otherwise disposed of in exchange so subject to any registered encumbrance, lien, or interest, the Registrar-General of Land must enter on the register a memorial setting out the effect in the circumstances of subsection (9).
 
 (11) Where any land that is subject to any reservation or restriction is declared road and any other land is vested or otherwise disposed of in exchange for it under this Part, then, unless in any case the Minister otherwise directs, the other land shall be vested or disposed of subject to that reservation or restriction or such other reservations or restrictions as the Minister directs.
 
@@ -3182,7 +3276,14 @@ free from all reservations, restrictions, trusts, rights, titles, estates, or in
 
 <details><summary>Amendment history</summary>
 
+- Section 120(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 120(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 120(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 120(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 120(5): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).
+- Section 120(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 120(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 120(10): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -5041,7 +5142,7 @@ where—
 
 #### 220 Irrigation notice
 
-(1) After any irrigation district is constituted under this Part, the Minister may without fee deposit with the District Land Registrar, for registration against the title of the land affected, a notice under his hand of the constitution of the irrigation district.
+(1) After any irrigation district is constituted under this Part, the Minister may without fee deposit with the Registrar-General of Land, for registration against the title of the land affected, a notice under his hand of the constitution of the irrigation district.
 
 (2) Every notice deposited under this section shall describe the land affected by the notice, and shall state—
 
@@ -5049,32 +5150,44 @@ where—
 - (b) that particulars of the charge so payable, including the current amount and the basis of calculation, are available from such office as may be stated in it; and
 - (c) the *Gazette* reference of the Order in Council constituting the irrigation district.
 
-(3) The District Land Registrar shall, on the deposit of any notice under this section, without fee register it against the title to the land affected by it.
+(3) The Registrar-General of Land shall, on the deposit of any notice under this section, without fee register it against the title to the land affected by it.
 
 (4) The registration of a notice under this section shall be deemed to give notice of the annual charge to all persons having any estate or interest in the land comprised in the title against which the certificate is registered, in mortgages and charges of that land, and in rights, easements, and appurtenances belonging to that land, or usually held and enjoyed with it, and their successors in title.
 
-(5) In the event of the water supply works being abandoned, discontinued, or disposed of by the Minister, he shall, on payment of all money payable in respect of any charge referred to in any notice registered under subsection (3), without fee deposit with the District Land Registrar a release of the notice; and the District Land Registrar shall without fee register the release.
+(5) In the event of the water supply works being abandoned, discontinued, or disposed of by the Minister, he shall, on payment of all money payable in respect of any charge referred to in any notice registered under subsection (3), without fee deposit with the Registrar-General of Land a release of the notice; and the Registrar-General of Land shall without fee register the release.
 
 1975 No 138 s 25
+
+<details><summary>Amendment history</summary>
+
+- Section 220(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 220(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 220(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM48319"></a>
 
 #### 221 Charge on land
 
-(1) If at any time any money that is due and payable to the Crown in respect of any basic charge or water availability charge or of water supplied under this Part to or for the benefit of any land, whether or not such land is in an irrigation district, is unpaid, the Minister may without fee deposit with the District Land Registrar a certificate under his hand describing the land and specifying the amount due and unpaid in respect of it; and the District Land Registrar shall without fee register the certificate against the title to the land affected by it.
+(1) If at any time any money that is due and payable to the Crown in respect of any basic charge or water availability charge or of water supplied under this Part to or for the benefit of any land, whether or not such land is in an irrigation district, is unpaid, the Minister may without fee deposit with the Registrar-General of Land a certificate under his hand describing the land and specifying the amount due and unpaid in respect of it; and the Registrar-General of Land shall without fee register the certificate against the title to the land affected by it.
 
-(2) While a certificate is so registered, no transfer, conveyance, mortgage, lease, or other instrument affecting the land or any estate or interest therein, or any part of it, shall be registered or lodged with the District Land Registrar without the prior written consent of the Minister.
+(2) While a certificate is so registered, no transfer, conveyance, mortgage, lease, or other instrument affecting the land or any estate or interest therein, or any part of it, shall be registered or lodged with the Registrar-General of Land without the prior written consent of the Minister.
 
-(3) In addition to all other powers and remedies conferred on the Crown by any Act, agreement, or instrument, the Crown shall, for the recovery of the money specified in any certificate registered under subsection (1) against the title of any land, have the same powers and remedies under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961), as the case may be, as if the certificate were a mortgage of the land.
+(3) In addition to all other powers and remedies conferred on the Crown by any Act, agreement, or instrument, the Crown shall, for the recovery of the money specified in any certificate registered under subsection (1) against the title of any land, have the same powers and remedies under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961), as the case may be, as if the certificate were a mortgage of the land.
 
-(4) On the payment of all money for the time being secured by any certificate registered under subsection (1), the Minister shall without fee deposit with the District Land Registrar a release of the certificate; and the District Land Registrar shall, without fee, register the release.
+(4) On the payment of all money for the time being secured by any certificate registered under subsection (1), the Minister shall without fee deposit with the Registrar-General of Land a release of the certificate; and the Registrar-General of Land shall, without fee, register the release.
 
 1975 No 138 s 26
 
 <details><summary>Amendment history</summary>
 
+- Section 221(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 221(1): amended, on 1 April 1988, by section 68 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 221(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 221(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 221(3): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 221(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -5267,7 +5380,7 @@ Notwithstanding anything to the contrary in any Act, it shall be lawful and be d
 
 (2) Where the full amount of the estimated cost of such work has not been paid to the Minister of Agriculture before the commencement of the work, the amount not paid shall constitute a debt due to the Crown and shall be a charge against the land, and notice of the charge may be registered against the land under the provisions of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md).
 
-(3) Except with the consent of the chief executive of the new Ministry, a dealing in connection with any such land (other than a dealing which is not required to be executed by the registered proprietor) shall not be registered while a charge under subsection (2) is registered against the land.
+(3) Except with the consent of the chief executive of the new Ministry, a dealing in connection with any such land (other than a dealing which is not required to be executed by the registered owner) shall not be registered while a charge under subsection (2) is registered against the land.
 
 (4) For the purposes of the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), notice of any charge under subsection (2) and any certificate releasing any such charge, and any consent under subsection (3), may be signed by the chief executive of the new Ministry.
 
@@ -5277,6 +5390,7 @@ Notwithstanding anything to the contrary in any Act, it shall be lawful and be d
 
 - Section 229(1): amended, on 1 April 1988, by section 73(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 229(2): amended, on 1 April 1988, by section 73(2) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 229(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 229(3): amended, on 1 March 1998, by [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 229(3): amended, on 1 April 1988, by section 73(3) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 229(4): amended, on 1 March 1998, by [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
@@ -5386,13 +5500,14 @@ Except as provided in [section 234](#DLM48365), in every case where, under this 
 
 (3) Any such restriction, prohibition, or requirement shall run with the land notwithstanding that the land may be subsequently disposed of by the Crown.
 
-(4) The Minister shall lodge a copy of every notice made under this section with the District Land Registrar who shall without fee deposit it in his office and register against the title to all land affected by it a memorial that the land described in the notice is subject to the restriction, prohibition, or requirement imposed by the notice.
+(4) The Minister shall lodge a copy of every notice made under this section with the Registrar-General of Land who shall without fee deposit it in his office and register against the title to all land affected by it a memorial that the land described in the notice is subject to the restriction, prohibition, or requirement imposed by the notice.
 
 (5) Any such restriction, prohibition, or requirement may at any time in the same manner be revoked or varied.
 
 <details><summary>Amendment history</summary>
 
 - Section 236(1): amended, on 1 April 1988, by section 79 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 236(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -6391,6 +6506,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
