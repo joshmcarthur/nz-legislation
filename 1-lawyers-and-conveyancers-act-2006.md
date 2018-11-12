@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 20 March 2006
 
@@ -37,7 +37,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Lawyers and Conveyancers Act 2006 brought into force, on 1 August 2008, by the [Lawyers and Conveyancers Act Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/182-lawyers-and-conveyancers-act-commencement-order-2008.md#DLM1403219) (SR 2008/182).
+- Section 2: Lawyers and Conveyancers Act 2006 brought into force, on 1 August 2008, by [clause 2](../../../secondary-legislation/pco-drafted/2008/182-lawyers-and-conveyancers-act-commencement-order-2008.md#DLM1403224) of the Lawyers and Conveyancers Act Commencement Order 2008 (SR 2008/182).
 
 </details>
 
@@ -130,9 +130,9 @@ In this Act, unless the context otherwise requires,—
   - (ii) the grant of a mortgage or charge over any interest in land; or
   - (iii) the creation of a trust affecting any real property or any interest in land; and
 - (c) includes any legal services that are incidental to, or ancillary to, any work of a kind described in paragraph (a) or paragraph (b); and
-- (d) includes, in particular, the presenting of any instrument for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) and the carrying out of any other work required by either of those Acts to be performed by, or on behalf of, persons seeking to effect registration of instruments; but
+- (d) includes, in particular, the presenting of any instrument for registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) and the carrying out of any other work required by either of those Acts to be performed by, or on behalf of, persons seeking to effect registration of instruments; but
 - (e) does not include the legal work involved in the preparation or drafting of a will; and
-- (f) despite paragraph (d), does not include the work (not being legal work) involved in an agent of a practitioner or incorporated firm presenting an instrument for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134)
+- (f) despite paragraph (d), does not include the work (not being legal work) involved in an agent of a practitioner or incorporated firm presenting an instrument for registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134)
 
 **conveyancing practitioner** means a person who holds a current practising certificate issued by the New Zealand Society of Conveyancers
 
@@ -431,6 +431,8 @@ whether of New Zealand or any other country
 <details><summary>Amendment history</summary>
 
 - Section 6 **community law centre**: substituted, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
+- Section 6 **conveyancing** paragraph (d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 6 **conveyancing** paragraph (f): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 6 **employee**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 6 **employer organisation**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 6 **health professional organisation**: inserted (with effect from 1 August 2008), on 4 August 2008, by [section 5](../2008/54-lawyers-and-conveyancers-amendment-act-2008.md#DLM1375413) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
@@ -3243,7 +3245,7 @@ A Standards Committee that receives a report from an investigator may, in its di
 - (e) the Council of the New Zealand Law Society or the Council of the New Zealand Society of Conveyancers, as the case may require:
 - (f) a qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013):
 - (g) any Police employee or member of the Serious Fraud Office acting in the performance of his or her duty:
-- (h) the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment:
+- (h) the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any other enactment:
 - (i) any client of the practitioner or former practitioner to whom, or of the incorporated firm or former incorporated firm to which, the report relates.
 
 1982 No 123 [s 85(6)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
@@ -3252,6 +3254,7 @@ A Standards Committee that receives a report from an investigator may, in its di
 
 - Section 150(f): replaced, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 150(g): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 150(h): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3459,7 +3462,7 @@ If, under [section 154(a)](#DLM366194), a Standards Committee lays before the Di
 
 #### 159 Power to notify Registrar-General of Land
 
-(1) If a Standards Committee makes a determination of the kind described in [section 152(2)(a) or (b)](#DLM366192), that Standards Committee may give written notice of the making of the determination to the Registrar-General of Land if the Standards Committee considers that the giving of notice of the making of that determination to the Registrar-General is or may be relevant to the discharge by the Registrar-General of his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
+(1) If a Standards Committee makes a determination of the kind described in [section 152(2)(a) or (b)](#DLM366192), that Standards Committee may give written notice of the making of the determination to the Registrar-General of Land if the Standards Committee considers that the giving of notice of the making of that determination to the Registrar-General is or may be relevant to the discharge by the Registrar-General of his or her duties under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any other enactment.
 
 (2) If the determination is of the kind described in [section 152(2)(a)](#DLM366192), the notice must—
 
@@ -3467,6 +3470,12 @@ If, under [section 154(a)](#DLM366194), a Standards Committee lays before the Di
 - (b) contain a copy of the charge laid before the New Zealand Disciplinary Tribunal in accordance with [section 154](#DLM366194).
 
 (3) If the determination is of the kind described in [section 152(2)(b)](#DLM366192), the notice must comply with [section 158(2)](#DLM366700) as if it were a notice given under section 158(1).
+
+<details><summary>Amendment history</summary>
+
+- Section 159(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM366702"></a>
 
@@ -3743,7 +3752,13 @@ A Standards Committee that exercises in respect of any practitioner or former pr
 
 #### 178 Power to notify Registrar-General of Land
 
-A Standards Committee that exercises in respect of any practitioner or former practitioner or any related person or entity any power under [section 164](#DLM366707) or [section 169](#DLM366712) may give written notice to the Registrar-General of Land of the actions taken by the Standards Committee and of the circumstances that have occasioned the intervention in the practice of the practitioner or former practitioner if the Standards Committee considers that the giving of notice of that intervention or of those circumstances or of both to the Registrar-General of Land is or may be relevant to the discharge by the Registrar-General of his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
+A Standards Committee that exercises in respect of any practitioner or former practitioner or any related person or entity any power under [section 164](#DLM366707) or [section 169](#DLM366712) may give written notice to the Registrar-General of Land of the actions taken by the Standards Committee and of the circumstances that have occasioned the intervention in the practice of the practitioner or former practitioner if the Standards Committee considers that the giving of notice of that intervention or of those circumstances or of both to the Registrar-General of Land is or may be relevant to the discharge by the Registrar-General of his or her duties under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 178: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM366722"></a>
 
@@ -3918,7 +3933,7 @@ Every counsel appearing before a Standards Committee has the same privileges and
 - (f) to any person who—
   - (i) holds office under [section 109](#DLM366138) as a person appointed to examine the accounts of lawyers or firms of lawyers or incorporated law firms or as a person appointed to examine the accounts of conveyancing practitioners or firms of conveyancing practitioners or incorporated conveyancing firms; and
   - (ii) is acting in the performance of his or her duty under [section 109](#DLM366138); or
-- (g) to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment; or
+- (g) to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any other enactment; or
 - (h) in evidence in any court.
 
 1982 No 123 [s 85(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
@@ -3928,6 +3943,7 @@ Every counsel appearing before a Standards Committee has the same privileges and
 - Section 188(2)(d)(iv): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 188(2)(d)(iv): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 188(2)(e): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 188(2)(g): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -4647,7 +4663,7 @@ the Minister may appoint a suitable person to act for the deputy chairperson for
 
 (3) Every question before the Disciplinary Tribunal or a division of the Disciplinary Tribunal is to be determined by the opinion of the majority of the members present at a sitting of the Disciplinary Tribunal or division, and, if the members are equally divided in their opinions, that of the chairperson prevails.
 
-(4) Subsection (1) is subject to subsection (5) (which permits a reduced, specified 3-member quorum for specified purposes) and [section 244(2)](#DLM366797) (which specifies minimum attendance and voting requirements for the making of certain orders).
+(4) Subsection (1) is subject to subsection (5) (which permits a reduced, specified 3-member quorum for specified purposes) and [section 244(2)](#DLM366799) (which specifies minimum attendance and voting requirements for the making of certain orders).
 
 (5) For the purposes specified in [section 240(4)](#DLM366795) (which relates to interim name suppression orders), and for the purposes of [section 245](#DLM367300) (which relates to interim suspension from practice), the quorum at any sitting of the Disciplinary Tribunal or a division of the Disciplinary Tribunal is (not only compliance with subsection (2)(b) of this section, but also) the following 3 members of the Disciplinary Tribunal:
 
@@ -6689,7 +6705,7 @@ The enactments specified in [Schedule 6](#DLM368195) are amended in the manner i
 
 OIC 2008-08-01
 
-[Section 8](../2004/90-care-of-children-act-2004.md#DLM317244) **lawyer** of the Care of Children Act 2004 [Section 393(4)](../1993/105-companies-act-1993.md#DLM323278) of the Companies Act 1993 [Section 50(1)](../1994/143-copyright-act-1994.md#DLM345976) **prescribed library** paragraph (c) of the Copyright Act 1994 [Section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) **legal adviser** paragraph (a) of the Corrections Act 2004 [Section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) **lawyer** of the Credit Contracts and Consumer Finance Act 2003 [Section 2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) **lawyer** of the Criminal Investigations (Bodily Samples) Act 1995 [Section 162(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 [Section 162(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) **lawyer** of the Domestic Violence Act 1995 [Section 35A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 [Section 3(1)(la)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 [Section 222(2)](../2003/51-gambling-act-2003.md#DLM209713)of the Gambling Act 2003 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) **solicitor** of the Housing Corporation Act 1974 [Section 43A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 [Section 43A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 [Section NF 9(1)(e)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 [Section NF 9(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 [Section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587)**lawyer** of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 [Section 8(f)](../1981/23-juries-act-1981.md#DLM44673) of the Juries Act 1981 [Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) **lawyer** of the Legal Services Act 2000 [Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) **Special Fund** of the Legal Services Act 2000 [Section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 [Schedule 3 clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958 [Section 74(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 [Section 74(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 [Section 2](../1976/166-matrimonial-property-act-1976.md#DLM441012) **lawyer** of the Property (Relationships) Act 1976 [Section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) **lawyer** of the Retirement Villages Act 2003 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) **authorised transaction** paragraph (b) of the Securities Transfer Act 1991 [Section 24(4)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) of the Serious Fraud Office Act 1990 [Section 24(6)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) of the Serious Fraud Office Act 1990 [Section 11(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 [Section 198A(1)](../1957/87-summary-proceedings-act-1957.md#DLM314014) of the Summary Proceedings Act 1957 [Section 20(2)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 20(3)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 20(7)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 45(2)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) of the Terrorism Suppression Act 2002 [Section 45(3)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) of the Terrorism Suppression Act 2002 [Section 2(1)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410798) **local registration authority** paragraph (b)(ii) of the Trans-Tasman Mutual Recognition Act 1997 [Section 5(1)(ha)](../1971/28-unclaimed-money-act-1971.md#DLM398449) of the Unclaimed Money Act 1971 [Section 4](../2002/39-victims-rights-act-2002.md#DLM157820) **lawyer** of the Victims' Rights Act 2002
+[Section 8](../2004/90-care-of-children-act-2004.md#DLM317244) **lawyer** of the Care of Children Act 2004 [Section 393(4)](../1993/105-companies-act-1993.md#DLM323278) of the Companies Act 1993 [Section 50(1)](../1994/143-copyright-act-1994.md#DLM345976) **prescribed library** paragraph (c) of the Copyright Act 1994 [Section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) **legal adviser** paragraph (a) of the Corrections Act 2004 [Section 5](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211520) **lawyer** of the Credit Contracts and Consumer Finance Act 2003 [Section 2(1)](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368913) **lawyer** of the Criminal Investigations (Bodily Samples) Act 1995 [Section 162(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 [Section 162(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) **lawyer** of the Domestic Violence Act 1995 [Section 35A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/27-evidence-amendment-act-no-2-1980.md) of the Evidence Amendment Act (No 2) 1980 [Section 3(1)(la)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) of the Financial Transactions Reporting Act 1996 [Section 222(2)](../2003/51-gambling-act-2003.md#DLM209713)of the Gambling Act 2003 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) **solicitor** of the Housing Corporation Act 1974 [Section 43A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 [Section 43A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) of the Housing Corporation Act 1974 [Section NF 9(1)(e)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 [Section NF 9(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 [Section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587)**lawyer** of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 [Section 8(f)](../1981/23-juries-act-1981.md#DLM44673) of the Juries Act 1981 [Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) **lawyer** of the Legal Services Act 2000 [Section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) **Special Fund** of the Legal Services Act 2000 [Section 101(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) of the Patents Act 1953 Schedule 3 [clause 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md) of the Police Act 1958 [Section 74(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 [Section 74(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) of the Proceeds of Crime Act 1991 [Section 2](../1976/166-matrimonial-property-act-1976.md#DLM441012) **lawyer** of the Property (Relationships) Act 1976 [Section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) **lawyer** of the Retirement Villages Act 2003 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/119-securities-transfer-act-1991.md) **authorised transaction** paragraph (b) of the Securities Transfer Act 1991 [Section 24(4)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) of the Serious Fraud Office Act 1990 [Section 24(6)](../1990/51-serious-fraud-office-act-1990.md#DLM211455) of the Serious Fraud Office Act 1990 [Section 11(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 [Section 198A(1)](../1957/87-summary-proceedings-act-1957.md#DLM314014) of the Summary Proceedings Act 1957 [Section 20(2)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 20(3)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 20(7)](../1994/166-tax-administration-act-1994.md#DLM350415) of the Tax Administration Act 1994 [Section 45(2)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) of the Terrorism Suppression Act 2002 [Section 45(3)](../2002/34-terrorism-suppression-act-2002.md#DLM152785) of the Terrorism Suppression Act 2002 [Section 2(1)](../1997/60-trans-tasman-mutual-recognition-act-1997.md#DLM410798) **local registration authority** paragraph (b)(ii) of the Trans-Tasman Mutual Recognition Act 1997 [Section 5(1)(ha)](../1971/28-unclaimed-money-act-1971.md#DLM398449) of the Unclaimed Money Act 1971 [Section 4](../2002/39-victims-rights-act-2002.md#DLM157820) **lawyer** of the Victims' Rights Act 2002
 
 ### Repeals
 
@@ -7692,7 +7708,7 @@ A person appointed under [section 109](#DLM366138) must not communicate any matt
 - (e) in evidence in proceedings before a Standards Committee or the Disciplinary Tribunal; or
 - (f) to the Legal Complaints Review Officer; or
 - (g) to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
-- (h) to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment; or
+- (h) to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any other enactment; or
 - (i) in evidence in any court.
 
 1982 No 123 [s 85(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
@@ -7700,6 +7716,7 @@ A person appointed under [section 109](#DLM366138) must not communicate any matt
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 4(g): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 clause 4(h): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -7724,7 +7741,7 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 - (c) to any auditor of the trust account of the lawyer or conveyancing practitioner or firm or practice:
 - (d) to the Council of the New Zealand Institute of Chartered Accountants or to the governing body of any other accredited body (which in this schedule has the same meaning as in [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011):
 - (e) to a constable or member of the Serious Fraud Office acting in the performance of his or her duty:
-- (f) to the Registrar-General of Land if the society considers that the communication of the contents of the report, or of part of the contents of the report, to the Registrar-General of Land is relevant to the discharge by the Registrar-General of Land of his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment.
+- (f) to the Registrar-General of Land if the society considers that the communication of the contents of the report, or of part of the contents of the report, to the Registrar-General of Land is relevant to the discharge by the Registrar-General of Land of his or her duties under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any other enactment.
 
 1982 No 123 [s 85(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
 
@@ -7733,6 +7750,7 @@ Where the New Zealand Law Society or the New Zealand Society of Conveyancers rec
 - Schedule 2 clause 6(d): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Schedule 2 clause 6(d): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Schedule 2 clause 6(e): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 2 clause 6(f): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -7924,7 +7942,7 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
   - (iii) the Disciplinary Tribunal; or
   - (iv) the Disciplinary Tribunal of the New Zealand Institute of Chartered Accountants or a disciplinary tribunal, committee, or other body of any other accredited body (within the meaning of [section 6(1)](../2011/21-auditor-regulation-act-2011.md#DLM3230581) of the Auditor Regulation Act 2011); or
 - (c) to a constable or member of the Serious Fraud Office acting in the performance of his or her duty; or
-- (d) to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any other enactment; or
+- (d) to the Registrar-General of Land for the purpose of enabling the Registrar-General of Land to discharge his or her duties under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any other enactment; or
 - (e) in evidence in any court.
 
 1982 No 123 [s 85(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
@@ -7935,6 +7953,7 @@ Every counsel appearing before the Legal Complaints Review Officer has the same 
 - Schedule 3 clause 10(2)(b)(iv): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Schedule 3 clause 10(2)(b)(iv): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Schedule 3 clause 10(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(iii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 3 clause 10(2)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -8651,9 +8670,13 @@ unless the Council or the committee or person has acted in bad faith.
 
 see section 2
 
+<a id="LMS127286"></a>
+
 #### 1 Title
 
 This Act is the [Lawyers and Conveyancers Amendment Act 2012](../2012/92-lawyers-and-conveyancers-amendment-act-2012.md#DLM2765200).
+
+<a id="LMS127287"></a>
 
 #### 2 Commencement
 
@@ -8661,11 +8684,17 @@ This Act is the [Lawyers and Conveyancers Amendment Act 2012](../2012/92-lawyers
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS127288"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Lawyers and Conveyancers Act 2006.
 
+<a id="LMS127294"></a>
+
 ## Part 2 Amendments relating to other matters
+
+<a id="LMS127289"></a>
 
 #### 7 Purpose of this Part
 
@@ -8686,6 +8715,8 @@ The purpose of this Part is to amend the principal Act to—
 
 ### Appointment of agent to conduct sole practice of lawyer or conveyancing practitioner
 
+<a id="LMS127291"></a>
+
 #### 9 Schedule 1 amended
 
 (1) *Amendment(s) incorporated in the Act(s)*.
@@ -8696,6 +8727,8 @@ The purpose of this Part is to amend the principal Act to—
 - (b) requires a power of that kind to be amended or replaced within 3 months after the date on which this section comes into force so that, as so amended or replaced, it is given for periods that include the period or periods specified in clause 7(ba) of Schedule 1 of the principal Act (as so inserted).
 
 ### Legal Complaints Review Officer
+
+<a id="LMS127293"></a>
 
 #### 12 Applications for review
 
@@ -8723,6 +8756,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89): [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)
 
