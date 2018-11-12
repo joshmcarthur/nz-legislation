@@ -9,15 +9,15 @@ assent: "1988-06-30"
 
 # Finance Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/107-finance-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/107-finance-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/107-finance-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/107/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/107-finance-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/107-finance-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/107-finance-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/107/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 12 November 2018
 
 **Assent:** 30 June 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -126,7 +126,7 @@ There may be paid out of public money, without further appropriation than this s
 
 (1) In this Part, unless the context otherwise requires,—
 
-**appointed day** means the date appointed by the Governor-General in an [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/157-finance-act-appointment-of-date-for-vesting-of-undertaking-of-trust-bank.md) made under [section 9](#DLM133263) for the vesting of the undertaking of Trust Bank Wanganui in Trust Bank Eastern and Central
+**appointed day** means the date appointed by the Governor-General in an Order in Council made under [section 9](#DLM133263) for the vesting of the undertaking of Trust Bank Wanganui in Trust Bank Eastern and Central
 
 **excluded assets** means bank deposits held by Trust Bank Wanganui before the appointed day the value of which is equal to the value of the reserves of Trust Bank Wanganui as determined under subsection (2) and being bank deposits designated by the boards of trustees of Trust Bank Wanganui and Trust Bank Eastern and Central to be excluded assets for the purposes of this Part
 
@@ -167,7 +167,7 @@ There may be paid out of public money, without further appropriation than this s
 
 #### 9 Transfer of undertaking of Trust Bank Wanganui to Trust Bank Eastern and Central
 
-On a date to be appointed by the Governor-General by [Order in Council](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/157-finance-act-appointment-of-date-for-vesting-of-undertaking-of-trust-bank.md) the undertaking of Trust Bank Wanganui shall, by virtue of this Part, vest in Trust Bank Eastern and Central.
+On a date to be appointed by the Governor-General by Order in Council the undertaking of Trust Bank Wanganui shall, by virtue of this Part, vest in Trust Bank Eastern and Central.
 
 <a id="DLM133264"></a>
 
@@ -226,7 +226,7 @@ On and after the appointed day—
 
 #### 14 Registers
 
-(1) No Registrar of Deeds or District Land Registrar or any other person charged with the keeping of any books or registers shall be obliged solely by reason of the foregoing provisions of this Part to change the name of Trust Bank Wanganui to that of Trust Bank Eastern and Central in those books or registers or in any document.
+(1) The Registrar of Deeds, District Land Registrar, or any other person charged with the keeping of any books or registers is not obliged solely by reason of the foregoing provisions of this Part to change the name of Trust Bank Wanganui to that of Trust Bank Eastern and Central in those books or registers or in any document.
 
 (2) The presentation to any registrar or other person of any instrument, whether or not comprising an instrument of transfer, by Trust Bank Eastern and Central—
 
@@ -235,6 +235,12 @@ On and after the appointed day—
 - (c) containing a recital that that property has become vested in Trust Bank Eastern and Central by virtue of the provisions of this Part—
 
 shall, in the absence of evidence of the contrary, be sufficient proof that the property is vested in Trust Bank Eastern and Central.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM133269"></a>
 
@@ -341,13 +347,15 @@ This is a reprint of the Finance Act 1988 that incorporates all the amendments t
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
