@@ -2,16 +2,16 @@
 title: "Anglican Trust for Women and Children Act 1962"
 work: "act/private/1962/4"
 number: "1962 No 4"
-assent: "1962-12-07"
+assent: "1962-12-06"
 ---
 
 <a id="DLM103844"></a>
 
 # Anglican Trust for Women and Children Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1962/4-church-of-england-childrens-trust-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1962/4-church-of-england-childrens-trust-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1962/4-church-of-england-childrens-trust-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/private/1962/4/en/1975-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1962/4-church-of-england-childrens-trust-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1962/4-church-of-england-childrens-trust-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1962/4-church-of-england-childrens-trust-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/private/1962/4/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 October 1975
+**Version as at:** 12 November 2018
 
 **Former title:** Anglican Children's Trust Act 1962
 
@@ -21,9 +21,9 @@ assent: "1962-12-07"
 
 **Commencement:** 7 December 1962
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 <details><summary>Amendment history</summary>
 
@@ -117,11 +117,12 @@ being the existing members of the Board is hereby confirmed and the personnel of
 
 (4) Any real or personal property which becomes vested in the Board otherwise than as hereinbefore provided shall, in the absence of any effective stipulation to the contrary in any will, deed, conveyance, transfer, assignment, or other instrument, be held by the Board upon trust for the objects of the Board and in accordance with the provisions of this Act.
 
-(5) Every District Land Registrar and every other person having charge of any register evidencing the ownership of any property, shall, on written application under the seal of the Board and upon payment of any such fee as may be prescribed in that behalf by any enactment relating to the register, register the Board as proprietor of all estates and interest in land registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or, as the case may require, of any other property vested in the Board by virtue of this Act.
+(5) The Registrar-General of Land and every other person having charge of a register evidencing the ownership of any property, shall, on written application under the seal of the Board and upon payment of any such fee as may be prescribed in that behalf by any enactment relating to the register, register the Board as proprietor of all estates and interest in land registered under the [Land Transfer Act 2017](../../public/2017/30-land-transfer-act-2017.md#DLM6731002) or, as the case may require, of any other property vested in the Board by virtue of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 7(1): amended, on 3 October 1975, by [section 2(2)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) of the Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3 (P)).
+- Section 7(5): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -297,6 +298,8 @@ The objects of the Board are to provide for the care, upbringing, benefit, maint
 
 </details>
 
+<a id="LMS110599"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the Anglican Trust for Women and Children Amendment Act 1968, and shall be read together with and deemed part of the Act heretofore known as the Church of England Children’s Trust Act 1962 (hereinafter referred to as “the principal Act”).
@@ -306,6 +309,8 @@ This Act may be cited as the Anglican Trust for Women and Children Amendment Act
 - Section 1: amended, on 3 October 1975, by [section 2(2)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) of the Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3 (P)).
 
 </details>
+
+<a id="LMS110608"></a>
 
 #### 3 Interpretation
 
@@ -317,7 +322,15 @@ In this Act, unless the context otherwise requires,—
 
 **Henry Brett Memorial Home Trust Board** means the Board of Trustees incorporated in June 1930, pursuant to the Religious, Charitable, and Educational Trusts Act 1908, under the name of The Henry Brett Memorial Home Trust Board
 
-**Registrar** has the same meaning as in the Land Transfer Act 1952.
+**Registrar** has the same meaning as in the Land Transfer Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **Registrar**: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS110609"></a>
 
 #### 5 Dissolution of Children's Home Trust Board and Henry Brett Memorial Home Trust Board and provision incidental thereto
 
@@ -339,11 +352,15 @@ provided that any funds from time to time available after provision, in the disc
 
 </details>
 
+<a id="LMS110610"></a>
+
 #### 6 Validation of acts of Children's Home Trust Board and Henry Brett Memorial Home Trust Board
 
 (1) All acts purporting to be those of the Children's Home Trust Board or of The Henry Brett Memorial Home Trust Board and done in the bona fide exercise of the powers of such Boards respectively or for any of the charitable purposes authorised by the principal Act or this Act shall be deemed to have been duly and properly done and effected and to have been within their powers.
 
 (2) No such act shall be open to challenge on the ground that it was beyond the powers of the trustees or outside their authority or that the Trust Boards or either of them were not duly constituted, nor shall any person affected thereby be entitled to bring any action or exercise any other remedy at law or in equity in respect thereof.
+
+<a id="LMS110611"></a>
 
 #### 7 Bequests, legacies, and gifts to vest in Trust
 
@@ -354,6 +371,8 @@ Any bequest, legacy, or gift which may on or after the commencement of this Act 
 - Section 7: amended, on 3 October 1975, by [section 2(2)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) of the Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3 (P)).
 
 </details>
+
+<a id="LMS110612"></a>
 
 #### 8 Payment of moneys under trusts of will of James Murphy deceased
 
@@ -367,11 +386,15 @@ Any bequest, legacy, or gift which may on or after the commencement of this Act 
 
 </details>
 
+<a id="LMS110613"></a>
+
 #### 9 Fixing of boundary of property
 
 (1) The boundary of the property of The Henry Brett Memorial Home Trust Board being the land described in Crown Grant No 1851a (3G/617) of part Allotment 85, Parish of Takapuna, which fronts on Lake Pupuke is and shall be deemed always to have been the average natural winter seasonal level of the waters of the said lake, being at a level of 114.4 feet above the Takapuna City Council datum point.
 
 (2) The Chief Surveyor for the North Auckland Land District shall amend his records and do all such other things as may be necessary to give effect to subsection (1).
+
+<a id="LMS110614"></a>
 
 #### 10 Registration
 
@@ -383,9 +406,13 @@ Every Registrar and every Registrar of Deeds is hereby authorised to cause to be
 
 3 October 1975
 
+<a id="LMS110615"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Anglican Trust for Women and Children Amendment Act 1975](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109024), and shall be read together with and deemed part of the Act heretofore cited as the Anglican Children's Trust Act 1962 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS110622"></a>
 
 #### 3 Interpretation
 
@@ -397,6 +424,8 @@ In this Act, unless the context otherwise requires,—
 
 **St. Mary's Homes Trust Board** means the Board of Trustees incorporated pursuant to the Religious, Charitable, and Educational Trusts Act 1908 under the name of the St. Mary's Homes Trust Board.
 
+<a id="LMS110623"></a>
+
 #### 4 Dissolution of St. Mary's Homes Trust Board, etc
 
 (1) The St. Mary's Homes Trust Board is hereby dissolved.
@@ -405,37 +434,55 @@ In this Act, unless the context otherwise requires,—
 
 (3) The Anglican Trust for Women and Children may exercise in relation to any property accruing to or vested in it under and by virtue of this Act, without any limitation as to the use thereof imposed by the said deed of conveyance No 94928 or by any rules or regulations made thereunder, all or any of the powers and authorities set forth or referred to in the principal Act, the Anglican Trust for Women and Children Amendment Act 1968, or this Act, as if such property had at all times been the property of the Anglican Trust for Women and Children free of the said trust as to the use thereof.
 
+<a id="LMS110624"></a>
+
 #### 5 Extension of objects
 
 Notwithstanding anything to the contrary in the principal Act, the objects of the Anglican Trust for Women and Children shall include and be deemed always to have included provision by direct or indirect assistance for the care, benefit, maintenance, and general welfare of girls or women in need of care or assistance (whether mothers or pregnant women or not and whether infants or of full age) and of their families.
+
+<a id="LMS110625"></a>
 
 #### 6 Membership of Anglican Trust for Women and Children
 
 Notwithstanding anything in paragraph (1) of Part 1 of the second part of the Schedule of the principal Act, the present members of the St. Mary's Homes Trust Board shall, if they desire and subject to paragraph (3) of that Part, be and become members of the Board of the Anglican Trust for Women and Children in addition to the membership envisaged in the said second part of the said Schedule, but subject otherwise to all the provisions of the second part of the said Schedule.
 
+<a id="LMS110626"></a>
+
 #### 7 Validation of acts of St. Mary's Homes Trust Board and General Trust Board
 
 All acts purporting to be those of the St. Mary's Homes Trust Board and done in bona fide exercise of the powers of such Board, and all acts bona fide done by the General Trust Board in and relating to the operations hitherto conducted by the St. Mary's Homes Trust Board, shall be deemed to have been duly and properly done and effected and to have been within the powers of such Boards, and no such act shall be open to challenge by any person whomsoever.
+
+<a id="LMS110627"></a>
 
 #### 8 Bequests, legacies, and gifts to vest in Anglican Trust for Women and Children
 
 Any bequest, devise, legacy, or gift which may on or after the commencement of this Act be given or made to or held in trust for or intended for or for the purposes of the St. Mary's Homes Trust Board shall, notwithstanding the dissolution of such Board by this Act, vest in and be applied for the purposes of the Anglican Trust for Women and Children subject to any limitation imposed by any specific trust affecting the same, and any receipt or acquittance given by the said Trust shall be a valid and effectual discharge in relation to such bequest, devise, legacy, or gift.
 
+<a id="LMS110628"></a>
+
 #### 9 Certain land to remain vested in General Trust Board, etc
 
 Notwithstanding anything in section 4, the land described in the Schedule shall remain vested in the General Trust Board, and any funds or assets derived from the sale thereof or the reinvestment from time to time of such funds or assets shall be the property of such Board and after deduction therefrom of a due proportion of the administration expenses of the General Trust Board to be determined from time to time by such Board, such part or parts of such funds or assets and the net income derived from such land, funds, or assets as such Board in its discretion may from time to time determine shall be allocated and applied, with the prior approval of the Standing Committee of the Diocese of Auckland, for work specifically among women in distress or delinquent or vagrant women, whether or not they are pregnant women.
+
+<a id="LMS110629"></a>
 
 #### 10 Payment of money under trusts of will of James Murphy, deceased
 
 The trustee of the will of James Murphy, late of Otahuhu, deceased, is hereby required, authorised, and empowered to hold the property referred to in clause 7 of the said will or any property or asset obtained in substitution for or in consequence of realisation of the said property for and on behalf of the Anglican Trust for Women and Children, and to make payments to the said trust pursuant to the said clause of the said will for the purposes and benefit of the St. Mary's Home at Otahuhu, and such payments shall be deemed to be full compliance with the said trust.
 
+<a id="LMS110630"></a>
+
 #### 12 Power to establish day care centres
 
 The Anglican Trust for Women and Children is hereby authorised from time to time in its discretion to establish and conduct or discontinue day care centres.
 
+<a id="LMS110631"></a>
+
 #### 13 Power to care for children
 
 The Anglican Trust for Women and Children is hereby authorised to undertake the care and protection of children who are at risk of injury (whether mental or physical) from their parents or guardians.
+
+<a id="LMS110632"></a>
 
 ## Schedule
 
@@ -453,50 +500,23 @@ s 9
 - (10) Lots 41 to 46 on Deposited Plan 50041, being part of Fairburns Old Land Claim 269A, and being all the land comprised and described in certificates of title, 7D/209, 8D/636, 8D/637, 7C/893, 8D/638, and 8D/639 (North Auckland Land Registry).
 - (11) Lots 1 to 9 on Deposited Plan 56297, being part of Fairburns Old Land Claim 269A, and being all the land comprised and described in certificates of title, 9C/484 to 9C/492, inclusive, (North Auckland Land Registry).
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Anglican Trust for Women and Children Act 1962. The reprint incorporates all the amendments to the Act as at 3 October 1975, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Anglican Trust for Women and Children Act 1962 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Anglican Trust for Women and Children Amendment Act 1975](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109024) (1975 No 3 (P))
 
