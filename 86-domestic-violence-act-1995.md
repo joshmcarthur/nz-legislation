@@ -9,9 +9,9 @@ assent: "1995-12-15"
 
 # Domestic Violence Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/86-domestic-violence-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/86-domestic-violence-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/86/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 15 December 1995
 
@@ -81,7 +81,7 @@ In this Act, unless the context otherwise requires,—
 
 **dwellinghouse** includes—
 
-- (a) any flat or town house, whether or not occupied pursuant to a licence to occupy within the meaning of [section 121A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952:
+- (a) any flat or town house, whether or not occupied pursuant to a licence to occupy within the meaning of [section 122](../2017/30-land-transfer-act-2017.md#DLM6731275) of the Land Transfer Act 2017:
 - (b) any mobile home, caravan, or other means of shelter placed or erected upon any land and intended for occupation on that land
 
 **encourage** includes to incite, counsel, or procure
@@ -185,6 +185,7 @@ and **tenancy** has a corresponding meaning
 - Section 2 **contact**: inserted, on 31 March 2014, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/77-domestic-violence-amendment-act-2013.md) of the Domestic Violence Amendment Act 2013 (2013 No 77).
 - Section 2 **court**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **day-to-day care**: inserted, on 16 November 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/58-domestic-violence-amendment-act-2011.md) of the Domestic Violence Amendment Act 2011 (2011 No 58).
+- Section 2 **dwellinghouse** paragraph (a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **family member** paragraph (a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **family member** paragraph (c): repealed, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2 **lawyer**: replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
@@ -4058,6 +4059,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2018 (2018 No 27): [Part 12](../2018/27-statutes-amendment-act-2018.md#DLM7227109)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
