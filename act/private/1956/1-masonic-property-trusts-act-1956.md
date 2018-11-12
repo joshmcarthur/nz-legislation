@@ -9,17 +9,17 @@ assent: "1956-09-19"
 
 # Masonic Property Trusts Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1956/1-masonic-property-trusts-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1956/1-masonic-property-trusts-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1956/1-masonic-property-trusts-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/private/1956/1/en/1976-11-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1956/1-masonic-property-trusts-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1956/1-masonic-property-trusts-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1956/1-masonic-property-trusts-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/private/1956/1/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 November 1976
+**Version as at:** 12 November 2018
 
 **Assent:** 19 September 1956
 
 **Commencement:** 19 September 1956
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 An Act to provide for the holding of real and personal property by trustees on behalf of the District Grand Lodge of the District of New Zealand North under the Grand Lodge of Ancient Free and Accepted Masons of Scotland, the District Grand Lodge of the District of New Zealand South under the said Grand Lodge, and the lodges subject to such District Grand Lodges, the District Grand Royal Arch Chapter of New Zealand (North Island) under the Supreme Grand Royal Arch Chapter of Royal Arch Freemasons of Scotland, the District Grand Royal Arch Chapter of New Zealand (South Island) under the said Supreme Grand Royal Arch Chapter, and the Royal Arch Chapters subject to such District Grand Royal Arch Chapters, and to provide for the succession of title thereto
 
@@ -85,7 +85,13 @@ So far as persons dealing with such trustees are concerned, such trustees, both 
 
 #### 6 Majority of trustees may act for all the trustees in connection with transfer or other dealings with land
 
-Where any sale, mortgage, exchange, or lease of any Masonic land subject to the provisions of this Act shall be made, the transfer, mortgage, exchange, or lease of such land if under the operation of the Land Transfer Act shall be as effectual if signed by a majority of the trustees for the time being of such land named in the Register of Trustees hereinafter mentioned as if such transfer, mortgage, exchange, or lease had been duly signed by all the trustees or registered proprietors thereof; and in case such land shall not be under the operation of such statute the conveyance, mortgage, exchange, assignment, or lease thereof if executed by a majority of the trustees for the time being thereof named in such register of trustees shall be deemed to pass the legal estate therein as fully and effectually as if all the trustees in whom the legal estate was vested had joined in, executed, or made such conveyance, mortgage, exchange, assignment, or lease.
+Where any sale, mortgage, exchange, or lease of any Masonic land subject to the provisions of this Act shall be made, the transfer, mortgage, exchange, or lease of such land if under the operation of the Land Transfer Act shall be as effectual if signed by a majority of the trustees for the time being of such land named in the Register of Trustees hereinafter mentioned as if such transfer, mortgage, exchange, or lease had been duly signed by all the trustees or registered owners thereof; and in case such land shall not be under the operation of such statute the conveyance, mortgage, exchange, assignment, or lease thereof if executed by a majority of the trustees for the time being thereof named in such register of trustees shall be deemed to pass the legal estate therein as fully and effectually as if all the trustees in whom the legal estate was vested had joined in, executed, or made such conveyance, mortgage, exchange, assignment, or lease.
+
+<details><summary>Amendment history</summary>
+
+- Section 6: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM102393"></a>
 
@@ -109,7 +115,13 @@ The authorised representative for the time being of every controlling authority 
 
 #### 9 Provisions as to vesting of lands on appointment of new trustees
 
-On the insertion as aforesaid in the said Register of Trustees of the name or names of any new trustee or trustees of any such lands not under the provisions of the Land Transfer Act held subject to the provisions of this Act, the estate in such lands of the trustee or trustees in whose place such new trustee or trustees shall be appointed shall forthwith vest in such new trustee or trustees solely or jointly, as the case may be, with the old continuing trustee or trustees (if any) for the same estate and interest as the former trustee or trustees had therein and subject to the same trusts without any conveyance or assignment whatsoever, and on the insertion as aforesaid in the said Register of Trustees of the name or names of any new trustee or trustees of lands under the provisions of the Land Transfer Act or of any estate or interest in such lands held as aforesaid such new trustee or trustees, together with the former or continuing trustees (if any), shall be deemed the proprietor or proprietors of such lands or of such estate or interest, as the case may be, within the meaning of the said Land Transfer Act as if the name or names of such new trustee or trustees appeared or was or were entered as such proprietor or proprietors in the register book kept under the provisions of such Land Transfer Act and as if a certificate of title or other instrument of title had been duly issued to him or them solely or jointly, as the case may be, with the former continuing proprietor or proprietors (if any) for all the same estate and interest as the former proprietor or proprietors had therein subject to the same trusts without any transfer being made for the purpose.
+On the insertion as aforesaid in the said Register of Trustees of the name or names of any new trustee or trustees of any such lands not under the provisions of the Land Transfer Act held subject to the provisions of this Act, the estate in such lands of the trustee or trustees in whose place such new trustee or trustees shall be appointed shall forthwith vest in such new trustee or trustees solely or jointly, as the case may be, with the old continuing trustee or trustees (if any) for the same estate and interest as the former trustee or trustees had therein and subject to the same trusts without any conveyance or assignment whatsoever, and on the insertion as aforesaid in the said Register of Trustees of the name or names of any new trustee or trustees of lands under the provisions of the Land Transfer Act or of any estate or interest in such lands held as aforesaid such new trustee or trustees, together with the former or continuing trustees (if any), shall be deemed the owner or owners of such lands or of such estate or interest, as the case may be, within the meaning of the said Land Transfer Act as if the name or names of such new trustee or trustees appeared or was or were entered as such owner or owners in the register book kept under the provisions of such Land Transfer Act and as if a record of title or other instrument of title had been duly issued to him or them solely or jointly, as the case may be, with the former continuing owner or owners (if any) for all the same estate and interest as the former owner or owners had therein subject to the same trusts without any transfer being made for the purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM102397"></a>
 
@@ -133,7 +145,13 @@ The provisions contained in this Act and in the laws of any controlling authorit
 
 #### 13 Register to be evidence of particulars appearing therein
 
-A book purporting to be the Register of Trustees hereinbefore referred to shall on production thereof by the authorised representative for the time being, or the acting authorised representative for the time being, or by any person appointed for that purpose by either of such persons in writing, be received and taken in all legal proceedings and all occasions whatsoever as sufficient evidence (except in case of fraud or collusion) for and against not only the immediate parties, but for and against third persons, purchasers, and all others whom it may concern as to who are or were the trustees of such lands or of any estate or interest therein or of such personal property, moneys, securities for money, debentures, shares in companies, and other choses in action, and also of the vacancies which occurred in the trusteeship and of the appointment of new trustees to supply such vacancies and of the appointments of additional trustees and of the date of the insertion of their names as aforesaid in such Register of Trustees and of their consent to act and of all other matters recorded therein in pursuance of [section 8](#DLM102394), and judicial notice shall be taken of such book and of the signatures of the authorised representative and acting authorised representative therein; and any extract purporting to be an extract from such Register of Trustees and certified under the hand of such authorised representative or acting authorised representative for the time being as aforesaid and bearing what purports to be the seal of such controlling authority shall be received and taken in all legal proceedings and in all dealings with Masonic lands before any District Land Registrar or person or body or company whatsoever and on all occasions whatsoever as sufficient evidence of the several extracted matters comprised in such extract so far as the same may relate to any particular Masonic land or of any estate or interest therein or of such personal property, moneys, securities for moneys, debentures, shares in companies, and other choses in action without the production of such Register of Trustees, and judicial notice shall be taken of the signature of the authorised representative or acting authorised representative to every such extract and of such seal of such controlling authority.
+A book purporting to be the Register of Trustees hereinbefore referred to shall on production thereof by the authorised representative for the time being, or the acting authorised representative for the time being, or by any person appointed for that purpose by either of such persons in writing, be received and taken in all legal proceedings and all occasions whatsoever as sufficient evidence (except in case of fraud or collusion) for and against not only the immediate parties, but for and against third persons, purchasers, and all others whom it may concern as to who are or were the trustees of such lands or of any estate or interest therein or of such personal property, moneys, securities for money, debentures, shares in companies, and other choses in action, and also of the vacancies which occurred in the trusteeship and of the appointment of new trustees to supply such vacancies and of the appointments of additional trustees and of the date of the insertion of their names as aforesaid in such Register of Trustees and of their consent to act and of all other matters recorded therein in pursuance of [section 8](#DLM102394), and judicial notice shall be taken of such book and of the signatures of the authorised representative and acting authorised representative therein; and any extract purporting to be an extract from such Register of Trustees and certified under the hand of such authorised representative or acting authorised representative for the time being as aforesaid and bearing what purports to be the seal of such controlling authority shall be received and taken in all legal proceedings and in all dealings with Masonic lands before the Registrar-General of Land or person or body or company whatsoever and on all occasions whatsoever as sufficient evidence of the several extracted matters comprised in such extract so far as the same may relate to any particular Masonic land or of any estate or interest therein or of such personal property, moneys, securities for moneys, debentures, shares in companies, and other choses in action without the production of such Register of Trustees, and judicial notice shall be taken of the signature of the authorised representative or acting authorised representative to every such extract and of such seal of such controlling authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 13: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM102701"></a>
 
@@ -161,7 +179,7 @@ This Act is hereby declared to be a private Act.
 
 ###### Folio I
 
-Words of description such as “\[*specify*\] Lodge Room, \[*name of street*\] Street, Dunedin”, comprised in certificate of title, Register Book, Volume \[*number*\], folio \[*number*\], held on behalf of \[*here insert* “The District Grand Lodge of \[*specify*\]” or “The District Grand Royal Arch Chapter of \[*specify*\]” or “The \[*specify*\] Lodge” or “The \[*specify*\] Royal Arch Chapter”, *as the case may be*\].
+Words of description such as “\[*specify*\] Lodge Room, \[*name of street*\] Street, Dunedin”, comprised in record of title \[*reference*\], held on behalf of \[*here insert* “The District Grand Lodge of \[*specify*\]” or “The District Grand Royal Arch Chapter of \[*specify*\]” or “The \[*specify*\] Lodge” or “The \[*specify*\] Royal Arch Chapter”, *as the case may be*\].
 
 ###### Number of trustees \[*state number*\]
 
@@ -174,49 +192,28 @@ Words of description such as “\[*specify*\] Lodge Room, \[*name of street*\] S
 | I J | Princes Street, Dunedin  \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | Withdrawal from District Grand Lodge or District Grand Chapter or lodge or chapter as the case may be <br> \_\_\_\_ | \_\_\_\_ |
 | K L | Princes Street, Dunedin  \_\_\_\_ | 31 March 1957  \_\_\_\_ | 1 April 1957  \_\_\_\_ | \_\_\_\_ | \_\_\_\_ | \_\_\_\_ |
 
-**Notes**
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Masonic Property Trusts Act 1956. The reprint incorporates all the amendments to the Act as at 25 November 1976, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Masonic Property Trusts Act 1956 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Grand Lodges of English Freemasons of New Zealand Trustees Act 1976 (1976 No 1 (P)): [section 12(2)](../1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md#DLM109089)
