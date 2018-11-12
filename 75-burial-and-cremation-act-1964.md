@@ -9,9 +9,9 @@ assent: "1964-11-17"
 
 # Burial and Cremation Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 18 November 1964
 
@@ -641,11 +641,18 @@ provided that nothing in this subsection shall prevent the managers of any such 
 
 (3) Subject to the provisions of [Part 5](#DLM355497), a crematorium may be erected within the boundaries of a denominational burial ground for the cremation of human remains of such persons or classes of person as the managers of the burial ground think fit.
 
-(4) A copy of any notice under subsection (1) may be forwarded to the District Land Registrar who shall thereupon, if he is satisfied that the provisions of that subsection have been complied with, without payment of any fee register it against the appropriate title, and such registration shall, subject to the provisions of this Act, have the effect of a perpetual caveat to restrain any dealing with the land manifestly inconsistent with such notice.
+(4) A copy of any notice under subsection (1) may be forwarded to the Registrar-General of Land who shall thereupon, if he is satisfied that the provisions of that subsection have been complied with, without payment of any fee register it against the appropriate title, and such registration shall, subject to the provisions of this Act, have the effect of a perpetual caveat to restrain any dealing with the land manifestly inconsistent with such notice.
 
-(5) If any land which is the subject of a notice under subsection (1) is only part of the land comprised in a certificate of title, such notice may, at the discretion of the District Land Registrar, be deemed to be a transfer of the land for the purposes of [sections 92 to 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(5) If any land which is the subject of a notice under subsection (1) is only part of the land comprised in a record of title, that record may, at the discretion of the Registrar-General of Land, be deemed to be a transfer of the land for the purposes of [sections 74](../2017/30-land-transfer-act-2017.md#DLM6731223) and [224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
 
 1908 No 19 s 59
+
+<details><summary>Amendment history</summary>
+
+- Section 31(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 31(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM355492"></a>
 
@@ -936,11 +943,12 @@ The Minister may, by any reopening order or by any later notice in the *Gazette*
 
 (2) A notice in the *Gazette* vesting in any individual or body corporate the control or management of a reopened burial ground has the effect of vesting the land comprising the reopened burial ground in that individual or body corporate unless the notice provides otherwise.
 
-(3) On the production of a copy of a vesting notice, the District Land Registrar must register the notice under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and, if the case so requires, must issue a certificate of title under that Act in the name of the individual, body corporate, or local authority for the land so vested.
+(3) On the production of a copy of a vesting notice, the Registrar-General of Land must register the notice under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and, if the case so requires, must issue a record of title under that Act in the name of the individual, body corporate, or local authority for the land so vested.
 
 <details><summary>Amendment history</summary>
 
 - Section 45C: inserted, on 15 November 2000, by [section 3](../2000/55-burial-and-cremation-amendment-act-2000.md#DLM75765) of the Burial and Cremation Amendment Act 2000 (2000 No 55).
+- Section 45C(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1266,19 +1274,23 @@ provided that the Minister may, if he thinks fit, in any case waive payment of t
 
 #### 53 Vesting of title in certain cases
 
-(1) A notice in the *Gazette* of the appointment of a local authority to have the control and management of a cemetery, pursuant to subsection (3) of [section 23](#DLM355480), shall have the effect of vesting the land comprising the cemetery in the corporation of that local authority for cemetery purposes, and on the production of a copy of such notice the District Land Registrar shall register the same under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and, if the case so requires, shall issue a certificate of title under that Act in the name of the corporation for the land so vested.
+(1) A notice in the *Gazette* of the appointment of a local authority to have the control and management of a cemetery, pursuant to subsection (3) of [section 23](#DLM355480), shall have the effect of vesting the land comprising the cemetery in the corporation of that local authority for cemetery purposes, and on the production of a copy of such notice the Registrar-General of Land shall register the same under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and, if the case so requires, shall issue a record of title under that Act in the name of the corporation for the land so vested.
 
-(2) A notice in the *Gazette* vesting in any individual, body corporate, or local authority the control and management of a closed cemetery or closed burial ground, pursuant to [section 43](#DLM355815) or [section 44](#DLM355821), shall, unless it is otherwise provided therein, have the effect of vesting the land comprising the closed cemetery or closed burial ground in that individual or body corporate, or, in the case of a local authority, in the corporation of that local authority, as a closed cemetery or closed burial ground subject to the provisions of this Act, and on the production of a copy of such notice the District Land Registrar shall register the same under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and, if the case so requires, shall issue a certificate of title under that Act in the name of the individual, body corporate, or corporation for the land so vested.
+(2) A notice in the *Gazette* vesting in any individual, body corporate, or local authority the control and management of a closed cemetery or closed burial ground, pursuant to [section 43](#DLM355815) or [section 44](#DLM355821), shall, unless it is otherwise provided therein, have the effect of vesting the land comprising the closed cemetery or closed burial ground in that individual or body corporate, or, in the case of a local authority, in the corporation of that local authority, as a closed cemetery or closed burial ground subject to the provisions of this Act, and on the production of a copy of such notice the Registrar-General of Land shall register the same under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and, if the case so requires, shall issue a record of title under that Act in the name of the individual, body corporate, or corporation for the land so vested.
 
-(3) In this section the word **land** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(3) In this section the word **land** has the same meaning as in [section 5](../2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017.
 
-(4) For the purposes of giving effect to the provisions of this section the District Land Registrar may require the deposit of such plans as may be necessary.
+(4) For the purposes of giving effect to the provisions of this section the Registrar-General of Land may require the deposit of such plans as may be necessary.
 
 1908 No 19 s 78
 
 <details><summary>Amendment history</summary>
 
+- Section 53(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 53(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 53(2): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
+- Section 53(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 53(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1560,6 +1572,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Burial and Cremation Amendment Act 2016](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983800) (2016 No 74)
 
