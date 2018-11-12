@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 17 December 1992
 
@@ -296,7 +296,7 @@ and, in this definition,—
 - (a) entered into by—
   - (i) the existing consumer; or
   - (ii) any person with a greater interest in the property than the consumer (such as the consumer's landlord); or
-  - (iii) any body corporate under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) or the registered proprietor of the land to which the unit plan relates; and
+  - (iii) any body corporate under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) or the registered owner of the land to which the unit plan relates; and
 - (b) entered into by the electricity distributor or the electricity retailer; and
 - (c) entered into before or after the date on which this provision comes into force.
 
@@ -400,6 +400,7 @@ and, in this definition,—
 - Section 2(2): repealed, on 1 April 2010, by [section 6(9)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(3): substituted, on 8 August 2001, by [section 7(3)](../2001/40-electricity-amendment-act-2001.md#DLM97078) of the Electricity Amendment Act 2001 (2001 No 40).
 - Section 2(3) **property** paragraph (c): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2011 No 22).
+- Section 2(3) **specific agreement** paragraph (a)(iii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(3) **specific agreement** paragraph (a)(iii): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2011 No 22).
 - Section 2(4): added, on 8 August 2001, by [section 7(3)](../2001/40-electricity-amendment-act-2001.md#DLM97078) of the Electricity Amendment Act 2001 (2001 No 40).
 - Section 2(5): added, on 8 August 2001, by [section 7(3)](../2001/40-electricity-amendment-act-2001.md#DLM97078) of the Electricity Amendment Act 2001 (2001 No 40).
@@ -934,7 +935,7 @@ No person shall be required, pursuant to any provision of this Part, to reply to
 
 Any existing works, lawfully fixed to or lawfully installed over or under any land that is not owned by the person that owns the works, shall continue to be fixed or installed until the owner of the works otherwise decides, and no person other than the owner of the works shall have any interest in any such works by reason only of having an interest in the land.
 
-[1987 No 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 17
+1987 No 116 [s 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 17
 
 <a id="DLM282453"></a>
 
@@ -968,7 +969,7 @@ Any existing works, lawfully fixed to or lawfully installed over or under any la
 
 (4) Further rights of entry, which concern the use of existing works to deploy and use fibre optic cable for telecommunications purposes, are provided for in the [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960) (*see* [sections 155ZR to 155ZZH](../2001/103-telecommunications-act-2001.md#DLM7242729) of that Act).
 
-[1987 No 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 14
+1987 No 116 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 14
 
 <details><summary>Amendment history</summary>
 
@@ -1077,7 +1078,7 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 (9) Subject to [sections 299 to 308](../1991/69-resource-management-act-1991.md#DLM238272) of the Resource Management Act 1991, no appeal lies from any declaration of the Environment Court under this section.
 
-[1981 No 35](../1981/35-public-works-act-1981.md#DLM45426) [s 24](../1981/35-public-works-act-1981.md#DLM45797)
+1981 No 35 [s 24](../1981/35-public-works-act-1981.md#DLM45797)
 
 <details><summary>Amendment history</summary>
 
@@ -1118,7 +1119,7 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 (6) In subsection (5), **works** means works located at or above ground level in, on, along, over, or across a road, but does not include works suspended above a road.
 
-[1987 No 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 16
+1987 No 116 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 16
 
 <details><summary>Amendment history</summary>
 
@@ -1176,7 +1177,7 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 (5) Where any such work is rendered urgent and necessary by any defective equipment, or other emergency, the electricity operator shall be excused from complying with the requirements of subsection (1) before commencing the work, but shall give the information required by subsection (2) as soon as practicable thereafter.
 
-[1987 No 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) [s 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 16
+1987 No 116 [s 15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 16
 
 <a id="DLM282476"></a>
 
@@ -1186,7 +1187,7 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 (2) In addition to any fine imposed pursuant to subsection (1), the court may make such order relating to compensation as it thinks fit.
 
-[1987 No 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) [s 15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 16
+1987 No 116 [s 15B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 16
 
 <details><summary>Amendment history</summary>
 
@@ -1205,7 +1206,7 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 (2) Every such appeal shall be made by giving notice of appeal within 40 working days after the date of notification of the conditions imposed, or within such further period as the court may allow on application made to it for that purpose either before or after the expiration of those 40 working days.
 
-[1987 No 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) [s 15C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 16
+1987 No 116 [s 15C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 16
 
 <details><summary>Amendment history</summary>
 
@@ -1221,7 +1222,7 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 (2) Subject to [section 29](#DLM282479), the decision of the District Court in the determination of an appeal under [section 27](#DLM282477) shall be final.
 
-[1987 No 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md) [s 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 16
+1987 No 116 [s 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/116-telecommunications-act-1987.md); 1988 No 164 s 16
 
 <details><summary>Amendment history</summary>
 
@@ -5508,7 +5509,7 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
 
 (2) Where any fee is payable to the Board under this Act in respect of any matter, until the fee is paid to the Registrar the Registrar may decline to do any act, or to permit any act to be done, or to receive any document, in respect of which the fee is payable.
 
-1959 No 46 s 24; 1979 No 139 s 50; [1989 No 44](../1989/44-public-finance-act-1989.md#DLM160808) [s 86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
+1959 No 46 s 24; 1979 No 139 s 50; 1989 No 44 [s 86(1)](../1989/44-public-finance-act-1989.md#DLM163175)
 
 <a id="DLM283357"></a>
 
@@ -7738,15 +7739,21 @@ No member of the Board shall be personally liable for any act or default done or
 
 see section 2
 
+<a id="LMS122801"></a>
+
 #### 1 Title
 
 (1) This Act is the [Electricity Amendment Act 2001](../2001/40-electricity-amendment-act-2001.md#DLM97065).
 
 (2) In this Act, the Electricity Act 1992 is called “the principal Act”.
 
+<a id="LMS122802"></a>
+
 #### 2 Commencement
 
 Except as provided in section 3, this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS122803"></a>
 
 #### 10 Rights of entry in respect of existing works
 
@@ -7754,11 +7761,15 @@ Except as provided in section 3, this Act comes into force on the day after the 
 
 (2) The amendment made by subsection (1) does not have the effect of making an activity a permitted use under a district plan or regional plan under the Resource Management Act 1991 if it would not have been a permitted use if subsection (1) had not been enacted.
 
+<a id="LMS122804"></a>
+
 #### 13 New headings and sections 158A to 158F inserted
 
 (1) *Amendment(s) incorporated in the Act(s)*.
 
 (2) Sections 158C to 158E (as inserted by subsection (1)) apply to a community trust or customer trust for a financial year that begins no sooner than 6 months after the commencement of this section, and for subsequent financial years.
+
+<a id="LMS122805"></a>
 
 #### 14 Repeal and saving of information disclosure provisions
 
@@ -7767,6 +7778,8 @@ Except as provided in section 3, this Act comes into force on the day after the 
 (2) The Electricity (Information Disclosure) Regulations 1999 continue in force until they are revoked, despite the repeal of section 170.
 
 (3) Sections 171, 171A, and 172 continue in force for the purpose of the continuation of the Electricity (Information Disclosure) Regulations 1999 under subsection (2).
+
+<a id="LMS122808"></a>
 
 #### 19 Transitional provision for Transpower's pricing methodology on and after 26 July 2001
 
@@ -7795,6 +7808,8 @@ Except as provided in section 3, this Act comes into force on the day after the 
 
 </details>
 
+<a id="LMS122809"></a>
+
 #### 20 Savings provision for Transpower's pricing methodology before 26 July 2001
 
 (1) No person who owns assets that are directly connected to the national grid may, on or after 26 July 2001,—
@@ -7808,6 +7823,8 @@ Except as provided in section 3, this Act comes into force on the day after the 
 - (b) that is the subject of a genuine dispute relating to the transitional pricing methodology (or a previous pricing methodology relating to grid connection services), which dispute has been notified in writing to Transpower before 26 July 2001.
 
 (3) Subsection (1) applies despite the fact that a person may have paid the amount to Transpower on a without prejudice basis.
+
+<a id="LMS122810"></a>
 
 #### 21 Validations of actions by persons without electricity operator status
 
@@ -7824,9 +7841,13 @@ Except as provided in section 3, this Act comes into force on the day after the 
 
 see section 2
 
+<a id="LMS122811"></a>
+
 #### 1 Title
 
 This Act is the [Electricity Amendment Act 2006](../2006/70-electricity-amendment-act-2006.md#DLM394641).
+
+<a id="LMS122812"></a>
 
 #### 2 Commencement
 
@@ -7836,13 +7857,17 @@ This Act is the [Electricity Amendment Act 2006](../2006/70-electricity-amendmen
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): the rest of this Act brought into force, on 1 April 2010, by the [Electricity Amendment Act 2006 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/35-electricity-amendment-act-2006-commencement-order-2010.md#DLM2759116) (SR 2010/35).
+- Section 2(2): the rest of this Act brought into force, on 1 April 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/35-electricity-amendment-act-2006-commencement-order-2010.md#DLM2759121) of the Electricity Amendment Act 2006 Commencement Order 2010 (SR 2010/35).
 
 </details>
+
+<a id="LMS122813"></a>
 
 #### 3 Principal Act amended
 
 This Act amends the Electricity Act 1992.
+
+<a id="LMS122814"></a>
 
 #### 15 Membership
 
@@ -7858,11 +7883,15 @@ This Act amends the Electricity Act 1992.
 
 (7) *Amendment(s) incorporated in the Act(s)*.
 
+<a id="LMS122815"></a>
+
 #### 17 Heading and sections 154 and 155 repealed
 
 (1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) The Crown is not liable to make a payment to, or otherwise compensate, any person in respect of the person ceasing to hold an office as a member of a Complaints Assessment Committee.
+
+<a id="LMS122816"></a>
 
 #### 23 Time for laying information
 
@@ -7872,6 +7901,8 @@ This Act amends the Electricity Act 1992.
 
 ### Transitional provisions
 
+<a id="LMS122818"></a>
+
 #### 29 Exercise of power to prescribe registration and licensing matters before commencement of certain provisions
 
 (1) A power conferred by sections 84 to 90 of the principal Act (as substituted by section 13 of this Act) may be exercised by the Board or, as the case may be, by the Minister before those sections come into force or take effect.
@@ -7879,6 +7910,8 @@ This Act amends the Electricity Act 1992.
 (2) Subsection (1) applies as if the enactment under which the power is exercised and any other enactment that is not in force when the power is exercised were in force when the power is exercised.
 
 (3) This section does not limit section 11 of the Interpretation Act 1999.
+
+<a id="LMS122819"></a>
 
 #### 30 Board must consider designating classes of registration that replace or correspond to former types of registration
 
@@ -7898,6 +7931,8 @@ This Act amends the Electricity Act 1992.
 
 (3) This section does not limit sections 84 to 90 of the principal Act.
 
+<a id="LMS122820"></a>
+
 #### 31 Exercise of regulation making powers before commencement of certain provisions
 
 (1) A power conferred by section 169(1)(12) to (14), (19), (20), and (24) to (26E) of the principal Act (as substituted by section 26 of this Act) may be exercised before those provisions come into force or take effect.
@@ -7905,6 +7940,8 @@ This Act amends the Electricity Act 1992.
 (2) Subsection (1) applies as if the enactment under which the power is exercised and any other enactment that is not in force when the power is exercised were in force when the power is exercised.
 
 (3) This section does not limit section 11 of the Interpretation Act 1999.
+
+<a id="LMS122821"></a>
 
 #### 32 Registered persons continue to be registered persons
 
@@ -7928,6 +7965,8 @@ This Act amends the Electricity Act 1992.
 - (b) exercising any other power in relation to that registration under the principal Act.
 
 (6) Nothing in this section limits sections 74 and 98 of the principal Act (which provide that a registered person is not authorised to do, or assist in doing, prescribed electrical work that the person is otherwise entitled to do by virtue of that person's registration unless the person holds a current practising licence that authorises the person to do, or assist in doing, the work).
+
+<a id="LMS122822"></a>
 
 #### 33 Registered persons who hold current practising licences under principal Act continue to hold practising licences
 
@@ -7956,6 +7995,8 @@ This Act amends the Electricity Act 1992.
 - (a) cancelling or suspending the registration or practising licence of a person who is deemed to be a registered person who holds a practising licence issued under subpart 1 of Part 10 of the principal Act; or
 - (b) exercising any other power in relation to that registration or licence under the principal Act.
 
+<a id="LMS122823"></a>
+
 #### 34 Persons holding provisional licences
 
 (1) Every person who, immediately before the commencement of this section, held a provisional licence under section 79 of the principal Act (as in force immediately before the commencement of this section) is, on and from the commencement of this section, deemed to be a person who holds a provisional licence issued under section 93 of the principal Act.
@@ -7970,6 +8011,8 @@ This Act amends the Electricity Act 1992.
 
 - (a) cancelling or suspending the provisional licence that a person is deemed to hold under subsection (1); or
 - (b) exercising any other power in relation to that provisional licence under the principal Act.
+
+<a id="LMS122824"></a>
 
 #### 35 Persons holding employer licences
 
@@ -7986,6 +8029,8 @@ This Act amends the Electricity Act 1992.
 - (a) cancelling or suspending the employer licence that a person is deemed to hold under subsection (1) in accordance with subpart 2 of Part 10 of the principal Act; or
 - (b) exercising any other power in relation to that employer licence under the principal Act.
 
+<a id="LMS122825"></a>
+
 #### 36 Board may vary licence or registration or impose conditions, limitations, or restrictions on licence or registration
 
 (1) The Board may at any time, by written notice to a person,—
@@ -7996,6 +8041,8 @@ This Act amends the Electricity Act 1992.
 (2) The variation, condition, limitation, or restriction takes effect on the date specified for the purpose in the notice.
 
 (3) Any decision of the Board under this section may be appealed under section 147ZA of the principal Act.
+
+<a id="LMS122826"></a>
 
 #### 37 Applications pending at commencement of section
 
@@ -8011,11 +8058,15 @@ This Act amends the Electricity Act 1992.
 - (b) the issue of a licence to a person, the issue of that licence is deemed to have taken effect immediately before the commencement of this section; and
 - (c) the renewal of a licence of a person, the renewal of that licence is deemed to have taken effect immediately before the commencement of this section.
 
+<a id="LMS122827"></a>
+
 #### 38 Provisions relating to persons whose registration is suspended
 
 (1) The application of section 33, which deems a person to hold a licence, is not precluded merely by the fact that the person's registration was, immediately before the commencement of that section, suspended.
 
 (2) However, the licence that the person is deemed, by virtue of section 33, to hold is deemed to be suspended until the suspension of that person's registration would have expired if this Act had not been enacted.
+
+<a id="LMS122828"></a>
 
 #### 39 Continuation of pending investigations, inquiries, and disciplinary proceedings
 
@@ -8024,6 +8075,8 @@ This Act amends the Electricity Act 1992.
 (2) The Board, WorkSafe, the Registrar, and every committee constituted or appointed under the principal Act in respect of complaints and disciplinary proceedings continues to have and may exercise all of his, her, or its powers, functions, and duties under the principal Act (as in force immediately before the commencement of this section) for the purpose of giving effect to subsection (1).
 
 (3) However, if a complaint or disciplinary proceeding continued under this section relates to a person who is deemed, under any of sections 32 to 34, to be a registered person or to hold a practising licence or a provisional licence, the Board's power to discipline the person includes the power to make an order under section 147M(1)(a) to (e) of the principal Act (as substituted by this Act) in relation to that registration, practising licence, or provisional licence.
+
+<a id="LMS122830"></a>
 
 #### 40 Complaints about conduct before commencement of this section
 
@@ -8035,6 +8088,8 @@ This Act amends the Electricity Act 1992.
 
 (4) For the purposes of this section, **former registered person** includes a person who was registered under the principal Act and who would have been deemed to be registered under subpart 1 of Part 10 of the principal Act had the person still been registered under the principal Act on the commencement of section 32.
 
+<a id="LMS122831"></a>
+
 #### 41 Hearing concerning conduct before commencement of this section
 
 (1) An investigator may report under Part 11 of the principal Act (as substituted by this Act) that a complaint against a person should be considered by the Board in respect of conduct alleged to have occurred before the commencement of this section, but only if the investigator is satisfied that,—
@@ -8045,6 +8100,8 @@ This Act amends the Electricity Act 1992.
 (2) If, after conducting a hearing on a complaint of the kind referred to in subsection (1), the Board finds the person guilty of a disciplinary offence under Part 11 of the principal Act (as substituted by this Act) in respect of conduct that occurred before the commencement of this section, the Board may not impose on that person, in respect of that conduct, any order in the nature of a penalty that could not have been made against that person at the time when the conduct occurred.
 
 (3) However, if a hearing under this section relates to a person who is deemed, under any of sections 32 to 34, to be a registered person or to hold a practising licence or a provisional licence, the Board's power to discipline the person includes the power to make an order under section 147M(1)(a) to (e) of the principal Act (as substituted by this Act) in relation to that registration, practising licence, or provisional licence.
+
+<a id="LMS122832"></a>
 
 #### 42 Regulations for transitional and savings purposes
 
@@ -8060,13 +8117,19 @@ This Act amends the Electricity Act 1992.
 
 see section 2
 
+<a id="LMS122833"></a>
+
 #### 1 Title
 
 This Act is the [Infrastructure (Amendments Relating to Utilities Access) Act 2010](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924904).
 
+<a id="LMS122834"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS122838"></a>
 
 #### 3 Purpose of Act
 
@@ -8075,6 +8138,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 (2) In this section, **corridor manager**, **transport corridor**, and **utility operator** have the meanings in section 4 of the Utilities Access Act 2010.
 
 ### Transitional provision
+
+<a id="LMS122840"></a>
 
 #### 28 Transitional provision
 
@@ -8095,6 +8160,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
