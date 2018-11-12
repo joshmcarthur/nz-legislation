@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 17 October 2016
 
@@ -3041,13 +3041,20 @@ A charging order has the following effect (subject, in the case of a charging or
 
 (2) The order may, on receipt of a duplicate or copy of the order under the seal of the court,—
 
-- (a) be registered by the Registrar-General of Land, if the title to the land is under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
-- (b) be registered by the appropriate Registrar of Deeds, if the title to the land is not under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+- (a) be registered by the Registrar-General of Land, if the title to the land is under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
+- (b) be registered by the appropriate Registrar of Deeds, if the title to the land is not under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
 - (c) be recorded, in the case of a mining privilege under the Mining Act 1971, by the Registrar-General of Land.
 
 (3) There must be no charge for the registration or recording of the charging order.
 
 1947 No 16 [s 96A(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 188(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 188(2)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM6942553"></a>
 
@@ -6664,7 +6671,7 @@ In new [section 135A](9-employment-relations-amendment-act-2016.md#DLM6774146), 
 
 In new section 142H, replace “a District Court” with “the District Court”.
 
-In new [section 142R](9-employment-relations-amendment-act-2016.md#DLM6774152), replace “a District Court” with “the District Court”.
+In new section 142R, replace “a District Court” with “the District Court”.
 
 <a id="DLM6942827"></a>
 
@@ -9491,5 +9498,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2018 (2018 No 27): [section 44](../2018/27-statutes-amendment-act-2018.md#DLM7227108)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](51-interest-on-money-claims-act-2016.md#DLM6943370)
