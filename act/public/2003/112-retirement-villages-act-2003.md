@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 30 October 2003
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+This Act is administered by the Ministry of Housing and Urban Development.
 
 <a id="DLM220368"></a>
 
@@ -312,8 +312,8 @@ If obligations are imposed on the operator of a retirement village by this Act,�
   - (i) be complete, apart from personal information relating to particular residents or particular occupation right agreements; and
   - (ii) disclose whether any holder of a security interest to whom [section 12(1)(b)](#DLM220840) applies has refused to consent to the registration of the village and the effect of that refusal; and
 - (b) a full legal description of the part of the property, building, or premises comprising the retirement village, together with—
-  - (i) copies of any certificates of title, plans, deeds, leases, or other documents evidencing that description, and identifying any computer registers on which the certificates of title are recorded; and
-  - (ii) the address of the holder of any security interest registered against any of those certificates of title; and
+  - (i) copies of any records of title, plans, deeds, leases, or other documents evidencing that description; and
+  - (ii) the address of the holder of any security interest registered against any of those records of title; and
 - (c) unless the operator of the retirement village is exempt, under [section 41](#DLM220887), from the requirement to appoint a statutory supervisor, the name of the statutory supervisor, a copy of the statutory supervisor's consent to act, and a copy of the deed of supervision; and
 - (d) the form of the occupation right agreement; and
 - (e) the prescribed fee for registration or an application for approval to pay the prescribed fee by arrangement; and
@@ -332,6 +332,8 @@ If obligations are imposed on the operator of a retirement village by this Act,�
 
 <details><summary>Amendment history</summary>
 
+- Section 10(2)(b)(i): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(2)(b)(ii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 10(3)(b): amended, on 15 December 2005, by [section 3](../2005/113-retirement-villages-amendment-act-2005.md#DLM362297) of the Retirement Villages Amendment Act 2005 (2005 No 113).
 
 </details>
@@ -500,15 +502,24 @@ Every operator of a retirement village and the Registrar must comply with the ap
 
 <a id="DLM220853"></a>
 
-#### 21 Memorial on certificates of title of retirement villages
+#### 21 Memorial on records of title of retirement villages
 
 (1) The Registrar must notify the Registrar-General of Land of the registration of a retirement village, and of any change to the property, building, or premises comprising the retirement village notified to the Registrar in accordance with [section 13](#DLM220841) or [section 17](#DLM220846).
 
-(2) The notification must contain a description of the land that comprises the retirement village and identifies the particular certificates of title or computer registers required to be noted under subsection (3), a copy of any written consent to registration of the village lodged with the Registrar under [section 12(1)(c)](#DLM220840), and the address of the holder of any security interest that is registered against the title.
+(2) The notification must contain a description of the land that comprises the retirement village and identifies the particular records of title required to be noted under subsection (3), a copy of any written consent to registration of the village lodged with the Registrar under [section 12(1)(c)](#DLM220840), and the address of the holder of any security interest that is registered against the title.
 
-(3) The Registrar-General of Land must note on every certificate of title or computer register relating to a registered retirement village the words “Subject to [section 22](#DLM220854) of the Retirement Villages Act 2003 (which provides priority for the rights of residents ahead of the rights of holders of security interests)”.
+(3) The Registrar-General of Land must note on every record of title relating to a registered retirement village the words “Subject to section 22 of the Retirement Villages Act 2003 (which provides priority for the rights of residents ahead of the rights of holders of security interests)”.
 
-(4) The Registrar-General of Land must, when the memorial referred to in subsection (3) is noted, give notice of the memorial to the holder of any security interest registered against the certificate of title.
+(4) The Registrar-General of Land must, when the memorial referred to in subsection (3) is noted, give notice of the memorial to the holder of any security interest registered against the record of title.
+
+<details><summary>Amendment history</summary>
+
+- Section 21 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 21(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 21(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 21(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM220854"></a>
 
@@ -520,7 +531,7 @@ Every operator of a retirement village and the Registrar must comply with the ap
 - (b) disclaim any occupation right agreement relating to the retirement village as onerous property under [section 269](../1993/105-companies-act-1993.md#DLM321933) of the Companies Act 1993 or [section 117](../2006/55-insolvency-act-2006.md#DLM386425) of the Insolvency Act 2006; or
 - (c) evict any resident or exclude any resident from the use of any facilities or any part of the retirement village to which that resident is ordinarily entitled.
 
-(2) Subsection (1) applies whether or not the security interest is registered against the certificate of title.
+(2) Subsection (1) applies whether or not the security interest is registered against the record of title.
 
 (3) The holder of the security interest, or any receiver or liquidator or statutory manager of property comprising the retirement village or of an operator of the village, may apply to the High Court for an exemption from any requirement of subsection (1), and that exemption may be granted subject to any conditions that the court considers appropriate.
 
@@ -540,6 +551,7 @@ Every operator of a retirement village and the Registrar must comply with the ap
 <details><summary>Amendment history</summary>
 
 - Section 22(1)(b): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 22(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -549,9 +561,16 @@ Every operator of a retirement village and the Registrar must comply with the ap
 
 (1) If the registration of a retirement village is cancelled under [section 19](#DLM220850) (but not if it is suspended under [section 18](#DLM220848)), the Registrar must notify the Registrar-General of Land of that cancellation.
 
-(2) The notification must identify the particular certificates of title or computer registers to enable the Registrar-General of Land to act under subsection (3).
+(2) The notification must identify the particular records of title to enable the Registrar-General of Land to act under subsection (3).
 
-(3) Upon receipt of a notice under subsection (1), the Registrar-General of Land must remove a memorial on a certificate of title entered under [section 21](#DLM220853).
+(3) Upon receipt of a notice under subsection (1), the Registrar-General of Land must remove a memorial on a record of title entered under [section 21](#DLM220853).
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Statutory supervisor to be asked to act as representative
 
@@ -2866,6 +2885,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
