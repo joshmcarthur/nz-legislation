@@ -9,13 +9,17 @@ assent: "1968-11-15"
 
 # Anglican Trust for Women and Children Amendment Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1968/4-anglican-childrens-trust-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1968/4-anglican-childrens-trust-amendment-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1968/4-anglican-childrens-trust-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/private/1968/4/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1968/4-anglican-childrens-trust-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1968/4-anglican-childrens-trust-amendment-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1968/4-anglican-childrens-trust-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/private/1968/4/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 **Assent:** 15 November 1968
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
 <details><summary>Amendment history</summary>
 
-- The title of this Act was substituted, as from 3 October 1975, by section [2(1)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)). The previous title was The Anglican Children's Trust Amendment Act 1968.
+- The title of this Act was substituted, as from 3 October 1975, by [section 2(1)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)). The previous title was The Anglican Children's Trust Amendment Act 1968.
 
 </details>
 
@@ -37,7 +41,7 @@ This Act may be cited as the Anglican Trust for Women and Children Amendment Act
 
 <details><summary>Amendment history</summary>
 
-- This section was amended, as from 3 October 1975, by section [2(1)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)) by substituting the words “Anglican Trust for Women and Children” for the words “Anglican Children's Trust”.
+- This section was amended, as from 3 October 1975, by [section 2(1)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)) by substituting the words “Anglican Trust for Women and Children” for the words “Anglican Children's Trust”.
 
 </details>
 
@@ -47,7 +51,7 @@ This Act may be cited as the Anglican Trust for Women and Children Amendment Act
 
 <details><summary>Amendment history</summary>
 
-- This section was repealed, as from 3 October 1975, by section [2(4)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)).
+- This section was repealed, as from 3 October 1975, by [section 2(4)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)).
 
 </details>
 
@@ -65,7 +69,13 @@ In this Act, unless the context otherwise requires,—
 
 **Henry Brett Memorial Home Trust Board** means the Board of Trustees incorporated in June, nineteen hundred and thirty, pursuant to The Religious, Charitable, and Educational Trusts Act 1908, under the name of The Henry Brett Memorial Home Trust Board
 
-**Registrar** has the same meaning as in The [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+**Registrar** has the same meaning as in The [Land Transfer Act 2017](../../public/2017/30-land-transfer-act-2017.md#DLM6731002).
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **Registrar**: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM105893"></a>
 
@@ -79,17 +89,17 @@ Section [10](../1962/4-church-of-england-childrens-trust-act-1962.md#DLM103874) 
 
 (1) The Children's Home Trust Board and the Henry Brett Memorial Home Trust Board are hereby dissolved.
 
-(2) Notwithstanding anything to the contrary in any Act or rule of law, but subject to subsection [(3)](#DLM105894) and to subsection [(4)](#DLM105894) of this section, all real and personal property whatsoever (including any equitable or similar interests and the benefit of any contracts and all rights and powers pertaining to any such interests or contracts) belonging to the Children's Home Trust Board or the Henry Brett Memorial Home Trust Board are hereby vested in the Anglican Trust for Women and Children, subject to all liabilities, charges, and obligations affecting the same; and all debts and other liabilities lawfully incurred by those Boards and existing on the passing of this Act shall be debts and liabilities of the Anglican Trust for Women and Children.
+(2) Notwithstanding anything to the contrary in any Act or rule of law, but subject to subsection (3) and to subsection (4) of this section, all real and personal property whatsoever (including any equitable or similar interests and the benefit of any contracts and all rights and powers pertaining to any such interests or contracts) belonging to the Children's Home Trust Board or the Henry Brett Memorial Home Trust Board are hereby vested in the Anglican Trust for Women and Children, subject to all liabilities, charges, and obligations affecting the same; and all debts and other liabilities lawfully incurred by those Boards and existing on the passing of this Act shall be debts and liabilities of the Anglican Trust for Women and Children.
 
-(3) The Anglican Trust for Women and Children may exercise in relation to any property accruing to or vested in it under and by virtue of this Act without any limitation imposed by any specific trust affecting the same (other than the trust imposed by subsection [(4)](#DLM105894) of this section) all or any of the powers and authorities set forth in paragraphs [(a) to (k)](../1962/4-church-of-england-childrens-trust-act-1962.md#DLM103871) of section 9 of the principal Act.
+(3) The Anglican Trust for Women and Children may exercise in relation to any property accruing to or vested in it under and by virtue of this Act without any limitation imposed by any specific trust affecting the same (other than the trust imposed by subsection (4) of this section) all or any of the powers and authorities set forth in paragraphs (a) to (k) of [section 9](../1962/4-church-of-england-childrens-trust-act-1962.md#DLM103871) of the principal Act.
 
-(4) The property vested in the Anglican Trust for Women and Children under and by virtue of subsection [(2)](#DLM105894) of this section and the income arising therefrom shall be utilised in acquiring a family home (or in the discretion of the Trust more than one such home) to be known as The Henry Brett Memorial Home or Homes, with power from time to time in the discretion of the Trust to vary the situation or manner of conduct of any such home or to discontinue the conduct of such home or homes for such period or periods as it may deem advisable:
+(4) The property vested in the Anglican Trust for Women and Children under and by virtue of subsection (2) of this section and the income arising therefrom shall be utilised in acquiring a family home (or in the discretion of the Trust more than one such home) to be known as The Henry Brett Memorial Home or Homes, with power from time to time in the discretion of the Trust to vary the situation or manner of conduct of any such home or to discontinue the conduct of such home or homes for such period or periods as it may deem advisable:
 
 Provided that any funds from time to time available after provision, in the discretion of the Trust, has been made for the acquisition and maintenance of such home or homes may be utilised for the general purposes of the Trust or for such other purposes as may appear to the Trust necessary and expedient for the exercise and carrying out by the Trust of its objects, powers, and authorities, free of any specific trust or direction as to the manner of application of any such property.
 
 <details><summary>Amendment history</summary>
 
-- Subsections (2) to (4) were amended, as from 3 October 1975, by section [2(1)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)) by substituting the words “Anglican Trust for Women and Children” for the words “Anglican Children's Trust”.
+- Subsections (2) to (4) were amended, as from 3 October 1975, by [section 2(1)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)) by substituting the words “Anglican Trust for Women and Children” for the words “Anglican Children's Trust”.
 
 </details>
 
@@ -109,7 +119,7 @@ Any bequest, legacy, or gift which may on or after the commencement of this Act 
 
 <details><summary>Amendment history</summary>
 
-- This section was amended, as from 3 October 1975, by section [2(1)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)) by substituting the words “Anglican Trust for Women and Children” for the words “Anglican Children's Trust”.
+- This section was amended, as from 3 October 1975, by [section 2(1)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)) by substituting the words “Anglican Trust for Women and Children” for the words “Anglican Children's Trust”.
 
 </details>
 
@@ -123,7 +133,7 @@ Any bequest, legacy, or gift which may on or after the commencement of this Act 
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 3 October 1975, by section [2(1)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)) by substituting the words “Anglican Trust for Women and Children” for the words “Anglican Children's Trust”.
+- Subsection (1) was amended, as from 3 October 1975, by [section 2(1)](../1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md#DLM109032) Anglican Trust for Women and Children Amendment Act 1975 (1975 No 3(P)) by substituting the words “Anglican Trust for Women and Children” for the words “Anglican Children's Trust”.
 
 </details>
 
@@ -133,7 +143,7 @@ Any bequest, legacy, or gift which may on or after the commencement of this Act 
 
 (1) The boundary of the property of The Henry Brett Memorial Home Trust Board being the land described in Crown Grant No 1851a (3G/617) of part Allotment 85, Parish of Takapuna, which fronts on Lake Pupuke is and shall be deemed always to have been the average natural winter seasonal level of the waters of the said lake, being at a level of one hundred and fourteen decimal four feet above the Takapuna City Council datum point.
 
-(2) The Chief Surveyor for the North Auckland Land District shall amend his records and do all such other things as may be necessary to give effect to subsection [(1)](#DLM106201) of this section.
+(2) The Chief Surveyor for the North Auckland Land District shall amend his records and do all such other things as may be necessary to give effect to subsection (1) of this section.
 
 <a id="DLM106202"></a>
 
@@ -146,3 +156,17 @@ Every Registrar and every Registrar of Deeds is hereby authorised to cause to be
 #### 11 Private Act
 
 This Act is hereby declared to be a private Act.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Anglican Trust for Women and Children Amendment Act 1968 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
