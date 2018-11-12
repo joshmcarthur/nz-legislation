@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2017-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 22 July 1991
 
@@ -335,7 +335,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 **relevant minerals programme**,—
 
 - (a) in relation to a permit that had effect immediately before the commencement of [section 13](#DLM246315) (as enacted by [section 18](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756195) of the Crown Minerals Amendment Act 2013), means the minerals programme that for the time being applies to the permit under [clause 3](#DLM5239321) of Schedule 1:
-- (b) in relation to a permit granted on or after the commencement of [section 13](#DLM5226902) (as so enacted), means the minerals programme that for the time being applies to that permit under [Part 1A](#DLM5226900)
+- (b) in relation to a permit granted on or after the commencement of [section 13](#DLM246315) (as so enacted), means the minerals programme that for the time being applies to that permit under [Part 1A](#DLM5226900)
 
 **right of access** means, in respect of land, the right of a permit holder (and employees, agents, and contractors of a permit holder) to enter, use, occupy, and enjoy (with or without vehicles and equipment) the land for the purpose of carrying out lawful activity under a permit or any mining operations
 
@@ -687,7 +687,13 @@ Compliance with this Act or the regulations does not remove the need to comply w
 
 #### 10 Petroleum, gold, silver, and uranium
 
-Notwithstanding anything to the contrary in any Act or in any Crown grant, certificate of title, lease, or other instrument of title, all petroleum, gold, silver, and uranium existing in its natural condition in land (whether or not the land has been alienated from the Crown) shall be the property of the Crown.
+Notwithstanding anything to the contrary in any Act or in any Crown grant, record of title, lease, or other instrument of title, all petroleum, gold, silver, and uranium existing in its natural condition in land (whether or not the land has been alienated from the Crown) shall be the property of the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM246311"></a>
 
@@ -2477,7 +2483,7 @@ a party to the dispute may apply to the District Court for that court to determi
 - (db) if [section 61C(3)](#DLM5231026) applies, the recommendation of the Director-General of Conservation and summary referred to in that subsection; and
 - (e) such other matters as the appropriate Minister considers, or the Minister and the appropriate Minister, as the case may be, consider relevant.
 
-(3) Where a permit holder has secured the right, under the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264), to exclusive occupation of Crown land in the coastal marine area (as defined in section 2(1) of that Act), it shall not be necessary for the permit holder to enter into an access arrangement in respect of that land.
+(3) Where a permit holder has secured the right, under the [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264), to exclusive occupation of Crown land in the coastal marine area (as defined in [section 2(1)](69-resource-management-act-1991.md#DLM230272) of that Act), it shall not be necessary for the permit holder to enter into an access arrangement in respect of that land.
 
 (4) Subject to subsections (6) to (9), the Governor-General may from time to time, by Order in Council made on the recommendation of the Minister and the Minister of Conservation, amend [Schedule 4](#DLM247378).
 
@@ -2939,20 +2945,15 @@ then in the absence of steps taken to appoint a person to represent the owner an
 
 #### 83 Notation of access rights on land titles
 
-(1) On entering into an access arrangement that is of more than 6 months’ duration from its date of commencement, the permit holder or applicant for a permit who entered into the arrangement shall forthwith lodge with the Registrar-General of Land 3 copies of a notice of the particulars of the arrangement with a copy of the arrangement attached, and any fee prescribed by regulations under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(1) On entering into an access arrangement that is of more than 6 months’ duration from its date of commencement, the permit holder or applicant for a permit who entered into the arrangement must as soon as practicable lodge with the Registrar-General of Land a notice of the particulars of the arrangement with a copy of the arrangement attached, and any fee prescribed by regulations under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(2) A copy of an arrangement attached to a notice under subsection (1) may have excluded from it any monetary sums paid or agreed to be paid under it.
+(2) A copy of an arrangement lodged under subsection (1) may have excluded from it any monetary sums paid or agreed to be paid under it.
 
-(3) On receipt of copies of a notice under subsection (1) and of the prescribed fee, the Registrar-General of Land shall, if everything is in order,—
-
-- (a) sign and seal on all copies a statement of the time and date of receipt; and
-- (b) record and file 1 of the copies in his or her office, and endorse on all copies the record reference; and
-- (c) enter on every certificate of title, provisional register, or other instrument of title registered or lodged in his or her office in respect of land to which the arrangement relates, the particulars of the arrangement, including the record reference.
+(3) On receipt of a notice under subsection (1) and of the prescribed fee, the Registrar-General of Land must, if everything is in order, note the notice by recording it on the relevant record of title.
 
 <details><summary>Amendment history</summary>
 
-- Section 83(1): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 83(3): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 83: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2960,13 +2961,13 @@ then in the absence of steps taken to appoint a person to represent the owner an
 
 #### 84 Entry of permit and access particulars acts as notice only
 
-(1) The entry by the Registrar-General of Land on a certificate of title, provisional register, or other instrument of title registered or lodged in his or her office of the particulars of a permit or access arrangement, shall operate only as notice of the existence of the permit or access arrangement and shall not create any estate or interest under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(1) The notation on a record of title by the Registrar-General of Land of the particulars of a permit or access arrangement operates only as notice of the existence of the permit or access arrangement and does not create any estate or interest under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (2) This section does not apply to particulars of a permit granted after 21 August 2003.
 
 <details><summary>Amendment history</summary>
 
-- Section 84(1): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 84(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 84(2): added, on 21 August 2003, by [section 12](../2003/45-crown-minerals-amendment-act-2003.md#DLM201731) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 84(2): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
@@ -2974,14 +2975,15 @@ then in the absence of steps taken to appoint a person to represent the owner an
 
 <a id="DLM246759"></a>
 
-#### 85 Land Transfer Act 1952 not to limit or affect rights under permits or rights of access
+#### 85 Land Transfer Act 2017 not to limit or affect rights under permits or rights of access
 
-(1) Nothing in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) shall be construed to in any way limit or affect any right, title, or interest held under a permit that has been recorded by the Registrar-General of Land under [section 81](#DLM246752) or in any way limit or affect any access arrangement which has been recorded by a District Land Registrar under [section 83](#DLM246756).
+(1) Nothing in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) shall be construed to in any way limit or affect any right, title, or interest held under a permit that has been recorded by the Registrar-General of Land under [section 81](#DLM246752) or in any way limit or affect any access arrangement which has been recorded by the Registrar-General of Land under [section 83](#DLM246756).
 
 (2) This section does not apply to particulars of a permit granted after 21 August 2003.
 
 <details><summary>Amendment history</summary>
 
+- Section 85(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 85(1): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 85(2): added, on 21 August 2003, by [section 13](../2003/45-crown-minerals-amendment-act-2003.md#DLM201732) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 85(2): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -2992,9 +2994,9 @@ then in the absence of steps taken to appoint a person to represent the owner an
 
 #### 86 Notation of mineral ownership on land titles
 
-(1) Any person may apply to the Registrar-General of Land to have entered on any certificate of title, provisional register, or other instrument of title registered or lodged in the office of the Registrar-General of Land for an estate in fee simple, the particulars of the ownership of all or any of the minerals in the land to which the estate in fee simple relates.
+(1) Any person may apply to the Registrar-General of Land to have entered on any record of title registered or lodged in the office of the Registrar-General of Land for an estate in fee simple, the particulars of the ownership of all or any of the minerals in the land to which the estate in fee simple relates.
 
-(2) Every application under subsection (1) shall be in the form prescribed under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and shall be lodged with the Registrar-General of Land together with any fee prescribed by regulations under the Land Transfer Act 1952.
+(2) Every application under subsection (1) shall be in the form prescribed under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and shall be lodged with the Registrar-General of Land together with any fee prescribed by regulations under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (3) On the lodging with the Registrar-General of Land of—
 
@@ -3003,21 +3005,24 @@ then in the absence of steps taken to appoint a person to represent the owner an
 - (c) an instrument evidencing a transfer of or dealing with the ownership of a mineral; or
 - (d) an instrument having the effect of alienating land from the Crown,—
 
-the Registrar-General of Land shall ensure, to the extent he or she is able, that the particulars of the ownership of the minerals in the land concerned are entered on every certificate of title, provisional register, or other instrument of title registered or lodged in his or her office for an estate in fee simple in that land.
+the Registrar-General of Land shall ensure, to the extent he or she is able, that the particulars of the ownership of the minerals in the land concerned are entered on every record of title for an estate in fee simple in that land.
 
-(4) Where the Registrar-General of Land considers that he or she does not have available to him or her sufficient information on the ownership of the minerals in any land to carry out his or her duty under subsection (3), he or she may require the deposit of such plans or the supply of such information as he or she considers reasonably necessary, together with such further fees as may be prescribed by regulations under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md). Unless the Registrar-General of Land otherwise directs in any particular case, such plans or information shall not be accepted by the Registrar-General of Land until they have been certified as correct by the Surveyor-General.
+(4) Where the Registrar-General of Land considers that he or she does not have available to him or her sufficient information on the ownership of the minerals in any land to carry out his or her duty under subsection (3), he or she may require the deposit of such plans or the supply of such information as he or she considers reasonably necessary, together with such further fees as may be prescribed by regulations under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002). Unless the Registrar-General of Land otherwise directs in any particular case, such plans or information shall not be accepted by the Registrar-General of Land until they have been certified as correct by the Surveyor-General.
 
-(5) For the purposes of this section, the Registrar-General of Land may require the production by the registered proprietor of the outstanding duplicate of any certificate of title or other instrument of title to be noted with the particulars of mineral ownership. The costs of any such production shall be met by the person lodging the application or instrument.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 86(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86(1): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 86(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86(2): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 86(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86(3): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 86(3)(b): repealed, on 21 August 2003, by [section 14(1)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201733) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 86(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86(4): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 86(5): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 86(5): amended, on 21 August 2003, by [section 14(2)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201733) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 86(5): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3025,13 +3030,14 @@ the Registrar-General of Land shall ensure, to the extent he or she is able, tha
 
 #### 87 Certified copies of documents to be evidence
 
-(1) The Registrar-General of Land shall, on payment of any fee prescribed by regulations under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), provide to any person so applying a certified copy of any document that has been lodged with and recorded by the Registrar-General of Land under this Part.
+(1) The Registrar-General of Land shall, on payment of any fee prescribed by regulations under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), provide to any person so applying a certified copy of any document that has been lodged with and recorded by the Registrar-General of Land under this Part.
 
 (2) Any such certified copy that is signed by the Registrar-General of Land and sealed with his or her seal shall be received in evidence for all purposes for which the document might be put in evidence.
 
 <details><summary>Amendment history</summary>
 
 - Section 87 heading: amended, on 21 August 2003, by [section 15(1)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201734) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 87(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 87(1): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 87(1): amended, on 21 August 2003, by [section 15(2)](../2003/45-crown-minerals-amendment-act-2003.md#DLM201734) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 87(2): amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -3043,14 +3049,13 @@ the Registrar-General of Land shall ensure, to the extent he or she is able, tha
 
 #### 88 Recorded documents to be open for search
 
-Any person may, for the purpose of inspection, have access to any document recorded by the Registrar-General of Land under this Part on payment of the fee and during the hours and on the days prescribed by regulations under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
-
 <details><summary>Amendment history</summary>
 
-- Section 88: amended, on 24 May 2013, by [section 64](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756320) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 88: amended, on 21 August 2003, by [section 16](../2003/45-crown-minerals-amendment-act-2003.md#DLM201735) of the Crown Minerals Amendment Act 2003 (2003 No 45).
+- Section 88: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM246770"></a>
 
@@ -4952,7 +4957,7 @@ are exercisable or performable by the chief executive, and the provisions of the
 (1) Every notice issued under section 24 of the Mining Act 1971 before the date of commencement of the principal Act continues to have effect until it is revoked by the Minister, and—
 
 - (a) any land set apart by any such notice for mining purposes, or any specified mining purposes exclusively, is not available for any other purpose; and
-- (b) no minerals permit that is inconsistent with any such notice may be applied for or granted under new [Part 1B](#DLM5222605).
+- (b) no minerals permit that is inconsistent with any such notice may be applied for or granted under new [Part 1B](#DLM5226901).
 
 (2) The Minister may revoke—
 
@@ -5137,7 +5142,7 @@ Any reserve classified as a scientific reserve under [section 21](../1977/66-res
 
 #### 4
 
-Any part of a reserve set apart as a wilderness area under section [47(1)](../1977/66-reserves-act-1977.md#DLM444695) of the Reserves Act 1977.
+Any part of a reserve set apart as a wilderness area under [section 47(1)](../1977/66-reserves-act-1977.md#DLM444695) of the Reserves Act 1977.
 
 <a id="DLM5239518"></a>
 
@@ -5259,6 +5264,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
+
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 206](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132729)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -5285,9 +5292,9 @@ Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-ma
 
 Ngāti Awa Claims Settlement Act 2005 (2005 No 28): [sections 87](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340009), [160](../2005/28-ngati-awa-claims-settlement-act-2005.md#DLM340143)
 
-Crown Minerals Amendment Act 2004 (2004 No 84)
+[Crown Minerals Amendment Act 2004](../2004/84-crown-minerals-amendment-act-2004.md#DLM315668) (2004 No 84)
 
-Crown Minerals Amendment Act 2003 (2003 No 45)
+[Crown Minerals Amendment Act 2003](../2003/45-crown-minerals-amendment-act-2003.md#DLM201714) (2003 No 45)
 
 Sentencing Act 2002 (2002 No 9): [section 186](../2002/9-sentencing-act-2002.md#DLM137267)
 
@@ -5295,9 +5302,9 @@ Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-a
 
 Forests (West Coast Accord) Act 2000 (2000 No 45): [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/45-forests-west-coast-accord-act-2000.md)
 
-Crown Minerals Amendment Act (No 2) 1997 (1997 No 91)
+[Crown Minerals Amendment Act (No 2) 1997](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417066) (1997 No 91)
 
-Crown Minerals Amendment Act 1997 (1997 No 82)
+[Crown Minerals Amendment Act 1997](../1997/82-crown-minerals-amendment-act-1997.md#DLM413609) (1997 No 82)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
