@@ -9,9 +9,9 @@ assent: "1885-09-14"
 
 # Presbyterian Church Property Act 1885
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1885/33-presbyterian-church-property-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/33-presbyterian-church-property-act-1885.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1885/33-presbyterian-church-property-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/33/en/1996-04-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1885/33-presbyterian-church-property-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/33-presbyterian-church-property-act-1885.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1885/33-presbyterian-church-property-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/33/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 April 1996
+**Version as at:** 12 November 2018
 
 **Assent:** 14 September 1885
 
@@ -193,9 +193,21 @@ Every person or persons in whom any property may be in any manner vested upon tr
 
 <a id="DLM132676"></a>
 
-#### 17 Freehold property to be transferred to trustees
+#### 17 Transfer of freehold property to trustees
 
-Upon production to any District Land Registrar appointed for and acting in any district constituted under the Land Transfer Act 1870, or any other Act for the time being in force relating to land transfer, of any certificate or other instrument of title under the said Acts, or any of them, together with a statutory declaration by any 3 of the trustees incorporated under this Act, to the effect that the land mentioned or referred to in such certificate or instrument is held on behalf of such trustees, such Registrar shall cause such land to be transferred to or vested in the trustees in their corporate name.
+(1) Upon receipt of a statutory declaration that complies with subsection (2), the Registrar-General of Land must transfer the land to which the statutory declaration relates to the trustees in their corporate name.
+
+(2) The statutory declaration must—
+
+- (a) be made by any 3 of the trustees incorporated under this Act; and
+- (b) relate to land described in a record of title; and
+- (c) state that the land referred to in paragraph (b) is held on behalf of the trustees.
+
+<details><summary>Amendment history</summary>
+
+- Section 17: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM132678"></a>
 
@@ -972,6 +984,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Presbyterian Church Property Amendment Act 1996](../../private/1996/2-presbyterian-church-property-amendment-act-1996.md#DLM117277) (1996 No 2 (P))
 
