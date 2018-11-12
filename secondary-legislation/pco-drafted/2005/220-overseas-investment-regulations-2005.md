@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2018-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2018
+**Version as at:** 12 November 2018
 
 Silvia Cartwright, Governor-General
 
@@ -52,8 +52,6 @@ These regulations come into force on 25 August 2005.
 
 **Act** means the [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM356880)
 
-**certificate of title** means a certificate of title or computer register issued or created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
-
 **farm land securities** has the meaning given to it by [regulation 4](#DLM341394)
 
 **owner**, in relation to relevant land,—
@@ -92,6 +90,7 @@ These regulations come into force on 25 August 2005.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **certificate of title**: revoked, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Regulation 3(1) **Minister**: revoked, on 1 September 2006, by [regulation 4](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404355) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - Regulation 3(1) **permitted security arrangement**: inserted, on 22 October 2018, by [regulation 4](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS76978) of the Overseas Investment Amendment Regulations 2018 (LI 2018/154).
 - Regulation 3(1) **specified persons** paragraph (a): amended, on 4 July 2016, by [regulation 4](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845756) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
@@ -232,7 +231,7 @@ The owner must give written notice to the relevant Ministers and the regulator i
 A notice under [regulation 13](#DLM341906) must—
 
 - (a) state that the relevant land is or includes special land; and
-- (b) contain a legal description of the relevant land, including a copy of its certificate of title (if it has one); and
+- (b) contain a legal description of the relevant land, including a copy of its record of title (if it has one); and
 - (c) provide the postal address of the relevant land or, if the relevant land does not have a postal address, a narrative or diagrammatic description of the relevant land that contains sufficient information for a person who was not previously familiar with the land to locate and inspect—
   - (i) the relevant land:
   - (ii) the special land; and
@@ -245,6 +244,12 @@ A notice under [regulation 13](#DLM341906) must—
 - (h) if paragraph (g)(ii) applies, be accompanied by a copy of the plan of survey of the special land (if a copy of the plan is available); and
 - (i) state the owner’s intention to offer to the Crown the right to acquire the special land; and
 - (j) state the contact details of the owner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(b): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM341909"></a>
 
@@ -3215,6 +3220,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Overseas Investment Amendment Regulations 2018](../2018/154-overseas-investment-amendment-regulations-2018.md#LMS76969) (LI 2018/154)
 
 Overseas Investment Amendment Act 2018 (2018 No 25): [section 29](../../../act/public/2018/25-overseas-investment-amendment-act-2018.md#LMS40766)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Overseas Investment Amendment Regulations (No 2) 2016](../2016/302-overseas-investment-amendment-regulations-no-2-2016.md#DLM7059217) (LI 2016/302)
 
