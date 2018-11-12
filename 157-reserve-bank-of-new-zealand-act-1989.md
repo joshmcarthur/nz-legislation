@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 12 November 2018
 
 **Assent:** 20 December 1989
 
@@ -3484,7 +3484,7 @@ A direction given under [section 113](#DLM201206) may require a registered bank 
 
 (3) The penalty for an offence against this section is set out in [section 156AC](#DLM201567).
 
-1964 No 134 s 38Q(11), (12); 1986 No 134 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/134-finance-act-1986.md); 1989 No 11 [s 35](11-corporations-investigation-and-management-act-1989.md#DLM144938)
+1964 No 134 s 38Q(11), (12); 1986 No 134 s 10; 1989 No 11 [s 35](11-corporations-investigation-and-management-act-1989.md#DLM144938)
 
 <details><summary>Amendment history</summary>
 
@@ -3819,7 +3819,7 @@ Subject to [section 142](#DLM201511), every statutory manager of a registered ba
 
 #### 125 Proof of vesting
 
-(1) No Registrar of Deeds, or District Land Registrar, or any other person charged with the keeping of any books or registers, shall be obliged solely by reason of [section 123](#DLM201256) to change the name of any body corporate or unincorporated body referred to in that section to that of any company formed and registered pursuant to that section in those books or registers or in any document.
+(1) Neither the Registrar of Deeds nor the Registrar-General of Land, or any other person charged with the keeping of any books or registers, shall be obliged solely by reason of [section 123](#DLM201256) to change the name of any body corporate or unincorporated body referred to in that section to that of any company formed and registered pursuant to that section in those books or registers or in any document.
 
 (2) The presentation to any Registrar or other person of any instrument, whether or not comprising an instrument of transfer, by the company—
 
@@ -3830,6 +3830,12 @@ Subject to [section 142](#DLM201511), every statutory manager of a registered ba
 shall, in the absence of evidence to the contrary, be sufficient proof that the property is vested in the company.
 
 1964 No 134 s 38W(8), (9); 1986 No 131 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 125(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM201262"></a>
 
@@ -3970,7 +3976,7 @@ Subject to this Part, a statutory manager of a registered bank shall, for the pu
 
 unless the statutory manager has consulted with the Bank and the Bank, with the consent of the Minister, has given approval in writing to the sale or other disposition and the terms and conditions of it.
 
-1964 No 134 s 38AE(1)–(3); 1986 No 131 s 10; 1989 No 11 [s 50(1)](11-corporations-investigation-and-management-act-1989.md#DLM144965), [(2)](11-corporations-investigation-and-management-act-1989.md#DLM144965)
+1964 No 134 s 38AE(1)–(3); 1986 No 131 s 10; 1989 No 11 [s 50(1), (2)](11-corporations-investigation-and-management-act-1989.md#DLM144965)
 
 <details><summary>Amendment history</summary>
 
@@ -4040,16 +4046,23 @@ notwithstanding the existence, or the terms and conditions, of any security over
 
 #### 135 Proof of transactions
 
-(1) The presentation to any Registrar of Deeds, or District Land Registrar, or any other person charged with the keeping of any books or registers, of any instrument transferring or otherwise disposing of any property or assets of a registered bank or any shares in, or property or assets of, any company incorporated pursuant to [section 132(2)(a)](#DLM201277)—
+(1) The presentation to any Registrar of Deeds, or the Registrar-General of Land, or any other person charged with the keeping of any books or registers, of any instrument transferring or otherwise disposing of any property or assets of a registered bank or any shares in, or property or assets of, any company incorporated pursuant to [section 132(2)(a)](#DLM201277)—
 
 - (a) executed or purporting to be executed by or on behalf of the registered bank or company; and
 - (b) containing a recital that the transfer or other disposition of the property or assets of the registered bank, or the shares in, or property or assets of, the company, is made pursuant to [section 132](#DLM201277)—
 
 shall, in the absence of evidence to the contrary, be sufficient proof that the transfer or other disposition is made under the authority of that section.
 
-(2) The presentation to any Registrar of Deeds, or District Land Registrar, or any other person charged with the keeping of any books or registers of a certificate signed by the statutory manager that the amount secured by a charge over any property or assets of a registered bank or any company formed and registered pursuant to [section 132(2)(a)](#DLM201277) has been paid shall, in the absence of evidence to the contrary, be sufficient proof that the amount secured by the charge has been repaid.
+(2) The presentation to any Registrar of Deeds, or the Registrar-General of Land, or any other person charged with the keeping of any books or registers of a certificate signed by the statutory manager that the amount secured by a charge over any property or assets of a registered bank or any company formed and registered pursuant to [section 132(2)(a)](#DLM201277) has been paid shall, in the absence of evidence to the contrary, be sufficient proof that the amount secured by the charge has been repaid.
 
 1964 No 134 s 38AE(10), (11); 1986 No 131 s 10; 1989 No 11 [s 72](11-corporations-investigation-and-management-act-1989.md#DLM145340)
+
+<details><summary>Amendment history</summary>
+
+- Section 135(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 135(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM201289"></a>
 
@@ -4161,7 +4174,7 @@ In this section and in [sections 139B to 139J](#DLM5828722), unless the context 
 - (a) are owned by the relevant covered bond SPV; and
 - (b) secure the obligations of that SPV under the covered bond programme
 
-**cover pool monitor** means a person that meets the requirements of [section 139I(1)](#DLM201297)
+**cover pool monitor** means a person that meets the requirements of [section 139I(1)](#DLM5828736)
 
 **covered bond** means a bond, note, or other debt security that has the following features:
 
@@ -4998,7 +5011,7 @@ Except as otherwise provided in this Part, no registered bank, associated person
 - (f) [section 89A](#DLM200717) (which relates to publishing a disclosure statement that includes information that is false or misleading):
 - (g) [section 89C(1)(a)](#DLM200721) (which relates to failing to publish a disclosure statement that does not contain false or misleading information after being required to do so under [section 83](#DLM200700)):
 - (h) [section 89C(1)(b)](#DLM200721) (which relates to failing to publish a disclosure statement that contains information that was previously omitted after being required to do so under [section 83](#DLM200700)):
-- (i) [section 9C(1)(c)](#DLM200721) (which relates to failing to take the corrective action specified by the Bank in a notice given under [section 83](#DLM200700) after being required to do so under that section):
+- (i) [section 89C(1)(c)](#DLM200721) (which relates to failing to take the corrective action specified by the Bank in a notice given under [section 83](#DLM200700) after being required to do so under that section):
 - (j) [section 95](#DLM200742) (which relates to failing to supply a report required by the Bank):
 - (k) [section 95A](#DLM200744) (which relates to failing to forward a report prepared under [section 95](#DLM200742) as required by the Bank):
 - (l) [section 99(4)](#DLM200760) (which relates to failing to comply with a requirement from the Bank to supply information for the purposes of an inspection and to supplying information that is false or misleading in a material particular):
@@ -7380,7 +7393,7 @@ The Bank shall operate a personnel policy containing provisions generally accept
 - (c) the impartial selection of suitably qualified persons for appointment; and
 - (d) opportunities for the enhancement of the abilities of individual employees.
 
-1986 No 124 [s 4(1)(b)](../1986/124-state-owned-enterprises-act-1986.md#DLM98017), [(2)](../1986/124-state-owned-enterprises-act-1986.md#DLM98017)
+1986 No 124 [s 4(1)(b), (2)](../1986/124-state-owned-enterprises-act-1986.md#DLM98017)
 
 <a id="DLM202404"></a>
 
@@ -7699,7 +7712,7 @@ The enactments listed in [Schedule 1](#DLM202454) are hereby amended in the mann
 
 (2) The regulations and the proclamation specified in [Schedule 2](#DLM202463) are hereby revoked.
 
-(3) Without limiting the Interpretation Act 1999, the repeal of those enactments does not affect any document made or any thing done under any of the provisions of those enactments, and every document or thing subsisting or in force at the commencement of this Act shall continue to have effect as if it had been made or done under this Act.
+(3) Without limiting the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), the repeal of those enactments does not affect any document made or any thing done under any of the provisions of those enactments, and every document or thing subsisting or in force at the commencement of this Act shall continue to have effect as if it had been made or done under this Act.
 
 (4) *\[Repealed\]*
 
@@ -8101,6 +8114,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
@@ -8181,7 +8196,7 @@ Banking Act Repeal Act 1995 (1995 No 32): [section 2(4)](https://github.com/josh
 
 Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5)
 
-Income Tax Act 1994 (1994 No 164): [section YB 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md)
+Income Tax Act 1994 (1994 No 164): section YB 3(1)
 
 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)
 
