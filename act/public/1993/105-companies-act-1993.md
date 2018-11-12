@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 28 September 1993
 
@@ -6012,7 +6012,7 @@ On the date shown in a certificate of amalgamation,—
 
 #### 225A Registers
 
-(1) Where an amalgamation becomes effective, no Registrar of Deeds or District Land Registrar or other person charged with the keeping of any books or registers shall be obliged, solely by reason of the amalgamation becoming effective, to change the name of an amalgamating company to that of an amalgamated company in those books or registers or in any documents.
+(1) Where an amalgamation becomes effective, the Registrar-General of Land, Registrar of Deeds, or other person charged with the keeping of any books or registers is not obliged, solely by reason of the amalgamation becoming effective, to change the name of an amalgamating company to that of an amalgamated company in those books or registers or in any documents.
 
 (2) The presentation to any Registrar or other person of any instrument (whether or not comprising an instrument of transfer) by the amalgamated company—
 
@@ -6026,13 +6026,15 @@ shall, in the absence of evidence to the contrary, be sufficient evidence that t
 
 (4) *\[Repealed\]*
 
-(5) Except as provided in this section, nothing in this Part derogates from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(5) Except as provided in this section, nothing in this Part derogates from the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 <details><summary>Amendment history</summary>
 
 - Section 225A: inserted, on 1 July 1994, by section 27 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 225A(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 225A(3): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 225A(4): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 225A(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -11241,11 +11243,12 @@ Corporations Act 2001 s 588FF(1)(a)–(d) (Aust)
 - (b) a reasonable person in A's position would not have suspected, and A did not have reasonable grounds for suspecting, that the company was, or would become, insolvent; and
 - (c) A gave value for the property or altered A's position in the reasonably held belief that the transfer of the property to A was valid and would not be set aside.
 
-(4) Nothing in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) restricts the operation of this section or [sections 292 to 295](#DLM321975).
+(4) Nothing in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) restricts the operation of this section or [sections 292 to 295](#DLM321975).
 
 <details><summary>Amendment history</summary>
 
 - Section 296(3): replaced, on 1 November 2007, by [section 31](../2006/56-companies-amendment-act-2006.md#DLM389255) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 296(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -11364,11 +11367,17 @@ shall, so far as any security on the property or undertaking is conferred, be se
 
 (3) The court may make such other orders as it thinks proper for the purpose of giving effect to an order under this section.
 
-(4) Nothing in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) restricts the operation of this section.
+(4) Nothing in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) restricts the operation of this section.
 
 (5) The provisions of [section 7](#DLM320102) apply with such modifications as may be necessary to determine control of a company.
 
 1955 No 63 s 311B; 1980 No 43 s 27
+
+<details><summary>Amendment history</summary>
+
+- Section 299(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM322322"></a>
 
@@ -12614,9 +12623,9 @@ may make an application under subsection (1).
 
 (2) Nothing in subsection (1) applies to any property vested in the Crown pursuant to [section 324](#DLM322850) if the court has made an order for the payment of compensation to any person pursuant to section 324(4)(b) in respect of that property.
 
-(3) Nothing in subsection (1) applies to land or any estate or interest in land that has vested in the Crown pursuant to [section 324](#DLM322850) if transmission to the Crown of the land or that estate or interest in land has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) Nothing in subsection (1) applies to land or any estate or interest in land that has vested in the Crown pursuant to [section 324](#DLM322850) if transmission to the Crown of the land or that estate or interest in land has been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(4) Where transmission to the Crown of land or any estate or interest in land that has vested in the Crown pursuant to [section 324](#DLM322850) has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the court may, on the application of the company, make an order—
+(4) Where transmission to the Crown of land or any estate or interest in land that has vested in the Crown pursuant to [section 324](#DLM322850) has been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the court may, on the application of the company, make an order—
 
 - (a) for the transfer of the land or the estate or interest to the company; or
 - (b) for the payment by the Crown to the company of compensation—
@@ -12631,6 +12640,8 @@ may make an application under subsection (1).
 
 <details><summary>Amendment history</summary>
 
+- Section 331(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 331(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 331(6): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 
 </details>
@@ -16425,6 +16436,8 @@ Companies (Maximum Priority Amount) Order 2018 (LI 2018/146): [clause 3](https:/
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962186)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 3](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971648)
 
