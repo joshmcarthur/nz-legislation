@@ -9,17 +9,17 @@ assent: "2008-09-29"
 
 # Walking Access Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 12 November 2018
 
 **Assent:** 29 September 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry for Primary Industries.
 
@@ -136,9 +136,9 @@ In this Act, unless the context otherwise requires,—
 - (a) means any land that is not private land; but
 - (b) does not include any road
 
-**register** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
+**register** means the register kept under [section 9](../2017/30-land-transfer-act-2017.md#DLM6731117) of the Land Transfer Act 2017
 
-**Registrar-General** means the Registrar-General of Land appointed in accordance with [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
+**Registrar-General** means the Registrar-General of Land appointed in accordance with [section 231](../2017/30-land-transfer-act-2017.md#DLM6731451) of the Land Transfer Act 2017
 
 **river** means a continuously or intermittently flowing body of fresh water, and includes a stream or modified watercourse
 
@@ -174,7 +174,14 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means any walkway declared under [section 24](#DLM1244132) or [31](#DLM1244139); and
 - (b) includes any part of a walkway; and
-- (c) includes any walkway, established or administered under the New Zealand Walkways Act 1990, that was in existence immediately before this Act came into force.
+- (c) includes any walkway, established or administered under the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md), that was in existence immediately before this Act came into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **register**: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4 **Registrar-General**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1244101"></a>
 
@@ -202,9 +209,9 @@ This section establishes the New Zealand Walking Access Commission.
 
 #### 7 Commission is Crown entity
 
-(1) The Commission is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM332732) of the Crown Entities Act 2004.
+(1) The Commission is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
-(2) The Crown Entities Act 2004 applies to the Commission except to the extent that this Act expressly provides otherwise.
+(2) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Commission except to the extent that this Act expressly provides otherwise.
 
 <a id="DLM1244107"></a>
 
@@ -212,7 +219,7 @@ This section establishes the New Zealand Walking Access Commission.
 
 (1) The Commission consists of no fewer than 5, and no more than 8, members.
 
-(2) Members of the Commission are the board for the purposes of the Crown Entities Act 2004.
+(2) Members of the Commission are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 (3) The Minister must, after consultation with the Minister of Māori Affairs, appoint at least 1 member who has a knowledge of tikanga Māori (Māori customary values and practices).
 
@@ -270,7 +277,7 @@ In considering its priorities for negotiating walking access over private land, 
 
 #### 12 Purpose and status of code
 
-The purpose of [sections 13](#DLM1244118) to [19](#DLM1244124) is to provide for the development and issue of a code of responsible conduct in relation to walking access for the general guidance of—
+The purpose of [sections 13 to 19](#DLM1244118) is to provide for the development and issue of a code of responsible conduct in relation to walking access for the general guidance of—
 
 - (a) users of walking access; and
 - (b) landholders of land on which walking access is located; and
@@ -344,9 +351,9 @@ The Commission may issue the code at a time, and in a manner and form, that the 
 - (a) amend the code; or
 - (b) revoke the code and substitute another code.
 
-(2) [Sections 14](#DLM1244119) to [17](#DLM1244122) apply, with all necessary modifications, to amendments to, or the revocation and substitution of, the code under subsection (1).
+(2) [Sections 14 to 17](#DLM1244119) apply, with all necessary modifications, to amendments to, or the revocation and substitution of, the code under subsection (1).
 
-(3) However, [sections 14](#DLM1244119) to [17](#DLM1244122) do not apply to minor amendments that do not materially affect the code.
+(3) However, [sections 14 to 17](#DLM1244119) do not apply to minor amendments that do not materially affect the code.
 
 <a id="DLM1244124"></a>
 
@@ -406,7 +413,7 @@ If the Commission considers that all or part of any public land should be made a
 
 #### 24 Declaration of walkway over public land
 
-(1) The Commission may, after complying with [sections 21](#DLM1244129) to [23](#DLM1453611) in respect of a proposal to declare public land to be a walkway, publish a notice in the *Gazette*—
+(1) The Commission may, after complying with [sections 21 to 23](#DLM1244129) in respect of a proposal to declare public land to be a walkway, publish a notice in the *Gazette*—
 
 - (a) declaring the land to be a walkway; and
 - (b) assigning a distinctive name to the walkway; and
@@ -426,9 +433,15 @@ If the Commission considers that all or part of any public land should be made a
 
 #### 25 Registration of notice declaring walkway over public land
 
-(1) If public land that is declared to be a walkway is subject to the Land Transfer Act 1952, the Commission must lodge with the Registrar-General a copy of the *Gazette* notice referred to in [section 24(1)](#DLM1244132).
+(1) If public land that is declared to be a walkway is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Commission must lodge with the Registrar-General a copy of the *Gazette* notice referred to in [section 24(1)](#DLM1244132).
 
 (2) The Registrar-General must record the particulars of the *Gazette* notice in the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Establishment of walkways over private land
 
@@ -448,11 +461,11 @@ If the Commission considers that all or part of any private land should be made 
 (1) If the Commission proposes to negotiate under [section 26](#DLM1244135) for an easement or lease over, or the purchase of, Maori freehold land for use as a walkway, it must do so—
 
 - (a) in the case of Maori freehold land vested in the trustees of a trust constituted under [Part 12](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291869) of Te Ture Whenua Maori Act 1993, with the trustees of that trust; and
-- (b) in the case of Maori freehold land vested in a Maori incorporation (within the meaning of Te Ture Whenua Maori Act 1993), with that incorporation; and
+- (b) in the case of Maori freehold land vested in a Maori incorporation (within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)), with that incorporation; and
 - (c) in the case of Maori freehold land vested other than in trustees or an incorporation referred to in paragraph (a) or (b), with the sole owner, joint tenants, or owners in common of that land, as the case may be; and
 - (d) in the case of Maori freehold land owned, vested, or held in any other capacity, with the person in whose name the land is registered.
 
-(2) The provisions of Te Ture Whenua Maori Act 1993 apply to—
+(2) The provisions of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) apply to—
 
 - (a) any easement or lease obtained over Maori freehold land for use as a walkway; and
 - (b) any purchase of Maori freehold land that includes land proposed for use as a walkway.
@@ -467,18 +480,30 @@ If the Commission considers that all or part of any private land should be made 
 
 (3) The plan must be lodged with the chief executive and recorded in the cadastre.
 
-(4) To avoid doubt, this section and [section 29](#DLM1244138) do not override the requirements under any other Act that apply to the transfer of the fee simple estate in, or the lease of, only part of the land held in a computer register.
+(4) To avoid doubt, this section and [section 29](#DLM1244138) do not override the requirements under any other Act that apply to the transfer of the fee simple estate in, or the lease of, only part of the land held in a record of title.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1244138"></a>
 
 #### 29 Registration of easement, lease, or transfer
 
-(1) The Commission must lodge with the Registrar-General, in a form registrable under the Land Transfer Act 1952,—
+(1) The Commission must lodge with the Registrar-General, in a form registrable under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002),—
 
 - (a) an easement or lease obtained under [section 26](#DLM1244135); or
-- (b) a transfer to the Commission of the fee simple estate in land purchased under section 26.
+- (b) a transfer to the Commission of the fee simple estate in land purchased under [section 26](#DLM1244135).
 
 (2) The Registrar-General must register the easement, lease, or transfer upon receiving it.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1453612"></a>
 
@@ -495,7 +520,7 @@ If the Commission considers that all or part of any private land should be made 
 
 #### 31 Declaration of walkway over private land
 
-(1) This section applies to private land proposed for use as a walkway and in respect of which the Commission has complied with [sections 26](#DLM1244135) to [30](#DLM1453612) (either by obtaining an easement or lease over, or by purchasing land that includes, the land proposed for use as a walkway).
+(1) This section applies to private land proposed for use as a walkway and in respect of which the Commission has complied with [sections 26 to 30](#DLM1244135) (either by obtaining an easement or lease over, or by purchasing land that includes, the land proposed for use as a walkway).
 
 (2) The Commission must publish a notice in the *Gazette*—
 
@@ -693,9 +718,15 @@ The Commission's powers in relation to walkways include the power to—
 
 #### 41 Registration of notice revoking walkway
 
-(1) If a walkway is revoked under [section 40](#DLM1244153) in respect of land that is subject to the Land Transfer Act 1952, the Commission must lodge with the Registrar-General a copy of the *Gazette* notice referred to in [section 40(3)](#DLM1244153).
+(1) If a walkway is revoked under [section 40](#DLM1244153) in respect of land that is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Commission must lodge with the Registrar-General a copy of the *Gazette* notice referred to in [section 40(3)](#DLM1244153).
 
 (2) The Registrar-General must record the particulars of the *Gazette* notice in the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1244155"></a>
 
@@ -731,7 +762,7 @@ If a walkway over private land is revoked under [section 40](#DLM1244153), the C
 - (b) may be removed from office by the Commission, by written notice, for inability to perform the functions of the office, legal incapacity, neglect of duty, or misconduct, proved to the satisfaction of the Commission:
 - (c) may at any time resign office by written notice to the Commission.
 
-(3) An enforcement officer appointed under subsection (1) is not to be regarded as employed in the service of the Crown for the purposes of the Government Superannuation Fund Act 1956 or the State Sector Act 1988 just because the person is an enforcement officer.
+(3) An enforcement officer appointed under subsection (1) is not to be regarded as employed in the service of the Crown for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) just because the person is an enforcement officer.
 
 <a id="DLM1244160"></a>
 
@@ -740,7 +771,7 @@ If a walkway over private land is revoked under [section 40](#DLM1244153), the C
 The following persons are, by right of office, also enforcement officers for the purposes of this Act:
 
 - (a) every sworn member of the police; and
-- (b) every fish and game ranger and warranted officer, within the meaning of section 2(1) of the Conservation Act 1987.
+- (b) every fish and game ranger and warranted officer, within the meaning of [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987.
 
 <a id="DLM1244161"></a>
 
@@ -759,7 +790,7 @@ The following persons are, by right of office, also enforcement officers for the
 - (a) has authorised the officer to incur expenses up to a specified amount; and
 - (b) has subsequently approved those expenses.
 
-(4) An honorary enforcement officer is not to be regarded as employed in the service of the Crown for the purposes of the Government Superannuation Fund Act 1956 or the State Sector Act 1988 just because the person is an honorary enforcement officer.
+(4) An honorary enforcement officer is not to be regarded as employed in the service of the Crown for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) just because the person is an honorary enforcement officer.
 
 <a id="DLM1244162"></a>
 
@@ -995,7 +1026,7 @@ A person who commits an offence against [section 56(2)(b)](#DLM1244183) is liabl
 
 #### 61 Penalties for bodies corporate
 
-A body corporate that commits an offence against [section 54](#DLM1244173) or 56 is liable on conviction to a fine not exceeding 5 times the maximum fine otherwise provided for the offence.
+A body corporate that commits an offence against [section 54](#DLM1244173) or [56](#DLM1244183) is liable on conviction to a fine not exceeding 5 times the maximum fine otherwise provided for the offence.
 
 <details><summary>Amendment history</summary>
 
@@ -1065,7 +1096,7 @@ A court may sentence a person who commits an offence against [section 54](#DLM12
 (2) The liability referred to in subsection (1)—
 
 - (a) means liability under—
-  - (i) the Occupiers’ Liability Act 1962; or
+  - (i) the [Occupiers’ Liability Act 1962](../1962/31-occupiers-liability-act-1962.md#DLM339662); or
   - (ii) any common law rule referred to in [section 3](../1962/31-occupiers-liability-act-1962.md#DLM339673) of that Act; and
 - (b) includes liability for both compensatory and exemplary damages.
 
@@ -1176,14 +1207,14 @@ The controlling authority responsible for making a bylaw under [section 68](#DLM
 
 #### 73 Easements, leases, and agreements to vest in Commission
 
-(1) On the commencement of this Act, all easements, leases, and agreements entered into for the purposes of the New Zealand Walkways Act 1990 and in existence immediately before the commencement of this Act vest in the Commission.
+(1) On the commencement of this Act, all easements, leases, and agreements entered into for the purposes of the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md) and in existence immediately before the commencement of this Act vest in the Commission.
 
-(2) If an enactment provides for an easement to be granted or provided to the Crown under the New Zealand Walkways Act 1990, and the easement has not been granted or provided on the commencement of this Act, it must instead be granted or provided to the Commission as grantee.
+(2) If an enactment provides for an easement to be granted or provided to the Crown under the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md), and the easement has not been granted or provided on the commencement of this Act, it must instead be granted or provided to the Commission as grantee.
 
 (3) However, the Crown and the Commission are, together and separately, subject to any obligation or liability to which—
 
 - (a) the Crown was subject, immediately before the commencement of this Act, under an easement, lease, or agreement referred to in subsection (1); and
-- (b) the Commission is subject under an easement referred to in subsection (2)  when that easement is granted or provided to the Commission.
+- (b) the Commission is subject under an easement referred to in subsection (2) when that easement is granted or provided to the Commission.
 
 (4) The Crown is not in breach of any obligation referred to in subsection (3) as long as it takes all reasonable steps to satisfy the obligation.
 
@@ -1217,9 +1248,9 @@ The controlling authority responsible for making a bylaw under [section 68](#DLM
 
 #### 76 Liability of Commission
 
-(1) The Commission is not liable for acts or omissions of any person under the New Zealand Walkways Act 1990.
+(1) The Commission is not liable for acts or omissions of any person under the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md).
 
-(2) However, a proceeding commenced under the New Zealand Walkways Act 1990 that, immediately before the commencement of this Act, is pending by or against the Director-General of Conservation may be carried on, completed, or enforced by or against the Director-General of Conservation as if that Act had not been repealed.
+(2) However, a proceeding commenced under the [New Zealand Walkways Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/32-new-zealand-walkways-act-1990.md) that, immediately before the commencement of this Act, is pending by or against the Director-General of Conservation may be carried on, completed, or enforced by or against the Director-General of Conservation as if that Act had not been repealed.
 
 ### Government Superannuation Fund in relation to Commission
 
@@ -1229,7 +1260,7 @@ The controlling authority responsible for making a bylaw under [section 68](#DLM
 
 (1) This section applies to any person who, immediately before being employed by the Commission, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956.
 
-(2) A person to whom subsection (1) applies is, for the purposes of the Government Superannuation Fund Act 1956, deemed to be employed in the Government service, and that Act applies to the person as if his or her service as an employee of the Commission were Government service.
+(2) A person to whom subsection (1) applies is, for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), deemed to be employed in the Government service, and that Act applies to the person as if his or her service as an employee of the Commission were Government service.
 
 (3) A person ceases to be deemed to be employed in the Government service when that person ceases to be employed by the Commission.
 
@@ -1243,7 +1274,7 @@ The controlling authority responsible for making a bylaw under [section 68](#DLM
 
 #### 79 Commission is controlling authority
 
-For the purposes of applying the Government Superannuation Fund Act 1956 to a person referred to in [section 77](#DLM1421701), the Commission is the controlling authority in relation to that person.
+For the purposes of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) to a person referred to in [section 77](#DLM1421701), the Commission is the controlling authority in relation to that person.
 
 ### Review of Act
 
@@ -1290,7 +1321,7 @@ The Acts specified in the [Schedule](#DLM1244217) are amended in the manner indi
 
 ## Schedule Acts amended
 
-s [82](#DLM1244216)
+[s 82](#DLM1244216)
 
 <a id="DLM1244218"></a>
 
@@ -1298,29 +1329,29 @@ s [82](#DLM1244216)
 
 <a id="DLM1244219"></a>
 
-#### [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (1987 No 65)
+#### Conservation Act 1987 (1987 No 65)
 
-Definition of **walkway** in section 2(1): repeal.
+Definition of **walkway** in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616): repeal.
 
-Section 6B(1): omit “the New Zealand Walkways Act 1990,” in each place where it appears.
+[Section 6B(1)](../1987/65-conservation-act-1987.md#DLM104088): omit “the New Zealand Walkways Act 1990,” in each place where it appears.
 
-Section 6B(1)(f): repeal.
+[Section 6B(1)(f)](../1987/65-conservation-act-1987.md#DLM104088): repeal.
 
-Section 6M(1)(e): repeal.
+[Section 6M(1)(e)](../1987/65-conservation-act-1987.md#DLM104215): repeal.
 
-Section 17C(1): omit “the New Zealand Walkways Act 1990,”.
+[Section 17C(1)](../1987/65-conservation-act-1987.md#DLM104297): omit “the New Zealand Walkways Act 1990,”.
 
-Section 17D(1): omit “the New Zealand Walkways Act 1990,”.
+[Section 17D(1)](../1987/65-conservation-act-1987.md#DLM104299): omit “the New Zealand Walkways Act 1990,”.
 
-Section 26ZS(1)(e): repeal.
+[Section 26ZS(1)(e)](../1987/65-conservation-act-1987.md#DLM106043): repeal.
 
-Item relating to the New Zealand Walkways Act 1990 in Schedule 1: omit.
+Item relating to the New Zealand Walkways Act 1990 in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200): omit.
 
 <a id="DLM1244221"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
-Part 1 of Schedule 1: insert the following item in its appropriate alphabetical order:
+Part 1 of [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113): insert the following item in its appropriate alphabetical order:
 
 > | **Name** | **Exemption from acquisition of securities, borrowing, guarantee, and derivative rules** |  |  |  | **Exemption from section 165 (net surplus payable to Crown)** |
 > | --- | --- | --- | --- | --- | --- |
@@ -1329,116 +1360,83 @@ Part 1 of Schedule 1: insert the following item in its appropriate alphabetical 
 
 <a id="DLM1244223"></a>
 
-#### [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) (1998 No 65)
+#### Crown Pastoral Land Act 1998 (1998 No 65)
 
-Paragraph (a) of the definition of **protective mechanism** in section 2: omit “section 8 of the New Zealand Walkways Act 1990” and substitute “sections 26 to 29 of the Walking Access Act 2008”.
+Paragraph (a) of the definition of **protective mechanism** in [section 2](../1998/65-crown-pastoral-land-act-1998.md#DLM426899): omit “section 8 of the New Zealand Walkways Act 1990” and substitute “sections 26 to 29 of the Walking Access Act 2008”.
 
-Heading above section 59: omit “*of Minister of Conservation*”.
+Heading above [section 59](../1998/65-crown-pastoral-land-act-1998.md#DLM427060): omit “*of Minister of Conservation*”.
 
-Heading to section 59: omit “**of Minister of Conservation**”.
+Heading to [section 59](../1998/65-crown-pastoral-land-act-1998.md#DLM427060): omit “**of Minister of Conservation**”.
 
-Section 59(a): omit “Reserves Act 1977,” and substitute “Reserves Act 1977 or”.
+[Section 59(a)](../1998/65-crown-pastoral-land-act-1998.md#DLM427060): omit “Reserves Act 1977,” and substitute “Reserves Act 1977 or”.
 
-Section 59(a): omit “or section 8 of the New Zealand Walkways Act 1990”.
+[Section 59(a)](../1998/65-crown-pastoral-land-act-1998.md#DLM427060): omit “or section 8 of the New Zealand Walkways Act 1990”.
 
-Section 59: add as subsection (2):
+[Section 59](../1998/65-crown-pastoral-land-act-1998.md#DLM427060): add as subsection (2):
 
 > (2) Without the prior written consent of the New Zealand Walking Access Commission (established by section 6 of the Walking Access Act 2008), a substantive proposal may not designate any land as land to be disposed of subject to the creation of an easement under sections 26 to 29 of the Walking Access Act 2008.
 
-Section 80(3): omit “section 8 of the New Zealand Walkways Act 1990” and substitute “sections 26 to 29 of the Walking Access Act 2008”.
+[Section 80(3)](../1998/65-crown-pastoral-land-act-1998.md#DLM427082): omit “section 8 of the New Zealand Walkways Act 1990” and substitute “sections 26 to 29 of the Walking Access Act 2008”.
 
-Section 80(3)(a)(ii): omit “Director-General of Conservation” and substitute “New Zealand Walking Access Commission (established by section 6 of that Act)”.
+[Section 80(3)(a)(ii)](../1998/65-crown-pastoral-land-act-1998.md#DLM427082): omit “Director-General of Conservation” and substitute “New Zealand Walking Access Commission (established by section 6 of that Act)”.
 
-Section 80(3)(b): repeal and substitute:
+[Section 80(3)(b)](../1998/65-crown-pastoral-land-act-1998.md#DLM427082): repeal and substitute:
 
 > - (b) the New Zealand Walking Access Commission must promptly do all acts necessary to enable the creation of the easement.
 
 <a id="DLM1244225"></a>
 
-#### [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) (2000 No 1)
+#### Hauraki Gulf Marine Park Act 2000 (2000 No 1)
 
-Section 11(1)(h): repeal.
+[Section 11(1)(h)](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53147): repeal.
 
-Item relating to the New Zealand Walkways Act 1990 in Schedule 1: omit.
+Item relating to the New Zealand Walkways Act 1990 in [Schedule 1](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53199): omit.
 
-Schedule 1: insert in its appropriate alphabetical order “Walking Access Act 2008”.
+[Schedule 1](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53199): insert in its appropriate alphabetical order “Walking Access Act 2008”.
 
 <a id="DLM1244226"></a>
 
-#### [Litter Act 1979](../1979/41-litter-act-1979.md#DLM33081) (1979 No 41)
+#### Litter Act 1979 (1979 No 41)
 
-Paragraph (l) of the definition of **public place** in section 2(1): omit “section 2 of the New Zealand Walkways Act 1975” and substitute “section 4 of the Walking Access Act 2008”.
+Paragraph (l) of the definition of **public place** in [section 2(1)](../1979/41-litter-act-1979.md#DLM33087): omit “section 2 of the New Zealand Walkways Act 1975” and substitute “section 4 of the Walking Access Act 2008”.
 
-Section 6(1)(f): repeal and substitute:
+[Section 6(1)(f)](../1979/41-litter-act-1979.md#DLM33430): repeal and substitute:
 
 > - (f) every enforcement officer and honorary enforcement officer within the meaning of the Walking Access Act 2008 while that officer is acting in the exercise of his or her powers and the discharge of his or her duties on any walkway:
 
-.
-
 <a id="DLM1244228"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
-Part 2 of Schedule 1: insert the following item in its appropriate alphabetical order:
+Part 2 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204): insert the following item in its appropriate alphabetical order:
 
 > New Zealand Walking Access Commission
 
-.
-
 <a id="DLM1244229"></a>
 
-#### [Summit Road (Canterbury) Protection Act 2001](../../local/2001/3-summit-road-canterbury-protection-act-2001.md#DLM85720) (2001 No 3(L))
+#### Summit Road (Canterbury) Protection Act 2001 (2001 No 3(L))
 
-Definition of **walkway** in section 4(1): repeal and substitute:
+Definition of **walkway** in [section 4(1)](../../local/2001/3-summit-road-canterbury-protection-act-2001.md#DLM85727): repeal and substitute:
 
 > **walkway** has the same meaning as in section 4 of the Walking Access Act 2008
 
-.
-
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Walking Access Act 2008. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Walking Access Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Biosecurity Law Reform Act 2012 (2012 No 73): [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552)
 
