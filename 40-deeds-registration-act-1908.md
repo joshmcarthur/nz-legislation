@@ -9,11 +9,15 @@ assent: "1908-08-04"
 
 # Deeds Registration Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/40-deeds-registration-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/40-deeds-registration-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/40-deeds-registration-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/40/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/40-deeds-registration-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/40-deeds-registration-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/40-deeds-registration-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/40/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 **Assent:** 4 August 1908
 
-This Act is administered in the Department of Justice.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Department of Justice.
 
 An Act to consolidate certain enactments of the General Assembly relating to the registration of deeds affecting land
 
@@ -34,11 +38,11 @@ BE IT ENACTED by the General Assembly of Parliament assembled, and by the author
 
 #### 2 Instruments excepted from Act
 
-This Act does not apply to land subject to the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or of any Act heretofore in force for like purposes, or to any certificate of title for land now or hereafter issued under any such Act in lieu of a Crown grant for such land, or to any other instrument within the meaning of any such Act affecting such land.
+This Act does not apply to land subject to the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), or of any Act heretofore in force for like purposes, or to any record of title for land now or hereafter issued under any such Act in lieu of a Crown grant for such land, or to any other instrument within the meaning of any such Act affecting such land.
 
 <details><summary>Amendment history</summary>
 
-- The Land Transfer Act 1952 has been substituted, as from 1 January 1953, for the repealed Land Transfer Act 1908.
+- Section 2: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -50,12 +54,12 @@ In this Act, if not inconsistent with the context,—
 
 **Instrument** includes any grant of land by the Crown, deed, contract, will, codicil, exemplification or certified copy of will, probate, testamentary order, certificate, notice, memorial, map, plan, or other document of any kind affecting land and authorised by this or any other Act to be registered under this Act or any other Act heretofore in force for like purposes
 
-**Land** includes every estate or interest in land over which the Maori title is extinguished, except land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+**Land** includes every estate or interest in land over which the Maori title is extinguished, except land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)
 
 <details><summary>Amendment history</summary>
 
-- Land: this definition was amended, as from 27 November 1947, by section [2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59) by substituting the word “Maori” for the word “Native”.
-- The Land Transfer Act 1952 has been substituted, as from 1 January 1953, for the repealed Land Transfer Act 1908.
+- Section 3 **Land**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Land: this definition was amended, as from 27 November 1947, by [section 2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) Maori Purposes Act 1947 (1947 No 59) by substituting the word “Maori” for the word “Native”.
 
 </details>
 
@@ -89,8 +93,8 @@ Provided also that the Governor-General by Order in Council may from time to tim
 
 <details><summary>Amendment history</summary>
 
-- Section 5 was amended, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the word “For” for the word “In”.
-- Subsection (2) was inserted, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 5 was amended, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the word “For” for the word “In”.
+- Subsection (2) was inserted, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 
 </details>
 
@@ -98,13 +102,15 @@ Provided also that the Governor-General by Order in Council may from time to tim
 
 #### 6 Registrar of Deeds
 
-(1) The Registrar-General of Land appointed under section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is the Registrar for every Deeds Register Office.
+(1) The Registrar-General of Land appointed in accordance with [section 231](../2017/30-land-transfer-act-2017.md#DLM6731451) of the Land Transfer Act 2017 is the Registrar for every Deeds Register Office.
 
-(2) The Registrar may delegate any of the Registrar's powers and duties under this Act in accordance with section [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(2) The Registrar may delegate any of the Registrar's powers and duties under this Act in accordance with [section 233](../2017/30-land-transfer-act-2017.md#DLM6731453) of the Land Transfer Act 2017.
 
 <details><summary>Amendment history</summary>
 
-- Section 6 was substituted, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 6 was substituted, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 6(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 6(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -118,8 +124,8 @@ Where the fidelity of the Registrar is not guaranteed under any Act for the time
 
 <details><summary>Amendment history</summary>
 
-- Section 7 was amended, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “the Registrar” for the words “any Registrar or Deputy Registrar”.
-- Section 7 was amended, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “the Registrar” for the words “such Registrar or Deputy Registrar”.
+- Section 7 was amended, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “the Registrar” for the words “any Registrar or Deputy Registrar”.
+- Section 7 was amended, as from 1 June 2002, by[section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “the Registrar” for the words “such Registrar or Deputy Registrar”.
 
 </details>
 
@@ -217,7 +223,7 @@ Every judgment, decree, or order of the High Court, every entry of satisfaction 
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -245,7 +251,7 @@ Every judgment, decree, or order of the High Court, every entry of satisfaction 
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -261,7 +267,7 @@ Every judgment, decree, or order of the High Court, every entry of satisfaction 
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -497,7 +503,7 @@ The priority given under the provisions hereinbefore contained to any person cla
 
 <details><summary>Amendment history</summary>
 
-- Subprov 2 was repealed, as from 1 January 1953, by section [155(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) Property Law Act 1952 (1952 No 51)
+- Subprov 2 was repealed, as from 1 January 1953, by [section 155(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) Property Law Act 1952 (1952 No 51)
 
 </details>
 
@@ -546,7 +552,7 @@ Every power of attorney, with the verifications (if any) of the due execution of
 <details><summary>Amendment history</summary>
 
 - The Stamp and Cheque Duties Act 1971 was substituted for the repealed Stamp Duties Act 1908.
-- Subsection (3) was repealed, as from 20 May 1999, by section [7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) Stamp Duty Abolition Act 1999 (1999 No 61).
+- Subsection (3) was repealed, as from 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
 
@@ -558,7 +564,7 @@ The Registrar must ensure that all deposited instruments are indexed, marked wit
 
 <details><summary>Amendment history</summary>
 
-- Section 45 was substituted, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 45 was substituted, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 
 </details>
 
@@ -592,7 +598,7 @@ The Registrar must ensure that all deposited instruments are indexed, marked wit
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “in the register for that other district” for the words “of the first-mentioned district with the Registrar of such other district”.
+- Subsection (1) was amended, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “in the register for that other district” for the words “of the first-mentioned district with the Registrar of such other district”.
 
 </details>
 
@@ -616,7 +622,7 @@ The Registrar shall from time to time, on the application in writing and at the 
 
 <details><summary>Amendment history</summary>
 
-- Section 48 was amended, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “The Registrar” for the words “Every Registrar of Deeds”.
+- Section 48 was amended, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “The Registrar” for the words “Every Registrar of Deeds”.
 
 </details>
 
@@ -630,9 +636,9 @@ Notwithstanding anything in the last preceding section, it is hereby declared th
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
-- Section 49 was amended, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “the Registrar is not” for the words “no Registrar of Deeds shall be”.
-- Section 49 was amended, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “custody as Registrar for the purposes of this Act” for the words “custody as such Registrar”.
+- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- Section 49 was amended, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “the Registrar is not” for the words “no Registrar of Deeds shall be”.
+- Section 49 was amended, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the words “custody as Registrar for the purposes of this Act” for the words “custody as such Registrar”.
 
 </details>
 
@@ -654,8 +660,8 @@ Notwithstanding anything in the last preceding section, it is hereby declared th
 
 <details><summary>Amendment history</summary>
 
-- Subprov 2 was repealed, as from 1 April 1987, by section [25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8)
-- Subprov 3 was repealed, as from 1 April 1987, by section [25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8)
+- Subprov 2 was repealed, as from 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8)
+- Subprov 3 was repealed, as from 1 April 1987, by [section 25(1)](../1987/8-official-information-amendment-act-1987.md#DLM101353) Official Information Amendment Act 1987 (1987 No 8)
 
 </details>
 
@@ -669,7 +675,7 @@ Any person having an interest in land through or under any instrument hereby aut
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted for the words “Supreme Court”, as from 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -689,8 +695,8 @@ Any person having an interest in land through or under any instrument hereby aut
 
 - The words “Consolidated Revenue Account” were substituted, as from 1 April 1964, for the words “Consolidated Fund” pursuant to section 4(4) Public Revenues Amendment Act 1963 (1963 No 46).
 - These words were in turn substituted, as from 1 April 1978, by section 114(6) Public Finance Act 1977 (1977 No 65) by the words “Consolidated Account”.
-- These words were further substituted, as from 1 July 1989, by section [83(1)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44) by the words “Crown Bank Account”.
-- Subsection (1) was amended, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the word “The” for the word “Every”.
+- These words were further substituted, as from 1 July 1989, by [section 83(1)](../1989/44-public-finance-act-1989.md#DLM163167) Public Finance Act 1989 (1989 No 44) by the words “Crown Bank Account”.
+- Subsection (1) was amended, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the word “The” for the word “Every”.
 
 </details>
 
@@ -723,8 +729,8 @@ Any person having an interest in land through or under any instrument hereby aut
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was amended, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the word “Registrar” for the words “Registrar-General of Land”.
-- Subsection (4) was repealed, as from 19 December 1989, by section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) Regulations (Disallowance) Act 1989 (1989 No 143).
+- Subsection (1) was amended, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11), by substituting the word “Registrar” for the words “Registrar-General of Land”.
+- Subsection (4) was repealed, as from 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
 
@@ -736,7 +742,7 @@ The Registrar may make rules regulating the practice of Deeds Register Offices, 
 
 <details><summary>Amendment history</summary>
 
-- Section 54 was substituted, as from 1 June 2002, by section [65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 54 was substituted, as from 1 June 2002, by [section 65(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 
 </details>
 
@@ -780,6 +786,20 @@ Sections [52](#DLM142131) and [53](#DLM142136)
 
 <details><summary>Amendment history</summary>
 
-- All references to decimal currency were substituted for references to the former currency, as from 10 July 1967, pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- All references to decimal currency were substituted for references to the former currency, as from 10 July 1967, pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Deeds Registration Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
