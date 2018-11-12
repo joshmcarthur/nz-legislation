@@ -9,9 +9,9 @@ assent: "1989-03-22"
 
 # Corporations (Investigation and Management) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/11-corporations-investigation-and-management-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/11/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 22 March 1989
 
@@ -1488,16 +1488,23 @@ Every person who commits an offence against this Act for which no penalty is pro
 
 #### 72 Proof of transactions
 
-(1) The presentation to any Registrar of Deeds, or District Land Registrar, or any other person charged with the keeping of any books or registers, of any instrument transferring or otherwise disposing of any property or assets of a corporation subject to statutory management, or any shares in or property or assets of any body corporate incorporated pursuant to [section 50(2)(a)](#DLM144965),—
+(1) The presentation to any Registrar of Deeds, or the Registrar-General of Land, or any other person charged with the keeping of any books or registers, of any instrument transferring or otherwise disposing of any property or assets of a corporation subject to statutory management, or any shares in or property or assets of any body corporate incorporated pursuant to [section 50(2)(a)](#DLM144965),—
 
 - (a) executed or purporting to be executed by or on behalf of that corporation or body corporate, as the case may be; and
 - (b) containing a recital that the transfer or other disposition of the property or assets of the corporation or body corporate, as the case may be, is made pursuant to [section 50](#DLM144965)—
 
 shall, in the absence of evidence to the contrary, be sufficient proof that the transfer or other disposition is made under the authority of that section.
 
-(2) The presentation to any Registrar of Deeds, or District Land Registrar, or any other person charged with the keeping of any books or registers, of a certificate signed by the statutory manager that the amount secured by a charge over any property or assets of a corporation subject to statutory management, or any body corporate formed and registered pursuant to [section 50(2)(a)](#DLM144965), as the case may be, has been paid shall, in the absence of evidence to the contrary, be sufficient proof that the amount secured by the charge has been repaid.
+(2) The presentation to any Registrar of Deeds, or the Registrar-General of Land, or any other person charged with the keeping of any books or registers, of a certificate signed by the statutory manager that the amount secured by a charge over any property or assets of a corporation subject to statutory management, or any body corporate formed and registered pursuant to [section 50(2)(a)](#DLM144965), as the case may be, has been paid shall, in the absence of evidence to the contrary, be sufficient proof that the amount secured by the charge has been repaid.
 
 1964 No 134 s 38AE(10), (11); 1986 No 131 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 72(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 72(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM145341"></a>
 
@@ -1593,6 +1600,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 4](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962201)
 
+Land Transfer Act 2017 (2017 (No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
+
 Non-bank Deposit Takers Act 2013 (2013 No 104): [section 90](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919123)
 
 Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013 (2013 No 103): [section 12](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456860)
@@ -1615,7 +1624,7 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/
 
 Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53): [sections 13](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498402), [14](../2009/53-reserve-bank-of-new-zealand-amendment-act-2009.md#DLM2498403)
 
-Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523174)
+Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
