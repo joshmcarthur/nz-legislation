@@ -10,7 +10,9 @@ gazetted: "2015-09-30"
 
 # Land Transfer (Land Information and Offshore Persons Information) Exemption Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/222-land-transfer-land-information-and-offshore-persons-information-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/222-land-transfer-land-information-and-offshore-persons-information-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/222-land-transfer-land-information-and-offshore-persons-information-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/222/en/2015-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/222-land-transfer-land-information-and-offshore-persons-information-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/222-land-transfer-land-information-and-offshore-persons-information-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/222-land-transfer-land-information-and-offshore-persons-information-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/222/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 28th day of September 2015
 
 Present:<br>The Hon Bill English presiding in Council
 
-Pursuant to [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, His Excellency the Governor-General makes the following regulations, acting—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by Land Information New Zealand.
+
+Pursuant to [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Land Information after being satisfied that the requirements of [section 236(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) have been met.
@@ -43,13 +51,19 @@ These regulations come into force on 1 October 2015.
 
 #### 3 Interpretation
 
-In these regulations, unless the context otherwise requires, **Act** means the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+In these regulations, unless the context otherwise requires, **Act** means the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: amended, on 12 November 2018, by [regulation 4](../2018/195-land-transfer-land-information-and-offshore-persons-information-exemption.md#LMS89148) of the Land Transfer (Land Information and Offshore Persons Information) Exemption Amendment Regulations 2018 (LI 2018/195).
+
+</details>
 
 <a id="DLM6596808"></a>
 
 #### 4 Exempt transfers
 
-(1) A transfer of a specified estate in land is exempt from the requirements of section 156B of the Act if—
+(1) A transfer of a specified estate in land is exempt from the requirements of [section 78](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6635220) of the Act if—
 
 - (a) the land is Maori land; or
 - (b) the transfer is a transfer of property by the Crown under a Treaty settlement Act that expressly authorises the Crown to—
@@ -63,6 +77,12 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 **Maori land** has the meaning given in [section 4](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993
 
 **Treaty settlement Act** means an Act to give effect to a deed between the Crown and any group of Māori claimants or a representative of any group of Māori claimants in relation to the historical Treaty of Waitangi claims of that group.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 12 November 2018, by [regulation 5](../2018/195-land-transfer-land-information-and-offshore-persons-information-exemption.md#LMS89149) of the Land Transfer (Land Information and Offshore Persons Information) Exemption Amendment Regulations 2018 (LI 2018/195).
+
+</details>
 
 <a id="DLM6596815"></a>
 
@@ -95,20 +115,24 @@ In these regulations, unless the context otherwise requires, **Act** means the [
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6596821"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations come into force on 1 October 2015. They specify transfers of specified estates in land that are—
-
-- exempt from the requirements of section 156B of the Land Transfer Act 1952; and
-- non-notifiable in relation to the transferor; and
-- non-notifiable in relation to the transferee.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 30 September 2015.
 
-These regulations are administered by Land Information New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Land Transfer (Land Information and Offshore Persons Information) Exemption Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Land Transfer (Land Information and Offshore Persons Information) Exemption Amendment Regulations 2018](../2018/195-land-transfer-land-information-and-offshore-persons-information-exemption.md#LMS89141) (LI 2018/195)
