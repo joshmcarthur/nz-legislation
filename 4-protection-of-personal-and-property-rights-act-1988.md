@@ -9,9 +9,9 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 12 March 1988
 
@@ -786,11 +786,12 @@ The property of a person subject to a property order shall not vest in the manag
 
 (2) A manager of the property of a person subject to a property order may apply to a court for directions relating to the exercise of any of the manager's rights and powers.
 
-(3) Where a manager is, in accordance with this Act, authorised to make an application under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 to have a transmission registered, a District Land Registrar is authorised to accept such an application notwithstanding the fact that the manager is not the person claiming to be entitled to the estate or interest in land.
+(3) Where a manager is, in accordance with this Act, authorised to make an application under [section 87](../2017/30-land-transfer-act-2017.md#DLM6731227) of the Land Transfer Act 2017 to have a transmission registered, the Registrar-General of Land is authorised to accept such an application notwithstanding the fact that the manager is not the person claiming to be entitled to the estate or interest in land.
 
 <details><summary>Amendment history</summary>
 
 - Section 38(3): added, on 1 July 1994, by section 4 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 38(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2190,7 +2191,7 @@ An enduring power of attorney shall not be revoked by the donor's subsequent men
 
 (2) Where a donor of an enduring power of attorney authorises the attorney to act generally in relation to the whole or a specified part of the donor's affairs in relation to the donor's property, the attorney shall have authority to do anything on behalf of the donor that the donor can lawfully do by an attorney, but subject to [sections 100](#DLM127563) and [107](#DLM127570) and to any conditions or restrictions contained in the enduring power of attorney.
 
-(3) Where a donor of an enduring power of attorney has become mentally incapable, the attorney shall be authorised to make an application under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 to have a transmission registered where the attorney believes that the donor is entitled to any estate or interest in land by virtue of that transmission, and a District Land Registrar is authorised to accept such an application notwithstanding the fact that the attorney is not the person claiming to be entitled to the estate or interest in land.
+(3) Where a donor of an enduring power of attorney has become mentally incapable, the attorney shall be authorised to make an application under [section 87](../2017/30-land-transfer-act-2017.md#DLM6731227) of the Land Transfer Act 2017 to have a transmission registered where the attorney believes that the donor is entitled to any estate or interest in land by virtue of that transmission, and the Registrar-General of Land is authorised to accept such an application notwithstanding the fact that the attorney is not the person claiming to be entitled to the estate or interest in land.
 
 (4) A donor of an enduring power of attorney may—
 
@@ -2202,6 +2203,7 @@ An enduring power of attorney shall not be revoked by the donor's subsequent men
 <details><summary>Amendment history</summary>
 
 - Section 97(3): added, on 1 July 1994, by section 11 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Section 97(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 97(4): added, on 25 September 2008, by [section 9](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968923) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 - Section 97(5): added, on 25 September 2008, by [section 9](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968923) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 
@@ -2912,9 +2914,16 @@ Nothing in this Part limits or affects the [Deaths by Accidents Compensation Act
 
 (1) A property order may be registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) as an instrument affecting the title to any land in which the person subject to the order has any estate or interest, whether legal or equitable.
 
-(2) A property order shall be deemed to be an instrument purporting to affect land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and a memorial of the instrument may accordingly be entered upon the register of any land in respect of which the person subject to the order is the registered proprietor of any estate or interest under this Act.
+(2) A property order shall be deemed to be an instrument purporting to affect land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and a memorial of the instrument may accordingly be entered upon the register of any land in respect of which the person subject to the order is the registered owner of any estate or interest under this Act.
 
-(3) A trustee corporation that becomes the manager of a person's property under [section 32](#DLM127016) or [section 33](#DLM127020) may register a notice in the prescribed form under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) as if it were a property order.
+(3) A trustee corporation that becomes the manager of a person's property under [section 32](#DLM127016) or [section 33](#DLM127020) may register a notice in the prescribed form under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) as if it were a property order.
+
+<details><summary>Amendment history</summary>
+
+- Section 109(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 109(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM127596"></a>
 
@@ -3073,11 +3082,11 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 - (a) take possession of all of the property of the person and demand, receive, and recover possession of it from any person holding it, with further power—
   - (i) to institute or defend in the manager's own name or in the name of the person subject to a property order any action, suit, or other proceeding (either civil or criminal) concerning the property of the person and to suffer judgment to go by default; or to consent to any judgment, decree, or order in the action, suit, or proceeding on such terms as the manager thinks fit:
   - (ii) to take proceedings to cause to be adjudicated a bankrupt or placed in liquidation any person or company indebted to the person subject to a property order, or to make any application for or in relation to a summary instalment order in respect of any such person under [subpart 3](../2006/55-insolvency-act-2006.md#DLM387583) of Part 5 of the Insolvency Act 2006; and to vote and act either personally or by proxy at all meetings of creditors and in all other matters relating to the bankruptcy or liquidation or summary instalment order:
-  - (iii) in the name and on behalf of the person subject to a property order, to lodge a caveat under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or a notice of claim under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976:
+  - (iii) in the name and on behalf of the person subject to a property order, to lodge a caveat under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or a notice of claim under [section 42](../1976/166-matrimonial-property-act-1976.md#DLM441723) of the Property (Relationships) Act 1976:
   - (iv) to compromise or otherwise settle any claims or demands made by or against the person subject to a property order, or by or against the manager of the estate, on such terms as the manager thinks fit and on such evidence as the manager considers sufficient; and to submit such claims or demands to arbitration; and to do all acts and things necessary to render any such compromise or arbitration effectual:
   - (v) to give directions or consents with reference to the share or interest of the person subject to a property order in or under any trust, settlement, will, or intestacy:
   - (vi) to make any election arising out of or give directions with reference to the right, title, share, or interest of the person subject to the property order in or under any policy of assurance, or any pension, superannuation, benefit, benevolent, or other fund, or in any money arising from any such policy or fund:
-  - (vii) to make an application under [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 to have a transmission registered where the manager believes that the person subject to a property order is entitled to any estate or interest in land by virtue of that transmission:
+  - (vii) to make an application under [section 87](../2017/30-land-transfer-act-2017.md#DLM6731227) of the Land Transfer Act 2017 to have a transmission registered where the manager believes that the person subject to a property order is entitled to any estate or interest in land by virtue of that transmission:
 - (b) apply and expend in the manager's discretion, and to such extent as the manager thinks fit, any money belonging to the person subject to the property order including any money borrowed or advanced by the manager for any 1 or more of the following purposes:
   - (i) for or towards the maintenance, education, advancement, or benefit of the person, or of his or her spouse, civil union partner, child, grandchild, or other relative, or of any person wholly or partially dependent on the person:
   - (ii) in the doing or continuation of any acts of bounty or charity previously done or promised to be done by the person, or that might reasonably be expected of the person if he or she were not subject to a property order and that the manager, having regard to the circumstances and to the nature and value of the estate, considers proper and reasonable:
@@ -3148,8 +3157,10 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 1(a)(ii): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Schedule 1 clause 1(a)(iii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 1 clause 1(a)(iii): amended, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Schedule 1 clause 1(a)(vii): added, on 1 July 1994, by section 13 of the Protection of Personal and Property Rights Amendment Act 1994 (1994 No 54).
+- Schedule 1 clause 1(a)(vii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 1 clause 1(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 1 clause 1(b)(iii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 1 clause 1(b)(iv): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -3341,6 +3352,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Statutes Amendment Act 2018 (2018 No 27): [Part 25](../2018/27-statutes-amendment-act-2018.md#DLM7227166)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 23](../2016/104-statutes-amendment-act-2016.md#DLM6623857)
 
