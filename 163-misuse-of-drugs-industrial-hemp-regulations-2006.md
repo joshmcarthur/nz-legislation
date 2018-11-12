@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Misuse of Drugs (Industrial Hemp) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/163/en/2006-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/163/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2006
+**Version as at:** 12 November 2018
 
 Dame Sian Elias, Administrator of the Government
 
@@ -22,13 +22,13 @@ At Wellington this 26th day of June 2006
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-The Misuse of Drugs (Industrial Hemp) Regulations 2006 are administered by the Ministry of Health.
+These regulations are administered by the Ministry of Health.
 
-Pursuant to [section 37](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436563) of the Misuse of Drugs Act 1975, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 37](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436563) of the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -72,13 +72,23 @@ In these regulations, unless the context otherwise requires,—
 - (b) in relation to a partnership, any partner:
 - (c) in relation to a body corporate other than a company or partnership, any person occupying a position in the body that is comparable with that of a director of a company
 
-**Director-General** means the Director-General of Health
+**Director-General** means the chief executive of the responsible department
 
 **general licence** means a licence described in [regulation 7](#DLM389460)
 
 **hemp** means cannabis plant, seed, or fruit
 
-**hemp product** means a product of a kind that is derived, in whole or in part, from industrial hemp
+**hemp product** means—
+
+- (a) a product of a kind that is derived, in whole or in part, from industrial hemp; and
+- (b) a hemp seed food product
+
+**hemp seed food product** means a hemp seed food product declared to be food by regulations made under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802)
+
+**hulled hemp seeds** means hemp seeds—
+
+- (a) from which the outer coat or hull of the seeds has been removed; and
+- (b) that are not able to germinate
 
 **industrial hemp** means hemp in the form of—
 
@@ -97,13 +107,25 @@ In these regulations, unless the context otherwise requires,—
 
 **research and breeding licence** means a licence described in [regulation 8](#DLM389461)
 
+**responsible department** means the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of these regulations
+
 **responsible person**, in relation to a licence held or sought by a body corporate or partnership, means an individual approved by the Director-General for the purposes of the licence
 
-**THC** means tetrahydrocannabinol
-
-**THC content**, in relation to a hemp plant, means the content of THC of the plant expressed as a percentage of the dry weight of the plant
+**THC content**, in relation to a hemp plant, means the content of delta 9-tetrahydrocannabinol and delta 9-tetrahydrocannabinolic acid of the plant expressed as a percentage of the dry weight of the plant
 
 **variety** means a distinct form of a species of plant.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **Director-General**: replaced, on 12 November 2018, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+- Regulation 4 **hemp product**: replaced, on 12 November 2018, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+- Regulation 4 **hemp seed food product**: inserted, on 12 November 2018, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+- Regulation 4 **hulled hemp seeds**: inserted, on 12 November 2018, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+- Regulation 4 **responsible department**: inserted, on 12 November 2018, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+- Regulation 4 **THC**: revoked, on 12 November 2018, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+- Regulation 4 **THC content**: replaced, on 12 November 2018, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+
+</details>
 
 ### Approval of cultivars of industrial hemp
 
@@ -178,7 +200,13 @@ An individual is eligible to hold a licence if the individual—
   - (iii) an offence outside New Zealand that, if committed in New Zealand, would fall within subparagraph (i) or subparagraph (ii); and
 - (e) is entitled to use the location or locations specified in the application for the activities for which the licence is sought; and
 - (f) is familiar with, and has the expertise and the resources to comply with, the obligations imposed, under these regulations, on a licence holder of a licence of the kind sought by the application; and
-- (g) has the expertise and the resources to undertake the activities for which the licence is sought.
+- (g) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(g): revoked, on 12 November 2018, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+
+</details>
 
 <a id="DLM389463"></a>
 
@@ -645,7 +673,7 @@ As soon as practicable after a licence holder sows or plants any hemp in a locat
 
 (2) The licence holder must apply for a review under subclause (1) not later than 5 days after the day on which the notice under [regulation 44(5)(c)](#DLM390301) is given to the licence holder.
 
-(3) The Director-General must appoint a person to conduct the review (the **reviewer**); the reviewer may be an employee of the Ministry of Health but must not have had any previous involvement in the case.
+(3) The Director-General must appoint a person to conduct the review (the **reviewer**); the reviewer may be an employee of the responsible department but must not have had any previous involvement in the case.
 
 (4) If, after conducting the review, the reviewer—
 
@@ -673,6 +701,12 @@ As soon as practicable after a licence holder sows or plants any hemp in a locat
 - (c) transport the plants or seeds derived from the plants to a destination that is not a location specified in the licence.
 
 (9) A permission given under subclause (8) may be subject to any stated restrictions or conditions or both.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 46(3): amended, on 12 November 2018, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+
+</details>
 
 ### Abandoned or dispersed hemp
 
@@ -896,7 +930,7 @@ Every licence holder who is authorised to cultivate hemp must record in a regist
 
 (2) The licence holder must apply not later than 14 days after the day on which the notice of suspension or revocation is given to the licence holder.
 
-(3) The Director-General must appoint a person to conduct the review (the **reviewer**); the reviewer may be an employee of the Ministry of Health but must not have had any previous involvement in the case.
+(3) The Director-General must appoint a person to conduct the review (the **reviewer**); the reviewer may be an employee of the responsible department but must not have had any previous involvement in the case.
 
 (4) If, after conducting the review, the reviewer—
 
@@ -913,6 +947,12 @@ Every licence holder who is authorised to cultivate hemp must record in a regist
   - (i) sow or plant any hemp; or
   - (ii) supply, procure, process, or transport any hemp; but
 - (b) may tend growing industrial hemp plants and, if necessary, harvest them.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 60(3): amended, on 12 November 2018, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+
+</details>
 
 <a id="DLM390325"></a>
 
@@ -992,9 +1032,23 @@ Every person who commits an offence against these regulations is liable to a fin
 (1) Every person is permitted to possess, use, and trade in—
 
 - (a) hemp products; and
-- (b) stalks of industrial hemp as long as those stalks are without leaves or fruit.
+- (b) hulled hemp seeds; and
+- (c) stalks of industrial hemp, as long as those stalks are without leaves or fruit.
+
+(1A) Every person is permitted to import into and export from New Zealand—
+
+- (a) hemp products; and
+- (b) hulled hemp seeds; and
+- (c) stalks of industrial hemp, as long as those stalks are without leaves or fruit.
 
 (2) This regulation does not affect any other restrictions imposed by law.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 67(1): replaced, on 12 November 2018, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+- Regulation 67(1A): inserted, on 12 November 2018, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) of the Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018 (LI 2018/217).
+
+</details>
 
 <a id="DLM390338"></a>
 
@@ -1020,82 +1074,24 @@ To the extent that any licence granted, before the commencement of these regulat
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-<a id="DLM390341"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 August 2006, establish a licensing system under the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100) to license the cultivation, processing, and distribution of industrial hemp as an agricultural crop. Other forms of *Cannabis sativa* (**cannabis**) will continue to be controlled by the Misuse of Drugs Act 1975 and the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839).
-
-These regulations define industrial hemp and provide the eligibility requirements of applicants and the conditions that licensees must observe.
-
-In particular, these regulations provide as follows:
-
-- industrial hemp is defined as cannabis having tetrahydrocannabinol content generally below 0.35% and not above 0.5%:
-- there are 2 licence types. A general licence permits cultivation and processing of any, or of specified, approved cultivars. A research and breeding licence permits the cultivation and processing of any, or of specified, cultivars, which are not approved cultivars, for research purposes:
-- the Director-General of Health (the **Director-General**) will determine which cultivars are approved cultivars. An application may be made for the Director-General to consider further cultivars for approval:
-- applications for licences must include specified information, including the location of the activities, and a fee is payable on application:
-- in the case of an application by a body corporate or a partnership, a person must be nominated as the responsible person in respect of a licence. An applicant and a responsible person must meet certain conditions with respect to background and suitability. The Director-General must ask the New Zealand Police to check for any relevant criminal convictions in respect of an applicant, a director of an applicant, or a responsible person. An individual applicant or a responsible person must have the expertise to carry out the licensed activities and to comply with the obligations placed on them under these regulations:
-- the Director-General may approve an application that meets relevant criteria and may impose conditions on the issue of a licence. Licence applications may be refused on certain grounds:
-- licences permitting cultivation may only be granted initially for up to 1 year, but this period may be extended, on application, up to 3 years. All other licences may be granted for up to 3 years, or the period extended up to 3 years on application:
-- a licence will apply to a particular location and specify the activities and cultivars licensed:
-- the location for licensed activities must be safe, be suitable for the relevant activity, and must usually be at least 5 kilometres from an area zoned as residential:
-- the Director-General may inspect locations to which a licence or licence application applies:
-- licence holders must keep the hemp secure, keep certain records, report on licensed activities to the Director-General, and report certain unauthorised activities to the police and to the Director-General:
-- licensees may be required to have their crops tested for tetrahydrocannabinol (**THC**) levels. Results of testing must be provided to the Director-General. Where a test result shows that a crop has a THC level greater than 0.35%, or greater than 0.5%, the regulations prescribe different courses of action, which may include further testing of, harvest of, or a requirement to destroy, the crop:
-- where hemp plants have been abandoned, the Director-General may manage or dispose of them, and where hemp plants are dispersed, they may be destroyed:
-- a licence may be suspended or revoked for non-compliance with the conditions of the licence:
-- it is an offence to advertise hemp for psychoactive purposes. It is also an offence to breach licence conditions or to supply hemp to unauthorised persons:
-- the regulations exempt bare stalks and hemp products from the licensing requirements of the regulations.
-
-Licences for the import and export of industrial hemp will continue to be issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839).
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 June 2006.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Misuse of Drugs (Industrial Hemp) Regulations 2006. The reprint incorporates all the amendments to the Misuse of Drugs (Industrial Hemp) Regulations 2006 as at 30 June 2006, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Misuse of Drugs (Industrial Hemp) Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) (LI 2018/217)
