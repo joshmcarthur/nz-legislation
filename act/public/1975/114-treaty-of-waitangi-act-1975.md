@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2018-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 September 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 10 October 1975
 
@@ -576,16 +576,16 @@ in relation to any application under this section.
 
 issue a certificate to the effect that the land or interest in land is no longer subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
-(2) Where the land or the land in which the interest in land exists is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 shall cause a copy of the certificate to be lodged with the District Land Registrar of the land registration district within which the land is situated.
+(2) Where the land or the land in which the interest in land exists is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 shall cause a copy of the certificate to be lodged with the Registrar-General of Land.
 
-(3) The District Land Registrar shall, without fee,—
+(3) The Registrar-General of Land shall, without fee,—
 
-- (a) register the certificate against the certificate of title to the land or interest in land; and
+- (a) register the certificate against the record of title to the land or interest in land; and
 - (b) take all steps necessary to discharge or cancel any memorials or entries showing that the land or interest in land is subject to resumption under [section 27B](../1986/124-state-owned-enterprises-act-1986.md#DLM98400) of the State-Owned Enterprises Act 1986 or [section 212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
 
 (4) Where—
 
-- (a) the land or the land in which the interest in land exists is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+- (a) the land or the land in which the interest in land exists is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and
 - (b) instruments relating to the land or the interest in land are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134),—
 
 the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 shall cause a copy of the certificate to be lodged in the office of the Surveyor-General, and the Surveyor-General shall note the certificate upon the proper plans and records of the district affected.
@@ -596,12 +596,16 @@ the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2
 - Section 8E(1): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8E(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 8E(1): amended, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 8E(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 8E(2): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8E(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 8E(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 8E(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 8E(3)(b): amended, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 8E(4): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8E(4): amended, on 1 June 2002, pursuant to [section 69(1)](../2002/12-cadastral-survey-act-2002.md#DLM142639) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8E(4): amended, 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 8E(4)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -839,13 +843,13 @@ in relation to any application under this section.
 
 (1) The Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 shall, on receiving in respect of any licensed land a recommendation under [section 8HB](#DLM435597) or [section 8HE](#DLM435808), issue a certificate to the effect that the land is not liable to be returned to Maori ownership.
 
-(2) Where the licensed land is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or where the Crown forestry licence is registered pursuant to [section 30](../1989/99-crown-forest-assets-act-1989.md#DLM192349) of the Crown Forest Assets Act 1989, the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 shall cause a copy of the certificate to be lodged with the District Land Registrar of the land registration district within which the land is situated.
+(2) Where the licensed land is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or where the Crown forestry licence is registered pursuant to [section 30](../1989/99-crown-forest-assets-act-1989.md#DLM192349) of the Crown Forest Assets Act 1989, the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 shall cause a copy of the certificate to be lodged with the Registrar-General of Land.
 
-(3) The District Land Registrar shall, without fee, register the certificate against the certificate of title to the land or endorse a memorial on the copy of the Crown forestry licence, as the case may be.
+(3) The Registrar-General of Land shall, without fee, register the certificate against the record of title to the land or endorse a memorial on the copy of the Crown forestry licence, as the case may be.
 
 (4) Where—
 
-- (a) the land is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+- (a) the land is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and
 - (b) a copy of the Crown forestry licence has not been registered pursuant to [section 30](../1989/99-crown-forest-assets-act-1989.md#DLM192349) of the Crown Forest Assets Act 1989; and
 - (c) instruments relating to the land are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134),—
 
@@ -856,11 +860,14 @@ the Minister within the meaning of [section 4](../2002/12-cadastral-survey-act-2
 - Section 8HF: inserted, on 25 October 1989, by [section 40](../1989/99-crown-forest-assets-act-1989.md#DLM192363) of the Crown Forest Assets Act 1989 (1989 No 99).
 - Section 8HF(1): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8HF(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 8HF(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 8HF(2): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8HF(2): amended, on 1 July 1996, pursuant to section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 8HF(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 8HF(4): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8HF(4): amended, on 1 June 2002, pursuant to [section 69(1)](../2002/12-cadastral-survey-act-2002.md#DLM142639) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 8HF(4): amended, on 1 July 1996, pursuant to section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 8HF(4)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1652,6 +1659,8 @@ Ngatikahu ki Whangaroa Claims Settlement Act 2017 (2017 No 41): [section 16](../
 Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39): [section 16](../2017/39-ngati-pukenga-claims-settlement-act-2017.md#DLM6745715)
 
 Rangitāne Tū Mai Rā (Wairarapa Tamaki nui-ā-Rua) Claims Settlement Act 2017 (2017 No 38): [section 16](../2017/38-rangitane-tu-mai-ra-wairarapa-tamaki-nui-a-rua-claims-settlement-act-2017.md#DLM6929828)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7): [section 88](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6831663)
 
