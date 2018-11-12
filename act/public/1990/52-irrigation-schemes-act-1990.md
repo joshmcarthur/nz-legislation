@@ -9,19 +9,19 @@ assent: "1990-07-03"
 
 # Irrigation Schemes Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/52-irrigation-schemes-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/52-irrigation-schemes-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/52-irrigation-schemes-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/52/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/52-irrigation-schemes-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/52-irrigation-schemes-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/52-irrigation-schemes-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/52/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2003
+**Version as at:** 12 November 2018
 
 **Assent:** 3 July 1990
 
 **Commencement:** 3 July 1990
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Agriculture and Forestry.
+This Act is administered by the Ministry for Primary Industries.
 
 An Act to empower the Crown to dispose of irrigation schemes
 
@@ -43,8 +43,6 @@ In this Part, unless the context otherwise requires,—
 
 **Chief Surveyor** means the Chief Surveyor for the land district in which is situated any land to be dealt with or affected under this Part
 
-**District Land Registrar** means the District Land Registrar of the land registration district in which is situated any land to be dealt with or affected under this Part; and includes the Registrar of Deeds for that district
-
 **irrigation scheme** or **scheme** means any water supply works constructed by or on behalf of the Minister of Works and Development or the responsible Minister under [Part 19](../1981/35-public-works-act-1981.md#DLM48134) of the Public Works Act 1981 or the corresponding provisions of any former Public Works Act or any other enactment; and includes—
 
 - (a) pipelines, canals, water races, dams, weirs, and other facilities used or intended to be used for or in connection with any such works:
@@ -59,6 +57,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **irrigation scheme** or **scheme**: amended, on 1 July 1995, pursuant to [section 6(3)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - Section 2 **Minister**: amended, on 1 July 1995, pursuant to [section 6(3)](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366838) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 
@@ -105,25 +104,39 @@ it shall be presumed, for the purposes of this section, that the powers conferre
 
   provided that where it is not practicable to show the true position or course, the position or course shall be indicated as nearly as possible, and, until the contrary is proved, the position or course so indicated shall be deemed to be the true position or course; and
 
-- (c) subject to subsection (7), be lodged by the person in whose favour the right continues or the Minister, as the case may require, in the office of the District Land Registrar who shall—
-  - (i) if the land affected or any part of it is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), cause an entry of the instrument, document, or notice to be made under the proper heading or title in the index book of the Deeds Register Office; or
-  - (ii) if the land affected or any part of it is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), register the instrument, document, or notice against the title to the land or part so subject.
+- (c) subject to subsection (7), be lodged by the person in whose favour the right continues or the Minister, as the case may require, in the office of the Registrar-General of Land who shall—
+  - (i) if the land affected or any part of it is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), cause an entry of the instrument, document, or notice to be made under the proper heading or title in the index book of the Deeds Register Office; or
+  - (ii) if the land affected or any part of it is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), register the instrument, document, or notice against the title to the land or part so subject.
 
-(7) If the land affected by any instrument, document, or notice to which this section applies or any part of it is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and dealings with the land or part not so subject are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the person in whose favour the right continues or the Minister, as the case may require, shall lodge a true copy of the instrument, document, or notice in the office of the Chief Surveyor; and the Chief Surveyor shall note the existence of the instrument, document, or notice on the proper plans and records of the land district.
+(7) If the land affected by any instrument, document, or notice to which this section applies or any part of it is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and dealings with the land or part not so subject are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the person in whose favour the right continues or the Minister, as the case may require, shall lodge a true copy of the instrument, document, or notice in the office of the Chief Surveyor; and the Chief Surveyor shall note the existence of the instrument, document, or notice on the proper plans and records of the land district.
 
-(8) Where any instrument, document, or notice to which this section applies has endorsed on it or refers to a diagram or plan to which the proviso to subsection (6)(b) applies and it is subsequently shown by a plan deposited by the District Land Registrar or approved by the Chief Surveyor that the true position or course of those parts of the irrigation scheme to which the right relates differs from the position or course shown on the first-mentioned diagram or plan, the District Land Registrar or the Chief Surveyor, as the case may require, shall endorse on the instrument, document, or notice lodged in his or her office and on any other appropriate titles, plans, or records a reference to the deposited or approved plan; and the instrument, document, or notice shall thereupon be deemed to have referred to the deposited or approved plan from the date on which it was executed or signed.
+(8) Where any instrument, document, or notice to which this section applies has endorsed on it or refers to a diagram or plan to which the proviso to subsection (6)(b) applies and it is subsequently shown by a plan deposited by the Registrar-General of Land or approved by the Chief Surveyor that the true position or course of those parts of the irrigation scheme to which the right relates differs from the position or course shown on the first-mentioned diagram or plan, the Registrar-General of Land or the Chief Surveyor, as the case may require, shall endorse on the instrument, document, or notice lodged in his or her office and on any other appropriate titles, plans, or records a reference to the deposited or approved plan; and the instrument, document, or notice shall thereupon be deemed to have referred to the deposited or approved plan from the date on which it was executed or signed.
 
-(9) Every right continued in force pursuant to subsection (1) or subsection (2) shall expire on the expiry of a period of 5 years commencing on the date of commencement of this Act unless, before the expiry of that period, an instrument, document, or notice relating to the right has been lodged in the office of the District Land Registrar or Chief Surveyor in accordance with this section.
+(9) Every right continued in force pursuant to subsection (1) or subsection (2) shall expire on the expiry of a period of 5 years commencing on the date of commencement of this Act unless, before the expiry of that period, an instrument, document, or notice relating to the right has been lodged in the office of the Registrar-General of Land or Chief Surveyor in accordance with this section.
 
-(10) No action shall lie against the Crown or any other person under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 by reason of any instrument, document, or notice registered under this section not indicating the true position or course of those parts of the irrigation scheme to which the right relates.
+(10) No action shall lie against the Crown or any other person under [subpart 3 of Part 2](../2017/30-land-transfer-act-2017.md#DLM6731188) of the Land Transfer Act 2017 by reason of any instrument, document, or notice registered under this section not indicating the true position or course of those parts of the irrigation scheme to which the right relates.
 
-(11) Notwithstanding any enactment or rule of law to the contrary, any instrument, document, or notice registered under this section shall be deemed to be binding on any registered proprietor of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the instrument, document, or notice.
+(11) Notwithstanding any enactment or rule of law to the contrary, any instrument, document, or notice registered under this section shall be deemed to be binding on any registered owner of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the instrument, document, or notice.
 
-(12) Without limiting the provisions of this section, any right referred to in any instrument, document, or notice registered by the District Land Registrar under this section may be transferred, by a memorandum of transfer to be registered under the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), to any person to whom any irrigation scheme has been sold or otherwise disposed of.
+(12) Without limiting the provisions of this section, any right referred to in any instrument, document, or notice registered by the Registrar-General of Land under this section may be transferred, by a transfer instrument to be registered under the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), to any person to whom any irrigation scheme has been sold or otherwise disposed of.
 
 (13) On and after the commencement of this section, nothing in [Part 5](../1981/35-public-works-act-1981.md#DLM46329) of the Public Works Act 1981 shall apply to or in respect of any right to which subsection (1) or subsection (2) applies:
 
 provided that nothing in this section shall prejudice or affect any claim for compensation under the said [Part 5](../1981/35-public-works-act-1981.md#DLM46329) made before the commencement of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(6)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(6)(c)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(6)(c)(ii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(10): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(11): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(12): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM211829"></a>
 
@@ -141,15 +154,25 @@ provided that nothing in this section shall prejudice or affect any claim for co
 
   provided that where it is not practicable to show the true position or course, the position or course shall be indicated as nearly as possible, and, until the contrary is proved, the position or course so indicated shall be deemed to be the true position or course; and
 
-- (d) be lodged by the Minister in the office of the District Land Registrar, who shall register the notice against the title to the land affected.
+- (d) be lodged by the Minister in the office of the Registrar-General of Land, who shall register the notice against the title to the land affected.
 
-(4) Where any such notice has endorsed on it or refers to a diagram or plan to which the proviso to subsection (3)(b) applies and it is subsequently shown by a plan deposited by the District Land Registrar that the true position or course of the head works, structure, pump, pipeline, canal, water race, other facility, or dam differs from the position or course shown on the first-mentioned diagram or plan, the District Land Registrar shall endorse on the notice lodged in his or her office and on any other appropriate titles, plans, or records a reference to the deposited plan; and the notice shall thereupon be deemed to have referred to the deposited plan from the date on which it was signed.
+(4) Where any such notice has endorsed on it or refers to a diagram or plan to which the proviso to subsection (3)(b) applies and it is subsequently shown by a plan deposited by the Registrar-General of Land that the true position or course of the head works, structure, pump, pipeline, canal, water race, other facility, or dam differs from the position or course shown on the first-mentioned diagram or plan, the Registrar-General of Land shall endorse on the notice lodged in his or her office and on any other appropriate titles, plans, or records a reference to the deposited plan; and the notice shall thereupon be deemed to have referred to the deposited plan from the date on which it was signed.
 
-(5) No action shall lie against the Crown under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 by reason of any notice registered under this section not indicating the true position or course of any head works, structure, pump, pipeline, canal, water race, facility, or dam.
+(5) No action shall lie against the Crown under [subpart 3 of Part 2](../2017/30-land-transfer-act-2017.md#DLM6731188) of the Land Transfer Act 2017 by reason of any notice registered under this section not indicating the true position or course of any head works, structure, pump, pipeline, canal, water race, facility, or dam.
 
-(6) Notwithstanding any enactment or rule of law to the contrary, any notice registered under this section shall be deemed to be binding on any registered proprietor of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the notice.
+(6) Notwithstanding any enactment or rule of law to the contrary, any notice registered under this section shall be deemed to be binding on any registered owner of an estate in fee simple or leasehold of, or on any registered licensee of, and on every person with a prior or subsequent interest registered against, the land or any interest in the land affected by the notice.
 
-(7) Any easement, agreement, or right referred to in any notice registered under this section may be transferred, by a memorandum of transfer registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), to any person to whom any irrigation scheme is subsequently sold or otherwise disposed of.
+(7) Any easement, agreement, or right referred to in any notice registered under this section may be transferred, by a transfer instrument registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), to any person to whom any irrigation scheme is subsequently sold or otherwise disposed of.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(3)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM211830"></a>
 
@@ -217,7 +240,7 @@ for such consideration, and on such terms and conditions, as the Minister may ag
 
 (1) Notwithstanding any Act or rule of law, where an irrigation scheme is sold or otherwise disposed of by the Crown pursuant to this Part, the Minister may, subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, enter into an agreement to transfer any land or interest in land owned by the Crown, required for the purposes of the scheme, to the person to whom the scheme is sold or otherwise disposed of.
 
-(2) Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), and any land of the Crown not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), that is to be transferred by the Crown to any person pursuant to this Part shall—
+(2) Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), and any land of the Crown not registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is to be transferred by the Crown to any person pursuant to this Part shall—
 
 - (a) be identified by an adequate legal description, or on plans lodged in the office of the Chief Surveyor for the land district in which the land is situated (being plans certified as correct for the purposes of this section by that Chief Surveyor); and
 - (b) be approved by the Governor-General in Council and vest in the transferee pursuant to and on a date specified in an Order in Council made for the purposes of this section.
@@ -234,28 +257,49 @@ for such consideration, and on such terms and conditions, as the Minister may ag
 - (d) sections 6 and 8 of the Mining Act 1971:
 - (e) sections 5 and 261 of the Coal Mines Act 1979.
 
+<details><summary>Amendment history</summary>
+
+- Section 9(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM211840"></a>
 
 #### 10 Title to land
 
-(1) A District Land Registrar shall, on written application by any person authorised by the Minister and on payment of the prescribed fee,—
+(1) The Registrar-General of Land shall, on written application by any person authorised by the Minister and on payment of the prescribed fee,—
 
-- (a) register the transferee as the proprietor, in substitution for the Crown, of the estate or the interest of the Crown in any land that is incorporated in the register or otherwise registered in the Land Registry Office of the land registration district concerned and that is transferred to the transferee pursuant to this Part; and
+- (a) register the transferee as the owner, in substitution for the Crown, of the estate or the interest of the Crown in any land that is incorporated in the register or otherwise registered and that is transferred to the transferee pursuant to this Part; and
 - (b) make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to give effect to this section.
 
-(2) A District Land Registrar, on written application by any person authorised by the Minister and on payment of the prescribed fee, shall issue a certificate of title for land vested in the transferee pursuant to [section 9(2)](#DLM211839) of this Act in form 1 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, amended as appropriate. The District Land Registrar shall endorse on every such certificate of title the effect of section 9(4).
+(2) The Registrar-General of Land, on written application by any person authorised by the Minister and on payment of the prescribed fee, shall issue a record of title for land vested in the transferee. The Registrar-General of Land shall endorse on every such record of title the effect of [section 9(4)](#DLM211839).
 
 (3) As soon as registration is accomplished in accordance with subsection (1), the transferee shall, except where the interest acquired is either an easement in gross or an estate as lessee, be deemed to be seised of an estate in fee simple in possession in respect of that land.
 
 (4) Applications in accordance with subsections (1) and (2) shall specify the name of the transferee and the date specified in the relevant Order in Council made under [section 9(2)(b)](#DLM211839), together with a description of the land sufficient to identify it.
 
+<details><summary>Amendment history</summary>
+
+- Section 10(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM211841"></a>
 
 #### 11 Land certification
 
-(1) Before a District Land Registrar issues a certificate of title in respect of any land vested in any person pursuant to [section 9(2)](#DLM211839), the District Land Registrar shall either receive under the hand of, or request from, any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, and restrictions affecting the land, and any other matters that the District Land Registrar considers appropriate.
+(1) Before the Registrar-General of Land issues a record of title in respect of any land vested in any person pursuant to [section 9(2)](#DLM211839), the Registrar-General of Land shall either receive under the hand of, or request from, any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, and restrictions affecting the land, and any other matters that the Registrar-General of Land considers appropriate.
 
-(2) A certificate in accordance with subsection (1) shall be filed by the District Land Registrar in the Land Registry Office and shall be conclusive evidence to the District Land Registrar of the matters required to be stated therein.
+(2) A certificate in accordance with subsection (1) shall be filed by the Registrar-General of Land and shall be conclusive evidence to the Registrar-General of Land of the matters required to be stated therein.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 11(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM211842"></a>
 
@@ -380,50 +424,23 @@ On the sale or disposal of any irrigation scheme under this Part, every Order in
 - (b) *Amendment(s) incorporated in the [Act(s)](../1987/201-public-works-amendment-act-no-4-1987.md#DLM126218)*:
 - (c) *Amendment(s) incorporated in the Act(s)*.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Irrigation Schemes Act 1990. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Irrigation Schemes Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Local Government (Rating) Act 2002 (2002 No 6): [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500)
 
