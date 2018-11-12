@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 4 December 1964
 
@@ -5559,7 +5559,7 @@ The purpose of [sections 61E to 61EC](#DLM362802) and [Schedule 18](#DLM366918) 
 - (a) a deferred payment disposition; or
 - (b) a lease, where the occupier is also the lessor as owner or one of the lessors as one of the owners; or
 - (ba) a licence to occupy, where the premises are a residential unit in a retirement village (as those terms are defined in the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364)); or
-- (c) a licence to occupy under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; or
+- (c) a licence to occupy under [subpart 6](../2017/30-land-transfer-act-2017.md#DLM6731274) of Part 3 of the Land Transfer Act 2017; or
 - (d) a deferred payment licence under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585)—
 
 and **owned** has a corresponding meaning
@@ -5615,7 +5615,7 @@ and **owned** has a corresponding meaning
 - Section 61E(1) **deferred payment disposition**: replaced, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 61E(1) **mortgage security** paragraph (b): amended, on 1 July 1994, pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 61E(1) **owner** paragraph (ba): inserted, on 1 July 2005, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 61E(1) **owner** paragraph (c): amended, on 1 July 1994, pursuant to [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 61E(1) **owner** paragraph (c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 61E(1) **service costs**: inserted, on 24 August 2010, by [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 61E(1) **weekly accommodation costs** paragraph (b): amended, on 7 July 2010, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 61E(2): inserted (with effect on 1 October 1995), on 1 April 1997, by section 29(1) of the Social Security Amendment Act 1996 (1996 No 20).
@@ -17952,6 +17952,8 @@ Social Security (Rates of Benefits and Allowances) Order 2018 (LI 2018/19): [cla
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): Part 1 [sections 42](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512393), [43](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512394), [Part 2](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512422)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Social Security (Budget 2017—Rates of, and Areas for, Accommodation Supplement) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/133-social-security-budget-2017rates-of-and-areas-for-accommodation-supplement.md) (LI 2017/133)
 
