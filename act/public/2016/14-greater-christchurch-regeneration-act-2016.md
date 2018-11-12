@@ -9,9 +9,9 @@ assent: "2016-04-07"
 
 # Greater Christchurch Regeneration Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/14-greater-christchurch-regeneration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/14/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 7 April 2016
 
@@ -37,7 +37,7 @@ This Act is the Greater Christchurch Regeneration Act 2016.
 
 (1) This Act comes into force on 19 April 2016.
 
-(2) However, [Part 1](#DLM6579207) and subparts [5](#DLM6607552) and [6](#DLM6616805) of Part [2](#DLM6579261) come into force on the day after the date on which this Act receives the Royal assent.
+(2) However, [Part 1](#DLM6579207) and [subparts 5](#DLM6607552) and [6](#DLM6616805) of Part 2 come into force on the day after the date on which this Act receives the Royal assent.
 
 <a id="DLM6579207"></a>
 
@@ -95,7 +95,7 @@ In this Act, unless the context otherwise requires,—
 
 **enactment** has the same meaning as in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 and includes any plan, programme, bylaw, or rule made under any Act
 
-**greater Christchurch** means the area described in clause [1](#DLM6610037) of Schedule [2](#DLM6610036)
+**greater Christchurch** means the area described in [clause 1](#DLM6610037) of [Schedule 2](#DLM6610036)
 
 **Hagley Park Management Plan** means the management plan adopted for Hagley Park in 2007 under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304)
 
@@ -137,7 +137,7 @@ In this Act, unless the context otherwise requires,—
 
 **strategic partners** means Canterbury Regional Council, Christchurch City Council, Selwyn District Council, Te Rūnanga o Ngāi Tahu, and Waimakariri District Council
 
-**successor organisation** means the council-controlled organisation approved in accordance with section [134](#DLM6604626)
+**successor organisation** means the council-controlled organisation approved in accordance with [section 134](#DLM6604626)
 
 **urban renewal** has the meaning given to it in [section 3(2)](#DLM6579208)
 
@@ -152,7 +152,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Transitional, savings, and related provisions
 
-The transitional, savings, and related provisions (if any) set out in Schedule [1](#DLM6579405) have effect according to their terms.
+The transitional, savings, and related provisions (if any) set out in [Schedule 1](#DLM6579405) have effect according to their terms.
 
 <a id="DLM6579259"></a>
 
@@ -203,7 +203,7 @@ If powers are available under this Act to a Minister or a chief executive,—
 
 (2) A Minister or a chief executive may exercise or claim a power, right, or privilege under this Act where he or she reasonably considers it necessary.
 
-(3) This section is subject to sections [77](#DLM6579309), [85](#DLM6579315), [91](#DLM6579325), [92](#DLM6579326), [93](#DLM6579314), [94](#DLM6581020), [107](#DLM6579332), [141](#DLM6800134), [142](#DLM6800135), and [143](#DLM6800137).
+(3) This section is subject to [sections 77](#DLM6579309), [85](#DLM6579315), [91](#DLM6579325), [92](#DLM6579326), [93](#DLM6579314), [94](#DLM6581020), [107](#DLM6579332), [141](#DLM6800134), [142](#DLM6800135), and [143](#DLM6800137).
 
 2011 No 12 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
@@ -250,7 +250,7 @@ In this subpart,—
 - (a) the development of a Regeneration Plan:
 - (b) the amendment of a Recovery Plan or Regeneration Plan:
 - (c) the revocation of all or part of a Recovery Plan or Regeneration Plan:
-- (d) the exercise of the power in section [71](#DLM6579297)
+- (d) the exercise of the power in [section 71](#DLM6579297)
 
 **publicly available** means available on an Internet site to which the public has free access
 
@@ -364,7 +364,7 @@ Nothing in [section 32](../1991/69-resource-management-act-1991.md#DLM232582) or
 
 #### 21 Minister may approve outline for Plan or amendment
 
-(1) The Minister must approve or decline an outline that has been finalised in accordance with section [20](#DLM6579280).
+(1) The Minister must approve or decline an outline that has been finalised in accordance with [section 20](#DLM6579280).
 
 (2) In making a decision, the Minister must—
 
@@ -384,7 +384,7 @@ Nothing in [section 32](../1991/69-resource-management-act-1991.md#DLM232582) or
 
 (2) The proponent may make any modifications to the declined outline that the proponent thinks fit.
 
-(3) If the proponent modifies the outline in accordance with subsection (2), sections [20](#DLM6579280) and [21](#DLM6743921) and this section apply accordingly.
+(3) If the proponent modifies the outline in accordance with subsection (2), [sections 20](#DLM6579280) and [21](#DLM6743921) and this section apply accordingly.
 
 (4) However, subsections (2) and (3) do not apply if the Minister, having declined a modified outline, indicates that he or she will not consider further modifications of that outline.
 
@@ -729,7 +729,7 @@ Nothing in [section 32](../1991/69-resource-management-act-1991.md#DLM232582) or
 
 #### 43 Minister may approve outline for revocation
 
-(1) The Minister must approve or decline an outline that has been finalised in accordance with section [42](#DLM6618609).
+(1) The Minister must approve or decline an outline that has been finalised in accordance with [section 42](#DLM6618609).
 
 (2) In making a decision, the Minister must—
 
@@ -744,7 +744,7 @@ Nothing in [section 32](../1991/69-resource-management-act-1991.md#DLM232582) or
 
 (2) The proponent may make any modifications to the declined outline that the proponent thinks fit.
 
-(3) If the proponent modifies the outline in accordance with subsection (2), sections [42](#DLM6618609) and [43](#DLM6743925) and this section apply accordingly.
+(3) If the proponent modifies the outline in accordance with subsection (2), [sections 42](#DLM6618609) and [43](#DLM6743925) and this section apply accordingly.
 
 (4) However, subsections (2) and (3) do not apply if the Minister, having declined a modified outline, indicates that he or she will not consider further modifications of that outline.
 
@@ -990,12 +990,12 @@ If the Minister declines to approve a proposed revocation, the Minister must pro
 (3) A council, requiring authority, or heritage protection authority may—
 
 - (a) request the Minister to consider and decide whether a decision or recommendation referred to in subsection (2) would be inconsistent with a Plan:
-- (b) appeal in accordance with section [119](#DLM6579346) against a decision under paragraph (a).
+- (b) appeal in accordance with [section 119](#DLM6579346) against a decision under paragraph (a).
 
 (4) Lyttelton Port Company Limited may—
 
 - (a) request the Minister to consider and decide whether a decision or recommendation referred to in subsection (2) that relates to the Lyttelton Port Recovery Plan would be inconsistent with that Plan:
-- (b) appeal in accordance with section [119](#DLM6579346) against a decision under paragraph (a).
+- (b) appeal in accordance with [section 119](#DLM6579346) against a decision under paragraph (a).
 
 (5) For the purposes of an application for a resource consent for a restricted discretionary activity, the Plan is a matter over which discretion is restricted and [section 87A(3)](../1991/69-resource-management-act-1991.md#DLM2414711) of the Resource Management Act 1991 applies accordingly.
 
@@ -1027,7 +1027,7 @@ If the Minister declines to approve a proposed revocation, the Minister must pro
 
 (1) Nothing in [section 88A(1A)](../1991/69-resource-management-act-1991.md#DLM233863) of the Resource Management Act 1991 applies in respect of any application for a resource consent for any activity altered as a consequence of a Plan.
 
-(2) For the purposes of subsection (1), an activity is **altered as a consequence of a Plan** if the type of the activity (being controlled, restricted, discretionary, or non-complying) is altered as a consequence of an amendment made under section [61](#DLM6579291)(1).
+(2) For the purposes of subsection (1), an activity is **altered as a consequence of a Plan** if the type of the activity (being controlled, restricted, discretionary, or non-complying) is altered as a consequence of an amendment made under [section 61(1)](#DLM6579291).
 
 (3) To avoid doubt, this section applies in relation to any matter before the Environment Court and any further appeals while this Act is in force.
 
@@ -1083,7 +1083,7 @@ A Plan is a disallowable instrument, but not a legislative instrument, for the p
 - (b) a description of which instrument the exercise of the power will apply to, and for how long; and
 - (c) an explanation of how the proponent expects the exercise of the power to meet 1 or more of the purposes of this Act; and
 - (d) an explanation of why the proponent considers the exercise of the power is necessary and preferable to any alternatives to the exercise of the power; and
-- (e) a draft of the notice that would be published under section [68](#DLM6583405) if the proposal were approved; and
+- (e) a draft of the notice that would be published under [section 68](#DLM6583405) if the proposal were approved; and
 - (f) a draft of the notice that would be published under [section 71](#DLM6579297) if the power were exercised.
 
 <a id="DLM6583403"></a>
@@ -1115,7 +1115,7 @@ A Plan is a disallowable instrument, but not a legislative instrument, for the p
 
 #### 67 Minister may decide to proceed with proposal
 
-(1) The Minister must decide whether to proceed with a proposal that has been finalised in accordance with section [66](#DLM6583403) no later than 30 working days after receiving the proposal.
+(1) The Minister must decide whether to proceed with a proposal that has been finalised in accordance with [section 66](#DLM6583403) no later than 30 working days after receiving the proposal.
 
 (2) In making a decision, the Minister must—
 
@@ -1138,23 +1138,23 @@ If the Minister decides to proceed with the proposal, the Minister must publish 
 
 #### 69 Approval of proposal for exercise of power
 
-In considering whether to exercise the power in section [71](#DLM6579297), the Minister must—
+In considering whether to exercise the power in [section 71](#DLM6579297), the Minister must—
 
-- (a) take into account the comments provided under section [68](#DLM6583405)(c); and
+- (a) take into account the comments provided under [section 68(c)](#DLM6583405); and
 - (b) have particular regard to any views of the strategic partners and Regenerate Christchurch that are expressed in the comments provided under [section 68(c)](#DLM6583405); and
-- (c) make a decision no later than 30 working days after the date specified in the notice published under section [68](#DLM6583405).
+- (c) make a decision no later than 30 working days after the date specified in the notice published under [section 68](#DLM6583405).
 
 <a id="DLM6604617"></a>
 
 #### 70 Minister must provide reasons for declining proposal to exercise power
 
-If the Minister declines to exercise the power in section [71](#DLM6579297), the Minister must provide reasons for his or her decision to the proponent.
+If the Minister declines to exercise the power in [section 71](#DLM6579297), the Minister must provide reasons for his or her decision to the proponent.
 
 <a id="DLM6579297"></a>
 
 #### 71 Minister may suspend, amend, or revoke RMA document, council plan, etc
 
-(1) This section applies if the Minister has decided to exercise the power under this section in accordance with section [69](#DLM6583406).
+(1) This section applies if the Minister has decided to exercise the power under this section in accordance with [section 69](#DLM6583406).
 
 (2) The Minister may, by notice in the *Gazette*, suspend, amend, or revoke all or part of any of the following, so far as they relate to any area within greater Christchurch:
 
@@ -1201,7 +1201,7 @@ If the Minister declines to exercise the power in section [71](#DLM6579297), the
 
 #### 73 Status of notice under Legislation Act 2012
 
-A *Gazette* notice given under section [71](#DLM6579297) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+A *Gazette* notice given under [section 71](#DLM6579297) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <a id="DLM6579298"></a>
 
@@ -1238,32 +1238,50 @@ A *Gazette* notice given under section [71](#DLM6579297) is a disallowable instr
 
 (1) This section applies if—
 
-- (a) the chief executive approves a cadastral survey dataset or directs the Surveyor-General to approve a survey plan under section [74](#DLM6579305)(1); or
-- (b) in any other case, there is a legal requirement to notify any adjoining owners that a cadastral survey dataset is to be deposited under [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+- (a) the chief executive approves a cadastral survey dataset or directs the Surveyor-General to approve a survey plan under [section 74(1)](#DLM6579305); or
+- (b) in any other case, there is a legal requirement to notify any adjoining owners that a cadastral survey dataset is to be deposited under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (2) The chief executive may direct the Registrar-General of Land to seek the consent of the adjoining owners to the new survey definition.
 
-(3) If the adjoining owners give their consent, the Registrar-General of Land may deposit the cadastral survey dataset or survey plan and issue new computer registers accordingly.
+(3) If the adjoining owners give their consent, the Registrar-General of Land may deposit the cadastral survey dataset or survey plan and issue new records of title accordingly.
 
-(4) If an adjoining owner fails to respond within 10 working days (or any further period allowed by the chief executive) after the date of service of the request for consent or refuses to consent, the chief executive may direct the Registrar-General of Land to issue a new computer register limited as to parcels upon deposit of the cadastral survey dataset or survey plan.
+(4) If an adjoining owner fails to respond within 10 working days (or any further period allowed by the chief executive) after the date of service of the request for consent or refuses to consent, the chief executive may direct the Registrar-General of Land, upon deposit of the cadastral survey dataset or survey plan, to issue a record of title qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
 
-(5) [Section 167(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (application of the provisions of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act relating to computer registers that are limited as to parcels) applies to any computer register issued and limited as to parcels in accordance with a direction under subsection (4).
+(5) The chief executive may direct the Registrar-General of Land to disapply the application of [section 207](../2017/30-land-transfer-act-2017.md#DLM6731403) of the Land Transfer Act 2017 in respect of any qualified record of title issued in accordance with subsection (4), and the Registrar-General of Land must remove the qualification as to title.
 
-(6) The chief executive may direct the Registrar-General of Land to disapply the application of [section 205(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 in respect of any computer register issued and limited as to parcels in accordance with subsection (4), and the Registrar-General of Land must remove the limitation as to parcels from the relevant computer register.
+(6) Subsection (5) is subject to any relevant determination by a court under [subpart 4](#DLM6579344).
 
-(7) Subsection (6) is subject to any relevant determination by a court under subpart [4](#DLM6579344).
+(7) *\[Repealed\]*
 
 2011 No 12 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 75(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 75(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 75(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 75(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 75(6): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 75(7): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM6579307"></a>
 
 #### 76 Disputes
 
-(1) If an adjoining owner wishes to dispute a survey definition determined under section [75](#DLM6579306), the dispute must be heard and determined in accordance with section [119](#DLM6579346) and treated as an appeal against a direction under section [75](#DLM6579306)(6).
+(1) If an adjoining owner wishes to dispute a survey definition determined under [section 75](#DLM6579306), the dispute must be heard and determined in accordance with [section 119](#DLM6579346) and treated as an appeal against a direction under [section 75(5)](#DLM6579306).
 
-(2) Any dispute against the lodgement of a caveat under [section 205(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 against a computer register that is issued limited as to parcels in accordance with a direction under section [75](#DLM6579306)(4) must be heard and determined in accordance with section [119](#DLM6579346) and treated as an appeal.
+(2) Any dispute against the lodgement of a caveat under [section 207](../2017/30-land-transfer-act-2017.md#DLM6731403) of the Land Transfer Act 2017 against a qualified record of title issued in accordance with a direction under [section 75(4)](#DLM6579306) must be heard and determined in accordance with [section 119](#DLM6579346) and treated as an appeal.
 
 2011 No 12 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 76(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 76(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Building works, etc
 
@@ -1285,7 +1303,7 @@ A *Gazette* notice given under section [71](#DLM6579297) is a disallowable instr
 
 (5) To avoid doubt, this section does not override any requirements for resource consents or building consents that may apply to works under this section.
 
-(6) Nothing in section [11](#DLM6579265)(2) applies to the carrying out or commissioning of works under this section on land or buildings owned by the Crown.
+(6) Nothing in [section 11(2)](#DLM6579265) applies to the carrying out or commissioning of works under this section on land or buildings owned by the Crown.
 
 (7) In this section, **building** includes any structure or other erection.
 
@@ -1295,7 +1313,7 @@ A *Gazette* notice given under section [71](#DLM6579297) is a disallowable instr
 
 #### 78 First notice requirement for work carried out on private land
 
-(1) This section and [section 80](#DLM6743930) apply if the chief executive proposes to carry out or commission works under section [77](#DLM6579309) on or under private land.
+(1) This section and [section 80](#DLM6743930) apply if the chief executive proposes to carry out or commission works under [section 77](#DLM6579309) on or under private land.
 
 (2) The chief executive must give written notice to the owner and, if the owner is not the occupier, the occupier of the private land specifying—
 
@@ -1306,8 +1324,8 @@ A *Gazette* notice given under section [71](#DLM6579297) is a disallowable instr
 
 (4) If practicable, a copy of the notice must be given to—
 
-- (a) every person who has an interest in the land on which the works are situated that is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
-- (b) every person claiming an interest in the land that is protected by a caveat lodged and in force under [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+- (a) every person who has an interest in the land on which the works are situated that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and
+- (b) every person claiming an interest in the land that is protected by a caveat lodged and in force under [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017.
 
 (5) A notice under this section is sufficiently served if it is delivered personally to the person or sent to the person at the person's usual or last known place of residence or business.
 
@@ -1317,18 +1335,25 @@ A *Gazette* notice given under section [71](#DLM6579297) is a disallowable instr
 
 (8) A notice under this section must be given at least 1 month in advance, but there is no right of appeal or objection against the notice.
 
+<details><summary>Amendment history</summary>
+
+- Section 78(4)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 78(4)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM6621708"></a>
 
 #### 79 Additional requirements for demolition work carried out under section 77
 
-(1) This section applies if the chief executive gives notice under section [78](#DLM6621707) to an owner of a building on or under land that demolition work under section [77](#DLM6579309) is to be carried out there.
+(1) This section applies if the chief executive gives notice under [section 78](#DLM6621707) to an owner of a building on or under land that demolition work under [section 77](#DLM6579309) is to be carried out there.
 
 (2) The owner must give notice to the chief executive within 10 working days after the chief executive's notice is given stating whether or not the owner intends to carry out the works and, if the owner intends to do so, specifying the method by which, and the time within which, the works will be carried out.
 
 (3) If the owner fails to give notice under subsection (2), or the chief executive is not satisfied with the time or method specified, or the works are not carried out in the time or by the method specified or otherwise agreed, then—
 
 - (a) the chief executive may commission the carrying out of the works and must give the notice required by [section 80](#DLM6743930); and
-- (b) in the case of the demolition of a building to which section [83](#DLM6621710)(1) or (3) refers, the chief executive may recover the costs of carrying out the work from the owner of the dangerous building in question; and
+- (b) in the case of the demolition of a building to which [section 83(1) or (3)](#DLM6621710) refers, the chief executive may recover the costs of carrying out the work from the owner of the dangerous building in question; and
 - (c) the amount recoverable becomes a charge on the land on which the work was carried out.
 
 2011 No 12 [s 38(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
@@ -1355,7 +1380,7 @@ A *Gazette* notice given under section [71](#DLM6579297) is a disallowable instr
 
 #### 81 Chief executive may apply to High Court for order that owner or occupier vacate land or building
 
-If the owner or occupier fails to comply with a notice given under section [78](#DLM6621707) or [80](#DLM6743930), the chief executive may seek an order from the High Court directing the owner or occupier to comply with the notice.
+If the owner or occupier fails to comply with a notice given under [section 78](#DLM6621707) or [80](#DLM6743930), the chief executive may seek an order from the High Court directing the owner or occupier to comply with the notice.
 
 <a id="DLM6743931"></a>
 
@@ -1380,7 +1405,7 @@ If the owner or occupier fails to comply with a notice given under section [78](
 
 (3) If the chief executive demolishes a non-dangerous building in order to demolish a dangerous building or for any other reason, and the Crown has not acquired the land on which the non-dangerous building is situated, the Crown is liable to compensate the owner of the non-dangerous building for a loss resulting from the demolition of the non-dangerous building whether or not the loss is insured in whole or in part.
 
-(4) Claims under this section must be made and determined in accordance with this section and subpart [3](#DLM6579334).
+(4) Claims under this section must be made and determined in accordance with this section and [subpart 3](#DLM6579334).
 
 2011 No 12 [s 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
@@ -1390,7 +1415,7 @@ If the owner or occupier fails to comply with a notice given under section [78](
 
 (1) The Crown is liable to pay compensation for negligent physical loss or damage caused to other property that results directly from the demolition of a building by the chief executive, except for damage to property that is in or on or under or part of a dangerous building.
 
-(2) Claims under this section must be made and determined in accordance with this section and subpart [3](#DLM6579334).
+(2) Claims under this section must be made and determined in accordance with this section and [subpart 3](#DLM6579334).
 
 2011 No 12 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
@@ -1406,7 +1431,7 @@ If the owner or occupier fails to comply with a notice given under section [78](
 
 (4) Temporary buildings may be erected under this section on private land with or without the consent of the owner.
 
-(5) Nothing in section [11](#DLM6579265)(2) applies to the erection of a temporary building under this section on land owned by the Crown.
+(5) Nothing in [section 11(2)](#DLM6579265) applies to the erection of a temporary building under this section on land owned by the Crown.
 
 2011 No 12 [s 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
@@ -1451,7 +1476,7 @@ The chief executive may restrict or prohibit access by any person or specified c
 
 #### 88 Offences relating to access and roads
 
-(1) A person commits an offence if the person intentionally contravenes a restriction or prohibition imposed under section [86](#DLM6579316) or [87](#DLM6579317).
+(1) A person commits an offence if the person intentionally contravenes a restriction or prohibition imposed under [section 86](#DLM6579316) or [87](#DLM6579317).
 
 (2) A person who commits an offence under this section is liable on conviction,—
 
@@ -1481,7 +1506,7 @@ The chief executive may restrict or prohibit access by any person or specified c
 
 #### 90 Offence to fail to comply with direction
 
-(1) A person commits an offence if the person, without reasonable excuse, intentionally fails to comply with a direction given under section [89](#DLM6604620).
+(1) A person commits an offence if the person, without reasonable excuse, intentionally fails to comply with a direction given under [section 89](#DLM6604620).
 
 (2) A person who commits an offence under this section is liable on conviction,—
 
@@ -1504,7 +1529,7 @@ The chief executive may restrict or prohibit access by any person or specified c
 - (a) the purchase or other acquisition of land:
 - (b) the granting of a lease of land that, including rights of renewal, is or could be for a term of 2 years or more.
 
-(3) Nothing in section [11](#DLM6579265) applies to the exercise of a power under this section.
+(3) Nothing in [section 11](#DLM6579265) applies to the exercise of a power under this section.
 
 2011 No 12 [s 53(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
@@ -1522,7 +1547,7 @@ The chief executive may restrict or prohibit access by any person or specified c
 
 (4) The Minister may, by notice in the *Gazette*, declare land held for a public work in terms of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (whether held by the Crown or otherwise) to be held under this Act.
 
-(5) Nothing in section [11](#DLM6579265) applies to the exercise of powers under this section.
+(5) Nothing in [section 11](#DLM6579265) applies to the exercise of powers under this section.
 
 2011 No 12 [s 53(4)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
@@ -1530,11 +1555,11 @@ The chief executive may restrict or prohibit access by any person or specified c
 
 #### 93 Subdividing land, etc
 
-(1) The chief executive may subdivide, resubdivide, improve, and develop all or any land acquired by the Crown under this Act (including land amalgamated under section [94](#DLM6581020)) or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
+(1) The chief executive may subdivide, resubdivide, improve, and develop all or any land acquired by the Crown under this Act (including land amalgamated under [section 94](#DLM6581020)) or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
 
 (2) Nothing in [section 11](../1991/69-resource-management-act-1991.md#DLM231942) or [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to any subdivision under this section.
 
-(3) Nothing in section [11](#DLM6579265) applies to the exercise of powers under this section.
+(3) Nothing in [section 11](#DLM6579265) applies to the exercise of powers under this section.
 
 2011 No 12 [s 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
@@ -1542,14 +1567,14 @@ The chief executive may restrict or prohibit access by any person or specified c
 
 #### 94 Amalgamation of land
 
-(1) The Minister may, in accordance with sections [95](#DLM6607547) to [101](#DLM6584100), amalgamate all or any land acquired by the Crown under this Act or the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) with all or any land described in subsection (2).
+(1) The Minister may, in accordance with [sections 95 to 101](#DLM6607547), amalgamate all or any land acquired by the Crown under this Act or the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) with all or any land described in subsection (2).
 
 (2) The land referred to in subsection (1) is—
 
 - (a) land owned by the Crown:
 - (b) land owned by a council, if the council has consented to the vesting of the land in the Crown.
 
-(3) Nothing in section [11](#DLM6579265) applies to the amalgamation of land under this section.
+(3) Nothing in [section 11](#DLM6579265) applies to the amalgamation of land under this section.
 
 (4) Nothing in the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) applies to any amalgamation under this section.
 
@@ -1557,13 +1582,13 @@ The chief executive may restrict or prohibit access by any person or specified c
 
 #### 95 Minister must consult Minister of Conservation in certain cases
 
-The Minister must, before publishing a notice under section [96](#DLM6581022), consult the Minister of Conservation if any piece of land that the Minister intends to be amalgamated is subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or is a conservation area (as defined in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987) and the Minister intends that the reserve or conservation status of that land will be extinguished by the amalgamation.
+The Minister must, before publishing a notice under [section 96](#DLM6581022), consult the Minister of Conservation if any piece of land that the Minister intends to be amalgamated is subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or is a conservation area (as defined in [section 2(1)](../1987/65-conservation-act-1987.md#DLM103616) of the Conservation Act 1987) and the Minister intends that the reserve or conservation status of that land will be extinguished by the amalgamation.
 
 <a id="DLM6581022"></a>
 
 #### 96 Notice of intention to vest land in the Crown
 
-If the Minister intends to amalgamate land as described in section [94](#DLM6581020) and 1 or more pieces of land to be amalgamated are owned by a council, the Minister must publish a notice in the *Gazette* containing the following:
+If the Minister intends to amalgamate land as described in [section 94](#DLM6581020) and 1 or more pieces of land to be amalgamated are owned by a council, the Minister must publish a notice in the *Gazette* containing the following:
 
 - (a) a description of each piece of land to be vested in the Crown; and
 - (b) either,—
@@ -1576,16 +1601,16 @@ If the Minister intends to amalgamate land as described in section [94](#DLM6581
 
 #### 97 Effect of notice of intention to vest land in the Crown
 
-On the date specified in the *Gazette* notice under section [96](#DLM6581022),—
+On the date specified in the *Gazette* notice under [section 96](#DLM6581022),—
 
 - (a) the land specified in the notice is vested in fee simple in the Crown; and
-- (b) each estate, interest, status, restriction, charge, or any other encumbrance referred to in the notice in accordance with section [96](#DLM6581022)(b)(i) or (ii) is extinguished.
+- (b) each estate, interest, status, restriction, charge, or any other encumbrance referred to in the notice in accordance with [section 96(b)(i) or (ii)](#DLM6581022) is extinguished.
 
 <a id="DLM6601216"></a>
 
 #### 98 Notice of intention to amalgamate land
 
-If the Minister intends to amalgamate land as described in section [94](#DLM6581020), the Minister must publish a notice in the *Gazette* containing the following:
+If the Minister intends to amalgamate land as described in [section 94](#DLM6581020), the Minister must publish a notice in the *Gazette* containing the following:
 
 - (a) a description of each piece of land to be amalgamated; and
 - (b) either,—
@@ -1597,32 +1622,40 @@ If the Minister intends to amalgamate land as described in section [94](#DLM6581
 
 #### 99 Effect of notice of intention to amalgamate land
 
-On the date specified in the *Gazette* notice under section [98](#DLM6601216),—
+On the date specified in the *Gazette* notice under [section 98](#DLM6601216),—
 
 - (a) the land specified in the notice is amalgamated; and
-- (b) each estate, interest, status, restriction, charge, or any other encumbrance referred to in the notice in accordance with section [98](#DLM6601216)(b)(i) or (ii) is extinguished.
+- (b) each estate, interest, status, restriction, charge, or any other encumbrance referred to in the notice in accordance with [section 98(b)(i) or (ii)](#DLM6601216) is extinguished.
 
 <a id="DLM6607549"></a>
 
 #### 100 Minister may publish vesting notice and amalgamation notice together
 
-The Minister may publish the information required by sections [96](#DLM6581022) and [98](#DLM6601216) relating to the same piece of land in a single *Gazette* notice.
+The Minister may publish the information required by [sections 96](#DLM6581022) and [98](#DLM6601216) relating to the same piece of land in a single *Gazette* notice.
 
 <a id="DLM6584100"></a>
 
 #### 101 Notice to be registered
 
-(1) The Minister may lodge a *Gazette* notice under section [96](#DLM6581022) or [98](#DLM6601216) with the Registrar-General of Land, who must register it without fee against the appropriate computer register or computer registers.
+(1) The Minister may lodge a *Gazette* notice under [section 96](#DLM6581022) or [98](#DLM6601216) with the Registrar-General of Land, who must register it without fee against the appropriate record of title or records of title.
 
 (2) The Registrar-General of Land may require the deposit of a survey plan of any piece of land being amalgamated.
 
 (3) The Registrar-General of Land may do all things that may be necessary to give effect to the notice, including—
 
-- (a) cancelling any computer register:
-- (b) issuing 1 or more computer registers:
+- (a) cancelling any record of title:
+- (b) issuing 1 or more records of title:
 - (c) removing any estate, interest, status, restriction, charge, or other encumbrance.
 
 2011 No 12 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 101(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 101(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 101(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Compulsory acquisition of land
 
@@ -1630,7 +1663,7 @@ The Minister may publish the information required by sections [96](#DLM6581022) 
 
 #### 102 Preconditions to exercise of power in sections 103 to 106
 
-The Minister may exercise the power under sections [103](#DLM6579328) to [106](#DLM6579331) only if, in addition to meeting the requirements of section [11](#DLM6579265),—
+The Minister may exercise the power under [sections 103 to 106](#DLM6579328) only if, in addition to meeting the requirements of [section 11](#DLM6579265),—
 
 - (a) the chief executive has made reasonable endeavours to acquire the land by agreement with the owner of the land but has been unsuccessful, and the chief executive has advised the Minister accordingly; and
 - (b) either—
@@ -1646,11 +1679,11 @@ The Minister may exercise the power under sections [103](#DLM6579328) to [106](#
 - (a) a general description of the land required to be taken (including the name of and number in the road or some other readily identifiable description of the place where the land is situated); and
 - (b) a description of the purpose for which the land is to be used.
 
-(2) The Minister must serve on the owner of, and persons with a registered interest in, the land a notice of intention to take the land in the form set out in Schedule [4](#DLM6579413), unless it is impracticable to do so.
+(2) The Minister must serve on the owner of, and persons with a registered interest in, the land a notice of intention to take the land in the form set out in [Schedule 4](#DLM6579413), unless it is impracticable to do so.
 
-(3) The Minister must lodge a copy of the *Gazette* notice published under subsection (1) with the Registrar-General of Land, who must register it without fee against the computer register affected.
+(3) The Minister must lodge a copy of the *Gazette* notice published under subsection (1) with the Registrar-General of Land, who must register it without fee against the record of title affected.
 
-(4) Any notice under this section may be withdrawn by the Minister, and, if it is withdrawn, a notice to that effect must be lodged with the Registrar-General of Land, who must register it without fee against the computer register to the land.
+(4) Any notice under this section may be withdrawn by the Minister, and, if it is withdrawn, a notice to that effect must be lodged with the Registrar-General of Land, who must register it without fee against the record of title to the land.
 
 (5) To avoid doubt, there is no right of objection to a notice of intention to take land.
 
@@ -1663,6 +1696,13 @@ The Minister may exercise the power under sections [103](#DLM6579328) to [106](#
 
 2011 No 12 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 103(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 103(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM6579329"></a>
 
 #### 104 Proclamation
@@ -1671,7 +1711,7 @@ The Minister may exercise the power under sections [103](#DLM6579328) to [106](#
 
 (2) If necessary, a cadastral survey dataset showing accurately the position and extent of the land to be taken must be prepared and be lodged with the chief executive of the department of State that, with the authority of the Prime Minister, is responsible for the administration of the [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) for the purposes of that Act.
 
-(3) So long as the *Gazette* notice has been registered in accordance with section [103](#DLM6579328)(3), the Minister may recommend that the Governor-General issue a Proclamation taking the land.
+(3) So long as the *Gazette* notice has been registered in accordance with [section 103(3)](#DLM6579328), the Minister may recommend that the Governor-General issue a Proclamation taking the land.
 
 (4) The Governor-General may, on the recommendation of the Minister, by Proclamation declare that the land described in it is taken in the name of the Crown.
 
@@ -1690,23 +1730,31 @@ The Minister may exercise the power under sections [103](#DLM6579328) to [106](#
 
 #### 105 Proclamation to be registered
 
-(1) The Minister must lodge every Proclamation with the Registrar-General of Land, who must register it without fee against the computer register to the land.
+(1) The Minister must lodge every Proclamation with the Registrar-General of Land, who must register it without fee against the record of title to the land.
 
-(2) If the land is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Registrar-General of Land must enter the Proclamation in the index book of the Deeds Register Office and upon such registration the land becomes subject to the Land Transfer Act 1952.
+(2) If the land is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must enter the Proclamation in the index book of the Deeds Register Office and upon such registration the land becomes subject to the Land Transfer Act 2017.
 
 (3) An error in any Proclamation does not of itself prevent registration in respect of titles to land validly affected.
 
-(4) If land is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and dealings with it are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the Proclamation must be lodged with the Surveyor-General to be recorded in the cadastre.
+(4) If land is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and dealings with it are not registrable under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the Proclamation must be lodged with the Surveyor-General to be recorded in the cadastre.
 
 (5) To avoid doubt, the registration of a Proclamation does not result in the cancellation of the title affected.
 
 2011 No 12 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 105(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 105(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 105(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM6579331"></a>
 
 #### 106 Vacant possession
 
-If the owner or occupier fails to give vacant possession of the land specified in a Proclamation under section [104](#DLM6579329) within 1 month following the publication of the Proclamation in the *Gazette*, the Minister may seek an order from the High Court directing the owner or occupier to give vacant possession.
+If the owner or occupier fails to give vacant possession of the land specified in a Proclamation under [section 104](#DLM6579329) within 1 month following the publication of the Proclamation in the *Gazette*, the Minister may seek an order from the High Court directing the owner or occupier to give vacant possession.
 
 2011 No 12 [s 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
@@ -1716,15 +1764,15 @@ If the owner or occupier fails to give vacant possession of the land specified i
 
 #### 107 Disposal of land
 
-(1) Subject to the Minister’s approval, the chief executive may, if he or she thinks fit, in accordance with sections [108](#DLM6601207) and [109](#DLM6579333) if applicable, dispose of land held by the Crown under this Act or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
+(1) Subject to the Minister’s approval, the chief executive may, if he or she thinks fit, in accordance with [sections 108](#DLM6601207) and [109](#DLM6579333) if applicable, dispose of land held by the Crown under this Act or under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
 
 (2) When making a decision on the disposal of land under this section, the chief executive must have regard to any applicable Plan or the fact that a Regeneration Plan that may be applicable has been proposed.
 
-(3) To avoid doubt, except as provided in sections [108](#DLM6601207) and [109](#DLM6579333), nothing in [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies to the disposal of the land.
+(3) To avoid doubt, except as provided in [sections 108](#DLM6601207) and [109](#DLM6579333), nothing in [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies to the disposal of the land.
 
-(4) Nothing in section [11](#DLM6579265) applies to the disposal of land to which this section applies.
+(4) Nothing in [section 11](#DLM6579265) applies to the disposal of land to which this section applies.
 
-(5) This section and sections [108](#DLM6601207) and [109](#DLM6579333) are subject to section [7](#DLM6579260)(2).
+(5) This section and [sections 108](#DLM6601207) and [109](#DLM6579333) are subject to [section 7(2)](#DLM6579260).
 
 (6) In this section and [sections 108 and 109](#DLM6601207), the granting of a lease of land that, including rights of renewal, is or could be for a term of more than 35 years is a disposal of the land.
 
@@ -1734,7 +1782,7 @@ If the owner or occupier fails to give vacant possession of the land specified i
 
 Any requirements to offer land back under the Public Works Act 1981 continue to apply to land to which [section 107](#DLM6579332) applies if the land—
 
-- (a) was declared in accordance with section [92](#DLM6579326)(4) to be land held under this Act; or
+- (a) was declared in accordance with [section 92(4)](#DLM6579326) to be land held under this Act; or
 - (b) was declared under [section 53(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 to be land held under that Act.
 
 <a id="DLM6579333"></a>
@@ -1761,7 +1809,7 @@ Any requirements to offer land back under the Public Works Act 1981 continue to 
 
 (4) [Section 40(2A), (4), and (5)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies with all necessary modifications to an offer back under this section.
 
-(5) If any offer to sell land under subsection (2) has not been accepted within 20 working days of the receipt of the offer, this section ceases to apply and the land may be disposed of under section [107](#DLM6579332).
+(5) If any offer to sell land under subsection (2) has not been accepted within 20 working days of the receipt of the offer, this section ceases to apply and the land may be disposed of under [section 107](#DLM6579332).
 
 (6) To avoid doubt, the disposal of land in the Christchurch central city other than residential land is not subject to this section or [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981.
 
@@ -1778,7 +1826,7 @@ Any requirements to offer land back under the Public Works Act 1981 continue to 
 (1) This subpart applies in respect of—
 
 - (a) land compulsorily acquired under this Act or the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md); and
-- (b) compensation payable under section [83](#DLM6621710) or [84](#DLM6579313) of this Act or [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) or [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011.
+- (b) compensation payable under [section 83](#DLM6621710) or [84](#DLM6579313) of this Act or [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) or [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011.
 
 (2) This section is subject to [clause 9](#DLM6743965) of Schedule 1.
 
@@ -1806,7 +1854,7 @@ In this subpart, **compensation**—
 
 #### 112 Entitlement to compensation
 
-A person who suffers loss resulting from a matter referred to in section [110](#DLM6579335) is entitled to compensation from the Crown.
+A person who suffers loss resulting from a matter referred to in [section 110](#DLM6579335) is entitled to compensation from the Crown.
 
 2011 No 12 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
@@ -1867,7 +1915,7 @@ The exercise of the power giving rise to a claim for compensation under this sub
 
 #### 117 No compensation except as provided by this Act
 
-Nothing in this Act, apart from this subpart or section [83](#DLM6621710) or [84](#DLM6579313), confers any right to compensation or is to be relied on in any proceedings as a basis for any claim to compensation.
+Nothing in this Act, apart from this subpart or [section 83](#DLM6621710) or [84](#DLM6579313), confers any right to compensation or is to be relied on in any proceedings as a basis for any claim to compensation.
 
 2011 No 12 [s 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
@@ -1879,7 +1927,7 @@ Nothing in this Act, apart from this subpart or section [83](#DLM6621710) or [84
 
 #### 118 Appeal
 
-(1) There is no right of appeal against a decision of the Minister or the chief executive acting, or purporting to act, under this Act, except as provided in sections [119](#DLM6579346) and [120](#DLM6579347).
+(1) There is no right of appeal against a decision of the Minister or the chief executive acting, or purporting to act, under this Act, except as provided in [sections 119](#DLM6579346) and [120](#DLM6579347).
 
 (2) A proceeding must not be brought, and a court must not hear any proceeding, that is in breach of this section.
 
@@ -1893,11 +1941,11 @@ Nothing in this Act, apart from this subpart or section [83](#DLM6621710) or [84
 
 (1) Any person referred to in subsection (2) may appeal to the High Court—
 
-- (a) against a decision of a Minister under section [60](#DLM6579290)(3); or
-- (b) against a decision of a Minister under section [60](#DLM6579290)(4); or
-- (c) in respect of any dispute referred to in section [76](#DLM6579307); or
-- (d) against a direction, or conditions given in relation to a direction, given under section [89](#DLM6604620)(2); or
-- (e) against a determination of compensation under section [114](#DLM6579340).
+- (a) against a decision of a Minister under [section 60(3)](#DLM6579290); or
+- (b) against a decision of a Minister under [section 60(4)](#DLM6579290); or
+- (c) in respect of any dispute referred to in [section 76](#DLM6579307); or
+- (d) against a direction, or conditions given in relation to a direction, given under [section 89(2)](#DLM6604620); or
+- (e) against a determination of compensation under [section 114](#DLM6579340).
 
 (2) The persons who may appeal under subsection (1) are,—
 
@@ -1923,9 +1971,9 @@ Nothing in this Act, apart from this subpart or section [83](#DLM6621710) or [84
 
 (1) An appeal to the Court of Appeal may, with the leave of that court, be brought against a decision of the High Court in a case referred to in section [119](#DLM6579346) on a question of law or on any other question.
 
-(2) The decision of the Court of Appeal is final in the case of any appeal referred to in section [119](#DLM6579346)(1)(a) to (d).
+(2) The decision of the Court of Appeal is final in the case of any appeal referred to in [section 119(1)(a) to (d)](#DLM6579346).
 
-(3) In the case of an appeal referred to in section [119](#DLM6579346)(1)(e), an appeal from the Court of Appeal to the Supreme Court may be brought against a decision of the Court of Appeal on a question of law with the leave of the Supreme Court given under the [Senior Courts Act 2016](48-senior-courts-act-2016.md#DLM5759202).
+(3) In the case of an appeal referred to in [section 119(1)(e)](#DLM6579346), an appeal from the Court of Appeal to the Supreme Court may be brought against a decision of the Court of Appeal on a question of law with the leave of the Supreme Court given under the [Senior Courts Act 2016](48-senior-courts-act-2016.md#DLM5759202).
 
 2011 No 12 [s 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
@@ -2028,7 +2076,7 @@ Regenerate Christchurch may perform and exercise its functions and powers in rel
 
 (4) An appointer may appoint a member to the board for any period of time (provided that the period ends on or before 30 June 2021).
 
-(5) This section is subject to Part [1](#DLM6610440) of Schedule 5.
+(5) This section is subject to [Part 1](#DLM6610440) of Schedule 5.
 
 <a id="DLM6743933"></a>
 
@@ -2044,7 +2092,7 @@ Regenerate Christchurch may perform and exercise its functions and powers in rel
 
 #### 129 Further provisions relating to Regenerate Christchurch
 
-The provisions in Schedule [5](#DLM6610439) have effect in relation to Regenerate Christchurch.
+The provisions in [Schedule 5](#DLM6610439) have effect in relation to Regenerate Christchurch.
 
 <a id="DLM6610030"></a>
 
@@ -2112,7 +2160,7 @@ The provisions in Schedule [5](#DLM6610439) have effect in relation to Regenerat
 
 (2) An act is valid if it is done—
 
-- (a) in accordance with the provisions of this subpart or Schedule [5](#DLM6610439); and
+- (a) in accordance with the provisions of this subpart or [Schedule 5](#DLM6610439); and
 - (b) to facilitate the establishment of Regenerate Christchurch.
 
 (3) This section does not limit [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
@@ -2175,7 +2223,7 @@ In this subpart,—
 
 (3) An agreement under this section must provide that any transfer provided for in the agreement takes place—
 
-- (a) no earlier than the date on which the agreement is presented to the House of Representatives in accordance with section [139](#DLM6616815); and
+- (a) no earlier than the date on which the agreement is presented to the House of Representatives in accordance with [section 139](#DLM6616815); and
 - (b) no later than the close of 30 June 2021.
 
 (4) Any of the following may be a transferee for the purposes of subsection (1):
@@ -2189,9 +2237,9 @@ In this subpart,—
 
 #### 139 Notice of transfer
 
-(1) The Minister must present an agreement referred to in section [138](#DLM6616814) to the House of Representatives within 12 sitting days after the date on which the agreement is entered.
+(1) The Minister must present an agreement referred to in [section 138](#DLM6616814) to the House of Representatives within 12 sitting days after the date on which the agreement is entered.
 
-(2) Regenerate Christchurch must provide any agreement it enters into under section [138](#DLM6616814) to the Minister as soon as practicable after the agreement is entered into, in order that the Minister can comply with subsection (1).
+(2) Regenerate Christchurch must provide any agreement it enters into under [section 138](#DLM6616814) to the Minister as soon as practicable after the agreement is entered into, in order that the Minister can comply with subsection (1).
 
 (3) The presentation of an agreement in accordance with subsection (1) is to be treated as notice of the transfer and any third party must, after the date specified in the agreement for the transfer, deal with the transferee in place of the transferor.
 
@@ -2199,7 +2247,7 @@ In this subpart,—
 
 #### 140 Residual assets and liabilities transferred to successor organisation
 
-(1) Any asset or liability that, immediately before 1 July 2021, belongs to Regenerate Christchurch (and that is not subject to an agreement under section [138](#DLM6616814)) is, on and from 1 July 2021, an asset or a liability of the successor organisation.
+(1) Any asset or liability that, immediately before 1 July 2021, belongs to Regenerate Christchurch (and that is not subject to an agreement under [section 138](#DLM6616814)) is, on and from 1 July 2021, an asset or a liability of the successor organisation.
 
 (2) If an asset or a liability is transferred to the successor organisation under subsection (1), the successor organisation must, as soon as practicable after 1 July 2021, notify any third party of the transfer.
 
@@ -2325,7 +2373,7 @@ Nothing effected or authorised by a transfer under this subpart—
 
 (1) The [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) (2011 No 12) is repealed.
 
-(2) Each Order in Council specified in Schedule [6](#DLM6579415) and made under [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of that Act or continued by [section 89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of that Act is revoked.
+(2) Each Order in Council specified in [Schedule 6](#DLM6579415) and made under [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of that Act or continued by [section 89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of that Act is revoked.
 
 (3) The following are revoked:
 
@@ -2342,13 +2390,13 @@ Nothing effected or authorised by a transfer under this subpart—
 
 #### 147 Continuation, amendment, and validation of certain Orders in Council
 
-(1) Each Order in Council specified in Schedule [7](#DLM6579447) and made under [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 or continued by [section 89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of that Act—
+(1) Each Order in Council specified in [Schedule 7](#DLM6579447) and made under [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 or continued by [section 89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of that Act—
 
 - (a) continues in force:
-- (b) is amended in the manner specified in Schedule [7](#DLM6579447):
-- (c) may be revoked in accordance with section [148](#DLM6579358).
+- (b) is amended in the manner specified in [Schedule 7](#DLM6579447):
+- (c) may be revoked in accordance with [section 148](#DLM6579358).
 
-(2) Despite section [8](#DLM6604600),—
+(2) Despite [section 8](#DLM6604600),—
 
 - (a) the [Canterbury Earthquake (Social Security Act) Order (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) continues to apply to the specified area (within the meaning of [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) of that order):
 - (b) the [Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) continues to apply to the Christchurch district (within the meaning of [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) of that order).
@@ -2370,7 +2418,7 @@ Nothing effected or authorised by a transfer under this subpart—
 
 #### 148 Power to revoke Orders in Council continued by section 147
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, revoke an Order in Council continued by section [147](#DLM6579356).
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, revoke an Order in Council continued by [section 147](#DLM6579356).
 
 (2) Before making a recommendation under subsection (1), the Minister must, in addition to meeting the requirements of [section 11](#DLM6579265), have regard to the views of the strategic partners.
 
@@ -2378,9 +2426,9 @@ Nothing effected or authorised by a transfer under this subpart—
 
 #### 149 Application of Legislation Act 2012
 
-(1) Despite [section 147(4)](#DLM6579356), an Order in Council continued by section 147 or made under section [148](#DLM6579358) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+(1) Despite [section 147(4)](#DLM6579356), an Order in Council continued by section 147 or made under [section 148](#DLM6579358) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
-(2) An Order in Council made under section [148](#DLM6579358) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(2) An Order in Council made under [section 148](#DLM6579358) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 ### Annual review
 
@@ -2443,7 +2491,7 @@ refer s 151(2)
 
 ## Schedule 1 Transitional, savings, and related provisions
 
-s [5](#DLM6579258)
+[s 5](#DLM6579258)
 
 <a id="DLM6579406"></a>
 
@@ -2554,7 +2602,7 @@ Nothing in this Part affects or limits the application of the [Interpretation Ac
 
 ## Schedule 2 Description of greater Christchurch
 
-s [4](#DLM6579209)
+[s 4](#DLM6579209)
 
 <a id="DLM6610037"></a>
 
@@ -2615,13 +2663,13 @@ The area of greater Christchurch comprises—
 
 #### 2 Meaning of ward, area unit, and meshblock
 
-In clause [1](#DLM6610037), a reference to a ward, area unit, or meshblock is a reference to a ward, area unit, or meshblock determined by Statistics New Zealand and described in the 2013 Census meshblock dataset.
+In [clause 1](#DLM6610037), a reference to a ward, area unit, or meshblock is a reference to a ward, area unit, or meshblock determined by Statistics New Zealand and described in the 2013 Census meshblock dataset.
 
 <a id="DLM6610039"></a>
 
 #### 3 Map of greater Christchurch
 
-(1) The following map is indicative only, and if there is any inconsistency between the map, subclause (2), and the description in clause [1](#DLM6610037), the description in clause 1 prevails.
+(1) The following map is indicative only, and if there is any inconsistency between the map, subclause (2), and the description in [clause 1](#DLM6610037), the description in clause 1 prevails.
 
 (2) The area of greater Christchurch is the area of the map that is shaded dark grey and bordered by a thick black line, and includes the adjacent coastal marine area within that line.
 
@@ -2663,7 +2711,7 @@ For the purposes of [subpart 1](#DLM6579266) of Part 2, the Christchurch residen
 
 ## Schedule 4 Form
 
-s [103](#DLM6579328)
+[s 103](#DLM6579328)
 
 <a id="DLM6579414"></a>
 
@@ -2707,7 +2755,7 @@ Date:
 
 ## Schedule 5 Provisions applying in relation to Regenerate Christchurch
 
-s [129](#DLM6610437)
+[s 129](#DLM6610437)
 
 <a id="DLM6610440"></a>
 
@@ -2796,7 +2844,7 @@ The acts of a person as a member or as the chairperson of the board are valid ev
 
 #### 6 Vacancies
 
-(1) If a member is removed, or resigns, or is disqualified under clause [2](#DLM6579376), or if the office of a member otherwise becomes vacant, there is a vacancy on the board.
+(1) If a member is removed, or resigns, or is disqualified under [clause 2](#DLM6579376), or if the office of a member otherwise becomes vacant, there is a vacancy on the board.
 
 (2) A vacancy must be filled in the same manner as the appointment giving rise to the vacancy was made.
 
@@ -2927,16 +2975,16 @@ A member of the board must, when acting as a member, exercise the care, diligenc
 
 #### 17 Accountability for collective board duties
 
-(1) The duties of the board and members of the board under clauses [8 to 11](#DLM6604630) (**collective duties**) are duties owed to the Minister and to Christchurch City Council.
+(1) The duties of the board and members of the board under [clauses 8 to 11](#DLM6604630) (**collective duties**) are duties owed to the Minister and to Christchurch City Council.
 
-(2) If a board does not comply with any of its collective duties, all or any of the members may be removed from office (subject to any requirements in clause [5](#DLM6579379) that are applicable to the member).
+(2) If a board does not comply with any of its collective duties, all or any of the members may be removed from office (subject to any requirements in [clause 5](#DLM6579379) that are applicable to the member).
 
 (3) However, subclause (2) does not apply to a member if—
 
 - (a) he or she did not know and could not reasonably be expected to know that the duty was to be or was being breached; or
 - (b) he or she took all reasonable steps in the circumstances to prevent the duty being breached.
 
-(4) The taking of reasonable steps does not require a member to apply to a court for an order under clause [19](#DLM6604645).
+(4) The taking of reasonable steps does not require a member to apply to a court for an order under [clause 19](#DLM6604645).
 
 (5) A member is not liable for a breach of a collective duty under this Act.
 
@@ -2947,7 +2995,7 @@ A member of the board must, when acting as a member, exercise the care, diligenc
 (8) Subclause (5) does not affect—
 
 - (a) anything else for which the member may be liable under any other Act or rule of law arising from the act or omission that constitutes the breach; or
-- (b) the right to apply for a court order under clause [19](#DLM6604645).
+- (b) the right to apply for a court order under [clause 19](#DLM6604645).
 
 2004 No 115 [s 58](../2004/115-crown-entities-act-2004.md#DLM329989)
 
@@ -2955,9 +3003,9 @@ A member of the board must, when acting as a member, exercise the care, diligenc
 
 #### 18 Accountability for individual duties
 
-(1) The duties of the members of the board under clauses [12](#DLM6604635) to [16](#DLM6604639) (**individual duties**) are duties owed to the Minister, Christchurch City Council, and Regenerate Christchurch.
+(1) The duties of the members of the board under [clauses 12 to 16](#DLM6604635) (**individual duties**) are duties owed to the Minister, Christchurch City Council, and Regenerate Christchurch.
 
-(2) If a member does not comply with his or her individual duties, that member may be removed from office (subject to any requirements in clause [5](#DLM6579379) that are applicable to the member).
+(2) If a member does not comply with his or her individual duties, that member may be removed from office (subject to any requirements in [clause 5](#DLM6579379) that are applicable to the member).
 
 (3) Regenerate Christchurch may bring an action against a member for breach of any individual duty.
 
@@ -2968,7 +3016,7 @@ A member of the board must, when acting as a member, exercise the care, diligenc
 (6) Subclause (4) does not affect—
 
 - (a) anything else for which the member may be liable under any other Act or rule of law arising from the act or omission that constitutes the breach; or
-- (b) the right to apply for a court order under clause [19](#DLM6604645).
+- (b) the right to apply for a court order under [clause 19](#DLM6604645).
 
 2004 No 115 [s 59](../2004/115-crown-entities-act-2004.md#DLM329990)
 
@@ -3047,9 +3095,9 @@ A member of the board must, when acting as a member, exercise the care, diligenc
 
 #### 22 Obligation to disclose interest
 
-(1) A member who is interested in a matter relating to Regenerate Christchurch must disclose details of the interest in accordance with clause [23](#DLM6579389) as soon as practicable after the member becomes aware that he or she is interested.
+(1) A member who is interested in a matter relating to Regenerate Christchurch must disclose details of the interest in accordance with [clause 23](#DLM6579389) as soon as practicable after the member becomes aware that he or she is interested.
 
-(2) A general notice of an interest in a matter relating to Regenerate Christchurch, or in a matter that may in future relate to Regenerate Christchurch, that is disclosed in accordance with clause [23](#DLM6579389) is a standing disclosure of that interest for the purposes of this clause.
+(2) A general notice of an interest in a matter relating to Regenerate Christchurch, or in a matter that may in future relate to Regenerate Christchurch, that is disclosed in accordance with [clause 23](#DLM6579389) is a standing disclosure of that interest for the purposes of this clause.
 
 (3) A standing disclosure ceases to have effect if the nature of the interest materially alters or the extent of the interest materially increases.
 
@@ -3072,7 +3120,7 @@ The member must disclose details of the interest in an interests register kept b
 
 #### 24 What must be disclosed
 
-The details that must be disclosed under clause [23](#DLM6579389) are—
+The details that must be disclosed under [clause 23](#DLM6579389) are—
 
 - (a) the nature of the interest and the monetary value of the interest (if the monetary value can be quantified); or
 - (b) the nature and extent of the interest (if the monetary value cannot be quantified).
@@ -3095,9 +3143,9 @@ A member who is interested in a matter relating to Regenerate Christchurch—
 
 #### 26 Consequences of failing to disclose interest
 
-(1) The board must notify Christchurch City Council and the Minister of a failure to comply with clause [22](#DLM6579388) or [25](#DLM6579391), and of the acts affected, as soon as practicable after becoming aware of the failure.
+(1) The board must notify Christchurch City Council and the Minister of a failure to comply with [clause 22](#DLM6579388) or [25](#DLM6579391), and of the acts affected, as soon as practicable after becoming aware of the failure.
 
-(2) A failure to comply with clause [22](#DLM6579388) or [25](#DLM6579391) does not affect the validity of an act or matter.
+(2) A failure to comply with [clause 22](#DLM6579388) or [25](#DLM6579391) does not affect the validity of an act or matter.
 
 (3) However, subclause (2) does not limit the right of any person to apply, in accordance with law, for judicial review.
 
@@ -3107,7 +3155,7 @@ A member who is interested in a matter relating to Regenerate Christchurch—
 
 #### 27 Permission to act despite being interested in matter
 
-(1) The chairperson of Regenerate Christchurch may, by prior written notice to the board, permit 1 or more members, or members with a specified class of interest, to do anything otherwise prohibited by clause [25](#DLM6579391), if the chairperson is satisfied that it is in the public interest to do so.
+(1) The chairperson of Regenerate Christchurch may, by prior written notice to the board, permit 1 or more members, or members with a specified class of interest, to do anything otherwise prohibited by [clause 25](#DLM6579391), if the chairperson is satisfied that it is in the public interest to do so.
 
 (2) The permission may state conditions that the member must comply with.
 
@@ -3123,11 +3171,11 @@ A member who is interested in a matter relating to Regenerate Christchurch—
 
 #### 28 Regenerate Christchurch may avoid certain acts done in breach of conflict of interest rules
 
-(1) The board may avoid a natural person act done by Regenerate Christchurch in respect of which a member was in breach of clause [25](#DLM6579391).
+(1) The board may avoid a natural person act done by Regenerate Christchurch in respect of which a member was in breach of [clause 25](#DLM6579391).
 
 (2) However, the act—
 
-- (a) may be avoided only within 3 months of the affected act being disclosed to Christchurch City Council and the Minister under clause [26](#DLM6579392); and
+- (a) may be avoided only within 3 months of the affected act being disclosed to Christchurch City Council and the Minister under [clause 26](#DLM6579392); and
 - (b) cannot be avoided if Regenerate Christchurch receives fair value in respect of the act.
 
 (3) An act in which a member is interested can be avoided on the ground of the member's interest only in accordance with this clause.
@@ -3158,7 +3206,7 @@ A member who is interested in a matter relating to Regenerate Christchurch—
 
 #### 31 Effect of avoidance on third parties
 
-The avoidance of an act under clause [28](#DLM6579394) does not affect the title or interest of a person to or in property that that person has acquired if the property was acquired—
+The avoidance of an act under [clause 28](#DLM6579394) does not affect the title or interest of a person to or in property that that person has acquired if the property was acquired—
 
 - (a) from a person other than Regenerate Christchurch; and
 - (b) for valuable consideration; and
@@ -3218,12 +3266,12 @@ No delegation in accordance with this Act—
 
 #### 35 Revocations of delegations
 
-(1) A delegation under clause [32](#DLM6579399) may be revoked at will by—
+(1) A delegation under [clause 32](#DLM6579399) may be revoked at will by—
 
 - (a) resolution of the board and written notice to the delegate; or
 - (b) any other method provided for in the delegation.
 
-(2) A delegation under clause [33](#DLM6579400)(1)(b) may be revoked at will by written notice of the delegate to the subdelegate.
+(2) A delegation under [clause 33(1)(b)](#DLM6579400) may be revoked at will by written notice of the delegate to the subdelegate.
 
 2004 No 115 [s 76](../2004/115-crown-entities-act-2004.md#DLM330311)
 
@@ -3261,7 +3309,7 @@ No delegation in accordance with this Act—
 
 #### 38 Definitions for protections from liability
 
-In clauses [39 to 44](#DLM6604655),—
+In [clauses 39 to 44](#DLM6604655),—
 
 **effect insurance** includes pay, whether directly or indirectly, the costs of the insurance
 
@@ -3291,14 +3339,14 @@ A member of the board or an office holder or employee of Regenerate Christchurch
 
 (1) A member of the board is not liable, in respect of an excluded act or omission,—
 
-- (a) to Regenerate Christchurch, unless it is also a breach of an individual duty under any of clauses [12](#DLM6604635) to [16](#DLM6604639):
+- (a) to Regenerate Christchurch, unless it is also a breach of an individual duty under any of [clauses 12 to 16](#DLM6604635):
 - (b) to any other person.
 
 (2) An office holder or employee is not liable to any person in respect of an excluded act or omission.
 
 (3) Nothing in this clause affects—
 
-- (a) the making of an order under clause [19](#DLM6604645):
+- (a) the making of an order under [clause 19](#DLM6604645):
 - (b) the liability of any person that is not a civil liability:
 - (c) the right of any person to apply, in accordance with the law, for judicial review.
 
@@ -3388,8 +3436,8 @@ The board must supply to the Minister or to Christchurch City Council any inform
 
 (2) Unless the context otherwise requires,—
 
-- (a) any word or expression used in this Part but not defined in this clause has the same meaning as it has in section [4](#DLM6579209) of this Act; and
-- (b) any word or expression used in this Part but not defined in this clause or in section [4](#DLM6579209) of this Act has the same meaning as in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+- (a) any word or expression used in this Part but not defined in this clause has the same meaning as it has in [section 4](#DLM6579209) of this Act; and
+- (b) any word or expression used in this Part but not defined in this clause or in [section 4](#DLM6579209) of this Act has the same meaning as in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
 
 2004 No 115 [s 136](../2004/115-crown-entities-act-2004.md#DLM330506)
 
@@ -3495,7 +3543,7 @@ The purpose of a statement of intent is to promote the public accountability of 
 - (b) Christchurch City Council and the Minister must each provide to Regenerate Christchurch any comments on the draft that they may have no later than 20 working days after receiving it; and
 - (c) Regenerate Christchurch must consider the comments (if any) and must provide the final amendment to Christchurch City Council and the Minister as soon as practicable.
 
-(5) Clauses [50](#DLM6604689)(3) and [52](#DLM6604696) apply to the amended statement of intent.
+(5) [Clauses 50(3)](#DLM6604689) and [52](#DLM6604696) apply to the amended statement of intent.
 
 2004 No 115 [s 148](../2004/115-crown-entities-act-2004.md#DLM330549)
 
@@ -3521,8 +3569,8 @@ The purpose of a statement of performance expectations for Regenerate Christchur
 
 (2) However, if Regenerate Christchurch does not propose to supply any reportable classes of outputs in that financial year, the statement of performance expectations—
 
-- (a) must comply with clause [57](#DLM6607561)(1)(b) and (3); but
-- (b) need not comply with clause [57](#DLM6607561)(1)(a) or (2).
+- (a) must comply with [clause 57(1)(b) and (3)](#DLM6607561); but
+- (b) need not comply with [clause 57(1)(a) or (2)](#DLM6607561).
 
 2004 No 115 [s 149C](../2004/115-crown-entities-act-2004.md#DLM6176675)
 
@@ -3626,7 +3674,7 @@ The purpose of a statement of performance expectations for Regenerate Christchur
 - (b) Christchurch City Council and the Minister must each provide to Regenerate Christchurch any comments on the draft that they may have no later than 20 working days after receiving it; and
 - (c) Regenerate Christchurch must consider the comments (if any) and must provide the final amendment to Christchurch City Council and the Minister as soon as practicable.
 
-(5) Clauses [57](#DLM6607561)(3)(b) and (c) and [60](#DLM6607562) apply to the amended statement of performance expectations.
+(5) [Clauses 57(3)(b) and (c)](#DLM6607561) and [60](#DLM6607562) apply to the amended statement of performance expectations.
 
 2004 No 115 [s 149K](../2004/115-crown-entities-act-2004.md#DLM6176683)
 
@@ -3656,18 +3704,18 @@ The purpose of a statement of performance expectations for Regenerate Christchur
 (1) An annual report must contain the following information and reports in respect of the financial year to which it relates:
 
 - (a) information on operations that complies with subclause (4); and
-- (b) a statement of performance in accordance with clause [65](#DLM6607706); and
-- (c) the annual financial statements for Regenerate Christchurch in accordance with clause [66](#DLM6607707); and
-- (d) a statement of responsibility in accordance with clause [67](#DLM6607708); and
+- (b) a statement of performance in accordance with [clause 65](#DLM6607706); and
+- (c) the annual financial statements for Regenerate Christchurch in accordance with [clause 66](#DLM6607707); and
+- (d) a statement of responsibility in accordance with [clause 67](#DLM6607708); and
 - (e) the audit report in accordance with [clause 68](#DLM6743976); and
 - (f) information on compliance with its obligation to be a good employer (including its equal employment opportunities programme); and
-- (g) information required by clause [64](#DLM6607702) (which relates to payments in respect of members, committee members, and employees during that financial year); and
-- (h) information required by clause [27](#DLM6579393)(5) (which relates to permission to act despite being interested in a matter); and
+- (g) information required by [clause 64](#DLM6607702) (which relates to payments in respect of members, committee members, and employees during that financial year); and
+- (h) information required by [clause 27(5)](#DLM6579393) (which relates to permission to act despite being interested in a matter); and
 - (i) any matters that relate to or affect Regenerate Christchurch’s operations that Regenerate Christchurch is otherwise required, or has undertaken, or wishes to report on in its annual report.
 
 (2) The annual report prepared in respect of the financial year ending with the close of 30 June 2017 must also include the information and reports specified in subclause (1) in respect of the period beginning on 18 April 2016 and ending with the close of 30 June 2016.
 
-(3) For the purpose of subclause (2), each reference to a financial year in this clause and clauses [62 to 68](#DLM6607700) must be read as a reference to the period beginning on 18 April 2016 and ending with the close of 30 June 2017.
+(3) For the purpose of subclause (2), each reference to a financial year in this clause and [clauses 62 to 68](#DLM6607700) must be read as a reference to the period beginning on 18 April 2016 and ending with the close of 30 June 2017.
 
 (4) The annual report must provide the information that is necessary to enable an informed assessment to be made of Regenerate Christchurch’s operations and performance for that financial year, including an assessment of Regenerate Christchurch’s progress in relation to its strategic intentions as set out in the most recent statement of intent.
 
@@ -3782,83 +3830,83 @@ The statement of responsibility must—
 
 ## Schedule 6 Legislative instruments revoked
 
-s [146(2)](#DLM6579355)
+[s 146(2)](#DLM6579355)
 
 <a id="DLM6579416"></a>
 
-#### [Canterbury Earthquake (Accident Compensation Act 2001) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/37-canterbury-earthquake-accident-compensation-act-2001-order-2011.md) (SR 2011/37)
+#### Canterbury Earthquake (Accident Compensation Act 2001) Order 2011 (SR 2011/37)
 
 <a id="DLM6579417"></a>
 
-#### [Canterbury Earthquake (Building Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/315-canterbury-earthquake-building-act-order-2010.md) (SR 2010/315)
+#### Canterbury Earthquake (Building Act) Order 2010 (SR 2010/315)
 
 <a id="DLM6579418"></a>
 
-#### [Canterbury Earthquake (Building Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md) (SR 2011/311)
+#### Canterbury Earthquake (Building Act) Order 2011 (SR 2011/311)
 
 <a id="DLM6743981"></a>
 
-#### [Canterbury Earthquake (Canterbury DHB Land Exchange) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/107-canterbury-earthquake-canterbury-dhb-land-exchange-order-2014.md) (LI 2014/107)
+#### Canterbury Earthquake (Canterbury DHB Land Exchange) Order 2014 (LI 2014/107)
 
 <a id="DLM6579419"></a>
 
-#### [Canterbury Earthquake (Civil Defence Emergency Management Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/316-canterbury-earthquake-civil-defence-emergency-management-act-order-2010.md) (SR 2010/316)
+#### Canterbury Earthquake (Civil Defence Emergency Management Act) Order 2010 (SR 2010/316)
 
 <a id="DLM6579420"></a>
 
-#### [Canterbury Earthquake (Civil Defence Emergency Management Act) Order (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/482-canterbury-earthquake-civil-defence-emergency-management-act-order-no-2-2010.md) (SR 2010/482)
+#### Canterbury Earthquake (Civil Defence Emergency Management Act) Order (No 2) 2010 (SR 2010/482)
 
 <a id="DLM6579421"></a>
 
-#### [Canterbury Earthquake (Education Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/38-canterbury-earthquake-education-act-order-2011.md) (SR 2011/38)
+#### Canterbury Earthquake (Education Act) Order 2011 (SR 2011/38)
 
 <a id="DLM6579422"></a>
 
-#### [Canterbury Earthquake (Energy Companies Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/215-canterbury-earthquake-energy-companies-act-order-2011.md) (SR 2011/215)
+#### Canterbury Earthquake (Energy Companies Act) Order 2011 (SR 2011/215)
 
 <a id="DLM6579423"></a>
 
-#### [Canterbury Earthquake (Financial Advisers Legislation) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/74-canterbury-earthquake-financial-advisers-legislation-order-2011.md) (SR 2011/74)
+#### Canterbury Earthquake (Financial Advisers Legislation) Order 2011 (SR 2011/74)
 
 <a id="DLM6579424"></a>
 
-#### [Canterbury Earthquake (Inland Revenue Acts) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/80-canterbury-earthquake-inland-revenue-acts-order-2011.md) (SR 2011/80)
+#### Canterbury Earthquake (Inland Revenue Acts) Order 2011 (SR 2011/80)
 
 <a id="DLM6579425"></a>
 
-#### [Canterbury Earthquake (Land Transport Rule: Operator Licensing) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/153-canterbury-earthquake-land-transport-rule-operator-licensing-order-2011.md) (SR 2011/153)
+#### Canterbury Earthquake (Land Transport Rule: Operator Licensing) Order 2011 (SR 2011/153)
 
 <a id="DLM6579426"></a>
 
-#### [Canterbury Earthquake (Local Government Act 2002) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/317-canterbury-earthquake-local-government-act-2002-order-2010.md) (SR 2010/317)
+#### Canterbury Earthquake (Local Government Act 2002) Order 2010 (SR 2010/317)
 
 <a id="DLM6579427"></a>
 
-#### [Canterbury Earthquake (Local Government Act 2002) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/219-canterbury-earthquake-local-government-act-2002-order-2011.md) (SR 2011/219)
+#### Canterbury Earthquake (Local Government Act 2002) Order 2011 (SR 2011/219)
 
 <a id="DLM6579428"></a>
 
-#### [Canterbury Earthquake (Local Government Act 2002) Order (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/402-canterbury-earthquake-local-government-act-2002-order-no-2-2011.md) (SR 2011/402)
+#### Canterbury Earthquake (Local Government Act 2002) Order (No 2) 2011 (SR 2011/402)
 
 <a id="DLM6579429"></a>
 
-#### [Canterbury Earthquake (Local Government Official Information and Meetings Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/350-canterbury-earthquake-local-government-official-information-and-meetings-act.md) (SR 2010/350)
+#### Canterbury Earthquake (Local Government Official Information and Meetings Act) Order 2010 (SR 2010/350)
 
 <a id="DLM6579430"></a>
 
-#### [Canterbury Earthquake (Local Government Official Information and Meetings Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/43-canterbury-earthquake-local-government-official-information-and-meetings-act.md) (SR 2011/43)
+#### Canterbury Earthquake (Local Government Official Information and Meetings Act) Order 2011 (SR 2011/43)
 
 <a id="DLM6743982"></a>
 
-#### [Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013.md) (SR 2013/396)
+#### Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2013 (SR 2013/396)
 
 <a id="DLM6579431"></a>
 
-#### [Canterbury Earthquake (Rating Valuations Act—Selwyn District Council) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/217-canterbury-earthquake-rating-valuations-actselwyn-district-council-order-2011.md) (SR 2011/217)
+#### Canterbury Earthquake (Rating Valuations Act—Selwyn District Council) Order 2011 (SR 2011/217)
 
 <a id="DLM6579432"></a>
 
-#### [Canterbury Earthquake (Rating Valuations Act—Waimakariri District Council) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/218-canterbury-earthquake-rating-valuations-actwaimakariri-district-council-order.md) (SR 2011/218)
+#### Canterbury Earthquake (Rating Valuations Act—Waimakariri District Council) Order 2011 (SR 2011/218)
 
 <a id="DLM6604700"></a>
 
@@ -3866,65 +3914,65 @@ s [146(2)](#DLM6579355)
 
 <a id="DLM6579433"></a>
 
-#### [Canterbury Earthquake (Reserves Act—Electricity Network Recovery) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/308-canterbury-earthquake-reserves-actelectricity-network-recovery-order-2011.md) (SR 2011/308)
+#### Canterbury Earthquake (Reserves Act—Electricity Network Recovery) Order 2011 (SR 2011/308)
 
 <a id="DLM6579435"></a>
 
-#### [Canterbury Earthquake (Resource Management Act—Electricity Network Recovery) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/309-canterbury-earthquake-resource-management-actelectricity-network-recovery-order.md) (SR 2011/309)
+#### Canterbury Earthquake (Resource Management Act—Electricity Network Recovery) Order 2011 (SR 2011/309)
 
 <a id="DLM6579436"></a>
 
-#### [Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) (SR 2011/148)
+#### Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011 (SR 2011/148)
 
 <a id="DLM6579437"></a>
 
-#### [Canterbury Earthquake (Resource Management Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/318-canterbury-earthquake-resource-management-act-order-2010.md) (SR 2010/318)
+#### Canterbury Earthquake (Resource Management Act) Order 2010 (SR 2010/318)
 
 <a id="DLM6579438"></a>
 
-#### [Canterbury Earthquake (Resource Management Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/34-canterbury-earthquake-resource-management-act-order-2011.md) (SR 2011/34)
+#### Canterbury Earthquake (Resource Management Act) Order 2011 (SR 2011/34)
 
 <a id="DLM6579439"></a>
 
-#### [Canterbury Earthquake (Road User Charges Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/427-canterbury-earthquake-road-user-charges-act-order-2010.md) (SR 2010/427)
+#### Canterbury Earthquake (Road User Charges Act) Order 2010 (SR 2010/427)
 
 <a id="DLM6579440"></a>
 
-#### [Canterbury Earthquake (Social Security Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/331-canterbury-earthquake-social-security-act-order-2010.md) (SR 2010/331)
+#### Canterbury Earthquake (Social Security Act) Order 2010 (SR 2010/331)
 
 <a id="DLM6579441"></a>
 
-#### [Canterbury Earthquake (Social Security Act) Order (No 3) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/484-canterbury-earthquake-social-security-act-order-no-3-2010.md) (SR 2010/484)
+#### Canterbury Earthquake (Social Security Act) Order (No 3) 2010 (SR 2010/484)
 
 <a id="DLM6579442"></a>
 
-#### [Canterbury Earthquake (Social Security Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/40-canterbury-earthquake-social-security-act-order-2011.md) (SR 2011/40)
+#### Canterbury Earthquake (Social Security Act) Order 2011 (SR 2011/40)
 
 <a id="DLM6579443"></a>
 
-#### [Canterbury Earthquake (Tax Administration Act) Order (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/375-canterbury-earthquake-tax-administration-act-order-no-2-2011.md) (SR 2011/375)
+#### Canterbury Earthquake (Tax Administration Act) Order (No 2) 2011 (SR 2011/375)
 
 <a id="DLM6579444"></a>
 
-#### [Canterbury Earthquake (Transport Legislation—Canterbury Regional Transport Planning) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/345-canterbury-earthquake-transport-legislationcanterbury-regional-transport.md) (SR 2011/345)
+#### Canterbury Earthquake (Transport Legislation—Canterbury Regional Transport Planning) Order 2011 (SR 2011/345)
 
 <a id="DLM6579445"></a>
 
-#### [Canterbury Earthquake (Transport Legislation) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/319-canterbury-earthquake-transport-legislation-order-2010.md) (SR 2010/319)
+#### Canterbury Earthquake (Transport Legislation) Order 2010 (SR 2010/319)
 
 <a id="DLM6579446"></a>
 
-#### [Canterbury Earthquake (Transport Legislation) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/39-canterbury-earthquake-transport-legislation-order-2011.md) (SR 2011/39)
+#### Canterbury Earthquake (Transport Legislation) Order 2011 (SR 2011/39)
 
 <a id="DLM6579447"></a>
 
 ## Schedule 7 Legislative instruments continued and amended
 
-s [147](#DLM6579356)
+[s 147](#DLM6579356)
 
 <a id="DLM6579448"></a>
 
-#### [Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) (LI 2014/228)
+#### Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014 (LI 2014/228)
 
 After [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md), insert:
 
@@ -3940,7 +3988,7 @@ Replace [clause 21(5)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob
 
 <a id="DLM6579463"></a>
 
-#### [Canterbury Earthquake (Earthquake Commission Act) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) (SR 2012/63)
+#### Canterbury Earthquake (Earthquake Commission Act) Order 2012 (SR 2012/63)
 
 Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) with:
 
@@ -3952,7 +4000,7 @@ Revoke [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM6579465"></a>
 
-#### [Canterbury Earthquake (Historic Places Act) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) (SR 2011/231)
+#### Canterbury Earthquake (Historic Places Act) Order 2011 (SR 2011/231)
 
 Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) with:
 
@@ -4028,7 +4076,7 @@ In [clause 12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <a id="DLM6579450"></a>
 
-#### [Canterbury Earthquake (Local Government Act 2002—Retaining Walls) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/33-canterbury-earthquake-local-government-act-2002retaining-walls-order-2013.md) (SR 2013/33)
+#### Canterbury Earthquake (Local Government Act 2002—Retaining Walls) Order 2013 (SR 2013/33)
 
 Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/33-canterbury-earthquake-local-government-act-2002retaining-walls-order-2013.md) with:
 
@@ -4050,7 +4098,7 @@ In [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 <a id="DLM6616820"></a>
 
-#### [Canterbury Earthquake (Rating) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) (SR 2012/147)
+#### Canterbury Earthquake (Rating) Order 2012 (SR 2012/147)
 
 Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) with:
 
@@ -4060,7 +4108,7 @@ Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM6579460"></a>
 
-#### [Canterbury Earthquake (Reserves Legislation) Order (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/368-canterbury-earthquake-reserves-legislation-order-no-2-2011.md) (SR 2011/368)
+#### Canterbury Earthquake (Reserves Legislation) Order (No 2) 2011 (SR 2011/368)
 
 Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/368-canterbury-earthquake-reserves-legislation-order-no-2-2011.md) with:
 
@@ -4072,7 +4120,7 @@ In [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondar
 
 <a id="DLM6743983"></a>
 
-#### [Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) (SR 2011/254)
+#### Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011 (SR 2011/254)
 
 Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) with:
 
@@ -4082,7 +4130,7 @@ Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM6579472"></a>
 
-#### [Canterbury Earthquake (Resource Management Act Permitted Activities) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/36-canterbury-earthquake-resource-management-act-permitted-activities-order-2011.md) (SR 2011/36)
+#### Canterbury Earthquake (Resource Management Act Permitted Activities) Order 2011 (SR 2011/36)
 
 Replace [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/36-canterbury-earthquake-resource-management-act-permitted-activities-order-2011.md) with:
 
@@ -4098,7 +4146,7 @@ In [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 <a id="DLM6579477"></a>
 
-#### [Canterbury Earthquake (Social Security Act) Order (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md) (SR 2010/483)
+#### Canterbury Earthquake (Social Security Act) Order (No 2) 2010 (SR 2010/483)
 
 In [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/483-canterbury-earthquake-social-security-act-order-no-2-2010.md), replace “the close of 19 April 2016” with “the close of 30 June 2021”.
 
@@ -4110,7 +4158,7 @@ In [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondar
 
 ## Schedule 8 Consequential amendments and revocation
 
-s [152](#DLM6579365)
+[s 152](#DLM6579365)
 
 <a id="DLM6607566"></a>
 
@@ -4118,7 +4166,7 @@ s [152](#DLM6579365)
 
 <a id="DLM6579479"></a>
 
-#### [Christchurch City (Reserves) Empowering Act 1971](../../local/1971/8-christchurch-city-reserves-empowering-act-1971.md#DLM68256) (1971 No 8 (L))
+#### Christchurch City (Reserves) Empowering Act 1971 (1971 No 8 (L))
 
 In [Schedule 2](../../local/1971/8-christchurch-city-reserves-empowering-act-1971.md#DLM68285), item 1, after “comprised in K 772554”, insert “, but excluding that piece of land being 7 025 square metres more or less, being Section 1 Survey Office plan 467852, comprised in computer freehold register 657422”.
 
@@ -4128,7 +4176,7 @@ In [Schedule 2](../../local/1971/8-christchurch-city-reserves-empowering-act-197
 
 <a id="DLM6579480"></a>
 
-#### [Christchurch Hospital Act 1887](../../local/1887/10-christchurch-hospital-act-1887.md#DLM20617) (1887 No 10)
+#### Christchurch Hospital Act 1887 (1887 No 10)
 
 In [Schedule 1](../../local/1887/10-christchurch-hospital-act-1887.md#DLM20628), after “District Survey Office, Christchurch”, insert “(but excluding all that land being 1 016 square metres, more or less, being Section 5 on Survey Office plan 467852, comprised in computer freehold register 657424)”.
 
@@ -4136,7 +4184,7 @@ In [Schedule 4](../../local/1887/10-christchurch-hospital-act-1887.md#DLM20631),
 
 <a id="DLM6579481"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 In Schedule 1, [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296), insert in its appropriate alphabetical order:
 
@@ -4144,7 +4192,7 @@ In Schedule 1, [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296), insert in it
 
 <a id="DLM6579482"></a>
 
-#### [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) (2001 No 10)
+#### Public Audit Act 2001 (2001 No 10)
 
 In [Schedule 2](../2001/10-public-audit-act-2001.md#DLM88987), insert in its appropriate alphabetical order:
 
@@ -4152,7 +4200,7 @@ In [Schedule 2](../2001/10-public-audit-act-2001.md#DLM88987), insert in its app
 
 <a id="DLM6579483"></a>
 
-#### [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) (1988 No 20)
+#### State Sector Act 1988 (1988 No 20)
 
 In [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), delete “Canterbury Earthquake Recovery Authority” and “Department of the Prime Minister and Cabinet”.
 
@@ -4162,7 +4210,7 @@ In [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 <a id="DLM6579484"></a>
 
-#### [State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/372-state-sector-establishment-of-canterbury-earthquake-recovery-authority-as.md) (LI 2014/372)
+#### State Sector (Establishment of Canterbury Earthquake Recovery Authority as Departmental Agency) Order 2014 (LI 2014/372)
 
 **Reprints notes**
 
@@ -4179,5 +4227,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](48-senior-courts-act-2016.md#DLM5759564)
