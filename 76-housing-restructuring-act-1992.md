@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Housing Restructuring and Tenancy Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 12 November 2018
 
 **Former title:** Housing Restructuring Act 1992
 
@@ -140,8 +140,6 @@ An Act to—
 
 **Corporation liabilities** means liabilities of the Corporation
 
-**District Land Registrar** means a District Land Registrar appointed under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and includes a Registrar of Deeds
-
 **HNZ** means the company
 
 **HNZ housing** means premises (whether owned by the Crown, HNZ, or any other person) let or to be let by or on behalf of HNZ for occupation by any person as a place of residence
@@ -248,6 +246,7 @@ An Act to—
 - Section 2(1) **contributions**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **Corporation**: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2(1) **Corporation assets** paragraph (c): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 2(1) **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) **HNZ**: inserted, on 28 November 2013, by [section 4(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **HNZ housing**: inserted, on 28 November 2013, by [section 4(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200616) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 2(1) **income-related purpose**: inserted, on 14 April 2014, by [section 19(1)](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200704) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
@@ -582,7 +581,7 @@ The shareholding Ministers and the company may agree pursuant to [section 22](#D
 - (d) shall release any surety from any obligation; or
 - (e) shall invalidate or discharge any contract or security.
 
-(2) District Land Registrars and other persons charged with the keeping of books or registers are hereby authorised to make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any State housing assets or liabilities and Corporation assets or liabilities in the company under this Part.
+(2) The Registrar-General of Land or any other person charged with the keeping of books or registers is hereby authorised to make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any State housing assets or liabilities and Corporation assets or liabilities in the company under this Part.
 
 (3) A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that land described in the certificate, or described in any document on which the certificate appears, is land vested in the company pursuant to this Part shall be sufficient evidence, in the absence of proof to the contrary, that the land was so vested.
 
@@ -595,6 +594,7 @@ The shareholding Ministers and the company may agree pursuant to [section 22](#D
 
 <details><summary>Amendment history</summary>
 
+- Section 25(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 25(4)(a): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -652,23 +652,22 @@ made between the owner for the time being of the land and the holder for the tim
 
 #### 28 Title to land vested in company
 
-(1) A District Land Registrar shall, on written application by any person authorised by either of the shareholding Ministers and on payment of the prescribed fee,—
+(1) The Registrar-General of Land must, on written application by any person authorised by either of the shareholding Ministers and on payment of any prescribed fee,—
 
-- (a) register the company as the proprietor, in substitution for the Crown, of the estate or the interest of the Crown in land that is incorporated in the register or otherwise registered in the land registry office of the land registration district concerned and that is vested in the company pursuant to this Part; and
-- (b) register the company as the proprietor, in substitution for the Corporation, of the estate or the interest of the Corporation in land that is incorporated in the register or otherwise registered in the land registry office of the land registration district concerned and that is vested in the company pursuant to this Part; and
-- (c) make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to give effect to this section.
+- (a) register the company as the owner, in substitution for the Crown, of the estate or the interest of the Crown in land that is incorporated in the register or otherwise registered and that is vested in the company pursuant to this Part; and
+- (b) register the company as the owner, in substitution for the Corporation, of the estate or the interest of the Corporation in land that is incorporated in the register or otherwise registered and that is vested in the company pursuant to this Part.
 
 (2) The powers conferred by subsection (1) may be exercised in respect of any estate or interest that is incorporated in the register by virtue of a lease or licence that has expired or been determined.
 
-(3) A District Land Registrar shall, on written application by any person authorised by either of the shareholding Ministers, and on payment of the prescribed fee, issue a certificate of title for land, other than land that is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), that is vested in the company pursuant to this Part in [form 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Schedule 1 of the Land Transfer Act 1952, amended as appropriate.
+(3) The Registrar-General of Land must, on written application by any person authorised by either of the shareholding Ministers and on payment of the prescribed fee, issue a record of title for land, other than land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in the company pursuant to this Part.
 
-(4) A District Land Registrar shall, on written application by a person authorised by either of the shareholding Ministers and on payment of the prescribed fee, issue a certificate of title for land that is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) but for which no certificate of title has been issued and that is vested in the company pursuant to this Part in [form 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Schedule 1 of the Land Transfer Act 1952, amended as appropriate.
+(4) The Registrar-General of Land must, on written application by a person authorised by either of the shareholding Ministers and on payment of the prescribed fee, issue a record of title for land that is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) but for which no record of title has been issued and that is vested in the company pursuant to this Part.
 
-(5) Every application under subsection (1) or subsection (3) or subsection (4) shall—
+(5) Every application under subsection (1) must—
 
-- (a) state that the land has been vested in the company under this Part; and
+- (a) state that the land has been vested in the Corporation under this Act; and
 - (b) contain a description of the land that is sufficient to identify it; and
-- (c) in the case of an application under subsection (3), be accompanied by a certificate by the Chief Surveyor for the district concerned as to the correctness of the description.
+- (c) in the case of land that has not previously been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be accompanied by a certificate from the Surveyor-General in the form required by [section 29(1)](#DLM269636).
 
 (6) Where land is vested in the company pursuant to this Part and at any time before 1 October 1991 (being the date of the coming into force of [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991), in relation to a proposed subdivision of the land, either the Crown or the Corporation held an approval under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (being an approval that expired before that date) or no approval under that Act or any other Act was required, as the case may be,—
 
@@ -681,19 +680,30 @@ made between the owner for the time being of the land and the holder for the tim
 
 1990 No 105 [s 9](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222678)
 
+<details><summary>Amendment history</summary>
+
+- Section 28(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 28(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM269636"></a>
 
 #### 29 Land certification
 
-(1) Before a District Land Registrar issues a certificate of title in respect of any land, other than land that is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), that is vested in the company pursuant to this Part, the District Land Registrar shall either receive under the hand of, or request from, the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in a form substantially similar to the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the District Land Registrar considers appropriate.
+(1) Before the Registrar-General of Land issues a record of title in respect of any land, other than land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in the company pursuant to this Part, the Registrar-General of Land must either receive under the hand of, or request from, the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 or the Surveyor-General a certificate in a form substantially similar to the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the Registrar-General of Land considers appropriate.
 
-(2) A certificate in accordance with subsection (1) shall be filed by the District Land Registrar in the land registry office and shall be conclusive evidence to the District Land Registrar of the matters required to be stated in it.
+(2) A certificate referred to in subsection (1) must be recorded by the Registrar-General of Land in the register and is conclusive evidence to the Registrar-General of Land of the matters required to be stated in it.
 
 1990 No 105 [s 10](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222679)
 
 <details><summary>Amendment history</summary>
 
-- Section 29(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 29(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 29(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -701,17 +711,19 @@ made between the owner for the time being of the land and the holder for the tim
 
 #### 30 Certification of easements
 
-(1) Where land is vested in the company pursuant to this Part subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall include in the certificate given under [section 29(1)](#DLM269636) of this Act a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching thereto.
+(1) Where land is vested in the company pursuant to this Part subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 or the Surveyor-General must include in the certificate given under [section 29(1)](#DLM269636) of this Act a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching to it.
 
-(2) The District Land Registrar shall enter a memorial of the easement upon the relevant certificate of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
+(2) The Registrar-General of Land shall enter a memorial of the easement upon the relevant record of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
 
-(3) Where a memorial of an easement is entered upon the relevant certificate of title under subsection (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) Where a memorial of an easement is entered upon the relevant record of title under subsection (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 1986 No 124 [s 26A](../1986/124-state-owned-enterprises-act-1986.md#DLM98092); 1992 No 27 [s 6](27-state-owned-enterprises-amendment-act-1992.md#DLM261070)
 
 <details><summary>Amendment history</summary>
 
-- Section 30(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 30(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 30(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 30(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -785,15 +797,18 @@ Where, before the vesting of any land in the company pursuant to this Part, any 
 
 #### 36 Title to land vested in the Crown
 
-(1) A District Land Registrar shall, on written application by any person authorised by either of the shareholding Ministers and on payment of the prescribed fee,—
-
-- (a) register the Crown as the proprietor, in substitution for the company, of the estate or interest of the company in any land that is incorporated in the register or otherwise registered in the land registry office of the land registration district concerned and that is vested in the Crown pursuant to an Order in Council made under [section 35](#DLM269645); and
-- (b) make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to give effect to this section.
+(1) The Registrar-General of Land must, on written application by any person authorised by either of the shareholding Ministers and on payment of the prescribed fee, register the Crown as the owner, in substitution for the company, of the estate or interest of the company in any land that is incorporated in the register or otherwise registered and that is vested in the Crown pursuant to an Order in Council made under [section 35](#DLM269645).
 
 (2) Every application under this section shall—
 
 - (a) state that the land has been vested in the Crown under [section 35](#DLM269645); and
 - (b) contain a description of the land that is sufficient to identify it.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM269647"></a>
 
@@ -4402,13 +4417,14 @@ The authority must establish and maintain a register of community housing provid
 
 - (a) the current (and any former) full name and address and incorporation details (if applicable) of the provider; and
 - (b) the full names and addresses and appointment details of the current (and former) members of its governing body (if applicable); and
-- (c) the full details of any land in respect of which the provider is or was a registered proprietor, or over which it holds or has held a lease, tenancy agreement, or licence of more than 3 years' duration, or at which it provides or has provided community housing services to the public; and
+- (c) the full details of any land in respect of which the provider is or was a registered owner, or over which it holds or has held a lease, tenancy agreement, or licence of more than 3 years' duration, or at which it provides or has provided community housing services to the public; and
 - (d) its registration details as a registered community housing provider; and
 - (e) any prescribed information or documents.
 
 <details><summary>Amendment history</summary>
 
 - Section 172: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 172(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -5686,6 +5702,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 41](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512392)
 
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
+
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -5729,5 +5747,3 @@ Housing Corporation Amendment Act 2001 (2001 No 37): [sections 24(1)](https://gi
 [Housing Restructuring (Income-Related Rents) Amendment Act 2000](../2000/22-housing-restructuring-income-related-rents-amendment-act-2000.md#DLM57286) (2000 No 22)
 
 [Housing Restructuring Act Commencement Order 1999](../../../secondary-legislation/pco-drafted/1999/161-housing-restructuring-act-commencement-order-1999.md#DLM286186) (SR 1999/161)
-
-Survey Amendment Act 1996 (1996 No 55): section 5
