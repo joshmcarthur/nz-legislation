@@ -9,11 +9,19 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2016-10-17E/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 **Assent:** 17 October 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -362,7 +370,7 @@ The High Court may award damages in addition to or in substitution for an injunc
 - (b) reinstating a company to the Register of Companies:
 - (c) any matter arising under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md):
 - (d) case management of proceedings under the [Admiralty Act 1973](../1973/119-admiralty-act-1973.md#DLM411612):
-- (e) a proceeding in which relief is claimed solely under any of [sections 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (which relate to caveats):
+- (e) a proceeding in which relief is claimed solely under any of [sections 142](../2017/30-land-transfer-act-2017.md#DLM6731320), [143](../2017/30-land-transfer-act-2017.md#DLM6731321), [146](../2017/30-land-transfer-act-2017.md#DLM6731324), [177](../2017/30-land-transfer-act-2017.md#DLM6731369), [178](../2017/30-land-transfer-act-2017.md#DLM6731370), and [180](../2017/30-land-transfer-act-2017.md#DLM6731372) of the Land Transfer Act 2017 (which relate to caveats):
 - (f) an assessment of damages where liability has been determined or the trial of a proceeding in which only the amount of a debt or damages is in dispute:
 - (g) the entry of a judgment by consent or the making of an order by consent:
 - (h) the making of an order (other than an arrest order or an order relating to an arrest order) that may be made under the High Court Rules against a judgment debtor who has been ordered to attend the court for an examination:
@@ -387,6 +395,12 @@ The High Court may award damages in addition to or in substitution for an injunc
 (5) Rules made under [section 148](#DLM5759504) or under any other Act in the same manner as rules under that section may contain any provisions that may be necessary to enable the proper exercise by Associate Judges of the jurisdiction and powers conferred by this section.
 
 1908 No 89 [ss 26I(1)–(3), (4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [26O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1)(e): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM5759329"></a>
 
@@ -2817,7 +2831,7 @@ All fees taken or received under this Act must be paid into a Crown Bank Account
 
 #### 181 Discharge of juror or jury
 
-Nothing in this Act affects the powers of a court or Judge to discharge a juror or jury for a civil case under [section 22](../1981/23-juries-act-1981.md#DLM44805) of the Juries Act 1981.
+Nothing in this Act affects the powers of a court or Judge to discharge a juror or jury for a civil case under [section 22](../1981/23-juries-act-1981.md#DLM44822) of the Juries Act 1981.
 
 1908 No 89 [s 54B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
@@ -3706,13 +3720,7 @@ In [section 31(3)(b)](../2004/38-judicial-conduct-commissioner-and-judicial-cond
 
 #### Juries Act 1981 (1981 No 23)
 
-Repeal [section 34](../1981/23-juries-act-1981.md#DLM1782627).
-
-<a id="DLM6926047"></a>
-
-#### Land Transfer Act 1952 (1952 No 52)
-
-In [section 224](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), replace “Judicature Amendment Act 1930” with “Senior Courts Act 2016”.
+Repeal [section 34](../1981/23-juries-act-1981.md#DLM44842).
 
 <a id="DLM5760405"></a>
 
@@ -3915,6 +3923,12 @@ In [section 16](../1996/69-united-nations-convention-on-the-law-of-the-sea-act-1
 #### Weathertight Homes Resolution Services Act 2006 (2006 No 84)
 
 In [section 125(2)(b)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404179), replace “section 51B of the Judicature Act 1908” with “section 155 of the Senior Courts Act 2016”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM5760432"></a>
 
@@ -4542,12 +4556,6 @@ In Schedule 1, [form C 16](../../../secondary-legislation/pco-drafted/2016/225-h
 
 In [regulation 20](../../../secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md#DLM21903), replace “High Court Rules” with “High Court Rules 2016”.
 
-<a id="DLM6926159"></a>
-
-#### Land Transfer Regulations 2002 (SR 2002/213)
-
-In Schedule 1, [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md), item relating to discharge instrument, paragraph (c), replace “Rule 577, High Court Rules” with “Rule 17.51, High Court Rules 2016”.
-
 <a id="DLM6926160"></a>
 
 #### Lawyers and Conveyancers Act (Lawyers: Admission) Rules 2008 (SR 2008/195)
@@ -4583,6 +4591,12 @@ In [rule 40(1)(c)](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 #### Trans-Tasman Proceedings Regulations and Rules 2013 (SR 2013/350)
 
 In [regulation 16(4)(a)](../../../secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500331), replace “High Court Rules” with “High Court Rules 2016”.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 2: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM5760451"></a>
 
@@ -4762,12 +4776,20 @@ In this Part, unless the context otherwise requires,—
 
 (2) So far as the enactments referred to in subclause (1)(a) to (c) may be applicable, they continue to have effect as if the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) had not been repealed.
 
-**Legislative history**
+**Reprints notes**
 
-2016-09-14 Divided from Judicature Modernisation Bill (Bill 178–2) as Bill 178–3A
+### 1 General
 
-2016-10-11 Third reading
+This is a reprint of the Senior Courts Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-10-17 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Justice.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
