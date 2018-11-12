@@ -9,11 +9,17 @@ assent: "2008-08-29"
 
 # Christchurch City Council (Lancaster Park) Land Vesting Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/local/2008/5/en/2008-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/local/2008/5/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 **Assent:** 29 August 2008
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -167,7 +173,7 @@ To avoid doubt, the vesting of land and property by this Act is not—
 
 #### 13 Powers of Registrar-General of Land
 
-(1) The Registrar-General of Land is authorised and directed to make such entries in the registers under the Land Transfer Act 1952 and to do all such other things as may be necessary to give effect to the provisions of this Act.
+(1) The Registrar-General of Land is authorised and directed to make such entries in the registers under the [Land Transfer Act 2017](../../public/2017/30-land-transfer-act-2017.md#DLM6731002) and to do all such other things as may be necessary to give effect to the provisions of this Act.
 
 (2) The Registrar must—
 
@@ -177,6 +183,12 @@ To avoid doubt, the vesting of land and property by this Act is not—
   “Subject to Part 9 of the Ngāi Tahu Claims Settlement Act 1998, as applied by section 9 of the Christchurch City Council (Lancaster Park) Land Vesting Act 2008.”
 
 (3) Subsection (2) does not limit subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1143827"></a>
 
@@ -194,7 +206,7 @@ The [Victory Park Act 1919](https://github.com/joshmcarthur/nz-legislation/blob/
 
 ss [4](#DLM1143809), [5](#DLM1143817), [6](#DLM1143818), [7](#DLM1143819), [9](#DLM1143820), [13(2)](#DLM1143826)
 
-| **Area** | **Description** | **Certificate of title** |
+| **Area** | **Description** | **Record of title** |
 | --- | --- | --- |
 | 6.3251 ha | Lots 1 and 2 DP 18992 | CB27K/1155 |
 |  | Lots 20-30 and Lot 50 DP 1384 |  |
@@ -202,13 +214,19 @@ ss [4](#DLM1143809), [5](#DLM1143817), [6](#DLM1143818), [7](#DLM1143819), [9](#
 |  | Part Lots 62-63 DP 631 |  |
 |  | Part Rural Section 62 |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 table: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM1143830"></a>
 
 ## Schedule 2 Board land vested in Council
 
 ss [4](#DLM1143809), [5](#DLM1143817), [6](#DLM1143818), [7](#DLM1143819)
 
-| **Area** |  | **Description** | **Certificate of title** |
+| **Area** |  | **Description** | **Record of title** |
 | --- | --- | --- | --- |
 | 1. | 933m² | Part Lot 53 DP 631 | CB420/156 |
 | 2. | 908m² | Part Lot 54 DP 631 | CB23B/374 |
@@ -223,14 +241,26 @@ ss [4](#DLM1143809), [5](#DLM1143817), [6](#DLM1143818), [7](#DLM1143819)
 | 11. | 417m² | Part Lot 31 DP 1384 | CB333/32 |
 | 12. | 753m² | Lot 1 DP 301352 | CB5892 |
 
-**Legislative history**
+<details><summary>Amendment history</summary>
 
-2008-02-13 Introduction (Bill 196–1)
+- Schedule 2 table: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
-2008-04-16 First reading and referral to Local Government and Environment Committee
+</details>
 
-2008-08-05 Reported from Local Government and Environment Committee (Bill 196–2)
+**Reprints notes**
 
-2008-08-27 Second reading, third reading
+### 1 General
 
-2008-08-29 Royal assent
+This is a reprint of the Christchurch City Council (Lancaster Park) Land Vesting Act 2008 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
