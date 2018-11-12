@@ -9,9 +9,9 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 29 June 1974
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Treasury.
+This Act is administered by the Ministry of Housing and Urban Development.
 
 Title
 
@@ -761,13 +761,14 @@ The Corporation's objectives are—
 
 **mortgage** includes a charge
 
-**registered** means registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+**registered** means registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 1965 No 47 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 26(2) **Corporation**: inserted, on 8 August 1991, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/91-housing-corporation-amendment-act-1991.md) of the Housing Corporation Amendment Act 1991 (1991 No 91).
+- Section 26(2) **registered**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1033,7 +1034,7 @@ So far as concerns any lender or holder,—
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 1 July 2001, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 40(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162792) of the Public Finance Act 1989 (1989 No 44).
+- Section 40(1): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 40(2): amended, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
@@ -1210,7 +1211,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (b) all real and personal property that immediately before the commencement of this Act was vested in the State Advances Corporation shall, without conveyance, transfer, or assignment, vest in the Corporation for the estate and interest of the State Advances Corporation of New Zealand, subject to all liabilities, charges, obligations, and trusts affecting the property; and
 - (c) all the contracts, debts, and liabilities of the State Advances Corporation immediately before the commencement of this Act (including every guarantee and indemnity continuing to have effect, immediately before the commencement of this Act, under subsection (3) of section 2 of the State Advances Corporation Amendment Act 1970) shall become the contracts, debts, and liabilities of the Corporation.
 
-(3) A District Land Registrar shall, on written application by the Corporation, register it as the proprietor of any estate or interest that is registered in his land registration district under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and is vested in the Corporation by this section.
+(3) The Registrar-General of Land must, on written application by the Corporation, register it as the owner of any estate or interest that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and is vested in the Corporation by this section.
 
 (4) In the financial year ending with 31 March 1975, the Corporation and the State Advances Corporation of New Zealand shall be deemed to be the same body corporate for the purposes of [sections 41](#DLM412293) and [42](#DLM412402), so that one set of accounts and one general report may be prepared, delivered to the Minister, and laid before Parliament by the Corporation, for that financial year.
 
@@ -1219,7 +1220,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 49(1): amended, on 1 July 2001, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 49(2)(b): amended, on 1 July 2001, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 49(2)(c): amended, on 1 July 2001, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 49(3): amended, on 1 July 2001, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 49(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 49(4): amended, on 1 July 2001, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 
 </details>
@@ -3044,6 +3045,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2018 (2018 No 27): [section 59](../2018/27-statutes-amendment-act-2018.md#DLM7227137)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Housing Corporation (Social Housing Reform) Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) (2016 No 4)
 
