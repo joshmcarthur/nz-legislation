@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Trustee Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 25 October 1956
 
@@ -582,11 +582,12 @@ the security shall be deemed to be an investment that could properly be made in 
 
 (1) Where any trust funds are invested and secured on any property, the trustee may release any part of the property from the security, whether part of the debt is repaid or not, if the unreleased part of the property would at the time be a proper security in all respects for the amount remaining unpaid.
 
-(2) Where trust funds are invested and secured on any land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), a subsequent purchaser of the released part of the property, or the District Land Registrar, shall not be concerned to inquire whether the requirements of subsection (1) were fulfilled.
+(2) Where trust funds are invested and secured on any land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), a subsequent purchaser of the released part of the property, or the Registrar-General of Land, shall not be concerned to inquire whether the requirements of subsection (1) were fulfilled.
 
 <details><summary>Amendment history</summary>
 
 - Section 13P: inserted, on 1 October 1988, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 13P(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -851,11 +852,12 @@ and for any of those purposes may enter into, give, execute, and do such agreeme
 
 (1) Where an instrument is made or executed in professed exercise of the power to sell, exchange, lease, or mortgage conferred by the instrument (if any) creating the trust or by this Act or any other Act, the title of the purchaser, transferee, lessee, or mortgagee shall not be impeachable except on the ground of fraud, or be affected on the ground that no case has arisen to authorise the sale, exchange, lease, or mortgage, or that the power was otherwise improperly or irregularly exercised; but any person damnified by an unauthorised or improper or irregular exercise of the power shall have his remedy in damages against the person exercising the power, and no purchaser, transferee, lessee, or mortgagee shall be concerned to see to the application of the money paid by him, or be responsible for the misapplication thereof.
 
-(2) Nothing in this section shall restrict the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(2) Nothing in this section shall restrict the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 <details><summary>Amendment history</summary>
 
 - Section 22: replaced, on 15 November 1968, by section 10(1) of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 22(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1619,7 +1621,7 @@ then, subject to the provisions of subsection (3), the trustee desirous of being
 
 (1) Where by a deed a new trustee is appointed to perform any trust, then—
 
-- (a) if the deed contains a declaration by the appointor to the effect that any estate or interest in any land that is subject to the trust and is not under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or excluded from the operation of this section by subsection (4) thereof or in any chattel so subject, or the right to recover or receive any debt or other thing in action so subject, shall vest in the persons who by virtue of the deed become or are the trustees for performing the trust, the deed shall operate, without any conveyance or assignment, to vest in those persons as joint tenants and for the purposes of the trust the estate or interest or right to which the declaration relates; and
+- (a) if the deed contains a declaration by the appointor to the effect that any estate or interest in any land that is subject to the trust and is not under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or excluded from the operation of this section by subsection (4) thereof or in any chattel so subject, or the right to recover or receive any debt or other thing in action so subject, shall vest in the persons who by virtue of the deed become or are the trustees for performing the trust, the deed shall operate, without any conveyance or assignment, to vest in those persons as joint tenants and for the purposes of the trust the estate or interest or right to which the declaration relates; and
 - (b) if the deed is made after the commencement of this Act and does not contain such a declaration, the deed shall, subject to any express provision to the contrary therein contained, operate as if it had contained such a declaration by the appointor extending to all the estates, interests, and rights with respect to which a declaration could have been made.
 
 (2) Where by a deed a retiring trustee is discharged under the statutory power without a new trustee being appointed, then—
@@ -1638,6 +1640,12 @@ then, subject to the provisions of subsection (3), the trustee desirous of being
 (5) For purposes of registration of the deed in any registry, the person or persons making the declaration expressly or impliedly shall be deemed the conveying party or parties, and the conveyance shall be deemed to be made by him or them under a power conferred by this Act.
 
 1908 No 200 s 80; Trustee Act 1925 s 40 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM305511"></a>
 
@@ -1875,9 +1883,15 @@ and thereupon the court may make a vesting order relating to the rights of those
 
 and shall in every other case have the same effect as if the trustee or other person or description or class of persons to whose rights or supposed rights the said provisions respectively relate had been an ascertained and existing person of full age and full mental capacity and had executed a conveyance or release to the effect intended by the order.
 
-(2) This section shall, as regards land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), be read and construed subject to [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act.
+(2) This section shall, as regards land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be read and construed subject to [section 89](../2017/30-land-transfer-act-2017.md#DLM6731230) of that Act.
 
 1908 No 200 ss 22, 43; Trustee Act 1925 s 49 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 57(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM305539"></a>
 
@@ -3047,6 +3061,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
