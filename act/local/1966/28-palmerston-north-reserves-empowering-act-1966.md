@@ -9,17 +9,17 @@ assent: "1966-10-20"
 
 # Palmerston North Reserves Empowering Act 1966
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/local/1966/28/en/2003-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/local/1966/28/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2003
+**Version as at:** 12 November 2018
 
 **Assent:** 21 October 1966
 
 **Commencement:** 21 October 1966
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 An Act to empower the Council of the City of Palmerston North to sell and manage lands vested in it under the [Palmerston North Reserves Act 1922](../1922/12-palmerston-north-reserves-act-1922.md#DLM42524)
 
@@ -94,7 +94,7 @@ The lands described in [Schedule 1](#DLM64392) and [Schedule 4](#DLM64604) are h
 
 (3) Public notice of the time and place of the meeting at which the resolution is to be submitted to the Council and of the purport of the resolution (including the name of and number in the road or some other easily identifiable description of the land) shall be given not less than 14 clear days before the date of the meeting.
 
-(4) Where any land vested in the Council is sold pursuant to subsection (1), the District Land Registrar shall, before registering the transfer of title to the land, be satisfied, by a certificate endorsed on the memorandum of transfer and signed by the principal administrative officer of the Council or by a solicitor of the High Court, that public notice complying with subsection (3) has been properly given.
+(4) Where any land vested in the Council is sold pursuant to subsection (1), the Registrar-General of Land shall, before registering the transfer of title to the land, be satisfied, by a certificate endorsed on the transfer instrument and signed by the principal administrative officer of the Council or by a solicitor of the High Court, that public notice complying with subsection (3) has been properly given.
 
 (5) No land shall be sold under this section for a price that is less than the capital value of the land, as determined by the Valuer-General under the Valuation of Land Act 1951 not earlier than 6 months before the date of the sale, except with the consent of the Minister of Local Government.
 
@@ -104,6 +104,7 @@ The lands described in [Schedule 1](#DLM64392) and [Schedule 4](#DLM64604) are h
 
 - Section 4A: inserted, on 23 July 1993, by section 2 of the Palmerston North Reserves Empowering Amendment Act 1993 (1993 No 5 (L)).
 - Section 4A(1A): inserted, on 20 May 2003, by [section 5(2)](../2003/2-palmerston-north-reserves-empowering-amendment-act-2003.md#DLM87747) of the Palmerston North Reserves Empowering Amendment Act 2003 (2003 No 2 (L)).
+- Section 4A(4): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 4A(6): amended, on 20 May 2003, by [section 5(1)](../2003/2-palmerston-north-reserves-empowering-amendment-act-2003.md#DLM87747) of the Palmerston North Reserves Empowering Amendment Act 2003 (2003 No 2 (L)).
 
 </details>
@@ -195,13 +196,18 @@ Subject to [section 8A](#DLM64378), where the fee simple of land is sold under t
 
 <a id="DLM64380"></a>
 
-#### 9 Certificates of title
+#### 9 Records of title
 
-The District Land Registrar for the Wellington Land Registration District shall, on application under seal of the Council and on the deposit with him of such plans and documents as he may require, without fee, register the Council as the proprietor of the land vested in the Council by this Act, or where no certificate of title for the land is in existence or where there is no duplicate of an existing certificate of title, on payment of the prescribed fee, issue a certificate of title for the land in the name of the Council. The said District Land Registrar is hereby empowered and directed to do all such other things as may be necessary to give effect.
+(1) The Registrar-General of Land, on the application of the Council along with the deposit of any plans and documents he or she may require, must,—
+
+- (a) if there is a record of title for land vested in the Council under this Act, without fee, update the record of title for the land; or
+- (b) if there is no record of title for land vested in the Council under this Act, on payment of the prescribed fee, create a record of title for the land.
+
+(2) The Registrar-General of Land is empowered and directed to do all such other things as may be necessary to give effect to subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 9: amended, on 5 September 1988, by section 2(3) of the Palmerston North Reserves Empowering Amendment Act 1988 (1988 No 2 (L)).
+- Section 9: replaced, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -239,7 +245,7 @@ The District Land Registrar for the Wellington Land Registration District shall,
 
 (1) Any rent payable under a lease of any of the land described in [Schedule 1](#DLM64392) which has been, is, or will be postponed under [section 11](#DLM64384) (together with any interest on it) shall on registration of the certificate specified in subsection (2) be a charge on the leasehold interest of the lessee in the land in respect of which the rent is payable.
 
-(2) Where the Council has postponed payment of any rent pursuant to this Act it may deposit in the office of the District Land Registrar for the Wellington Land Registration District a notice in form 1 of [Schedule 2](#DLM64395), signed by the Town Clerk, describing the land and stating that the land is subject to a charge on account of postponed rent, and the Registrar shall register that notice accordingly.
+(2) Where the Council has postponed payment of any rent pursuant to this Act it may deposit in the office of the Registrar-General of Land a notice in form 1 of [Schedule 2](#DLM64395), signed by the Town Clerk, describing the land and stating that the land is subject to a charge on account of postponed rent, and the Registrar shall register that notice accordingly.
 
 (3) The registration of one such notice shall be sufficient notification of a charge in respect of all rent on the property the payment of which has been or is postponed by the Council or that may be so postponed after such registration.
 
@@ -247,11 +253,13 @@ The District Land Registrar for the Wellington Land Registration District shall,
 
 (5) Where all the rent in respect of which a charge has been registered under this section (together with any interest on it) has been paid to the Council, the Town Clerk shall cause a release of the charge in form 2 of [Schedule 2](#DLM64395) to be registered.
 
-(6) Upon the deposit of that release with the District Land Registrar, the Registrar shall cause the release of the charge to be registered.
+(6) Upon the deposit of that release with the Registrar-General of Land, the Registrar shall cause the release of the charge to be registered.
 
 <details><summary>Amendment history</summary>
 
 - Section 12: inserted, on 5 September 1988, by section 3 of the Palmerston North Reserves Empowering Amendment Act 1988 (1988 No 2 (L)).
+- Section 12(2): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 12(6): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -339,15 +347,13 @@ Where any rent in respect of which a charge has been registered under this Act h
 
 ### 1 Notice of land charge for postponed rent
 
-**To** the District Land Registrar
-
-Wellington Land Registration District
+**To** the Registrar-General of Land
 
 Take notice that the leasehold interest in the land hereinafter described is subject to a charge on account of the total amount of rent from time to time payable to the Palmerston North City Council the payment of which has been postponed by the Council pursuant to section 11 of the Palmerston North Reserves Empowering Act 1966 (as added by section 3 of the Palmerston North Reserves Empowering Amendment Act 1988), and that you are hereby required to register the charge pursuant to section 12 of the former Act (as so added).
 
 ###### Description of land affected by charge
 
-Name of registered proprietor:
+Name of registered owner:
 
 Name of lessee:
 
@@ -357,7 +363,7 @@ Area:
 
 Description by reference to Section number, etc:
 
-Reference to certificate of title:
+Reference to record of title:
 
 Vol \[*number*\] fol \[*number*\]
 
@@ -365,21 +371,25 @@ Dated at: \[*place, date*\].
 
 Town Clerk:
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 1: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM64399"></a>
 
 ### 2 Release of registered land charge for postponed rent
 
 [s 12(5)](#DLM64386)
 
-**To** the District Land Registrar
-
-Wellington Land Registration District
+**To** the Registrar-General of Land
 
 I hereby certify that the land charge hereinafter referred to has been satisfied, and you are hereby required to register a release of the same accordingly.
 
 ###### Description of land affected and reference to charge
 
-Name of registered proprietor:
+Name of registered owner:
 
 Name of Lessee:
 
@@ -389,7 +399,7 @@ Area:
 
 Description by reference to Section number, etc:
 
-Reference to certificate of title:
+Reference to record of title:
 
 Vol \[*number*\] fol \[*number*\]
 
@@ -398,6 +408,12 @@ Vol \[*number*\] fol \[*number*\]
 Dated at: \[*place, date*\].
 
 Town Clerk:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM64601"></a>
 
@@ -436,50 +452,23 @@ Town Clerk:
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Palmerston North Reserves Empowering Act 1966. The reprint incorporates all the amendments to the Act as at 20 May 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Palmerston North Reserves Empowering Act 1966 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Palmerston North Reserves Empowering Amendment Act 2003](../2003/2-palmerston-north-reserves-empowering-amendment-act-2003.md#DLM87739) (2003 No 2 (L))
 
