@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 12 November 2018
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -1191,8 +1191,6 @@ This Act shall bind the Crown.
 
 **Crown land** means all land included within that term in the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), except lands held or occupied by any person under the Crown on deferred payment, occupation with right of purchase, perpetual lease, lease in perpetuity, renewable lease, or under any other kind of lease or licence, or for any other estate or interest
 
-**District Land Registrar** means the District Land Registrar of the District within which any land to be dealt with or affected is situated; and includes the Registrar of Deeds of that district
-
 **drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
 
 **Environment Court** means the Environment Court constituted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
@@ -1231,6 +1229,7 @@ and, unless repugnant to the context, includes all roads which have been or may 
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1) **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 43(1) **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 43(1) **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 43(1) **road** paragraph (c): amended, on 31 August 1990, by section 4 of the Transit New Zealand Amendment Act 1990 (1990 No 122).
@@ -1992,7 +1991,7 @@ Every bylaw in force in respect of any State highway on the commencement of this
 
 (3A) The Agency must be satisfied after such consultation that the request should be made.
 
-(4) The Minister shall cause a copy of every Order in Council made under subsection (1)(b), and of every plan referred to in it, to be deposited in the office of the District Land Registrar; and on receipt of it the District Land Registrar shall note the Order in Council upon the appropriate folio of the proper register.
+(4) The Minister must cause a copy of every Order in Council made under subsection (1)(b), and of every plan referred to in it, to be deposited in the office of the Registrar-General of Land; and on receipt of it the Registrar-General of Land must record the Order in Council against the relevant record of title.
 
 (5) Where any land affected by any Order in Council made under subsection (1)(b) is Maori land, the Minister shall cause a copy of that order to be deposited in the office of the Registrar of the Maori Land Court who shall record it in the records of the court.
 
@@ -2008,6 +2007,7 @@ Every bylaw in force in respect of any State highway on the commencement of this
 - Section 71(3)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 71(3A): inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 71(3A): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 71(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2512,34 +2512,27 @@ Subject to the provisions of this Part, the provisions of this Act and of every 
   - (iv) cancel or vary all or any of the conditions imposed under this section, or impose further conditions, or vary the location of any authorised crossing place:
 - (b) construct any road or service lane that it may be expedient to construct to give access, whether additional or not, to any land adjoining or near the limited access road.
 
-(2) Any notice given by the Agency under this section may be registered by the Agency under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) against every certificate of title, provisional register, or other instrument of title registered or lodged in the District Land Registrar's office that is affected by the notice by lodging with the District Land Registrar 2 copies of the notice.
+(2) Any notice given by the Agency under this section may be registered by the Agency under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) against every record of title affected by the notice by lodging the notice with the Registrar-General of Land.
 
-(3) Each copy of any notice given under this section shall identify the land to which it relates, including the certificate of title reference for the land affected by the notice.
+(3) Each copy of any notice given under this section shall identify the land to which it relates, including the record of title reference for the land affected by the notice.
 
-(4) On receipt of 2 copies of any notice issued under this section and the prescribed fee (if any), the District Land Registrar shall, if everything is in order,—
+(4) On receipt of any notice issued under this section and the prescribed fee (if any), the Registrar-General of Land must, if everything is in order, note the notice on every relevant record of title.
 
-- (a) sign and seal on both copies a statement of the time and date of receipt; and
-- (b) record and file one of the copies in his or her office, and endorse on both copies the record reference; and
-- (c) enter on every certificate of title, provisional register, or other instrument of title registered or lodged in his or her office that is affected by the notice, the fact of the notice; and
-- (d) return the remaining copy to the Agency.
+(5) The notation by the Registrar-General of Land on a record of title of the particulars of a notice is evidence of the existence of the notice but does not create any estate or interest under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(5) The entry by the District Land Registrar on a certificate of title, provisional register, or other instrument of title registered or lodged in his or her office of the particulars of a notice is evidence of the existence of the notice but does not create any estate or interest under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
-
-(6) Any notice entered by the District Land Registrar under subsection (4)(c) may be cancelled or varied upon production by the Agency of a notice of cancellation or notice of variation.
+(6) Any notice recorded by the Registrar-General of Land under subsection (4) may be cancelled or varied upon production by the Agency of a notice of cancellation or notice of variation.
 
 1981 No 35 [s 156](../1981/35-public-works-act-1981.md#DLM47728)
 
 <details><summary>Amendment history</summary>
 
 - Section 91(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 91(2): inserted, on 29 July 1995, by [section 11](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368093) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 91(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 91(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 91(3): inserted, on 29 July 1995, by [section 11](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368093) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 91(4): inserted, on 29 July 1995, by [section 11](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368093) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 91(4)(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 91(5): inserted, on 29 July 1995, by [section 11](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368093) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 91(6): inserted, on 29 July 1995, by [section 11](../1995/42-transit-new-zealand-amendment-act-1995.md#DLM368093) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 91(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 91(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 91(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 91(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 91(6): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2566,7 +2559,7 @@ Without restricting any provision of any other Act, it is hereby declared that a
 
 #### 93 Limited access road not a road for certain purposes
 
-(1) Where any person wishes to exercise any right involving the subdivision or use of land, and that right is conditional upon the land having a frontage or access to a road, or is in any other way conditional upon the existence of a road, for those purposes a limited access road which is a State highway shall be deemed not to be a road, except for such purpose, to such extent, and on such conditions, as may be notified from time to time to the territorial authority or, as the case may require, to the Registrar-General of Lands by the Agency.
+(1) Where any person wishes to exercise any right involving the subdivision or use of land, and that right is conditional upon the land having a frontage or access to a road, or is in any other way conditional upon the existence of a road, for those purposes a limited access road which is a State highway shall be deemed not to be a road, except for such purpose, to such extent, and on such conditions, as may be notified from time to time to the territorial authority or, as the case may require, to the Registrar-General of Land by the Agency.
 
 (2) Any person aggrieved at—
 
@@ -2581,6 +2574,7 @@ may object in writing to the Environment Court within 30 days after being notifi
 
 <details><summary>Amendment history</summary>
 
+- Section 93(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 93(1): amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 93(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 93(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -2601,7 +2595,7 @@ The following provisions shall apply in respect of the declaration under [sectio
   - (iv) the boundaries of all other types (if any) of legal access (whether rights of way, roadlines, private roads, or any other types whatever) connecting the road or part to any other parcel of land:
   - (v) the title references of every parcel of land to which subparagraph (iii) or subparagraph (iv) applies:
 - (b) every such declaration shall indicate where the plan is held and may be inspected:
-- (c) the Agency shall cause to be forwarded to the District Land Registrar a copy of the declaration as gazetted, together with a certificate signed by a duly authorised officer of the Agency, setting out by sufficient descriptions and title references every parcel of land that is affected by that limited access road, either by reason of the parcel of land adjoining the limited access road or by reason of the legal access of the parcel of land to any other road being lost or adversely affected as a result of the creation of the limited access road; and the District Land Registrar shall record it against the titles to all the parcels of land described in it:
+- (c) the Agency shall cause to be forwarded to the Registrar-General of Land a copy of the declaration as gazetted, together with a certificate signed by a duly authorised officer of the Agency, setting out by sufficient descriptions and title references every parcel of land that is affected by that limited access road, either by reason of the parcel of land adjoining the limited access road or by reason of the legal access of the parcel of land to any other road being lost or adversely affected as a result of the creation of the limited access road; and the Registrar-General of Land shall record it against the titles to all the parcels of land described in it:
 - (d) where any land affected by the declaration is Maori land the Agency shall cause to be deposited in the office of the Registrar of the Maori Land Court a copy of the declaration as gazetted, together with a certificate in the form and containing the details specified in paragraph (c), and the Registrar shall record the declaration and the certificate in the records of the court:
 - (e) the Agency shall cause a copy of the declaration and plan to be sent to every territorial authority in whose district the limited access road or part is situated:
 - (f) the Agency shall cause a copy of the declaration as published in the *Gazette* to be served on the owners and occupiers of all land which is affected by the declaration, so far as they can be ascertained.
@@ -2610,6 +2604,7 @@ The following provisions shall apply in respect of the declaration under [sectio
 
 <details><summary>Amendment history</summary>
 
+- Section 94(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 94(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 94(d): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 94(e): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -2619,20 +2614,20 @@ The following provisions shall apply in respect of the declaration under [sectio
 
 <a id="DLM175475"></a>
 
-#### 95 Certificate of land affected to be forwarded to District Land Registrar
+#### 95 Certificate of land affected to be forwarded to Registrar-General of Land
 
-(1) Where any land is purchased, set apart, or otherwise acquired for, or declared to be, a limited access road under [section 88(2)](#DLM175464), there shall be forwarded to the District Land Registrar a certificate by a duly authorised officer of the Agency that the land referred to in it by sufficient descriptions and title references comprises every parcel of land that is affected by that limited access road, either by reason of—
+(1) Where any land is purchased, set apart, or otherwise acquired for, or declared to be, a limited access road under [section 88(2)](#DLM175464), there shall be forwarded to the Registrar-General of Land a certificate by a duly authorised officer of the Agency that the land referred to in it by sufficient descriptions and title references comprises every parcel of land that is affected by that limited access road, either by reason of—
 
 - (a) the parcel of land adjoining the limited access road; or
 - (b) the legal access of the parcel of land to any other road being lost or adversely affected as a result of the creation of the limited access road—
 
-and the District Land Registrar shall record the certificate against the titles so specified.
+and the Registrar-General of Land shall record the certificate against the titles so specified.
 
-(2) Where any land to which subsection (1) applies is Maori land then the provisions of that subsection shall apply, in addition, as if the District Land Registrar were the Registrar of the Maori Land Court, who shall record the certificate in the records of that court.
+(2) Where any land to which subsection (1) applies is Maori land then the provisions of that subsection shall apply, in addition, as if the Registrar-General of Land were the Registrar of the Maori Land Court, who shall record the certificate in the records of that court.
 
 (3) Where the Agency revokes the status of limited access road from any State highway or part, it shall cause a copy of the *Gazette* notice, together with a certificate signed by a duly authorised officer of the Agency setting out by sufficient descriptions and title references all parcels of land affected by the revocation, to be forwarded to—
 
-- (a) the District Land Registrar, who shall record the certificate against the titles to all the parcels of land so described; and
+- (a) the Registrar-General of Land, who shall record the certificate against the titles to all the parcels of land so described; and
 - (b) the Registrar of the Maori Land Court, if any of the land affected is Maori land, who shall record the certificate in the records of the court; and
 - (c) every territorial authority in whose district the State highway or part is situated; and
 - (d) the owner and occupier of each parcel of land so described.
@@ -2641,8 +2636,12 @@ and the District Land Registrar shall record the certificate against the titles 
 
 <details><summary>Amendment history</summary>
 
+- Section 95 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 95(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 95(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 95(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 95(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 95(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3330,6 +3329,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 102](../2017/34-land-transport-amendment-act-2017.md#DLM6960910)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Statutes Repeal Act 2017 (2017 No 23): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/23-statutes-repeal-act-2017.md)
 
