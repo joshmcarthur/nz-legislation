@@ -10,9 +10,9 @@ gazetted: "2008-08-14"
 
 # Local Government (Auckland Regional Parks) Order 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/254/en/2014-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/254-local-government-auckland-regional-parks-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/254/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 May 2014
+**Version as at:** 12 November 2018
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Department of Internal Affairs.
 
-Pursuant to [section 139](../../../act/public/2002/84-local-government-act-2002.md#DLM172964) of the Local Government Act 2002, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Local Government (at the request of the Auckland Regional Council), makes the following order.
+Pursuant to [section 139](../../../act/public/2002/84-local-government-act-2002.md#DLM172964) of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Local Government (at the request of the Auckland Regional Council), makes the following order.
 
 **Order**
 
@@ -56,7 +56,7 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 
 [r 3](#DLM1472606)
 
-| **Computer freehold register or certificate of title reference** | **Area (ha)** | **Legal description** |
+| **Record of title** | **Area (ha)** | **Legal description** |
 | --- | --- | --- |
 | **Ambury Regional Park** |  |  |
 | NA257/104 | 0.6189 | Lot 24 DP 10685 |
@@ -493,6 +493,7 @@ The regional parks described in the [Schedule](#DLM1472607) are protected in per
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule: amended, on 22 May 2014, by [clause 4](../2014/135-local-government-auckland-regional-parks-amendment-order-2014.md#DLM6064407) of the Local Government (Auckland Regional Parks) Amendment Order 2014 (LI 2014/135).
 - Schedule: amended, on 22 May 2014, by [clause 5(1)](../2014/135-local-government-auckland-regional-parks-amendment-order-2014.md#DLM6064408) of the Local Government (Auckland Regional Parks) Amendment Order 2014 (LI 2014/135).
 - Schedule: amended, on 22 May 2014, by [clause 5(2)](../2014/135-local-government-auckland-regional-parks-amendment-order-2014.md#DLM6064408) of the Local Government (Auckland Regional Parks) Amendment Order 2014 (LI 2014/135).
@@ -527,6 +528,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Local Government (Auckland Regional Parks) Amendment Order 2014](../2014/135-local-government-auckland-regional-parks-amendment-order-2014.md#DLM6064400) (LI 2014/135)
 
