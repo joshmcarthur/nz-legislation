@@ -2,16 +2,16 @@
 title: "Trustee Companies Act 1967"
 work: "act/public/1967/35"
 number: "1967 No 35"
-assent: "1967-10-26"
+assent: "1967-10-25"
 ---
 
 <a id="DLM381179"></a>
 
 # Trustee Companies Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 12 November 2018
 
 **Assent:** 26 October 1967
 
@@ -136,11 +136,17 @@ Every trustee company shall be deemed to be—
 
 (4) Where any interest in any estate which was vested in a syndic on behalf of a trustee company acting as administrator under letters of administration of a deceased person became, by virtue of [section 3](../1945/40-statutes-amendment-act-1945.md#DLM239106) of the Statutes Amendment Act 1945, vested in the trustee company, the syndic shall be kept indemnified by the company in respect of that interest.
 
-(5) All securities registered or subscribed in the name of a syndic on behalf of a trustee company or any estate or interest in land registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in the name of a syndic shall be transferred by the syndic to the trustee company or as it directs.
+(5) All securities registered or subscribed in the name of a syndic on behalf of a trustee company or any estate or interest in land registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of a syndic shall be transferred by the syndic to the trustee company or as it directs.
 
 (6) This section shall have effect whether the testator or the intestate died before or after the commencement of this Act, and no such vesting or transfer as aforesaid shall operate or be deemed to have operated as a breach of any covenant or condition against alienation or give or be deemed to have given rise to forfeiture.
 
 1952 No 56 s 42; 1958 No 55 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 4(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM381444"></a>
 
@@ -499,19 +505,22 @@ Notice shall be taken judicially without further proof of—
 
 #### 24 Trustee company may evidence and register dealings in land when acting in different capacities
 
-(1) Notwithstanding anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or any rule of law or other enactment to the contrary, it shall be lawful for any trustee company, in any case where it is registered as the proprietor of any estate or share or interest in land by virtue of its appointment or status as administrator or trustee under this Act or under any other Act or under any will or deed or order or instrument, or in any case where it is otherwise so registered as proprietor, to transfer, assign, convey, mortgage, or lease the estate, share, or interest or any part thereof, or to grant easements in respect of the same, to itself in any other capacity, and to enter into covenants and agreements in respect of any such transaction with itself in the one capacity so as to bind itself in the other capacity as fully and effectually in all respects as if it were a separate person in each capacity, and every such covenant and agreement shall be binding upon or (as the case may be) operative in favour of any assignee of the trustee company taking from it in any such capacity.
+(1) Notwithstanding anything in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) or any rule of law or other enactment to the contrary, it shall be lawful for any trustee company, in any case where it is registered as the proprietor of any estate or share or interest in land by virtue of its appointment or status as administrator or trustee under this Act or under any other Act or under any will or deed or order or instrument, or in any case where it is otherwise so registered as proprietor, to transfer, assign, convey, mortgage, or lease the estate, share, or interest or any part thereof, or to grant easements in respect of the same, to itself in any other capacity, and to enter into covenants and agreements in respect of any such transaction with itself in the one capacity so as to bind itself in the other capacity as fully and effectually in all respects as if it were a separate person in each capacity, and every such covenant and agreement shall be binding upon or (as the case may be) operative in favour of any assignee of the trustee company taking from it in any such capacity.
 
 (2) In this section the term **trustee** shall be deemed to include a trustee company in its own corporate capacity, whether as trustee of funds comprised in a Group Investment Fund and the various investments of any such Fund or otherwise howsoever.
 
-(3) For the purposes of [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 no instrument shall constitute notice of a trust by reason only of its being made by a trustee company in favour of itself.
+(3) For the purposes of [section 153](../2017/30-land-transfer-act-2017.md#DLM6731333) of the Land Transfer Act 2017 no instrument shall constitute notice of a trust by reason only of its being made by a trustee company in favour of itself.
 
-(4) Upon any such transfer, assignment, conveyance, mortgage, lease, or grant being registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), no person thereafter having dealings in respect of the estate, share, or interest or in respect of the transfer, assignment, conveyance, mortgage, lease, or grant shall be affected by any notice of trust contained in or evidenced by the transfer, assignment, conveyance, mortgage, lease, or grant, nor shall any person be concerned to see or inquire whether the trustee company possessed lawful authority to enter into the transaction.
+(4) Upon any such transfer, assignment, conveyance, mortgage, lease, or grant being registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), no person thereafter having dealings in respect of the estate, share, or interest or in respect of the transfer, assignment, conveyance, mortgage, lease, or grant shall be affected by any notice of trust contained in or evidenced by the transfer, assignment, conveyance, mortgage, lease, or grant, nor shall any person be concerned to see or inquire whether the trustee company possessed lawful authority to enter into the transaction.
 
 1957 No 36 s 127
 
 <details><summary>Amendment history</summary>
 
+- Section 24(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 24(1): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 24(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 24(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -906,7 +915,7 @@ In determining the value of the property of any person that is situated in New Z
 
 (1A) In any case where a trustee company is acting jointly with another person in any of the capacities mentioned in subsection (1), a certificate issued in accordance with the provisions of that subsection by the company under the seal of the company or of a local or special Board of Directors of the company shall, notwithstanding any enactment or law to the contrary, be accepted by all courts, officers, and persons, whether acting under any Act or not, as sufficient evidence of the facts set out and authorised to be set out therein, and of the appointment of the trustee company and that other person, and of their right to administer or act, without any other proof whatsoever. It shall not be necessary for the certificate to be executed by any person with whom the trustee company is acting. References in subsection (2) to a trustee company shall be deemed to include references to a trustee company and any person or persons with whom the trustee company is acting.
 
-(2) In every case where a trustee company acquires title by operation of law in respect of any estate or interest in any land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or of any mining privilege under the Mining Act 1926, or of any shares, stock, or property in any bank, company, body, or association, an appropriate certificate under this section shall be sufficient evidence that the company has so acquired the title; and no District Land Registrar, or Mining Registrar, or bank, or company, or body, or association to which any such certificate is produced shall be concerned to inquire concerning the trusts on which the trustee company holds any such land or mining privilege or shares or stock or property or as to its authority to transfer or deal with it. In the case of land under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the certificate shall be equivalent for registration purposes to the probate, order to administer, election to administer, trust instrument, order, power of attorney, or other document or authority under which the trustee company is acting, and it shall not be necessary to register the probate, order to administer, trust instrument, order, power of attorney, or other document or authority.
+(2) In every case where a trustee company acquires title by operation of law in respect of any estate or interest in any land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), or of any mining privilege under the Mining Act 1926, or of any shares, stock, or property in any bank, company, body, or association, an appropriate certificate under this section shall be sufficient evidence that the company has so acquired the title; and no Registrar-General of Land, or Mining Registrar, or bank, or company, or body, or association to which any such certificate is produced shall be concerned to inquire concerning the trusts on which the trustee company holds any such land or mining privilege or shares or stock or property or as to its authority to transfer or deal with it. In the case of land under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the certificate shall be equivalent for registration purposes to the probate, order to administer, election to administer, trust instrument, order, power of attorney, or other document or authority under which the trustee company is acting, and it shall not be necessary to register the probate, order to administer, trust instrument, order, power of attorney, or other document or authority.
 
 (3) A statement of the purport of any trust instrument, order, power of attorney, or other document or authority in any assurance, certificate, or instrument by a trustee company under the seal of the company or of a local or special Board of Directors of the company shall be sufficient evidence thereof, and no one shall be concerned to inquire beyond that statement.
 
@@ -916,6 +925,7 @@ In determining the value of the property of any person that is situated in New Z
 
 - Section 42(1): amended, on 13 December 1968, by section 4(1) of the Trustee Companies Amendment Act 1968 (1968 No 111).
 - Section 42(1A): inserted, on 13 December 1968, by section 4(2) of the Trustee Companies Amendment Act 1968 (1968 No 111).
+- Section 42(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1196,11 +1206,15 @@ Date:
 
 see section 2
 
+<a id="LMS127333"></a>
+
 #### 1 Title
 
 (1) This Act is the [Trustee Companies Amendment Act 2002](../2002/48-trustee-companies-amendment-act-2002.md#DLM164218).
 
 (2) In this Act, the Trustee Companies Act 1967 is called “the principal Act”.
+
+<a id="LMS127334"></a>
 
 #### 2 Commencement
 
@@ -1210,9 +1224,11 @@ see section 2
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): section 5 brought into force, on 1 July 2003, by the [Trustee Companies Amendment Act Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/120-trustee-companies-amendment-act-commencement-order-2003.md#DLM191066) (SR 2003/120).
+- Section 2(2): section 5 brought into force, on 1 July 2003, by [clause 2](../../../secondary-legislation/pco-drafted/2003/120-trustee-companies-amendment-act-commencement-order-2003.md#DLM191071) of the Trustee Companies Amendment Act Commencement Order 2003 (SR 2003/120).
 
 </details>
+
+<a id="LMS127337"></a>
 
 #### 5 New sections 32 and 32A substituted
 
@@ -1244,6 +1260,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
