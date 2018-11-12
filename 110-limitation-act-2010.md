@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Limitation Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 7 September 2010
 
@@ -332,7 +332,7 @@ For a claim for defamation, “6 years” in [section 11(1)](#DLM2033200) and �
 - (e) a claim in respect of a beneficiary's discretionary interest in a trust—the date on which the beneficiary first becomes entitled to trust income or property because of the trustees' discretion being exercised in the beneficiary's favour:
 - (f) a claim to, or for a share or interest in, the personal estate (whether under a will or on an intestacy) of an individual who has died—the date on which the right to receive the share or interest accrued:
 - (g) a claim for cancellation of an irregular transaction and for an order under [section 207](../2006/55-insolvency-act-2006.md#DLM386968) of the Insolvency Act 2006—the date on which the assignee of the bankrupt, or appointee of the estate of the deceased debtor, was appointed:
-- (h) a claim under [section 213](../2006/55-insolvency-act-2006.md#DLM386967) of the Insolvency Act 2006—the date on which the assignee of the bankrupt was appointed:
+- (h) a claim under [section 213](../2006/55-insolvency-act-2006.md#DLM386979) of the Insolvency Act 2006—the date on which the assignee of the bankrupt was appointed:
 - (i) a claim under [section 301](../1993/105-companies-act-1993.md#DLM322323) of the Companies Act 1993—the date on which the liquidator of the company or overseas company was appointed:
 - (j) a claim under [section 54](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144984) of the Corporations (Investigation and Management) Act 1989 or [section 138](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201294) of the Reserve Bank of New Zealand Act 1989—the date on which the corporation or bank was declared to be subject to statutory management.
 
@@ -398,13 +398,20 @@ In determining whether to make an order under [section 17](#DLM2033211), the spe
 
 #### 19 How Act applies to land
 
-(1) This Act applies to land, including Crown land, land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and land registered under the Deeds Registration Act 1908.
+(1) This Act applies to land, including Crown land, land subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and land registered under the Deeds Registration Act 1908.
 
 (2) However, no provision in [Parts 2](#DLM2033199) and [3](#DLM2033212), except [section 28](#DLM2033226), applies to Maori customary land.
 
-(3) In the event of any inconsistency between this Act and the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or, as the case may be, [section 51](../1981/35-public-works-act-1981.md#DLM46306) of the Public Works Act 1981, that Act or section prevails.
+(3) In the event of any inconsistency between this Act and the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585), the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or, as the case may be, [section 51](../1981/35-public-works-act-1981.md#DLM46306) of the Public Works Act 1981, that Act or section prevails.
 
 1950 No 65 [s 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 19(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM2033215"></a>
 
@@ -487,7 +494,7 @@ Nothing in this Act affects any property or title in, right to, or ownership of,
 
 (1) This section applies to a mortgage of land—
 
-- (a) only if none of that land is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+- (a) only if none of that land is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and
 - (b) only if, and after, the mortgagee has been in possession of all or any of that land for 12 years.
 
 (2) After the mortgage has become one to which this section applies, no court or tribunal may grant relief in respect of a claim—
@@ -498,6 +505,12 @@ Nothing in this Act affects any property or title in, right to, or ownership of,
 (3) This section overrides anything to the contrary in [section 97](../2007/91-property-law-act-2007.md#DLM969267) of the Property Law Act 2007 or in any other enactment.
 
 1950 No 65 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM2033224"></a>
 
@@ -751,7 +764,7 @@ For the purposes of this Act, no person is deemed to have been in possession of 
 
 (2) Limitation enactments apply to claims made in arbitrations as they apply to claims made in a civil proceeding commenced in a specified court or tribunal.
 
-(3) An arbitration must, for the purposes of a limitation enactment, be treated as being commenced in the same manner as provided in [Article 21](../1996/99-arbitration-act-1996.md#DLM405711) of Schedule 1 of the Arbitration Act 1996.
+(3) An arbitration must, for the purposes of a limitation enactment, be treated as being commenced in the same manner as provided in Article 21 of Schedule 1 of the Arbitration Act 1996.
 
 (4) If the High Court orders that an award be set aside, it may also order that the period between the commencement of the arbitration and the date of the setting aside order must be excluded in computing the time prescribed by a limitation enactment for the commencement of civil proceedings (including arbitration) with respect to the dispute referred.
 
@@ -1458,6 +1471,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
