@@ -10,9 +10,9 @@ gazetted: "2003-07-03"
 
 # Resource Management (Forms, Fees, and Procedure) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2017-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2017
+**Version as at:** 12 November 2018
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [section 360(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the Resource Management Act 1991, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 360(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -204,7 +204,7 @@ In the following table, the forms listed in column 1 must generally be followed 
 | [9B](#DLM7476842) | [87BA](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471366) | Written notice of deemed permitted boundary activity |
 | [9C](#DLM7476849) | [87BB](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471367) | Written notice of deemed permitted marginal or temporary activity |
 | [10](#DLM195882) | [127](../../../act/public/1991/69-resource-management-act-1991.md#DLM235220), [145](../../../act/public/1991/69-resource-management-act-1991.md#DLM235409) | Application for change or cancellation of resource consent condition |
-| [11](#DLM195885) | [136(2)(b)(ii)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [(4)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [137(3)(b), (5)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235268) | Application for transfer of water permit or discharge permit |
+| [11](#DLM195885) | [136(2)(b)(ii), (4)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [137(3)(b), (5)(a)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235268) | Application for transfer of water permit or discharge permit |
 | [12](#DLM195888) | [95A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416409), [95C](../../../act/public/1991/69-resource-management-act-1991.md#DLM2416411) | Public notice of application concerning resource consent or esplanade strip |
 | [12](#DLM195888) | [127](../../../act/public/1991/69-resource-management-act-1991.md#DLM235220) | Public notice of application for change or cancellation of resource consent condition |
 | [12](#DLM195888) | [136(4)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235265), [137(5)(c)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235268) | Public notice of application for transfer of water permit or discharge permit |
@@ -1020,7 +1020,7 @@ An amendment made by the [Resource Management (Forms, Fees, and Procedure) Amend
 
 (1) This clause applies to a proposed policy statement or plan, change, or variation that, immediately before the commencement of a relevant amendment made by the amendment regulations,—
 
-- (a) has been publicly notified under [clause 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM240691) or [26(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM241530) of Schedule 1 of the Act; but
+- (a) has been publicly notified under [clause 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM241213) or [26(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM241530) of Schedule 1 of the Act; but
 - (b) has not proceeded to the stage at which no further appeal is possible.
 
 (2) The proposed policy statement, plan, change, or variation must be determined as if the amendments made by the amendment regulations had not been made.
@@ -2023,7 +2023,7 @@ Contact person: \[*name and designation, if applicable*\]
 
 ###### Note to appellant
 
-Your right to appeal is limited by [clauses 92](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239727) and [93](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239728) of Schedule 1 of the Act and the trade competition provisions in [Part 11A](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239728) of the Act.
+Your right to appeal is limited by [clauses 92](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239727) and [93](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239728) of Schedule 1 of the Act and the trade competition provisions in [Part 11A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421544) of the Act.
 
 You may appeal only if—
 
@@ -3250,7 +3250,7 @@ The decision was made by \[*name of consent authority or, in relation to a certi
 
 I have a right to appeal this decision under [section 120](../../../act/public/1991/69-resource-management-act-1991.md#DLM234891) of the Resource Management Act 1991. The decision to which this appeal relates is not one of those activities excluded by section 120(1A) or (1B) of that Act.
 
-I am/am not\* a trade competitor for the purposes of [section 308D](../../../act/public/1991/69-resource-management-act-1991.md#DLM238503) of the Resource Management Act 1991.
+I am/am not\* a trade competitor for the purposes of [section 308D](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421551) of the Resource Management Act 1991.
 
 |  |
 | --- |
@@ -4704,11 +4704,17 @@ Please note that your submission (or part of your submission) may be struck out 
 
 ###### Schedule A
 
-\[*Give a full description of the land owned by the Grantor, including the lot and deposited plan, certificate of title reference(s), and any encumbrances.*\]
+\[*Give a full description of the land owned by the Grantor, including the lot and deposited plan, record of title reference(s), and any encumbrances.*\]
 
 ###### Schedule B
 
-\[*State the width in metres of the strip and refer to plan (if any) depicting the strip annexed to this instrument or deposited in the Land Registry Office.*\]
+\[*State the width in metres of the strip and refer to plan (if any) depicting the strip annexed to this instrument or deposited by the Registrar-General of Land.*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 31: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3400740"></a>
 
@@ -4867,11 +4873,17 @@ Contact person: \[*name (and designation, if applicable)*\]
 
 ###### Schedule A
 
-\[*Give a full description of the land owned by the Grantor over which the strip applies, including the portion of the land affected by the easement, by reference to the plan defining it, the lot and deposited plan, certificate of title reference(s), and any encumbrances.*\]
+\[*Give a full description of the land owned by the Grantor over which the strip applies, including the portion of the land affected by the easement, by reference to the plan defining it, the lot and deposited plan, record of title reference(s), and any encumbrances.*\]
 
 ###### Schedule B
 
-\[*State the width in metres of the easement and refer to plan (if any) depicting the easement annexed to this instrument or deposited in the Land Registry Office.*\]
+\[*State the width in metres of the easement and refer to plan (if any) depicting the easement annexed to this instrument or deposited with the Registrar-General of Land.*\]
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 32: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM196460"></a>
 
@@ -6059,6 +6071,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399100) (LI 2017/231)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
 
