@@ -9,17 +9,17 @@ assent: "1996-09-02"
 
 # Auckland War Memorial Museum Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/local/1996/4/en/2010-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1996/4-auckland-war-memorial-museum-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/local/1996/4/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2010
+**Version as at:** 12 November 2018
 
 **Assent:** 2 September 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 An Act to provide for the maintenance, management, development, ownership, and funding of the Auckland War Memorial Museum and its contents
 
@@ -628,7 +628,7 @@ The Auckland Council must include in its annual report prepared under section 98
 
 #### 30 Registers
 
-(1) No Registrar of Deeds or District Land Registrar or other person charged with the keeping of any books or registers is obliged solely by reason of this Act to change the name of the Board in those books or registers or in any document.
+(1) The Registrar-General of Land, the Registrar of Deeds, or any other person charged with the keeping of any books or registers is not obliged solely by reason of this Act to change the name of the Board in those books or registers or in any document.
 
 (2) The presentation to any such Registrar or person of any instrument, whether or not comprising an instrument of transfer by the Board,—
 
@@ -638,9 +638,16 @@ The Auckland Council must include in its annual report prepared under section 98
 
 shall be, in the absence of proof to the contrary, sufficient evidence that the name of the Board has been changed or that the property, rights, or appointments referred to in that instrument is or are vested in the Board.
 
-(3) Except as provided in this section, nothing in this Act derogates from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) Except as provided in this section, nothing in this Act derogates from the provisions of the [Land Transfer Act 2017](../../public/2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (4) The Registrar of a register relating to property or rights which is transferable only in books kept by a company or in a manner directed by or under an Act shall, on written application under the seal of the Board, register the Board in its new name as the holder of that property or right.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(1): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 30(3): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM83637"></a>
 
@@ -689,13 +696,21 @@ Between the coming into force of this Act and the establishment day, the Council
 
 see section 2
 
+<a id="LMS110643"></a>
+
 #### 1 Title
 
-This Act is the Local Government (Rating) Act 2002.
+This Act is the [Local Government (Rating) Act 2002](../../public/2002/6-local-government-rating-act-2002.md#DLM131393).
+
+<a id="LMS110646"></a>
 
 ## Part 1 Preliminary and key provisions
 
+<a id="LMS110645"></a>
+
 ### Subpart 1 Preliminary provisions
+
+<a id="LMS110644"></a>
 
 #### 2 Commencement
 
@@ -715,11 +730,17 @@ This Act is the Local Government (Rating) Act 2002.
 
 (4) The rest of this Act comes into force on 1 July 2003.
 
+<a id="LMS110650"></a>
+
 ## Part 5 Replacement of rates and miscellaneous matters
+
+<a id="LMS110649"></a>
 
 ### Subpart 2 Miscellaneous matters
 
 ### Amendments, savings, repeals of other enactments, and transitional provisions
+
+<a id="LMS110648"></a>
 
 #### 137 Amendments to other enactments
 
@@ -727,50 +748,23 @@ This Act is the Local Government (Rating) Act 2002.
 
 (2) However, those Acts and regulations continue in force as if they had not been amended to the extent necessary for the levying and collection of rates made or levied for the financial year ending on 30 June 2003 or a previous financial year.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Auckland War Memorial Museum Act 1996. The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Auckland War Memorial Museum Act 1996 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
