@@ -9,11 +9,17 @@ assent: "2016-04-13"
 
 # Christian Churches New Zealand Property Trust Board Empowering Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/private/2016/1/en/2016-04-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/private/2016/1/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 **Assent:** 13 April 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 <a id="DLM6547207"></a>
 
@@ -59,7 +65,13 @@ In this Act, unless the context otherwise requires,—
 - (b) includes—
   - (i) every type of estate and interest in property; and
   - (ii) money; and
-  - (iii) all land registered in the name of the old board under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+  - (iii) all land registered in the name of the old board under the [Land Transfer Act 2017](../../public/2017/30-land-transfer-act-2017.md#DLM6731002).
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **property** paragraph (b)(iii): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM6547220"></a>
 
@@ -133,18 +145,20 @@ The [Associated Churches of Christ Church Property Act 1929](https://github.com/
 
 [Associated Churches of Christ Church Property Act 1929](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1929/3-associated-churches-of-christ-church-property-act-1929.md)
 
-**Legislative history**
+**Reprints notes**
 
-2015-07-28 Introduction (Bill 52–1)
+### 1 General
 
-2015-08-12 First reading and referral to Government Administration Committee
+This is a reprint of the Christian Churches New Zealand Property Trust Board Empowering Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-12-10 Reported from Government Administration Committee
+### 2 Legal status
 
-2016-03-02 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-03-16 Committee of the whole House
+### 3 Editorial and format changes
 
-2016-04-06 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-04-13 Royal assent
+### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
