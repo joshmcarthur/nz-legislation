@@ -9,17 +9,17 @@ assent: "1989-09-25"
 
 # Maori Affairs Restructuring Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 12 November 2018
 
 **Assent:** 25 September 1989
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -216,11 +216,12 @@ This Act binds the Crown.
 
 shall, in the absence of proof to the contrary, be sufficient evidence that the property is vested in the Agency or General Manager.
 
-(2) Except as provided in subsection (1), nothing in this Act shall derogate from the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(2) Except as provided in subsection (1), nothing in this Act shall derogate from the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 <details><summary>Amendment history</summary>
 
 - Section 13A: inserted, on 20 June 1991, by section 2 of the Maori Affairs Restructuring Amendment Act 1991 (1991 No 42).
+- Section 13A(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -342,13 +343,14 @@ While any land that is for the time being subject to this Part is not in the occ
 
 (1) With the consent of the Minister of Lands, granted upon such terms and conditions as that Minister thinks fit, the chief executive may declare any Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) to be subject to this Part.
 
-(2) Where pursuant to this section any Crown land has been declared to be subject to this Part, the District Land Registrar shall, at the request of the chief executive, issue in the name of Her Majesty a certificate of title for an estate in fee simple in the land.
+(2) Where pursuant to this section any Crown land has been declared to be subject to this Part, the Registrar-General of Land shall, at the request of the chief executive, issue in the name of Her Majesty a certificate of title for an estate in fee simple in the land.
 
 (3) Notwithstanding any Act or rule of law to the contrary, the fee simple estate in the land shall not be merged in any other interest possessed by Her Majesty, but shall enure as a separate estate available for the purposes of this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 20(1): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 20(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 20(2): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
 </details>
@@ -369,10 +371,11 @@ The chief executive may at any time by notice in the *Gazette* declare that any 
 
 #### 22 Notices may be registered against title
 
-Any notice declaring any land to be subject to this Part, or declaring that any land has ceased to be subject to this Part, shall be registered by the District Land Registrar, without payment of any fee, against the title to the land affected by the notice, on receipt by the District Land Registrar of a copy of the *Gazette* in which the notice is published, or of a certified copy of the notice under the hand of the chief executive.
+Any notice declaring any land to be subject to this Part, or declaring that any land has ceased to be subject to this Part, shall be registered by the Registrar-General of Land, without payment of any fee, against the title to the land affected by the notice, on receipt by the Registrar-General of Land of a copy of the *Gazette* in which the notice is published, or of a certified copy of the notice under the hand of the chief executive.
 
 <details><summary>Amendment history</summary>
 
+- Section 22: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 22: amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
 </details>
@@ -595,7 +598,13 @@ Every lease under this Part shall be granted to a Maori or to 2 or more Maori un
 
 #### 33 Leases may be registered against land without production of title
 
-Every lease granted under this Part in respect of land that is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) may be registered in the same manner as if it had been lawfully granted by the legal owner of the land demised, and for the purposes of registration it shall not be necessary to produce the certificate or certificates of title.
+Every lease granted under this Part in respect of land that is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) may be registered in the same manner as if it had been lawfully granted by the legal owner of the land demised.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM170493"></a>
 
@@ -795,7 +804,7 @@ Notwithstanding anything in the foregoing provisions of this Part or in any leas
 
 (4) If the money available is insufficient to pay the lessee the full amount of the compensation to which the lessee is entitled, the deficiency shall be paid as an advance out of public money appropriated by Parliament or money otherwise available for the purposes of this Part, and the land in respect of which any such advance is made shall be charged with the payment of the amount so advanced, together with interest at a rate to be fixed by the Minister of Finance. Where the land so charged is comprised in 2 or more separate titles, the court, on the application of the chief executive, shall apportion the charge between the lands comprised in the several titles or may exclude from the charge the area or areas comprised in any of those titles.
 
-(5) In respect of any charge imposed under this section, the chief executive may execute a memorial of charge against the land affected, and any such memorial of charge may be registered against the title to the land by the District Land Registrar or the Registrar of Deeds, as the case may be, of the land registration district in which the land is situated; and when so registered the memorial of charge shall have the same force and effect as if it were a valid mortgage to Her Majesty of all the land described in it to secure the repayment of the principal money and the payment of interest; and the power of sale and all other powers implied by the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) in mortgages over land shall be implied in the memorial.
+(5) In respect of any charge imposed under this section, the chief executive may execute a memorial of charge against the land affected, and any such memorial of charge may be registered against the title to the land by the Registrar-General of Land or the Registrar of Deeds, as the case may be; and when so registered the memorial of charge shall have the same force and effect as if it were a valid mortgage to Her Majesty of all the land described in it to secure the repayment of the principal money and the payment of interest; and the power of sale and all other powers implied by the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) in mortgages over land shall be implied in the memorial.
 
 (6) The principal money secured under any such memorial of charge shall be due upon a date to be specified in it in that behalf. Interest at the rate fixed in accordance with subsection (4) shall be payable on the dates to be specified in the memorial.
 
@@ -810,6 +819,7 @@ Notwithstanding anything in the foregoing provisions of this Part or in any leas
 - Section 43(3): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 43(3): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 43(4): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 43(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 43(5): amended, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 43(5): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
@@ -1029,13 +1039,14 @@ The rent received in respect of any Crown land that is subject to this Part shal
 
 (1) Subject to any regulations made for the purposes of this Part, the court may at any time, on the application of the chief executive but not otherwise, vary or revoke any order made under [section 53](#DLM170644) or [section 54](#DLM170646).
 
-(2) Any charge imposed in respect of any land by or pursuant to either of those sections may be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), as the case may require.
+(2) Any charge imposed in respect of any land by or pursuant to either of those sections may be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), as the case may require.
 
 (3) A certificate given on behalf of the chief executive that the amount secured by any such charge has been paid or otherwise satisfied in whole or in part shall be accepted as sufficient evidence of the satisfaction or discharge, and may be registered in the same manner as the charge.
 
 <details><summary>Amendment history</summary>
 
 - Section 55(1): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 55(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 55(3): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
 </details>
@@ -1167,7 +1178,7 @@ Without prejudice to any provision of this Part, the chief executive may from ti
 
 (3) Where any land or interest in land has been acquired by the chief executive pursuant to this section, the estate or interest in the land so acquired shall not merge or be deemed to have merged in any other interest possessed by Her Majesty in that land, notwithstanding anything to the contrary in any other Act or in any rule of law, but shall enure as a separate estate or interest.
 
-(4) On the production of a certificate given by or on behalf of the chief executive that any land or interest in land has been acquired by the chief executive pursuant to this section, the District Land Registrar shall endorse on the certificate of title or other relevant instrument of title a memorial that the land has been acquired pursuant to this Part, and may, on production of a further certificate, cancel the memorial as to the whole or any part of that land or interest.
+(4) On the production of a certificate given by or on behalf of the chief executive that any land or interest in land has been acquired by the chief executive pursuant to this section, the Registrar-General of Land must record on the record of title a memorial that the land has been acquired pursuant to this Part, and may, on production of a further certificate, cancel the memorial as to the whole or any part of that land or interest.
 
 <details><summary>Amendment history</summary>
 
@@ -1175,6 +1186,7 @@ Without prejudice to any provision of this Part, the chief executive may from ti
 - Section 62(1): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 62(2): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 62(3): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 62(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 62(4): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
 </details>
@@ -1203,13 +1215,14 @@ Without prejudice to any provision of this Part, the chief executive may from ti
 
 (2) Instead of making a vesting order under this section, the court, if it thinks it convenient to do so, may amend any existing instrument of title so as to include the land to be vested. Any land included pursuant to this subsection in an existing instrument of title shall have the same status, as General land or Maori freehold land, as the land originally comprised in the instrument.
 
-(3) The District Land Registrar is hereby authorised to make all such alterations and amendments in the register and to issue such new certificates of title as may be necessary to give effect to any order made by the court under this section.
+(3) The Registrar-General of Land is hereby authorised to make all such alterations and amendments in the register and to issue such new records of title as may be necessary to give effect to any order made by the court under this section.
 
 (4) To facilitate the disposal of any land or interest in land acquired by the chief executive under [section 62](#DLM170665), the court shall have and, on the application of the chief executive, may exercise the jurisdiction given by the foregoing subsections of this section as if the land or interest had been acquired under [section 63](#DLM170667) on behalf of the persons in whom the land or interest is to be vested.
 
 <details><summary>Amendment history</summary>
 
 - Section 64(1): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 64(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 64(4): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
 </details>
@@ -1651,9 +1664,9 @@ the chief executive may from time to time authorise the making of advances out o
 
 #### 86A Provisional registration of mortgages to Crown or State Loan Department
 
-(1) This section shall apply in any case where a memorandum of mortgage to Her Majesty or to a State Loan Department affecting any area of Maori freehold land, or a memorandum of lease or other disposition of any such land, cannot be immediately registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) by reason of the fact that any order of the court constituting the title to that land has not been so registered.
+(1) This section shall apply in any case where a memorandum of mortgage to Her Majesty or to a State Loan Department affecting any area of Maori freehold land, or a memorandum of lease or other disposition of any such land, cannot be immediately registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) by reason of the fact that any order of the court constituting the title to that land has not been so registered.
 
-(2) In any case to which this section applies, the Registrar of the court, on request made by or on behalf of the mortgagee, shall forward to the District Land Registrar of the district in which the land is situated a certificate under his or her hand setting forth with respect to the land the following particulars:
+(2) In any case to which this section applies, the Registrar of the court, on request made by or on behalf of the mortgagee, shall forward to the Registrar-General of Land a certificate under his or her hand setting forth with respect to the land the following particulars:
 
 - (a) the kind or order constituting the title to the land to which the mortgage relates:
 - (b) the date of the order:
@@ -1661,20 +1674,20 @@ the chief executive may from time to time authorise the making of advances out o
 - (d) the area or approximate area of the land as appearing in the order:
 - (e) the name or names of the person entitled under the order, and, if more than 1, their several shares or interests in the land.
 
-(3) On receipt of any such certificate, the District Land Registrar shall proceed to register the same in accordance with the following provisions of this section.
+(3) On receipt of any such certificate, the Registrar-General of Land must register the certificate in accordance with the following provisions of this section.
 
-(4) If the title to the land affected by the order referred to in the certificate is registered or provisionally registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar shall register the certificate against the title in the register or the provisional register, as the case may be.
+(4) If the title to the land affected by the order referred to in the certificate is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must register the certificate against the record of title for the land.
 
-(5) If the title to the land is not so registered or provisionally registered, the District Land Registrar shall embody the certificate in the provisional register as a separate folium, and, except as otherwise provided in this section, all the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) as to provisional registration shall apply accordingly.
+(5) If the title to the land is not registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must register the certificate by issuing a qualified record of title for the land.
 
 (6) On the registration of a certificate under this section, no instrument in respect of the land referred to in the certificate shall thereafter be registered except—
 
 - (a) a mortgage or memorial of charge in favour of Her Majesty or of a State Loan Department; or
 - (b) an order made by the court creating or evidencing a charge in favour of Her Majesty or of a State Loan Department; or
-- (c) an order of the court or other instrument (including a memorandum of lease) transferring, transmitting, or otherwise conferring title to or on any person who has executed any such mortgage or whose interest in the land is subject to any such charge; or
+- (c) an order of the court or other instrument (including a lease instrument) transferring, transmitting, or otherwise conferring title to or on any person who has executed any such mortgage or whose interest in the land is subject to any such charge; or
 - (d) an instrument evidencing the discharge of any such mortgage or charge or any dealing with it.
 
-(7) On deposit for registration of the order of the court constituting the title to any land, the District Land Registrar shall cancel the registration of the certificate given by the Registrar of the court and, as the circumstances require, shall issue a certificate of title in respect of the land or register the order of the court in the provisional register, and in either case shall transfer to the appropriate folium of the register or provisional register all entries and memorials then appearing in the register or the provisional register in respect of land comprised in the order of the court.
+(7) On deposit for registration of the order of the court constituting the title to any land, the Registrar-General of Land must cancel the registration of the certificate given by the Registrar of the court and must issue a record of title (which may be a record of title qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017), and transfer to the record of title all entries and memorials then appearing in the register in respect of land comprised in the order of the court.
 
 (8) For the purposes of this section, the term **State Loan Department** means any of the following:
 
@@ -1685,6 +1698,13 @@ the chief executive may from time to time authorise the making of advances out o
 <details><summary>Amendment history</summary>
 
 - Section 86A: inserted, on 20 June 1991, by section 4 of the Maori Affairs Restructuring Amendment Act 1991 (1991 No 42).
+- Section 86A(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 86A(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 86A(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 86A(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 86A(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 86A(6)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 86A(7): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 86A(8)(a): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 86A(8)(b): substituted, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 86A(8)(c): amended, on 1 July 2009, pursuant to [section 30(2)(b)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
@@ -1878,9 +1898,13 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 24 June 1996
 
+<a id="LMS126071"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the [Maori Affairs Restructuring Amendment Act 1996](../1996/32-maori-affairs-restructuring-amendment-act-1996.md#DLM386856), and shall be read together with and deemed part of the Maori Affairs Restructuring Act 1989 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS126072"></a>
 
 #### 2 Advances and other assistance to Maori
 
@@ -1890,50 +1914,23 @@ This Act may be cited as the [Maori Affairs Restructuring Amendment Act 1996](..
 
 (3) Notwithstanding subsection (2), no money advanced before the commencement of this Act under section 86 of the principal Act shall, after the commencement of this Act, be readvanced under section 85(6) of the principal Act.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Maori Affairs Restructuring Act 1989. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Maori Affairs Restructuring Act 1989 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
