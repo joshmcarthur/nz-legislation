@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 16 September 2008
 
@@ -87,7 +87,7 @@ This Act is the Real Estate Agents Act 2008.
 
 **former licensee** means a person who was, but is no longer, a licensee, and includes a person who was a real estate agent, branch manager, or salesperson under the [Real Estate Agents Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/9-real-estate-agents-act-1976.md)
 
-**land** includes all estates and interests, whether freehold or chattel, in real property, and includes any building and any part of a building, and any licence that is registrable under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and any occupation right agreement within the meaning of the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364); and, in relation to any transaction relating to land that also relates to any goods, chattels, or other property, also includes those goods or chattels and that other property
+**land** includes all estates and interests, whether freehold or chattel, in real property, and includes any building and any part of a building, and any licence that is registrable under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and any occupation right agreement within the meaning of the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364); and, in relation to any transaction relating to land that also relates to any goods, chattels, or other property, also includes those goods or chattels and that other property
 
 **lawyer** has the meaning given to it by [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
@@ -128,11 +128,19 @@ This Act is the Real Estate Agents Act 2008.
 
 - (a) the sale, purchase, or other disposal or acquisition of a freehold estate or interest in land:
 - (b) the grant, sale, purchase, or other disposal or acquisition of a leasehold estate or interest in land (other than a tenancy to which the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) applies):
-- (c) the grant, sale, purchase, or other disposal or acquisition of a licence that is registrable under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+- (c) the grant, sale, purchase, or other disposal or acquisition of a licence that is registrable under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002):
 - (d) the grant, sale, purchase, or other disposal or acquisition of an occupation right agreement within the meaning of the [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364):
 - (e) the sale, purchase, or other disposal or acquisition of any business (either with or without any interest in land).
 
-(2) To avoid doubt, the sale, purchase, or other disposal or acquisition of shares comes within the definition of transaction in subsection (1) if, and only if, the shares entitle the holder to a licence that is registrable under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(2) To avoid doubt, the sale, purchase, or other disposal or acquisition of shares comes within the definition of transaction in subsection (1) if, and only if, the shares entitle the holder to a licence that is registrable under [subpart 6](../2017/30-land-transfer-act-2017.md#DLM6731274) of Part 3 of the Land Transfer Act 2017.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **land**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(1) **transaction** paragraph (c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 4(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1151968"></a>
 
@@ -2797,6 +2805,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2018 (2018 No 27): [section 86](../2018/27-statutes-amendment-act-2018.md#DLM7227212)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
