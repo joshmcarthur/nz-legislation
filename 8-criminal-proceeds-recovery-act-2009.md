@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 21 April 2009
 
@@ -1078,11 +1078,18 @@ An application for a profit forfeiture order must—
 
 #### 60 Civil forfeiture order relating to land
 
-(1) Nothing in [section 50 or 55](#DLM1451184) affects the operation of [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 in relation to a civil forfeiture order made in respect of an estate or interest in land under that Act.
+(1) Nothing in [section 50 or 55](#DLM1451184) affects the operation of [section 89](../2017/30-land-transfer-act-2017.md#DLM6731230) of the Land Transfer Act 2017 in relation to a civil forfeiture order made in respect of an estate or interest in land under that Act.
 
-(2) If the High Court makes a civil forfeiture order in respect of an estate or interest in land, the order must be transmitted by the Registrar of the Court to the Registrar-General of Land or the Registrar of Deeds, as the case may be, for the purposes of registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), as the case may require.
+(2) If the High Court makes a civil forfeiture order in respect of an estate or interest in land, the order must be transmitted by the Registrar of the Court to the Registrar-General of Land or the Registrar of Deeds, as the case may be, for the purposes of registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), as the case may require.
 
 1991 No 120 [s 16(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 60(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Relief from civil forfeiture order for persons other than respondent
 
@@ -1225,11 +1232,18 @@ A High Court that grants relief from a civil forfeiture order under [section 66 
 
 #### 72 Instrument forfeiture order relating to land
 
-(1) Nothing in [section 70](#DLM1451210) affects the operation of [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 in relation to an instrument forfeiture order made in respect of an estate or interest under that Act.
+(1) Nothing in [section 70](#DLM1451210) affects the operation of [section 89](../2017/30-land-transfer-act-2017.md#DLM6731230) of the Land Transfer Act 2017 in relation to an instrument forfeiture order made in respect of an estate or interest under that Act.
 
-(2) If a court makes an instrument forfeiture order in respect of an estate or interest in land, the order must be transmitted by the registrar of the court to the Registrar-General of Land or the Registrar of Deeds, as the case may be, for the purposes of registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), as the case may require.
+(2) If a court makes an instrument forfeiture order in respect of an estate or interest in land, the order must be transmitted by the registrar of the court to the Registrar-General of Land or the Registrar of Deeds, as the case may be, for the purposes of registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), as the case may require.
 
 1991 No 120 [s 16(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 72(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 72(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Disposal of forfeited property under instrument forfeiture order in certain circumstances
 
@@ -2585,9 +2599,16 @@ The effect of registering a foreign forfeiture order in New Zealand under [secti
 
 #### 147 Registering foreign forfeiture order relating to land
 
-(1) Nothing in [section 144](#DLM1451351) affects the operation of [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 in respect of an estate or interest in land under that Act.
+(1) Nothing in [section 144](#DLM1451351) affects the operation of [section 89](../2017/30-land-transfer-act-2017.md#DLM6731230) of the Land Transfer Act 2017 in respect of an estate or interest in land under that Act.
 
-(2) If the High Court registers a foreign forfeiture order in New Zealand in respect of an estate or interest in land, the order must be transmitted by the Registrar of the Court to the Registrar-General of Land or the Registrar of Deeds, as the case may be, for the purposes of registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), as the case may require.
+(2) If the High Court registers a foreign forfeiture order in New Zealand in respect of an estate or interest in land, the order must be transmitted by the Registrar of the Court to the Registrar-General of Land or the Registrar of Deeds, as the case may be, for the purposes of registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), as the case may require.
+
+<details><summary>Amendment history</summary>
+
+- Section 147(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 147(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Relief from foreign forfeiture order registered in New Zealand
 
@@ -3615,6 +3636,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
