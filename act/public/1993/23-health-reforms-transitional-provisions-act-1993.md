@@ -9,9 +9,9 @@ assent: "1993-05-10"
 
 # Health Sector (Transfers) Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 12 November 2018
 
 **Former title:** Health Reforms (Transitional Provisions) Act 1993
 
@@ -300,7 +300,7 @@ for such consideration (if any), and on such terms and conditions (if any), as t
 
 (2) Where an asset or liability of a transferor is transferred from a transferor to a transferee under this Act,—
 
-- (a) where the transfer is registrable (other than under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)), the person responsible for keeping the register shall register the transfer forthwith after written notice of the transfer is received by him or her from any person authorised for this purpose by the Minister of Health:
+- (a) where the transfer is registrable (other than under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)), the person responsible for keeping the register shall register the transfer forthwith after written notice of the transfer is received by him or her from any person authorised for this purpose by the Minister of Health:
 - (b) the laying before the House of Representatives of any agreement or proposal relating to the transfer shall be deemed to be notice of the transfer, and any third party shall with effect from the commencement of the transfer date (or such other time as is specified in the agreement, proposal, or Order in Council) deal with the transferee in place of the transferor:
 - (c) subject to subsection (3), where the Crown is not the transferor, without limiting the liability of the transferee, the Crown shall be liable to any third party as if the asset or liability were that of the Crown but shall be indemnified by the transferee in respect of any liability to any third party:
 - (d) subject to subsection (3), where the Crown is the transferor, without limiting the liability of the transferee, the Crown shall remain liable to any third party as if the asset or liability had not been transferred but shall be indemnified by the transferee in respect of any liability to any third party:
@@ -317,6 +317,7 @@ for such consideration (if any), and on such terms and conditions (if any), as t
 <details><summary>Amendment history</summary>
 
 - Section 6(1): amended, on 1 January 2001, by [section 7](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83595) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 6(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -611,20 +612,22 @@ Nothing in [sections 11A to 11E](#DLM295116) limits the application of—
   - (ii) a transfer under this Act; or
 - (c) is land being transferred to or vested in the Crown.
 
-(3) Despite subsection (1), the Registrar-General of Land is not obliged to take any action under [section 24D](../1987/65-conservation-act-1987.md#DLM104928) of the Conservation Act 1987 upon the registration of any disposition by a transferee of any land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) unless a certificate complying with subsection (4) is lodged with the instrument by which the disposition is being effected.
+(3) Despite subsection (1), the Registrar-General of Land is not obliged to take any action under [section 24D](../1987/65-conservation-act-1987.md#DLM104928) of the Conservation Act 1987 upon the registration of any disposition by a transferee of any land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) unless a certificate complying with subsection (4) is lodged with the instrument by which the disposition is being effected.
 
 (4) The certificate required by subsection (3) must—
 
 - (a) be signed by the chief executive of the transferee by which the disposition is being effected; and
 - (b) certify that the disposition is one to which [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987 applies; and
 - (c) state the action that the Registrar-General of Land is required to take under [section 24D](../1987/65-conservation-act-1987.md#DLM104928) of the Conservation Act 1987 upon the registration of that disposition; and
-- (d) specify the certificate of title upon which the Registrar-General of Land is to record the statements required by [section 24D](../1987/65-conservation-act-1987.md#DLM104928) of the Conservation Act 1987.
+- (d) specify the record of title upon which the Registrar-General of Land is to record the statements required by [section 24D](../1987/65-conservation-act-1987.md#DLM104928) of the Conservation Act 1987.
 
 (5) Nothing in this section limits the provisions of [clause 6](#DLM295192) of Schedule 1.
 
 <details><summary>Amendment history</summary>
 
 - Section 11H: inserted, on 1 January 2001, by [section 10](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83598) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 11H(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 11H(4)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -794,9 +797,9 @@ the transferee shall on and from that date be obliged to contribute to that sche
 
 #### 23 Repeal of enactments relating to area health boards
 
-(1) The enactments specified in [Part 1](#DLM295779) of Schedule 5 are hereby repealed.
+(1) The enactments specified in [Part 1](#DLM2439849) of Schedule 5 are hereby repealed.
 
-(2) The orders and the determination specified in [Part 2](#DLM295780) of Schedule 5 are hereby revoked.
+(2) The orders and the determination specified in [Part 2](#DLM2439861) of Schedule 5 are hereby revoked.
 
 ### Amendments to Social Security Act 1964
 
@@ -806,9 +809,9 @@ the transferee shall on and from that date be obliged to contribute to that sche
 
 (1) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)*.
 
-(2) The enactments specified in [Part 3](#DLM295782) of Schedule 5 are hereby repealed.
+(2) The enactments specified in [Part 3](#DLM2439886) of Schedule 5 are hereby repealed.
 
-(3) The enactments specified in [Part 4](#DLM295784) of Schedule 5 are hereby revoked.
+(3) The enactments specified in [Part 4](#DLM2441308) of Schedule 5 are hereby revoked.
 
 (4) *\[Repealed\]*
 
@@ -826,7 +829,7 @@ the transferee shall on and from that date be obliged to contribute to that sche
 
 - (a) prescribing the maximum amounts that persons or classes of persons specified in the regulations may charge in respect of any health services or disability services specified in the regulations for which payments are made by purchasers, being maternity, immunisation, diagnostic, pharmaceutical, or other services for which the amounts that could be charged were limited by any Act or regulations on the day before the day on which this section comes into force:
 - (b) defining classes of services or persons for the purposes of any regulations made under this section, which classes may be defined by reference to such criteria, circumstances, or matters as are specified in the regulations, including, but not by way of limitation, the income of the persons:
-- (c) prescribing transitional and savings provisions relating to the coming into force of [section 24](#DLM295159); and, without limiting the generality of paragraphs (a) and (b) of this subsection, any such regulations may provide that, together with such amendments or additions (if any) as are specified in the regulations, specified provisions of this Act shall not apply during a specified transitional period, or specified provisions of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, or of the enactments specified in [Part 3](#DLM295782) or [Part 4](#DLM295784) of Schedule 5 of this Act shall continue to apply, in respect of any specified persons or class of persons.
+- (c) prescribing transitional and savings provisions relating to the coming into force of [section 24](#DLM295159); and, without limiting the generality of paragraphs (a) and (b) of this subsection, any such regulations may provide that, together with such amendments or additions (if any) as are specified in the regulations, specified provisions of this Act shall not apply during a specified transitional period, or specified provisions of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, or of the enactments specified in [Part 3](#DLM2439886) or [Part 4](#DLM2441308) of Schedule 5 of this Act shall continue to apply, in respect of any specified persons or class of persons.
 
 (2) Before making any recommendation that regulations be made under subsection (1)(a), the Minister shall consult as to the principal contents of the proposed regulations with such persons, or representatives of the persons or classes of persons to be specified in the regulations, as the Minister thinks fit.
 
@@ -993,11 +996,19 @@ made between the owner for the time being of the land and the holder for the tim
 
 #### 4 Obligation to lodge caveat
 
-(1) Where land or an interest in land is transferred to a transferee under this Act or by another transferee, the transferee shall, for the purpose of protecting the rights of persons to have that land or interest offered to them under [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981, lodge an appropriate caveat under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and this clause shall be sufficient authority for the lodging of such a caveat.
+(1) Where land or an interest in land is transferred to a transferee under this Act or by another transferee, the transferee shall, for the purpose of protecting the rights of persons to have that land or interest offered to them under [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981, lodge an appropriate caveat under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and this clause shall be sufficient authority for the lodging of such a caveat.
 
-(2) For the purposes of this clause, the rights of persons to have land or an interest in land offered to them under [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 shall be deemed to be interests in land for the purposes of [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(2) For the purposes of this clause, the rights of persons to have land or an interest in land offered to them under [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 shall be deemed to be interests in land for the purposes of [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017.
 
-(3) In stating, in a caveat lodged under subclause (1), the interest claimed by the caveator, it shall be sufficient, for the purposes of [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, to refer to [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 and to this clause.
+(3) In stating, in a caveat lodged under subclause (1), the interest claimed by the caveator, it shall be sufficient to refer to [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 and to this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 1 clause 4(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 1 clause 4(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM295191"></a>
 
@@ -1027,24 +1038,32 @@ Where any land is transferred to a transferee under this Act, the use of that la
 
 #### 9 Title to land
 
-(1) The District Land Registrar shall, on written application by any person authorised by the Minister and on payment of the prescribed fee,—
+(1) The Registrar-General of Land must, on written application by any person authorised by the Minister and on payment of the prescribed fee,—
 
-- (a) register a transferee as the proprietor, in substitution for the transferor, of the estate or the interest of the transferor, in any land which is incorporated in the register or otherwise registered in the land registry office of the land registration district concerned and which is transferred to the transferee under this Act; and
-- (b) make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to give effect to this clause.
+- (a) register a transferee as the owner, in substitution for the transferor, of the estate or interest of the transferor, in any land for which a record of title has been issued and that is transferred to the transferee under this Act; and
+- (b) make such entries against that record of title and do anything else that may be necessary to give effect to this clause.
 
 (2) The powers conferred by subclause (1) may be exercised in respect of an estate or interest that is incorporated in the register by virtue of a lease or licence that has expired or has been determined.
 
-(3) A District Land Registrar shall, on written application by any person authorised by the Minister and on payment of the prescribed fee, issue a certificate of title for land vested in a transferee in accordance with [clause 10(1)](#DLM295196) of this schedule in form 1 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, amended as appropriate.
+(3) The Registrar-General of Land must, on written application by any person authorised by the Minister and on payment of the prescribed fee, issue a record of title for land vested in a transferee in accordance with [clause 10(1)](#DLM295196) of this schedule.
 
-(4) As soon as registration is accomplished in accordance with subclause (1) or a certificate of title is issued in accordance with subclause (3), the transferee shall, except where the interest acquired is either an easement in gross or an estate as lessee or mortgagee, be deemed to be seized of an estate in fee simple in possession in respect of that land.
+(4) As soon as registration is accomplished in accordance with subclause (1) or a record of title is issued in accordance with subclause (3), the transferee shall, except where the interest acquired is either an easement in gross or an estate as lessee or mortgagee, be deemed to be seised of an estate in fee simple in possession in respect of that land.
 
 (5) Applications in accordance with subclauses (1) and (3) shall specify the name of the transferee and the date of the agreement, together with a description of the land sufficient to identify it and, in the case of applications under subclause (3), a certificate by the Chief Surveyor for the district concerned as to the correctness of such description.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 1 clause 9(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 1 clause 9(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM295196"></a>
 
 #### 10 Transfer of Crown land
 
-(1) Notwithstanding any other provision of this Act, Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) and any lands of the Crown other than lands registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that are to be vested in a transferee pursuant to this Act shall—
+(1) Notwithstanding any other provision of this Act, Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) and any lands of the Crown other than lands registered under the Land Transfer Act 2017 that are to be vested in a transferee pursuant to this Act shall—
 
 - (a) be identified by an adequate legal description, or on plans lodged in the office of the Chief Surveyor for the land district in which the land is situated (being plans certified as correct for the purposes of this clause by that Chief Surveyor); and
 - (b) as so identified, vest in the transferee—
@@ -1056,17 +1075,23 @@ Where any land is transferred to a transferee under this Act, the use of that la
 
 (3) Nothing in this Act or in any transfer of land to a transferee under this Act shall derogate from the provisions of [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM295197"></a>
 
 #### 11 Land certification
 
-(1) Before a District Land Registrar issues a certificate of title in respect of any land vested in a transferee under [clause 10](#DLM295196) of this schedule, the District Land Registrar shall either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the District Land Registrar considers appropriate.
+(1) Before the Registrar-General of Land issues a record of title in respect of any land vested in a transferee under [clause 10](#DLM295196), the Registrar-General of Land must receive from the chief executive as defined in [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 or the Surveyor-General a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the Registrar-General of Land considers appropriate.
 
-(2) A certificate in accordance with subclause (1) shall be filed by the District Land Registrar in the Land Registry Office and shall be conclusive evidence to the District Land Registrar of the matters required to be stated in that certificate.
+(2) A certificate received in accordance with subclause (1) must be filed by the Registrar-General of Land and is conclusive evidence to the Registrar-General of Land of the matters required to be stated in that certificate.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 11(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Schedule 1 clause 11: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1074,15 +1099,18 @@ Where any land is transferred to a transferee under this Act, the use of that la
 
 #### 12 Certification of easements
 
-(1) Where land is vested in a transferee under [clause 10](#DLM295196) of this schedule subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall include in the certificate given under [clause 11(1)](#DLM295197) of this schedule a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching thereto.
+(1) Where land is vested in a transferee under [clause 10](#DLM295196) of this schedule subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Surveyor-General must include in the certificate given under [clause 11(1)](#DLM295197) of this schedule a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching thereto.
 
-(2) The District Land Registrar shall enter a memorial of the easement upon the relevant certificate of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
+(2) The Registrar-General of Land shall enter a memorial of the easement upon the relevant record of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
 
-(3) Where a memorial of an easement is entered upon the relevant certificate of title under subclause (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) Where a memorial of an easement is entered upon the relevant record of title under subclause (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 12(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 1 clause 12(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Schedule 1 clause 12(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 1 clause 12(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2085,6 +2113,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
