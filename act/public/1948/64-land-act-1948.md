@@ -9,9 +9,9 @@ assent: "1948-12-01"
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 2 December 1948
 
@@ -870,9 +870,9 @@ provided that, before entering into the lease, the Board shall ascertain, by rep
 
 #### 41 Trust lands may be sold to Crown
 
-(1) Where land is vested in trustees without power of sale the trustees may, notwithstanding anything to the contrary in the instrument containing the trust, agree to the sale or exchange of the land under the last preceding section as if the said trustees were beneficial owners of the land with power of sale, and may execute all valid instruments of assurance for the purpose of vesting the land in Her Majesty.
+(1) Where land is vested in trustees without power of sale the trustees may, notwithstanding anything to the contrary in the instrument containing the trust, agree to the sale or exchange of the land under [section 40](#DLM251419) as if the said trustees were beneficial owners of the land with power of sale, and may execute all valid instruments of assurance for the purpose of vesting the land in Her Majesty.
 
-(2) Land purchased by Her Majesty under the last preceding section shall be deemed to be discharged from the trusts theretofore affecting it.
+(2) Land purchased by Her Majesty under [section 40](#DLM251419) shall be deemed to be discharged from the trusts theretofore affecting it.
 
 (3) All moneys received by the trustees in respect of the sale of the land, and all Crown land vested in them by way of exchange, shall be held by them upon the same trusts as affected the first-mentioned land immediately prior to its being so sold or exchanged; and for the purpose of giving effect to the trusts the trustees may, when necessary, apply the moneys in the purchase of other land:
 
@@ -913,16 +913,16 @@ The Minister of Lands may from time to time, by notice in the *Gazette*, declare
 - (c) any land declared to be Crown land under [section 41A](#DLM251424); or
 - (d) any land set apart as a reserve under subsection (1A) of [section 167](#DLM252785)—
 
-comprises the whole of the land for which any instrument of title has been issued under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the instrument of title shall be cancelled.
+comprises the whole of the land for which any instrument of title has been issued under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the instrument of title shall be cancelled.
 
-(2) Where before the commencement of this Act any private land or Maori land has been purchased or acquired by the Crown for the purposes of any former Land Act and is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or to the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134),—
+(2) Where before the commencement of this Act any private land or Maori land has been purchased or acquired by the Crown for the purposes of any former Land Act and is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or to the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134),—
 
-- (a) in the case of land that is, or was at the date of the purchase or acquisition, subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any former Land Transfer Act, the District Land Registrar shall, on the written request of the Commissioner and on the surrender to the Registrar of any outstanding instrument of title in the name of the Crown, cancel the instrument of title:
+- (a) in the case of land that is, or was at the date of the purchase or acquisition, subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any former Land Transfer Act, the Registrar-General of Land shall, on the written request of the Commissioner and on the surrender to the Registrar of any outstanding instrument of title in the name of the Crown, cancel the instrument of title:
 - (b) in the case of land that is, or was at the date of the purchase or acquisition, subject to the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the Registrar of Deeds shall, on the written request of the Commissioner and on the surrender to the Registrar of the instrument of title by which the land was vested in the Crown and any earlier instruments of title affecting that land, cancel the instruments of title and the relative entries in the index book.
 
-(3) Where any such land comprises part of the land for which any instrument of title has been issued, the instrument of title shall be cancelled so far as it relates to that part of the land. The District Land Registrar shall retain the partially cancelled instrument, and when required by the person entitled thereto shall issue to that person, without payment of any fee, a certificate of title for the balance of the land included in the partially cancelled instrument.
+(3) Where any such land comprises part of the land for which any instrument of title has been issued, the instrument of title shall be cancelled so far as it relates to that part of the land. The Registrar-General of Land shall retain the partially cancelled instrument, and when required by the person entitled thereto shall issue to that person, without payment of any fee, a record of title for the balance of the land included in the partially cancelled instrument.
 
-(4) Notwithstanding anything in the foregoing provisions of this section, where the land is subject to a lease current at the date of the purchase or acquisition or declaration as Crown land or setting apart as a reserve, as the case may be, or at the commencement of this section, whichever is the later, the certificate of title shall enure in the name of Her Majesty the Queen until the expiry or sooner determination of the lease, and shall then be cancelled or partially cancelled, as the case may be.
+(4) Notwithstanding anything in the foregoing provisions of this section, where the land is subject to a lease current at the date of the purchase or acquisition or declaration as Crown land or setting apart as a reserve, as the case may be, or at the commencement of this section, whichever is the later, the record of title shall enure in the name of Her Majesty the Queen until the expiry or sooner determination of the lease, and shall then be cancelled or partially cancelled, as the case may be.
 
 (5) No such cancellation shall in any way affect the rights of any person entitled to any registered easement not acquired by the Crown.
 
@@ -931,7 +931,12 @@ comprises the whole of the land for which any instrument of title has been issue
 <details><summary>Amendment history</summary>
 
 - Section 42: replaced, on 28 September 1954, by section 3(1) of the Land Amendment Act 1954 (1954 No 37).
+- Section 42(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(1)(b): amended, on 1 January 1956, pursuant to [section 93(1)](../1955/38-maori-reserved-land-act-1955.md#DLM290472) of the Maori Reserved Land Act 1955 (1955 No 38).
+- Section 42(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 42(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 42(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 42(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(6): inserted, on 21 November 1977, by [section 4(3)](../1977/51-land-amendment-act-1977.md#DLM442940) of the Land Amendment Act 1977 (1977 No 51).
 
 </details>
@@ -1029,9 +1034,9 @@ provided that no lease or licence granted under this subsection shall confer on 
 
 (3) No development or farming of any such land shall be undertaken and no lease or licence over the same shall be granted without the consent of the Minister for the time being vested with the control of the land and every such lease or licence shall be on such terms and conditions as that Minister approves.
 
-(4) Every lease or licence granted under this section shall be drawn up and executed in the manner provided by [Part 5](#DLM252106) as if the land were Crown land, but it shall not be necessary to register any such lease or licence under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), unless the Board in any case otherwise determines.
+(4) Every lease or licence granted under this section shall be drawn up and executed in the manner provided by [Part 5](#DLM252106) as if the land were Crown land, but it shall not be necessary to register any such lease or licence under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), unless the Board in any case otherwise determines.
 
-(5) The District Land Registrar shall, if the lease or licence is produced to him for registration, register it in the manner provided in [Part 5](#DLM252106) as if the land were Crown land, and likewise shall register all subsequent dealings with the lease or licence and all such subsequent dealings shall be subject to the provisions of [Part 5](#DLM252106). Where the Crown is the registered proprietor under a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the whole or part of the land in any lease or licence under this section, the lease or licence shall contain a reference to every certificate of title issued in respect of any land therein, and the District Land Registrar shall enter a memorial of the lease or licence and of all subsequent dealings with the lease or licence on every such certificate of title.
+(5) The Registrar-General of Land shall, if the lease or licence is produced to him for registration, register it in the manner provided in [Part 5](#DLM252106) as if the land were Crown land, and likewise shall register all subsequent dealings with the lease or licence and all such subsequent dealings shall be subject to the provisions of [Part 5](#DLM252106). Where the Crown is the registered owner under a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) of the whole or part of the land in any lease or licence under this section, the lease or licence shall contain a reference to every record of title issued in respect of any land therein, and the Registrar-General of Land shall enter a memorial of the lease or licence and of all subsequent dealings with the lease or licence on every such record of title.
 
 (6) The provisions of [section 85](#DLM252117) as to rebates on payments shall not apply to any lease or licence granted under this section, unless the Board in any case otherwise determines.
 
@@ -1042,8 +1047,9 @@ provided that no lease or licence granted under this subsection shall confer on 
 - Section 48(3): amended, on 1 December 1950, by section 4(2)(a) of the Land Amendment Act 1950 (1950 No 96).
 - Section 48(3): amended, on 1 December 1950, by section 4(2)(b) of the Land Amendment Act 1950 (1950 No 96).
 - Section 48(4): inserted, on 5 December 1951, by [section 3(2)](../1951/60-land-amendment-act-1951.md#DLM263683) of the Land Amendment Act 1951 (1951 No 60).
-- Section 48(4): amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
+- Section 48(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 48(5): inserted, on 5 December 1951, by [section 3(2)](../1951/60-land-amendment-act-1951.md#DLM263683) of the Land Amendment Act 1951 (1951 No 60).
+- Section 48(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 48(5): amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
 - Section 48(6): inserted, on 5 December 1951, by [section 3(2)](../1951/60-land-amendment-act-1951.md#DLM263683) of the Land Amendment Act 1951 (1951 No 60).
 
@@ -1353,7 +1359,7 @@ provided that the Board may, without notice, vary such terms from time to time b
 
 (2) Before approving any application under this section, the Board may require the applicant to advertise his application in some newspaper or newspapers circulating in the locality; and it may also require him to serve notice of his application on the owner, lessee, licensee, or occupier of any land adjacent to the Crown land applied for.
 
-(3) Where any land is disposed of by way of lease or licence under this section to an applicant who already holds land under lease or licence from the Crown, the Board may, in lieu of issuing a lease or licence over the additional land, incorporate it in his existing lease or licence, subject to such increase in the price or rental value or rent as the Board may determine, but otherwise subject to the same terms and conditions as apply to the existing lease or licence. In this subsection the expression **lease or licence from the Crown** includes a lease, registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and current at the date when the land first became Crown land subject to this Act, of land of which Her Majesty the Queen is the registered proprietor under a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) Where any land is disposed of by way of lease or licence under this section to an applicant who already holds land under lease or licence from the Crown, the Board may, in lieu of issuing a lease or licence over the additional land, incorporate it in his existing lease or licence, subject to such increase in the price or rental value or rent as the Board may determine, but otherwise subject to the same terms and conditions as apply to the existing lease or licence. In this subsection the expression **lease or licence from the Crown** includes a lease, registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and current at the date when the land first became Crown land subject to this Act, of land of which Her Majesty the Queen is the registered owner under a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (4) *\[Repealed\]*
 
@@ -1362,6 +1368,7 @@ provided that the Board may, without notice, vary such terms from time to time b
 <details><summary>Amendment history</summary>
 
 - Section 54(1)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 54(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 54(3): amended, on 26 November 1953, by [section 5(1)](../1953/67-land-amendment-act-1953.md#DLM282015) of the Land Amendment Act 1953 (1953 No 67).
 - Section 54(3): amended, on 22 October 1952, by section 2(a) of the Land Amendment Act 1952 (1952 No 46).
 - Section 54(3): amended, on 22 October 1952, by section 2(b) of the Land Amendment Act 1952 (1952 No 46).
@@ -1449,9 +1456,9 @@ provided that where that Crown land is held under lease or licence the lessee or
 
 (3) Any grant or reservation of a right of way, or other easement under this section may be subject to such conditions, restrictions, and covenants as the Board determines.
 
-(4) Every instrument granting, pursuant to this section, an easement over any Crown land not held under lease or licence may be registered with the District Land Registrar in the same manner, with the necessary modifications, as any lease or licence of Crown land under this Act. Any such instrument granting an easement over Crown land held on lease or licence may be registered with the District Land Registrar in the same way as any dealing with that lease or licence.
+(4) Every instrument granting, pursuant to this section, an easement over any Crown land not held under lease or licence may be registered with the Registrar-General of Land in the same manner, with the necessary modifications, as any lease or licence of Crown land under this Act. Any such instrument granting an easement over Crown land held on lease or licence may be registered with the Registrar-General of Land in the same way as any dealing with that lease or licence.
 
-(5) Where under this section the Board has granted any right of way, or other easement over any Crown land held on lease or licence which is registered in the Land Transfer Office, and the lessee or licensee or other person entitled for the time being to the custody of the lease or licence neglects or refuses to produce the outstanding copy of the lease or licence to the District Land Registrar to permit the registration of the grant, the Board may, on being satisfied that the neglect or refusal is not justified, request the District Land Registrar to register the grant against the lease or licence in his office without production of the outstanding copy of the lease or licence, and the District Land Registrar shall register the grant accordingly.
+(5) *\[Repealed\]*
 
 1924 No 31 s 157
 
@@ -1462,10 +1469,9 @@ provided that where that Crown land is held under lease or licence the lessee or
 - Section 60(2): repealed, on 25 October 1956, by section 4(1) of the Land Amendment Act 1956 (1956 No 42).
 - Section 60(3): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 - Section 60(3): amended, on 25 October 1956, by section 4(2)(a) of the Land Amendment Act 1956 (1956 No 42).
+- Section 60(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 60(4): amended, on 25 October 1956, by section 4(2)(b) of the Land Amendment Act 1956 (1956 No 42).
-- Section 60(5): inserted, on 1 December 1950, by section 7 of the Land Amendment Act 1950 (1950 No 96).
-- Section 60(5): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
-- Section 60(5): amended, on 25 October 1956, by section 4(2)(c) of the Land Amendment Act 1956 (1956 No 42).
+- Section 60(5): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1505,13 +1511,14 @@ Despite any enactment or rule of law, the Commissioner may under [section 60](#D
 
 (2) Where it is subsequently ascertained that any pipeline the subject of the easement which was on the land at the time of the grant or reservation was not at that time on the line or lines so indicated, the grant or reservation shall apply with respect to the correct line upon which it is so ascertained that the pipeline was constructed, as if the correct line had been indicated in the instrument granting or reserving the easement, and all persons affected by the grant or reservation shall have the same rights, powers, and remedies and be subject to the same obligations as if the pipeline had been correctly indicated in the instrument granting or reserving the easement.
 
-(3) No action shall lie against the Crown under [Part 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 by reason of the fact that any pipeline in existence on the land at the time of the grant or reservation, if registered under that Act, was not on the line or lines indicated in the instrument making the grant or reservation.
+(3) No action shall lie against the Crown under [subpart 3](../2017/30-land-transfer-act-2017.md#DLM6731188) of Part 2 of the Land Transfer Act 2017 by reason of the fact that any pipeline in existence on the land at the time of the grant or reservation, if registered under that Act, was not on the line or lines indicated in the instrument making the grant or reservation.
 
 (4) In this section, the term **pipeline** means any pipes or system of pipes for the supply of water or for the disposal of storm water or sewage; and includes any septic tank, any drain, any well, and any water bore.
 
 <details><summary>Amendment history</summary>
 
 - Section 60B: inserted, on 28 September 1954, by section 4 of the Land Amendment Act 1954 (1954 No 37).
+- Section 60B(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1619,7 +1626,7 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 
 (8) The payment of any half-yearly instalment of the purchase money made under the last preceding subsection shall not affect the periodical continuity of half-yearly instalments, but the amount of purchase money and interest included in the succeeding instalments shall be computed in accordance with subsection (4) as if the half-yearly periods corresponding to the instalments so paid had expired, and the term during which instalments of purchase money and interest would otherwise have been payable shall be reduced accordingly.
 
-(9) Upon payment of the purchase money in full and of all interest thereon the purchase shall be deemed to be completed, and the licensee shall be entitled to a certificate of title in respect of the land purchased.
+(9) Upon payment of the purchase money in full and of all interest thereon the purchase shall be deemed to be completed, and the licensee shall be entitled to a record of title in respect of the land purchased.
 
 1926 No 49 s 3
 
@@ -1629,6 +1636,7 @@ provided also that on the death of the lessee the Board may, in its discretion, 
 - Section 65(4): replaced, on 1 January 1969, by [section 5(1)](../1968/50-land-amendment-act-1968.md#DLM388260) of the Land Amendment Act 1968 (1968 No 50).
 - Section 65(6): replaced, on 25 October 1956, by section 5 of the Land Amendment Act 1956 (1956 No 42).
 - Section 65(8): amended, on 1 January 1969, by [section 5(2)](../1968/50-land-amendment-act-1968.md#DLM388260) of the Land Amendment Act 1968 (1968 No 50).
+- Section 65(9): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1919,9 +1927,9 @@ provided that nothing in this section shall limit the right of the Board to refu
 
 (1) At any ballot held pursuant to the last preceding section the officer conducting the ballot may draw as many names as he thinks fit, not exceeding the number of applicants for the land.
 
-(2) If the applicant whose name is drawn first forfeits his right to be allotted the land pursuant to subsection (6) of the [next succeeding section](#DLM252104), or if he surrenders his right to be allotted the land, the applicant whose name is drawn second shall be declared the successful applicant.
+(2) If the applicant whose name is drawn first forfeits his right to be allotted the land pursuant to subsection (6) of the next succeeding section, or if he surrenders his right to be allotted the land, the applicant whose name is drawn second shall be declared the successful applicant.
 
-(3) If the successful applicant pursuant to the last preceding subsection forfeits his right to be allotted the land pursuant to subsection (6) of the [next succeeding section](#DLM252104), or if he surrenders his right to be allotted the land, the applicant whose name is next drawn in rotation shall be declared the successful applicant; and so on until the list of applicants whose names have been drawn is exhausted.
+(3) If the successful applicant pursuant to the last preceding subsection forfeits his right to be allotted the land pursuant to subsection (6) of the next succeeding section, or if he surrenders his right to be allotted the land, the applicant whose name is next drawn in rotation shall be declared the successful applicant; and so on until the list of applicants whose names have been drawn is exhausted.
 
 (4) In any case where all the successful applicants within the meaning of the preceding subsections of this section forfeit their rights to be allotted the land pursuant to the said subsection (6), or surrender their rights to be allotted the land, a further ballot may be taken among the applicants whose names were not drawn at the former ballot:
 
@@ -1998,20 +2006,20 @@ provided that the Commissioner may in his discretion allow such further time for
 
 #### 82 Registration of leases and licences
 
-(1) Every lease or licence issued under this Act, except leases and licences referred to in subsection (4), shall, after execution by the Commissioner and the lessee or licensee as hereinbefore provided, be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and the lease or licence which is retained in the office of the District Land Registrar shall form a folium of the register book in that office, and on it all dealings therewith shall be registered.
+(1) For every lease or licence issued under this Act except leases and licences referred to in subsection (4) the Registrar-General of Land must, after execution by the Commissioner and the lessee or licensee, create a record of title for the lease or licence.
 
-(1A) Where the land comprised in any such lease or licence is not properly defined by survey or for any other reason cannot be fully described, the District Land Registrar may accept the lease or licence for registration, but in such a case he shall endorse on the registered copy of the lease or licence and on the outstanding copy thereof the words “Limited as to parcels”, and thereupon the provisions of [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, as far as they are applicable and with the necessary modifications, shall apply to the lease or licence as if it were a certificate of title limited as to parcels issued under that Part.
+(1A) If the land comprised in any such lease or licence is not properly defined by survey or for any other reason cannot be fully described, the Registrar-General of Land may register the lease or licence, but must record on the record of title for the lease or licence that the title is qualified as described in [section 17(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731127) of the Land Transfer Act 2017.
 
-(1B) Where any lease or licence is limited as to parcels under the provisions of subsection (1A), it shall remain so limited until the Commissioner has lodged for registration with the District Land Registrar a certificate properly describing the land comprised in the lease or licence together with a plan defining that land, and on the registration of that certificate and plan the District Land Registrar shall, if necessary, amend the description of the land comprised in the lease or licence and in the plan thereon and shall endorse on the lease or licence a memorial to the effect that the lease or licence has ceased to be limited as to parcels, and the lease or licence shall thereupon take effect in all respects as an ordinary lease or licence duly registered under subsection (1).
+(1B) *\[Repealed\]*
 
 (2) All dealings with or transmissions of the land comprised in any such lease or licence shall be made in accordance with the provisions of the last-mentioned Act, and shall in all respects be subject thereto.
 
-(3) All dealings with or under any such lease or licence in contravention of the provisions of this Act shall be void, and the District Land Registrar shall not register any dealing with or under a lease or licence until he is satisfied that the said provisions have been complied with.
+(3) All dealings with or under any such lease or licence in contravention of the provisions of this Act shall be void, and the Registrar-General of Land shall not register any dealing with or under a lease or licence until he is satisfied that the said provisions have been complied with.
 
-(3A) Where any lease or licence constitutes a folium of the register in the office of the District Land Registrar,—
+(3A) Where a record of title has been issued for the lease or licence,—
 
-- (a) the Commissioner may lodge for deposit with the District Land Registrar a plan of survey of definition or subdivision of the land in the lease or licence; and
-- (b) where on the deposit of a plan of subdivision any land on the plan will vest pursuant to [sections 238](../1991/69-resource-management-act-1991.md#DLM237298) or [239](../1991/69-resource-management-act-1991.md#DLM237600) of the Resource Management Act 1991, the Commissioner shall request the District Land Registrar to issue a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in the name of Her Majesty the Queen for the land comprised in the lease or licence at the time of the lodging of the plan for deposit, and the District Land Registrar shall issue a certificate of title accordingly.
+- (a) the Commissioner may lodge for deposit with the Registrar-General of Land a plan of survey of definition or subdivision of the land in the lease or licence; and
+- (b) where on the deposit of a plan of subdivision any land on the plan will vest pursuant to [sections 238](../1991/69-resource-management-act-1991.md#DLM237298) or [239](../1991/69-resource-management-act-1991.md#DLM237600) of the Resource Management Act 1991, the Commissioner shall request the Registrar-General of Land to issue a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in the name of Her Majesty the Queen for the land comprised in the lease or licence at the time of the lodging of the plan for deposit, and the Registrar-General of Land must issue a record of title accordingly.
 
 (4) This section shall not apply to a pastoral lease or pastoral occupation licence under this Act, nor to a licence under [section 68](#DLM251787), nor to any lease or licence under [Part 11](#DLM252776), nor, unless the Board otherwise determines, to any lease or licence under [section 67](#DLM251778) or [section 69](#DLM251791).
 
@@ -2019,10 +2027,14 @@ provided that the Commissioner may in his discretion allow such further time for
 
 <details><summary>Amendment history</summary>
 
-- Section 82(1): amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
-- Section 82(1A): inserted, on 28 September 1954, by section 5 of the Land Amendment Act 1954 (1954 No 37).
-- Section 82(1B): inserted, on 28 September 1954, by section 5 of the Land Amendment Act 1954 (1954 No 37).
+- Section 82(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 82(1A): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 82(1B): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 82(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 82(3A): inserted, on 1 April 1979, by [section 3(5)](../1978/43-local-government-amendment-act-1978.md#DLM21254) of the Local Government Amendment Act 1978 (1978 No 43).
+- Section 82(3A): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 82(3A)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 82(3A)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 82(3A)(b): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -2031,29 +2043,31 @@ provided that the Commissioner may in his discretion allow such further time for
 
 #### 83 Registration of dealings with certain leases and licences
 
-(1) The District Land Registrar shall keep in the Land Transfer Office a register of leases and licences not required to be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) pursuant to [section 48](#DLM251445) or to the last preceding section (other than licences issued under [section 68](#DLM251787) or [Part 11](#DLM252776)), and shall enter in the appropriate register a copy of every such lease or licence for the land registration district presented to him by the Commissioner for registration.
+(1) The Registrar-General of Land must create a record of title for any lease or licence that is, under [section 48](#DLM251445) or [82(4)](#DLM252109) (other than licences issued under [section 68](#DLM251787) or [Part 11](#DLM252776)), not required to be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) if the lease or licence is presented by the Commissioner to the Registrar-General of Land for registration.
 
-(2) Subject to the requirements of this Act relating to dealings with any lease or licence, any instrument or notice of any kind which is registrable against a lease under the Land Transfer Act 1952 by virtue of that Act or any other Act shall be registrable in the Land Registry Office against any lease or licence kept in a register under subsection (1), and may be so registered in the manner prescribed by the Act by virtue of which it is registrable.
+(2) Subject to the requirements of this Act relating to dealings with any lease or licence, any instrument or notice of any kind which is registrable against a lease under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) by virtue of that Act or any other Act is registrable against any lease or licence recorded under subsection (1), and may be so registered in the manner prescribed by the Act by virtue of which it is registrable.
 
 (3) Every such instrument or notice shall,—
 
-- (a) in the case of an instrument or notice of any kind which is registrable against a lease under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) by virtue of that Act, be in the form prescribed by that Act; and
-- (b) in the case of an instrument or notice of any kind which is registrable against a lease under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) by virtue of any other Act, be in the form prescribed by that other Act.
+- (a) in the case of an instrument or notice of any kind which is registrable against a lease under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) by virtue of that Act, be in the form prescribed under that Act; and
+- (b) in the case of an instrument or notice of any kind which is registrable against a lease under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) by virtue of any other Act, be in the form prescribed by that other Act.
 
 (3A) Every entry made on any lease or licence in respect of any instrument or notice duly registered against that lease or licence under subsection (2) shall, if purporting to be duly made and signed, be received in all courts as evidence of the particulars therein set forth, and, against the person originally named in the lease or licence and all persons claiming through or under or in trust for him, shall, until it is lawfully cancelled, be conclusive evidence that any person named in the entry, instrument, or notice is seised or possessed of the estate or interest which purports to be vested in him as registered owner by virtue of that entry and of the instrument or notice in respect of which it is made.
 
-(4) All dealings with or under any such lease or licence in contravention of the provisions of this Act shall be void, and the District Land Registrar shall not register any dealing with or under a lease or licence until he is satisfied that the said provisions have been complied with.
+(4) All dealings with or under any such lease or licence in contravention of the provisions of this Act shall be void, and the Registrar-General of Land shall not register any dealing with or under a lease or licence until he is satisfied that the said provisions have been complied with.
 
 1924 No 31 ss 268, 270
 
 <details><summary>Amendment history</summary>
 
 - Section 83 heading: replaced, on 23 November 1967, by [section 2](../1967/86-land-amendment-act-1967.md#DLM384134) of the Land Amendment Act 1967 (1967 No 86).
-- Section 83(1): amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
-- Section 83(1): amended, on 26 November 1953, by [section 6](../1953/67-land-amendment-act-1953.md#DLM282016) of the Land Amendment Act 1953 (1953 No 67).
-- Section 83(2): replaced, on 23 November 1967, by [section 2(1)](../1967/86-land-amendment-act-1967.md#DLM384134) of the Land Amendment Act 1967 (1967 No 86).
+- Section 83(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 83(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 83(3): replaced, on 23 November 1967, by [section 2(1)](../1967/86-land-amendment-act-1967.md#DLM384134) of the Land Amendment Act 1967 (1967 No 86).
+- Section 83(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 83(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 83(3A): inserted, on 23 November 1967, by [section 2(1)](../1967/86-land-amendment-act-1967.md#DLM384134) of the Land Amendment Act 1967 (1967 No 86).
+- Section 83(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2181,7 +2195,7 @@ provided that where, on a revaluation under [section 139](#DLM252709) or the cor
 
 (4) Where the moneys are expended for the benefit or protection of 2 or more holdings, the amount expended, or so much of it as the Board determines, shall be apportioned by the Board as it thinks just between the several holdings.
 
-(5) On production to him of a certificate, signed by the Commissioner, of any increase in the rental value or in the rent or purchase price payable under any lease or licence pursuant to this section, the District Land Registrar shall endorse a memorial of the increase on the register book copy of the lease or licence and on the outstanding copy thereof when produced to him.
+(5) On production to the Registrar-General of Land of a certificate, signed by the Commissioner, of any increase in the rental value or in the rent or purchase price payable under any lease or licence pursuant to this section, the Registrar-General of Land must record details of the increase on the record of title issued for the lease or licence.
 
 (6) On the renewal of any lease, or on the issue of a new lease under [Part 7](#DLM252437), or on the making of any revaluation under [Part 9](#DLM252705), in respect of any holding the rental value or rent of which has been increased under this section, the rental value of the land or rent payable under the lease, as the case may be, shall be first ascertained without taking into account any moneys expended by the Crown for any of the purposes mentioned in subsection (1). Where the land is held on renewable lease, the amount of those moneys, or such lesser amount as the Board determines, shall then be added to the rental value as so ascertained, and the rent shall be fixed by reference to the total of the 2 said amounts. Where the land is held on lease (other than renewable lease), the yearly rent as so ascertained shall be deemed to be increased by an amount equal to such proportion as may be fixed by the Minister of Finance of the amount of the moneys so expended, or of such lesser amount as the Board determines.
 
@@ -2190,6 +2204,7 @@ provided that where, on a revaluation under [section 139](#DLM252709) or the cor
 <details><summary>Amendment history</summary>
 
 - Section 88(3): amended, on 1 January 1969, by [section 3(1)](../1968/50-land-amendment-act-1968.md#DLM388258) of the Land Amendment Act 1968 (1968 No 50).
+- Section 88(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 88(6): amended, on 1 January 1969, by [section 3(1)](../1968/50-land-amendment-act-1968.md#DLM388258) of the Land Amendment Act 1968 (1968 No 50).
 
 </details>
@@ -2247,9 +2262,15 @@ On the death of the owner of any lease or licence his executors or administrator
 
 #### 91 Notice to Commissioner of transfer by executor or administrator
 
-Any executor or administrator who assigns any lease or licence to a person entitled thereto under any will or claiming under an intestacy shall forthwith notify the Commissioner in writing of the full name and address of the assignee, and no such assignment shall be registered by the District Land Registrar unless and until he is satisfied that the notice has been given to the Commissioner.
+Any executor or administrator who assigns any lease or licence to a person entitled thereto under any will or claiming under an intestacy shall forthwith notify the Commissioner in writing of the full name and address of the assignee, and no such assignment shall be registered by the Registrar-General of Land unless and until he is satisfied that the notice has been given to the Commissioner.
 
 1924 No 31 s 95
+
+<details><summary>Amendment history</summary>
+
+- Section 91: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM252149"></a>
 
@@ -2257,11 +2278,12 @@ Any executor or administrator who assigns any lease or licence to a person entit
 
 (1) Where any lease or licence has been assigned to any trustee with the consent of the Board or pursuant to [section 90](#DLM252147) or to this section, the consent of the Board shall not be necessary to any assignment of the lease or licence to any person as trustee on the appointment of a new trustee or the retirement of a trustee or to any beneficiary under the trust.
 
-(2) Any person who assigns any lease or licence pursuant to the provisions of subsection (1) shall forthwith notify the Commissioner of the full name and address of the assignee, the power under which the assignment has been made, and whether the assignment is to a new trustee or to a beneficiary under the trust. No such assignment shall be registered by the District Land Registrar unless and until he is satisfied that the notice required by this subsection has been given to the Commissioner.
+(2) Any person who assigns any lease or licence pursuant to the provisions of subsection (1) shall forthwith notify the Commissioner of the full name and address of the assignee, the power under which the assignment has been made, and whether the assignment is to a new trustee or to a beneficiary under the trust. No such assignment shall be registered by the Registrar-General of Land unless and until he is satisfied that the notice required by this subsection has been given to the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 91A: inserted, on 19 October 1965, by [section 12](../1965/48-land-amendment-act-1965.md#DLM373741) of the Land Amendment Act 1965 (1965 No 48).
+- Section 91A(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2593,13 +2615,17 @@ Where a lessee or licensee is required to fulfil certain conditions, whether exp
 - (b) any survey or resurvey of the land comprised in the lease or licence discloses that the area of land shown in the lease or licence is incorrect; or
 - (c) any term or condition of the lease or licence is varied, whether by increase or reduction of the rental value or yearly rent or otherwise howsoever,—
 
-the Commissioner may prepare and sign a certificate setting forth such particulars with respect to any alteration in area, rental value, rent, purchase money, instalments of purchase money and interest, or other matters as he may deem necessary in the circumstances of the case. The certificate shall, if the District Land Registrar so requires, in any case where land has been incorporated in or excluded from the lease or licence or where there is an alteration in area, have endorsed thereon or attached thereto a plan of that land, and shall in every case be produced to the District Land Registrar, who shall thereupon endorse on the relevant lease or licence a memorial of the same.
+the Commissioner may prepare and sign a certificate setting forth such particulars with respect to any alteration in area, rental value, rent, purchase money, instalments of purchase money and interest, or other matters as he may deem necessary in the circumstances of the case. The certificate shall, if the Registrar-General of Land so requires, in any case where land has been incorporated in or excluded from the lease or licence or where there is an alteration in area, have endorsed thereon or attached thereto a plan of that land, and shall in every case be produced to the Registrar-General of Land, who must enter details of this on any record of title issued for the lease or licence.
 
-(2) Where any land is incorporated in a lease or licence as aforesaid, the land so incorporated shall, on the endorsement on the lease or licence of an appropriate memorial by the District Land Registrar, be held by the lessee or licensee on the same tenure and subject to the same terms and conditions as those on which the land with which it is incorporated is held.
+(2) Where any land is incorporated in a lease or licence as aforesaid, the land so incorporated shall, on the entry of details on the record of title for the lease or licence by the Registrar-General of Land, be held by the lessee or licensee on the same tenure and subject to the same terms and conditions as those on which the land with which it is incorporated is held.
 
 (3) Any land so incorporated in a lease or licence shall be subject to the same reservations, trusts, rights, titles, interests, and encumbrances as those to which the land with which it is incorporated is subject.
 
-(4) In this section, the expression **lease or licence** includes a lease current at the date when the land first became Crown land subject to this Act of land of which Her Majesty the Queen is the registered proprietor under a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md). Where land is incorporated in any such last-mentioned lease the District Land Registrar, on production of the certificate by the Commissioner referred to in subsection (1), shall, without further authority than this subsection, issue a certificate of title in the name of Her Majesty the Queen for the land incorporated in the lease. Every such last-mentioned certificate of title shall continue in force until the expiration or sooner determination of the lease, and shall then be cancelled by the District Land Registrar.
+(4) In this section, **lease or licence** includes a lease, current at the date when the land first became Crown land subject to this Act, of land of which Her Majesty the Queen is the registered owner under a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
+
+(5) Where land is incorporated in any lease of the type described in subsection (4), the Registrar-General of Land, on production of the certificate by the Commissioner referred to in subsection (1), must issue a record of title in the name of Her Majesty the Queen for the land incorporated in the lease.
+
+(6) Every record of title issued under subsection (5) continues in force until the expiration or sooner determination of the lease, and must then be cancelled by the Registrar-General of Land.
 
 1924 No 31 s 105
 
@@ -2607,7 +2633,11 @@ the Commissioner may prepare and sign a certificate setting forth such particula
 
 - Section 113 heading: replaced, on 19 October 1965, by [section 15](../1965/48-land-amendment-act-1965.md#DLM373744) of the Land Amendment Act 1965 (1965 No 48).
 - Section 113(1): replaced, on 19 October 1965, by [section 15(1)](../1965/48-land-amendment-act-1965.md#DLM373744) of the Land Amendment Act 1965 (1965 No 48).
-- Section 113(4): inserted, on 26 November 1953, by [section 5(2)](../1953/67-land-amendment-act-1953.md#DLM282015) of the Land Amendment Act 1953 (1953 No 67).
+- Section 113(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 113(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 113(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 113(5): inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 113(6): inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2620,12 +2650,12 @@ the Commissioner may prepare and sign a certificate setting forth such particula
 (2) If a lessee or licensee acquires an estate in fee simple in land held under the lease or licence concerned, to the extent that the lease or licence is or was subject to (or has or had the benefit of) an interest that applied in relation to the land,—
 
 - (a) the estate acquired is subject to the interest (or has the benefit of the interest) as if it had been created in respect of the estate; and
-- (b) before issuing a certificate of title for the land, the District Land Registrar must take all steps, and make all entries in the registers, necessary to record the existence of the interest.
+- (b) before issuing a record of title for the land, the Registrar-General of Land must take all steps, and make all entries in the registers, necessary to record the existence of the interest.
 
 (3) If under [section 65(2)](../1998/65-crown-pastoral-land-act-1998.md#DLM427067) of the Crown Pastoral Land Act 1998 a lessee or licensee is granted a special lease of land held under the lease or licence concerned, to the extent that the lease or licence is or was subject to (or has or had the benefit of) an interest that applied in relation to the land,—
 
 - (a) the special lease is subject to the interest (or has the benefit of the interest) as if it had been created in respect of the special lease; and
-- (b) before registering the special lease, the District Land Registrar must take all steps, and make all entries in the registers, necessary to record the existence of the interest.
+- (b) before registering the special lease, the Registrar-General of Land must take all steps, and make all entries in the registers, necessary to record the existence of the interest.
 
 (4) If—
 
@@ -2634,11 +2664,14 @@ the Commissioner may prepare and sign a certificate setting forth such particula
 - (c) on the expiry of a lease or licence, the lessee or licensee is granted a renewal of it; or
 - (d) the former lessee of any land buys an estate in fee simple in land held under it on deferred payments, under a licence granted (so far as the land in which the estate is being bought is concerned) in substitution for the former lease,—
 
-the new, renewed, or substituted lease or licence is subject to (or has the benefit of) every interest to which the surrendered, expired, or former lease or licence was subject (or had the benefit of); and the District Land Registrar must record the interest on it (if more than 1, in order of their registered priority).
+the new, renewed, or substituted lease or licence is subject to (or has the benefit of) every interest to which the surrendered, expired, or former lease or licence was subject (or had the benefit of); and the Registrar-General of Land must record the interest on it (if more than 1, in order of their registered priority).
 
 <details><summary>Amendment history</summary>
 
 - Section 114: replaced, on 23 June 1998, by [section 4](../1998/66-land-amendment-act-1998.md#DLM427227) of the Land Amendment Act 1998 (1998 No 66).
+- Section 114(2)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 114(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 114(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2646,7 +2679,7 @@ the new, renewed, or substituted lease or licence is subject to (or has the bene
 
 #### 115 Lost lease or licence
 
-(1) The Board on being satisfied that any lease or licence (not being a lease or licence registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)) has been lost or accidentally destroyed, may issue a new lease or licence in lieu thereof, on such terms and conditions and on payment of such fee in each case as it thinks fit.
+(1) The Board on being satisfied that any lease or licence (not being a lease or licence registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)) has been lost or accidentally destroyed, may issue a new lease or licence in lieu thereof, on such terms and conditions and on payment of such fee in each case as it thinks fit.
 
 (2) Where any endorsement is required to be made on any such lease or licence that has been lost or destroyed, the Board may issue a new lease or licence in lieu thereof, and may make the required endorsement thereon, or, if it thinks fit, may incorporate the substance of the endorsement with the terms of the original lease or licence and insert them together in the new lease or licence.
 
@@ -2654,7 +2687,7 @@ the new, renewed, or substituted lease or licence is subject to (or has the bene
 
 <details><summary>Amendment history</summary>
 
-- Section 115(1): amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
+- Section 115(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2662,28 +2695,35 @@ the new, renewed, or substituted lease or licence is subject to (or has the bene
 
 #### 116 Title to issue on payment of purchase price
 
-(1) A purchase of land for cash or on deferred payments, or a lessee or licensee who exercises any right which the lessee or licensee may have to purchase the fee simple of the land comprised in the lease or licence, shall, on completion of the payment of the purchase price, and on payment of such title fee as may be prescribed, be entitled to a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in respect of that land.
+(1) A purchase of land for cash or on deferred payments, or a lessee or licensee who exercises any right which the lessee or licensee may have to purchase the fee simple of the land comprised in the lease or licence, shall, on completion of the payment of the purchase price, and on payment of such title fee as may be prescribed, be entitled to a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in respect of that land.
 
-(2) Notwithstanding anything in [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, no warrant or other authority shall be necessary for the issue of such a certificate of title other than a certificate by the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor as provided for in subsection (3).
+(2) No authority other than a certificate by the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 or the Surveyor-General as provided for in subsection (3) is necessary for the issue of a record of title under subsection (1).
 
-(3) On completion of all necessary surveys (if any) the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor may file in the office of the District Land Registrar a certificate in the form set out in [Schedule 2](#DLM253256) of this Act certified as correct by the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor. Every such certificate shall have the same effect as a warrant issued under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, and the District Land Registrar shall issue a certificate of title for the land under that Act accordingly.
+(3) On completion of all necessary surveys (if any) the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 or the Surveyor-General may file in the office of the Registrar-General of Land a certificate in the form set out in [Schedule 2](#DLM253256) of this Act certified as correct by the chief executive within the meaning of section 4 of the Cadastral Survey Act 2002 or the Surveyor-General. Every such certificate has the same effect as a warrant issued under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, and the Registrar-General of Land must issue a record of title for the land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(4) The land comprised in any certificate of title issued pursuant to such a certificate by the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall be deemed to be subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) as from the date fixed by the last-mentioned certificate as the date of acquisition of title thereto, and that date shall for all purposes whatsoever be deemed the antevesting date in the same manner as if the antevesting date had been inserted in a Crown grant of the land.
+(4) The land comprised in any record of title issued pursuant to such a certificate by the Director-General within the meaning of  section 2 of the Survey Act 1986 or any Chief Surveyor shall be deemed to be subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) as from the date fixed by the last-mentioned certificate as the date of acquisition of title thereto, and that date shall for all purposes whatsoever be deemed the antevesting date in the same manner as if the antevesting date had been inserted in a Crown grant of the land.
 
 (5) The date fixed by the certificate of the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor as the date of acquisition of title to the land comprised in that certificate shall,—
 
 - (a) in the case of a purchase for cash, be the date of payment of all money as aforesaid:
 - (b) in the case of a purchase pursuant to the right of purchase contained or implied in any lease or licence, be the date of payment of all money as aforesaid or the date on which the lease or licence has expired, whichever is the earlier.
 
-(6) Every certificate by the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor under this section shall be conclusive evidence to the District Land Registrar of the matters required by this section to be therein stated.
+(6) Every certificate by the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor under this section shall be conclusive evidence to the Registrar-General of Land of the matters required by this section to be therein stated.
 
-(7) The provisions of [sections 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 shall, with the necessary modifications, apply to a certificate of title issued pursuant to subsection (3) as if the certificate of the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor were a warrant by the Governor-General and as if the certificate of title had been issued pursuant to such a warrant.
+(7) If it appears that the estate of any person named in a certificate filed under subsection (3) as entitled to the land described in the certificate has become vested in any other person claiming through the named person, the Registrar-General of Land may issue a record of title direct to the other person. The record of title must be made subject to all encumbrances, estates, and interests appearing to affect the land at the date the record of title is issued.
 
-(8) Where any land owned by the Crown is to be granted in fee simple under the authority of this Act or of any other Act, the grant and issue of a certificate of title in lieu of a Crown grant to the person entitled thereto may be effected in the manner provided by the foregoing provisions of this section, which provisions shall extend and apply with such modifications as are necessary. The provisions of this subsection shall be in addition to and not in substitution for any other authority providing for the issue of or conveyance of title to land alienated from the Crown.
+(8) Where any land owned by the Crown is to be granted in fee simple under the authority of this Act or of any other Act, the grant and issue of a record of title in lieu of a Crown grant to the person entitled thereto may be effected in the manner provided by the foregoing provisions of this section, which provisions shall extend and apply with such modifications as are necessary. The provisions of this subsection shall be in addition to and not in substitution for any other authority providing for the issue of or conveyance of title to land alienated from the Crown.
 
 <details><summary>Amendment history</summary>
 
 - Section 116: replaced, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 116(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(7): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 116(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2905,7 +2945,7 @@ provided also that where, on a revaluation under [section 139](#DLM252709) or th
 
 #### 124 Payment of purchase money
 
-(1) If the lessee elects to purchase for cash, he shall within 3 months after the delivery of the notice required to be given to him by subsection (8) of [section 122](#DLM252438), or, as the case may be, within 3 months after the making of the order of the Land Valuation Tribunal (where the lessee has required the values referred to in subsection (5) of that section to be determined by the Tribunal), pay the purchase price together with all rent accrued and accruing due under the lease up to the date of receipt of that payment by the Commissioner and the balance of purchase price owing by the lessee in respect of the purchase by the lessee from the lessor of any improvements on the land included in the lease, and not secured by any encumbrance registered against the lease, and upon those payments being made in full the purchase shall be deemed to have been completed and the lessee shall be entitled to a certificate of title in respect of the land purchased.
+(1) If the lessee elects to purchase for cash, he shall within 3 months after the delivery of the notice required to be given to him by subsection (8) of [section 122](#DLM252438), or, as the case may be, within 3 months after the making of the order of the Land Valuation Tribunal (where the lessee has required the values referred to in subsection (5) of that section to be determined by the Tribunal), pay the purchase price together with all rent accrued and accruing due under the lease up to the date of receipt of that payment by the Commissioner and the balance of purchase price owing by the lessee in respect of the purchase by the lessee from the lessor of any improvements on the land included in the lease, and not secured by any encumbrance registered against the lease, and upon those payments being made in full the purchase shall be deemed to have been completed and the lessee shall be entitled to a record of title in respect of the land purchased.
 
 (2) If the lessee elects to purchase upon deferred payments, the following provisions shall apply:
 
@@ -2918,6 +2958,7 @@ provided also that where, on a revaluation under [section 139](#DLM252709) or th
 
 <details><summary>Amendment history</summary>
 
+- Section 124(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 124(1): amended, on 1 September 1977, by [section 6(3)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 124(1): amended, on 1 January 1971, by [section 8](../1970/122-land-amendment-act-1970.md#DLM396153) of the Land Amendment Act 1970 (1970 No 122).
 - Section 124(1): amended, on 5 December 1951, by [section 8(4)](../1951/60-land-amendment-act-1951.md#DLM263689) of the Land Amendment Act 1951 (1951 No 60).
@@ -2931,13 +2972,14 @@ provided also that where, on a revaluation under [section 139](#DLM252709) or th
 
 #### 124A Additional right to acquire fee simple in land subject to lease in perpetuity
 
-(1) Every lessee under a lease in perpetuity may, at any time during the currency of that lease, acquire the fee simple of the land comprised in that lease by paying to the Commissioner an amount equal to the rental value upon which the yearly rent for that land is calculated together with all rent accrued and accruing under that lease up to the date of payment; and upon the making of that payment, acquisition shall be deemed to have been completed, and that lessee shall be entitled to a certificate of title in respect of that land.
+(1) Every lessee under a lease in perpetuity may, at any time during the currency of that lease, acquire the fee simple of the land comprised in that lease by paying to the Commissioner an amount equal to the rental value upon which the yearly rent for that land is calculated together with all rent accrued and accruing under that lease up to the date of payment; and upon the making of that payment, acquisition shall be deemed to have been completed, and that lessee shall be entitled to a record of title in respect of that land.
 
 (2) The right conferred by this section to acquire the fee simple of any land is in addition to any other right its lessee may have to purchase or acquire that fee simple.
 
 <details><summary>Amendment history</summary>
 
 - Section 124A: inserted, on 17 December 1982, by section 3 of the Land Amendment Act 1982 (1982 No 183).
+- Section 124A(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3389,7 +3431,13 @@ provided that no remission or postponement of rent shall be granted hereunder to
 
 (1) Where the rental value or yearly rent, or purchase price and instalments of purchase money and interest, as the case may be, are reduced under any of the last 5 preceding sections, the Commissioner shall prepare and sign a certificate setting forth the reductions in rental value or yearly rent, or in purchase price and instalments of purchase money and interest, as the case may be, and, in the latter case, the new term of years over which those instalments are payable.
 
-(2) The production of that certificate to the District Land Registrar shall be sufficient authority for him to make all proper entries on the relevant lease or licence registered in his office, and on the outstanding copy thereof when produced to him; and those entries shall be made accordingly.
+(2) The production of that certificate to the Registrar-General of Land shall be sufficient authority for him to make all proper entries on the relevant lease or licence registered in his office; and those entries shall be made accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 144(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Surrenders and forfeitures
 
@@ -3426,9 +3474,15 @@ Any lessee or licensee may, with the approval of the Board given on such terms a
 
 (2) Subject to the right of appeal under [section 18](#DLM251170), the production of a copy of the *Gazette* containing a notice of the forfeiture of any lease or licence shall be conclusive evidence that the lease or licence has been lawfully forfeited.
 
-(3) Where any lease or licence is forfeited, the Commissioner may send a notice of the forfeiture to the District Land Registrar, who shall enter a memorial thereof upon the register.
+(3) Where any lease or licence is forfeited, the Commissioner may send a notice of the forfeiture to the Registrar-General of Land, who shall enter a memorial thereof upon the register.
 
 1924 No 31 ss 118, 119
+
+<details><summary>Amendment history</summary>
+
+- Section 147(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM252725"></a>
 
@@ -3652,19 +3706,21 @@ Subject to the provisions of [section 157](#DLM252752) relating to applications 
 
 <a id="DLM252762"></a>
 
-#### 160 Adjustments to be endorsed on certificate of title
+#### 160 Adjustments to be endorsed on record of title
 
-(1) The District Land Registrar, on receipt of a certificate signed by the Commissioner setting forth particulars as to any reduction or adjustment in the liabilities of any applicant made pursuant to [section 156](#DLM252748) or [section 158](#DLM252756) shall endorse a memorial of the certificate on the registered copy of the lease or licence or, as the case may require, on the relevant certificate of title, mortgage, or other document.
+(1) The Registrar-General of Land, on receipt of a certificate signed by the Commissioner setting forth particulars as to any reduction or adjustment in the liabilities of any applicant made pursuant to [section 156](#DLM252748) or [section 158](#DLM252756) shall endorse a memorial of the certificate on the registered copy of the lease or licence or, as the case may require, on the relevant record of title, mortgage, or other document.
 
 (2) Where the liability of any applicant under an instrument by way of security is reduced or adjusted pursuant to [section 156](#DLM252748) or [section 158](#DLM252756), the Registrar of the High Court in whose office the instrument is registered, on receipt of a certificate signed by the Commissioner setting forth particulars of the reduction or adjustment, shall attach the certificate to the instrument and endorse on the instrument a reference to the reduction or adjustment specified in the certificate.
 
-(3) No fee shall be payable to any District Land Registrar or Registrar of the High Court in respect of the receipt or filing of any certificate under this section.
+(3) No fee shall be payable to the Registrar-General of Land or any Registrar of the High Court in respect of the receipt or filing of any certificate under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 160: replaced, on 5 December 1951, by [section 20](../1951/60-land-amendment-act-1951.md#DLM264105) of the Land Amendment Act 1951 (1951 No 60).
+- Section 160 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 160(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 160(2): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 160(3): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 160(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3823,11 +3879,11 @@ the Board may, in order to prevent the land or any interest therein being used f
 
 (4) Where any Crown land is set apart as a reserve under this section for any public purpose that is a Government work within the meaning of the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426), the land so set apart shall be deemed to be subject to that Act, save that [section 35](../1981/35-public-works-act-1981.md#DLM46039) of that Act, other than the second and third provisos to that section, shall have no application thereto.
 
-(5) For the purposes of this section, the balance of the lands described in [Schedules 3](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13752) and [4](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13754) of the Westland and Nelson Coalfields Administration Act 1877, as amended by the [Westland and Nelson Coalfields Administration Act 1901](../1901/51-westland-and-nelson-coalfields-administration-act-1901.md#DLM134498), and by [section 7](../1932/24-reserves-and-other-lands-disposal-act-1932.md#DLM212890) of the Reserves and other Lands Disposal Act 1932, remaining vested in the Crown, and which has not been set apart for any public purpose, shall be deemed to be Crown land:
+(5) For the purposes of this section, the balance of the lands described in Schedules 3 and 4 of the Westland and Nelson Coalfields Administration Act 1877, as amended by the [Westland and Nelson Coalfields Administration Act 1901](../1901/51-westland-and-nelson-coalfields-administration-act-1901.md#DLM134498), and by [section 7](../1932/24-reserves-and-other-lands-disposal-act-1932.md#DLM212890) of the Reserves and other Lands Disposal Act 1932, remaining vested in the Crown, and which has not been set apart for any public purpose, shall be deemed to be Crown land:
 
 provided that no part of the said lands shall be set apart as a reserve without the approval of the Minister of Transport.
 
-(6) A copy of any notice by the Minister of Conservation under subsection (1) and published in the *Gazette* may be forwarded to the District Land Registrar or the Registrar of Deeds, as the case may require, who shall thereupon, without payment of any fee, record the copy of the notice and register it against the appropriate title (if any).
+(6) A copy of any notice by the Minister of Conservation under subsection (1) and published in the *Gazette* may be forwarded to the Registrar-General of Land or the Registrar of Deeds, as the case may require, who shall thereupon, without payment of any fee, record the copy of the notice and register it against the appropriate title (if any).
 
 1924 No 31 ss 359, 361; 1925 No 15 s 71; 1938 No 19 [s 13](../1938/19-reserves-and-other-lands-disposal-act-1938.md#DLM225727)
 
@@ -3841,6 +3897,7 @@ provided that no part of the said lands shall be set apart as a reserve without 
 - Section 167(4): amended, on 1 October 1954, by section 4(3) of the Public Works Amendment Act 1954 (1954 No 85).
 - Section 167(5): amended, on 1 September 1972, pursuant to section 6(2)(a) of the Ministry of Transport Amendment Act 1972 (1972 No 4).
 - Section 167(6): inserted, on 1 April 1954, by [section 11(2)](../1953/67-land-amendment-act-1953.md#DLM282023) of the Land Amendment Act 1953 (1953 No 67).
+- Section 167(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 167(6): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 
 </details>
@@ -3887,15 +3944,22 @@ provided that no part of the said lands shall be set apart as a reserve without 
 
 (1) Where a lessee or licensee is entitled to a renewal of his lease or licence, or to a new lease or licence in exchange for his existing lease or licence, the Commissioner may, instead of issuing a renewal or new lease or licence, prepare a memorandum of renewal or variation containing such particulars with respect to the renewed or new term of the lease or licence, the right of the lessee or licensee to obtain a further renewal or renewals, the rental value or purchase price, the value of improvements, the yearly rent or instalments of purchase money and interest, and such other matters as may be necessary in the circumstances of the case.
 
-(2) The memorandum of renewal or variation shall be signed by the Commissioner and by the lessee or licensee, and shall be registered with the District Land Registrar, who shall enter an appropriate memorial on the register book copy of the lease or licence and on the outstanding copy thereof:
+(2) The memorandum of renewal or variation must—
 
-provided that notwithstanding anything to the contrary in [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, a memorial of a memorandum of renewal or variation of any lease in respect of which a certificate of title has been issued under that section shall be entered on all relevant instruments and on that certificate of title, which shall have full validity and effect during the renewal or new term.
+- (a) be signed by the Commissioner and by the lessee or licensee; and
+- (b) be registered with the Registrar-General of Land.
+
+(2A) Upon receiving a memorandum of renewal or variation under subsection (2), the Registrar-General of Land must,—
+
+- (a) if no record of title exists for the leasehold interest being renewed or varied, record the renewal or variation on the register; or
+- (b) if a record of title exists for the leasehold interest being renewed or varied, update the record of title.
 
 (3) On registration of any such memorandum of renewal or variation the lease or licence shall be deemed to have been renewed or exchanged, as the case may be, in the same way as if a renewal or new lease or licence for the term and subject to the conditions set out in the memorandum of renewal or variation had been duly executed and registered, and shall continue to be subject to the same reservations, trusts, rights, titles, interests, and encumbrances as those to which the land in the lease or licence was subject immediately before the registration of the said memorandum of renewal or variation.
 
 <details><summary>Amendment history</summary>
 
-- Section 170(2) proviso: amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
+- Section 170(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 170(2A): inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3953,13 +4017,20 @@ provided that notwithstanding anything to the contrary in [section 66](https://g
 
 <a id="DLM253212"></a>
 
-#### 171 Issue of certificate of title where fee simple of several leases acquired; and amalgamation of leases
+#### 171 Issue of record of title where fee simple of several leases acquired; and amalgamation of leases
 
-(1) Where the holder of 2 or more leases acquires the fee simple of the land comprised therein for cash or elects to purchase the fee simple on deferred payments, there may be issued to him 1 certificate of title or, as the case may be, 1 deferred-payment licence in respect of all the land comprised in the several leases.
+(1) Where the holder of 2 or more leases acquires the fee simple of the land comprised therein for cash or elects to purchase the fee simple on deferred payments, there may be issued to him 1 record of title or, as the case may be, 1 deferred-payment licence in respect of all the land comprised in the several leases.
 
 (2) Where the holder of 2 or more leases is entitled to a renewal of those leases or to new leases in exchange for his existing leases there may be issued to him 1 lease in respect of all the land comprised in the several leases.
 
 (3) Where any person holds 2 or more leases to which the last preceding subsection does not apply, the Board may in its discretion at any time require him to surrender his leases and issue to him a new lease in respect of all the land comprised in the several leases. The new lease shall be for a term expiring on the latest date on which any of the surrendered leases would otherwise have expired, the rental value and yearly rent under the new lease shall be the sum of the rental values and yearly rents, as the case may be, under the surrendered leases, but otherwise the new lease shall be subject to the terms and conditions contained or implied in the several surrendered leases.
+
+<details><summary>Amendment history</summary>
+
+- Section 171 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 171(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM253213"></a>
 
@@ -4682,18 +4753,18 @@ Any notice required to be given to or served on any person for the purposes of t
 
 <a id="DLM253256"></a>
 
-## Schedule 2 Certificate under section 116 of the Land Act 1948 for the issue of a certificate of title under the Land Transfer Act 1952
+## Schedule 2 Certificate under section 116 of the Land Act 1948 for the issue of a record of title under Land Transfer Act 2017
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2: inserted, on 5 December 1951, by [section 8(3)](../1951/60-land-amendment-act-1951.md#DLM263689) of the Land Amendment Act 1951 (1951 No 60).
-- Schedule 2 heading: amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
+- Schedule 2 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
 Name, occupation, and address of person entitled to Crown grant:
 
-Statutory authority for issue of certificate of title:
+Statutory authority for issue of record of title:
 
 Area and description of land:
 
@@ -4705,15 +4776,15 @@ Date from which entitled:
 
 Trusts, reservations, and restrictions affecting land, and general remarks:
 
-I hereby certify that the above particulars are correct, and the District Land Registrar is hereby authorised to issue accordingly a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) instead of a Crown grant.
+I hereby certify that the above particulars are correct, and the Registrar-General of Land is hereby authorised to issue a record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) instead of a Crown grant.
 
 Signature:<br>(Director-General within the meaning of section 2 of the Survey Act 1986)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 2: amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Schedule 2: amended, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
-- Schedule 2: amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
 
 </details>
 
@@ -4732,6 +4803,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
