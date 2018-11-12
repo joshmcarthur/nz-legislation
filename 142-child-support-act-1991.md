@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 18 December 1991
 
@@ -7469,7 +7469,7 @@ but, subject to this section, shall have priority over all other mortgages, char
 
 (5) For the purpose of this section, **registration Act**, in relation to any property, includes—
 
-- (a) the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) in every case where the property is land or an interest in land (including a mortgage):
+- (a) [subpart 5](../2017/30-land-transfer-act-2017.md#DLM6731268) of Part 3 of the Land Transfer Act 2017 in every case where the property is land or an interest in land (including a mortgage):
 - (b) the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599).
 
 (6) Particulars recorded under subsection (4) are to operate and take priority according to the provisions of the applicable registration Act.
@@ -7486,7 +7486,7 @@ but, subject to this section, shall have priority over all other mortgages, char
 
 (10) Where any property has been sold under any such order, the Family Court or, as the case may be, the District Court may, on the application of the purchaser or the Commissioner, make an order vesting the property in the purchaser.
 
-(11) Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order; and in the case of land which is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the purchaser's title thereto shall be registered accordingly.
+(11) Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order; and in the case of land which is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) the purchaser's title thereto shall be registered accordingly.
 
 (12) This section shall apply subject to [section 167](#DLM256591).
 
@@ -7500,11 +7500,13 @@ but, subject to this section, shall have priority over all other mortgages, char
 - Section 169(4): substituted, on 25 November 2003, by [section 3](../2003/125-child-support-amendment-act-no-2-2003.md#DLM233710) of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(4B): inserted, on 25 November 2003, by [section 3](../2003/125-child-support-amendment-act-no-2-2003.md#DLM233710) of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(5): substituted, on 25 November 2003, by [section 3](../2003/125-child-support-amendment-act-no-2-2003.md#DLM233710) of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
+- Section 169(5)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 169(6): substituted, on 25 November 2003, by [section 3](../2003/125-child-support-amendment-act-no-2-2003.md#DLM233710) of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(6B): inserted, on 25 November 2003, by [section 3](../2003/125-child-support-amendment-act-no-2-2003.md#DLM233710) of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(7): substituted, on 25 November 2003, by [section 3](../2003/125-child-support-amendment-act-no-2-2003.md#DLM233710) of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(7B): inserted, on 25 November 2003, by [section 3](../2003/125-child-support-amendment-act-no-2-2003.md#DLM233710) of the Child Support Amendment Act (No 2) 2003 (2003 No 125).
 - Section 169(9): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 169(11): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 169(11): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
@@ -7874,7 +7876,7 @@ provided that if any person in actual occupation of the premises requires the ba
 
 (5) Nothing in section 131 of the Workers' Compensation Act 1956 or in section 89 of the Accident Compensation Act 1982 shall apply to any charge constituted under this section.
 
-(6) Where a charging order is made in respect of the registered estate or interest of the respondent in any land, a duplicate or copy of the order under the seal of the court may be delivered for registration to the appropriate District Land Registrar if the title to the land is under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or to the appropriate Registrar of Deeds if the title to the land is not under that Act, or, in the case of a mining privilege within the meaning of the Mining Act 1971, may be delivered for recording to the District Land Registrar in whose office the mining privilege is recorded.
+(6) Where a charging order is made in respect of the registered estate or interest of the respondent in any land, a duplicate or copy of the order under the seal of the court may be delivered for registration to the Registrar-General of Land if the title to the land is under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), or to the appropriate Registrar of Deeds if the title to the land is not under that Act, or, in the case of a mining privilege within the meaning of the Mining Act 1971, may be delivered for recording to the Registrar-General of Land.
 
 (7) The Registrar to whom the duplicate or copy is delivered shall, without fee, record it in the register against the appropriate folium of the register book and against any relevant instrument or title, or record it and note its particulars on the filed copy of the mining privilege to which it relates, as the case may require.
 
@@ -7885,6 +7887,7 @@ provided that if any person in actual occupation of the premises requires the ba
 <details><summary>Amendment history</summary>
 
 - Section 184(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 184(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -7945,7 +7948,7 @@ provided that neither Public Trust nor any other person shall, unless that perso
 
 (2) Where any property has been sold under any such order, the High Court may, on the application of the purchaser or the Commissioner, make an order vesting the property in the purchaser.
 
-(3) Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order; and in the case of land which is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the purchaser's title thereto shall be registered accordingly.
+(3) Every such vesting order shall have the same effect as if all persons entitled to the property had been free from all disability and had duly executed all proper conveyances, transfers, and assignments of the property for such estate or interest as is specified in the order; and in the case of land which is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) the purchaser's title thereto shall be registered accordingly.
 
 (4) The court may, at any time after making a receiving order, vary or discharge the order.
 
@@ -7957,6 +7960,7 @@ provided that neither Public Trust nor any other person shall, unless that perso
 
 - Section 187(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 187(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 187(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 187(3): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
@@ -10672,6 +10676,8 @@ Statutes Amendment Act 2018 (2018 No 27): [Part 5](../2018/27-statutes-amendment
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [sections 404](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175874), [405](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175875)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14): [section 383](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030645)
 
