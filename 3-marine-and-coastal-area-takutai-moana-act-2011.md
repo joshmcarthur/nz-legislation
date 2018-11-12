@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 31 March 2011
 
@@ -29,9 +29,9 @@ This Act is administered by the Ministry of Justice.
 
 (1) In June 2003, the Court of Appeal held in *Attorney-General v Ngāti Apa* \[2003\] 3 NZLR 643 that the Māori Land Court had jurisdiction to determine claims of customary ownership to areas of the foreshore and seabed. The [Foreshore and Seabed Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) (the **2004 Act**) was enacted partly in response to the Court of Appeal’s decision:
 
-(2) In its *Report on the Crown’s Foreshore and Seabed Policy* (Wai 1071), the Waitangi Tribunal found the policy underpinning the [2004 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) in breach of the Treaty of Waitangi. The Tribunal raised questions as to whether the policy complied with the rule of law and the principles of fairness and non-discrimination against a particular group of people. Criticism was voiced against the discriminatory effect of the 2004 Act on whānau, hapū, and iwi by the United Nations Committee on the Elimination of Racial Discrimination and the United Nations Special Rapporteur:
+(2) In its *Report on the Crown’s Foreshore and Seabed Policy* (Wai 1071), the Waitangi Tribunal found the policy underpinning the 2004 Act in breach of the Treaty of Waitangi. The Tribunal raised questions as to whether the policy complied with the rule of law and the principles of fairness and non-discrimination against a particular group of people. Criticism was voiced against the discriminatory effect of the 2004 Act on whānau, hapū, and iwi by the United Nations Committee on the Elimination of Racial Discrimination and the United Nations Special Rapporteur:
 
-(3) In 2009, a Ministerial Review Panel was set up to provide independent advice on the 2004 Act. It, too, viewed the Act as severely discriminatory against whānau, hapū, and iwi. The Panel proposed the repeal of the [2004 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) and engagement with Māori and the public about their interests in the foreshore and seabed, recommending that new legislation be enacted to reflect the Treaty of Waitangi and to recognise and provide for the interests of whānau, hapū, and iwi and for public interests in the foreshore and seabed:
+(3) In 2009, a Ministerial Review Panel was set up to provide independent advice on the 2004 Act. It, too, viewed the Act as severely discriminatory against whānau, hapū, and iwi. The Panel proposed the repeal of the 2004 Act and engagement with Māori and the public about their interests in the foreshore and seabed, recommending that new legislation be enacted to reflect the Treaty of Waitangi and to recognise and provide for the interests of whānau, hapū, and iwi and for public interests in the foreshore and seabed:
 
 (4) This Act takes account of the intrinsic, inherited rights of iwi, hapū, and whānau, derived in accordance with tikanga and based on their connection with the foreshore and seabed and on the principle of manaakitanga. It translates those inherited rights into legal rights and interests that are inalienable, enduring, and able to be exercised so as to sustain all the people of New Zealand and the coastal marine environment for future generations:
 
@@ -331,7 +331,7 @@ To avoid doubt, this Act does not affect—
 
 **register** means the marine and coastal area register that must be kept by the chief executive in accordance with [subpart 3 of Part 4](#DLM3213458)
 
-**Registrar** means the Registrar-General of Land appointed under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
+**Registrar** means the Registrar-General of Land appointed in accordance with [section 231](../2017/30-land-transfer-act-2017.md#DLM6731451) of the Land Transfer Act 2017
 
 **resource consent** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
@@ -353,7 +353,7 @@ To avoid doubt, this Act does not affect—
 
 - (a) Maori freehold land within the meaning of [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993; or
 - (b) set apart as a Maori reservation under [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881); or
-- (c) registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and in which a person other than the Crown or a local authority has an estate in fee simple that is registered under that Act; or
+- (c) registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and in which a person other than the Crown or a local authority has an estate in fee simple that is registered under that Act; or
 - (d) subject to the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134) and in which a person other than the Crown or a local authority has an estate in fee simple under an instrument that is registered under that Act
 
 **structure**—
@@ -379,6 +379,8 @@ To avoid doubt, this Act does not affect—
 
 - Section 9(1) **High Court Rules**: repealed, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 9(1) **privilege** paragraph (a): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 9(1) **Registrar**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(1) **specified freehold land** paragraph (c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 9(1) **wāhi tapu** and **wāhi tapu area**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
 </details>
@@ -617,33 +619,56 @@ Nothing in this Act limits or affects—
 
 <a id="DLM3213296"></a>
 
-#### 22 Provisions relating to computer freehold registers wholly in common marine and coastal area
+#### 22 Provisions relating to records of title wholly in common marine and coastal area
 
-(1) The Registrar must, at the request of the Minister of Conservation and without further authority than this section, cancel the whole of any computer freehold register that comprises land that is wholly within the common marine and coastal area.
+(1) The Registrar must, at the request of the Minister of Conservation and without further authority than this section, cancel the whole of any record of title that comprises land that is wholly within the common marine and coastal area.
 
-(2) Immediately upon the cancellation under subsection (1) of a computer freehold register that is subject to a current registered interest or current registered notification, the Registrar must, without further authority than this section,—
+(2) Immediately upon the cancellation under subsection (1) of a record of title that is subject to a current registered interest or current registered notification, the Registrar must, without further authority than this section,—
 
-- (a) issue a computer interest register under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 for that registered interest or notification; and
-- (b) record on that computer interest register that the land to which the registered interest or notification relates is located in the common marine and coastal area.
+- (a) issue a record of title for that registered interest or notification; and
+- (b) record on that record of title that the land to which the registered interest or notification relates is located in the common marine and coastal area.
 
-(3) When the interest or notification for which a computer interest register has been issued in accordance with subsection (2)(a) expires or is extinguished or is otherwise determined, the Registrar must, at the request of the Minister of Conservation and without further authority than this section, cancel the computer interest register.
+(3) When the interest or notification for which a record of title has been issued in accordance with subsection (2)(a) expires or is extinguished or is otherwise determined, the Registrar must, at the request of the Minister of Conservation and without further authority than this section, cancel the record of title.
+
+<details><summary>Amendment history</summary>
+
+- Section 22 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 22(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 22(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 22(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 22(2)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 22(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3213297"></a>
 
-#### 23 Provisions relating to computer freehold register to land in common marine and coastal area and land above line of mean high-water springs
+#### 23 Provisions relating to record of title to land in common marine and coastal area and land above line of mean high-water springs
 
-(1) If any computer freehold register comprises any land that is part of the common marine and coastal area as well as any adjacent land (the **adjacent land**) above the line of mean high-water springs, either the Minister of Conservation or the owner of the adjacent land may apply to the Registrar for the issue of a computer freehold register for the adjacent land.
+(1) If any record of title comprises any land that is part of the common marine and coastal area as well as any adjacent land (the **adjacent land**) above the line of mean high-water springs, either the Minister of Conservation or the owner of the adjacent land may apply to the Registrar for the issue of a record of title for the adjacent land.
 
-(2) On presentation of the application, the Registrar, on payment of the appropriate fee, must, despite anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
+(2) On presentation of the application, the Registrar, on payment of the appropriate fee, must, despite anything in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002),—
 
-- (a) cancel the computer freehold register that comprises the land within the common marine and coastal area and the adjacent land; and
-- (b) issue a computer freehold register under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 in the name of the owner of the adjacent land for the adjacent land; and
-- (c) note any current registered interest or current registered notification that relates to the adjacent land against that computer freehold register in the order in which it appears on the computer freehold register cancelled under paragraph (a); and
-- (d) issue a computer interest register under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 for any registered interest or current registered notification that relates to land within the common marine and coastal area that was part of the computer freehold register cancelled under paragraph (a).
+- (a) cancel the record of title that comprises the land within the common marine and coastal area and the adjacent land; and
+- (b) issue a record of title in the name of the owner of the adjacent land for the adjacent land; and
+- (c) note any current registered interest or current registered notification that relates to the adjacent land against that record of title in the order in which it appears on the record of title cancelled under paragraph (a); and
+- (d) issue a record of title for any registered interest or current registered notification that relates to land within the common marine and coastal area that was part of the record of title cancelled under paragraph (a).
 
-(3) The Registrar may require the deposit of any survey plan necessary for the issue of a computer freehold register under subsection (2)(b).
+(3) The Registrar may require the deposit of any survey plan necessary for the issue of a record of title under subsection (2)(b).
 
 (4) To avoid doubt, no action taken under this section is subject to [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 23 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(2)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(2)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(2)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3213299"></a>
 
@@ -945,15 +970,23 @@ Nothing in this Act limits or affects—
 - (a) state the name of the applicant in whom the interest is vested and describe the position and extent of the reclaimed land; and
 - (b) describe the interest vested; and
 - (c) describe any encumbrances or restrictions imposed on the interest, including any restrictions that apply under [section 44](#DLM3213343); and
-- (d) where the interest vested is a freehold interest and in any other case where the Minister considers it appropriate, be sent by the Minister to the Registrar, with a request that a computer register be issued accordingly; and
+- (d) where the interest vested is a freehold interest and in any other case where the Minister considers it appropriate, be sent by the Minister to the Registrar, with a request that a record of title be issued accordingly; and
 - (e) where the Registrar receives a request under paragraph (d), be registered by the Registrar after receipt from the Minister.
 
 (3) The Registrar must, in accordance with a request made under subsection (2)(d),—
 
-- (a) issue a computer register under the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) in respect of the interest in the land vested by the *Gazette* notice; and
-- (b) record on that computer register—
+- (a) issue a record of title in respect of the interest in the land vested by the *Gazette* notice; and
+- (b) record on that record of title—
   - (i) that the land is reclaimed land subject to [subpart 3 of Part 2](#DLM3213310) of the Marine and Coastal Area (Takutai Moana) Act 2011; and
   - (ii) where the interest vested is a freehold interest, that the disposition of the freehold interest in that land is restricted by that subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(2)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 39(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 39(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3213339"></a>
 
@@ -1034,10 +1067,17 @@ Nothing in this Act limits or affects—
 - (a) state the name of the customary marine title group, and describe the position and extent of the reclaimed land; and
 - (b) describe the interest vested; and
 - (c) describe any encumbrances or restrictions imposed on the interest; and
-- (d) where the interest vested is a freehold interest and in any other case where the Minister considers it appropriate, be sent by the Minister to the Registrar, with a request that a computer register be issued accordingly; and
+- (d) where the interest vested is a freehold interest and in any other case where the Minister considers it appropriate, be sent by the Minister to the Registrar, with a request that a record of title be issued accordingly; and
 - (e) where the Registrar receives a request under paragraph (d), be registered by the Registrar after receipt from the Minister.
 
-(7) The Registrar must, in accordance with a request made under subsection (6)(d), issue a computer register under the [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) in respect of the interest in the land vested by the *Gazette* notice.
+(7) The Registrar must, in accordance with a request made under subsection (6)(d), issue a record of title in respect of the interest in the land vested by the *Gazette* notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(6)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 43(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Rights of first refusal
 
@@ -1045,7 +1085,7 @@ Nothing in this Act limits or affects—
 
 #### 44 Restrictions on disposition of freehold interest
 
-(1) For as long as a computer register issued for reclaimed land subject to this subpart contains a record made under [section 39(3)(b)](#DLM3597242), the freehold interest in the land may not be disposed of otherwise than in accordance with [section 45](#DLM3213344), but if that record is removed (in accordance with subsection (6) of this section) following a disposition in accordance with section 45, the freehold interest may be disposed of in any lawful way.
+(1) For as long as a record of title issued for reclaimed land subject to this subpart contains a record made under [section 39(3)(b)](#DLM3597242), the freehold interest in the land may not be disposed of otherwise than in accordance with [section 45](#DLM3213344), but if that record is removed (in accordance with subsection (6) of this section) following a disposition in accordance with section 45, the freehold interest may be disposed of in any lawful way.
 
 (2) However, the restriction in subsection (1) does not apply to a disposition that—
 
@@ -1060,14 +1100,17 @@ Nothing in this Act limits or affects—
 
 (5) A transfer instrument purporting to effect a disposition to which subsection (1) applies—
 
-- (a) may not be presented for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) unless the Minister has signed a certificate in respect of the disposition under subsection (3); and
+- (a) may not be presented for registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) unless the Minister has signed a certificate in respect of the disposition under subsection (3); and
 - (b) must, on being presented for registration under that Act, be accompanied by that certificate.
 
-(6) If the certificate presented under subsection (5)(b) states that the freehold interest in reclaimed land has been disposed of in accordance with [section 45](#DLM3213344), the Registrar must on registration of the transfer instrument remove from the computer register the record made under [section 39(3)(b)](#DLM3597242).
+(6) If the certificate presented under subsection (5)(b) states that the freehold interest in reclaimed land has been disposed of in accordance with [section 45](#DLM3213344), the Registrar must on registration of the transfer instrument remove from the record of title the record made under [section 39(3)(b)](#DLM3597242).
 
 <details><summary>Amendment history</summary>
 
+- Section 44(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 44(2)(a)(i): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 44(5)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 44(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1524,7 +1567,7 @@ In this section and in sections 64 and 65,—
 - (b) includes all necessary coastal protection work undertaken in a customary marine title area by a local authority or Crown agency; and
 - (c) includes any activity authorised by an enactment for the purpose of preventing any of the matters referred to in paragraph (a), including an activity in relation to—
   - (i) a state of emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md); or
-  - (ii) a biosecurity emergency declared under [section 144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Biosecurity Act 1993; or
+  - (ii) a biosecurity emergency declared under [section 144](../1993/95-biosecurity-act-1993.md#DLM316395) of the Biosecurity Act 1993; or
   - (iii) an emergency or a special emergency declared under [section 49B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384019) or [136](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384998) of the Hazardous Substances and New Organisms Act 1996; or
   - (iv) a marine oil spill response under the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659); or
   - (v) an emergency within the meaning of [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017; or
@@ -2001,7 +2044,7 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 (3) Royalties due under subsection (2)—
 
 - (a) are payable on and after the date on which—
-  - (i) a customary marine title order is sealed under [section 113](#DLM3597409); or
+  - (i) a customary marine title order is sealed under [section 113](#DLM3597415); or
   - (ii) an agreement is brought into effect under [section 96(1)(b)](#DLM3597409); but
 - (b) must be calculated from the date on which an application is made for—
   - (i) a recognition agreement under [section 95](#DLM3213431); or
@@ -2676,7 +2719,7 @@ The register is a public register within the meaning of [section 58](https://git
 
 (1) If a person in the common marine and coastal area is engaging in an activity that the Director-General or a delegate of the Director-General has reasonable grounds to believe constitutes a breach of any regulations made under [section 120](#DLM3213467) or any bylaws made under [section 121](#DLM3213468), the Director-General or the delegate may direct the person to stop that activity.
 
-(2) If the Director-General or a delegate of the Director-General has reasonable grounds to believe that the use or the location of a vehicle, vessel, or other moveable thing in the common marine and coastal area constitutes a breach of any regulations made under [section 120](#DLM3213467) or any bylaws made under [section 121](#DLM3213467), the Director-General or the delegate may—
+(2) If the Director-General or a delegate of the Director-General has reasonable grounds to believe that the use or the location of a vehicle, vessel, or other moveable thing in the common marine and coastal area constitutes a breach of any regulations made under [section 120](#DLM3213467) or any bylaws made under [section 121](#DLM3213468), the Director-General or the delegate may—
 
 - (a) take charge, or authorise another person to take charge, of the vehicle, vessel, or thing for the purpose of moving it or preparing it for movement; and
 - (b) move, or authorise another person to move, the vehicle, vessel, or thing to another location.
@@ -3267,7 +3310,7 @@ In this Part,—
 
 <a id="DLM3597452"></a>
 
-#### [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) (1987 No 65)
+#### Conservation Act 1987 (1987 No 65)
 
 [Section 2(1)](../1987/65-conservation-act-1987.md#DLM103616): insert in their appropriate alphabetical order:
 
@@ -3297,7 +3340,7 @@ In this Part,—
 
 <a id="DLM3213532"></a>
 
-#### [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) (1991 No 70)
+#### Crown Minerals Act 1991 (1991 No 70)
 
 [Section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543): definition of **access arrangement**: repeal and substitute:
 
@@ -3371,7 +3414,7 @@ Heading to [section 61](../1991/70-crown-minerals-act-1991.md#DLM246714): add �
 
 <a id="DLM3597466"></a>
 
-#### [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) (1996 No 88)
+#### Fisheries Act 1996 (1996 No 88)
 
 [Section 2(1)](../1996/88-fisheries-act-1996.md#DLM394199): insert the following definitions in their appropriate alphabetical order:
 
@@ -3402,7 +3445,7 @@ Heading to [section 89B](../1996/88-fisheries-act-1996.md#DLM396920): omit “**
 
 <a id="DLM3597477"></a>
 
-#### [Forest and Rural Fires Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md) (1977 No 52)
+#### Forest and Rural Fires Act 1977 (1977 No 52)
 
 Definition of **fire safety margin** in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md): omit “(other than land administered by the Minister of Conservation pursuant to section 9A of the Foreshore and Seabed Endowment Revesting Act 1991)” and substitute “other than the common marine and coastal area or any reclaimed land that is subject to subpart 3 of Part 2 of the Marine and Coastal Area (Takutai Moana) Act 2011 (as defined in section 29(1) of that Act)”.
 
@@ -3413,7 +3456,7 @@ Paragraph (a)(v) and (va) of the definition of **state area** in [section 2(1)](
 
 <a id="DLM3213547"></a>
 
-#### [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) (2000 No 1)
+#### Hauraki Gulf Marine Park Act 2000 (2000 No 1)
 
 [Section 33(2)(c)](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53174): omit “foreshore and seabed that is land owned by the Crown” and substitute “the common marine and coastal area”.
 
@@ -3427,7 +3470,7 @@ Heading to [section 39](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53181)
 
 <a id="DLM3597480"></a>
 
-#### [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) (1993 No 38)
+#### Historic Places Act 1993 (1993 No 38)
 
 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md): insert in their appropriate alphabetical order:
 
@@ -3445,7 +3488,7 @@ Heading to [section 39](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53181)
 
 <a id="DLM3213548"></a>
 
-#### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
+#### Local Government Act 1974 (1974 No 66)
 
 [Section 345(1A)](../1974/66-local-government-act-1974.md#DLM420626): repeal and substitute:
 
@@ -3453,7 +3496,7 @@ Heading to [section 39](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53181)
 
 <a id="DLM3597485"></a>
 
-#### [Local Government (Rating) Act 2002](../2002/6-local-government-rating-act-2002.md#DLM131393) (2002 No 6)
+#### Local Government (Rating) Act 2002 (2002 No 6)
 
 [Section 5](../2002/6-local-government-rating-act-2002.md#DLM132004): insert in their appropriate alphabetical order:
 
@@ -3484,7 +3527,7 @@ Heading to [section 39](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53181)
 
 <a id="DLM3597495"></a>
 
-#### [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) (1981 No 119)
+#### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
 [Section 2(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57011): insert in its appropriate alphabetical order:
 
@@ -3500,9 +3543,9 @@ Paragraph (a) of the definition of **railway** in section 2(1): insert “or for
 
 <a id="DLM3213549"></a>
 
-#### [Protected Objects Act 1975](../1975/41-antiquities-act-1975.md#DLM432115) (1975 No 41)
+#### Protected Objects Act 1975 (1975 No 41)
 
-New section 11A: insert after section 11:
+New section 11A: insert after [section 11](../1975/41-antiquities-act-1975.md#DLM432422):
 
 > #### 11A Taonga tūturu found in customary marine title area
 >
@@ -3510,9 +3553,9 @@ New section 11A: insert after section 11:
 
 <a id="DLM3213551"></a>
 
-#### [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) (1981 No 35)
+#### Public Works Act 1981 (1981 No 35)
 
-Section 2: insert in its appropriate alphabetical order:
+[Section 2](../1981/35-public-works-act-1981.md#DLM45433): insert in its appropriate alphabetical order:
 
 > **common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
@@ -3528,7 +3571,7 @@ Definition of **public foreshore and seabed** in section 2: repeal.
 
 <a id="DLM3598200"></a>
 
-#### [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) (1991 No 69)
+#### Resource Management Act 1991 (1991 No 69)
 
 Definitions of **access rights**, **board**, **customary rights order**, **foreshore and seabed reserve**, **holder**, **management plan**, **public foreshore and seabed**, and **recognised customary activity** in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272): repeal.
 
@@ -3837,7 +3880,7 @@ Heading to [section 293A](../1991/69-resource-management-act-1991.md#DLM238254):
 
 <a id="DLM3213587"></a>
 
-#### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 [Section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897): insert in its appropriate alphabetical order:
 
@@ -3859,7 +3902,7 @@ Heading to [section 293A](../1991/69-resource-management-act-1991.md#DLM238254):
 
 <a id="DLM3598244"></a>
 
-#### [Commodity Levies (Mussel, Oyster, and Salmon) Order 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md) (SR 2007/212)
+#### Commodity Levies (Mussel, Oyster, and Salmon) Order 2007 (SR 2007/212)
 
 [Clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md): insert in its appropriate alphabetical order:
 
@@ -3871,7 +3914,7 @@ Heading to [section 293A](../1991/69-resource-management-act-1991.md#DLM238254):
 
 <a id="DLM3598247"></a>
 
-#### [Marine Mammals Protection Regulations 1992](../../../secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md#DLM168285) (SR 1992/322)
+#### Marine Mammals Protection Regulations 1992 (SR 1992/322)
 
 [Regulation 2](../../../secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md#DLM168290): insert in its appropriate alphabetical order:
 
@@ -3883,7 +3926,7 @@ Heading to [section 293A](../1991/69-resource-management-act-1991.md#DLM238254):
 
 <a id="DLM3598250"></a>
 
-#### [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md#DLM195259) (SR 2003/153)
+#### Resource Management (Forms, Fees, and Procedure) Regulations 2003 (SR 2003/153)
 
 [Regulation 10(2)(h)](../../../secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md#DLM168828): omit “the holder of a customary rights order who” and substitute “a protected customary rights group that”.
 
@@ -3906,6 +3949,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
