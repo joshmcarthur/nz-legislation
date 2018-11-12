@@ -9,19 +9,19 @@ assent: "1993-06-25"
 
 # Housing Assets Transfer Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/50-housing-assets-transfer-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/50/en/2003-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/50-housing-assets-transfer-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/50-housing-assets-transfer-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/50/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2003
+**Version as at:** 12 November 2018
 
 **Assent:** 25 June 1993
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Department of Building and Housing.
+This Act is administered by the Ministry of Housing and Urban Development.
 
 An Act to provide for the transfer of certain mortgages, land, and housing-related assets of the Crown to Housing New Zealand Corporation and to provide for related matters
 
@@ -85,9 +85,15 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 (1) The Corporation may act as agent for the Crown in the management of any housing assets referred to in paragraph (a) or paragraph (b) or paragraph (c) of [section 2](#DLM302553) on such terms and conditions and for such remuneration as may be agreed in writing from time to time between the Ministers and the Corporation and, for that purpose, may exercise the powers and functions conferred on the Crown or any other person by the [Maori Housing Act 1935](../1935/34-native-housing-act-1935.md#DLM219026) and the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191).
 
-(2) A copy of any instrument of appointment under this section may be lodged with a District Land Registrar or Chief Surveyor and shall, for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), be conclusive evidence of the authority of the Corporation to exercise those powers and functions.
+(2) A copy of any instrument of appointment under this section may be lodged with the Registrar-General of Land or Surveyor-General and shall, for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be conclusive evidence of the authority of the Corporation to exercise those powers and functions.
 
 (3) Without limiting subsection (1), the Corporation may execute on behalf of the Crown a transfer to any purchaser of the estate or interest of the Crown in any land that has been sold to that purchaser pursuant to the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM302568"></a>
 
@@ -121,7 +127,7 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 - (d) shall release any surety from any obligation; or
 - (e) shall invalidate or discharge any contract or security.
 
-(2) District Land Registrars and other persons charged with the keeping of books or registers shall make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any housing assets in the Corporation under this Act.
+(2) The Registrar-General of Land and all other persons charged with the keeping of books or registers shall make such entries in their respective books or registers and do everything necessary to give effect to the vesting of any housing assets in the Corporation under this Act.
 
 (3) A certificate, signed by the Chief Surveyor for the land district in which the land is situated, that land described in the certificate, or described in any document on which the certificate appears, is land vested in the Corporation pursuant to this Act, shall be sufficient evidence, in the absence of proof to the contrary, that the land was so vested.
 
@@ -137,6 +143,7 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 <details><summary>Amendment history</summary>
 
+- Section 7(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 7(4): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -145,51 +152,49 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 #### 8 Title to housing assets vested in Corporation
 
-(1) A District Land Registrar shall, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee,—
+(1) The Registrar-General of Land must, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee, register the Corporation as the owner, in substitution for the Crown, of the estate or the interest of the Crown in—
 
-- (a) register the Corporation as the proprietor, in substitution for the Crown, of the estate or the interest of the Crown in land that is incorporated in the register or otherwise registered in the land registration district concerned and that is vested in the Corporation pursuant to this Act; and
-- (b) make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to give effect to this section.
+- (a) land, other than land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in the Corporation pursuant to this Act; or
+- (b) land that is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) but for which no record of title has been issued and that is vested in the Corporation pursuant to this Act.
 
-(2) A District Land Registrar shall, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee, issue a certificate of title for land, other than land that is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), that is vested in the Corporation pursuant to this Act in [form 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Schedule 1 of the Land Transfer Act 1952, amended as appropriate.
-
-(3) A District Land Registrar shall, on written application by a person authorised by either of the Ministers and on payment of any prescribed fee, issue a certificate of title for land that is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) but for which no certificate of title has been issued and that is vested in the Corporation pursuant to this Act in [form 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Schedule 1 of the Land Transfer Act 1952, amended as appropriate.
-
-(4) Every application under subsection (1) or subsection (2) or subsection (3) shall—
+(2) Every application under subsection (1) must—
 
 - (a) state that the land has been vested in the Corporation under this Act; and
 - (b) contain a description of the land that is sufficient to identify it; and
-- (c) in the case of any application under subsection (2), be accompanied by a certificate by the Chief Surveyor for the district concerned as to the correctness of the description.
+- (c) in the case of land that has not previously been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be accompanied by a certificate from the Surveyor-General in the form required by [section 9(1)](#DLM302572).
 
-(5) A District Land Registrar shall, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee,—
+(3) The Registrar-General of Land must, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee, register the Corporation as owner, in substitution for the Crown, of the estate or interest of the Crown as mortgagee under any mortgage of land that is vested in the Corporation pursuant to this Act.
 
-- (a) register the Corporation as proprietor, in substitution for the Crown, of the estate or interest of the Crown as mortgagee under any mortgage of land that is registered in the land registration district concerned and that is vested in the Corporation pursuant to this Act; and
-- (b) make such entries in the register and on any outstanding documents of title as are necessary for that purpose.
+(4) Any other person charged with the keeping of any books or registers must, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee,—
 
-(6) Any other person charged with the keeping of any books or registers shall, on written application by any person authorised by either of the Ministers and on payment of any prescribed fee,—
+- (a) register the Corporation, in substitution for the Crown, as the mortgagee under any mortgage of land or as the holder of any other security, not being a mortgage or security registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in the Corporation pursuant to this Act; and
+- (b) make any entries in those books or registers necessary for that purpose.
 
-- (a) register the Corporation, in substitution for the Crown, as the mortgagee under any mortgage of land or as the holder of any other security, not being a mortgage or security registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), that is vested in the Corporation pursuant to this Act; and
-- (b) make such entries in those books or registers as may be necessary for that purpose.
-
-(7) Every application under subsection (5) or subsection (6) shall—
+(5) Every application under subsection (3) or (4) must—
 
 - (a) state that the mortgage or security has been vested in the Corporation under this Act; and
 - (b) contain a description of the mortgage or security that is sufficient to identify it.
 
-1990 No 105 [s 9](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222678)
+<details><summary>Amendment history</summary>
+
+- Section 8: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM302572"></a>
 
 #### 9 Land certification
 
-(1) Before a District Land Registrar issues a certificate of title in respect of any land, other than land that is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), that is vested in the Corporation pursuant to this Act, the District Land Registrar shall either receive under the hand of, or request from, the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in a form substantially similar to the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts and reservations affecting it, and any other matters that the District Land Registrar considers appropriate.
+(1) Before the Registrar-General of Land issues a record of title in respect of any land, other than land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), that is vested in the Corporation pursuant to this Act, the Registrar-General of Land must either receive under the hand of, or request from, the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002 or the Surveyor-General a certificate in a form substantially similar to the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts and reservations affecting it, and any other matters that the Registrar-General of Land considers appropriate.
 
-(2) A certificate in accordance with subsection (1) shall be filed by the District Land Registrar in the land registry office and shall be conclusive evidence to the District Land Registrar of the matters required to be stated in it.
+(2) A certificate in accordance with subsection (1) must be recorded by the Registrar-General of Land in the register and is conclusive evidence to the Registrar-General of Land of the matters required to be stated in it.
 
 1990 No 105 [s 10](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222679)
 
 <details><summary>Amendment history</summary>
 
-- Section 9(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 9(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 9(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -197,17 +202,20 @@ The Ministers shall, before exercising the powers conferred on them by this Act 
 
 #### 10 Certification of easements
 
-(1) Where land is vested in the Corporation pursuant to this Act subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall include in the certificate given under [section 9(1)](#DLM302572) a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching thereto.
+(1) Where land is vested in the Corporation pursuant to this Act subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall include in the certificate given under [section 9(1)](#DLM302572) a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching thereto.
 
-(2) The District Land Registrar shall enter a memorial of the easement upon the relevant certificate of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
+(2) The Registrar-General of Land shall enter a memorial of the easement upon the relevant record of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
 
-(3) Where a memorial of an easement is entered upon the relevant certificate of title under subsection (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(3) Where a memorial of an easement is entered upon the relevant record of title under subsection (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 1986 No 124 [s 26A](../1986/124-state-owned-enterprises-act-1986.md#DLM98092); 1992 No 27 [s 6](../1992/27-state-owned-enterprises-amendment-act-1992.md#DLM261070)
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 10(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 10(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -284,50 +292,23 @@ to the Crown, the Maori Land Board, the Board of Maori Affairs, the chief execut
 
 [Section 17](../1955/51-housing-act-1955.md#DLM291301), [18](../1955/51-housing-act-1955.md#DLM291302), [21 to 30](../1955/51-housing-act-1955.md#DLM291310), and [37](../1955/51-housing-act-1955.md#DLM291349)
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Housing Assets Transfer Act 1993. The reprint incorporates all the amendments to the Act as at 1 July 2003, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Housing Assets Transfer Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
