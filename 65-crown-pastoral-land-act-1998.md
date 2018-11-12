@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Crown Pastoral Land Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 23 June 1998
 
@@ -867,11 +867,12 @@ If the lessee accepts, or fails to respond to, an initial assessment under [sect
 
 (6) If the Commissioner becomes aware of a base carrying capacity to which [section 23E(a)(i)](#DLM4594200) applies or receives a notice referred to in subsection (5) in relation to the base carrying capacity of a pastoral lease, the Commissioner must as soon as practicable advise the Registrar-General of Land of the base carrying capacity of the pastoral lease.
 
-(7) If the Registrar-General of Land receives advice under subsection (6), the Registrar-General of Land must, on any relevant computer register, note a memorial that specifies the base carrying capacity of the pastoral lease.
+(7) If the Registrar-General of Land receives advice under subsection (6), the Registrar-General of Land must, on any relevant record of title, note a memorial that specifies the base carrying capacity of the pastoral lease.
 
 <details><summary>Amendment history</summary>
 
 - Section 23I: inserted, on 6 July 2012, by [section 6](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404640) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 23I(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1684,23 +1685,32 @@ its acceptance by that holder does not take effect unless it is also accepted by
 - (a) any person has accepted a substantive proposal; and
 - (b) that proposal relates to land held in fee simple, or land held under a lease registered under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585),—
 
-the Commissioner must sign and forward to the appropriate District Land Registrar a written notice of the acceptance of the proposal, describing the proposal in general terms.
+the Commissioner must sign and forward to the Registrar-General of Land a written notice of the acceptance of the proposal, describing the proposal in general terms.
 
-(2) The District Land Registrar must register the notice against every relevant instrument of title to the land or lease.
+(2) The Registrar-General of Land must register the notice against the record of title to the land or lease.
 
 (3) In the case of a notice relating to a lease, the validity of the notice is not affected by any misdescription of the land it relates to if it—
 
 - (a) specifies the lease; and
 - (b) contains (or has attached to it) an illustrative diagram of the land showing how it has been designated.
 
-(4) Every person who, after the notice has been registered, acquires an estate or interest in any land against whose instrument of title it has been registered is bound by the acceptance of the proposal to which it relates to the same extent as the person who accepted the proposal; and this Act has effect accordingly.
+(4) Every person who, after the notice has been registered, acquires an estate or interest in any land against whose record of title it has been registered is bound by the acceptance of the proposal to which it relates to the same extent as the person who accepted the proposal; and this Act has effect accordingly.
 
 (5) If a person acquires an estate or interest in any land—
 
 - (a) after any person has accepted a proposal (put to that person under [section 46](#DLM427042)) relating to the land; and
-- (b) before a notice registered under this section against the certificate of title to it was lodged for registration,—
+- (b) before a notice registered under this section against the record of title to it was lodged for registration,—
 
 this Part has effect as if the entire proposal had been rejected.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 61(2): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 61(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 61(5)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM427064"></a>
 
@@ -1749,7 +1759,13 @@ the Chief Surveyor must sign and date on both copies of the plan a written notic
 
 #### 64 Commissioner to register accepted proposals and approved plans
 
-On receiving an approved plan, the Commissioner must lodge it and a copy of the proposal to which it relates with the appropriate District Land Registrar, who must register them against every instrument of title to land to which they relate.
+On receiving an approved plan, the Commissioner must lodge it and a copy of the proposal to which it relates with the Registrar-General of Land, who must register them against every record of title to land to which they relate.
+
+<details><summary>Amendment history</summary>
+
+- Section 64: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM427067"></a>
 
@@ -1810,12 +1826,18 @@ When land that an approved plan designates as land to be restored to Crown contr
 
 (1) When an approved plan designating land as land to be disposed of to a specified person has been registered, the Commissioner must promptly, in accordance with the plan (but subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987), dispose of it under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
-(2) In complying with subsection (1), the Commissioner must act as if the reviewable instrument concerned were already surrendered (and the District Land Registrar must act likewise); but the instrument in fact continues in force until a certificate of title or registered lease is issued for the land concerned, and is then deemed to have been surrendered in respect of that land.
+(2) In complying with subsection (1), the Commissioner must act as if the reviewable instrument concerned were already surrendered (and the Registrar-General of Land must act likewise); but the instrument in fact continues in force until a record of title or registered lease is issued for the land concerned, and is then deemed to have been surrendered in respect of that land.
 
 (3) When an approved plan designating land as land that may be disposed of to any person has been registered,—
 
 - (a) the instrument is deemed to have been surrendered in respect of the land; and
 - (b) the Commissioner must try to dispose of the land under the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
+
+<details><summary>Amendment history</summary>
+
+- Section 69(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM427072"></a>
 
@@ -2211,11 +2233,18 @@ has been registered or (in the case of land held under an occupation licence) wh
 
 (1) Despite any enactment or rule of law, there may be reserved over land disposed of under [Part 2](#DLM427015) or [Part 3](#DLM427085) a covenant in favour of the Commissioner providing for the management of the land, and the monitoring of activities undertaken on the land and their effects on the land.
 
-(2) A sustainable management covenant runs with the land over which it was reserved; and is an interest in land for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(2) A sustainable management covenant runs with the land over which it was reserved; and is an interest in land for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(3) On application by the Commissioner, the District Land Registrar of the land registration district in which the land over which a sustainable management covenant has been reserved is situated must take all steps, and make all entries in the registers, necessary to give effect to the covenant's registration.
+(3) On application by the Commissioner, the Registrar-General of Land must take all steps, and make all entries in the registers, necessary to give effect to the covenant's registration.
 
 (4) With the prior written consent of the regional or district council in which the land over which a sustainable management covenant has been reserved is situated, the Commissioner may transfer to the council the Commissioner's interest in the covenant.
+
+<details><summary>Amendment history</summary>
+
+- Section 97(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 97(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM427205"></a>
 
@@ -2229,7 +2258,13 @@ has been registered or (in the case of land held under an occupation licence) wh
 
 #### 99 Commissioner to meet certain official costs
 
-The Commissioner must pay the appropriate costs of any action taken by a Chief Surveyor or District Land Registrar under [Part 2](#DLM427015) or [Part 3](#DLM427085).
+The Commissioner must pay the appropriate costs of any action taken by a Chief Surveyor or the Registrar-General of Land under [Part 2](#DLM427015) or [Part 3](#DLM427085).
+
+<details><summary>Amendment history</summary>
+
+- Section 99: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM427207"></a>
 
@@ -2310,9 +2345,13 @@ The enactments specified in [Schedule 2](#DLM427218) are repealed.
 
 see section 2
 
+<a id="LMS117935"></a>
+
 #### 1 Title
 
 This Act is the [Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404602).
+
+<a id="LMS117936"></a>
 
 #### 2 Commencement
 
@@ -2323,15 +2362,21 @@ This Act comes into force on the earlier of—
 
 <details><summary>Amendment history</summary>
 
-- Section 2(b): this Act brought into force, on 6 July 2012, by the [Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/168-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-commencement-order.md#DLM4554167) (SR 2012/168).
+- Section 2(b): this Act brought into force, on 6 July 2012, by [clause 2](../../../secondary-legislation/pco-drafted/2012/168-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-commencement-order.md#DLM4554172) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act Commencement Order 2012 (SR 2012/168).
 
 </details>
+
+<a id="LMS117937"></a>
 
 #### 3 Principal Act amended
 
 This Act amends the Crown Pastoral Land Act 1998.
 
+<a id="LMS117939"></a>
+
 ## Part 2 Miscellaneous
+
+<a id="LMS117938"></a>
 
 #### 7 Transitional provision in respect of Part 1A of Crown Pastoral Land Act 1998 (as inserted by section 6 of this Act)
 
@@ -2372,6 +2417,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
