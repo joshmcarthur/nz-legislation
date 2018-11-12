@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Crown Research Institutes Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 12 November 2018
 
 **Assent:** 15 June 1992
 
@@ -708,7 +708,7 @@ made between the owner for the time being of the land and the holder for the tim
 
 #### 29 Provisions relating to transfer of land
 
-(1) Notwithstanding any other provision of this Act, Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) and any lands of the Crown other than lands registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that are to be transferred to a Crown Research Institute pursuant to this Act shall—
+(1) Notwithstanding any other provision of this Act, Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) and any lands of the Crown other than lands registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) that are to be transferred to a Crown Research Institute pursuant to this Act shall—
 
 - (a) be identified by an adequate legal description, or on plans lodged in the office of the Chief Surveyor for the land district in which the land is situated (being plans certified as correct for the purposes of this section by that Chief Surveyor); and
 - (b) vest in the Crown Research Institute—
@@ -728,6 +728,12 @@ made between the owner for the time being of the land and the holder for the tim
 (7) Nothing in this Act or in any transfer of land to a Crown Research Institute pursuant to this Act shall derogate from the provisions of [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
 
 1986 No 124 [s 24](../1986/124-state-owned-enterprises-act-1986.md#DLM98075); 1987 No 117 s 7(1), (2); 1990 No 31 [s 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750); 1991 No 70 s 121; 1992 No 27 [s 5](27-state-owned-enterprises-amendment-act-1992.md#DLM261069)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM265636"></a>
 
@@ -763,13 +769,21 @@ whichever is later, and the parties have not agreed on other terms for the sale 
 
 #### 31 Obligation to lodge caveat
 
-(1) Where, before 30 June 1994, land or an interest in land is transferred to a Crown Research Institute pursuant to this Act or by another Crown Research Institute, the Crown or, as the case may be, the Crown Research Institute transferring the land or interest shall, for the purpose of protecting the rights of persons from whom that land or interest was acquired and their successors to have that land or interest offered to them under [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981, lodge an appropriate caveat under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and this section shall be sufficient authority for the lodging of such a caveat.
+(1) Where, before 30 June 1994, land or an interest in land is transferred to a Crown Research Institute pursuant to this Act or by another Crown Research Institute, the Crown or, as the case may be, the Crown Research Institute transferring the land or interest shall, for the purpose of protecting the rights of persons from whom that land or interest was acquired and their successors to have that land or interest offered to them under [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981, lodge an appropriate caveat under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), and this section shall be sufficient authority for the lodging of such a caveat.
 
-(2) For the purposes of this section, the rights of persons from whom land or an interest in land was acquired and their successors to have that land or interest offered to them under [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 shall be deemed to be interests in land for the purposes of [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(2) For the purposes of this section, the rights of persons from whom land or an interest in land was acquired and their successors to have that land or interest offered to them under [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 shall be deemed to be interests in land for the purposes of [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017.
 
-(3) In stating, in a caveat lodged pursuant to subsection (1), the interest claimed by the caveator, it shall be sufficient, for the purposes of [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, to refer to [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 and this section.
+(3) In stating, in a caveat lodged pursuant to subsection (1), the interest claimed by the caveator, it shall be sufficient, for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), to refer to [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 and this section.
 
 1974 No 66 [s 594ZG](../1974/66-local-government-act-1974.md#DLM422644); 1989 No 29 [s 34(1)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159253)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 31(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 31(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM265640"></a>
 
@@ -804,34 +818,41 @@ The provisions of Part 2 of the Land Settlement Promotion and Land Acquisition A
 
 #### 35 Title to land
 
-(1) A District Land Registrar shall, on written application by any person authorised by a shareholding Minister and on payment of the prescribed fee,—
+(1) The Registrar-General of Land shall, on written application by any person authorised by a shareholding Minister and on payment of the prescribed fee,—
 
-- (a) register a Crown Research Institute as the proprietor, in substitution for the Crown, of the estate or the interest of the Crown in any land that is incorporated in the register or otherwise registered in the Land Registry Office of the land registration district concerned and that is transferred to the Crown Research Institute pursuant to this Act; and
+- (a) register a Crown Research Institute as the proprietor, in substitution for the Crown, of the estate or the interest of the Crown in any land for which a record of title has been issued and that is transferred to the Crown Research Institute pursuant to this Act; and
 - (b) make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to give effect to this section.
 
 (2) The powers conferred by subsection (1) may be exercised in respect of an estate or interest that is incorporated in the register by virtue of a lease or licence that has expired or has been determined.
 
-(3) A District Land Registrar shall, on written application by any person authorised by a shareholding Minister and on payment of the prescribed fee, issue a certificate of title for land vested in a Crown Research Institute pursuant to [section 29(1)](#DLM265635) of this Act in form 1 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, amended as appropriate.
+(3) The Registrar-General of Land must, on written application by any person authorised by a shareholding Minister and on payment of the prescribed fee, issue a record of title for land vested in a Crown Research Institute pursuant to [section 29(1)](#DLM265635) of this Act.
 
-(4) As soon as registration is accomplished in accordance with subsection (1) or a certificate of title is issued in accordance with subsection (3), the Crown Research Institute shall, except where the interest acquired is either an easement in gross or an estate as lessee or mortgagee, be deemed to be seized of an estate in fee simple in possession in respect of that land.
+(4) As soon as registration is accomplished in accordance with subsection (1) or a record of title is issued in accordance with subsection (3), the Crown Research Institute shall, except where the interest acquired is either an easement in gross or an estate as lessee or mortgagee, be deemed to be seized of an estate in fee simple in possession in respect of that land.
 
 (5) Applications in accordance with subsections (1) and (3) shall specify the name of the Crown Research Institute and the date of the agreement, together with a description of the land sufficient to identify it and, in the case of applications under subsection (3), a certificate by the Chief Surveyor for the district concerned as to the correctness of such description.
 
 1986 No 124 [s 25](../1986/124-state-owned-enterprises-act-1986.md#DLM98081); 1989 No 57 s 2
 
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 35(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 35(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 35(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM265645"></a>
 
 #### 36 Land certification
 
-(1) Before a District Land Registrar issues a certificate of title in respect of any land vested in a Crown Research Institute pursuant to [section 29(1)](#DLM265635), the District Land Registrar shall either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the District Land Registrar considers appropriate.
+(1) Before the Registrar-General of Land issues a record of title in respect of any land vested in a Crown Research Institute pursuant to [section 29(1)](#DLM265635), the Registrar-General of Land must either receive or request from the Surveyor-General a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the Registrar-General of Land considers appropriate.
 
-(2) A certificate in accordance with subsection (1) shall be filed by the District Land Registrar in the Land Registry Office and shall be conclusive evidence to the District Land Registrar of the matters required to be stated in that certificate.
-
-1986 No 124 [s 26](../1986/124-state-owned-enterprises-act-1986.md#DLM98085); 1987 No 117 s 8; 1989 No 57 s 3(1), (2)
+(2) The certificate referred to in subsection (1) must be accepted by the Registrar-General of Land.
 
 <details><summary>Amendment history</summary>
 
-- Section 36(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 36: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -839,17 +860,15 @@ The provisions of Part 2 of the Land Settlement Promotion and Land Acquisition A
 
 #### 37 Certification of easements
 
-(1) Where land is vested in a Crown Research Institute pursuant to [section 29(1)](#DLM265635) subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor shall include in the certificate given under [section 36(1)](#DLM265645) of this Act a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching thereto.
+(1) Where land is vested in a Crown Research Institute pursuant to [section 29(1)](#DLM265635), subject to the reservation of or together with any easement, not being an easement previously registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Chief Executive of Land Information New Zealand or the Surveyor-General must include in the certificate given under [section 36(1)](#DLM265645) of this Act a sufficient description of the easement and particulars as to the rights and powers, terms, covenants, conditions, or restrictions attaching to it.
 
-(2) The District Land Registrar shall enter a memorial of the easement upon the relevant certificate of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
+(2) The Registrar-General of Land must register the easement on the relevant record of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
 
-(3) Where a memorial of an easement is entered upon the relevant certificate of title under subsection (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
-
-1986 No 124 [s 26A](../1986/124-state-owned-enterprises-act-1986.md#DLM98092); 1992 No 27 [s 6](27-state-owned-enterprises-amendment-act-1992.md#DLM261070)
+(3) If an easement is registered under subsection (2), it must be treated for all purposes, including all subsequent dealings, as if it had been created under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 <details><summary>Amendment history</summary>
 
-- Section 37(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 37: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -931,7 +950,7 @@ A failure by a Crown Research Institute to comply with any provision contained i
   - (i) that are authorised or required to be taken by or under any regulations made under [section 69](../1949/19-forests-act-1949.md#DLM257170) or [section 70](../1949/19-forests-act-1949.md#DLM257180) of the Forests Act 1949; and
   - (ii) that relate to the control or eradication of any infection or disease that may be injurious to or may cause any unhealthy condition in any tree, tree seed, timber, or timber produce.
 
-(2) Notwithstanding anything in this Act, the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), or the [Companies Act 1993](#DLM264291), and notwithstanding any rule of law or the constitution of any Crown Research Institute, where this section applies, the Prime Minister may from time to time, after consultation with the shareholding Ministers, by notice in writing give to the board of a Crown Research Institute such directions with respect to the operations of the Crown Research Institute as the Prime Minister considers necessary in the circumstances.
+(2) Notwithstanding anything in this Act, the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), and notwithstanding any rule of law or the constitution of any Crown Research Institute, where this section applies, the Prime Minister may from time to time, after consultation with the shareholding Ministers, by notice in writing give to the board of a Crown Research Institute such directions with respect to the operations of the Crown Research Institute as the Prime Minister considers necessary in the circumstances.
 
 (3) Where, pursuant to subsection (2), the Prime Minister gives any directions to the board of a Crown Research Institute, that board shall ensure that those directions are complied with.
 
@@ -1005,7 +1024,7 @@ A failure by a Crown Research Institute to comply with any provision contained i
 
 <details><summary>Amendment history</summary>
 
-- Section 48: brought into force, on 10 April 1998, by the [Crown Research Institutes Act Commencement Order 1998](../../../secondary-legislation/pco-drafted/1998/40-crown-research-institutes-act-commencement-order-1998.md#DLM245467) (SR 1998/40).
+- Section 48: brought into force, on 10 April 1998, by [clause 2](../../../secondary-legislation/pco-drafted/1998/40-crown-research-institutes-act-commencement-order-1998.md#DLM245472) of the Crown Research Institutes Act Commencement Order 1998 (SR 1998/40).
 
 </details>
 
@@ -1169,7 +1188,7 @@ A failure by a Crown Research Institute to comply with any provision contained i
 
 |  |
 | --- |
-| *(Which repeals take effect on the commencement of section 48)* |
+| *(Which repeals take effect on the commencement of [section 48](#DLM265669))* |
 
 <a id="DLM2545728"></a>
 
@@ -1238,6 +1257,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
