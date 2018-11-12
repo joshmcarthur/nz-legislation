@@ -9,11 +9,19 @@ assent: "2017-08-14"
 
 # Ngāti Pūkenga Claims Settlement Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/39/en/2017-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/39-ngati-pukenga-claims-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/39/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 **Assent:** 14 August 2017
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -319,19 +327,22 @@ It is the intention of Parliament that the provisions of this Act are interprete
 - (c) a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year:
 - (d) the days observed as the anniversaries of the provinces of Auckland and Wellington.
 
-(2) In this Act, unless the context otherwise requires, until the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is repealed by the [Land Transfer Act 2017](30-land-transfer-act-2017.md#DLM6731002),—
+(2) *\[Repealed\]*
 
-- (a) a reference to the [Land Transfer Act 2017](30-land-transfer-act-2017.md#DLM6731002) is a reference to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
-- (b) a reference to a record of title is a reference to a computer register or, as appropriate, to a computer freehold register, computer interest register, or certificate of title:
-- (c) a reference to a provision of the [Land Transfer Act 2017](30-land-transfer-act-2017.md#DLM6731002) is a reference to the provision of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that is replaced by, or corresponds to, that provision of the Land Transfer Act 2017.
-
-(3) This subsection and subsection (2) are repealed on the date on which the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is repealed.
+(3) *\[Repealed\]*
 
 OIC LI 2018/192 2018-11-12
 
 [Ngāti Pūkenga Claims Settlement Act 2017](#DLM6745601)
 
 Section 11(2), (3) of this Act is repealed on the date in which the Land Transfer Act 1952 is repealed (section 248(1) of the Land Transfer Act 2017). pco 21478 LI 2018/192 brought the Land Transfer Act 2017 into force on 12 November 2018. (Doreen 11/10/18)
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2): repealed, on 12 November 2018, by section 11(3).
+- Section 11(3): repealed, on 12 November 2018, by section 11(3).
+
+</details>
 
 <a id="DLM6745696"></a>
 
@@ -746,7 +757,7 @@ The only purposes of the statutory acknowledgement are—
 
 #### 33 Heritage New Zealand Pouhere Taonga and Environment Court to have regard to statutory acknowledgement
 
-(1) This section applies to an application made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area.
+(1) This section applies to an application made under [section 44](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005562), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [61](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005587) of the Heritage New Zealand Pouhere Taonga Act 2014 for an authority to undertake an activity that will or may modify or destroy an archaeological site within a statutory area.
 
 (2) On and from the effective date, Heritage New Zealand Pouhere Taonga must have regard to the statutory acknowledgement relating to the statutory area in exercising its powers under [section 48](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of the Heritage New Zealand Pouhere Taonga Act 2014 in relation to the application.
 
@@ -2196,18 +2207,20 @@ Despite [clause 1](#DLM6745953), a notice given in accordance with clause 1(a) m
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Legislative history**
+**Reprints notes**
 
-2016-02-29 Introduction (Bill 119–1)
+### 1 General
 
-2016-04-13 First reading and referral to Māori Affairs Committee
+This is a reprint of the Ngāti Pūkenga Claims Settlement Act 2017 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2017-03-03 Reported from Māori Affairs Committee (Bill 119–2)
+### 2 Legal status
 
-2017-07-05 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2017-08-09 Committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2017-08-14 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Justice.
+### 4 Amendments incorporated in this reprint
+
+Ngāti Pūkenga Claims Settlement Act 2017 (2017 No 39): [section 11(3)](#DLM6745630)
