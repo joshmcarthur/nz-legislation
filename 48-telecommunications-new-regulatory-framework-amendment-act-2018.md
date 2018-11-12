@@ -9,7 +9,7 @@ assent: "2018-11-12"
 
 # Telecommunications (New Regulatory Framework) Amendment Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/48/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/48/en/2018-11-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 12 November 2018
 
@@ -1994,7 +1994,7 @@ Replace section 156T with:
 >   - (i) the scheme fails to achieve the purpose set out in section 247; or
 >   - (ii) the scheme provider fails to achieve the purpose set out in section 248.
 >
-> (2) The Minister may not recommend the making of an Order in Council under subsection (1)(a) to (c) unless the Minister is satisfied that appropriate consultation has been carried out in accordance with section 156ZJ.
+> (2) The Minister may not recommend the making of an Order in Council under subsection (1) unless the Minister is satisfied that appropriate consultation has been carried out in accordance with section 156ZJ.
 
 <a id="LMS111597"></a>
 
