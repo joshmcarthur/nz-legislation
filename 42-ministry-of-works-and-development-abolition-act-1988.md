@@ -9,17 +9,17 @@ assent: "1988-03-31"
 
 # Ministry of Works and Development Abolition Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/42/en/1992-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/42/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 1992
+**Version as at:** 12 November 2018
 
 **Assent:** 31 March 1988
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the State Services Commission.
 
@@ -101,7 +101,13 @@ and until transferred every such consent, privilege, grant, permit, or other rig
 
 (1) Any lease, licence, statutory land charge, mortgage, debenture, instrument by way of security, deed of covenant, deed of encumbrance, easement, *profit à prendre*, or any other like interest howsoever held by the Minister of Works and Development (whether for and on behalf of the Crown or otherwise) shall forthwith upon the commencement of this Act vest in the Minister of Lands acting for and on behalf of the Crown, who may do all such things and matters in relation to the administration of such interests as may be necessary or expedient.
 
-(2) Any instrument relating to any interest referred to in subsection (1) may be acted upon by any District Land Registrar, Registrar of Companies, or Registrar of the High Court in relation to any variation, discharge, or other action upon request from the Minister of Lands acting for and on behalf of the Crown.
+(2) Any instrument relating to any interest referred to in subsection (1) may be acted upon by the Registrar-General of Land, any Registrar of Companies, or any Registrar of the High Court in relation to any variation, discharge, or other action upon request from the Minister of Lands acting for and on behalf of the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM131615"></a>
 
@@ -124,6 +130,8 @@ The enactments specified in the [Schedule](#DLM131616) are hereby amended in the
 <a id="DLM3814808"></a>
 
 #### Auckland Regional Authority Act 1963 (1963 No 18 (L))
+
+*\[Repealed\]*
 
 <a id="DLM2785202"></a>
 
@@ -167,49 +175,22 @@ The enactments specified in the [Schedule](#DLM131616) are hereby amended in the
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Ministry of Works and Development Abolition Act 1988. The reprint incorporates all the amendments to the Act as at 1 July 1992, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Ministry of Works and Development Abolition Act 1988 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Local Government Amendment Act 1992 (1992 No 42): [section 78](../1992/42-local-government-amendment-act-1992.md#DLM261859)
