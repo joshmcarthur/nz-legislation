@@ -10,9 +10,9 @@ gazetted: "2011-07-21"
 
 # Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/254/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/254/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2016
+**Version as at:** 12 November 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry for the Environment.
 
-Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
+Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the relevant Minister following the Canterbury Earthquake Recovery Review Panel's review of a draft of the order.
@@ -103,7 +103,7 @@ This order is revoked on the close of 30 June 2021.
   - (iii) any remediation work required as a result of the effects of the activities specified in subparagraphs (i) and (ii); but
 - (b) does not include the permanent storage or permanent disposal of earthquake waste.
 
-(2) Terms used but not defined in this order, but defined in the [Act](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), have the same meaning as in the Act.
+(2) Terms used but not defined in this order, but defined in the Act, have the same meaning as in the Act.
 
 <a id="DLM3887011"></a>
 
@@ -214,7 +214,7 @@ A consent authority must not extend a time period under [section 37(1)(a)](../..
 
 (1) Before a consent authority makes a decision on an application, a summary of the written comments made under [clause 9](#DLM3887022) must be prepared and considered by the consent authority.
 
-(2) The summary prepared under subclause (1), together with the consent authority's response to the issues raised in the written comments, must be included in the notification of the decision under the [Act](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264).
+(2) The summary prepared under subclause (1), together with the consent authority's response to the issues raised in the written comments, must be included in the notification of the decision under the Act.
 
 <a id="DLM3887045"></a>
 
@@ -243,19 +243,19 @@ For the purposes of [section 115](../../../act/public/1991/69-resource-managemen
 
 [cl 4](#DLM3887031)
 
-Reserve 2636, Reserve 2637, and Reserve 2638, being 208.8709 ha, more or less, comprised in the Computer Freehold Register CB128/66.
+Reserve 2636, Reserve 2637, and Reserve 2638, being 208.8709 ha, more or less, comprised in the record of title CB128/66.
 
-Rural Section 21893, Rural Section 22018, Rural Section 22055, Rural Section 22056, Rural Section 26529, Rural Section 30307, Rural Section 30308, and Rural Section 31685, being 180.0851 ha, more or less, comprised in the Computer Freehold Register CB348/274.
+Rural Section 21893, Rural Section 22018, Rural Section 22055, Rural Section 22056, Rural Section 26529, Rural Section 30307, Rural Section 30308, and Rural Section 31685, being 180.0851 ha, more or less, comprised in the record of title CB348/274.
 
-Reserve 2340, Reserve 2341, and Reserve 2361, being 181.6583 ha, more or less, comprised in the Computer Freehold Register CB128/68.
+Reserve 2340, Reserve 2341, and Reserve 2361, being 181.6583 ha, more or less, comprised in the record of title CB128/68.
 
-Lot 2 Deposited Plan 50725, being 64.9850 ha, more or less, comprised in the Computer Freehold Register CB29F/1296.
+Lot 2 Deposited Plan 50725, being 64.9850 ha, more or less, comprised in the record of title CB29F/1296.
 
-Rural Section 35491, being 3.2375 ha, more or less, comprised in the Computer Freehold Register CB7B/1022.
+Rural Section 35491, being 3.2375 ha, more or less, comprised in the record of title CB7B/1022.
 
-Rural Section 35473, being 2.0234 ha, more or less, comprised in the Computer Freehold Register CB3A/1208.
+Rural Section 35473, being 2.0234 ha, more or less, comprised in the record of title CB3A/1208.
 
-Sections 2–3 Survey Office Plan 10486, being 14.8593 ha, more or less, comprised in the Computer Freehold Register 287702.
+Sections 2–3 Survey Office Plan 10486, being 14.8593 ha, more or less, comprised in the record of title 287702.
 
 Lots 1–65 Deposited Plan 918.
 
@@ -265,9 +265,15 @@ Lots 1–32 and Part Rural Section 35474 and 35475 on Deposited Plan 810.
 
 Section 3 Survey Office Plan 10486.
 
-Rural Section 35472, being 4.0469 ha, more or less, comprised in the Computer Freehold Register CB119/168.
+Rural Section 35472, being 4.0469 ha, more or less, comprised in the record of title CB119/168.
 
-Reserve 2342 and Reserve 2343, being 149.5086 ha, more or less, comprised in the Computer Freehold Register CB128/69.
+Reserve 2342 and Reserve 2343, being 149.5086 ha, more or less, comprised in the record of title CB128/69.
+
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -290,5 +296,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356)
