@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 13 October 2003
 
@@ -2408,18 +2408,31 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 157(2
 
 (4) The High Court may grant leave subject to any terms and conditions that the court thinks fit.
 
-(5) Subsection (2) does not affect the rights under [sections 62 to 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [182](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [183](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 of a person who derives an estate or interest in the land from the transferee.
+(5) Subsection (2) does not affect the rights under [sections 24](../2017/30-land-transfer-act-2017.md#DLM6731137), [44](../2017/30-land-transfer-act-2017.md#DLM6731164), [51](../2017/30-land-transfer-act-2017.md#DLM6731181), and [52](../2017/30-land-transfer-act-2017.md#DLM6731182) of the Land Transfer Act 2017 of a person who derives an estate or interest in the land from the transferee.
+
+<details><summary>Amendment history</summary>
+
+- Section 75(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM213149"></a>
 
 #### 76 Interest of occupier is caveatable interest
 
-(1) The occupier under a buy-back transaction is to be treated as being entitled to, or to be beneficially interested in, the land for the purposes of [section 137(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(1) The occupier under a buy-back transaction is to be treated as being entitled to, or to be beneficially interested in, the land for the purposes of [section 138(1)(a)](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017.
 
 (2) A term of a buy-back transaction is entirely of no effect if it—
 
-- (a) prohibits the occupier from lodging with the Registrar (within the meaning of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)) a caveat against dealings in the land; or
+- (a) prohibits the occupier from lodging with the Registrar (within the meaning of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)) a caveat against dealings in the land; or
 - (b) otherwise restricts the ability of the occupier to lodge with the Registrar a caveat against dealings in the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 76(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 76(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM213150"></a>
 
@@ -5735,6 +5748,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 8](../2018/27-statutes-amendment-act-2018.md#DLM7227086)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
