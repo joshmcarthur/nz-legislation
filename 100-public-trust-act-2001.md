@@ -9,9 +9,9 @@ assent: "2001-12-14"
 
 # Public Trust Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 12 November 2018
 
 **Assent:** 14 December 2001
 
@@ -41,8 +41,8 @@ This Act is the Public Trust Act 2001.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): Public Trust Act 2001 (except sections 71 and 167) brought into force, on 1 March 2002, by the [Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11).
-- Section 2(2): section 71 brought into force, on 1 July 2002, by the [Public Trust Commencement Order (No 2) 2002](../../../secondary-legislation/pco-drafted/2002/197-public-trust-commencement-order-no-2-2002.md#DLM135705) (SR 2002/197).
+- Section 2(1): Public Trust Act 2001 (except sections 71 and 167) brought into force, on 1 March 2002, by [clause 2](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109325) of the Public Trust Act Commencement Order 2002 (SR 2002/11).
+- Section 2(2): section 71 brought into force, on 1 July 2002, by [clause 2](../../../secondary-legislation/pco-drafted/2002/197-public-trust-commencement-order-no-2-2002.md#DLM135710) of the Public Trust Commencement Order (No 2) 2002 (SR 2002/197).
 
 </details>
 
@@ -1932,7 +1932,7 @@ On application by Public Trust, the court may make an order vesting in Public Tr
 
 <details><summary>Amendment history</summary>
 
-- Section 103(1)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333764) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 103(1)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -1965,7 +1965,7 @@ On application by Public Trust, the court may make an order vesting in Public Tr
 - (a) limits or affects the generality of [sections 104](#DLM124029) and [110](#DLM124039); or
 - (b) affects the liability of the occupier to the owner of the land.
 
-(3) Public Trust may transfer land it manages under this Part to the person equitably entitled to it, if it is satisfied that the registered proprietor of the land has—
+(3) Public Trust may transfer land it manages under this Part to the person equitably entitled to it, if it is satisfied that the registered owner of the land has—
 
 - (a) sold the land; and
 - (b) received payment of all amounts to which he or she is entitled on sale.
@@ -1973,10 +1973,17 @@ On application by Public Trust, the court may make an order vesting in Public Tr
 (4) In the case of a transfer under subsection (3),—
 
 - (a) Public Trust may, before the transfer, require the payment of an appropriate fee, plus charges and expenses incurred or payable by Public Trust:
-- (b) the transfer may be made without requiring any payment on behalf of the registered proprietor:
+- (b) the transfer may be made without requiring any payment on behalf of the registered owner:
 - (c) the transfer does not affect the rights that any other person may have in respect of the land.
 
 1957 No 36 s 83
+
+<details><summary>Amendment history</summary>
+
+- Section 105(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 105(4)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM124031"></a>
 
@@ -2219,7 +2226,7 @@ Where Public Trust is executor, administrator, or trustee, or is guardian, or is
 
 <details><summary>Amendment history</summary>
 
-- Section 119(4)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333764) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 119(4)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
 
@@ -2488,17 +2495,24 @@ The fact that Public Trust is the person, or one of the persons, dealt with in a
 
 (2) The covenants and agreements referred to in subsection (1)(c) are binding upon or (as the case may be) operative in favour of an assignee from Public Trust taking from it in the relevant capacity.
 
-(3) Upon any transfer, assignment, conveyance, mortgage, lease, or grant of easement referred to in subsection (1) being presented in proper order for registration under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar must register it in accordance with that Act, even though the transfer, assignment, conveyance, mortgage, lease, or grant may—
+(3) Upon any transfer, assignment, conveyance, mortgage, lease, or grant of easement referred to in subsection (1) being presented in proper order for registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must register it in accordance with that Act, even though the transfer, assignment, conveyance, mortgage, lease, or grant may—
 
 - (a) contain notice of or evidence a trust in respect of the estate, share, or interest affected; or
 - (b) contain notice of or evidence the fact that Public Trust takes the transfer, assignment, conveyance, mortgage, lease, or grant in the capacity of a trustee.
 
-(4) Once any such transfer, assignment, conveyance, mortgage, lease, or grant has been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), no person subsequently dealing with the relevant estate, share, or interest—
+(4) Once any such transfer, assignment, conveyance, mortgage, lease, or grant has been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), no person subsequently dealing with the relevant estate, share, or interest—
 
 - (a) is affected by any notice of trust contained in or evidenced by the transfer, assignment, conveyance, mortgage, lease, or grant; or
 - (b) is concerned to see or inquire whether Public Trust had authority to enter into the transaction.
 
 1957 No 36 s 127
+
+<details><summary>Amendment history</summary>
+
+- Section 135(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 135(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM124068"></a>
 
@@ -2620,7 +2634,7 @@ is to be accepted by all courts and persons as sufficient evidence, without furt
 
 (3) A certificate under this section is sufficient for the purpose of registering Public Trust as proprietor of—
 
-- (a) an estate or interest in land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+- (a) an estate or interest in land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
 - (b) a mining privilege under the Mining Act 1971; or
 - (c) any shares, stock, or property in any bank, company, body, or association.
 
@@ -2634,6 +2648,12 @@ is to be accepted by all courts and persons as sufficient evidence, without furt
 (6) A statement of the purport of any trust instrument, order, power of attorney, or other document or authority in any certificate under this section is sufficient evidence of that purport, and no-one is concerned to inquire beyond that statement.
 
 1957 No 36 s 78
+
+<details><summary>Amendment history</summary>
+
+- Section 144(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM124079"></a>
 
@@ -3538,6 +3558,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
+
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Crown Entities Amendment Act 2013 (2013 No 51): [sections 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977), [72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162)
@@ -3562,6 +3584,6 @@ Securities Markets Amendment Act 2002 (2002 No 44): [section 30](https://github.
 
 [Public Trust Commencement Order (No 2) 2002](../../../secondary-legislation/pco-drafted/2002/197-public-trust-commencement-order-no-2-2002.md#DLM135705) (SR 2002/197)
 
-[Public Trust Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11)
+[Public Trust Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md#DLM109320) (SR 2002/11)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
