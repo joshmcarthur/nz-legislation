@@ -9,15 +9,15 @@ assent: "1957-10-04"
 
 # Charitable Trusts Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 12 November 2018
 
 **Assent:** 4 October 1957
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -97,9 +97,15 @@ Recreational Charities Act 1958 s 5 (UK)
 
 (2) Any such memorandum may be in the form or to the effect of [Schedule 1](#DLM310205), or as near thereto as circumstances will allow, and may be given and shall be received as evidence in all courts and proceedings in the same manner and on the like proof as deeds, and shall be evidence of the truth of the several matters therein stated.
 
-(3) Every memorandum made under this section of an appointment of new trustees shall, if it affects land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), be filed in a Land Registry Office; and, as regards land in any land registration district, the appointment shall not have any operative effect until after the filing in the Land Registry Office of that district of the memorandum or of a copy thereof certified by the District Land Registrar in whose office the memorandum has been filed.
+(3) Every memorandum made under this section of an appointment of new trustees must, if it affects land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be lodged with the Registrar-General of Land; and, as regards that land, the appointment has no operative effect until the memorandum or a copy of it has been certified by the Registrar-General of Land.
 
 1908 No 164 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 4(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM309916"></a>
 
@@ -230,9 +236,15 @@ Every board shall have perpetual succession and a common seal, and (subject to t
 
 (1) All property held by the trustees of any such trust or by any such society shall immediately upon incorporation of the trustees or society as a board vest without transfer, conveyance, or assignment in the board for the same purposes, with the same powers, and upon and subject to the same trusts, contracts, and equities as then affect the same.
 
-(2) Where any estate or interest in, or any mortgage or charge on, any land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is vested in a board by virtue of this section, the District Land Registrar for the land registration district in which the land is situated shall, on receiving a written application under the common seal of the board, register the board as proprietor of that estate, interest, mortgage, or charge.
+(2) Where any estate or interest in, or any mortgage or charge on, any land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) is vested in a board by virtue of this section, the Registrar-General of Land shall, on receiving a written application under the common seal of the board, register the board as proprietor of that estate, interest, mortgage, or charge.
 
 1908 No 164 s 9
+
+<details><summary>Amendment history</summary>
+
+- Section 14(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM309933"></a>
 
@@ -1117,13 +1129,15 @@ This is a reprint of the Charitable Trusts Act 1957 that incorporates all the am
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
