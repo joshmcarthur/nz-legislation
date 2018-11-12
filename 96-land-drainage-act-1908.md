@@ -9,13 +9,13 @@ assent: "1908-08-04"
 
 # Land Drainage Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/96-land-drainage-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/96-land-drainage-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/96-land-drainage-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/96/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 4 August 1908
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
 
 This Act is administered by the Department of Internal Affairs.
 
@@ -1209,9 +1209,16 @@ Any person interested other than the adjoining owner shall be entitled to compen
 
 <a id="DLM167336"></a>
 
-#### 71 Deed of assent to be filed in Registry Office
+#### 71 Deed of assent to be filed with Registrar-General of Land
 
-The applicant shall deposit in the office of the Registrar of Deeds or District Land Registrar for the registration district wherein the land affected by such deed is situate the deed containing the assent of the adjoining owner to the proposed drains or improvements in drains, and the Registrar, on receipt of the deposit fees (if any), shall file the same in his office as a record of the proceedings between the parties.
+The applicant shall deposit in the office of the Registrar of Deeds or Registrar-General of Land the deed containing the assent of the adjoining owner to the proposed drains or improvements in drains, and the Registrar, on receipt of the deposit fees (if any), shall file the same in his office as a record of the proceedings between the parties.
+
+<details><summary>Amendment history</summary>
+
+- Section 71 heading: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 71: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM167337"></a>
 
@@ -1264,10 +1271,11 @@ Where any compensation assessed under [section 70](#DLM167334) hereof or under t
 
 #### 75 Duty of District Court Judge, etc
 
-The District Court Judge, sitting as aforesaid, in the event of his approving of a scheme of drainage as proposed by the applicant or as modified by the District Court Judge, shall cause a map thereof to be prepared, and it shall be the duty of the applicant to forward the same to the Registrar of Deeds or District Land Registrar for the registration district wherein the lands are situate, and such Registrar shall, upon payment of a fee of 10 shillings, file the same in his office as a record of the proceedings between the parties.
+The District Court Judge, sitting as aforesaid, in the event of his approving of a scheme of drainage as proposed by the applicant or as modified by the District Court Judge, shall cause a map thereof to be prepared, and it shall be the duty of the applicant to forward the same to the Registrar of Deeds or Registrar-General of Land, and such Registrar shall, upon payment of a fee of 10 shillings, file the same in his office as a record of the proceedings between the parties.
 
 <details><summary>Amendment history</summary>
 
+- Section 75: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 75: amended, on 1 April 1980, pursuant to [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
@@ -1357,7 +1365,7 @@ Every person who at any time obstructs the Board, or any person appointed by it,
 
 #### 84 Fines recoverable summarily
 
-Except as hereinbefore provided, every offence hereby made punishable by fine shall be prosecuted before 2 Justices and 1 or more Community Magistrates in accordance with the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and all fines are to be recovered in accordance with [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+Except as hereinbefore provided, every offence hereby made punishable by fine shall be prosecuted before 2 Justices and 1 or more Community Magistrates in accordance with the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and all fines are to be recovered in accordance with [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
 
 <details><summary>Amendment history</summary>
 
@@ -1456,17 +1464,19 @@ Section [1(2)](#DLM160981)
 
 1904, No 13—The Land Drainage Act 1904.
 
-**Eprint notes**
+**Reprint notes**
 
 ### 1 General
 
-This is an eprint of the Land Drainage Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Land Drainage Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this reprint
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
