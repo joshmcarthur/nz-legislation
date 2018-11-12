@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 17 May 1993
 
@@ -4338,8 +4338,7 @@ The income of the Commissioner shall be exempt from income tax.
 | Industrial and Provident Societies Act 1908 | [Section 3D](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144444) |
 | Insolvency Act 2006 | [Sections 62](../2006/55-insolvency-act-2006.md#DLM385948), [354](../2006/55-insolvency-act-2006.md#DLM387599), and [368](../2006/55-insolvency-act-2006.md#DLM387717) |
 | Insurance (Prudential Supervision) Act 2010 | [Section 226](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478596) |
-| Land Transfer Act 1952 | [Sections 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) |
-| Land Transfer Regulations 2002 | [Regulation 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) |
+| Land Transfer Act 2017 | [Section 9](../2017/30-land-transfer-act-2017.md#DLM6731117) |
 | Land Transport Act 1998 | [Sections 199](../1998/110-land-transport-act-1998.md#DLM435603) and [234](../1998/110-land-transport-act-1998.md#DLM3703808) |
 | Limited Partnerships Act 2008 | [Section 54](../2008/1-limited-partnerships-act-2008.md#DLM1139209) |
 | Local Electoral Act 2001 | [Sections 38](../2001/35-local-electoral-act-2001.md#DLM94308) and [109](../2001/35-local-electoral-act-2001.md#DLM94759) |
@@ -4364,7 +4363,8 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 1: amended, on 24 February 2017, by[section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735)of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
+- Schedule 2 Part 1: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 2 Part 1: amended, on 24 February 2017, by [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
 - Schedule 2 Part 1: amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Schedule 2 Part 1: amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Schedule 2 Part 1: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -5059,6 +5059,8 @@ Privacy (Information Sharing Agreement between Ministry of Justice and Crown Law
 Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017 (LI 2017/176): [clause 15](../../../secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md#DLM7358735)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Outer Space and High-altitude Activities Act 2017 (2017 No 29): [section 93](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966572)
 
