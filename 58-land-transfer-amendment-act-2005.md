@@ -9,9 +9,21 @@ assent: "2005-05-16"
 
 # Land Transfer Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/58-land-transfer-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/58-land-transfer-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/58/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/58-land-transfer-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/58-land-transfer-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/58-land-transfer-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/58/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 **Assent:** 16 May 2005
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Justice and Land Information New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Land Transfer Amendment Act 2005: repealed, on 12 November 2018, pursuant to [section 248(1)](../2017/30-land-transfer-act-2017.md#DLM6731490) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -47,7 +59,7 @@ Section [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 5 Presentation of instruments for registration
 
-Section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is amended by omitting from subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and also from subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the word “transfer” wherever it appears, and substituting in each case the word “registry”.
+Section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is amended by omitting from subsection (1), and also from subsection (2), the word “transfer” wherever it appears, and substituting in each case the word “registry”.
 
 <a id="DLM348096"></a>
 
@@ -69,8 +81,8 @@ Section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 (3) Section [90E(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act is amended—
 
-- (a) by omitting from paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the words “the creation or variation of an easement under any of sections 90A, 90B, or 90C”, and substituting the words “the creation of an easement under any of sections 90, 90A, or 90B, or the variation of an easement under section 90C,”:
-- (b) by omitting from paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) the expression “section 90A or section 90B”, and substituting the words “any of sections 90, 90A, or 90B”.
+- (a) by omitting from paragraph (a) the words “the creation or variation of an easement under any of sections 90A, 90B, or 90C”, and substituting the words “the creation of an easement under any of sections 90, 90A, or 90B, or the variation of an easement under section 90C,”:
+- (b) by omitting from paragraph (c) the expression “section 90A or section 90B”, and substituting the words “any of sections 90, 90A, or 90B”.
 
 (4) Section [90E(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act is amended by inserting, after the word “Sections”, the expression “90,”.
 
@@ -78,7 +90,7 @@ Section [47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 
 #### 8 Creating and noting land covenants
 
-Section [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act is amended by repealing subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following subsection:
+Section [90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act is amended by repealing subsection (1), and substituting the following subsection:
 
 > (1) Any covenant that may be contained in an instrument to which section 126A of the Property Law Act 1952 applies—
 >
@@ -123,7 +135,7 @@ Section [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM348405"></a>
 
-#### 15 New section [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) substituted
+#### 15 New section 145 substituted
 
 The principal Act is amended by repealing section [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and substituting the following section:
 
@@ -190,6 +202,16 @@ Omit from section [17(2)](../1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209
 
 Repeal section [24](../1931/27-land-transfer-hawkes-bay-act-1931.md#DLM209861).
 
-**Legislative history**
+**Eprint notes**
 
-10 May 2005 Divided from Statutes Amendment Bill (No 4), third reading
+### 1 General
+
+This is an eprint of the Land Transfer Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): [section 248(1)](../2017/30-land-transfer-act-2017.md#DLM6731490)
