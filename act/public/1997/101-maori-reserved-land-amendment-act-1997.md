@@ -9,9 +9,9 @@ assent: "1997-12-10"
 
 # Maori Reserved Land Amendment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/101-maori-reserved-land-amendment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/101/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 10 December 1997
 
@@ -215,23 +215,39 @@ are unlikely to be disposed of within that year.
 
 <a id="DLM418668"></a>
 
-#### 11 District Land Registrar to note certificate of title and lease
+#### 11 Registrar-General of Land to note record of title and lease
 
-(1) Subject to subsection [(2)](#DLM418668), as soon as reasonably practicable after the commencement of this Act, the District Land Registrar must, in relation to every lease to which this Act applies, make all such entries in the register, and do all such other things as may be necessary to give effect to the provisions of this Act.
+(1) Subject to subsection [(2)](#DLM418668), as soon as reasonably practicable after the commencement of this Act, the Registrar-General of Land must, in relation to every lease to which this Act applies, make all such entries in the register, and do all such other things as may be necessary to give effect to the provisions of this Act.
 
-(2) Subsection [(1)](#DLM418668) applies only where a lease has a number or a certificate of title specified in respect of it in Schedule [3](#DLM419340).
+(2) Subsection [(1)](#DLM418668) applies only where a lease has a number or a record of title specified in respect of it in Schedule [3](#DLM419340).
 
-(3) Where Schedule [3](#DLM419340) is amended pursuant to section [29](#DLM419015) to specify a number or certificate of title in respect of a lease to which this Act applies or to add the details (including the number or certificate of title) of a lease to which the principal Act applies, the District Land Registrar must (on being supplied with the Order in Council making the amendment, and without fee) note on the lease and the certificate of title that the lease is subject to this Act.
+(3) Where Schedule [3](#DLM419340) is amended pursuant to section [29](#DLM419015) to specify a number or record of title in respect of a lease to which this Act applies or to add the details (including the number or record of title) of a lease to which the principal Act applies, the Registrar-General of Land must (on being supplied with the Order in Council making the amendment, and without fee) note on the lease and the record of title that the lease is subject to this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 11 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 11(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 11(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 11(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM418669"></a>
 
-#### 12 District Land Registrar not to register transfer in certain cases
+#### 12 Registrar-General of Land not to register transfer in certain cases
 
-The District Land Registrar must not register a transfer of any land that is subject to a lease to which this Act applies or of the lessee's interest in a lease to which this Act applies unless—
+The Registrar-General of Land must not register a transfer of any land that is subject to a lease to which this Act applies or of the lessee's interest in a lease to which this Act applies unless—
 
 - (a) The transfer is to the lessor or lessee; or
 - (b) Where the transfer is to a third party, the lessor or lessee that is not a party to the transfer consents in writing to the transfer; or
 - (c) The transfer is accompanied by a certificate from the solicitor acting for the transferor that the transfer does not contravene the provisions in Schedule [1](#DLM419021).
+
+<details><summary>Amendment history</summary>
+
+- Section 12 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 12: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM418670"></a>
 
@@ -257,7 +273,13 @@ The District Land Registrar must not register a transfer of any land that is sub
 
 (3) The compensation payable to a lessor under subsection [(1)](#DLM418671) or subsection [(2)](#DLM418671) must be determined in accordance with Schedule [2](#DLM419082).
 
-(4) In this section, the term **lessor** means, in relation to land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the registered proprietor of the land.
+(4) In this section, the term **lessor** means, in relation to land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the registered owner of the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM418673"></a>
 
@@ -295,7 +317,13 @@ The District Land Registrar must not register a transfer of any land that is sub
 
 **Land Valuation Tribunal** has the meaning given to it by section [2](../1948/50-land-valuation-court-act-1948.md#DLM249219) of the [Land Valuation Proceedings Act 1948](../1948/50-land-valuation-court-act-1948.md#DLM249212)
 
-**Lessor** means, in relation to land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the registered proprietor of the land.
+**Lessor** means, in relation to land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the registered owner of the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(9) **Lessor**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM418678"></a>
 
@@ -316,7 +344,13 @@ The District Land Registrar must not register a transfer of any land that is sub
 
 **Land Valuation Tribunal** has the meaning given to it by section [2](../1948/50-land-valuation-court-act-1948.md#DLM249219) of the Land Valuation Proceedings Act 1948
 
-**Lessor** means, in relation to land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the registered proprietor of the land.
+**Lessor** means, in relation to land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the registered owner of the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(4) **Lessor**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM418683"></a>
 
@@ -338,8 +372,15 @@ The District Land Registrar must not register a transfer of any land that is sub
 
 (4) In this section, the term **lessee** means,—
 
-- (a) In relation to a lease registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the person registered as the lessee of the lease; and
-- (b) In relation to any other lease, the person entitled to be registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) as the lessee of the land to which the lease relates.
+- (a) In relation to a lease registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the person registered as the lessee of the lease; and
+- (b) In relation to any other lease, the person entitled to be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) as the lessee of the land to which the lease relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(4)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 16(4)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM418685"></a>
 
@@ -3570,6 +3611,8 @@ This is an eprint of the Maori Reserved Land Amendment Act 1997 that incorporate
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
