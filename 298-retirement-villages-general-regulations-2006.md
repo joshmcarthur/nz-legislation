@@ -10,9 +10,9 @@ gazetted: "2006-09-28"
 
 # Retirement Villages (General) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/298/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/298/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 12 November 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 101](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220972) and [104](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220975) of the Retirement Villages Act 2003, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 101](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220972) and [104](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220975) of the [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220364), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -248,7 +248,7 @@ The form in [Schedule 2](#DLM410597) is prescribed for the purposes of [section 
 
 - (a) which of the following rights are offered to the intending residents to whom the disclosure statement is given and which are offered to intending residents generally:
   - (i) a contractual licence to occupy that does not grant the resident any interest in land of the residential unit:
-  - (ii) a company licence to occupy in a flat owning company issued under [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952:
+  - (ii) a company licence to occupy in a flat owning company issued under [subpart 6](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731274) of Part 3 of the Land Transfer Act 2017:
   - (iii) a freehold unit title issued under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md):
   - (iv) a leasehold unit title issued under the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md):
   - (v) a registered lease:
@@ -259,6 +259,12 @@ The form in [Schedule 2](#DLM410597) is prescribed for the purposes of [section 
   - (x) another legal ownership structure:
 - (b) what the body corporate committee and management structure is for the rights (if any) that are unit titles:
 - (c) what the legal ownership structure is for the rights (if any) that are covered by paragraph (a)(x).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(4)(a)(ii): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM410520"></a>
 
@@ -1062,7 +1068,7 @@ Telephone number for village: \[*insert telephone number*\].
 
 Fax number for village (optional): \[*insert fax number, if desired*\].
 
-The village comprises: \[*insert a full legal description of the part of the property, building, or premises comprising the retirement village, including references to all relevant computer registers and all relevant certificates of title (if any)*\].
+The village comprises: \[*insert a full legal description of the part of the property, building, or premises comprising the retirement village, including references to all relevant records of title (if any)*\].
 
 The details of each holder of a security interest relating to the village are as follows: \[*insert name and address of each holder*\].
 
@@ -1105,6 +1111,12 @@ Telephone number of person completing form: \[*insert telephone number*\].
 Fax number of person completing form (optional): \[*insert fax number, if desired*\].
 
 This form must be accompanied by all the things described in [section 10(2)](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220837) of the Retirement Villages Act 2003.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 1: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM410585"></a>
 
@@ -1202,7 +1214,7 @@ This is to advise the Registrar of the following †change/changes in circumstan
 
 The date of each change †is/was: \[*insert date of each change*\].
 
-\*The †change affects/changes affect the description of the village mentioned in [section 10(2)(b)](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220837) of the Retirement Villages Act 2003 as follows: \[*describe the change(s) in terms of which computer registers and certificates of title become or cease to be relevant to the description*\].
+\*The †change affects/changes affect the description of the village mentioned in [section 10(2)(b)](../../../act/public/2003/112-retirement-villages-act-2003.md#DLM220837) of the Retirement Villages Act 2003 as follows: \[*describe the change(s) in terms of which records of title become or cease to be relevant to the description*\].
 
 \*The †change involves/changes involve a person holding a security interest as follows: \[*list the names and addresses of each person involved, and describe how each person is involved (eg, by starting or ceasing to hold the security interest)*\].
 
@@ -1231,6 +1243,12 @@ Fax number of person completing form (optional): \[*insert fax number, if desire
 | †Delete whichever of these does not apply. |
 | \*Delete this if it does not apply. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 3: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM410591"></a>
 
 ### 4 Request for cancellation of registration
@@ -1249,7 +1267,7 @@ All residents of the village have received independent legal advice about the ef
 
 At least 90% of those residents have consented in writing to that cancellation.
 
-The cancellation will affect the following certificates of title and computer registers: \[*describe the certificates of title and computer registers*\].
+The cancellation will affect the following records of title \[*describe the records of title*\].
 
 ###### Date and signature
 
@@ -1270,6 +1288,12 @@ Email address of person completing form: \[*insert email address*\].
 Telephone number of person completing form: \[*insert telephone number*\].
 
 Fax number of person completing form (optional): \[*insert fax number, if desired*\].
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form 4: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM410593"></a>
 
@@ -1513,6 +1537,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
