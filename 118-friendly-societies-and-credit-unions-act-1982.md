@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2018-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 1 December 1982
 
@@ -698,27 +698,42 @@ Friendly Societies Act 1912 s 32B (NSW)
 
 <a id="DLM59853"></a>
 
-#### 32 Notice to District Land Registrar of names of trustees
+#### 32 Notice to Registrar-General of Land of names of trustees
 
-(1) Every registered society or branch shall forward to any District Land Registrar, as and when required by him, a notice setting forth the names of the trustees in whom the property of the society or branch is vested, and also a copy of the rules of the society or branch.
+(1) Every registered society or branch shall forward to the Registrar-General of Land, as and when required by him, a notice setting forth the names of the trustees in whom the property of the society or branch is vested, and also a copy of the rules of the society or branch.
 
 (2) Every such notice shall be accompanied by a statutory declaration made by one of the trustees of the society or branch, stating that the declarant is one of the trustees in whom the property of the society or branch is vested, and verifying the statements contained in the notice.
 
 1909 No 12 s 45
 
+<details><summary>Amendment history</summary>
+
+- Section 32 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 32(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM59854"></a>
 
 #### 33 Dealing with land under Land Transfer Act
 
-(1) Land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) may be transferred, leased, or mortgaged to the registered society or branch by memorandum of transfer, lease, or mortgage made to the trustees (denoted by their official titles and not by their own proper names) in whom the property of the society or branch, or any part of that property, is for the time being vested; and such trustees for the time being shall be deemed to be the registered proprietors of the land so transferred, or of such lease or mortgage.
+(1) Land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) may be transferred, leased, or mortgaged to the registered society or branch by memorandum of transfer, lease, or mortgage made to the trustees (denoted by their official titles and not by their own proper names) in whom the property of the society or branch, or any part of that property, is for the time being vested; and such trustees for the time being shall be deemed to be the registered owners of the land so transferred, or of such lease or mortgage.
 
-(2) Where any instrument affecting the land included in any such transfer, lease, or mortgage is presented to the District Land Registrar for registration, he shall register the same if it purports to be executed by the persons in whom the property thereby affected appears to him to have been vested at the time of the execution of the instrument or by a majority of those persons in any case where the rules of the society or branch authorise the execution of such an instrument by a majority of those persons.
+(2) Where any instrument affecting the land included in any such transfer, lease, or mortgage is presented to the Registrar-General of Land for registration, he shall register the same if it purports to be executed by the persons in whom the property thereby affected appears to him to have been vested at the time of the execution of the instrument or by a majority of those persons in any case where the rules of the society or branch authorise the execution of such an instrument by a majority of those persons.
 
-(3) Notwithstanding subsection (2), any discharge of a mortgage vested in a society or branch of land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or any alteration in the terms of any such mortgage (or any variation of priority in relation to any such mortgage) shall be registered by the District Land Registrar if it appears to him to be executed by a majority of the trustees for the time being of the society or branch, as the case may require.
+(3) Notwithstanding subsection (2), any discharge of a mortgage vested in a society or branch of land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or any alteration in the terms of any such mortgage (or any variation of priority in relation to any such mortgage) shall be registered by the Registrar-General of Land if it appears to him to be executed by a majority of the trustees for the time being of the society or branch, as the case may require.
 
 (4) No person claiming under any such instrument so registered shall be affected by notice, actual or constructive, that the property of the society or branch was not vested in the persons executing the same, or that the instrument was executed in contravention of the rules of the society or branch.
 
 1909 No 12 s 46; 1962 No 70 s 3; 1963 No 89 s 2(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 33(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 33(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM59855"></a>
 
@@ -1101,13 +1116,14 @@ A registered society or branch may (if its rules so provide) out of any surplus 
 
 (3) No purchaser, assignee, mortgagee, or tenant shall be bound to inquire as to the authority for any sale, exchange, mortgage, or lease by the trustees, and the receipt of the trustees shall be a discharge for all money arising from or in connection with the sale, exchange, mortgage, or lease.
 
-(4) Subject, in the case of an instrument affecting land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), to the provisions of [section 33](#DLM59854), every document to be executed by a registered society or branch in the exercise of any powers conferred on it by this section may (if its rules so provide) be executed by a majority of the trustees in whom the property of the society or branch is vested.
+(4) Subject, in the case of an instrument affecting land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), to the provisions of [section 33](#DLM59854), every document to be executed by a registered society or branch in the exercise of any powers conferred on it by this section may (if its rules so provide) be executed by a majority of the trustees in whom the property of the society or branch is vested.
 
 1909 No 12 s 50(1)–(4); 1949 No 30 s 5; 1953 No 62 s 2; 1963 No 89 s 2(2); 1975 No 21 s 7
 
 <details><summary>Amendment history</summary>
 
 - Section 57(1)(f): added, on 10 July 1987, by section 2 of the Friendly Societies and Credit Unions Amendment Act 1987 (1987 No 142).
+- Section 57(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2439,12 +2455,14 @@ A credit union may make loans to members for such purposes and upon such securit
 - (a) [section 29(4)](#DLM59849) (which relates to the denoting of trustees by their official titles); and
 - (b) [section 30](#DLM59850) (which relates to trustees under a disability); and
 - (c) [section 31](#DLM59852) (which relates to the delegation of duties by a trustee); and
-- (d) [section 32](#DLM59853) (which requires a District Land Registrar to be advised of the names of trustees); and
-- (e) [section 33](#DLM59854) (which relates to dealing with land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)).
+- (d) [section 32](#DLM59853) (which requires the Registrar-General of Land to be advised of the names of trustees); and
+- (e) [section 33](#DLM59854) (which relates to dealing with land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)).
 
 <details><summary>Amendment history</summary>
 
 - Section 112(1A): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 112(3)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 112(3)(e): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2469,7 +2487,7 @@ A credit union may make loans to members for such purposes and upon such securit
 
 (7) No purchaser, assignee, mortgagee, or tenant shall be bound to inquire as to the authority for any sale, exchange, mortgage, or lease by the trustees, and the receipt of the trustees shall be a discharge for all money arising from or in connection with the sale, exchange, mortgage, or lease.
 
-(8) Subject, in the case of an instrument affecting land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), to the provisions of [section 33](#DLM59854) (as applied by [section 112(3)(e)](#DLM60815)), every document to be executed by a credit union in the exercise of any powers conferred on it by this section may (if its rules so provide) be executed by a majority of the trustees in whom the property of the credit union is vested.
+(8) Subject, in the case of an instrument affecting land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), to the provisions of [section 33](#DLM59854) (as applied by [section 112(3)(e)](#DLM60815)), every document to be executed by a credit union in the exercise of any powers conferred on it by this section may (if its rules so provide) be executed by a majority of the trustees in whom the property of the credit union is vested.
 
 Credit Unions Act 1979 s 12 (UK)
 
@@ -2481,6 +2499,7 @@ Credit Unions Act 1979 s 12 (UK)
 - Section 113(4): repealed, on 31 August 2012, by [section 10(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 - Section 113(5): repealed, on 31 August 2012, by [section 10(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
 - Section 113(6): repealed, on 31 August 2012, by [section 10(3)](../2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md#DLM4444322) of the Friendly Societies and Credit Unions Amendment Act 2012 (2012 No 64).
+- Section 113(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3884,6 +3903,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 3 subpart 8](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962218)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 9](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971805)
 
