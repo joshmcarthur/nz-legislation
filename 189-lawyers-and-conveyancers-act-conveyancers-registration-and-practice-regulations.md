@@ -10,7 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Conveyancers: Registration and Practice) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/189/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/189/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,13 @@ At Wellington this 30th day of June 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) and [108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136) of the Lawyers and Conveyancers Act 2006, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) and [108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136) of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -569,7 +577,7 @@ The Council may, when seeking any amendment to, or replacement of, the practice 
 To be awarded the Diploma of Conveyancing, graduates must demonstrate, to the satisfaction of the approved provider, through the completion of courses and study, sufficient understanding in the following areas:
 
 - (a) the basic elements of the New Zealand legal system:
-- (b) the requirements of the Lawyers and Conveyancers Act 2006 and associated regulations and rules in relation to conveyancing:
+- (b) the requirements of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) and associated regulations and rules in relation to conveyancing:
 - (c) the principles of property law relating to matters commonly encountered by conveyancing professionals providing conveyancing services:
 - (d) basic business and commercial law matters and transactions commonly encountered in conveyancing practice:
 - (e) professional practices and management, including current accounting practice, that relate to conveyancing:
@@ -586,39 +594,44 @@ To be awarded the Diploma of Conveyancing, graduates must demonstrate, to the sa
 At the completion of all courses and study required to achieve the matters outlined in [clause 1](#DLM1387915), graduates will be expected to have attained, on both a theoretical and applied basis, the following competencies:
 
 - (a) the ability to apply basic legal principles to common fact situations:
-- (b) the ability to identify and recognise the requirements imposed by the Lawyers and Conveyancers Act 2006 and associated rules and regulations, including ethical obligations:
+- (b) the ability to identify and recognise the requirements imposed by the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) and associated rules and regulations, including ethical obligations:
 - (c) the ability to identify and recognise the inter-relationship of conveyancing practice with the wider business and regulatory environment:
 - (d) the ability to identify and perform basic conveyancing practices and procedures, including transfers of property, registration of property transactions, registration of electronic instruments, and use of the Landonline survey and titles system:
 - (e) the ability to identify and describe specialist technical principles and requirements arising in land use development, including subdivision, appropriate to situations commonly occurring in conveyancing practice:
 - (f) the ability to identify and recognise the requirements imposed by the Government—
-  - (i) under land-related legislation such as, for example, the Land Transfer Act 1952, the Unit Titles Act 1972, and the Property Law Act 2007:
-  - (ii) under other legislation such as, for example, the Financial Transactions Reporting Act 1996 and the Credit Contracts and Consumer Finance Act 2003:
-- (g) the ability to identify and recognise the requirements imposed by territorial authorities under legislation affecting land use activities such as, for example, the Local Government Act 1974, the Resource Management Act 1991, and the Building Act 2004:
+  - (i) under land-related legislation such as, for example, the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002), the [Unit Titles Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md), and the [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961):
+  - (ii) under other legislation such as, for example, the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) and the [Credit Contracts and Consumer Finance Act 2003](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511):
+- (g) the ability to identify and recognise the requirements imposed by territorial authorities under legislation affecting land use activities such as, for example, the [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531), the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), and the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035):
 - (h) the ability to identify, apply, and perform contractual practices and procedures appropriate to business and commercial law matters, and perform practices and procedures commonly occurring in conveyancing office practice including the operation of a client trust account and interpretation and application of the information contained in financial statements:
 - (i) the ability to identify and perform the conveyancing practices and procedures appropriate to situations commonly occurring in will, estate, and trust practice in relation to the transmission of property:
 - (j) the awareness of, and ability to apply, appropriate methods to resolve disputes when they arise.
 
+<details><summary>Amendment history</summary>
+
+- Schedule clause 2(f)(i): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1387989"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 August 2008, provide rules relating to—
-
-- the criteria and process by which a person may be granted registration as a registered conveyancer:
-- the criteria and process by which a registered conveyancer may be issued a practising certificate to practise as a conveyancing practitioner:
-- the establishment and maintenance of the register of registered conveyancers and conveyancing practitioners:
-- the criteria and process by which a conveyancing practitioner may be granted leave to practise on his or her own account:
-- requirements for professional indemnity insurance:
-- miscellaneous matters affecting registered conveyancers, conveyancing practitioners, and incorporated conveyancing firms.
-
-These rules are enacted as regulations (under [section 108](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366136) of the Lawyers and Conveyancers Act 2006) to ensure that they are binding on all persons.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 July 2008.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Lawyers and Conveyancers Act (Conveyancers: Registration and Practice) Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
