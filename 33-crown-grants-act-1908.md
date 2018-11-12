@@ -9,15 +9,13 @@ assent: "1908-08-04"
 
 # Crown Grants Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/33-crown-grants-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/33-crown-grants-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/33-crown-grants-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/33/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/33-crown-grants-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/33-crown-grants-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/33-crown-grants-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/33/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 12 November 2018
 
 **Assent:** 4 August 1908
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by Land Information New Zealand.
 
@@ -458,18 +456,21 @@ Where a dispute arises as to the person to whom any Crown grant of land ought to
 
 #### 32 Delivery of grant to successor in title of grantee
 
-(1) In any case under the last preceding section, and in any case where the land comprised in any Crown grant has been transferred before the delivery of the grant, the Chief Surveyor or other person charged with the delivery of Crown grants may, at his discretion, transmit the grant to the District Land Registrar of the district, who shall ascertain the person to whom the grant should be delivered as representative of the grantee, and shall deliver the same to such person accordingly.
+(1) In any case under the last preceding section, and in any case where the land comprised in any Crown grant has been transferred before the delivery of the grant, the Chief Surveyor or other person charged with the delivery of Crown grants may, at his discretion, transmit the grant to the Registrar-General of Land, who shall ascertain the person to whom the grant should be delivered as representative of the grantee, and shall deliver the same to such person accordingly.
 
-(2) The District Land Registrar shall not be liable to any action or other proceeding for or in respect of the delivery of any such grant, if such delivery be made in the *bona fide* exercise or supposed exercise of his duty under this Act.
+(2) The Registrar-General of Land shall not be liable to any action or other proceeding for or in respect of the delivery of any such grant, if such delivery be made in the *bona fide* exercise or supposed exercise of his duty under this Act.
 
-(3) No certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) shall be issued in lieu of any such grant until all the fees on the grant have been paid.
+(3) No record of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) shall be issued in lieu of any such grant until all the fees on the grant have been paid.
 
 1883 No 31 s 40
 
 <details><summary>Amendment history</summary>
 
+- Section 32(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 32(1): amended, by section 81(1) of the Survey Act 1986 (1986 No 12).
 - The Land Transfer Act 1952 has been substituted for the repealed Land Transfer Act 1908.
+- Section 32(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 32(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -533,11 +534,12 @@ provided that, where before the commencement of this section any land was taken 
 
 #### 36B Removal of lapsed reservations from title
 
-Where any reservation in any Crown grant to take part of the land for roads or railways or other public works of any kind lapses through effluxion of time, the District Land Registrar may enter a memorial in the register that the reservation has lapsed.
+Where any reservation in any Crown grant to take part of the land for roads or railways or other public works of any kind lapses through effluxion of time, the Registrar-General of Land may enter a memorial in the register that the reservation has lapsed.
 
 <details><summary>Amendment history</summary>
 
 - Section 36B: inserted, by section 3 of the Crown Grants Amendment Act 1955 (1955 No 69).
+- Section 36B: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -747,18 +749,18 @@ E F,
 
 </details>
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Crown Grants Act 1908. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Crown Grants Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
