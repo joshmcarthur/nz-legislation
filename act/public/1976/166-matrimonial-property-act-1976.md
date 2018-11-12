@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Former title:** Matrimonial Property Act 1976
 
@@ -374,7 +374,7 @@ The following principles are to guide the achievement of the purpose of this Act
 
 In this Act, unless the context otherwise requires,—
 
-**administration** has the meaning given to it by section 2 of the Administration Act 1969
+**administration** has the meaning given to it by [section 2](../1969/52-administration-act-1969.md#DLM392635) of the Administration Act 1969
 
 **child of the civil union**—
 
@@ -420,7 +420,7 @@ In this Act, unless the context otherwise requires,—
 
 **distribution**, in relation to an estate, has the meaning given to it by [section 46](../1969/52-administration-act-1969.md#DLM392868) of the Administration Act 1969
 
-**dwellinghouse** includes a flat or town house, whether or not occupied under a licence to occupy within the meaning of [section 121A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
+**dwellinghouse** includes a flat or town house, whether or not occupied under a licence to occupy within the meaning of [section 122](../2017/30-land-transfer-act-2017.md#DLM6731275) of the Land Transfer Act 2017
 
 **family chattels**—
 
@@ -447,7 +447,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means a family home where the dwellinghouse that comprises the family residence is situated on an unsubdivided part of land that is not used wholly or principally for the purposes of the household; but
 - (b) does not include a family home that is occupied—
-  - (i) pursuant to a licence to occupy within the meaning of [section 121A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; or
+  - (i) pursuant to a licence to occupy within the meaning of [section 122](../2017/30-land-transfer-act-2017.md#DLM6731275) of the Land Transfer Act 2017; or
   - (ii) because of the ownership of a specified share of any estate or interest in the land on which the dwellinghouse that comprises the family residence is situated and by reason of reciprocal agreements with the owners of the other shares; or
   - (iii) in the case of a flat or town house that is part of a block of flats or town houses or is one of a number of flats or town houses situated on the same piece of land, under a lease or other arrangement that entitles the occupants of the flat or town house to exclusive possession of it
 
@@ -523,9 +523,11 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **child of the civil union**: inserted, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **child of the marriage** paragraph (c): amended, on 26 April 2005, by [section 3(4)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **court** paragraph (a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **dwellinghouse**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **family chattels** paragraph (a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **family chattels** paragraph (b): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **family home** paragraph (a): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 2 **homestead** paragraph (b)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **lawyer**: replaced, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2 **life insurance policy** paragraph (a): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 2 **life insurance policy** paragraph (b): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
@@ -2483,7 +2485,7 @@ Any agreement made before 1 August 2001 under [section 21](#DLM441364) (as that 
 
 #### 23 Who can apply
 
-(1) The following persons may apply for an order under [section 25(1)(a)](#DLM441455) or [(b)](#DLM441455) or an order or declaration under [section 25(3)](#DLM441455):
+(1) The following persons may apply for an order under [section 25(1)(a) or (b)](#DLM441455) or an order or declaration under [section 25(3)](#DLM441455):
 
 - (a) either spouse or partner, or both of them jointly:
 - (b) any person on whom the spouses or partners have made conflicting claims in respect of property.
@@ -2771,7 +2773,7 @@ shall have particular regard to the need to provide a home for any minor or depe
 
 (6) An order made under this section may be for such period, and on such terms and conditions, as the court thinks fit.
 
-[1995 No 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) [s 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+1995 No 86 [s 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
 <details><summary>Amendment history</summary>
 
@@ -3248,7 +3250,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 #### 41 Registration of orders
 
-(1) Where an order made under this Act relates to any estate or interest in land, a copy of the order sealed with the seal of the court shall, upon application by either of the parties and upon payment of the prescribed fee, be registered by the District Land Registrar or the Registrar of Deeds, as the case may be, or by the Mining Registrar in any case where the order relates to land comprised in a licence within the meaning of the [Mining Tenures Registration Act 1962](../1962/48-mining-tenures-registration-act-1962.md#DLM339688) that has not been registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(1) Where an order made under this Act relates to any estate or interest in land, a copy of the order sealed with the seal of the court shall, upon application by either of the parties and upon payment of the prescribed fee, be registered by the Registrar-General of Land or the Registrar of Deeds, as the case may be, or by the Mining Registrar in any case where the order relates to land comprised in a licence within the meaning of the [Mining Tenures Registration Act 1962](../1962/48-mining-tenures-registration-act-1962.md#DLM339688) that has not been registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
 (2) For the purposes of this section an order to which this section applies shall cease to have effect where—
 
@@ -3257,7 +3259,7 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 - (c) the period for which the order was made has expired; or
 - (d) the court so directs in any other case.
 
-(3) Where the District Land Registrar or the Registrar of Deeds or the Mining Registrar, as the case may be, is satisfied that an order registered under subsection (1) has ceased to have effect, he or she shall, on application in that behalf, endorse the register accordingly.
+(3) Where the Registrar-General of Land or the Registrar of Deeds or the Mining Registrar, as the case may be, is satisfied that an order registered under subsection (1) has ceased to have effect, he or she shall, on application in that behalf, endorse the register accordingly.
 
 (4) Where an order made under any of the provisions of this Act relates to any stocks, shares or other company securities, or to any other property the title to which passes upon or is evidenced by registration, the foregoing provisions of this section shall apply with all necessary modifications to such stocks, shares, securities or other property as if they were estates or interests in land.
 
@@ -3265,7 +3267,9 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 <details><summary>Amendment history</summary>
 
+- Section 41(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 41(2)(b): amended, on 1 February 2002, by [section 46](../2001/5-property-relationships-amendment-act-2001.md#DLM87271) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 41(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3282,29 +3286,34 @@ Subject to any rules of procedure made for the purposes of this Act, in any proc
 
 #### 42 Notice of interest against title
 
-(1) A claim to an interest, pursuant to this Act, in any land subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) shall be deemed to be a registrable interest for the purposes of that Act.
+(1) A claim to an interest, pursuant to this Act, in any land subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) shall be deemed to be a registrable interest for the purposes of that Act.
 
-(2) Notice of a claim under subsection (1) shall be effected by lodging a duly completed notice in the prescribed form with the District Land Registrar.
+(2) Notice of a claim under subsection (1) shall be effected by lodging a duly completed notice in the prescribed form with the Registrar-General of Land.
 
-(3) Every notice so lodged shall have effect as if it were a caveat lodged pursuant to [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 and the provisions of that Act, except subsections (3) and (4) of [section 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), shall apply subject to the following modifications:
+(3) Every notice so lodged shall have effect as if it were a caveat lodged pursuant to [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017 and the provisions of that Act, except [section 141](../2017/30-land-transfer-act-2017.md#DLM6731319), shall apply subject to the following modifications:
 
-- (a) any application under [section 143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [section 145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act in respect of any notice under this section may be made to the Family Court or the District Court or the High Court; and
-- (b) an order under [section 148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of that Act authorising the receipt of a second notice under this section may be made by the Family Court or the District Court or the High Court.
+- (a) any application under [section 142](../2017/30-land-transfer-act-2017.md#DLM6731320) or [143](../2017/30-land-transfer-act-2017.md#DLM6731321) of that Act in respect of any notice under this section may be made to the Family Court or the District Court or the High Court; and
+- (b) an order under [section 146](../2017/30-land-transfer-act-2017.md#DLM6731324) of that Act authorising the receipt of a second notice under this section may be made by the Family Court or the District Court or the High Court.
 
-(4) In the case of land that is not subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), notice of a claim to an interest pursuant to this Act may be registered in the manner in which deeds and other instruments affecting the land may be registered.
+(4) In the case of land that is not subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), notice of a claim to an interest pursuant to this Act may be registered in the manner in which deeds and other instruments affecting the land may be registered.
 
 (5) A notice under subsection (2) or subsection (4) may be registered notwithstanding that no proceedings under this Act are pending or in contemplation, and notwithstanding that there is no dispute between the parties.
 
 <details><summary>Amendment history</summary>
 
+- Section 42(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 42(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(2): amended, on 1 February 2002, by [section 48(1)](../2001/5-property-relationships-amendment-act-2001.md#DLM87273) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 42(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(3): amended, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 42(3): amended, on 4 November 1982, by section 3 of the Land Transfer Amendment Act 1982 (1982 No 22).
+- Section 42(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(3)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 42(3)(a): amended, on 1 June 2002, by [section 65(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 42(3)(a): amended, on 1 February 2002, by [section 48(2)(a)](../2001/5-property-relationships-amendment-act-2001.md#DLM87273) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 42(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 42(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 42(3)(b): amended, on 1 February 2002, by [section 48(2)(b)](../2001/5-property-relationships-amendment-act-2001.md#DLM87273) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 42(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -5071,9 +5080,13 @@ The death of a spouse or de facto partner does not affect the validity or effect
 
 see section 2
 
+<a id="LMS78853"></a>
+
 #### 1 Title
 
 This Act is the [Property (Relationships) Amendment Act 2013](../2013/48-property-relationships-amendment-act-2013.md#DLM5301304).
+
+<a id="LMS78854"></a>
 
 #### 2 Commencement
 
@@ -5081,9 +5094,13 @@ This Act is the [Property (Relationships) Amendment Act 2013](../2013/48-propert
 
 (2) If any provision of this Act has not earlier been brought into force under subsection (1), it comes into force on the day that is 1 year after the date on which this Act receives the Royal assent.
 
+<a id="LMS78856"></a>
+
 #### 3 Principal Act
 
 This Act amends the Property (Relationships) Act 1976 (the **principal Act**).
+
+<a id="LMS78857"></a>
 
 #### 5 Transitional provisions relating to reimbursement of costs of court-appointed counsel
 
@@ -5111,6 +5128,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
