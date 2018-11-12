@@ -10,9 +10,9 @@ gazetted: "2011-05-12"
 
 # Unit Titles Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/122/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/122/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 12 November 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 217](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160856) of the Unit Titles Act 2010, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 217](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160856) of the [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160400), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -713,11 +713,17 @@ The following information is prescribed for the purposes of [section 146(2)](../
   - (iv) body corporate operational rules; and
   - (v) the information required to be contained in a pre-settlement disclosure statement; and
   - (vi) the information required to be contained in an additional disclosure statement; and
-  - (vii) computer registers; and
+  - (vii) records of title; and
   - (viii) the land information memorandum issued under [section 44A](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987; and
   - (ix) easements and covenants; and
 - (g) how to obtain further information about the matters referred to in paragraph (f); and
 - (h) an estimate of the cost of providing an additional disclosure statement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(f)(vii): replaced, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3695765"></a>
 
@@ -836,13 +842,13 @@ Unit plan: \[*reference number*\]
 
 Address for service: \[*address for service of documents on body corporate to be created by deposit of unit plan*\]
 
-Schedule of land: \[*computer register number(s) of land, or computer register number of principal unit, or computer register numbers of all principal and accessory units or future development units*\]
+Schedule of land: \[*record of title number(s) of land, or record of title number of principal unit, or record of title numbers of all principal and accessory units or future development units*\]
 
 ###### Application
 
 *For paragraphs 1 and 2 select the statement that applies.*
 
-- (1) The applicant is the registered proprietor/The applicants are the registered proprietors\* of the estate in land comprised in the computer register referred to in the schedule of land.
+- (1) The applicant is the registered owner/The applicants are the registered owners\* of the estate in land comprised in the record of title referred to in the schedule of land.
 
   |  |
   | --- |
@@ -894,6 +900,7 @@ Paragraph 5 only applies if you are lodging rules that will apply instead of the
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 1: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 2 form 1: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
 
 </details>
@@ -908,11 +915,11 @@ Applicant(s): \[*full name(s) and address(es)*\]
 
 Unit plan: \[*reference number of plan being amended*\]
 
-Schedule of land: \[*computer register number(s) of land, or computer register number of principal unit, or computer register numbers of all principal and accessory units or future development units*\]
+Schedule of land: \[*record of title number(s) of land, or record of title number of principal unit, or record of title numbers of all principal and accessory units or future development units*\]
 
 ###### Application
 
-- (1) The applicant is the registered proprietor/The applicants are the registered proprietors\* of the units that will have their boundaries adjusted as a result of the proposed amendment to the unit plan.
+- (1) The applicant is the registered owner/The applicants are the registered owners\* of the units that will have their boundaries adjusted as a result of the proposed amendment to the unit plan.
 
   |  |
   | --- |
@@ -933,6 +940,12 @@ Before me:
 Full name of witness:
 
 Address of witness:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 2: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3695775"></a>
 
@@ -960,7 +973,7 @@ The applicant gives notice/The applicants give notice\* that the interests descr
 
 |  |  |  |
 | --- | --- | --- |
-| **Unit number** | **Computer register number** | **Utility interests** |
+| **Unit number** | **Record of title number** | **Utility interests** |
 |  |  |  |
 
 Date: \[*day, month, year*\]
@@ -979,6 +992,7 @@ The unit number in the schedule of utility interests must be the unit number as 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 3: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 2 form 3: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
 
 </details>
@@ -1034,7 +1048,7 @@ The body corporate gives notice that—
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-| **Unit number** | **Computer register** <br>**number** | **Ownership interests** | **Proposed ownership interests** | **Utility** <br>**interests** | **Deemed utility interests** |
+| **Unit number** | **Record of title**<br>**number** | **Ownership interests** | **Proposed ownership interests** | **Utility** <br>**interests** | **Deemed utility interests** |
 |  |  |  |  |  |  |
 
 Date: \[*day, month, year*\]
@@ -1057,6 +1071,7 @@ A reassessment takes effect, and the reassessed interest or interests are assign
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 4: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 2 form 4: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
 
 </details>
@@ -1081,7 +1096,7 @@ I, \[*full name*\], registered valuer of \[*address*\], certify that I have asse
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| **Unit number** | **Computer register** | **Ownership interest** | **Proposed ownership interest (if any)** |
+| **Unit number** | **Record of title** | **Ownership interest** | **Proposed ownership interest (if any)** |
 |  |  |  |  |
 
 Date: \[*day, month, year*\]
@@ -1094,6 +1109,7 @@ The unit number in the schedule of ownership interests must be the unit number a
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 5: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 2 form 5: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
 
 </details>
@@ -1226,7 +1242,7 @@ Name of registered unit owner: \[*name*\]
 
 Unit number: \[*number*\]
 
-Computer register number: \[*number*\]
+Record of title number: \[*number*\]
 
 Body Corporate Number: \[*number*\]
 
@@ -1261,7 +1277,7 @@ Document type:
 
 Name of parties:
 
-Computer register number (if any):
+Record of title number (if any):
 
 ###### \*Instructions for signing document attached to notice
 
@@ -1297,6 +1313,12 @@ Before me:
 Full name of witness:
 
 Address of witness:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 9: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3695782"></a>
 
@@ -1623,7 +1645,7 @@ Unit number: \[*number*\]
   - *body corporate operational rules:*
   - *pre-settlement disclosure:*
   - *additional disclosure:*
-  - *computer register:*
+  - *record of title:*
   - *land information memorandum:*
   - *easements and covenants*.\]
 - (3) Further information about the matters set out above can be obtained from \[*name, address*\].
@@ -1646,6 +1668,12 @@ Unit number: \[*number*\]
 Date: \[*day, month, year*\]
 
 Signed:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 18: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3695791"></a>
 
@@ -1691,7 +1719,7 @@ Body Corporate Number: \[*number*\]
 
 Supplementary record sheet: \[*number*\]
 
-Schedule of land: \[*computer register number(s) of land, or computer register number of principal unit, or computer register numbers of all principal and accessory units or future development units*\]
+Schedule of land: \[*record of title number(s) of land, or record of title number of principal unit, or record of title numbers of all principal and accessory units or future development units*\]
 
 ###### Application
 
@@ -1720,6 +1748,7 @@ Address of witness:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 20: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 2 form 20: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
 
 </details>
@@ -1742,7 +1771,7 @@ Body Corporate Number: \[*number*\]
 
 Supplementary record sheet: \[*number*\]
 
-Schedule of land: \[*computer register number(s) of land, or computer register number of principal unit, or computer register numbers of all principal and accessory units or future development units*\]
+Schedule of land: \[*record of title number(s) of land, or record of title number of principal unit, or record of title numbers of all principal and accessory units or future development units*\]
 
 ###### Notice
 
@@ -1761,6 +1790,12 @@ Before me:
 Full name of witness:
 
 Address of witness:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 21: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3695794"></a>
 
@@ -1828,7 +1863,7 @@ Body Corporate Number: \[*number*\]
 
 Supplementary record sheet: \[*number*\]
 
-Schedule of land: \[*computer register number(s) of land, or computer register number of principal unit, or computer register numbers of all principal and accessory units or future development units*\]
+Schedule of land: \[*record of title number(s) of land, or record of title number of principal unit, or record of title numbers of all principal and accessory units or future development units*\]
 
 ###### Application
 
@@ -1856,6 +1891,7 @@ Address of witness:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 23: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 2 form 23: amended, on 30 May 2017, by [regulation 9(2)](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243514) of the Unit Titles Amendment Regulations 2017 (LI 2017/97).
 
 </details>
@@ -1906,9 +1942,9 @@ Address of witness:
 
 **To** \[*full name(s), address(es) of persons in [section 195(1)](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160830) of Unit Titles Act 2010*\]
 
-Registered proprietor(s): \[*name(s) and address(es) of flat or office owning company or registered proprietors of cross-leases*\]
+Registered owner(s): \[*name(s) and address(es) of flat or office owning company or registered owners of cross-leases*\]
 
-Schedule of land: \[*computer register number(s) for the fee simple; all registered licences (in the case of flat or office owning company); and all computer registers for leases and fee simple shares (in the case of cross-leases)*\]
+Schedule of land: \[*record of title number(s) for the fee simple; all registered licences (in the case of flat or office owning company); and all records of title for leases and fee simple shares (in the case of cross-leases)*\]
 
 ###### Notice
 
@@ -1924,7 +1960,7 @@ Schedule of land: \[*computer register number(s) for the fee simple; all registe
   | --- |
   | \*Select one. |
 
-- (2) The registered proprietor gives/The registered proprietors give\* notice under [section 195](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160830) of the Unit Titles Act 2010 that all necessary steps will be taken to subdivide the land unless, not later than 1 month after the date on which notice is given to the Registrar, a caveat forbidding the subdivision is lodged with the Registrar under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) by any person claiming an estate or interest in the land or shares in the company.
+- (2) The registered owner gives/The registered owners give\* notice under [section 195](../../../act/public/2010/22-unit-titles-act-2010.md#DLM1160830) of the Unit Titles Act 2010 that all necessary steps will be taken to subdivide the land unless, not later than 1 month after the date on which notice is given to the Registrar, a caveat forbidding the subdivision is lodged with the Registrar under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) by any person claiming an estate or interest in the land or shares in the company.
 
   |  |
   | --- |
@@ -1955,7 +1991,13 @@ You are required to supply a sealed copy of the order in any case where an order
 
 ###### Note
 
-You should carry out a search against any of the computer registers in the schedule of land to identify the date on which the Registrar received notice under paragraph 2. The 1-month period referred to in that paragraph will commence on the day following that date.
+You should carry out a search against any of the records of title in the schedule of land to identify the date on which the Registrar received notice under paragraph 2. The 1-month period referred to in that paragraph will commence on the day following that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 24: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3695797"></a>
 
@@ -1983,7 +2025,7 @@ The caveator forbids the subdivision of the land described in the schedule of la
 
 \[*Address to or at which notices may be sent or served*\]
 
-###### Address for service of registered proprietor
+###### Address for service of registered owner
 
 \[*Address to or at which notices may be sent or served*\]
 
@@ -1996,6 +2038,12 @@ Before me:
 Full name of witness:
 
 Address of witness:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 25: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3695798"></a>
 
@@ -2166,7 +2214,7 @@ The body corporate certifies that it has consented to the dealing/dealings\* sum
 |  |  |  |  |
 | --- | --- | --- | --- |
 | **Dealing type** | **Reference on plan** | **Burdened land** | **Benefitting land or grantee** |
-| \[*Specify the type of dealing, for example, easement or variation of easement (see section 63(1) to (3).*\] | \[*Insert the number or letter (if any) identifying the affected part of the burdened land on the relevant plan (for example, area A or B).*\] | \[*Describe the burdened land (for example, Unit 1 DP 12345) and any computer register issued for it.*\] | \[*Describe the grantee (if in gross), or the benefiting land (for example, Lot 1 DP 56789) and any computer register issued for it.*\] |
+| \[*Specify the type of dealing, for example, easement or variation of easement (see section 63(1) to (3).*\] | \[*Insert the number or letter (if any) identifying the affected part of the burdened land on the relevant plan (for example, area A or B).*\] | \[*Describe the burdened land (for example, Unit 1 DP 12345) and any record of title issued for it.*\] | \[*Describe the grantee (if in gross), or the benefiting land (for example, Lot 1 DP 56789) and any computer register issued for it.*\] |
 
 Date: \[*day, month, year*\]
 
@@ -2177,6 +2225,12 @@ Before me:
 Full name of witness:
 
 Address of witness:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 30: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3695803"></a>
 
@@ -2224,7 +2278,7 @@ Address of witness:
 
 Unit plan: \[*reference number*\]
 
-Computer registers: \[*lease number and computer register number for stratum leasehold and fee simple*\]
+Records of title: \[*lease number and computer register number for stratum leasehold and fee simple*\]
 
 Name of party/parties\*: \[*name of lessor or names of persons who are together entitled to exercise more than 25% of the votes on an ordinary resolution of the body corporate*\]
 
@@ -2264,6 +2318,12 @@ Address of witness:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 32: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3695805"></a>
 
@@ -2340,5 +2400,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Unit Titles Amendment Regulations 2017](../2017/97-unit-titles-amendment-regulations-2017.md#DLM7243500) (LI 2017/97)
