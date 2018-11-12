@@ -2,16 +2,16 @@
 title: "Auckland Improvement Trust Act 1971"
 work: "act/local/1971/9"
 number: "1971 No 9"
-assent: "1971-11-12"
+assent: "1971-11-11"
 ---
 
 <a id="DLM68744"></a>
 
 # Auckland Improvement Trust Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/local/1971/9/en/2015-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1971/9-auckland-improvement-trust-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/local/1971/9/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2015
+**Version as at:** 12 November 2018
 
 **Assent:** 12 November 1971
 
@@ -405,7 +405,13 @@ No stamp duty shall be payable on any conveyance, assignment, transfer, lease, o
 
 #### 10 Registration
 
-The District Land Registrar for the Land Registration District of Auckland is hereby authorised to make such entries in his registers, to issue such titles, to register such instruments, to deposit such plans, and to do all such other things as may be necessary to give effect to the provisions of this Act.
+The Registrar-General of Land is hereby authorised to make such entries in his registers, to issue such titles, to register such instruments, to deposit such plans, and to do all such other things as may be necessary to give effect to the provisions of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 10: amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM69317"></a>
 
@@ -559,14 +565,16 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
+
 Reserves and Other Lands Disposal Act 2015 (2015 No 84): [section 7](../../public/2015/84-reserves-and-other-lands-disposal-act-2015.md#DLM1428723)
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880)
 
 Building Act 2004 (2004 No 72): [section 414](../../public/2004/72-building-act-2004.md#DLM309090)
 
-Auckland Improvement Trust Amendment Act 2001 (2001 No 5 (L))
+[Auckland Improvement Trust Amendment Act 2001](../2001/5-auckland-improvement-trust-amendment-act-2001.md#DLM86137) (2001 No 5 (L))
 
-Auckland Improvement Trust Amendment Act 1986 (1986 No 3 (L))
+[Auckland Improvement Trust Amendment Act 1986](../1986/3-auckland-improvement-trust-amendment-act-1986.md#DLM77380) (1986 No 3 (L))
 
-Auckland Improvement Trust Amendment Act 1973 (1973 No 10 (L))
+[Auckland Improvement Trust Amendment Act 1973](../1973/10-auckland-improvement-trust-amendment-act-1973.md#DLM71717) (1973 No 10 (L))
