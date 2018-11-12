@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 7 November 2006
 
@@ -1430,11 +1430,17 @@ Property held by the bankrupt in trust for another person does not vest in the A
 
 #### 105 Effect of other laws
 
-(1) Nothing in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) restricts the operation of [sections 101 to 104](#DLM386404).
+(1) Nothing in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) restricts the operation of [sections 101 to 104](#DLM386404).
 
 (2) [Sections 101 to 104](#DLM386404) do not affect the operation of any other law that prevents any property from vesting in the Assignee.
 
 1967 No 54 [s 42(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 105(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM386409"></a>
 
@@ -1676,12 +1682,19 @@ The Assignee loses the right to disclaim if—
 
 (2) The Assignee must—
 
-- (a) register, under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the transmission of the interest in the land to the Assignee; or
+- (a) register, under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the transmission of the interest in the land to the Assignee; or
 - (b) give notice to the mortgagee or other person entitled under the charge that the Assignee cannot, or does not intend to, register transmission of the interest in the land.
 
-(3) Notice under subsection (2)(b) is notice that the interest has vested in the Assignee, and the mortgagee or person entitled under the charge is, in the event of entering into possession or selling, liable to account to the Assignee as if the Assignee were the registered proprietor of the interest.
+(3) Notice under subsection (2)(b) is notice that the interest has vested in the Assignee, and the mortgagee or person entitled under the charge is, in the event of entering into possession or selling, liable to account to the Assignee as if the Assignee were the registered owner of the interest.
 
 1967 No 54 [s 80(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 122(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 122(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM386433"></a>
 
@@ -3009,11 +3022,18 @@ The provisions of [sections 206 to 208](#DLM386967) apply to the recovery of pro
 
 <a id="DLM386972"></a>
 
-#### 210 Land Transfer Act 1952 does not limit sections 206 to 209
+#### 210 Land Transfer Act 2017 does not limit sections 206 to 209
 
-The [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) does not limit [sections 206 to 209](#DLM386967).
+The [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) does not limit [sections 206 to 209](#DLM386967).
 
 1967 No 54 [s 58(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 210 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 210: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Transactions at undervalue
 
@@ -3107,11 +3127,18 @@ The Assignee must use the money repaid under [section 213](#DLM386979) by the re
 
 <a id="DLM386984"></a>
 
-#### 216 Land Transfer Act 1952 does not limit sections 213 to 215
+#### 216 Land Transfer Act 2017 does not limit sections 213 to 215
 
-The [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) does not limit [sections 213 to 215](#DLM386979).
+The [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) does not limit [sections 213 to 215](#DLM386979).
 
 1967 No 54 [s 55(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 216 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 216: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM386985"></a>
 
@@ -4074,7 +4101,7 @@ A person who obtained an order for costs against the bankrupt before adjudicatio
 
 (3) To the extent that the claims to which subsection (1) applies are paid out of property referred to in paragraph (b) of that subsection, the amount so paid is an unsecured debt due by the bankrupt to the secured party.
 
-1993 No 105 Schedule 7 [cls 9](../1993/105-companies-act-1993.md#DLM320105), [10](../1993/105-companies-act-1993.md#DLM320108)
+1993 No 105 Schedule 7 cls 9, 10
 
 <a id="DLM387294"></a>
 
@@ -4693,9 +4720,15 @@ If the court has refused a bankrupt a discharge or discharged the bankrupt but s
 When the court has confirmed the deed and annulled the adjudication,—
 
 - (a) the deed binds all the creditors in all respects as if they had each executed the deed; and
-- (b) subject to the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the bankrupt's property to which the deed relates vests and must be dealt with as provided in the deed.
+- (b) subject to the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the bankrupt's property to which the deed relates vests and must be dealt with as provided in the deed.
 
 1967 No 54 [s 123(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 318(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM387556"></a>
 
@@ -7796,6 +7829,8 @@ Insolvency (Maximum Priority Amount) Order 2018 (LI 2018/147): [clause 3](https:
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 9](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962222)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 1 subpart 10](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971815)
 
