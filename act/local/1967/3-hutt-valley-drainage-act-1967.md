@@ -9,9 +9,9 @@ assent: "1967-07-04"
 
 # Hutt Valley Drainage Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/3/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/3/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 4 July 1967
 
@@ -543,7 +543,7 @@ provided that nothing contained in this subsection shall nullify or affect any c
 
   provided that before interfering with any such road, street, way, or footpath the Board, except in cases of emergency, of which the Board shall be the sole judge, shall give 1 week's notice in writing to the local authority having control thereof and shall in any case with all convenient speed reinstate and make good any road, street, way, or footpath that may be broken up or, at the option of the local authority, pay to it the cost of such reinstatement and making good, and shall indemnify such local authority in respect of any action, suit, claim, or demand arising directly or indirectly out of the work of the Board under this section:
 
-  provided also that the Board shall not interfere with any State highway within the meaning of the Government Roading Powers Act 1989, without the prior consent of the Agency, which may be granted subject to such conditions, whether as to reinstatement or payment of any cost of reinstatement or otherwise, as the Agency thinks fit:
+  provided also that the Board shall not interfere with any State highway within the meaning of the [Government Roading Powers Act 1989](../../public/1989/75-transit-new-zealand-act-1989.md#DLM173368), without the prior consent of the Agency, which may be granted subject to such conditions, whether as to reinstatement or payment of any cost of reinstatement or otherwise, as the Agency thinks fit:
 
 - (b) without any previous payment, tender, or deposit—
   - (i) enter upon and use any land, other than land occupied as a garden or ornamental shrubbery, for the purpose of taking any earth, stone, clay, or similar material therefrom:
@@ -556,8 +556,8 @@ provided that nothing contained in this subsection shall nullify or affect any c
   - (iii) enter upon any land or premises within or upon which it is proposed that any works shall be executed under this Act, or any land and premises adjacent thereto, and make an inspection, survey, and examination thereof, and for that purpose to bore in that land:
 - (c) make or construct main sewers, or any part of them, upon or under any land or buildings, subject to the following conditions:
   - (i) a plan and description of such main sewers showing how they affect any such land or buildings, shall be deposited for public inspection at the office of the Board and at the office of the constituent authority in whose local district the work is to be carried out:
-  - (ii) the Board shall give notice in writing to the local authority concerned and to the occupier, and also to the registered proprietor for the time being of the land or buildings of the intention to construct the main sewers and shall refer in the notice to the plan and description, and state where they are on view. In the case of unoccupied land or buildings, where the address of the registered proprietor is not known, the notice may be served by being affixed in a conspicuous place on the land or to the building:
-  - (iii) if within 1 month after the notice is given the registered proprietor or occupier serves on the Board a written objection to the proposed work, the Board shall appoint a day for hearing the objection, and shall give notice of the hearing to the objector; and
+  - (ii) the Board shall give notice in writing to the local authority concerned and to the occupier, and also to the registered owner for the time being of the land or buildings of the intention to construct the main sewers and shall refer in the notice to the plan and description, and state where they are on view. In the case of unoccupied land or buildings, where the address of the registered owner is not known, the notice may be served by being affixed in a conspicuous place on the land or to the building:
+  - (iii) if within 1 month after the notice is given the registered owner or occupier serves on the Board a written objection to the proposed work, the Board shall appoint a day for hearing the objection, and shall give notice of the hearing to the objector; and
   - (iv) the Board shall hold a meeting on the day so appointed, and may, after hearing any person making the objection, if present, determine to abandon the work proposed, or to proceed with the work with or without such alterations or modifications as the Board thinks fit:
 - (d) erect and use any building, structure, machinery, manhole, and other entrance, light and lamp hole, ventilating grid, and other works and things of every description in connection with drainage and sanitation in, upon, or under any public or private street or public place within or without the district:
 - (e) carry any ventilating shaft, pipe, or tube up or upon any external wall of any building, whether private or public, and affix them thereto, provided that the mouth of every such shaft, pipe, or tube shall be at least 6 feet higher than any windows situated within a distance of 30 feet therefrom, and, where attached to a house, shall be higher than the eaves or parapet thereof:
@@ -574,6 +574,8 @@ provided that nothing contained in this subsection shall nullify or affect any c
 - Section 30(1): amended, on 1 February 1982, pursuant to [section 248(1)](../../public/1981/35-public-works-act-1981.md#DLM48604) of the Public Works Act 1981 (1981 No 35).
 - Section 30(1)(a) second proviso: amended, on 1 August 2008, pursuant to [section 47(1)(c)](../../public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313614) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(1)(a) second proviso: amended, on 1 August 2008, pursuant to [section 116(3)(a)](../../public/1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
+- Section 30(1)(c)(ii): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 30(1)(c)(iii): amended, on 12 November 2018, by [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1378,6 +1380,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680)
 
