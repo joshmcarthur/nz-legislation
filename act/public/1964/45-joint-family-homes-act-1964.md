@@ -9,15 +9,15 @@ assent: "1964-11-10"
 
 # Joint Family Homes Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/45-joint-family-homes-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/45-joint-family-homes-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/45/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 11 November 1964
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -51,13 +51,13 @@ In this Act, unless the context otherwise requires,—
 
 **flat** means a part of a building that is used as a separate dwelling; but does not include any right, easement, or appurtenance which is held and enjoyed with the flat
 
-**flat-owning company** means a flat-owning company within the meaning of [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
+**flat-owning company** means a flat or office owning company to which [subpart 6](../2017/30-land-transfer-act-2017.md#DLM6731274) of Part 3 of the Land Transfer Act 2017 applies
 
 **husband and wife**, in relation to any settled property, means the husband and wife on whom the property is settled under this Act; and every reference in this Act to a husband and wife must be taken to include any 2 people (of any sex) who are married
 
 **joint family home** means any land settled as a joint family home under this Act
 
-**land** means all estates and interests, whether freehold or chattel, in real property; and includes the licensee's interest under a licence (within the meaning of [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952) to occupy a flat
+**land** means all estates and interests, whether freehold or chattel, in real property; and includes the licensee's interest under a licence (within the meaning of [subpart 6](../2017/30-land-transfer-act-2017.md#DLM6731274) of Part 3 of the Land Transfer Act 2017) to occupy a flat
 
 **mining residence site** means any residence site in respect of which there exists a licence granted under the Mining Act 1926 or under any former Mining Act; and includes—
 
@@ -66,9 +66,9 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed** means prescribed by this Act or by regulations made under this Act
 
-**registered proprietor**, in relation to any mining residence site which is not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), means the person registered in the office of a Mining Registrar as the licensee or lessee of the site; and, in relation to any other land, means the person registered as proprietor of the land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), or the person entitled to the land under any instrument registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134); and, in relation to any shares in a flat-owning company, means the person who is the registered holder of shares according to the company's share register
+**registered proprietor**, in relation to any mining residence site which is not registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), means the person registered in the office of a Mining Registrar as the licensee or lessee of the site; and, in relation to any other land, means the registered owner under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), or the person entitled to the land under any instrument registered under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134); and, in relation to any shares in a flat-owning company, means the person who is the registered holder of shares according to the company's share register
 
-**Registrar**, in relation to any mining residence site which is not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), means the Mining Registrar in whose office the licence or lease is registered; and, in relation to any other land, means the District Land Registrar or the Registrar of Deeds for the district in which the land is situated
+**Registrar**, in relation to any mining residence site which is not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), means the Mining Registrar in whose office the licence or lease is registered; and, in relation to any other land, means the Registrar-General of Land or the Registrar of Deeds
 
 **relative shares**, in relation to any lease or licence granted in respect of a flat by a flat-owning company, means the shares the ownership of which, pursuant to the constitution of the company, entitles the lessee or licensee to the lease or licence
 
@@ -87,9 +87,12 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **constitution**: inserted, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 **constitution**: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 **flat-owning company**: replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 **flat-owning company**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **husband and wife**: amended, on 19 August 2013, by [section 9](../2013/20-marriage-definition-of-marriage-amendment-act-2013.md#DLM5045103) of the Marriage (Definition of Marriage) Amendment Act 2013 (2013 No 20).
-- Section 2 **land**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 **land**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 2 **registered proprietor**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **registered proprietor**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 2 **Registrar**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **relative shares**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 **share certificate**: amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 2 **share register**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
@@ -166,14 +169,14 @@ provided that, where the husband and wife are not both parties to the applicatio
 
 - (a) subject to any mortgage, charge, or encumbrance; or
 - (b) a leasehold interest; or
-- (c) held under agreement for sale or licence to occupy under Part 1 of the Housing Act 1955; or
-- (d) held under a licence within the meaning of [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; or
+- (c) held under agreement for sale or licence to occupy under [Part 1](../1955/51-housing-act-1955.md#DLM3596000) of the Housing Act 1955; or
+- (d) held under a licence within the meaning of [subpart 6](../2017/30-land-transfer-act-2017.md#DLM6731274) of Part 3 of the Land Transfer Act 2017; or
 - (e) held under an agreement for sale under [section 554](../1974/66-local-government-act-1974.md#DLM422110) of the Local Government Act 1974; or
 - (f) held under an agreement for sale under the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 (2) The person or persons who make any such application shall produce or cause to be produced to the Registrar:
 
-- (a) the certificate of title or other instrument of title in respect of all land being settled; and
+- (a) the record of title or other instrument of title in respect of all land being settled; and
 - (b) the share certificates in respect of relative shares (if any).
 
 (3) Where an application has been made to the Registrar as aforesaid to register a settlement of any land under this Act, and the Registrar has any doubt as to whether the settlement should be registered, he may require the applicant or applicants to produce such further evidence in that connection as the Registrar may require, and may defer registering the settlement until sufficient evidence is produced to him to establish that the settlement should be registered.
@@ -193,9 +196,10 @@ provided that no such extension shall be granted unless the application for exte
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1) proviso paragraph (d): amended, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
+- Section 5(1) proviso paragraph (d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(1) proviso paragraph (e): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(1) proviso paragraph (f): inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 5(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(4): amended, on 8 November 1974, by [section 3(1)(a)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430493) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 5(4): amended, on 8 November 1974, by [section 3(1)(b)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430493) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 5(4A): inserted, on 8 November 1974, by [section 3(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430493) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
@@ -237,7 +241,7 @@ provided that no such extension shall be granted unless the application for exte
 
 (1) Where the Registrar is satisfied that the application has been duly made under this Act, and (in the case of any application in respect of which the Registrar has given notice as aforesaid) when the time limited for lodging a caveat against any such application has expired and all caveats lodged under [section 6](#DLM353019) have been withdrawn or removed, and (in the case of any application to which [section 5(4)](#DLM353011) applies) the surviving husband or wife is still alive, the Registrar shall cause a memorandum to be entered on the respective instruments of title in the following manner:
 
-- (a) where the land being settled or any part of it is subject to the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or is a mining residence site, the Registrar shall cause to be entered and shall sign in his register, and on the duplicate grant, certificate of title, lease, licence, or other instrument of title, a memorandum to the effect that the said land or part is included in a settlement under this Act, which memorandum shall specify:
+- (a) where the land being settled or any part of it is subject to the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or is a mining residence site, the Registrar shall cause to be entered and shall sign in his register a memorandum to the effect that the said land or part is included in a settlement under this Act, which memorandum shall specify:
   - (i) the husband and wife on whom the said land or part is settled; and
   - (ii) the date on which the settlement takes effect:
 - (b) where the land being settled or any part of it is subject to the provisions of the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), the Registrar shall enter and sign a memorandum to the effect prescribed in paragraph (a) as the next entry in the Deeds Index relative to the land or part, as the case may be:
@@ -255,6 +259,7 @@ provided that no such extension shall be granted unless the application for exte
 <details><summary>Amendment history</summary>
 
 - Section 7(1): amended, on 8 November 1974, by [section 4(a)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430494) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
+- Section 7(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 7(1)(c): amended, on 15 November 1968, by section 2(1)(a) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
 - Section 7(1)(c): amended, on 15 November 1968, by section 2(1)(b) of the Joint Family Homes Amendment Act 1968 (1968 No 22).
 - Section 7(2): inserted (with effect on 1 April 1965), on 6 October 1965, by section 4 of the Joint Family Homes Amendment Act 1965 (1965 No 42).
@@ -399,14 +404,11 @@ provided that no such extension shall be granted unless the application for exte
 
 (6) The cancellation of any settlement under this Act shall be effected—
 
-- (a) in the case of any land which is subject to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), by the Registrar causing a memorial of the cancellation to be entered in the register against the appropriate title:
+- (a) in the case of any land which is subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), by the Registrar causing a memorial of the cancellation to be entered in the register against the appropriate title:
 - (b) in the case of any land which is subject to the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), by the Registrar causing an entry thereof to be made under the proper head or title in the index book in the Deeds Register Office:
 - (c) in the case of a mining residence site, by the Registrar causing a memorial of the cancellation to be entered in the register against the record copy of the licence.
 
-(7) In any case where the land in respect of which a settlement is cancelled comprises a lease or licence from a flat-owning company,—
-
-- (a) upon the cancellation being effected in respect of the land in accordance with subsection (6), it shall be deemed to have been effected in respect of the relative shares:
-- (b) if the Registrar is able to obtain production of the share certificate in respect of the relative shares, he shall make an appropriate entry on the share certificate to evidence the cancellation of the settlement.
+(7) In any case where the land in respect of which a settlement is cancelled comprises a lease or licence from a flat owning company, upon the cancellation being effected in respect of the land in accordance with subsection (6), it is deemed to have been effected in respect of the relative shares.
 
 (8) Upon the cancellation as aforesaid of a settlement as to any property, that property shall cease to be settled under this Act.
 
@@ -426,6 +428,8 @@ provided that no such extension shall be granted unless the application for exte
 - Section 10(3)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(3)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 10(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 10(6)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 10(7): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 10(8): inserted, on 8 November 1974, by [section 6(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430496) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 - Section 10(9): inserted, on 8 November 1974, by [section 6(2)](../1974/148-joint-family-homes-amendment-act-1974.md#DLM430496) of the Joint Family Homes Amendment Act 1974 (1974 No 148).
 
@@ -472,9 +476,7 @@ the property shall, without transfer or conveyance but subject to all mortgages,
 (1) Upon the cancellation of a settlement as to any lease or licence granted by a flat-owning company, the following provisions shall apply:
 
 - (a) the Registrar shall, in writing addressed to the secretary of the company concerned and sent to the registered office of the company, advise the company of the cancellation, of the numbers of the relative shares affected by the cancellation, and of the person or persons in whom the lease or licence has consequently vested under [section 11](#DLM353051), and shall request the company to register the said person or persons as the holder or holders of the shares in accordance with paragraph (b), no longer subject to the provisions of this Act:
-- (b) on receipt of any such written advice the company shall,—
-  - (i) where any change in the name or names of the registered holder or holders of the relative shares is involved, register the person or persons named in the advice as the registered holder or holders of the shares, and issue a share certificate in his, her, or their name or names in respect of the shares:
-  - (ii) cancel any endorsement that may have been made pursuant to [section 8](#DLM353029) on the office duplicate of the relative lease or licence, and any endorsement that the shares are held subject to this Act.
+- (b) on receipt of any such written advice the company must, where any change in the name or names of the registered holder or holders of the relative shares is involved, register the person or persons named in the advice as the registered holder or holders of the shares, and issue a share certificate in his, her, or their name or names in respect of the shares.
 
 (2) In a case where a company fails to comply with subsection (1),—
 
@@ -486,6 +488,7 @@ the property shall, without transfer or conveyance but subject to all mortgages,
 
 <details><summary>Amendment history</summary>
 
+- Section 12(1)(b): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 12(2): replaced, on 1 July 1994, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/124-land-transfer-amendment-act-1993.md) of the Land Transfer Amendment Act 1993 (1993 No 124).
 - Section 12(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -528,7 +531,7 @@ the property shall, without transfer or conveyance but subject to all mortgages,
   - (i) the share of that undischarged bankrupt in the net proceeds of disposition was, as soon as practicable after the date of disposition, given to the Official Assignee of the property of the bankrupt to be applied in accordance with subsection (6); and
   - (ii) the share (if any) of the undischarged bankrupt's spouse (if any) in the net proceeds of disposition were dealt with as provided in paragraph (b).
 
-(6) Notwithstanding anything to the contrary in the Insolvency Act 2006, no part of any net proceeds of disposition given to the Official Assignee of an undischarged bankrupt pursuant to subsection (5)(c)(i) shall, at the time when it was so given, form part of the estate of the bankrupt as administered by the Assignee, but shall be invested by the Assignee in some savings bank or banks and, at the request of the undischarged bankrupt, shall, together with any interest thereon, be applied, or a sufficient part of such net proceeds of disposition and interest shall be applied, in or towards the acquisition of the land for which the application to settle is being made.
+(6) Notwithstanding anything to the contrary in the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298), no part of any net proceeds of disposition given to the Official Assignee of an undischarged bankrupt pursuant to subsection (5)(c)(i) shall, at the time when it was so given, form part of the estate of the bankrupt as administered by the Assignee, but shall be invested by the Assignee in some savings bank or banks and, at the request of the undischarged bankrupt, shall, together with any interest thereon, be applied, or a sufficient part of such net proceeds of disposition and interest shall be applied, in or towards the acquisition of the land for which the application to settle is being made.
 
 (7) For the purposes of subsection (6), an Official Assignee shall not apply a greater amount of any net proceeds of disposition and interest towards the acquisition of any land than the amount so applied by the spouse (if any) of the undischarged bankrupt pursuant to subsection (5)(b).
 
@@ -908,13 +911,15 @@ This is a reprint of the Joint Family Homes Act 1964 that incorporates all the a
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
