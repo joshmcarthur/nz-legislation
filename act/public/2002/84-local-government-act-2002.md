@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 24 December 2002
 
@@ -6897,12 +6897,13 @@ Until a development contribution required in relation to a development has been 
 - (b) in the case of a development contribution required under [section 198(1)(b)](#DLM173823), withhold a code compliance certificate under [section 95](../2004/72-building-act-2004.md#DLM306852) of the Building Act 2004:
 - (ba) in the case of a development contribution required under [section 198(4A)](#DLM173823), withhold a certificate of acceptance under [section 99](../2004/72-building-act-2004.md#DLM306858) of the Building Act 2004:
 - (c) in the case of a development contribution required under [section 198(1)(c)](#DLM173823), withhold a service connection to the development:
-- (d) in each case, register the development contribution under the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md), as a charge on the title of the land in respect of which the development contribution was required.
+- (d) in each case, register the development contribution under [subpart 5](../2017/30-land-transfer-act-2017.md#DLM6731268) of Part 3 of the Land Transfer Act 2017, as a charge on the title of the land in respect of which the development contribution was required.
 
 <details><summary>Amendment history</summary>
 
 - Section 208(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 208(ba): inserted, on 8 August 2014, by [section 63](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707297) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 208(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -7167,7 +7168,7 @@ If a party to proceedings under this subpart appeals to the High Court under [Pa
 - (c) sell or otherwise dispose of structures or materials salvaged in complying with the order; and
 - (d) after allowing for any money received under paragraph (c), recover the costs and expenses incurred in carrying out the terms of the removal order as a debt from the respondent.
 
-(3) Costs or expenses that remain unpaid under subsection (2)(d) may be registered under the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) as a charge on a property in respect of which a removal order is made.
+(3) Costs or expenses that remain unpaid under subsection (2)(d) may be registered under [subpart 5 of Part 3](../2017/30-land-transfer-act-2017.md#DLM6731268) of the Land Transfer Act 2017 as a charge on a property in respect of which a removal order is made.
 
 (4) [Section 40](../2004/72-building-act-2004.md#DLM306376) of the Building Act 2004 does not apply to the removal or alteration of a fence, structure, or vegetation in accordance with this section.
 
@@ -7175,6 +7176,7 @@ If a party to proceedings under this subpart appeals to the High Court under [Pa
 
 <details><summary>Amendment history</summary>
 
+- Section 220(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 220(4): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
 </details>
@@ -13550,11 +13552,18 @@ A failure by a council-controlled organisation to comply with any provision of t
 
 #### 3 Obligation to lodge caveat
 
-(1) The rights of persons from whom land was acquired and their successors to have land offered to them under [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 are deemed interests in land for the purposes of [section 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, and the local authority that transfers the land to a council-controlled organisation under this Act must lodge an appropriate caveat.
+(1) The rights of persons from whom land was acquired and their successors to have land offered to them under [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 are deemed interests in land for the purposes of [section 138](../2017/30-land-transfer-act-2017.md#DLM6731316) of the Land Transfer Act 2017, and the local authority that transfers the land to a council-controlled organisation under this Act must lodge an appropriate caveat.
 
-(2) In stating the interest claimed by the caveator in a caveat lodged under subclause (1), it is sufficient, for the purposes of [section 138](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, to refer to [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 and to this clause.
+(2) In stating the interest claimed by the caveator in a caveat lodged under subclause (1), it is sufficient to refer to [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 and to this clause.
 
 1974 No 66 [s 594ZG](../1974/66-local-government-act-1974.md#DLM422644)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 3(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule 9 clause 3(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM176039"></a>
 
@@ -19549,6 +19558,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15): [section 10](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [sections 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752), [199](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7073050), [200](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7073053)
 
