@@ -9,15 +9,15 @@ assent: "1998-06-23"
 
 # Rating Valuations Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 12 November 2018
 
 **Assent:** 23 June 1998
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -235,33 +235,37 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM427497"></a>
 
-#### 5A Meaning of certificate of title
+#### 5A Meaning of record of title
 
-In [sections 5B](#DLM427600) and [5C](#DLM427602), **certificate of title** means a certificate of title—
+In [sections 5B](#DLM427600) and [5C](#DLM427602), **record of title** means a record of title—
 
-- (a) issued under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) for an estate in fee simple; or
+- (a) issued under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) for an estate in fee simple; or
 - (b) issued under the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400) for a stratum estate; or
-- (c) issued under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) for both—
+- (c) issued under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) for both—
   - (i) an undivided share in an estate in fee simple; and
   - (ii) an estate in leasehold of a building or part of a building on, or to be erected on, land comprised in the estate in fee simple under subparagraph (i).
 
 <details><summary>Amendment history</summary>
 
 - Section 5A: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5A heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5A: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5A(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 5A(b): amended, on 20 June 2011, by [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866) of the Unit Titles Act 2010 (2010 No 22).
+- Section 5A(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
 <a id="DLM427600"></a>
 
-#### 5B What constitutes rating unit if there is certificate of title
+#### 5B What constitutes rating unit if there is record of title
 
-(1) For land for which there is a certificate of title, the land comprised in the certificate of title constitutes a rating unit.
+(1) For land for which there is a record of title, the land comprised in the record of title constitutes a rating unit.
 
 (2) However, the Valuer-General may make rules under [section 5(1)(c)](#DLM427492) for the purposes of determining whether particular land comprised in the following constitutes a rating unit:
 
-- (a) 2 or more certificates of title:
-- (b) part of a certificate of title.
+- (a) 2 or more records of title:
+- (b) part of a record of title.
 
 (3) The Valuer-General may make rules—
 
@@ -272,25 +276,31 @@ In [sections 5B](#DLM427600) and [5C](#DLM427602), **certificate of title** mean
 - (b) under subsection (2)(b) only for land—
   - (i) that is—
     - (A) owned by the Crown; or
-    - (B) surveyed and subject to a separate lease registered under [section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; or
+    - (B) surveyed and subject to a separate lease registered under [section 91](../2017/30-land-transfer-act-2017.md#DLM6731233) of the Land Transfer Act 2017; or
     - (C) Māori freehold land subject to an occupation order made by the Māori Land Court under [section 328](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292863) of Te Ture Whenua Maori Act 1993 (or an equivalent order made under a former provision); and
-  - (ii) that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a separate certificate of title.
+  - (ii) that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a separate record of title.
 
 (4) If land in a rating unit is in 2 or more districts, the part in each district constitutes a separate rating unit.
 
 <details><summary>Amendment history</summary>
 
 - Section 5B: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5B heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5B(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5B(2)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5B(2)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5B(3)(b)(i)(B): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5B(3)(b)(ii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
 <a id="DLM427602"></a>
 
-#### 5C What constitutes rating unit if there is no certificate of title
+#### 5C What constitutes rating unit if there is no record of title
 
-(1) For land for which there is no certificate of title, what constitutes a rating unit must be determined in accordance with the following principles:
+(1) For land for which there is no record of title, what constitutes a rating unit must be determined in accordance with the following principles:
 
-- (a) for land owned by the Crown, a rating unit is the land that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a certificate of title:
+- (a) for land owned by the Crown, a rating unit is the land that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a record of title:
 - (b) for land not owned by the Crown, a rating unit is,—
   - (i) if an instrument exists, the land described in the instrument; or
   - (ii) if an instrument does not exist, the land that it would be appropriate, in the opinion of the Valuer-General, to sell or transfer as a separate property.
@@ -301,7 +311,7 @@ In [sections 5B](#DLM427600) and [5C](#DLM427602), **certificate of title** mean
 
 (4) Despite subsection (3), the rules may include rules for the purposes of determining whether particular land in subsection (1) comprised in the following constitutes a rating unit:
 
-- (a) 2 or more pieces of land (which may include 1 or more pieces of land comprised in a certificate of title):
+- (a) 2 or more pieces of land (which may include 1 or more pieces of land comprised in a record of title):
 - (b) part of a piece of land.
 
 (5) The Valuer-General may make rules—
@@ -314,7 +324,7 @@ In [sections 5B](#DLM427600) and [5C](#DLM427602), **certificate of title** mean
   - (i) that is—
     - (A) owned by the Crown; or
     - (B) Māori freehold land subject to an occupation order made by the Māori Land Court under [section 328](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292863) of Te Ture Whenua Maori Act 1993 (or an equivalent order made under a former provision); and
-  - (ii) that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a separate certificate of title.
+  - (ii) that it is appropriate, in the opinion of the Valuer-General, to treat as if comprised in a separate record of title.
 
 (6) If land in a rating unit is in 2 or more districts, the part in each district constitutes a separate rating unit.
 
@@ -326,6 +336,11 @@ In [sections 5B](#DLM427600) and [5C](#DLM427602), **certificate of title** mean
 <details><summary>Amendment history</summary>
 
 - Section 5C: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 5C heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5C(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5C(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5C(4)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5C(5)(b)(ii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1639,13 +1654,15 @@ This is a reprint of the Rating Valuations Act 1998 that incorporates all the am
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Crown Minerals Amendment Act 2013 (2013 No 14): [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570)
 
