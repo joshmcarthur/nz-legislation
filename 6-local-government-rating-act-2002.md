@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 30 March 2002
 
@@ -145,7 +145,7 @@ In this Act, unless the context otherwise requires,—
 
 **land** means all land, tenements, and hereditaments, whether corporeal or incorporeal, in New Zealand, and all chattel or other interests in the land, and all trees growing or standing on the land
 
-**land transfer register** means the register kept under [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
+**land transfer register** means the register kept under [section 9](../2017/30-land-transfer-act-2017.md#DLM6731117) of the Land Transfer Act 2017
 
 **land value** has the meaning set out in [section 2(1)](../1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998
 
@@ -228,6 +228,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **funding impact statement**: inserted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5 **funding impact statement** paragraph (a): substituted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5 **funding impact statement** paragraph (b): amended, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5 **land transfer register**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 5 **long-term council community plan**: repealed, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5 **long-term plan**: inserted, on 27 November 2010, by [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5 **lump sum contribution**: inserted, on 28 June 2006, by [section 4(1)](../2006/28-local-government-rating-amendment-act-2006.md#DLM374303) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
@@ -310,7 +311,7 @@ For the purposes of this Act, a ratepayer is the person who is named as a ratepa
 
 - (a) the owner of the rating unit; or
 - (b) the lessee of the rating unit under a lease that—
-  - (i) is registered, after the commencement of this section, under [section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; and
+  - (i) is registered, after the commencement of this section, under [section 91](../2017/30-land-transfer-act-2017.md#DLM6731233) of the Land Transfer Act 2017; and
   - (ii) is for a term (including renewals) of not less than 10 years; and
   - (iii) provides that the lessee must be entered in the rating information database and the district valuation roll as the ratepayer in respect of the unit.
 
@@ -322,18 +323,26 @@ For the purposes of this Act, a ratepayer is the person who is named as a ratepa
   - (ii) remains in force; and
   - (iii) either—
     - (A) precludes the renegotiation of rent or any other payments that would allow the owner to be reimbursed if the owner were directly liable to pay the rates due on the unit; or
-    - (B) is a lease registered under [section 115](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+    - (B) is a lease registered under [section 91](../2017/30-land-transfer-act-2017.md#DLM6731233) of the Land Transfer Act 2017.
 
 (3) Subsection (1) is subject to subsection (2).
 
 (4) For the purposes of subsection (2), it is sufficient evidence, unless the contrary is proved, that the person referred to in that subsection must be named in the rating information database and the district valuation roll if,—
 
 - (a) in the case of a lease under subsection (2)(b)(iii)(A), the owner has provided a statutory declaration to the local authority that those provisions apply:
-- (b) in the case of a lease under subsection (2)(b)(iii)(B), the owner has provided a certified copy of the certificate of title in relation to the unit that shows the lease has been registered.
+- (b) in the case of a lease under subsection (2)(b)(iii)(B), the owner has provided a certified copy of the record of title in relation to the unit that shows the lease has been registered.
 
 (5) For the purposes of subsection (2)(b)(ii), a lease must be treated as remaining in force if the lessee has exercised a right to renew the lease on the same terms and conditions.
 
 (6) In this section, **lessee** includes a person to whom the lessee transfers or assigns the lessee’s interest in the lease.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1)(b)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 11(2)(b)(iii)(B): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 11(4)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Who must pay rates?
 
@@ -863,14 +872,21 @@ In [sections 31 to 36](#DLM132269), **relevant local authority** means—
 
 #### 32 Notification of surrender or termination of lease or licence
 
-(1) The owner of a rating unit who has made a statutory declaration under [section 11(4)(a)](#DLM132213), or provided a certified copy of the certificate of title under section 11(4)(b) must notify the local authority if—
+(1) The owner of a rating unit who has made a statutory declaration under [section 11(4)(a)](#DLM132213), or provided a certified copy of the record of title under section 11(4)(b) must notify the local authority if—
 
-- (a) the lease or licence in relation to which the declaration has been made, or certificate of title applies, has been surrendered or terminated; or
+- (a) the lease or licence in relation to which the declaration has been made, or record of title applies, has been surrendered or terminated; or
 - (b) an opportunity to renegotiate the rent or other payments has occurred.
 
 (2) A person who is a ratepayer under [section 11(2)](#DLM132213) may notify the local authority (by means of a statutory declaration) of the matters set out in subsection (1).
 
 (3) Notice given under subsection (1) or subsection (2) is, unless the contrary is proved, sufficient evidence that the owner of the rating unit must be named as the ratepayer for that unit in the rating information database and the district valuation roll.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 32(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM132271"></a>
 
@@ -1820,9 +1836,13 @@ If the District Court is satisfied that [section 77](#DLM132741) has been compli
 
 #### 83 Registration of instruments
 
-An instrument executed under [section 73](#DLM132734) or [section 80](#DLM132746) may be registered without the duplicate certificate of title or other document of title being produced if the Registrar of the High Court, the Registrar of the District Court, or the local authority, as the case may be, cannot produce the certificate or document of title.
+An instrument executed under [section 73](#DLM132734) or [80](#DLM132746) may be registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-1988 No 97 s 148
+<details><summary>Amendment history</summary>
+
+- Section 83: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Crown land
 
@@ -1963,7 +1983,7 @@ The local authority must record the remitted rates—
 
 (6) For the purposes of subsection (3)(b)(ii), the land comprising a rating unit is sufficiently identified—
 
-- (a) in the case of land for which there is a certificate of title (as defined in [section 5A](../1998/69-rating-valuations-act-1998.md#DLM427497) of the Rating Valuations Act 1998) or an instrument (as defined in [section 5C(7)](../1998/69-rating-valuations-act-1998.md#DLM427602) of the Rating Valuations Act 1998), by reference to the certificate of title or instrument; and
+- (a) in the case of land for which there is a record of title (as defined in [section 5A](../1998/69-rating-valuations-act-1998.md#DLM427497) of the Rating Valuations Act 1998) or an instrument (as defined in [section 5C(7)](../1998/69-rating-valuations-act-1998.md#DLM427602) of the Rating Valuations Act 1998), by reference to the record of title or instrument; and
 - (b) in any other case, by a description adequate for the purposes of this section which may include a plan.
 
 (7) For the purposes of this section, **Registrar** means the Registrar-General of Land.
@@ -1971,6 +1991,7 @@ The local authority must record the remitted rates—
 <details><summary>Amendment history</summary>
 
 - Section 90: substituted, on 7 July 2004, by [section 8](../2004/66-local-government-rating-amendment-act-2004.md#DLM304042) of the Local Government (Rating) Amendment Act 2004 (2004 No 66).
+- Section 90(6)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -4737,6 +4758,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Local Government (Rating) Amendment Act 2016](../2016/65-local-government-rating-amendment-act-2016.md#DLM6944176) (2016 No 65)
 
