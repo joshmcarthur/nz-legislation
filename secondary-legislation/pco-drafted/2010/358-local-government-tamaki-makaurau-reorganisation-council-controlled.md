@@ -10,7 +10,9 @@ gazetted: "2010-10-07"
 
 # Local Government (Tamaki Makaurau Reorganisation) Council-controlled Organisations Vesting Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/358-local-government-tamaki-makaurau-reorganisation-council-controlled.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/358-local-government-tamaki-makaurau-reorganisation-council-controlled.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/358-local-government-tamaki-makaurau-reorganisation-council-controlled.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/358/en/2010-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/358-local-government-tamaki-makaurau-reorganisation-council-controlled.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/358-local-government-tamaki-makaurau-reorganisation-council-controlled.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/358-local-government-tamaki-makaurau-reorganisation-council-controlled.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/358/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Sir Peter Blanchard, Administrator of the Government
 At Wellington this 4th day of October 2010
 
 Present:<br>His Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Department of Internal Affairs.
 
 Pursuant to [sections 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) and [39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009, His Excellency the Administrator of the Government makes the following order acting—
 
@@ -314,7 +322,7 @@ The following wharves vested in the Auckland City Council, the Manukau City Coun
 
 **Manukau City Council**
 
-- Half Moon Bay, including 3 594 square metres (more or less) of land being Lot 1 DP 96205 and Lot 1 DP 975181 contained in certificate of title NA55B/958:
+- Half Moon Bay, including 3 594 square metres (more or less) of land being Lot 1 DP 96205 and Lot 1 DP 975181 contained in record of title NA55B/958:
 
 **North Shore City Council**
 
@@ -324,6 +332,12 @@ The following wharves vested in the Auckland City Council, the Manukau City Coun
 - (d) Devonport, excluding the Victoria Wharf:
 - (e) Northcote:
 - (f) Stanley Bay.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3254460"></a>
 
@@ -357,12 +371,12 @@ The following wharves vested in the Auckland City Council, the Manukau City Coun
 | Lot 2 DP 137407 | 177 square metres | NA81B/908 |
 | Lot 3 DP 137407 | 47 square metres | NA81B/909 |
 | Lot 1 DP 169777 | 713 square metres | NA99C/522 |
-| Lot 1 DP 309924 | 5 527 square metres | Leasehold title register 328939 |
-| Lot 1 DP 73682 and Lot 1 DP 79841 | 3 549 square metres | Leasehold computer register 169778 |
-| Lot 2 DP 79841 | 2 855 square metre | Leasehold computer register 132208 |
-| Lot 3 DP 144810 | 3 203 square metres | Leasehold computer register 371015 |
-| Lot 4 DP 144810 | 3 113 square metres | Leasehold computer register 371016 |
-| Lot 5 DP 144810 | 4 185 square metres | Leasehold computer register 133175 |
+| Lot 1 DP 309924 | 5 527 square metres | Record of title 328939 |
+| Lot 1 DP 73682 and Lot 1 DP 79841 | 3 549 square metres | Record of title 169778 |
+| Lot 2 DP 79841 | 2 855 square metre | Record of title 132208 |
+| Lot 3 DP 144810 | 3 203 square metres | Record of title 371015 |
+| Lot 4 DP 144810 | 3 113 square metres | Record of title 371016 |
+| Lot 5 DP 144810 | 4 185 square metres | Record of title 133175 |
 | Lot 7 DP 186033 | 3 744 square metres | NA116B/159 |
 | Lot 1–2 DP 194991 | 73 square metres | NA124A/614 |
 | Lot 1 DP 192680 | 2 512 square metres | NA121C/209 |
@@ -370,7 +384,7 @@ The following wharves vested in the Auckland City Council, the Manukau City Coun
 | Lot 4–5 DP 338555 | 171 square metres | 158710 |
 | Lot 4 DP 153316 | 6 155 square metres | NA91C/82 |
 | Lot 9 DP 60151 | 6 442 square metres | NA15A/424 |
-| Lot 9 DP 60151 | 6 442 square metres | Leasehold computer register 466391 |
+| Lot 9 DP 60151 | 6 442 square metres | Record of title 466391 |
 | Lot 3–4 DP 194991 | 459 square metres | NA124A/615 |
 | Lot 20 DP 131566 | 988 square metres | NA77A/388 |
 | Lot 1–2 DP 338555 | 4 235 square metres | 158709 |
@@ -387,6 +401,12 @@ The following wharves vested in the Auckland City Council, the Manukau City Coun
 | Halsey Street Extension Wharf (excluding the Viaduct Events Centre on the Halsey Street Extension Wharf) |  |  |
 | Westhaven Marina |  |  |
 | Hobson Marina |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM3254463"></a>
 
@@ -511,22 +531,24 @@ All of the Auckland Regional Council's undivided one-half share in Queens Wharf 
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3254472"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order resolves further matters relating to the reorganisation of local government in Auckland in accordance with powers delegated to the Governor-General under the [Local Government (Tamaki Makaurau Reorganisation) Act 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) (the **Act**).
-
-[Subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of Part 3 of the Act provides for the dissolution of the existing local authorities and other local government organisations within Auckland. Generally, on their dissolution, the functions, duties, powers, interests, property, rights, liabilities, etc, of each entity become those of the Auckland Council, or an identified receiving entity, on 1 November 2010.
-
-However, exceptions to this general rule apply both in the Act and where an Order in Council so provides. Accordingly, this order sets out some of the exceptions to the general rule and specifies the assets, liabilities, or other matters to be vested in council-controlled organisations of the Auckland Council, and any conditions in relation to those vestings.
-
-In accordance with [sections 36(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) and [39(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/13-local-government-tamaki-makaurau-reorganisation-act-2009.md) of the Act, this order comes into force on 1 November 2010.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 October 2010.
 
-This order is administered by the Department of Internal Affairs.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Local Government (Tamaki Makaurau Reorganisation) Council-controlled Organisations Vesting Order 2010 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2018 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
