@@ -9,17 +9,25 @@ assent: "1928-10-02"
 
 # Statutory Land Charges Registration Act 1928
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/18-statutory-land-charges-registration-act-1928.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1928/18-statutory-land-charges-registration-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/18/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/18-statutory-land-charges-registration-act-1928.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1928/18-statutory-land-charges-registration-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/18/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 **Assent:** 2 October 1928
 
-An Act to provide for the registration of statutory charges on land
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+<details><summary>Amendment history</summary>
+
+- Statutory Land Charges Registration Act 1928: repealed, on 12 November 2018, by [section 248(2)](../2017/30-land-transfer-act-2017.md#DLM6731490) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+An Act to provide for the registration of statutory charges on land
 
 <a id="DLM204856"></a>
 
-#### 1 Short Title
+#### 1 Short title
 
 This Act may be cited as the Statutory Land Charges Registration Act 1928.
 
@@ -29,37 +37,23 @@ This Act may be cited as the Statutory Land Charges Registration Act 1928.
 
 In this Act, unless the context otherwise requires,—
 
-**Land** has the same meaning as in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and includes a mining residence site
+**land** has the same meaning as in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and includes a mining residence site
 
-<details><summary>Amendment history</summary>
+**mining residence site** means any residence site in respect of which there exists a licence granted under the Mining Act 1926 or under any former Mining Act; and includes any land in respect of which there exists a lease granted under section 45 or section 47 of the Mining Act 1926 or under the corresponding provisions of any former Mining Act
 
-- Land: the “Land Transfer Act 1952” has been substituted for the repealed “Land Transfer Act 1915”, and the words “and includes a mining residence site” were added by section 2(1) of the Statutory Land Charges Registration Amendment Act 1959.
+**purchaser** means any person (including a mortgagee or lessee) who, for valuable consideration, takes any interest in land or in a charge on land; and **purchase** has a corresponding meaning
 
-</details>
-
-**Mining residence site** means any residence site in respect of which there exists a licence granted under the Mining Act 1926 or under any former Mining Act; and includes any land in respect of which there exists a lease granted under section 45 or section 47 of the Mining Act 1926 or under the corresponding provisions of any former Mining Act
-
-<details><summary>Amendment history</summary>
-
-- Mining residence site: this definition was inserted by section 2(2) of the Statutory Land Charges Registration Amendment Act 1959. The “Mining Act 1926” was repealed and replaced by the Mining Act 1971.
-
-</details>
-
-**Purchaser** means any person (including a mortgagee or lessee) who, for valuable consideration, takes any interest in land or in a charge on land; and **purchase** has a corresponding meaning
-
-**Registered**, in relation to any mining residence site which is not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), means registered in the office of a Mining Registrar, and, in relation to any other land, means registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134); and **register** and **registration** have meanings corresponding to the meaning of the term **registered**
-
-<details><summary>Amendment history</summary>
-
-- Registered: this definition was substituted by section 2(3) Statutory Land Charges Registration Amendment Act 1959.
-
-</details>
+**registered**, in relation to any mining residence site which is not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), means registered in the office of a Mining Registrar, and, in relation to any other land, means registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or under the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134); and **register** and **registration** have meanings corresponding to the meaning of the term **registered**
 
 **Registrar**, in relation to any mining residence site which is not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), means the Mining Registrar in whose office the licence or lease is registered; and, in relation to any other land, means the District Land Registrar or the Registrar of Deeds for the district in which the land is situated.
 
 <details><summary>Amendment history</summary>
 
-- Registrar: this definition was substituted by section 2(3) Statutory Land Charges Registration Amendment Act 1959.
+- Section 2 **land**: amended, on 22 October 1959, by section 2(1) of the Statutory Land Charges Registration Amendment Act 1959 (1959 No 82).
+- Section 2 **land**: amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
+- Section 2 **mining residence site**: inserted, on 22 October 1959, by section 2(2) of the Statutory Land Charges Registration Amendment Act 1959 (1959 No 82).
+- Section 2 **registered**: replaced, on 22 October 1959, by section 2(3) of the Statutory Land Charges Registration Amendment Act 1959 (1959 No 82).
+- Section 2 **Registrar**: replaced, on 22 October 1959, by section 2(3) of the Statutory Land Charges Registration Amendment Act 1959 (1959 No 82).
 
 </details>
 
@@ -73,21 +67,19 @@ In this Act, unless the context otherwise requires,—
 
 - (a) *\[Repealed\]*
 - (b) *\[Repealed\]*
-- (c) Charges created by or arising under the provisions of section 2 of the Coal Mines Amendment Act 1927:
-- (d) Any charge against Maori land the title to which is not at the time of the creation of the charge on the register or the provisional register under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (c) charges created by or arising under the provisions of section 2 of the Coal Mines Amendment Act 1927:
+- (d) any charge against Maori land the title to which is not at the time of the creation of the charge on the register or the provisional register under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
 
 (3) No rate assessed by any local authority or other body having rating powers shall be deemed to be a charge on land within the meaning or for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the “Land Tax Act 1976” has been substituted for the repealed “Land and Income Tax Act 1923”.
-- Subsection (2)(a) was substituted, as from 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114).
-- In subsection (2) the reference to “section 130 of the Workers' Compensation Act 1956” was substituted for a reference to section 47 of the repealed Workers' Compensation Act 1922.
-- Subsection (2)(a) was repealed, as from 1 April 2002, by section [337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49). *See* Part [10](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104120) of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part [11](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104145) of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (2)(b) was repealed by section 247(1) of the Mining Act 1971.
-- In subsection (2)(c) the “Coal Mines Amendment Act 1927” was repealed by section 268(2) of the Coal Mines Act 1979.
-- In subsection (2)(d) the term “Maori” was substituted for the term “Native” by section [2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947, and the “Land Transfer Act 1952” has been substituted for the repealed “Land Transfer Act 1915”.
-- Subsection (3) was amended, as from 1 July 2003, by section [137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) Local Government (Rating) Act 2002 (2002 No 6) by substituting the words “rate assessed” for the words “general, separate, or special rate made and levied”. *See* section [137(2)](../2002/6-local-government-rating-act-2002.md#DLM133500) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Section 3(1): amended, on 1 April 1977, pursuant to section 81(1) of the Land Tax Act 1976 (1976 No 64).
+- Section 3(2)(a): repealed, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 3(2)(b): repealed, on 1 April 1973, by section 247(1) of the Mining Act 1971 (1971 No 25).
+- Section 3(2)(d): amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
+- Section 3(2)(d): amended, on 27 November 1947, by [section 2(2)](../1947/59-maori-purposes-act-1947.md#DLM245843) of the Maori Purposes Act 1947 (1947 No 59).
+- Section 3(3): amended, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 
 </details>
 
@@ -105,16 +97,16 @@ In this Act, unless the context otherwise requires,—
 
 (1) Every charge to which this Act applies shall so far as regards any land affected thereby be void as against a purchaser under any deed, contract, or instrument which, being executed after the creation of the charge, is duly registered before the registration of such charge:
 
-Provided that any such charge that is in existence at the time of the passing of this Act shall not by virtue of this section be prejudicially affected by any purchase if such charge is registered on or before the 1st day of January 1930:
+provided that any such charge that is in existence at the time of the passing of this Act shall not by virtue of this section be prejudicially affected by any purchase if such charge is registered on or before 1 January 1930:
 
-Provided further that any such charge created or arising after the passing of this Act and before the 1st day of January 1929, shall not by virtue of this section be prejudicially affected by any purchase if such charge is registered on or before the last-mentioned date.
+provided further that any such charge created or arising after the passing of this Act and before 1 January 1929, shall not by virtue of this section be prejudicially affected by any purchase if such charge is registered on or before the last-mentioned date.
 
 (2) A contract relating to land the title to which is under the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) shall for the purposes of this Act be deemed to be duly registered if a caveat protecting such contract shall have been duly entered upon the title and shall not have been removed therefrom.
 
 <details><summary>Amendment history</summary>
 
-- In subsection (1) the words “which, being executed after the creation of the charge, is” were inserted (as from the passing of the principal Act) by section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1930/23-statutory-land-charges-registration-amendment-act-1930.md) of the Statutory Land Charges Registration Amendment Act 1930.
-- In subsection (2) the “Land Transfer Act 1952” has been substituted for the repealed “Land Transfer Act 1915”.
+- Section 5(1): amended, on 25 October 1930, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1930/23-statutory-land-charges-registration-amendment-act-1930.md) of the Statutory Land Charges Registration Amendment Act 1930 (1930 No 23).
+- Section 5(2): amended, on 1 January 1953, pursuant to [section 245(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (1952 No 52).
 
 </details>
 
@@ -122,9 +114,9 @@ Provided further that any such charge created or arising after the passing of th
 
 #### 6 Mode of effecting registration
 
-(1) Registration of charges may be effected under this Act by depositing with the Registrar a notice in the form No [1](#DLM205301) in the Schedule hereto.
+(1) Registration of charges may be effected under this Act by depositing with the Registrar a notice in the form [No 1](#DLM205301) in the Schedule.
 
-(2) On receipt of a notice under the last preceding subsection . . . the Registrar shall register the charge.
+(2) On receipt of a notice under the last preceding subsection the Registrar shall register the charge.
 
 (3) Notice of a charge to be given under this section may be signed on behalf of any corporation entitled to the benefit of such charge by the chairman or the secretary, clerk, or other responsible officer of the governing body of such corporation.
 
@@ -132,8 +124,9 @@ Provided further that any such charge created or arising after the passing of th
 
 <details><summary>Amendment history</summary>
 
-- In subsection (2) the words “and on payment of a fee of five shillings in respect thereof” were omitted where indicated by the first set of points of omission by section 2(a) of the Statutory Land Charges Registration Amendment Act 1971, and the words “under the Deeds Registration Act 1908 or the Land Transfer Act 1915, as the case may require” were omitted where indicated by the second set of points of omission by section 2(4) of the Statutory Land Charges Registration Amendment Act 1959.
-- In subsection (4) the words “for the registration of the charge” were substituted for the words “under this section” by section 2 (b) of the Statutory Land Charges Registration Amendment Act 1971.
+- Section 6(2): amended, on 8 December 1971, by section 2(a) of the Statutory Land Charges Registration Amendment Act 1971 (1971 No 133).
+- Section 6(2): amended, on 22 October 1959, by section 2(4) of the Statutory Land Charges Registration Amendment Act 1959 (1959 No 82).
+- Section 6(4): amended, on 8 December 1971, by section 2(b) of the Statutory Land Charges Registration Amendment Act 1971 (1971 No 133).
 
 </details>
 
@@ -141,7 +134,7 @@ Provided further that any such charge created or arising after the passing of th
 
 #### 7 Release of registered charge
 
-(1) Upon the production of a certificate in form No [2](#DLM205303) in the Schedule to this Act, signed by the person or authority entitled to the benefit of the charge, releasing the land from the whole or part of the charge, or releasing any part of the land from the whole or any part of the charge, the Registrar shall make an entry in the register and (where necessary) on the outstanding instrument of title, noting that the charge is released wholly or partially.
+(1) Upon the production of a certificate in form [No 2](#DLM205303) in the Schedule to this Act, signed by the person or authority entitled to the benefit of the charge, releasing the land from the whole or part of the charge, or releasing any part of the land from the whole or any part of the charge, the Registrar shall make an entry in the register and (where necessary) on the outstanding instrument of title, noting that the charge is released wholly or partially.
 
 (2) In the case of a charge registered for the benefit of a corporation, a certificate under this section may be signed on behalf of such corporation by the chairman or the secretary, clerk, or other responsible officer of the governing body of the corporation.
 
@@ -149,7 +142,7 @@ Provided further that any such charge created or arising after the passing of th
 
 <details><summary>Amendment history</summary>
 
-- Section 7 was substituted by section 2(1) of the Statutory Land Charges Registration Amendment Act 1980.
+- Section 7: replaced, on 13 January 1981, by section 2 of the Statutory Land Charges Registration Amendment Act 1980 (1980 No 143).
 
 </details>
 
@@ -161,11 +154,11 @@ Where provision for the registration of any charge is made by the Act by virtue 
 
 <a id="DLM204895"></a>
 
-#### 9
+#### 9 Instruments required for purposes of this Act not liable to stamp duty
 
 <details><summary>Amendment history</summary>
 
-- Section 9 was repealed by section [101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040) of the Stamp and Cheque Duties Act 1971.
+- Section 9: replaced, on 1 January 1972, by [section 101(1)](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM401040) of the Stamp and Cheque Duties Act 1971 (1971 No 51).
 
 </details>
 
@@ -201,7 +194,14 @@ Section [6(1)](#DLM204889)
 
 ### No 1
 
-![Image](18-statutory-land-charges-registration-act-1928/act_nzl_pub.1928_018_end_sch_frm.no_1_gph.20_v1.jpg) NOTICE OF STATUTORY LAND CHARGETo the District Land Registrar, \[or Registrar of Deeds,\] \[\[or Mining Registrar,\]\] Land Registration District. \[or Deeds Registration District.\] \[\[or Mining District.\]\] TAKE notice that the land hereinafter described is subject to a charge for \[Specify amount of charge\] on account of \[Here specify the nature of the charge and the authority under which it arises or has been created\], and that you are hereby directed and required to register the same pursuant to the Statutory Land Charges Registration Act 1928 . . .. DESCRIPTION OF LAND AFFECTED BY CHARGEName of proprietor: Situation: Area: Description by reference to Section number, etc: \[If under Land Transfer Act\] Reference to Certificate of Title: Vol ; Fol Dated at, thisday of,19. \[Name and description of applicant.\] NOTE-A plan of the land affected must be endorsed if the land is not under the Land Transfer Act, or, where the land is under that Act, if portion only of the land included in a certificate of title is affected by the charge. The words \[or Mining Registrar\] and \[or Mining District\] were inserted by s 2(5)(a) and (b) of the Statutory Land Charges Registration Amendment Act 1959, and the words A fee of 50c for registration is forwarded herewith (as amended by s 7 of the Decimal Currency Act 1964) were omitted by s 2(d) of the Statutory Land Charges Registration Amendment Act 1971.
+![Form text](18-statutory-land-charges-registration-act-1928/act_nzl_pub.1928_018_end_sch_frm.no_1_gph.20_v1.jpg) Notice of statutory land charge To the District Land Registrar, \[or Registrar of Deeds,\] \[\[or Mining Registrar,\]\] Land Registration District. \[or Deeds Registration District.\] \[\[or Mining District.\]\] Take notice that the land hereinafter described is subject to a charge for \[Specify amount of charge\] on account of \[Here specify the nature of the charge and the authority under which it arises or has been created\], and that you are hereby directed and required to register the same pursuant to the Statutory Land Charges Registration Act 1928 . . .. Description of land affected by charge Name of proprietor: Situation: Area: Description by reference to Section number, etc: \[If under Land Transfer Act\] Reference to Certificate of Title: Vol ; Fol Dated at, thisday of,19. \[Name and description of applicant.\] Note-A plan of the land affected must be endorsed if the land is not under the Land Transfer Act, or, where the land is under that Act, if portion only of the land included in a certificate of title is affected by the charge. The words \[or Mining Registrar\] and \[or Mining District\] were inserted by s 2(5)(a) and (b) of the Statutory Land Charges Registration Amendment Act 1959, and the words A fee of 50c for registration is forwarded herewith (as amended by s 7 of the Decimal Currency Act 1964) were omitted by s 2(d) of the Statutory Land Charges Registration Amendment Act 1971.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form No 1: amended, on 22 October 1959, by section 2(5)(a) of the Statutory Land Charges Registration Amendment Act 1959 (1959 No 82).
+- Schedule form No 1: amended, on 22 October 1959, by section 2(5)(b) of the Statutory Land Charges Registration Amendment Act 1959 (1959 No 82).
+
+</details>
 
 <a id="DLM205303"></a>
 
@@ -209,4 +209,25 @@ Section [6(1)](#DLM204889)
 
 Section [7(1)](#DLM204892)
 
-![Image](18-statutory-land-charges-registration-act-1928/act_nzl_pub.1928_018_end_sch_frm.no_2_gph.21_v2.jpg) RELEASE OF REGISTERED STATUTORY LAND CHARGE To the District Land Registrar, \[or Registrar of Deeds,\] \[\[or Mining Registrar,\]\] Land Registration District. \[or Deeds Registration District.\] \[\[or Mining District.\]\] I HEREBY certify that the statutory land charge hereinafter referred to has been satisfied \[\[or partially satisfied or is no longer claimed in respect of the part of the land described below\], and you are hereby required tomake an entry in the register and (where necessary) on the outstanding instrument of title, noting that the charge is released wholly \[or partially\]\] accordingly. DESCRIPTION OF LAND AFFECTED AND REFERENCE TO CHARGEName of proprietor: Situation: Area: Description by reference to Section number, etc: \[If under Land Transfer Act\] Reference to Certificate of Title: Vol ; Fol Description of charge: \[Insert particulars as to amount, registered number, etc., sufficient to identify the charge.\] Dated at, thisday of,19. \[Name and description of person or body in whose favour the charge was created.\] The words \[or Mining Registrar\] and \[or Mining District\] were inserted by s 2(5)(c) and (d) of the Statutory Land Charges Registration Amendment Act 1959. The words in the third set of bold square brackets were substituted for the words , and you are hereby required and directed to register a release of the same by s 3 of the Statutory Land Charges Registration Amendment Act 1980.
+![Form text](18-statutory-land-charges-registration-act-1928/act_nzl_pub.1928_018_end_sch_frm.no_2_gph.21_v2.jpg) Release of registered statutory land charge To the District Land Registrar, \[or Registrar of Deeds,\] \[\[or Mining Registrar,\]\] Land Registration District. \[or Deeds Registration District.\] \[\[or Mining District.\]\] I hereby certify that the statutory land charge hereinafter referred to has been satisfied \[\[or partially satisfied or is no longer claimed in respect of the part of the land described below\], and you are hereby required tomake an entry in the register and (where necessary) on the outstanding instrument of title, noting that the charge is released wholly \[or partially\]\] accordingly. Description of land affected and reference to charge Name of proprietor: Situation: Area: Description by reference to Section number, etc: \[If under Land Transfer Act\] Reference to Certificate of Title: Vol ; Fol Description of charge: \[Insert particulars as to amount, registered number, etc., sufficient to identify the charge.\] Dated at, thisday of,19. \[Name and description of person or body in whose favour the charge was created.\] The words \[or Mining Registrar\] and \[or Mining District\] were inserted by s 2(5)(c) and (d) of the Statutory Land Charges Registration Amendment Act 1959. The words in the third set of bold square brackets were substituted for the words , and you are hereby required and directed to register a release of the same by s 3 of the Statutory Land Charges Registration Amendment Act 1980.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form No 2: amended, on 22 October 1959, by section 2(5)(c) of the Statutory Land Charges Registration Amendment Act 1959 (1959 No 82).
+- Schedule form No 2: amended, on 22 October 1959, by section 2(5)(d) of the Statutory Land Charges Registration Amendment Act 1959 (1959 No 82).
+
+</details>
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Statutory Land Charges Registration Act 1928 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Land Transfer Act 2017 (2017 No 30): [section 248(2)](../2017/30-land-transfer-act-2017.md#DLM6731490)
