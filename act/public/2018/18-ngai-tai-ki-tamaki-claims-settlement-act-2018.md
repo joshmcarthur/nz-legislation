@@ -9,11 +9,19 @@ assent: "2018-07-04"
 
 # Ngāi Tai ki Tāmaki Claims Settlement Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/18/en/2018-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/18-ngai-tai-ki-tamaki-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/18/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 12 November 2018
 
 **Assent:** 4 July 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -398,22 +406,25 @@ It is the intention of Parliament that the provisions of this Act are interprete
 - (a) a reference to the vesting of a cultural redress property, or the vesting of the fee simple estate in a cultural redress property, includes the vesting of an undivided share of the fee simple estate in the property; and
 - (b) a reference to the transfer of a transfer property, or the transfer of the fee simple estate in such property, includes the transfer of an undivided share of the fee simple estate in the property.
 
-(3) In this Act, unless the context otherwise requires, until the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is repealed under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002),—
+(3) *\[Repealed\]*
 
-- (a) a reference to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) is a reference to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
-- (b) a reference to a record of title is a reference to a computer register or, if appropriate, to a computer freehold register, computer interest register, or certificate of title:
-- (c) a reference to an owner is a reference to a proprietor:
-- (d) a reference to a provision in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) is a reference to the provision in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that is replaced by, or corresponds to, that provision in the Land Transfer Act 2017.
+(4) *\[Repealed\]*
 
-(4) In subsection (3), the terms **computer register, computer freehold register, and computer interest register** have the meanings given to those terms in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002.
-
-(5) This subsection and subsections (3) and (4) are repealed on the date on which the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) is repealed.
+(5) *\[Repealed\]*
 
 OIC LI 2018/192 2018-11-12
 
 [Ngāi Tai ki Tāmaki Claims Settlement Act 2018](#DLM7396001)
 
 Section 12(3), (4) and (5) are repealed pursuant to section 248(1) of the Land Transfer Act 2017. That Act will come into force on 12 November 2018. see pco 21478 LI 2018/192 (Doreen 11/10/18)
+
+<details><summary>Amendment history</summary>
+
+- Section 12(3): repealed, on 12 November 2018, by section 12(5).
+- Section 12(4): repealed, on 12 November 2018, by section 12(5).
+- Section 12(5): repealed, on 12 November 2018, by section 12(5).
+
+</details>
 
 <a id="DLM7396109"></a>
 
@@ -2924,18 +2935,20 @@ Despite clause 1, a notice given in accordance with clause 1(a) may be given by 
 - (a) after 5 pm on a working day; or
 - (b) on a day that is not a working day.
 
-**Legislative history**
+**Reprints notes**
 
-2017-08-09 Introduction (Bill 295–1)
+### 1 General
 
-2017-08-15 First reading and referral to Māori Affairs Committee
+This is a reprint of the Ngāi Tai ki Tāmaki Claims Settlement Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2018-03-29 Reported from Māori Affairs Committee (Bill 295–2)
+### 2 Legal status
 
-2018-04-12 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2018-06-28 Committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2018-07-04 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Justice.
+### 4 Amendments incorporated in this reprint
+
+Ngāi Tai ki Tāmaki Claims Settlement Act 2018 (2018 No 18): [section 12(5)](#DLM7396031)
