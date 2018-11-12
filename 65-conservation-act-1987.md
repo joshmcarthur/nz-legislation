@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 31 March 1987
 
@@ -157,7 +157,7 @@ under [Part 3B](#DLM104633)
 
 **game bird habitat stamp** means a stamp in a form approved under [section 19A](../1953/31-wildlife-act-1953.md#DLM277347) of the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
 
-**game hunting guide** has the same meaning as in the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276819)
+**game hunting guide** has the same meaning as in the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
 
 **guide dog** means a dog certified by the Royal New Zealand Foundation of the Blind as being a guide dog or a dog under training as a guide dog
 
@@ -323,7 +323,7 @@ but does not include any person who has seized or taken custody of the dog under
 
 **watercourse area** means land for the time being declared to be such an area under [section 23](#DLM104690)
 
-**wild animal** has the same meaning as in section 2 of the Wild Animal Control Act 1977; but does not include any animal product derived from a wild animal
+**wild animal** has the same meaning as in [section 2](../1977/111-wild-animal-control-act-1977.md#DLM16628) of the Wild Animal Control Act 1977; but does not include any animal product derived from a wild animal
 
 **wildlife** has the same meaning as it has in the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813)
 
@@ -505,7 +505,7 @@ There is hereby established an authority to be called the New Zealand Conservati
 
 <details><summary>Amendment history</summary>
 
-- Section 6A: brought into force, on 25 May 1990, by the [Conservation Act Commencement Order 1990](../../../secondary-legislation/pco-drafted/1990/115-conservation-act-commencement-order-1990.md#DLM138145) (SR 1990/115).
+- Section 6A: brought into force, on 25 May 1990, by [clause 2](../../../secondary-legislation/pco-drafted/1990/115-conservation-act-commencement-order-1990.md#DLM138150) of the Conservation Act Commencement Order 1990 (SR 1990/115).
 - Section 6A: inserted, on 10 April 1990, by [section 5](../1990/31-conservation-law-reform-act-1990.md#DLM207990) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -728,7 +728,7 @@ The Authority shall be serviced by the Department in such manner as the Minister
 
 #### 6K Fees and travelling expenses of members of Authority
 
-(1) The Authority is hereby declared to be a statutory board within the meaning of the Fees and Travelling Allowances Act 1951.
+(1) The Authority is hereby declared to be a statutory board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
 
 (2) There shall be paid to members of the Authority, out of money appropriated by Parliament for the purpose, remuneration by way of fees, or allowances, and travelling allowances and expenses, in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly.
 
@@ -762,7 +762,7 @@ The Authority shall be serviced by the Department in such manner as the Minister
 
 <details><summary>Amendment history</summary>
 
-- Section 6L: brought into force, on 19 July 1990, by the [Conservation Act Commencement Order (No 2) 1990](../../../secondary-legislation/pco-drafted/1990/169-conservation-act-commencement-order-no-2-1990.md#DLM138992) (SR 1990/169).
+- Section 6L: brought into force, on 19 July 1990, by [clause 2](../../../secondary-legislation/pco-drafted/1990/169-conservation-act-commencement-order-no-2-1990.md#DLM138997) of the Conservation Act Commencement Order (No 2) 1990 (SR 1990/169).
 - Section 6L: inserted, on 10 April 1990, by [section 5](../1990/31-conservation-law-reform-act-1990.md#DLM207990) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 </details>
@@ -1270,12 +1270,13 @@ and during the closure no person not authorised to do so by the Director-General
 
 (7A) Nothing in [section 40](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies to the exchange of land under this section.
 
-(8) District Land Registrars are hereby authorised and directed to make such entries in registers and do all such other things as may be necessary to give effect to exchanges authorised under this section.
+(8) The Registrar-General of Land is hereby authorised and directed to make such entries in registers and do all such other things as may be necessary to give effect to exchanges authorised under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 16A: inserted, on 10 April 1990, by [section 11](../1990/31-conservation-law-reform-act-1990.md#DLM208326) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 16A(7A): inserted, on 25 November 1994, by [section 5](../1994/108-conservation-amendment-act-1994.md#DLM341439) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 16A(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2336,17 +2337,21 @@ In granting any concession, the Minister may impose such conditions as he or she
 
 #### 17ZA Registration of easements
 
-(1) For the purpose of granting any easement over any conservation area, the Minister is hereby deemed to be the registered proprietor of that conservation area.
+(1) For the purpose of granting any easement over any conservation area, the Minister is hereby deemed to be the registered owner of that conservation area.
 
-(2) Notwithstanding anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), where the instrument of easement under [section 17Z](#DLM104658) is a deed and the easement is granted or reserved over land for which no certificate of title has been issued under that Act, the Minister may request the District Land Registrar to register the deed under that Act by constituting it a folium in the register book; and the District Land Registrar shall register the deed accordingly.
+(2) *\[Repealed\]*
 
-(3) Where the Minister has granted or reserved any easement over any conservation area that is subject to a lease or licence that is registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and the lessee or licensee or other person entitled for the time being to the custody of the lease or licence neglects or refuses to produce the outstanding copy to the appropriate District Land Registrar to permit registration of the easement, the Minister may, on being satisfied that the neglect or refusal is not justified, request the District Land Registrar to register the easement without production of the outstanding copy; and the District Land Registrar shall register the easement accordingly.
+(3) *\[Repealed\]*
 
-(4) Nothing in subsection (3) affects or restricts the power of a District Land Registrar under [sections 211](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and [212](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 to require the production of the outstanding copy of a lease or licence.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 17ZA: inserted, on 1 July 1996, by [section 7(1)](../1996/1-conservation-amendment-act-1996.md#DLM372895) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17ZA(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 17ZA(2): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 17ZA(3): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 17ZA(4): repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2385,15 +2390,18 @@ In granting any concession, the Minister may impose such conditions as he or she
 
 and the concessionaire shall be bound by every such variation.
 
-(4) Subject to subsection (5), a memorandum of any variation or extension shall be executed by the Minister and by the concessionaire and, if it relates to a lease or licence or easement registered with the District Land Registrar, shall be registered with the District Land Registrar who shall enter an appropriate memorial on the register book copy of the lease or licence or easement and on the outstanding copy thereof.
+(4) An instrument of any variation or extension must be executed by the Minister and by the concessionaire and, if it relates to a lease or licence or easement registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), must be registered under that Act.
 
-(5) Notwithstanding anything to the contrary in [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, a memorial of variation of any lease in respect of which a certificate of title has been issued under that section shall be entered on all relevant instruments and on that certificate of title, which shall have full validity, subject to that variation.
+(5) If the instrument of variation or extension relates to a lease for which a record of title has been issued, the memorandum must be noted on the record of title.
 
-(6) If the interest of the concessionaire is at the time of registration of the memorandum of variation or extension subject to a mortgage, the memorandum shall not be binding on the mortgagee unless the mortgagee has consented to the variation or extension in writing in the memorandum.
+(6) If the interest of the concessionaire is at the time of registration of the instrument of variation or extension subject to a mortgage, the instrument shall not be binding on the mortgagee unless the mortgagee has consented to the variation or extension in writing in the instrument.
 
 <details><summary>Amendment history</summary>
 
 - Section 17ZC: inserted, on 1 July 1996, by[section 7(1)](../1996/1-conservation-amendment-act-1996.md#DLM372895) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17ZC(4): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 17ZC(5): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 17ZC(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -2754,7 +2762,7 @@ Every amenity area shall be so managed—
 
 - (a) any foreshore; or
 - (b) the normal level of the bed of any lake not subject to control by artificial means; or
-- (c) the bed of any river or any stream (not being a canal under the control of a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 and used by the State enterprise for, or as part of any scheme for, the generation of electricity), being a bed that has an average width of 3 metres or more.
+- (c) the bed of any river or any stream (not being a canal under the control of a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986 and used by the State enterprise for, or as part of any scheme for, the generation of electricity), being a bed that has an average width of 3 metres or more.
 
 (2) There shall be deemed to be reserved from the sale or other disposition by the Crown of any land extending along and abutting the landward margin of any lake controlled by artificial means a strip of land that—
 
@@ -2884,7 +2892,7 @@ the Minister may, at any time before the disposition by the Crown of the land, a
 
 (4) The Minister may, by notice in the *Gazette*, declare that [section 24](#DLM104699) shall not apply to any proposed disposition of—
 
-- (a) land that is part of the core assets of a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 that is a generator of electricity; or
+- (a) land that is part of the core assets of a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986 that is a generator of electricity; or
 - (b) land that is required in connection with electricity works.
 
 (5) A notice under subsection (4)(a) shall have effect only so long as the core assets concerned remain assets of the State enterprise.
@@ -2953,13 +2961,13 @@ Subject to this Act and any other Act, all marginal strips shall be held under t
 
 #### 24D Reservation of marginal strips to be recorded
 
-(1) Upon the registration of any disposition by the Crown of any land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar of the land registration district affected shall, without fee, record on the certificate of title for that land a statement to the effect that the land to which the certificate of title relates is subject to this Part.
+(1) Upon the registration of any disposition by the Crown of any land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must, without fee, record on the record of title for that land a statement to the effect that the land to which the record of title relates is subject to this Part.
 
-(1A) Upon being notified of any reduction in the width of any marginal strip under [section 24A](#DLM104910) or any increase in the width of any marginal strip under [section 24AA](#DLM104914) or any exemption under [section 24B](#DLM104917), where there is a certificate of title for the land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the District Land Registrar shall, without fee, record the reduction or increase or exemption on the certificate of title.
+(1A) Upon being notified of any reduction in the width of any marginal strip under [section 24A](#DLM104910) or any increase in the width of any marginal strip under [section 24AA](#DLM104914) or any exemption under [section 24B](#DLM104917), where there is a record of title for the land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Registrar-General of Land must, without fee, record the reduction or increase or exemption on the record of title.
 
-(2) Upon being notified of any disposition by the Crown of any land not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Chief Surveyor shall, without fee, record on the proper plans and records of the land registration district affected a statement to the effect that the land so transferred is subject to this Part.
+(2) Upon being notified of any disposition by the Crown of any land not registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Chief Surveyor shall, without fee, record on the proper plans and records of the land registration district affected a statement to the effect that the land so transferred is subject to this Part.
 
-(2A) Upon being notified of any reduction in the width of any marginal strip under [section 24A](#DLM104910) or any increase in the width of any marginal strip under [section 24AA](#DLM104914) or any exemption under [section 24B](#DLM104917), where the land is not registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), the Chief Surveyor shall, without fee, record the reduction or increase or exemption on the proper plans and records.
+(2A) Upon being notified of any reduction in the width of any marginal strip under [section 24A](#DLM104910) or any increase in the width of any marginal strip under [section 24AA](#DLM104914) or any exemption under [section 24B](#DLM104917), where the land is not registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the Chief Surveyor shall, without fee, record the reduction or increase or exemption on the proper plans and records.
 
 (3) The Chief Surveyor shall, without fee, in the manner the Chief Surveyor considers most appropriate, cause the proper plans of every land registration district to show the marginal strips (including details of the reduction in the width of any marginal strip under [section 24A](#DLM104910) or the increase in the width of any marginal strip under [section 24AA](#DLM104914)) within that district.
 
@@ -2975,14 +2983,19 @@ Subject to this Act and any other Act, all marginal strips shall be held under t
 - (a) shall be deemed to be all the land described in that certificate of title, with the exception of any portion that is deemed to be reserved as marginal strip under this Part; and
 - (b) may be defined for the purposes of the issue of a certificate of title as if this Part had not been passed.
 
-(7) Notwithstanding anything in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), land reserved as marginal strip under [section 24](#DLM104699) shall not be required to be surveyed for the purposes of that Act.
+(7) Notwithstanding anything in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), land reserved as marginal strip under [section 24](#DLM104699) shall not be required to be surveyed for the purposes of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 24D: inserted, on 10 April 1990, by [section 15](../1990/31-conservation-law-reform-act-1990.md#DLM208347) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24D(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 24D(1A): inserted, on 13 March 1996, by [section 13(1)](../1996/1-conservation-amendment-act-1996.md#DLM373301) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 24D(1A): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 24D(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 24D(2A): inserted, on 13 March 1996, by [section 13(2)](../1996/1-conservation-amendment-act-1996.md#DLM373301) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 24D(2A): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 24D(3): amended, on 13 March 1996, by [section 13(3)](../1996/1-conservation-amendment-act-1996.md#DLM373301) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 24D(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3000,11 +3013,12 @@ Subject to this Act and any other Act, all marginal strips shall be held under t
 
 (5) The Minister or the Director-General may, on behalf of the Crown, do all such things as may be necessary to effect any exchange authorised under this section.
 
-(6) District Land Registrars are hereby authorised and directed to make such entries in registers and do all such other things as may be necessary to give effect to exchanges authorised under this section.
+(6) The Registrar-General of Land is hereby authorised and directed to make such entries in registers and do all such other things as may be necessary to give effect to exchanges authorised under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 24E: inserted, on 10 April 1990, by [section 15](../1990/31-conservation-law-reform-act-1990.md#DLM208347) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24E(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3142,9 +3156,9 @@ Notwithstanding any other enactment or rule of law, where the Crown owns part of
 
 (1) In this section and in [section 24L](#DLM104953)—
 
-**Crown transferee company** has the same meaning as in section 2 of the New Zealand Railways Corporation Restructuring Act 1990
+**Crown transferee company** has the same meaning as in [section 2](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222636) of the New Zealand Railways Corporation Restructuring Act 1990
 
-**railway operator** has the same meaning as in section 2 of the New Zealand Railways Corporation Restructuring Act 1990.
+**railway operator** has the same meaning as in [section 2](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222636) of the New Zealand Railways Corporation Restructuring Act 1990.
 
 (2) The provisions of [section 24D](#DLM104928) shall apply in relation to a disposition of land of the kind referred to in [section 24(9)(c)](#DLM104699) with such modifications as shall be necessary and as if the reference in subsection (1) of that section to the registration of any disposition by the Crown were a reference to the registration of a Crown transferee company as the proprietor of the land in accordance with [section 9(1)(a)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222678) of the New Zealand Railways Corporation Restructuring Act 1990.
 
@@ -3160,7 +3174,7 @@ Notwithstanding any other enactment or rule of law, where the Crown owns part of
 
 (5) In giving an approval under subsection (3)(b) the Minister may impose such conditions as he or she thinks fit in connection with the construction of the proposed alterations to the railway line.
 
-(6) Where, in relation to land of the kind referred to in subsection (3)(b), a statement that the land is subject to this Part has, in accordance with [section 24D](#DLM104928), been recorded on the certificate of title to the land or on the proper plans and records of the land registration district affected, the District Land Registrar of the land registration district affected or the Chief Surveyor, as the case may be, shall make such alterations to any existing certificates of title for that land or to the plans and records of the land registration district, as the case may be, as shall be necessary for the purpose of recording the fact that the land is no longer subject to this Part.
+(6) Where, in relation to land of the kind referred to in subsection (3)(b), a statement that the land is subject to this Part has, in accordance with [section 24D](#DLM104928), been recorded on the record of title to the land or on the proper plans and records of the land registration district affected, the Registrar-General of Land or the Chief Surveyor, as the case may be, shall make such alterations to any existing records of title for that land or to the plans and records of the land registration district, as the case may be, as shall be necessary for the purpose of recording the fact that the land is no longer subject to this Part.
 
 (7) Where, in relation to any land of the kind referred to in subsection (3),—
 
@@ -3180,6 +3194,7 @@ the land shall immediately become subject to this Part and the provisions of [se
 <details><summary>Amendment history</summary>
 
 - Section 24K: inserted, on 28 August 1990, by section 3 of the Conservation Amendment Act 1990 (1990 No 106).
+- Section 24K(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -3227,9 +3242,9 @@ unless satisfied that its retention and continued management as a stewardship ar
 - (a) describing the area concerned; and
 - (b) specifying the interest and the revenue (or, where the interest was disposed of by way of exchange or part exchange, the consideration) received for it.
 
-(6) Any disposal under this section may be effected by transfer under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+(6) Any disposal under this section may be effected by transfer under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(7) A District Land Registrar shall accept any such transfer as conclusive evidence that the land or interest concerned is no longer required for conservation purposes.
+(7) The Registrar-General of Land shall accept any such transfer as conclusive evidence that the land or interest concerned is no longer required for conservation purposes.
 
 (8) Nothing in this section shall affect any application for or grant of any concession under [Part 3B](#DLM104633) over a stewardship area or an interest in a stewardship area.
 
@@ -3241,7 +3256,9 @@ unless satisfied that its retention and continued management as a stewardship ar
 - Section 26(4): amended, on 10 April 1990, by [section 16(1)(d)](../1990/31-conservation-law-reform-act-1990.md#DLM208362) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26(5): amended, on 10 April 1990, by [section 16(1)(e)](../1990/31-conservation-law-reform-act-1990.md#DLM208362) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26(6): added, on 10 April 1990, by[section 16(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208362) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 26(7): added, on 10 April 1990, by[section 16(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208362) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 26(8): added, on 1 July 1996, by [section 14](../1996/1-conservation-amendment-act-1996.md#DLM373302) of the Conservation Amendment Act 1996 (1996 No 1).
 
 </details>
@@ -3312,7 +3329,7 @@ unless satisfied that its retention and continued management as a stewardship ar
 
 <details><summary>Amendment history</summary>
 
-- Section 26B: brought into force, on 19 July 1990, by the [Conservation Act Commencement Order (No 2) 1990](../../../secondary-legislation/pco-drafted/1990/169-conservation-act-commencement-order-no-2-1990.md#DLM138992) (SR 1990/169).
+- Section 26B: brought into force, on 19 July 1990, by [clause 2](../../../secondary-legislation/pco-drafted/1990/169-conservation-act-commencement-order-no-2-1990.md#DLM138997) of the Conservation Act Commencement Order (No 2) 1990 (SR 1990/169).
 - Section 26B: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26B heading: substituted, on 25 November 1994, by [section 9](../1994/108-conservation-amendment-act-1994.md#DLM341443) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 26B(2): added, on 25 November 1994, by [section 9](../1994/108-conservation-amendment-act-1994.md#DLM341443) of the Conservation Amendment Act 1994 (1994 No 108).
@@ -3655,7 +3672,7 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
 <details><summary>Amendment history</summary>
 
-- Section 26P: brought into force, on 19 July 1990, by the [Conservation Act Commencement Order (No 2) 1990](../../../secondary-legislation/pco-drafted/1990/169-conservation-act-commencement-order-no-2-1990.md#DLM138992) (SR 1990/169).
+- Section 26P: brought into force, on 19 July 1990, by [clause 2](../../../secondary-legislation/pco-drafted/1990/169-conservation-act-commencement-order-no-2-1990.md#DLM138997) of the Conservation Act Commencement Order (No 2) 1990 (SR 1990/169).
 - Section 26P: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26P heading: substituted, on 25 November 1994, by [section 13](../1994/108-conservation-amendment-act-1994.md#DLM341447) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 26P(2): added, on 25 November 1994, by [section 13](../1994/108-conservation-amendment-act-1994.md#DLM341447) of the Conservation Amendment Act 1994 (1994 No 108).
@@ -4075,7 +4092,7 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 - Section 26ZG: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 26ZG(2): amended, on 1 January 2005, by [section 3(1)](../2004/105-conservation-amendment-act-2004.md#DLM324335) of the Conservation Amendment Act 2004 (2004 No 105).
 - Section 26ZG(2)(a): amended, on 13 March 1996, by [section 23(2)](../1996/1-conservation-amendment-act-1996.md#DLM373311) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26ZG(2)(c): substituted, on 1 January 2005, by s[ection 3(2)](../2004/105-conservation-amendment-act-2004.md#DLM324335) of the Conservation Amendment Act 2004 (2004 No 105).
+- Section 26ZG(2)(c): substituted, on 1 January 2005, by [section 3(2)](../2004/105-conservation-amendment-act-2004.md#DLM324335) of the Conservation Amendment Act 2004 (2004 No 105).
 - Section 26ZG(3): added, on 1 January 2005, by [section 3(3)](../2004/105-conservation-amendment-act-2004.md#DLM324335) of the Conservation Amendment Act 2004 (2004 No 105).
 
 </details>
@@ -4381,7 +4398,7 @@ provided that nothing in this subsection applies to sports fish taken legally pu
 - (a) a warranted officer or a fish and game ranger; or
 - (b) any person authorised in writing for the purpose by the Director-General, the Director, or the appropriate Fish and Game Council.
 
-(3) In this section, the term **hazardous substance** has the same meaning as in section 2 of the Hazardous Substances and New Organisms Act 1996.
+(3) In this section, the term **hazardous substance** has the same meaning as in [section 2](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996.
 
 <details><summary>Amendment history</summary>
 
@@ -4975,13 +4992,13 @@ No warranted officer shall be liable for any loss or damage caused to the owner 
 (1) Notwithstanding any enactment or rule of law,—
 
 - (a) there may be granted or reserved over any land any covenant for conservation purposes in favour of the Minister; and
-- (b) every such covenant shall run with and bind the land that is subject to the burden of the covenant, and shall be deemed to be an interest in land for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md).
+- (b) every such covenant shall run with and bind the land that is subject to the burden of the covenant, and shall be deemed to be an interest in land for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
 
-(2) Subject to subsection (3), where a covenant is granted or reserved under this section, the District Land Registrar of the land registration district affected, on the application of the Director-General, shall, without fee, enter in the appropriate registers a notification that the land affected by the covenant is subject to the burden of the covenant.
+(2) Subject to subsection (3), where a covenant is granted or reserved under this section, the Registrar-General of Land, on the application of the Director-General, shall, without fee, enter in the appropriate registers a notification that the land affected by the covenant is subject to the burden of the covenant.
 
-(3) Where the burden of a covenant under this section applies to land comprising part of the land in a certificate or instrument of title, a District Land Registrar shall not enter in any register a notification of the covenant unless—
+(3) Where the burden of a covenant under this section applies to land comprising part of the land in a record of title, the Registrar-General of Land shall not enter in any register a notification of the covenant unless—
 
-- (a) the land to which the covenant relates is defined on an existing plan approved under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or a new plan approved under that Act; or
+- (a) the land to which the covenant relates is defined on an existing plan approved under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or a new plan approved under that Act; or
 - (b) the document incorporating the covenant is accompanied by a certificate given by the Surveyor-General, or the Chief Surveyor of the land district in which the land is situated, to the effect that the covenant is adequately described and properly defined—
   - (i) for the nature of the covenant; and
   - (ii) in relation to existing surveys made in accordance with regulations for the time being in force for the purpose; and
@@ -4990,8 +5007,12 @@ No warranted officer shall be liable for any loss or damage caused to the owner 
 <details><summary>Amendment history</summary>
 
 - Section 27: substituted, on 10 April 1990, by [section 18](../1990/31-conservation-law-reform-act-1990.md#DLM208719) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 27(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 27(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 27(2): amended, on 25 November 1994, by [section 20(1)](../1994/108-conservation-amendment-act-1994.md#DLM341454) of the Conservation Amendment Act 1994 (1994 No 108).
 - Section 27(3): added, on 25 November 1994, by [section 20(2)](../1994/108-conservation-amendment-act-1994.md#DLM341454) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 27(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 27(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -5009,17 +5030,17 @@ No warranted officer shall be liable for any loss or damage caused to the owner 
 
 - (b) a Nga Whenua Rahui kawenata under this section may be in perpetuity or for any specific term or may be in perpetuity subject to a condition that at agreed intervals of not less than 25 years the parties to the Nga Whenua Rahui kawenata shall review the objectives, conditions, and continuance of the Nga Whenua Rahui kawenata; and on such review the parties may mutually agree that the Nga Whenua Rahui kawenata shall be terminated, or the owner or lessee may terminate the Nga Whenua Rahui kawenata on giving such notice (being not less than 6 months) as may be agreed. The Crown shall have regard to the manawhenua of the owner or lessee in any such review:
 - (c) while any Nga Whenua Rahui kawenata under this section remains in force, [sections 36 to 43](#DLM106633) and [43C to 47](#DLM5697100), as far as they are applicable and with the necessary modifications, but subject to the terms of the Nga Whenua Rahui kawenata, shall apply to the land affected thereby in all respects as if it were a conservation area, notwithstanding that the land or the interest of the lessee may be sold or otherwise disposed of:
-- (d) every such Nga Whenua Rahui kawenata shall run with and bind the land that is subject to the burden of the Nga Whenua Rahui kawenata, and shall be deemed to be an interest in land for the purposes of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
-- (e) where a Nga Whenua Rahui kawenata is entered into under this section, the District Land Registrar of the land registration district affected, on the application of the Director-General, shall, without fee, enter in the appropriate folio of the register relating to the land that is subject to the burden of the Nga Whenua Rahui kawenata a notification thereof:
+- (d) every such Nga Whenua Rahui kawenata shall run with and bind the land that is subject to the burden of the Nga Whenua Rahui kawenata, and shall be deemed to be an interest in land for the purposes of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002):
+- (e) where a Nga Whenua Rahui kawenata is entered into under this section, the Registrar-General of Land, on the application of the Director-General, shall, without fee, enter on the appropriate record of title relating to the land that is subject to the burden of the Nga Whenua Rahui kawenata a notification thereof:
 - (f) subject to [section 33](#DLM106628), any money payable as consideration for a Nga Whenua Rahui kawenata shall be paid out of money appropriated by Parliament.
 
 (2) In the case of a Crown lease other than a lease administered by the Department of Conservation, the consent of the Minister of Lands shall be required before a Nga Whenua Rahui kawenata is entered into, and that Minister may give consent subject to the inclusion of any condition in the Nga Whenua Rahui kawenata or conditions, and may agree to a reduction in rent if, having regard to the basis for fixing the rent, it appears fair and equitable to do so.
 
 (3) In the case of a Crown lease administered by the Department of Conservation, the Minister may agree to a reduction in rent if, having regard to the basis for fixing the rent, it appears fair and equitable to do so.
 
-(4) Where the burden of a Nga Whenua Rahui kawenata under this section applies to land comprising part of the land in a certificate or instrument of title, a District Land Registrar shall not enter in any register a notification of the Nga Whenua Rahui kawenata unless—
+(4) Where the burden of a Nga Whenua Rahui kawenata under this section applies to land comprising part of the land in a record of title, the Registrar-General of Land shall not enter in any register a notification of the Nga Whenua Rahui kawenata unless—
 
-- (a) the land to which the Nga Whenua Rahui kawenata relates is defined on an existing plan approved under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or a new plan approved under that Act; or
+- (a) the land to which the Nga Whenua Rahui kawenata relates is defined on an existing plan approved under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) or a new plan approved under that Act; or
 - (b) the document incorporating the Nga Whenua Rahui kawenata is accompanied by a certificate given by the Surveyor-General, or the Chief Surveyor of the land district in which the land is situated, to the effect that the Nga Whenua Rahui kawenata is adequately described and properly defined—
   - (i) for the nature of the Nga Whenua Rahui kawenata; and
   - (ii) in relation to existing surveys made in accordance with regulations for the time being in force for the purpose; and
@@ -5029,7 +5050,11 @@ No warranted officer shall be liable for any loss or damage caused to the owner 
 
 - Section 27A: inserted, on 24 March 1993, by section 3 of the Conservation Amendment Act 1993 (1993 No 9).
 - Section 27A(1)(c): amended, on 25 October 2013, by [section 4](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469501) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
+- Section 27A(1)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 27A(1)(e): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 27A(4): substituted, on 25 November 1994, by [section 21](../1994/108-conservation-amendment-act-1994.md#DLM341455) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 27A(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 27A(4)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -5445,7 +5470,7 @@ the thing shall be presumed to be the property of the Crown unless the contrary 
 (2) The provisions are—
 
 - (a) [section 26ZJ](#DLM105798), which relates to unlawful acts in respect of spawning fish:
-- (b) [section 26ZR](#DLM105778), which relates to the use of a substance or electric device to take or destroy freshwater fish:
+- (b) [section 26ZR](#DLM106034), which relates to the use of a substance or electric device to take or destroy freshwater fish:
 - (c) [section 30(6)](#DLM106613), which relates to the taking of plants from conservation areas:
 - (d) [section 38(4)(a)](#DLM106639), which relates to discharging weapons on, into, or over conservation areas:
 - (e) [section 39(1)(b), (bb), (c), (ca), (d), (e), (f), (g), and (h)](#DLM106641), which relates to other offences in respect of conservation areas:
@@ -5760,12 +5785,13 @@ A court may sentence any individual who commits an offence against this Act to a
 
 #### 50 Changes of status of land to be noted
 
-(1) Where a notice is published in the *Gazette* under this Act changing the status of any land or notifying the disposal of any interest in a stewardship area, the District Land Registrar or Chief Surveyor, as the case requires, shall register a copy of it against the appropriate title or record.
+(1) Where a notice is published in the *Gazette* under this Act changing the status of any land or notifying the disposal of any interest in a stewardship area, the Registrar-General of Land or Chief Surveyor, as the case requires, shall register a copy of it against the appropriate title or record.
 
 (2) After disposing of or transferring any land or interest in land under [section 60(2)](#DLM106944) or [section 64A](#DLM106990), the Director-General shall give the appropriate Chief Surveyor written notice of the disposal or transfer.
 
 <details><summary>Amendment history</summary>
 
+- Section 50(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 50(2): added, on 21 December 1988, by section 4(2) of the Conservation Amendment Act (No 2) 1988 (1988 No 237).
 
 </details>
@@ -6198,21 +6224,21 @@ All money paid to the Director-General under [section 60B](#DLM106949) or under 
 
 <a id="DLM106963"></a>
 
-#### 60F Certificate of title in respect of conservation areas
+#### 60F Record of title in respect of conservation areas
 
-(1) The District Land Registrar for the land registration district in which is situated any land for the time being held under this Act for conservation purposes or for the purposes of the Department shall, on the written request of the Director-General,—
+(1) On the written request of the Director-General in respect of any of the land for the time being held under this Act for conservation purposes or for the purposes of the Department, the Registrar-General of Land must issue a record or records of title under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) (in the name of Her Majesty the Queen for conservation purposes or for the purposes of the Department).
 
-- (a) issue a certificate or certificates of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) (in the name of Her Majesty the Queen for conservation purposes or for the purposes of the Department) in respect of any of the land; and
-- (b) issue a duplicate to the Director-General.
+(2) For the purposes only of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), a request under subsection (1) is conclusive evidence that the land to which it relates is held under this Act for conservation purposes or, as the case requires, for the purposes of the Department.
 
-(2) For the purposes only of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), a request under subsection (1) is conclusive evidence that the land to which it relates is held under this Act for conservation purposes or, as the case requires, for the purposes of the Department.
-
-(3) If the survey of any land is inadequate for the issue of a certificate of title under subsection (1), the District Land Registrar may require the Director-General to deposit in the Land Registry Office concerned such other plan as the District Land Registrar, after consultation with the Chief Surveyor under the [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) for the land district in which the land is situated, thinks sufficient to define the land in relation to existing surveys made in accordance with the regulations to which [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) refers.
+(3) If the survey of any land is inadequate for the issue of a record of title under subsection (1), the Registrar-General of Land may require the Director-General to deposit such other plan as the Registrar-General of Land, after consultation with the Surveyor-General, thinks sufficient to comply with [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
 
 <details><summary>Amendment history</summary>
 
 - Section 60F: inserted, on 21 December 1988, by section 3 of the Conservation Amendment Act (No 2) 1988 (1988 No 237).
-- Section 60F(3): amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 60F heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 60F(1): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 60F(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 60F(3): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -6399,9 +6425,9 @@ is held for the purpose of an ecological area under [section 21](#DLM104688) or 
 
 (4A) Where a lessee or licensee of any land vested in Landcorp Farming Limited, being land that was acquired from the Crown, exercises under that person's lease or licence a right to acquire the freehold title for that land, the exercise of that right shall not constitute a disposition for the purposes of [section 16](#DLM104278) or [Part 4A](#DLM104697).
 
-(5) Where the freehold title of any land referred to in subsection (4A) is transferred to the lessee or licensee of the land pursuant to the exercise of a right to acquire that title, the District Land Registrar or the Chief Surveyor shall, without fee,—
+(5) Where the freehold title of any land referred to in subsection (4A) is transferred to the lessee or licensee of the land pursuant to the exercise of a right to acquire that title, the Registrar-General of Land or the Chief Surveyor shall, without fee,—
 
-- (a) remove from the certificate of title, or proper plans and records, of the land any record or notation made in accordance with subsection (1) or subsection (2) of [section 24D](#DLM104928); and
+- (a) remove from the record of title, or proper plans and records, of the land any record or notation made in accordance with subsection (1) or subsection (2) of [section 24D](#DLM104928); and
 - (b) remove from any such proper plans any reference to the marginal strip formerly reserved in respect of the land.
 
 <details><summary>Amendment history</summary>
@@ -6413,6 +6439,8 @@ is held for the purpose of an ecological area under [section 21](#DLM104688) or 
 - Section 64(4A): amended, on 13 March 1996, by [section 45(1)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373335) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 64(4A): amended, on 13 March 1996, by [section 45(1)(b)](../1996/1-conservation-amendment-act-1996.md#DLM373335) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 64(5): added, on 13 March 1996, by [section 45(2)](../1996/1-conservation-amendment-act-1996.md#DLM373335) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 64(5): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 64(5)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -7239,17 +7267,25 @@ provided that any change in requirements as to any consent, renewal, amendment, 
 
 see section 2
 
+<a id="LMS77600"></a>
+
 #### 1 Title
 
 This Act is the [Conservation Amendment Act 2010](../2010/14-conservation-amendment-act-2010.md#DLM2853102).
+
+<a id="LMS77601"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
 
+<a id="LMS77602"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Conservation Act 1987.
+
+<a id="LMS77603"></a>
 
 #### 7 Transitional provision for application for licence with term not exceeding 10 years or permit
 
@@ -7262,6 +7298,8 @@ This Act amends the Conservation Act 1987.
 
 - (a) as if this Act had not been enacted if, before the commencement of this Act, the Minister publicly notified his or her intention to grant the licence or permit:
 - (b) in accordance with the principal Act as amended by this Act in all other cases.
+
+<a id="LMS77604"></a>
 
 #### 8 Transitional provision for application for concession if process initiated
 
@@ -7286,6 +7324,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 4 [subpart 1](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962246)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [sections 200–205](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132724)
 
@@ -7346,8 +7386,6 @@ Gambling Act 2003 (2003 No 51): [section 374](../2003/51-gambling-act-2003.md#DL
 Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-government-act-2002.md#DLM174088)
 
 Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md)
-
-Cadastral Survey Act 2002 (2002 No 12): [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638)
 
 Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579)
 
