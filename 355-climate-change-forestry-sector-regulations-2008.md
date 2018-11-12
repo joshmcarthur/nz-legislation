@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2017-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2017
+**Version as at:** 12 November 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740), [167](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662744), and [168](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662745) of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740), [167](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662744), and [168](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662745) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -333,7 +333,7 @@ If these regulations require an application, notice, or emissions return to be s
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
   - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; or
   - (iv) pre-1990 offsetting forest land; or
-- (b) if the forest land is registered or provisionally registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), give notice to the Registrar-General of Land that the land is—
+- (b) if the forest land is registered under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002), give notice to the Registrar-General of Land that the land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
   - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; or
@@ -348,7 +348,7 @@ If these regulations require an application, notice, or emissions return to be s
 
 - (a) must be in form 1 of [Schedule 3](#DLM1633711); and
 - (b) may contain any additional information that the EPA thinks fit; and
-- (c) must, if any pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act, pre-1990 offsetting forest land, or exempt land constitutes part of a greater area of land contained in a record of the Maori Land Court, computer register, or deeds index, indicate that only part of the land is—
+- (c) must, if any pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act, pre-1990 offsetting forest land, or exempt land constitutes part of a greater area of land contained in a record of the Maori Land Court, record of title, or deeds index, indicate that only part of the land is—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Act; or
   - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; or
@@ -361,10 +361,12 @@ If these regulations require an application, notice, or emissions return to be s
 - Regulation 10(1)(d): inserted, on 1 January 2013, by [regulation 7(2)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 10(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 10(2)(a)(iv): inserted, on 1 January 2013, by [regulation 7(3)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
+- Regulation 10(2)(b): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Regulation 10(2)(b)(iv): inserted, on 1 January 2013, by [regulation 7(4)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 10(2)(c)(iii): amended, on 1 January 2013, by [regulation 7(5)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 10(2)(c)(iv): inserted, on 1 January 2013, by [regulation 7(6)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 10(3)(b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 10(3)(c): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Regulation 10(3)(c): amended, on 1 January 2013, by [regulation 7(7)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 10(3)(c)(iii): amended, on 1 January 2013, by [regulation 7(8)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 - Regulation 10(3)(c)(iv): inserted, on 1 January 2013, by [regulation 7(9)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918713) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
@@ -375,7 +377,13 @@ If these regulations require an application, notice, or emissions return to be s
 
 #### 11 Registrar to record notices in relation to status of forest land
 
-A Registrar who receives notice under [regulation 10](#DLM1633713) that land is pre-1990 forest land, post-1989 land that forms part of a carbon accounting area in respect of which a person is a participant under the Act, or exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act must record the notice in the appropriate record of the Maori Land Court, computer register, or deeds index relating to the land.
+A Registrar who receives notice under [regulation 10](#DLM1633713) that land is pre-1990 forest land, post-1989 land that forms part of a carbon accounting area in respect of which a person is a participant under the Act, or exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act must record the notice in the appropriate record of the Maori Land Court, record of title, or deeds index relating to the land.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1633749"></a>
 
@@ -397,8 +405,8 @@ A Registrar who receives notice under [regulation 10](#DLM1633713) that land is 
 
 (3) If a Registrar receives a notice from the EPA under subclause (2), the Registrar—
 
-- (a) must amend the relevant Maori Land Court record, computer register, or deeds index relating to the land to reflect the cancellation or partial cancellation of the notice given under [regulation 10](#DLM1633713); and
-- (b) may take any other action in respect of a Maori Land Court record, computer register, or deeds index for the land to ensure that the land is not noted as—
+- (a) must amend the relevant Maori Land Court record, record of title, or deeds index relating to the land to reflect the cancellation or partial cancellation of the notice given under [regulation 10](#DLM1633713); and
+- (b) may take any other action in respect of a Maori Land Court record, record of title, or deeds index for the land to ensure that the land is not noted as—
   - (i) pre-1990 forest land; or
   - (ii) post-1989 forest land that is part of a carbon accounting area in respect of which a person is a participant under the Act; or
   - (iii) exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act.
@@ -411,6 +419,8 @@ A Registrar who receives notice under [regulation 10](#DLM1633713) that land is 
 - Regulation 12(1)(b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 12(2): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 12(3): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Regulation 12(3)(a): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Regulation 12(3)(b): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Regulation 12(4): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
@@ -640,8 +650,14 @@ The following rules must be used when applying the tables in [Schedule 4](#DLM16
 An emissions return of a pre-1990 forest land participant must be accompanied by the following information in respect of each area of pre-1990 forest land, other than exempt land, deforested by the participant in the emissions return period:
 
 - (a) its legal description; and
-- (b) if relevant, the computer register reference or references or Maori Land Court records that pertain to the area; and
+- (b) if relevant, the record of title reference or references or Maori Land Court records that pertain to the area; and
 - (c) geospatial mapping information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(b): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Post-1989 forest land participants
 
@@ -749,7 +765,7 @@ where—
 
 - (a) using—
   - (i) table 1 or 2 of [Schedule 6](#DLM1633733) for non-FMA participants, or the table required under [regulation 22E](#DLM3983428) for FMA participants, to calculate the forest carbon stock of the sub-area other than from any above ground residual wood and below ground roots from previously cleared trees referred to in subparagraph (ii) (**T<sub>1</sub>**); and
-  - (ii) if relevant, table 3 or 4 of [Schedule 6](#DLM1633733) for non-FMA participants, or the table required under [regulation 22E](#DLM3983428) for FMA participants, to calculate the carbon stock of the sub-area from above ground residual wood and below ground roots from previously cleared trees that are to be treated as decaying on the land under [regulation 22(h)](#DLM3983431) (**T<sub>2</sub>**); and
+  - (ii) if relevant, table 3 or 4 of [Schedule 6](#DLM1633733) for non-FMA participants, or the table required under [regulation 22E](#DLM3983428) for FMA participants, to calculate the carbon stock of the sub-area from above ground residual wood and below ground roots from previously cleared trees that are to be treated as decaying on the land under [regulation 22(h)](#DLM1633702) (**T<sub>2</sub>**); and
 - (b) adding together each of the figures for carbon stock referred to in subclause (1)(a) (T<sub>1</sub> + T<sub>2</sub>).
 
 (2) The following formula must be used to calculate the carbon stock of a sub-area under subclause (1)(a)(i):
@@ -1377,9 +1393,9 @@ The following rules must be used when applying the tables in [Schedule 6](#DLM16
 (1) An FMA participant may apply to the EPA for a waiver of—
 
 - (a) any requirement under [regulation 22G(5)](#DLM3983430) or [22J(7)](#DLM3983433) to use participant-specific tables generated from FMA information that includes information from additional permanent sample plots required to be established under regulation 22G or from new plots to be allocated or added under regulation 22J, when calculating carbon stock under [regulation 21](#DLM1633742), on the basis that—
-  - (i) insufficient time exists before an emissions return is required to be submitted under the [Act](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583) to establish the plots, or collect the required FMA information from the plots and provide it to the EPA to enable the required participant-specific tables to be produced; or
+  - (i) insufficient time exists before an emissions return is required to be submitted under the Act to establish the plots, or collect the required FMA information from the plots and provide it to the EPA to enable the required participant-specific tables to be produced; or
   - (ii) owing to circumstances beyond the FMA participant’s control, the FMA participant is unable to establish the plots, or collect the required FMA information from the plots and provide it to the EPA to enable the required participant-specific tables to be produced; or
-- (b) the requirement for the FMA participant to use any particular participant-specific tables when calculating carbon stock under [regulation 21](#DLM1633742), on the basis that owing to circumstances beyond the FMA participant’s control, the FMA participant is unable to establish permanent sample plots, or collect the required FMA information and provide it to the EPA to enable participant-specific tables to be produced, before an emissions return is required to be submitted under the [Act](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583).
+- (b) the requirement for the FMA participant to use any particular participant-specific tables when calculating carbon stock under [regulation 21](#DLM1633742), on the basis that owing to circumstances beyond the FMA participant’s control, the FMA participant is unable to establish permanent sample plots, or collect the required FMA information and provide it to the EPA to enable participant-specific tables to be produced, before an emissions return is required to be submitted under the Act.
 
 (2) If the EPA grants a waiver under—
 
@@ -1511,8 +1527,8 @@ An application under [section 184(3)](../../../act/public/2002/40-climate-change
 - (a) the name and contact details of the applicant; and
 - (b) documentation to establish the legal interest of the applicant in the pre-1990 forest land, including,—
   - (i) if the applicant is the landowner,—
-    - (A) a copy of the computer freehold register for the pre-1990 forest land; or
-    - (B) if there is no computer freehold register for the pre-1990 forest land, documentation that gives evidence of the applicant's interest in that land, such as the relevant Maori Land Court records; or
+    - (A) a copy of the record of title for the pre-1990 forest land; or
+    - (B) if there is no record of title for the pre-1990 forest land, documentation that gives evidence of the applicant's interest in that land, such as the relevant Maori Land Court records; or
   - (ii) if the applicant is a third party for the purpose of [section 180](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662766) of the Act, further documentation to verify the applicant's status as an eligible third party; and
 - (c) the name and contact details of a person who is able to grant access to the pre-1990 forest land for the purpose of determining any matter relevant to the application; and
 - (d) a declaration that, in relation to the pre-1990 forest land, the applicant—
@@ -1523,6 +1539,8 @@ An application under [section 184(3)](../../../act/public/2002/40-climate-change
 <details><summary>Amendment history</summary>
 
 - Regulation 24: added, on 2 July 2010, by [regulation 9](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048703) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
+- Regulation 24(b)(i)(A): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Regulation 24(b)(i)(B): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1764,7 +1782,7 @@ The following land/Part of the following land\* is—
 
 ###### Description of land
 
-\[*Insert legal description of land that is pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Climate Change Response Act 2002, or exempt land under section 183 of the Climate Change Response Act 2002, or contains such land, including the computer register reference (if relevant).*\]
+\[*Insert legal description of land that is pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Climate Change Response Act 2002, or exempt land under section 183 of the Climate Change Response Act 2002, or contains such land, including the record of title reference (if relevant).*\]
 
 Date:
 
@@ -1774,6 +1792,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form 1: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 3 form 1: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
@@ -1818,10 +1837,11 @@ Signature:
 
 ###### Part B Description of land that is not pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant, or exempt land
 
-\[*Insert legal description of land that is not pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Climate Change Response Act 2002, or exempt land under section 183 of the Climate Change Response Act 2002, including the computer register reference (if relevant).*\]
+\[*Insert legal description of land that is not pre-1990 forest land, post-1989 forest land that forms part of a carbon accounting area in respect of which a person is a participant under the Climate Change Response Act 2002, or exempt land under section 183 of the Climate Change Response Act 2002, including the record of title reference (if relevant).*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 form 2: amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 3 form 2: amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
@@ -2446,6 +2466,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Climate Change (Forestry Sector) Amendment Regulations 2016](../2016/216-climate-change-forestry-sector-amendment-regulations-2016.md#DLM6964824) (LI 2016/216)
 
