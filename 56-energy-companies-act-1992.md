@@ -9,9 +9,9 @@ assent: "1992-06-25"
 
 # Energy Companies Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 12 November 2018
 
 **Assent:** 25 June 1992
 
@@ -104,7 +104,7 @@ An Act—
 - (b) a gas undertaking:
 - (c) the undertaking of a Board
 
-**equity security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4091662) of the Financial Markets Conduct Act 2013
+**equity security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
 **establishing authority** means—
 
@@ -139,7 +139,7 @@ An Act—
 
 **interim trustee**, in relation to a Board, means a person who holds office pursuant to [section 4](#DLM267713) or [section 8](#DLM267719) in respect of that Board
 
-**land** has the meaning assigned to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952
+**land** has the meaning assigned to it in [section 5(1)](../2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017
 
 **liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
@@ -199,6 +199,7 @@ and includes a security that, in accordance with the terms of the security, is c
 - Section 2(1) **gas**: amended, on 1 April 1993, by [section 58(2)](124-gas-act-1992.md#DLM286566) of the Gas Act 1992 (1992 No 124).
 - Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **Inland Revenue Acts**: amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 2(1) **land**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **rules**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **special consultative procedure**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -462,8 +463,6 @@ An establishment plan prepared by an establishing authority may provide for the 
 > - (f) except where [section 42(1)](#DLM267767) will apply in respect of the relevant energy company, contain, in draft form, a statement of corporate intent for that energy company; and
 > - (fa) specify the amendments (if any) that are intended to be made to the memorandum of association and articles of association of the relevant energy company; and
 
-.
-
 <a id="DLM267735"></a>
 
 #### 22 Share allocation plan
@@ -567,7 +566,7 @@ Where [section 29(2)](#DLM267742) applies in respect of any establishment plan, 
 
 #### 31 Failure to submit establishment plan
 
-(1) In any case where an establishing authority has not submitted an establishment plan in accordance with [section 18](#DLM267730) within the time required by subsection (1) of that section (including, where that time has been extended under [section 25](#DLM267738), that extension of time), the Minister shall cause such a plan to be prepared, and shall have all such powers as are necessary or desirable for that purpose; and the provisions of sections 18(2), [26](#DLM267739), and [27](#DLM267740) shall apply as if the plan were prepared by the establishing authority.
+(1) In any case where an establishing authority has not submitted an establishment plan in accordance with [section 18](#DLM267730) within the time required by subsection (1) of that section (including, where that time has been extended under [section 25](#DLM267738), that extension of time), the Minister shall cause such a plan to be prepared, and shall have all such powers as are necessary or desirable for that purpose; and the provisions of [sections 18(2)](#DLM267730), [26](#DLM267739), and [27](#DLM267740) shall apply as if the plan were prepared by the establishing authority.
 
 (2) Where, as a result of the default of any establishing authority, the Minister acts under subsection (1), the Minister shall be entitled to be reimbursed by the establishing authority for any costs and expenses incurred in the taking of the action.
 
@@ -1046,7 +1045,7 @@ Notwithstanding any other provision of this Act,—
 
 #### 53 Registers
 
-(1) No Registrar of Deeds or District Land Registrar or any other person charged with the keeping of any books or registers shall be obliged solely by reason of the provisions of this Act to change the name of a Board to that of its successor company in those books or registers or in any document.
+(1) The Registrar of Deeds, the District Land Registrar, or any other person charged with the keeping of any books or registers is not obliged solely by reason of the provisions of this Act to change the name of a Board to that of its successor company in those books or registers or in any document.
 
 (2) The presentation to any registrar or other person of any instrument, whether or not comprising an instrument of transfer, by a Board's successor company,—
 
@@ -1057,6 +1056,12 @@ Notwithstanding any other provision of this Act,—
 shall, in the absence of evidence to the contrary, be sufficient proof that the property is vested in the company.
 
 1988 No 90 s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM267798"></a>
 
@@ -1752,7 +1757,7 @@ the local authority may deal with that proposal only in accordance with the spec
 - (a) the Auckland Electric Power Board Act 1978:
 - (b) the Auckland Electric Power Board Amendment Act 1979:
 - (c) the Auckland Electric Power Board Amendment Act 1981:
-- (d) so much of [Part 3](../1985/60-local-government-amendment-act-1985.md#DLM75663) of Schedule 3 of the Local Government Amendment Act 1985 as relates to—
+- (d) so much of Part 3 of [Schedule 3](../1985/60-local-government-amendment-act-1985.md#DLM75663) of the Local Government Amendment Act 1985 as relates to—
   - (i) the Auckland Electric Power Board Act 1978:
   - (ii) the Auckland Electric Power Board Amendment Act 1979:
   - (iii) the Auckland Electric Power Board Amendment Act 1981:
@@ -2073,6 +2078,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
