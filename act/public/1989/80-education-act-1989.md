@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2018
+**Version as at:** 12 November 2018
 
 **Assent:** 29 September 1989
 
@@ -13805,7 +13805,7 @@ The money of an institution shall be applied only—
 - (a) all real and personal property that, immediately before the commencement of this section, was vested in the then governing body of the institution (including property held on trust) is, by force of this subsection, vested in the institution subject to all charges, encumbrances, estates, and interests, and the provisions of any enactment, affecting that property; and
 - (b) the institution becomes, by force of this subsection, liable to pay and discharge all the debts, liabilities and obligations of the previous governing body that existed immediately before that commencement.
 
-(2) Where any land vests in an institution under this section, the District Land Registrar for the land registration district in which the land is situated, on the deposit with him or her of such plans and documents as he or she may require, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of this section.
+(2) Where any land vests in an institution under this section, the Registrar-General of Land, on the deposit with him or her of such plans and documents as he or she may require, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of this section.
 
 (3) Any contract or other instrument subsisting, or any proceeding pending, immediately before the commencement of this section to which the then governing body of an existing non-university institution was a party has effect after that commencement as if—
 
@@ -13823,6 +13823,7 @@ The money of an institution shall be applied only—
 <details><summary>Amendment history</summary>
 
 - Section 204: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 204(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -13917,7 +13918,7 @@ then, whether or not the Act is repealed, such of the terms and conditions set o
 
 #### 207 Provisions relating to transfer of land
 
-(1) Notwithstanding any other provision of this Act, Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) and any lands of the Crown other than lands registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) that are to be transferred to an institution shall—
+(1) Notwithstanding any other provision of this Act, Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) and any lands of the Crown other than lands registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) that are to be transferred to an institution shall—
 
 - (a) be identified by an adequate legal description, or on plans lodged in the office of the Chief Surveyor for the land district in which the land is situated (being plans certified as correct for the purposes of this section by that Chief Surveyor); and
 - (b) be approved by the Governor-General in Council and vest in the institution pursuant to and on a date specified in an Order in Council made for the purposes of this section.
@@ -13946,6 +13947,7 @@ shall be transferred to an institution pursuant to [section 206(1)](#DLM184646) 
 <details><summary>Amendment history</summary>
 
 - Section 207: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 207(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 207(5)(f): inserted, on 20 May 2010, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 207(5)(g): inserted, on 20 May 2010, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 
@@ -13955,22 +13957,27 @@ shall be transferred to an institution pursuant to [section 206(1)](#DLM184646) 
 
 #### 208 Title to land
 
-(1) A District Land Registrar shall, on written application by any person authorised by the Minister and on payment of the prescribed fee,—
+(1) The Registrar-General of Land shall, on written application by any person authorised by the Minister and on payment of the prescribed fee,—
 
-- (a) register an institution as the proprietor, in substitution for the Crown, of the estate or the interest of the Crown in any land that is incorporated in the register or otherwise registered in the land registry office of the land registration district concerned and that is transferred to the institution pursuant to [section 206](#DLM184646); and
-- (b) make such entries in the register and on any outstanding documents of title and generally do all such things as may be necessary to give effect to this section.
+- (a) register an institution as the owner, in substitution for the Crown, of the estate or the interest of the Crown in any land that is incorporated in the register or otherwise registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and that is transferred to the institution pursuant to [section 206](#DLM184646); and
+- (b) make such entries in the register and generally do all such things as may be necessary to give effect to this section.
 
 (2) The powers conferred by subsection (1) may be exercised in respect of an estate or interest that is incorporated in the register by virtue of a lease or licence that has expired or has been determined.
 
-(3) A District Land Registrar shall, on written application by any person authorised by the Minister and on payment of the prescribed fee, issue a certificate of title for land vested in an institution pursuant to [section 207(1)](#DLM184649) in form No 1 in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, amended as appropriate.
+(3) The Registrar-General of Land shall, on written application by any person authorised by the Minister and on payment of the prescribed fee, issue a record of title for land vested in an institution pursuant to [section 207(1)](#DLM184649).
 
-(4) As soon as registration is accomplished in accordance with subsection (1) or a certificate of title is issued in accordance with subsection (3), the institution shall, except where the interest acquired is either an easement in gross or an estate as lessee or mortgagee, be deemed to be seised of an estate in fee simple in possession in respect of that land.
+(4) As soon as registration is accomplished in accordance with subsection (1) or a record of title is issued in accordance with subsection (3), the institution shall, except where the interest acquired is either an easement in gross or an estate as lessee or mortgagee, be deemed to be seised of an estate in fee simple in possession in respect of that land.
 
 (5) Applications in accordance with subsections (1) and (3) shall specify the name of the institution and the date of the approval under [section 207(1)(b)](#DLM184649) of the land to be transferred, together with a description of the land sufficient to identify it and, in the case of applications under subsection (3), a certificate by the Chief Surveyor for the district concerned as to the correctness of the description.
 
 <details><summary>Amendment history</summary>
 
 - Section 208: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 208(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 208(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 208(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 208(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 208(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -13978,14 +13985,16 @@ shall be transferred to an institution pursuant to [section 206(1)](#DLM184646) 
 
 #### 209 Land certification
 
-(1) Before a District Land Registrar issues a certificate of title in respect of any land vested in an institution pursuant to [section 207(1)](#DLM184649), the District Land Registrar shall either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the District Land Registrar considers appropriate.
+(1) Before the Registrar-General of Land issues a record of title in respect of any land vested in an institution pursuant to [section 207(1)](#DLM184649), the Registrar-General of Land shall either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the Registrar-General of Land considers appropriate.
 
-(2) Where any land that has been vested in an institution pursuant to [section 207(1)](#DLM184649) and for which no certificate of title has been issued in the name of that institution, is to be transferred to any other person, the District Land Registrar shall, before issuing a certificate of title, either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the District Land Registrar considers appropriate.
+(2) Where any land that has been vested in an institution pursuant to [section 207(1)](#DLM184649) and for which no record of title has been issued in the name of that institution, is to be transferred to any other person, the Registrar-General of Land shall, before issuing a record of title, either receive under the hand of or request from the Director-General within the meaning of section 2 of the Survey Act 1986 or any Chief Surveyor a certificate in the form set out in [Schedule 2](../1948/64-land-act-1948.md#DLM253256) of the Land Act 1948 as to the legal description of the land, any trusts, reservations, or restrictions affecting the land, and any other matters that the Registrar-General of Land considers appropriate.
 
 <details><summary>Amendment history</summary>
 
 - Section 209: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 209(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 209(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 209(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 209(2): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 
 </details>
@@ -14007,15 +14016,17 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 <a id="DLM184658"></a>
 
-#### 211 District Land Registrar to register necessary memorial
+#### 211 Registrar-General of Land to register necessary memorial
 
-(1) Where any land or interest in land is transferred to an institution under [section 206](#DLM184646) or vested in an institution by an Order in Council made under [section 215](#DLM184667), the District Land Registrar shall, without fee, note on the certificate of title the words “Subject to section 212 of the Education Act 1989 (which provides for the resumption of land on the recommendation of the Waitangi Tribunal and which does not provide for third parties, such as the owner of the land, to be heard in relation to the making of any such recommendation)”.
+(1) Where any land or interest in land is transferred to an institution under [section 206](#DLM184646) or vested in an institution by an Order in Council made under [section 215](#DLM184667), the Registrar-General of Land shall, without fee, note on the record of title the words “Subject to section 212 of the Education Act 1989 (which provides for the resumption of land on the recommendation of the Waitangi Tribunal and which does not provide for third parties, such as the owner of the land, to be heard in relation to the making of any such recommendation)”.
 
 (2) Subsection (1) does not apply in relation to any piece of land or interest in land that is excluded from [section 212](#DLM184660) by subsection (2) or subsection (3) of that section.
 
 <details><summary>Amendment history</summary>
 
 - Section 211: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 211 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 211(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -14044,13 +14055,14 @@ The submission in respect of any land or interest in land of a claim under [sect
 
 (1) Where [section 212](#DLM184660) requires any land or interest in land to be resumed by the Crown, the Minister of Lands shall acquire that land or interest in land under [Part 2](../1981/35-public-works-act-1981.md#DLM45772) of the Public Works Act 1981 as if it were land or an interest in land required for both Government work and a public work and [Parts 2](../1981/35-public-works-act-1981.md#DLM45772), [4](../1981/35-public-works-act-1981.md#DLM46319), [5](../1981/35-public-works-act-1981.md#DLM46329), [6](../1981/35-public-works-act-1981.md#DLM46963), and [7](../1981/35-public-works-act-1981.md#DLM46992) of that Act and [Schedules 1](../1981/35-public-works-act-1981.md#DLM48607), [3](../1981/35-public-works-act-1981.md#DLM48622), [4](../1981/35-public-works-act-1981.md#DLM48630), and [5](../1981/35-public-works-act-1981.md#DLM48634) of that Act shall, subject to any necessary modifications, apply accordingly.
 
-(2) The existence on the certificate of title to any land or interest in land acquired pursuant to subsection (1) of a memorial under [section 211](#DLM184658) shall not be taken into account in any assessment of compensation made under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in relation to the acquisition of that land or interest in land.
+(2) The existence on the record of title to any land or interest in land acquired pursuant to subsection (1) of a memorial under [section 211](#DLM184658) shall not be taken into account in any assessment of compensation made under the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426) in relation to the acquisition of that land or interest in land.
 
 (3) The power conferred by this section does not include the power to acquire or take and to hold under [section 28](../1981/35-public-works-act-1981.md#DLM46029) of the Public Works Act 1981 any interest in land described in [section 8A(6)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
 
 <details><summary>Amendment history</summary>
 
 - Section 213: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 213(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -14188,7 +14200,7 @@ and to be granted such status, and such credit for work performed at the disesta
 
 (7) Where any real or personal property that was held by a disestablished institution on trust vests in the Minister under subsection (6)(a), the Minister may appoint another institution to be the trustee of that property.
 
-(8) Where any land vests in an institution or in the Minister under this section, the District Land Registrar for the land registration district in which the land is situated, on the deposit with him or her of such plans and documents as he or she may require, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of this section.
+(8) Where any land vests in an institution or in the Minister under this section, the Registrar-General of Land, on the deposit with him or her of such plans and documents as he or she may require, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of this section.
 
 (9) Any contract or other instrument (other than a contract of, or instrument relating to, employment) subsisting, or any proceeding pending, immediately before the disestablishment of an institution to which the institution was a party has effect after the disestablishment as if—
 
@@ -14206,6 +14218,7 @@ shall give to the council of the disestablished institution any assistance that 
 
 - Section 217: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 217(4): amended, on 30 August 2011, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 217(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 217(10): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -17150,13 +17163,14 @@ The Committee has—
 
 (3) All real and personal property that under any will or trust instrument would have vested in the University Grants Committee for any purpose after the commencement of this section if the University Grants Committee had continued in existence shall, unless the will or trust instrument expressly provides for the eventuality of the University Grants Committee not being in existence, vest in the Vice-Chancellors Committee for a like purpose.
 
-(4) Where any land vests in the Committee under this section, the District Land Registrar for the land registration district in which the land is situated, on the deposit with him or her of such plans and documents as he or she requires, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of this section.
+(4) Where any land vests in the Committee under this section, the Registrar-General of Land, on the deposit with him or her of such plans and documents as he or she requires, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of this section.
 
 (5) The Committee may transfer any real or personal property that vests in the Committee under this section for a particular purpose to any university for a like purpose and, if any property is so transferred, no tax is payable in respect of the transaction.
 
 <details><summary>Amendment history</summary>
 
 - Section 243: inserted, on 23 July 1990, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 243(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 243(5): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
@@ -29152,6 +29166,8 @@ Education (Extension of Application Period) Order 2018 (LI 2018/128): [clause 3]
 [Education (Tertiary Education and Other Matters) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/6-education-tertiary-education-and-other-matters-amendment-act-2018.md) (2018 No 6)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 [Education (Update) Amendment Act 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md) (2017 No 20)
 
