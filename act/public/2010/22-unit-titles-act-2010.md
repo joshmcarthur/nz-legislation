@@ -9,9 +9,9 @@ assent: "2010-04-19"
 
 # Unit Titles Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2017-05-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 May 2017
+**Version as at:** 12 November 2018
 
 **Assent:** 19 April 2010
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Justice, Ministry of Business, Innovation, and Employment, and Land Information New Zealand.
+This Act is administered by the Ministry of Justice, Ministry of Housing and Urban Development, and Land Information New Zealand.
 
 <a id="DLM1160443"></a>
 
@@ -37,7 +37,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: this Act brought into force, on 20 June 2011, by the [Unit Titles Act 2010 Commencement Order 2011](../../../secondary-legislation/pco-drafted/2011/121-unit-titles-act-2010-commencement-order-2011.md#DLM3697900) (SR 2011/121).
+- Section 2: this Act brought into force, on 20 June 2011, by [clause 2](../../../secondary-legislation/pco-drafted/2011/121-unit-titles-act-2010-commencement-order-2011.md#DLM3697905) of the Unit Titles Act 2010 Commencement Order 2011 (SR 2011/121).
 
 </details>
 
@@ -204,8 +204,6 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 **complete unit plan** means a plan described in [section 25(3)](#DLM2319245)
 
-**computer register** has the meaning given to it by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; and includes a certificate of title
-
 **control period** has the meaning given to it in [section 6](#DLM2319225)
 
 **covenant** means a positive covenant or a restrictive covenant within the meaning of [section 4](../2007/91-property-law-act-2007.md#DLM968969) of the Property Law Act 2007
@@ -229,7 +227,7 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 **infrastructure** includes pipes, wires, ducts, conduits, gutters, watercourses, cables, channels, flues, conducting, or transmission equipment necessary for the provision of water, sewerage, drainage, stormwater removal, gas, electricity, oil, shelter, protection from fire, security, rubbish collection, air, telephone connection, Internet access, radio reception, television reception, or any other services or utilities to or from a unit or to or from the common property
 
-**land** means land within the meaning of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+**land** means land within the meaning of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)
 
 **layered unit title development** has the meaning given to it in [section 19(1)](#DLM1160582)
 
@@ -243,7 +241,7 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 **owner**, in relation to any unit,—
 
-- (a) means the person or persons for the time being registered as proprietor of the stratum estate in the unit under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); and
+- (a) means the person or persons for the time being registered as owner of the stratum estate in the unit under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); and
 - (b) in [sections 105](#DLM1160684), [124](#DLM1160707), [126](#DLM1160709), [127](#DLM1160710), and [163](#DLM1160785), includes a person in actual occupation of a unit under a binding and unconditional agreement for sale and purchase
 
 **ownership interest**, in relation to a particular unit, means the ownership interest assigned to that unit (*see*, for example, [section 38](#DLM1160600))
@@ -268,7 +266,7 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 **registered valuer** means a registered valuer within the meaning of the [Valuers Act 1948](../1948/63-valuers-act-1948.md#DLM249941)
 
-**Registrar**, in relation to any land, means the Registrar-General of Land as defined in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+**Registrar**, in relation to any land, means the Registrar-General of Land as defined in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)
 
 **regulations** means regulations in force under this Act
 
@@ -294,11 +292,11 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 **supplementary record sheet**, in relation to any unit plan and body corporate, means the supplementary record sheet created by the Registrar under [section 47](#DLM1160610) in relation to that unit plan and body corporate
 
-**to register** means to register under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+**to register** means to register under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)
 
 **unit**, in relation to any land, means a part of the land consisting of a space of any shape situated below, on, or above the surface of the land, or partly in one such situation and partly in another or others, all the dimensions of which are limited, and that is designed for separate ownership
 
-**unit plan** means a plan that has been or is intended to be deposited under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) in accordance with this Act, and includes—
+**unit plan** means a plan that has been or is intended to be deposited under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) in accordance with this Act, and includes—
 
 - (a) a proposed unit development plan:
 - (b) a stage unit plan:
@@ -319,9 +317,15 @@ The purpose of this Act is to provide a legal framework for the ownership and ma
 
 - Section 5(1) **access lot**: replaced, on 5 December 2013, by [section 4](../2013/140-unit-titles-amendment-act-2013.md#DLM5265533) of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 5(1) **body corporate operational rules**: replaced, on 30 May 2017, by [section 10(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972123) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) **computer register**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(1) **land**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(1) **owner** paragraph (a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(1) **ownership interest**: inserted, on 30 May 2017, by [section 10(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972123) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 5(1) **ownership interest** and **proposed ownership interest**: repealed, on 30 May 2017, by [section 10(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972123) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 5(1) **proposed ownership interest**: replaced, on 30 May 2017, by [section 10(3)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972123) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 5(1) **Registrar**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(1) **to register**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 5(1) **unit plan**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 5(1) **utility interest**: replaced, on 30 May 2017, by [section 10(4)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972123) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 
 </details>
@@ -544,31 +548,46 @@ Nothing in this Act restricts the [Land Act 1948](../1948/64-land-act-1948.md#DL
 
 #### 16 Subdivision of land to create unit title development
 
-(1) The registered proprietor of a parcel of land of any of the following kinds may subdivide that land to create a unit title development:
+(1) The registered owner of a parcel of land of any of the following kinds may subdivide that land to create a unit title development:
 
-- (a) an estate in fee simple in a parcel of land under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+- (a) an estate in fee simple in a parcel of land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002):
 - (b) an estate as lessee under a memorandum of lease registered under that Act in respect of a parcel of land:
 - (c) an estate as lessee or licensee under a lease or licence from the Crown registered under that Act in respect of a parcel of land.
 
 (2) A parcel of land referred to in subsection (1) may be subdivided into—
 
 - (a) 2 or more principal units; and
-- (b) the number of accessory units (if any) as the registered proprietor may wish; and
+- (b) the number of accessory units (if any) as the registered owner may wish; and
 - (c) so much of the land as is not comprised in any unit (in this Act referred to as **common property**).
 
 (3) Nothing in this section permits the subdivision in accordance with this Act of a parcel of land that is subleasehold land.
 
 1972 No 15 [s 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 16(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 16(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 16(2)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM1160574"></a>
 
 #### 17 Deposit of plan effects subdivision of land
 
-(1) The subdivision of land to provide for units is effected by the deposit under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of a plan specifying the units in their relation to a building or buildings (if any) already erected on the land.
+(1) The subdivision of land to provide for units is effected by the deposit under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) of a plan specifying the units in their relation to a building or buildings (if any) already erected on the land.
 
-(2) An application to deposit the plan must be made in the prescribed form (if any) by the registered proprietor described in [section 16(1)](#DLM1160573).
+(2) An application to deposit the plan must be made in the prescribed form (if any) by the registered owner described in [section 16(1)](#DLM1160573).
 
 1972 No 15 [s 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 17(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Stratum estate created when unit plan deposited
 
@@ -607,7 +626,7 @@ The deposit of a unit plan creates in each principal unit and each accessory uni
 
 (1) The owner of a principal unit may subdivide the principal unit in accordance with this Act to create a subsidiary unit title development.
 
-(2) If a principal unit referred to in subsection (1) has an accessory unit and both units are included on the same computer register, both the principal unit and the whole accessory unit must be subdivided in accordance with this Act to create a single subsidiary unit title development.
+(2) If a principal unit referred to in subsection (1) has an accessory unit and both units are included on the same record of title, both the principal unit and the whole accessory unit must be subdivided in accordance with this Act to create a single subsidiary unit title development.
 
 (3) A principal unit referred to in subsection (1) may be subdivided into—
 
@@ -619,11 +638,17 @@ The deposit of a unit plan creates in each principal unit and each accessory uni
 
 (5) [Sections 212 to 216](#DLM1160848) (which provide for an objection process) apply to a resolution under this section.
 
+<details><summary>Amendment history</summary>
+
+- Section 20(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM1160585"></a>
 
 #### 21 Deposit of plan effects subdivision of principal unit
 
-(1) The subdivision of a principal unit to create a subsidiary unit title development is effected by the deposit under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of a unit plan—
+(1) The subdivision of a principal unit to create a subsidiary unit title development is effected by the deposit under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) of a unit plan—
 
 - (a) identifying the principal unit to be subdivided; and
 - (b) specifying the principal units, accessory units (if any), and common property making up the subsidiary unit title development in their relation to the building or buildings (if any) already erected on the principal unit to be subdivided; and
@@ -635,6 +660,12 @@ The deposit of a unit plan creates in each principal unit and each accessory uni
 - (b) accompanied by a copy of the resolution required by [section 20(4)](#DLM1160584).
 
 (3) Despite [section 216](#DLM1160854), in relation to an application under subsection (2), the certificate required by section 216 must be lodged with the Registrar by the person making the application to deposit the plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Stratum estate created when unit plan deposited
 
@@ -672,15 +703,22 @@ The deposit of a unit plan creates in each principal unit and each accessory uni
 
 (1) If land or a principal unit is to be subdivided in stages, this section and [section 25](#DLM2319245) apply instead of [sections 17(1)](#DLM1160574) and [21(1)(b)](#DLM1160585).
 
-(2) Subdivision in stages is effected by the successive deposit under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of—
+(2) Subdivision in stages is effected by the successive deposit under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) of—
 
 - (a) a proposed unit development plan and a first stage unit plan together; and
 - (b) 1 or more further stage unit plans (if any); and
 - (c) a complete unit plan.
 
-(3) In the case of subdivision of land, the applications to deposit the plans must be made by the registered proprietor described in [section 16(1)](#DLM1160573) in the prescribed form (if any).
+(3) In the case of subdivision of land, the applications to deposit the plans must be made by the registered owner described in [section 16(1)](#DLM1160573) in the prescribed form (if any).
 
 (4) In the case of the subdivision of a principal unit to create a subsidiary unit title development, the applications to deposit the plans must be made by the owner of the principal unit to be subdivided in the prescribed form (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 24(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM2319245"></a>
 
@@ -813,9 +851,9 @@ For the purposes of [section 35(b) and (c)](#DLM2319254), it is sufficient if ev
 
 (1) A unit plan for the subdivision of land must not be deposited—
 
-- (a) while the computer register to any land to which it relates is limited in any manner referred to in [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952:
-- (b) while the land to which it relates is held in more than 1 computer register created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
-- (c) unless the land to which it relates is the whole of the land in a computer register created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
+- (a) while the record of title to any land to which it relates is limited in any manner referred to in [subpart 4](../2017/30-land-transfer-act-2017.md#DLM6731390) of Part 4 of the Land Transfer Act 2017, or is a qualified record of title under that Act:
+- (b) while the land to which it relates is held in more than 1 record of title created under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002):
+- (c) unless the land to which it relates is the whole of the land in a record of title created under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002):
 - (d) unless the grantor of the lease or licence, if the land is held under a lease or licence, the registered owner of any mortgage, encumbrance, or charge affecting the land or any part of it, and every caveator whose caveat against the land was lodged with the Registrar before deposit of the plan, have consented in writing to its being deposited.
 
 (2) A unit plan for the subdivision of land or for the subdivision of a principal unit must not be deposited—
@@ -835,6 +873,9 @@ For the purposes of [section 35(b) and (c)](#DLM2319254), it is sufficient if ev
 
 <details><summary>Amendment history</summary>
 
+- Section 32(1)(a): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 32(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 32(1)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 32(2)(b): amended, on 30 May 2017, by [section 15(1)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972143) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 32(3)(b): repealed, on 30 May 2017, by [section 15(2)](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972143) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 
@@ -844,17 +885,23 @@ For the purposes of [section 35(b) and (c)](#DLM2319254), it is sufficient if ev
 
 #### 33 Further provisions relating to restrictions on deposit of unit plans
 
-(1) [Section 32(1)(b) and (c)](#DLM2319251) do not prevent the deposit of a plan in any case where 1 computer register may properly be created for the land to which the plan relates.
+(1) [Section 32(1)(b) and (c)](#DLM2319251) do not prevent the deposit of a plan in any case where 1 record of title may properly be created for the land to which the plan relates.
 
 (2) A consent for the purposes of [section 32(1)(d) or (3)(a)](#DLM2319251) may be given by an agent duly authorised in writing by the grantor, owner, or caveator.
 
 (3) Approval in accordance with [section 32(2)(c)](#DLM2319251) has effect to make the plan the property of the Crown.
 
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM2319253"></a>
 
 #### 34 Unit plan must comply with survey requirements
 
-A unit plan must comply with the provisions of rules made under [section 49](../2002/12-cadastral-survey-act-2002.md#DLM142453) of the Cadastral Survey Act 2002.
+A unit plan must comply with the provisions of rules made under [section 49](../2002/12-cadastral-survey-act-2002.md#DLM142600) of the Cadastral Survey Act 2002.
 
 1972 No 15 [s 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
@@ -1059,42 +1106,69 @@ No territorial authority, authorised officer of a territorial authority, member 
 
 <a id="DLM1160605"></a>
 
-### Subpart 6 Computer registers, etc
+### Subpart 6 Records of title, etc
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160606"></a>
 
-#### 43 Creation of computer registers where land subdivided to create unit title development
+#### 43 Creation of records of title where land subdivided to create unit title development
 
 (1) On the deposit of a unit plan for the subdivision of land, the Registrar must—
 
-- (a) create a computer register in the name of the registered proprietor (and not the body corporate) of the base land, for the stratum estate in all of the units shown on the unit plan; and
-- (b) cancel the existing computer register for the base land; and
-- (c) in a case where the unit plan relates to an estate as lessee or licensee under a registered lease or licence of any land, note an appropriate memorial on the computer register for the leasehold or licence estate.
+- (a) create a record of title in the name of the registered owner (and not the body corporate) of the base land, for the stratum estate in all of the units shown on the unit plan; and
+- (b) cancel the existing record of title for the base land; and
+- (c) in a case where the unit plan relates to an estate as lessee or licensee under a registered lease or licence of any land, note an appropriate memorial on the record of title for the leasehold or licence estate.
 
-(2) Despite subsection (1)(a), the Registrar must, at the request of the registered proprietor, create a separate computer register for any principal unit or future development unit.
+(2) Despite subsection (1)(a), the Registrar must, at the request of the registered owner, create a separate record of title for any principal unit or future development unit.
 
-(3) A computer register created under subsection (2) may also include 1 or more accessory units.
+(3) A record of title created under subsection (2) may also include 1 or more accessory units.
 
 1972 No 15 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 43 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 43(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 43(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 43(1)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 43(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 43(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM1160607"></a>
 
-#### 44 Creation of computer register where principal unit subdivided to create subsidiary unit title development
+#### 44 Creation of record of title where principal unit subdivided to create subsidiary unit title development
 
 (1) On the deposit of a unit plan for the subdivision of a principal unit, the Registrar must—
 
-- (a) create a computer register in the name of the owner of the principal unit that has been subdivided for the stratum estate in all of the units in the subsidiary unit title development; and
-- (b) cancel the existing computer register for the principal unit.
+- (a) create a record of title in the name of the owner of the principal unit that has been subdivided for the stratum estate in all of the units in the subsidiary unit title development; and
+- (b) cancel the existing record of title for the principal unit.
 
-(2) Despite subsection (1)(a), the Registrar must, at the request of the owner of the principal unit that has been subdivided, create a separate computer register for any principal unit in the subsidiary unit title development.
+(2) Despite subsection (1)(a), the Registrar must, at the request of the owner of the principal unit that has been subdivided, create a separate record of title for any principal unit in the subsidiary unit title development.
 
-(3) A computer register created under subsection (2) may include 1 or more accessory units.
+(3) A record of title created under subsection (2) may include 1 or more accessory units.
+
+<details><summary>Amendment history</summary>
+
+- Section 44 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 44(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 44(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 44(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 44(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160608"></a>
 
-#### 45 No computer registers for base land, subdivided principal unit, or component parts of stratum estate
+#### 45 No records of title for base land, subdivided principal unit, or component parts of stratum estate
 
-Despite [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, no separate computer register may be created under that Act for—
+Despite [section 76](../2017/30-land-transfer-act-2017.md#DLM6731225) of the Land Transfer Act 2017, no separate record of title may be created under that Act for—
 
 - (a) the fee simple estate or, as the case may be, the interest as lessee or licensee in the base land or any part of the base land; or
 - (b) the stratum estate in a principal unit that has been subdivided to create a subsidiary unit title development; or
@@ -1102,13 +1176,27 @@ Despite [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 1972 No 15 [s 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 45 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 45: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM1160609"></a>
 
-#### 46 No computer register to be created for common property
+#### 46 No record of title to be created for common property
 
-No computer register may be created in respect of common property.
+No record of title may be created in respect of common property.
 
 1972 No 15 [s 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 46 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 46: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160610"></a>
 
@@ -1144,12 +1232,19 @@ On the deposit of a unit plan for the subdivision of a principal unit under [sub
 
 #### 49 New unit plans
 
-In any case where, under any of the provisions of [section 30](#DLM2319248), [57](#DLM1160621), [59](#DLM2319262), or [68](#DLM1160639), a new unit plan is deposited under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md),—
+In any case where, under any of the provisions of [section 30](#DLM2319248), [57](#DLM1160621), [59](#DLM2319262), or [68](#DLM1160639), a new unit plan is deposited under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002),—
 
 - (a) the plan deposited must be noted so as to show clearly that it is in substitution for the earlier plan:
-- (b) where any unit is described in any computer register or in any other instrument in respect of any land, the reference must be read as a reference to the plan for the time being deposited in respect of that land.
+- (b) where any unit is described in any record of title or in any other instrument in respect of any land, the reference must be read as a reference to the plan for the time being deposited in respect of that land.
 
 1972 No 15 [s 20(3), (4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 49: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 49(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160613"></a>
 
@@ -1187,24 +1282,34 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 (1) Except where it is transferred to the owner of a principal unit shown on the same unit plan, no accessory unit or any interest in it may be sold, leased, mortgaged, or otherwise disposed of or dealt with except as part of a sale, lease, mortgage, disposition, or other dealing that includes a principal unit or a corresponding interest in a principal unit.
 
-(2) No computer register relating to an accessory unit may be created except as part of a computer register relating to a principal unit.
+(2) No record of title relating to an accessory unit may be created except as part of a record of title relating to a principal unit.
 
-(3) No principal unit that is for the time being included in the same computer register as an accessory unit (not being a computer register created under [section 200(1)(b)](#DLM1160835)) and no interest in that principal unit may be sold, leased, mortgaged, or otherwise disposed of or dealt with except—
+(3) No principal unit that is for the time being included in the same record of title as an accessory unit (not being a record of title created under [section 200(1)(b)](#DLM1160835)) and no interest in that principal unit may be sold, leased, mortgaged, or otherwise disposed of or dealt with except—
 
 - (a) as part of a sale, lease, mortgage, disposition, or dealing that includes the accessory unit or a corresponding interest in the accessory unit, as the case may be; or
 - (b) if there is a concurrent sale of the accessory unit in accordance with subsection (1).
 
-(4) If an accessory unit is being transferred independently of a principal unit to a person who is the owner of a principal unit shown on the same unit plan, the instrument of transfer in respect of the accessory unit must contain a request to the Registrar for the accessory unit to be included in the computer register for the principal unit.
+(4) If an accessory unit is being transferred independently of a principal unit to a person who is the owner of a principal unit shown on the same unit plan, the instrument of transfer in respect of the accessory unit must contain a request to the Registrar for the accessory unit to be included in the record of title for the principal unit.
 
 (5) On the registration of the instrument of transfer referred to in subsection (4), the accessory unit becomes subject to all mortgages and charges and other registered interests or caveats or notices of claim to which the principal unit is subject.
 
-(6) If an accessory unit is for the time being included in the same computer register as a principal unit, the accessory unit must not be transferred apart from the principal unit while it remains subject to any mortgage, charge, other registered interest or caveat or notice of claim entered on the register.
+(6) If an accessory unit is for the time being included in the same record of title as a principal unit, the accessory unit must not be transferred apart from the principal unit while it remains subject to any mortgage, charge, other registered interest or caveat or notice of claim entered on the register.
 
-(7) Despite anything to the contrary in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), any purported sale, lease, mortgage, disposition, or dealing with any unit in contravention of subsection (1) or (3) is void.
+(7) Despite anything to the contrary in the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), any purported sale, lease, mortgage, disposition, or dealing with any unit in contravention of subsection (1) or (3) is void.
 
 (8) Nothing in subsection (7) affects the devolution of any unit on the death of the owner of the unit to the administrator of that owner.
 
 1972 No 15 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 53(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 53(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 53(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 53(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160618"></a>
 
@@ -1227,13 +1332,15 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 (1) This section applies if—
 
 - (a) the base land to which a unit plan relates has an access lot associated with it; and
-- (b) a share of the access lot is owned by the person who is, immediately before the unit plan is deposited, the registered proprietor of the base land.
+- (b) a share of the access lot is owned by the person who is, immediately before the unit plan is deposited, the registered owner of the base land.
 
-(2) On the deposit of the unit plan, the access lot, or share of the access lot, owned by the registered proprietor of the base land becomes part of the common property.
+(2) On the deposit of the unit plan, the access lot, or share of the access lot, owned by the registered owner of the base land becomes part of the common property.
 
 <details><summary>Amendment history</summary>
 
 - Section 55(1)(a): replaced, on 5 December 2013, by [section 7](../2013/140-unit-titles-amendment-act-2013.md#DLM5265539) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 55(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 55(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1278,7 +1385,7 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 (1) The instrument of transfer of the whole or any part or parts of the common property must, when lodged for registration, be accompanied by a new unit plan in substitution for the existing unit plan.
 
-(2) The requirements of subsection (1) are in addition to any plan that the Registrar may require to be deposited under [section 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952.
+(2) The requirements of subsection (1) are in addition to any plan that the Registrar may require to be deposited under [section 224](../2017/30-land-transfer-act-2017.md#DLM6731441) of the Land Transfer Act 2017.
 
 (3) If a unit plan referred to in this section includes a stage unit plan,—
 
@@ -1290,11 +1397,18 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 (5) The Registrar must register any transfer to which subsection (1) refers by—
 
 - (a) noting a memorial of the transfer on the supplementary record sheet and any other appropriate record; and
-- (b) creating in the name of the transferee a computer register for the land transferred free from any incidental rights existing over the land under [section 73](#DLM1160644).
+- (b) creating in the name of the transferee a record of title for the land transferred free from any incidental rights existing over the land under [section 73](#DLM1160644).
 
 (6) Nothing in this section restricts [section 47](#DLM1160610).
 
 1972 No 15 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 57(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 57(5)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM2319261"></a>
 
@@ -1331,7 +1445,7 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 (5) The Registrar must register any transfer to which subsection (1) refers by—
 
-- (a) entering a memorial of the transfer on the relevant computer register; and
+- (a) entering a memorial of the transfer on the relevant record of title; and
 - (b) noting a memorial of the transfer on the supplementary record sheet.
 
 (6) The beneficial interest (under [section 54(2)](#DLM1160619)) in the land included as part of the common property pursuant to the transfer is deemed to be held by each unit owner—
@@ -1340,6 +1454,12 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 - (b) subject to any instrument of mortgage, encumbrance, charge, lease, or sublease affecting the owner's unit as if the beneficial interest in the transferred land had been included in the instrument expressly.
 
 (7) Nothing in this section restricts [section 47](#DLM1160610).
+
+<details><summary>Amendment history</summary>
+
+- Section 59(5)(a): amended, on 12 November 2018, by section 250 of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160623"></a>
 
@@ -1353,7 +1473,7 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 (1) The deposit of a unit plan has no effect on any easement or covenant to which the base land is subject or on any easement or covenant that is appurtenant to the base land.
 
-(2) Despite [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, the Registrar must require any easements and covenants referred to in subsection (1) to be recorded (by diagram, words, or otherwise) on the supplementary record sheet, and must not note them on any computer register created under [section 43](#DLM1160606).
+(2) The Registrar must require any easements and covenants referred to in subsection (1) to be recorded (by diagram, words, or otherwise) on the supplementary record sheet, and must not note them on any record of title created under [section 43](#DLM1160606).
 
 (3) If there is a layered unit title development on the base land, the supplementary record sheet referred to in subsection (2) is that for the head unit title development and any subsidiary unit title development affected by the easement or covenant.
 
@@ -1361,6 +1481,7 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 <details><summary>Amendment history</summary>
 
+- Section 60(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 60(3): amended, on 5 December 2013, by [section 9](../2013/140-unit-titles-amendment-act-2013.md#DLM5265542) of the Unit Titles Amendment Act 2013 (2013 No 140).
 
 </details>
@@ -1371,7 +1492,13 @@ A transfer, lease, mortgage, or settlement of a stratum estate in a unit has the
 
 (1) The body corporate of a standard unit title development or the body corporate of a head unit title development may, after a special resolution to do so, vary, surrender, or assign any easement or vary or revoke any covenant to which [section 60](#DLM1160625) applies.
 
-(2) For the purpose of [sections 90 to 90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, if the body corporate enters into an instrument described in subsection (1), the body corporate must be treated as the registered proprietor of the base land.
+(2) For the purpose of [sections 73](../2017/30-land-transfer-act-2017.md#DLM6731222), [108 to 112](../2017/30-land-transfer-act-2017.md#DLM6731258), and [116](../2017/30-land-transfer-act-2017.md#DLM6731267) of the Land Transfer Act 2017, if the body corporate enters into an instrument described in subsection (1), the body corporate must be treated as the registered owner of the base land.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 ### Creation of new easements and covenants
 
@@ -1517,13 +1644,15 @@ The amendment to the unit plan required by [section 65](#DLM2319263) must—
 
 (3) On the deposit of the amendment to the unit plan and the registration of any transfers or other instruments, the Registrar must—
 
-- (a) cancel the existing computer registers for the units affected by the amended boundaries; and
-- (b) create separate computer registers in accordance with the amendment to the unit plan for the units affected by the amended boundaries; and
+- (a) cancel the existing records of title for the units affected by the amended boundaries; and
+- (b) create separate records of title in accordance with the amendment to the unit plan for the units affected by the amended boundaries; and
 - (c) enter a reference to the amended unit plan on the supplementary record sheet.
 
 <details><summary>Amendment history</summary>
 
 - Section 67(1)(b)(i): amended, on 30 May 2017, by [section 28](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972157) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 67(3)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 67(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
 </details>
 
@@ -1602,10 +1731,17 @@ The amendment to the unit plan required by [section 65](#DLM2319263) must—
 
 On the deposit of the new unit plan and the registration of any necessary transfers or other instruments, the Registrar must—
 
-- (a) cancel the existing computer registers to the units affected by the redevelopment; and
-- (b) create separate computer registers in accordance with the new unit plan for the units affected by the redevelopment.
+- (a) cancel the existing records of title to the units affected by the redevelopment; and
+- (b) create separate records of title in accordance with the new unit plan for the units affected by the redevelopment.
 
 1972 No 15 [s 44(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 71(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 71(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160642"></a>
 
@@ -1613,11 +1749,18 @@ On the deposit of the new unit plan and the registration of any necessary transf
 
 <a id="DLM1160643"></a>
 
-#### 72 Application of Land Transfer Act 1952 to stratum estates
+#### 72 Application of Land Transfer Act 2017 to stratum estates
 
-Except as otherwise provided in this Act and subject to any necessary modifications, the provisions of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) apply to every stratum estate in freehold and stratum estate in leasehold or licence and to every dealing with any instrument affecting any such estate.
+Except as otherwise provided in this Act and subject to any necessary modifications, the provisions of the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) apply to every stratum estate in freehold and stratum estate in leasehold or licence and to every dealing with any instrument affecting any such estate.
 
 1972 No 15 [s 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 72 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 72: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160644"></a>
 
@@ -3041,13 +3184,19 @@ The body corporate must hold a general meeting within 3 months from the date on 
 - (a) is entitled to sue and be sued as if it were the lessee under the lease and had all rights, powers, and privileges belonging or appertaining to the lessee under the lease; and
 - (b) becomes subject to and liable for the same requirements and liabilities as those to which it would have been subject and liable if named in the lease originally as lessee of the base land.
 
-(2) Despite subsection (1), the body corporate is not entitled to call for the creation of a computer register in respect of the leasehold estate.
+(2) Despite subsection (1), the body corporate is not entitled to call for the creation of a record of title in respect of the leasehold estate.
 
 (3) No cause of action in respect of any breach by the lessor of any covenant, agreement, or stipulation expressed or implied in the lease and on the part of the lessor to be performed or observed lies at the suit of an owner of any unit or the registered owner of any estate or interest in any unit.
 
 (4) Subject to [section 164](#DLM1160786), no cause of action in respect of any breach by the owner of any unit or the registered owner of any estate or interest in any unit of any covenant, agreement, or stipulation expressed or implied in the lease and on the lessee’s part to be performed or observed lies at the suit of the lessor.
 
 1972 No 15 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 160(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160783"></a>
 
@@ -3179,7 +3328,7 @@ Except as provided in [sections 30(5)(b)](#DLM2319248) and [68(3)](#DLM1160639),
 (5) On receiving a certificate of expiry, if the Registrar is satisfied that the term of the lease or any extended or renewed term has expired, he or she must—
 
 - (a) cancel the unit plan; and
-- (b) cancel the computer register for each of the units; and
+- (b) cancel the record of title for each of the units; and
 - (c) enter a memorial to the effect that the lease has expired.
 
 (6) If the body corporate has applied to the court for any relief under [section 264](../2007/91-property-law-act-2007.md#DLM969472) of the Property Law Act 2007, it may serve a copy of the application on the Registrar.
@@ -3193,6 +3342,7 @@ Except as provided in [sections 30(5)(b)](#DLM2319248) and [68(3)](#DLM1160639),
 - Section 166(1): amended, on 5 December 2013, by [section 19(1)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265554) of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 166(3): amended, on 5 December 2013, by [section 19(2)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265554) of the Unit Titles Amendment Act 2013 (2013 No 140).
 - Section 166(5): amended, on 5 December 2013, by [section 19(3)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265554) of the Unit Titles Amendment Act 2013 (2013 No 140).
+- Section 166(5)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 166(7): replaced, on 5 December 2013, by [section 19(4)](../2013/140-unit-titles-amendment-act-2013.md#DLM5265554) of the Unit Titles Amendment Act 2013 (2013 No 140).
 
 </details>
@@ -3264,10 +3414,10 @@ Except as provided in [sections 30(5)(b)](#DLM2319248) and [68(3)](#DLM1160639),
 (5) On the deposit of any declaration under subsection (2)(b) or (3)(c), the Registrar, if satisfied that the stratum estates in leasehold in all of the units shown on the plan have merged under the provisions of this section with the reversionary estate in the base land, must—
 
 - (a) note on the supplementary record sheet a memorial of the merger; and
-- (b) enter on the existing computer register for the base land a memorial of the merger; and
-- (c) cancel the existing computer register in respect of the stratum estate in leasehold in each of the units and create a computer register in respect of the stratum estate in freehold in each of the units to the person entitled to it in accordance with subsection (4)(a) or (b); and
-- (d) in the case of any registered interest, caveat, or notice of claim existing on a computer register for the stratum estate in leasehold in a unit immediately before cancellation, enter that registered interest, caveat, or notice of claim on the new computer register for the stratum estate in freehold for that unit; and
-- (e) cancel the existing computer register for the base land.
+- (b) enter on the existing record of title for the base land a memorial of the merger; and
+- (c) cancel the existing record of title in respect of the stratum estate in leasehold in each of the units and create a record of title in respect of the stratum estate in freehold in each of the units to the person entitled to it in accordance with subsection (4)(a) or (b); and
+- (d) in the case of any registered interest, caveat, or notice of claim existing on a record of title for the stratum estate in leasehold in a unit immediately before cancellation, enter that registered interest, caveat, or notice of claim on the new record of title for the stratum estate in freehold for that unit; and
+- (e) cancel the existing record of title for the base land.
 
 (6) The merger has no effect on any easement or covenant to which the base land is subject or on any easement or covenant that is appurtenant to the base land.
 
@@ -3281,6 +3431,8 @@ Except as provided in [sections 30(5)(b)](#DLM2319248) and [68(3)](#DLM1160639),
 - Section 169(3): replaced, on 30 May 2017, by [section 40](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972173) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 169(4): replaced, on 30 May 2017, by [section 40](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972173) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 169(5): replaced, on 30 May 2017, by [section 40](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972173) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
+- Section 169(5)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 169(5)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 169(6): inserted, on 30 May 2017, by [section 40](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972173) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 - Section 169(7): inserted, on 30 May 2017, by [section 40](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972173) of the Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11).
 
@@ -3541,10 +3693,16 @@ The cancellation of a unit plan is effected when the Registrar has entered the c
 - (a) the following estates are merged and vested in the persons who were the owners of the units immediately before the cancellation in shares proportional to what was, at that time, their ownership interest:
   - (i) the fee simple estate, or (as the case may be) the estate as lessee or licensee, that was held by the subsidiary body corporate in that part of the principal unit that immediately before the cancellation comprised common property; and
   - (ii) the fee simple estate, or (as the case may be) the estate as lessee or licensee, in that part of the principal unit that immediately before the cancellation comprised units:
-- (b) except as provided in paragraph (c), an easement or covenant of a kind referred to in [section 62](#DLM1160628) continues and must be registered against the computer register of the principal unit:
+- (b) except as provided in paragraph (c), an easement or covenant of a kind referred to in [section 62](#DLM1160628) continues and must be registered against the record of title of the principal unit:
 - (c) every easement or covenant over any unit and every easement or covenant appurtenant to a unit is cancelled.
 
 (3) This section is subject to [section 182](#DLM2319288).
+
+<details><summary>Amendment history</summary>
+
+- Section 181(2)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM2319288"></a>
 
@@ -3601,9 +3759,16 @@ The cancellation of a unit plan is effected when the Registrar has entered the c
 - (a) as joint tenants, if the unit of which they were the owners immediately before the cancellation was then vested in them as joint tenants:
 - (b) as tenants in common in shares corresponding to the shares in which the unit of which they were the owners was vested in them immediately before the cancellation, if that unit was then vested in them as tenants in common.
 
-(3) If subsection (1) applies, the Registrar must create a computer register for the land in accordance with [section 180(2)](#DLM2319285) or [182](#DLM2319288).
+(3) If subsection (1) applies, the Registrar must create a record of title for the land in accordance with [section 180(2)](#DLM2319285) or [182](#DLM2319288).
 
-(4) If subsection (2) applies, the Registrar must create a computer register for the principal unit in accordance with [section 181](#DLM2319286) or [182](#DLM2319288).
+(4) If subsection (2) applies, the Registrar must create a record of title for the principal unit in accordance with [section 181](#DLM2319286) or [182](#DLM2319288).
+
+<details><summary>Amendment history</summary>
+
+- Section 184(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 184(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160809"></a>
 
@@ -3744,8 +3909,8 @@ For the purposes of [sections 177 to 189](#DLM1160803), an owner of a future dev
 (1) This Act applies, subject to this subpart, where an application to deposit a unit plan is contemplated in respect of an estate in land if—
 
 - (a) that estate is held by—
-  - (i) a registered proprietor that is a flat or office owning company within the meaning of [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952; or
-  - (ii) registered proprietors each of whom holds that estate with the other registered proprietors as tenant in common and also as the proprietor of a leasehold interest in part of the land under a lease made between all the registered proprietors at the date of the lease as lessors and the registered proprietor (or a person through whom the registered proprietor claims) as lessee; and
+  - (i) a registered owner that is a flat or office owning company to which [subpart 6](../2017/30-land-transfer-act-2017.md#DLM6731274) of Part 3 of the Land Transfer Act 2017 applies; or
+  - (ii) registered owners each of whom holds that estate with the other registered owners as tenant in common and also as the owner of a leasehold interest in part of the land under a lease made between all the registered owners at the date of the lease as lessors and the registered owner (or a person through whom the registered owner claims) as lessee; and
 - (b) the boundaries of the principal units (as they would be according to the unit plan if it were deposited) are exactly the same as the boundaries under—
   - (i) the licences granted in connection with the ownership by the flat or office owning company; or
   - (ii) the lease described in paragraph (a)(ii).
@@ -3756,9 +3921,17 @@ For the purposes of [sections 177 to 189](#DLM1160803), an owner of a future dev
 
 **member**, in relation to a company incorporated under [Part 2](../1993/105-companies-act-1993.md#DLM320106) of the Companies Act 1993, means a shareholder as defined in [section 96](../1993/105-companies-act-1993.md#DLM320461) of that Act and, in relation to any other company, means a member of, or shareholder in, the company
 
-**owners** means a group of registered proprietors to whom subsection (1)(a)(ii) applies.
+**owners** means a group of registered owners to whom subsection (1)(a)(ii) applies.
 
 1972 No 15 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 191(1)(a)(i): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 191(1)(a)(ii): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 191(2) **owners**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160827"></a>
 
@@ -3809,11 +3982,18 @@ A resolution by 75% of the members of an existing company or the owners to subdi
 - (b) a list of the persons on whom notice has been served, together with advice of delivery or other evidence of proper service of the notice on all interested parties as the Registrar may require; and
 - (c) a description of the land intended to be included in the scheme sufficient for the Registrar to identify it in the Registrar’s records.
 
-(3) The notice must state that it is the intention of at least 75% of the members of the company or the owners or the High Court has made an order under [section 193](#DLM1160828) that all necessary steps be taken by the members of the company or the owners to subdivide the whole of its or their land in accordance with this Act unless, not later than 1 month after the date on which the notice is given to the Registrar, a caveat in the prescribed form is lodged, by any person claiming an estate or interest in the land or shares, with the Registrar under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) forbidding the subdivision.
+(3) The notice must state that it is the intention of at least 75% of the members of the company or the owners or the High Court has made an order under [section 193](#DLM1160828) that all necessary steps be taken by the members of the company or the owners to subdivide the whole of its or their land in accordance with this Act unless, not later than 1 month after the date on which the notice is given to the Registrar, a caveat in the prescribed form is lodged, by any person claiming an estate or interest in the land or shares, with the Registrar under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) forbidding the subdivision.
 
-(4) On receipt by the Registrar of notice of the resolution or order under this section, the Registrar must make an entry on each computer register in respect of the land concerned to the effect that the company or the owners have advertised an intention to subdivide the land in accordance with this Act.
+(4) On receipt by the Registrar of notice of the resolution or order under this section, the Registrar must make an entry on each record of title in respect of the land concerned to the effect that the company or the owners have advertised an intention to subdivide the land in accordance with this Act.
 
 1972 No 15 [s 60(1)–(3), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 195(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 195(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160831"></a>
 
@@ -3853,11 +4033,18 @@ A resolution by 75% of the members of an existing company or the owners to subdi
 
 #### 198 Mortgages and charges to be discharged before deposit of unit plan
 
-(1) No unit plan may be deposited under this subpart while the land to which it relates or any part of that land is subject to any mortgage or charge unless the mortgage or charge relates to no land shown on the plan other than a proposed unit or units in respect of which (under [section 43(2)](#DLM1160606)) the Registrar has been requested at the time when the plan is deposited to create a separate computer register.
+(1) No unit plan may be deposited under this subpart while the land to which it relates or any part of that land is subject to any mortgage or charge unless the mortgage or charge relates to no land shown on the plan other than a proposed unit or units in respect of which (under [section 43(2)](#DLM1160606)) the Registrar has been requested at the time when the plan is deposited to create a separate record of title.
 
-(2) If a unit plan is deposited in accordance with subsection (1) while there is a mortgage or charge over the unit or units for which (under [section 43(2)](#DLM1160606)) the Registrar is requested to create a separate computer register, the deposit of the plan and the creation of the computer register does not affect the mortgage or charge; and if, on the creation of the separate computer register, the stratum estate in the unit or units is subject to the mortgage or charge, then the mortgage or charge must be notified on the computer register in a manner so as to preserve its priority.
+(2) If a unit plan is deposited in accordance with subsection (1) while there is a mortgage or charge over the unit or units for which (under [section 43(2)](#DLM1160606)) the Registrar is requested to create a separate record of title, the deposit of the plan and the creation of the record of title does not affect the mortgage or charge; and if, on the creation of the separate record of title, the stratum estate in the unit or units is subject to the mortgage or charge, then the mortgage or charge must be notified on the record of title in a manner so as to preserve its priority.
 
 1972 No 15 [s 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 198(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 198(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160834"></a>
 
@@ -3870,8 +4057,8 @@ A resolution by 75% of the members of an existing company or the owners to subdi
 (3) On the deposit, whether by a company or by the owners, of a unit plan in accordance with this subpart,—
 
 - (a) every certificate relating to shares in the company, and every copy of every registered or unregistered lease or licence granted by the company to one of its members or granted by the owners to one of them, is of no further effect:
-- (b) except as otherwise provided in this section, all property, rights, powers, claims, and remedies belonging to the company, or to the owners as registered proprietors of the base land, immediately before the deposit of the plan, vests in the proprietors in accordance with this Act:
-- (c) all existing liabilities of the company (except liability to its members in respect of share capital), or of the proprietors as registered proprietors of the base land, whether certain or contingent, must be transferred to and be borne by the body corporate:
+- (b) except as otherwise provided in this section, all property, rights, powers, claims, and remedies belonging to the company, or to the owners as registered owners of the base land, immediately before the deposit of the plan, vests in the registered owners in accordance with this Act:
+- (c) all existing liabilities of the company (except liability to its members in respect of share capital), or of the owners as registered owners of the base land, whether certain or contingent, must be transferred to and be borne by the body corporate:
 - (d) except so far as they are altered or modified expressly or by necessary implication by reason of the deposit of the unit plan under this Act, the rights, interests, duties, obligations, and liabilities of the members of the company existing in relation to the company immediately before its dissolution continue in existence in relation to the body corporate and must not be otherwise affected or abated by the dissolution:
 - (e) all acts, matters, and things of a continuing nature made, done, or commenced by or on behalf of the company and immediately before its dissolution of any force or effect or capable of acquiring any force or effect are deemed to have been done or commenced by or on behalf of the body corporate:
 - (f) any reference to the company in any document or instrument must, if not inconsistent with the context or subject-matter, be read as a reference to the body corporate.
@@ -3880,22 +4067,40 @@ A resolution by 75% of the members of an existing company or the owners to subdi
 
 1972 No 15 [s 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 199(3)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 199(3)(c): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
 <a id="DLM1160835"></a>
 
-#### 200 Creation of computer register in respect of units
+#### 200 Creation of record of title in respect of units
 
 (1) On the deposit of the unit plan, the Registrar must—
 
-- (a) cancel the computer register to the base land; and
-- (b) create a computer register for the stratum estate to which the person who will be the owner of each principal unit is entitled in that unit and any accessory unit.
+- (a) cancel the record of title to the base land; and
+- (b) create a record of title for the stratum estate to which the person who will be the owner of each principal unit is entitled in that unit and any accessory unit.
 
-(2) Every computer register created under subsection (1) is deemed to be a computer register created under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and, subject to the provisions of this Act, the provisions of that Act apply accordingly.
+(2) Every record of title created under subsection (1) is deemed to be a record of title created under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) and, subject to the provisions of this Act, the provisions of that Act apply accordingly.
 
-(3) If the computer register created under subsection (1) relates to a unit in respect of which there was, before the plan was deposited, a registered lease or licence, the provisions of [section 117(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 apply to the computer register for that unit as if it were a lease in substitution for a previously registered lease.
+(3) If the record of title created under subsection (1) relates to a unit in respect of which there was, before the plan was deposited, a registered lease or licence, the provisions of [section 95(3) to (5)](../2017/30-land-transfer-act-2017.md#DLM6731236) of the Land Transfer Act 2017 apply to the record of title for that unit as if it were a lease in substitution for a previously registered lease.
 
-(4) The provisions of [section 7(2) and (3)](../1964/45-joint-family-homes-act-1964.md#DLM353020) of the Joint Family Homes Act 1964 apply in every case where a computer register is created under subsection (1) in respect of a unit that was settled as a joint family home immediately before the deposit of the new unit plan relating to that unit.
+(4) The provisions of [section 7(2) and (3)](../1964/45-joint-family-homes-act-1964.md#DLM353020) of the Joint Family Homes Act 1964 apply in every case where a record of title is created under subsection (1) in respect of a unit that was settled as a joint family home immediately before the deposit of the new unit plan relating to that unit.
 
 1972 No 15 [s 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 200 heading: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 200(1)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 200(1)(b): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 200(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 200(3): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 200(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160836"></a>
 
@@ -4192,7 +4397,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (j) prescribing requirements of a long-term maintenance plan and matters to be included in that plan:
 - (k) prescribing the form and content of disclosure statements required under this Act:
 - (l) prescribing the form and content of certificates:
-- (m) prescribing for matters relating to the computer register and requirements for depositing unit plans and amendments to unit plans with the Registrar:
+- (m) prescribing for matters relating to the register and requirements for depositing unit plans and amendments to unit plans with the Registrar:
 - (n) imposing fees and charges for anything authorised by this Act:
 - (o) prescribing the rate of interest payable on money owing to a body corporate:
 - (p) regulating the practice and conduct of business under this Act:
@@ -4200,6 +4405,12 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (r) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
 1972 No 15 [s 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 217(m): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
 
 <a id="DLM1160857"></a>
 
@@ -4357,7 +4568,7 @@ Except as provided in this subpart, nothing limits the application of the [Inter
 
 OIC (SR 2011/121) 2011-06-20
 
-[Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) [Ngai Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529) [Auckland City Council (Newmarket Land Vesting) Act 1998](../../local/1998/1-auckland-city-council-newmarket-land-vesting-act-1998.md#DLM84220) [Anglican Church Trusts Act 1981](../../private/1981/5-anglican-church-trusts-act-1981.md#DLM110087) [Anglican (Diocese of Christchurch) Church Property Trust Act 2003](../../private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md#DLM121654)
+[Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) [Ngāi Tahu Claims Settlement Act 1998](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM429089) [Property Law Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529) [Auckland City Council (Newmarket Land Vesting) Act 1998](../../local/1998/1-auckland-city-council-newmarket-land-vesting-act-1998.md#DLM84220) [Anglican Church Trusts Act 1981](../../private/1981/5-anglican-church-trusts-act-1981.md#DLM110087) [Anglican (Diocese of Christchurch) Church Property Trust Act 2003](../../private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md#DLM121654)
 
 Compiler for Weathertight Home Resolution Services Act 2006 — see section 220 for application dates. I have worked out that 15 months after this Act comes into force is 1 October 2012.
 
@@ -4817,6 +5028,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Regulatory Systems (Building and Housing) Amendment Act 2017 (2017 No 11): [Part 2](../2017/11-regulatory-systems-building-and-housing-amendment-act-2017.md#DLM6972119)
 
