@@ -10,9 +10,9 @@ gazetted: "2003-05-29"
 
 # Land Information New Zealand (Fees and Charges) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/124/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 12 November 2018
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by Land Information New Zealand.
 
-Pursuant to [section 48](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142499) of the Cadastral Survey Act 2002, [section 184A](../../../act/public/1948/64-land-act-1948.md#DLM253250) of the Land Act 1948, and [section 235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 48](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142499) of the [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM141994), [section 184A](../../../act/public/1948/64-land-act-1948.md#DLM253250) of the [Land Act 1948](../../../act/public/1948/64-land-act-1948.md#DLM250585), and [section 235](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -64,11 +64,11 @@ In these regulations, unless the context otherwise requires,—
 - (a) searching of the register, cadastral survey data (including digitally mapped survey data), and supporting documents; and
 - (b) use of an electronic workspace facility
 
-**electronic workspace facility** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
+**electronic workspace facility** has the same meaning as in [section 5(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017
 
 **licence** means a licence issued to an authorised user to use computer software for the purpose of the licence
 
-**register** has the same meaning as in the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+**register** has the same meaning as in [section 5(1)](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731040) of the Land Transfer Act 2017
 
 **search licence** means a licence issued to permit searching of the register, cadastral survey data (other than digitally mapped survey data), and supporting documents
 
@@ -82,6 +82,8 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **Commissioner**: inserted, on 11 September 2009, by [regulation 4](../2009/218-land-information-new-zealand-fees-and-charges-amendment-regulations-2009.md#DLM2259121) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2009 (SR 2009/218).
+- Regulation 3 **electronic workspace facility**: replaced, on 12 November 2018, by [regulation 4(1)](../2018/194-land-information-new-zealand-fees-and-charges-amendment-regulations-2018.md#LMS89176) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2018 (LI 2018/194).
+- Regulation 3 **register**: replaced, on 12 November 2018, by [regulation 4(2)](../2018/194-land-information-new-zealand-fees-and-charges-amendment-regulations-2018.md#LMS89176) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2018 (LI 2018/194).
 
 </details>
 
@@ -285,7 +287,7 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 |  | - (f) a recreation permit under [section 66A](../../../act/public/1948/64-land-act-1948.md#DLM251772) | 112.50 |
 |  | - (g) a consent under [section 89](../../../act/public/1948/64-land-act-1948.md#DLM252142) | 112.50 |
 |  | for all services supplied by the department in the exercise of its functions under the Act in respect of— |  |
-|  | - (h) a certificate under [section 116](../../../act/public/1948/64-land-act-1948.md#DLM252417) for the issue of a certificate of title under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) | 300.00 |
+|  | - (h) a certificate under [section 116](../../../act/public/1948/64-land-act-1948.md#DLM252417) for the issue of a record of title under the [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731002) | 300.00 |
 | 2 | [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md#DLM415531)— |  |
 |  | for all services supplied by the department in the exercise of its functions under the Act in respect of— |  |
 |  | - (a) a notice under [section 323(1)](../../../act/public/1974/66-local-government-act-1974.md#DLM420409) and a *Gazette* notice under section 323(2) | 340.00 |
@@ -325,11 +327,18 @@ The Land Information New Zealand (Fees and Charges) Regulations 2002 (SR 2002/21
 |  | - (x) a caveat to protect an interest, or the withdrawal of the caveat, or the caveator's consent to dealings with land subject to the caveat | 330.00 |
 |  | - (y) an agreement to pay compensation to the owner of land acquired, taken, injuriously affected, or damaged | 480.00 |
 |  | - (z) an agreement that compensation to the owner of land to be acquired, taken, injuriously affected, or damaged, be paid to the owner before the land is acquired, taken, injuriously affected, or damaged | 480.00 |
-|  | - (za) a memorandum of transfer of land | 310.00 |
+|  | - (za) a transfer instrument for land | 310.00 |
 | 5 | [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)— |  |
 |  | for all services supplied by the department in the exercise of its functions under the Act in respect of an application under [section 134(3)(c)(ii)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) or [151(1)(a)](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291541) | 350.00 |
 | 6 | [Waikato Raupatu Claims Settlement Act 1995](../../../act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892)— |  |
 |  | for all services supplied by the department in the exercise of its functions under the Act in respect of a certificate issued by the Director-General under [section 13(2)](../../../act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370564) or (4) or [14(3)](../../../act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370565) | 300.00 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 6 item 1(h): amended, on 12 November 2018, by [regulation 5(1)](../2018/194-land-information-new-zealand-fees-and-charges-amendment-regulations-2018.md#LMS89177) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2018 (LI 2018/194).
+- Schedule Part 6 item 4(za): amended, on 12 November 2018, by [regulation 5(2)](../2018/194-land-information-new-zealand-fees-and-charges-amendment-regulations-2018.md#LMS89177) of the Land Information New Zealand (Fees and Charges) Amendment Regulations 2018 (LI 2018/194).
+
+</details>
 
 <a id="DLM191898"></a>
 
@@ -381,6 +390,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Information New Zealand (Fees and Charges) Amendment Regulations 2018](../2018/194-land-information-new-zealand-fees-and-charges-amendment-regulations-2018.md#LMS89163) (LI 2018/194)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
