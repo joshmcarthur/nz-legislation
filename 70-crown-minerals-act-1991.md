@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 13 November 2018
 
 **Assent:** 22 July 1991
 
@@ -270,6 +270,8 @@ to the extent that it does not involve any activity that results in impacts of g
 
 **offshore** means anywhere that is the seaward side of the mean high-water mark
 
+**onshore Taranaki region** means the Taranaki Region as constituted by clause 4 of the Local Government (Taranaki Region) Reorganisation Order 1989, but excludes any part of that region that is offshore
+
 **owner** means—
 
 - (a) in relation to Crown land, the appropriate Minister within the meaning of subsection (2); and
@@ -439,6 +441,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **occupier** paragraph (a): amended, on 21 August 2003, by [section 3](../2003/45-crown-minerals-amendment-act-2003.md#DLM201721) of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 2(1) **occupier** paragraph (b): amended, on 24 May 2013, by [section 9(10)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **offshore**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) **onshore Taranaki region**: inserted, on 13 November 2018, by [section 4](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90467) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
 - Section 2(1) **owner** paragraph (b): amended, on 28 September 1993, by section 2(2)(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **participating interest**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **permit holder**: replaced, on 24 May 2013, by [section 9(11)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -972,11 +975,19 @@ The Minister must—
 
 #### 23A Application for permits
 
-Any person or persons may apply to the chief executive for a permit in respect of a mineral in land, whether or not there is a minerals programme for the mineral.
+(1) Any person or persons may apply to the chief executive for a permit in respect of a mineral in land, whether or not there is a minerals programme for the mineral.
+
+(2) However,—
+
+- (a) a person may not apply under this section for an exploration permit for petroleum (but *see* [section 24(1) and (5A)](#DLM246327)):
+- (b) a person may apply under this section for a prospecting permit for petroleum, or a mining permit for petroleum, in respect of any land in the onshore Taranaki region only:
+- (c) the chief executive must not accept an application for a permit for petroleum in respect of any land outside the onshore Taranaki region:
+- (d) this subsection applies despite anything to the contrary in this Act (including [sections 1A](#DLM5222604), [25(1)(b)(i)](#DLM246328), and [32](#DLM246341)).
 
 <details><summary>Amendment history</summary>
 
 - Section 23A: inserted, on 24 May 2013, by [section 19](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081532) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 23A(2): inserted, on 13 November 2018, by [section 5](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90468) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
 
 </details>
 
@@ -1003,6 +1014,13 @@ Any person or persons may apply to the chief executive for a permit in respect o
 
 (5) The Minister may decline to grant any permit pursuant to a tender.
 
+(5A) The following provisions apply to offers of permits for petroleum under subsection (1):
+
+- (a) an offer may be made in respect of any land in the onshore Taranaki region only:
+- (b) the Minister must not accept a tender for a permit for petroleum in respect of any land outside the onshore Taranaki region:
+- (c) a person may submit a tender for a permit for petroleum only in accordance with an offer (if any) made in accordance with this section:
+- (d) this subsection applies despite anything to the contrary in this Act (including section 1A).
+
 (6) A permit granted pursuant to a tender shall be subject to the relevant conditions specified in the notice, unless otherwise agreed with the applicant.
 
 <details><summary>Amendment history</summary>
@@ -1011,6 +1029,7 @@ Any person or persons may apply to the chief executive for a permit in respect o
 - Section 24(2)(ca): inserted, on 24 May 2013, by [section 20A(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5218700) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(2)(cb): inserted, on 24 May 2013, by [section 20A(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5218700) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 24(4A): inserted, on 24 May 2013, by [section 20A(2)](../2013/14-crown-minerals-amendment-act-2013.md#DLM5218700) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 24(5A): inserted, on 13 November 2018, by [section 6](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90469) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
 
 </details>
 
@@ -1030,6 +1049,8 @@ Any person or persons may apply to the chief executive for a permit in respect o
   - (iii) if the mineral occurs in a particular state, place, phase, or stratum.
 
 (2) However, the Minister is not obliged to grant a permit to any person or persons unless expressly required to do so under [section 32](#DLM246341).
+
+(2A) The Minister must not grant a permit for petroleum in respect of any land outside the onshore Taranaki region (despite anything to the contrary in this Act (including [section 1A](#DLM5222604))).
 
 (3) Each permit granted by the Minister must specify—
 
@@ -1052,6 +1073,7 @@ Any person or persons may apply to the chief executive for a permit in respect o
 <details><summary>Amendment history</summary>
 
 - Section 25: replaced, on 24 May 2013, by [section 21](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756207) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 25(2A): inserted, on 13 November 2018, by [section 7](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS106965) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
 
 </details>
 
@@ -1610,6 +1632,8 @@ The Minister may—
 - (c) change the minerals to which the permit relates:
 - (d) extend the duration of the permit.
 
+(2A) However, the land to which a permit for petroleum relates cannot be extended to include any land outside the onshore Taranaki region.
+
 (3) An application under subsection (1)(b) to extend the duration of an exploration permit for petroleum may only be made as provided by [section 35A](#DLM5228925).
 
 (4) An application under subsection (1)(b) to extend the duration of a mining permit in accordance with this section, or to extend the duration of an exploration permit under [section 35A](#DLM5228925), must be received by the Minister not later than 6 months before the expiry of the permit.
@@ -1652,6 +1676,7 @@ and any such extension shall be only for such period as the Minister considers r
 
 - Section 36(1): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(2): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 36(2A): inserted, on 13 November 2018, by [section 8](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90470) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
 - Section 36(3): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(4): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 36(4A): replaced, on 24 May 2013, by [section 29(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756229) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -2208,6 +2233,27 @@ No right reserved to the Crown, by virtue of any enactment, to enter any land fo
 <details><summary>Amendment history</summary>
 
 - Section 50(2): added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+</details>
+
+<a id="LMS134373"></a>
+
+#### 50A Restricted access to Taranaki conservation land
+
+(1) No permit holder (or employee, agent, or contractor of a permit holder) may enter Taranaki conservation land for a purpose in connection with a permit for petroleum other than as set out in [sections 49](#DLM246396) and [50](#DLM246397) (carrying out a minimum impact activity).
+
+(2) Subsection (1) applies despite anything to the contrary in this Act (including [sections 1A](#DLM5222604) and [53 to 80](#DLM246703)).
+
+(3) However, this section does not prevent prospecting, exploration, or mining carried out below the surface of Taranaki conservation land in accordance with [section 57](#DLM246710).
+
+(4) In this section, **Taranaki conservation land** means land in the onshore Taranaki region that is held or managed—
+
+- (a) under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609); or
+- (b) under an Act listed in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 50A: inserted, on 13 November 2018, by [section 9](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90473) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
 
 </details>
 
@@ -4994,6 +5040,107 @@ are exercisable or performable by the chief executive, and the provisions of the
 - (a) on the date of the commencement of the Amendment Act; and
 - (b) under and compliant with new [section 28A](#DLM5227549).
 
+<a id="LMS134529"></a>
+
+## Part 2 Provisions relating to Crown Minerals (Petroleum) Amendment Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 13 November 2018, by [section 10](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90475) of the Crown Minerals (Petroleum) Amendment Act 2018 (2018 No 49).
+
+</details>
+
+<a id="LMS134531"></a>
+
+#### 22 Interpretation
+
+In [Part 2](#DLM247305) of this schedule,—
+
+**Amendment Act** means the [Crown Minerals (Petroleum) Amendment Act 2018](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90454)
+
+**application** means—
+
+- (a) an application for a permit for petroleum lodged by a person under [section 23A](#DLM5227519):
+- (b) a tender for a permit for petroleum submitted in response to a public tender process under [section 24](#DLM246327)
+
+**existing permit** means a permit for petroleum that exists immediately before the commencement of the Amendment Act.
+
+<a id="LMS134549"></a>
+
+### Subpart 1 Existing permits, subsequent permits, and existing applications for permits for petroleum
+
+<a id="LMS134556"></a>
+
+#### 23 Existing permits unaffected
+
+(1) This Act (including [sections 32](#DLM246341), [36](#DLM246348), [39](#DLM246358), and [40](#DLM246361)) continues to apply to existing permits as if the Amendment Act had not been enacted.
+
+(2) Existing permits (including any conditions to which the permits are subject immediately before the commencement of the Amendment Act) continue to have effect according to their terms (unless and until those conditions are amended, or those terms are changed, in accordance with this Act as if the Amendment Act had not been enacted).
+
+<a id="LMS134557"></a>
+
+#### 24 Applications for subsequent permits unaffected
+
+(1) This Act (including [sections 23A](#DLM5227519), [25](#DLM246328), and [32](#DLM246341)) applies to the following applications for a subsequent permit as if the Amendment Act had not been enacted:
+
+- (a) an application for a subsequent permit for petroleum in exchange for an existing permit:
+- (b) an application for a subsequent permit for petroleum in exchange for a subsequent permit referred to in paragraph (a).
+
+(2) Subclause (1) applies to applications for a subsequent permit lodged before or after the commencement of the Amendment Act.
+
+(3) [Clause 26](#LMS134560) does not apply to those applications.
+
+<a id="LMS134558"></a>
+
+#### 25 Subsequent permits unaffected
+
+(1) This Act (including [sections 32](#DLM246341), [36](#DLM246348), [39](#DLM246358), and [40](#DLM246361)) applies to the following subsequent permits as if the Amendment Act had not been enacted:
+
+- (a) a subsequent permit for petroleum that is granted in exchange for an existing permit:
+- (b) a subsequent permit for petroleum that is granted in exchange for a subsequent permit referred to in paragraph (a).
+
+(2) Subclause (1) applies to subsequent permits granted before or after the commencement of the Amendment Act.
+
+<a id="LMS134560"></a>
+
+#### 26 Existing applications for permits for petroleum determined in accordance with Act as amended
+
+(1) Any application that was lodged or submitted, but not determined, before the commencement of the Amendment Act—
+
+- (a) is treated as having been withdrawn; and
+- (b) is treated as having been re-lodged or re-submitted (but only if, and to the extent that, the application is in respect of land in the onshore Taranaki region) immediately after the commencement of the Amendment Act; and
+- (c) must be determined in accordance with this Act as in force immediately after the commencement of the Amendment Act.
+
+(2) Subclause (1) applies despite anything to the contrary in this Act.
+
+<a id="LMS134606"></a>
+
+### Subpart 2 Other matters unaffected
+
+<a id="LMS134607"></a>
+
+#### 27 Existing privileges unaffected
+
+(1) The Amendment Act does not affect existing privileges (*see* [section 2](#DLM242543)).
+
+(2) This Act continues to have effect for the purpose of subclause (1) as if it had not been amended by the Amendment Act.
+
+<a id="LMS134608"></a>
+
+#### 28 Specified proceedings unaffected
+
+The proceedings in the High Court between Greymouth Gas Turangi Limited and the Minister of Energy and Resources (CIV 2018-485-237) may be continued, heard, and determined, or settled, as if the Amendment Act (other than this clause) had not been enacted.
+
+<a id="LMS134609"></a>
+
+### Subpart 3 Changes to minerals programme
+
+<a id="LMS134610"></a>
+
+#### 29 Changes to minerals programme
+
+Nothing in [sections 17](#DLM246319) and [18](#DLM246320) applies to a change to a minerals programme if the change inserts information into the programme to explain the effect of the amendments made to this Act by the Amendment Act.
+
 <a id="DLM247369"></a>
 
 ## Schedule 2 Regulations revoked
@@ -5263,6 +5410,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Crown Minerals (Petroleum) Amendment Act 2018](../2018/49-crown-minerals-petroleum-amendment-act-2018.md#LMS90454) (2018 No 49)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
