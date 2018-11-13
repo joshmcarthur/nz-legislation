@@ -9,7 +9,7 @@ assent: "2018-11-13"
 
 # Tribunals Powers and Procedures Legislation Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/51/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/51/en/2018-11-13B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 13 November 2018
 
@@ -27,7 +27,7 @@ This Act is the Tribunals Powers and Procedures Legislation Act 2018.
 
 #### 2 Commencement
 
-(1) [Sections 6](#DLM7374141), [7](#DLM7374142), [11](#DLM7374149), [20](#DLM7374163), [28(2)](#DLM7374213), [24(7), (12), and (18)](#LMS34624), [27](#DLM7374211), [32](#DLM7374219), [33(1)](#DLM7374221), [35 to 39](#DLM7374223), [40(2) to (5)](#DLM7374228), [41](#DLM7374229), [44](#DLM7374235), [45](#DLM7374236), [47](#DLM7374238), [52 to 55](#DLM7374244), [56](#DLM7374248), [57](#DLM7374249), [62](#DLM7374254), [70](#DLM7374271), [77](#DLM7374287), [89(6)](#DLM7374297), [95](#DLM7374303), [106(2) and (6)](#DLM7374313), [109](#DLM7374321), [114(5) and (11)](#DLM7374331), [119](#DLM7374347), [121(5)](#DLM7374350), [125](#DLM7374357), [128](#LMS35577), [135(4)](#DLM7374373), [138](#DLM7374381), [140](#DLM7374386), [149](#DLM7374401), [152(6)](#DLM7374407), [171(2), (4), (9), and (13)](#DLM7374436), [178](#DLM7374460), [181(1)](#DLM7374478), [182(1)](#DLM7374479), [183(1)](#DLM7374480), [187(2)](#DLM7374484), [188](#DLM7374485), [191(1)](#DLM7374487), [195(2)](#DLM7374490), [197 to 199](#DLM7374492), [204(2)](#DLM7374502), [206](#DLM7374504), [207(2)](#DLM7374505), [208](#DLM7374506), [209(2)](#DLM7374507), [219](#DLM7374518), [233(2)](#DLM7374537), [243](#DLM7374547), [248](#DLM7374554), [254(6)](#DLM7374566), [258](#DLM7374574), [262](#LMS104677), [266](#DLM7374583), [272](#DLM7374597), [273](#DLM7374598), [276(1) and (4)](#DLM7374610), [277](#DLM7374611), [279 to 283](#DLM7374614), [288](#DLM7374621), [289](#DLM7374623), [299](#DLM7374640), [307(2)](#LMS104707), [309(10)](#LMS104717), [321](#DLM7374693), [324](#DLM7374700), [325](#DLM7374701), [328](#DLM7374706), [332](#DLM7374711), [337(4)](#DLM7374720), [340(1)](#DLM7374725), 340(2), and 340(3) come into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates for different purposes.
+(1) [Sections 6](#DLM7374141), [7](#DLM7374142), [11](#DLM7374149), [20](#DLM7374163), [24(7), (12), and (18)](#LMS34624), [27](#DLM7374211), [32](#DLM7374219), [33(1)](#DLM7374221), [35 to 39](#DLM7374223), [40(2) to (5)](#DLM7374228), [41](#DLM7374229), [44](#DLM7374235), [45](#DLM7374236), [47](#DLM7374238), [52 to 55](#DLM7374244), [56](#DLM7374248), [57](#DLM7374249), [62](#DLM7374254), [70](#DLM7374271), [77](#DLM7374287), [89(6)](#DLM7374297), [95](#DLM7374303), [106(2) and (6)](#DLM7374313), [109](#DLM7374321), [114(5) and (11)](#DLM7374331), [119](#DLM7374347), [121(5)](#DLM7374350), [125](#DLM7374357), [128](#LMS35577), [135(4)](#DLM7374373), [138](#DLM7374381), [140](#DLM7374386), [149](#DLM7374401), [152(6)](#DLM7374407), [171(2), (4), (9), and (13)](#DLM7374436), [178](#DLM7374460), [181(1)](#DLM7374478), [182(1)](#DLM7374479), [183(1)](#DLM7374480), [187(2)](#DLM7374484), [188](#DLM7374485), [191(1)](#DLM7374487), [195(2)](#DLM7374490), [197 to 199](#DLM7374492), [204(2)](#DLM7374502), [206](#DLM7374504), [207(2)](#DLM7374505), [208](#DLM7374506), [209(2)](#DLM7374507), [219](#DLM7374518), [233(2)](#DLM7374537), [243](#DLM7374547), [248](#DLM7374554), [254(6)](#DLM7374566), [258](#DLM7374574), [262](#LMS104677), [266](#DLM7374583), [272](#DLM7374597), [273](#DLM7374598), [276(1) and (4)](#DLM7374610), [277](#DLM7374611), [279 to 283](#DLM7374614), [288](#DLM7374621), [289](#DLM7374623), [299](#DLM7374640), [307(2)](#LMS104707), [309(10)](#LMS104717), [321](#DLM7374693), [324](#DLM7374700), [325](#DLM7374701), [328](#DLM7374706), [332](#DLM7374711), [337(4)](#DLM7374720), [340(1)](#DLM7374725), 340(2), and 340(3) come into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates for different purposes.
 
 (2) Any provision specified in subsection (1) that has not earlier been brought into force comes into force on 1 July 2020.
 
@@ -270,7 +270,7 @@ After [section 224](../1994/143-copyright-act-1994.md#DLM346895), insert:
 
 #### 20 New sections 224B and 224C inserted
 
-After section 224A, insert:
+After [section 224A](../1994/143-copyright-act-1994.md#LMS135927), insert:
 
 > #### 224B Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -1073,7 +1073,7 @@ After [section 306](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 #### 70 New sections 306AB and 306AC inserted
 
-After section 306AA, insert:
+After [section 306AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
 > #### 306AB Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -2049,7 +2049,7 @@ After [section 215](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366765), i
 
 #### 125 New section 215B inserted (Online publication of information about procedures, time frames, and progress of decisions)
 
-After section 215A, insert:
+After [section 215A](../2006/1-lawyers-and-conveyancers-act-2006.md#LMS138285), insert:
 
 > #### 215B Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -2328,7 +2328,7 @@ After [section 57](../2011/4-legal-services-act-2011.md#DLM3142884), insert:
 
 #### 140 New section 57B inserted (Online publication of information about procedures, time frames, and progress of decisions)
 
-After section 57A, insert:
+After [section 57A](../2011/4-legal-services-act-2011.md#LMS136806), insert:
 
 > #### 57B Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -2423,7 +2423,7 @@ After [section 87B](../2011/4-legal-services-act-2011.md#DLM5588936), insert:
 
 #### 148 New section 87D and cross-heading inserted
 
-After section 87C, insert:
+After [section 87C](../2011/4-legal-services-act-2011.md#LMS137116), insert:
 
 > ### Practice notes, procedural information, and publication of decisions
 >
@@ -2437,7 +2437,7 @@ After section 87C, insert:
 
 #### 149 New sections 87E and 87F inserted
 
-After section 87D, insert:
+After [section 87D](../2011/4-legal-services-act-2011.md#LMS137154), insert:
 
 > #### 87E Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -2971,7 +2971,7 @@ After [section 60](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351498
 
 #### 178 New section 60B inserted (Online publication of information about procedures, time frames, and progress of decisions)
 
-After section 60A, insert:
+After [section 60A](../2005/74-prisoners-and-victims-claims-act-2005.md#LMS137494), insert:
 
 > #### 60B Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -2996,6 +2996,12 @@ This subpart amends the [Private Security Personnel and Private Investigators Ac
 [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400)
 
 refer s 2(4)
+
+OIC LI 2019/59 2019-05-01
+
+[Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400)
+
+Sections 181(1), 182(1), 183(1), 188, 191(1), 195(2) as per cl 2 of LI 2019/59
 
 2020-07-01
 
@@ -3471,7 +3477,7 @@ After [section 96](../2010/115-private-security-personnel-and-private-investigat
 
 #### 219 New sections 96B and 96C inserted
 
-After section 96A, insert:
+After [section 96A](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#LMS137549), insert:
 
 > #### 96B Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -3811,7 +3817,7 @@ After [section 115](../2008/66-real-estate-agents-act-2008.md#DLM1152101), inser
 
 #### 248 New section 115B inserted (Online publication of information about procedures, time frames, and progress of decisions)
 
-After section 115A, insert:
+After [section 115A](../2008/66-real-estate-agents-act-2008.md#LMS138481), insert:
 
 > #### 115B Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -4626,7 +4632,7 @@ After [section 77](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM
 
 #### 299 New sections 77B and 77C inserted
 
-After section 77A, insert:
+After [section 77A](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#LMS138532), insert:
 
 > #### 77B Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -5040,7 +5046,7 @@ After [section 25](../1994/165-taxation-review-authorities-act-1994.md#DLM348321
 
 #### 321 New section 25C inserted (Online publication of information about procedures, time frames, and progress of decisions)
 
-After section 25C, insert:
+After [section 25B](../1994/165-taxation-review-authorities-act-1994.md#LMS138609), insert:
 
 > #### 25C Online publication of information about procedures, time frames, and progress of decisions
 >
@@ -5320,9 +5326,13 @@ refer s 2(4)
 
 2020-07-01
 
-[Private Security Personnel and Private Investigators (Forms) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052) [Contract and Commercial Law Act 2017](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844000) [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806) [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) [Copyright (Infringing File Sharing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md#DLM3886622) [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030) [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md#DLM128837) [Human Rights Regulations 1993](../../../secondary-legislation/pco-drafted/1993/394-human-rights-regulations-1993.md#DLM184860) [Human Rights Review Tribunal Regulations 2002](../../../secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md#DLM110811) [Immigration and Protection Tribunal Regulations 2010](../../../secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md#DLM3250400) [Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md#DLM1386400) [Lawyers and Conveyancers Act (Legal Complaints Review Officer) Form and Fee Regulations 2008](../../../secondary-legislation/pco-drafted/2008/185-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md#DLM1376380) [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md#DLM224861) [Real Estate Agents (Complaints and Discipline) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md#DLM2375500) [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md#DLM5736955) [Secondhand Dealers and Pawnbrokers Regulations 2005](../../../secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md#DLM312485) [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md#DLM271855)
+[Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052) [Contract and Commercial Law Act 2017](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844000) [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) [Fencing Act 1978](../1978/50-fencing-act-1978.md#DLM21806) [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) [Copyright (Infringing File Sharing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/252-copyright-infringing-file-sharing-regulations-2011.md#DLM3886622) [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030) [Disputes Tribunal Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md#DLM128837) [Human Rights Regulations 1993](../../../secondary-legislation/pco-drafted/1993/394-human-rights-regulations-1993.md#DLM184860) [Human Rights Review Tribunal Regulations 2002](../../../secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md#DLM110811) [Immigration and Protection Tribunal Regulations 2010](../../../secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md#DLM3250400) [Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md#DLM1386400) [Lawyers and Conveyancers Act (Legal Complaints Review Officer) Form and Fee Regulations 2008](../../../secondary-legislation/pco-drafted/2008/185-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md#DLM1376380) [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md#DLM224861) [Real Estate Agents (Complaints and Discipline) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md#DLM2375500) [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md#DLM5736955) [Secondhand Dealers and Pawnbrokers Regulations 2005](../../../secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md#DLM312485) [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md#DLM271855)
 
 if all or any brought into force by OIC then date above requires change. refer s 2(1), (2)
+
+OIC LI 2019/59 2019-05-01
+
+[Private Security Personnel and Private Investigators (Forms) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md)
 
 <a id="LMS37292"></a>
 
