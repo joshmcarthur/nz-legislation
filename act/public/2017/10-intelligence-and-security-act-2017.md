@@ -9,9 +9,9 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2017-08-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 August 2017
+**Version as at:** 13 November 2018
 
 **Assent:** 28 March 2017
 
@@ -1068,7 +1068,7 @@ In this Part, unless the context otherwise requires,—
 
 **authorising Minister**, in relation to an application for an intelligence warrant, means,—
 
-- (a) in the case of an application under [section 55](#DLM6921088), the Minister responsible for the intelligence and security agency making the application; or
+- (a) in the case of an application under [section 55](#DLM7118930), the Minister responsible for the intelligence and security agency making the application; or
 - (b) in the case of a joint application under [section 56](#DLM6921062),—
   - (i) the Minister responsible for the intelligence and security agencies, if the same Minister is responsible for each agency; or
   - (ii) the Ministers responsible for the intelligence and security agencies, if a different Minister is responsible for each agency
@@ -2496,7 +2496,7 @@ In this subpart, unless the context otherwise requires,—
     - (D) credit card number details:
     - (E) IP addresses:
     - (F) billing information and records:
-    - (G) call associated data (within the meaning of [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013):
+    - (G) call associated data (within the meaning of [section 3](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013):
     - (H) device-related information:
     - (I) details of mobile data usage:
     - (J) information on linked accounts:
@@ -2524,9 +2524,17 @@ In this subpart, unless the context otherwise requires,—
 
 **financial service provider** has the meaning given to it by [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-**telecommunication** has the meaning given to it by [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001
+**telecommunication** has the meaning given to it by [section 3](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
 
-**telecommunications network operator** means a network operator as defined in [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013.
+**telecommunications network operator** means a network operator as defined in [section 3](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 144 **business records** paragraph (a)(i)(G): amended, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 144 **telecommunication**: replaced, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 144 **telecommunications network operator**: amended, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+</details>
 
 ### Approval to obtain business records
 
@@ -6172,7 +6180,7 @@ The chairperson and 3 other members must be present at a meeting of the Committe
 
 <a id="DLM6921542"></a>
 
-#### [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (2009 No 35)
+#### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
 
 In [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727), definition of **government agency**, replace paragraph (c) with:
 
@@ -6192,13 +6200,13 @@ Replace [section 140(2)(h)](../2009/35-anti-money-laundering-and-countering-fina
 
 <a id="DLM6921548"></a>
 
-#### [Children’s Commissioner Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) (2003 No 121)
+#### Children’s Commissioner Act 2003 (2003 No 121)
 
 In [section 27(4)(a), (b), and (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md), replace “section 78 or section 78A(1) or section 105 or section 105A or section 105B” with “section 78, 78AA(1), 78A(1), 105, 105A, or 105B”.
 
 <a id="DLM6921549"></a>
 
-#### [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (1990 No 98)
+#### Civil Aviation Act 1990 (1990 No 98)
 
 In [section 77F(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), replace “section 4(1)(bb) of the New Zealand Security Intelligence Service Act 1969” with “section 11 of the Intelligence and Security Act 2017”.
 
@@ -6219,7 +6227,7 @@ Replace [section 77G(5)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM6921554"></a>
 
-#### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
+#### Companies Act 1993 (1993 No 105)
 
 In [section 366(1B)](../1993/105-companies-act-1993.md#DLM323220), definition of **law enforcement purposes**, replace paragraph (g) with:
 
@@ -6246,7 +6254,7 @@ After [section 216N(1)(c)](../1961/43-crimes-act-1961.md#DLM329881), insert:
 
 <a id="DLM6921561"></a>
 
-#### [Criminal Records (Clean Slate) Act 2004](../2004/36-criminal-records-clean-slate-act-2004.md#DLM280839) (2004 No 36)
+#### Criminal Records (Clean Slate) Act 2004 (2004 No 36)
 
 Replace [section 19(3)(a)(iii)](../2004/36-criminal-records-clean-slate-act-2004.md#DLM293515) with:
 
@@ -6254,25 +6262,25 @@ Replace [section 19(3)(a)(iii)](../2004/36-criminal-records-clean-slate-act-2004
 
 <a id="DLM6921563"></a>
 
-#### [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974) (1986 No 127)
+#### Environment Act 1986 (1986 No 127)
 
 In [section 22A(3)(a), (b), and (c)](../1986/127-environment-act-1986.md#DLM99757), replace “section 78 or section 78A(1) or section 105 or section 105A or section 105B” with “section 78, 78AA(1), 78A(1), 105, 105A, or 105B”.
 
 <a id="DLM6921564"></a>
 
-#### [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004) (2011 No 5)
+#### Financial Markets Authority Act 2011 (2011 No 5)
 
 In [section 22(3)(a)](../2011/5-financial-markets-authority-act-2011.md#DLM3231086), after “section 78,”, insert “78AA(1),”.
 
 <a id="DLM6921565"></a>
 
-#### [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) (1994 No 88)
+#### Health and Disability Commissioner Act 1994 (1994 No 88)
 
 In [section 65(3)(a) and (b)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334140), replace “section 78 or section 78A(1) or section 105 or section 105A or section 105B” with “section 78, 78AA(1), 78A(1), 105, 105A, or 105B”.
 
 <a id="DLM6921566"></a>
 
-#### [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) (2015 No 70)
+#### Health and Safety at Work Act 2015 (2015 No 70)
 
 In [section 8(2)(a)](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544104), replace “Director” with “Director-General”.
 
@@ -6311,13 +6319,13 @@ In Schedule 4, [clause 2](../2015/70-health-and-safety-at-work-act-2015.md#DLM65
 
 <a id="DLM6921578"></a>
 
-#### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
+#### Human Rights Act 1993 (1993 No 82)
 
 In [section 130(3)(a) and (b)](../1993/82-human-rights-act-1993.md#DLM305472), replace “section 78 or section 78A(1) or section 105 or section 105A or section 105B” with “section 78, 78AA(1), 78A(1), 105, 105A, or 105B”.
 
 <a id="DLM6921579"></a>
 
-#### [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) (2009 No 51)
+#### Immigration Act 2009 (2009 No 51)
 
 In [section 4](../2009/51-immigration-act-2009.md#DLM1440311), definition of **chief executive**, replace paragraph (b) with:
 
@@ -6329,19 +6337,19 @@ In [section 4](../2009/51-immigration-act-2009.md#DLM1440311), definition of **g
 
 <a id="DLM6921581"></a>
 
-#### [Independent Police Conduct Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221) (1988 No 2)
+#### Independent Police Conduct Authority Act 1988 (1988 No 2)
 
 In [section 33(2)(a), (b), and (c)](../1988/2-police-complaints-authority-act-1988.md#DLM126510), replace “section 78 or section 78A(1) or section 105 or section 105A” with “section 78, 78AA(1), 78A(1), 105, or 105A”.
 
 <a id="DLM6921582"></a>
 
-#### [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552) (2004 No 38)
+#### Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38)
 
 In Schedule 2, [clause 4(4)(a) and (b)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293726), replace “section 78 or section 78A(1) or section 105 or section 105A or section 105B” with “section 78, 78AA(1), 78A(1), 105, 105A, or 105B”.
 
 <a id="DLM6921583"></a>
 
-#### [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100) (2008 No 1)
+#### Limited Partnerships Act 2008 (2008 No 1)
 
 In [section 79(1B)](../2008/1-limited-partnerships-act-2008.md#DLM1139240), definition of **law enforcement purposes**, replace paragraph (g) with:
 
@@ -6349,7 +6357,7 @@ In [section 79(1B)](../2008/1-limited-partnerships-act-2008.md#DLM1139240), defi
 
 <a id="DLM6921587"></a>
 
-#### [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) (1992 No 46)
+#### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
 
 After [section 123(3)(b)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264226), insert:
 
@@ -6357,13 +6365,13 @@ After [section 123(3)(b)](../1992/46-mental-health-compulsory-assessment-and-tre
 
 <a id="DLM6921588"></a>
 
-#### [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501) (2016 No 16)
+#### New Zealand Business Number Act 2016 (2016 No 16)
 
 In [section 5](../2016/16-new-zealand-business-number-act-2016.md#DLM6431515), definition of **government agency**, repeal paragraph (e).
 
 <a id="DLM6921590"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 In [section 17C(1)](../1975/9-ombudsmen-act-1975.md#DLM431142), replace “section 5 of the Inspector-General of Intelligence and Security Act 1996” with “section 157 of the Intelligence and Security Act 2017”.
 
@@ -6375,7 +6383,7 @@ In [section 26(2)(a), (b), and (c)](../1975/9-ombudsmen-act-1975.md#DLM431174), 
 
 <a id="DLM6921591"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 In [section 72B(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), replace “the Inspector-General of Intelligence and Security Act 1996” with “subpart 1 of Part 6 of the Intelligence and Security Act 2017”.
 
@@ -6385,7 +6393,7 @@ In [section 117B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 <a id="DLM6921592"></a>
 
-#### [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) (2000 No 7)
+#### Protected Disclosures Act 2000 (2000 No 7)
 
 In [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), replace the definition of **intelligence and security agency** with:
 
@@ -6395,7 +6403,7 @@ In [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <a id="DLM6921596"></a>
 
-#### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
+#### Public Finance Act 1989 (1989 No 44)
 
 In [section 39(3)](../1989/44-public-finance-act-1989.md#DLM162412), replace “established under the Intelligence and Security Committee Act 1996” with “continued under section 192 of the Intelligence and Security Act 2017”.
 
@@ -6405,13 +6413,13 @@ In [section 65W(5)](../1989/44-public-finance-act-1989.md#DLM162954), delete “
 
 <a id="DLM6921597"></a>
 
-#### [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) (2005 No 40)
+#### Public Records Act 2005 (2005 No 40)
 
 In [section 4](../2005/40-public-records-act-2005.md#DLM345537), definition of **public office**, repeal paragraph (c)(x).
 
 <a id="DLM6921599"></a>
 
-#### [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) (1989 No 148)
+#### Radiocommunications Act 1989 (1989 No 148)
 
 Replace [section 133A(2)(c)](../1989/148-radiocommunications-act-1989.md#DLM197387) with:
 
@@ -6430,7 +6438,7 @@ Replace [section 133A(3)](../1989/148-radiocommunications-act-1989.md#DLM197387)
 
 <a id="DLM6921601"></a>
 
-#### [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) (1977 No 110)
+#### Remuneration Authority Act 1977 (1977 No 110)
 
 In [Schedule 4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452), repeal the item relating to the Director of the Government Communications Security Bureau.
 
@@ -6442,7 +6450,7 @@ In [Schedule 4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452), in
 
 <a id="DLM6921602"></a>
 
-#### [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) (2012 No 24)
+#### Search and Surveillance Act 2012 (2012 No 24)
 
 Replace [section 47(1)(c)](../2012/24-search-and-surveillance-act-2012.md#DLM2136696) with:
 
@@ -6450,13 +6458,13 @@ Replace [section 47(1)(c)](../2012/24-search-and-surveillance-act-2012.md#DLM213
 
 <a id="DLM6921603"></a>
 
-#### [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508) (1993 No 107)
+#### Takeovers Act 1993 (1993 No 107)
 
 In [section 33D(2)(c)(i), (ii), and (iii)](../1993/107-takeovers-act-1993.md#DLM326303), replace “section 78 or section 78A(1) or section 105 or section 105A or section 105B” with “section 78, 78AA(1), 78A(1), 105, 105A, or 105B”.
 
 <a id="DLM6921604"></a>
 
-#### [Telecommunications (Interception Capability and Security) Act 2013](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177900) (2013 No 91)
+#### Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91)
 
 In [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930), replace the definition of **Director** with:
 
@@ -6496,7 +6504,7 @@ Replace [section 56(8)](../2013/91-telecommunications-interception-capability-an
 
 <a id="DLM6921619"></a>
 
-#### [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) (2002 No 34)
+#### Terrorism Suppression Act 2002 (2002 No 34)
 
 In [section 4(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152400), definition of **intelligence and security agency**, repeal paragraph (c).
 
@@ -6506,7 +6514,7 @@ In [section 4(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152400), defin
 
 <a id="DLM6921623"></a>
 
-#### [Citizenship Regulations 2002](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md#DLM116636) (SR 2002/73)
+#### Citizenship Regulations 2002 (SR 2002/73)
 
 Replace [regulation 15(2)(b)](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md#DLM116671) with:
 
@@ -6518,7 +6526,7 @@ After [regulation 15(2)](../../../secondary-legislation/pco-drafted/2002/73-citi
 
 <a id="DLM6921625"></a>
 
-#### [Hazardous Substances and New Organisms (Personnel Qualifications) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md#DLM43116) (SR 2001/122)
+#### Hazardous Substances and New Organisms (Personnel Qualifications) Regulations 2001 (SR 2001/122)
 
 Replace [regulation 6D(1)(d)](../../../secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md#DLM43153) with:
 
@@ -6539,5 +6547,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
 
 Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42): Part 2 [subpart 6](42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7336402)
