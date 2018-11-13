@@ -9,9 +9,9 @@ assent: "1961-10-31"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 13 November 2018
 
 **Assent:** 1 November 1961
 
@@ -670,7 +670,7 @@ Nothing in this Act shall be construed to limit or affect in any way any provisi
 - (a) [section 89(2) and (3)](../1957/87-summary-proceedings-act-1957.md#DLM312505) of the Summary Proceedings Act 1957 apply with any necessary modifications as if—
   - (i) the references in those subsections to a District Court Judge were references to a High Court Judge; and
   - (ii) the reference to the High Court was a reference to the Court of Appeal; and
-- (b) [sections 244](../2011/81-criminal-procedure-act-2011.md#DLM3360390) and [250](../2011/81-criminal-procedure-act-2011.md#DLM3360425) of the Criminal Procedure Act 2011 and any other relevant provisions of that Act relating to appeals against sentence apply with any necessary modifications.
+- (b) [sections 244](../2011/81-criminal-procedure-act-2011.md#DLM3360419) and [250](../2011/81-criminal-procedure-act-2011.md#DLM3360425) of the Criminal Procedure Act 2011 and any other relevant provisions of that Act relating to appeals against sentence apply with any necessary modifications.
 
 (5) Despite [section 90](../1957/87-summary-proceedings-act-1957.md#DLM312513) of the Summary Proceedings Act 1957, the period of imprisonment that the High Court may impose on the offender for the non-payment of 1 or more fines must not exceed, for each fine, the lesser of—
 
@@ -5340,7 +5340,7 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 
 **courier** means a person carrying on business as a courier
 
-**network operator** has the same meaning as in [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
+**network operator** has the same meaning as in [section 3](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
 
 **postal operator** has the same meaning as in [section 2(1)](../1998/2-postal-services-act-1998.md#DLM423264) of the Postal Services Act 1998
 
@@ -5354,7 +5354,7 @@ Everyone is liable to imprisonment for a term not exceeding 3 years who intentio
 <details><summary>Amendment history</summary>
 
 - Section 216K: inserted, on 5 December 2006, by [section 4](../2006/75-crimes-intimate-covert-filming-amendment-act-2006.md#DLM398244) of the Crimes (Intimate Covert Filming) Amendment Act 2006 (2006 No 75).
-- Section 216K(4) **network operator**: amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+- Section 216K(4) **network operator**: amended, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
 </details>
 
@@ -10144,6 +10144,8 @@ s 312D(1)
 
 see section 1(2)
 
+<a id="LMS84507"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Homosexual Law Reform Act 1986](../1986/33-homosexual-law-reform-act-1986.md#DLM93150).
@@ -10152,9 +10154,13 @@ see section 1(2)
 
 ### Amendments of Crimes Act 1961
 
+<a id="LMS84509"></a>
+
 #### 2 Act to be read with Crimes Act 1961
 
 This Act shall be read together with and deemed part of the Crimes Act 1961 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS84510"></a>
 
 #### 7 Past offences
 
@@ -10171,21 +10177,29 @@ This Act shall be read together with and deemed part of the Crimes Act 1961 (her
 
 see section 2
 
+<a id="LMS84511"></a>
+
 #### 1 Title
 
 (1) This Act may be cited as the [Crimes (Bribery of Foreign Public Officials) Amendment Act 2001](../2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md#DLM91241).
 
 (2) In this Act, the Crimes Act 1961 is called “the principal Act”.
 
+<a id="LMS84512"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS84513"></a>
 
 #### 3 Purpose
 
 The purpose of this Act is to implement the Convention on Combating Bribery of Foreign Public Officials in International Business Transactions.
 
 ### Extradition of offenders
+
+<a id="LMS84519"></a>
 
 #### 10 Crimes against sections 105C and 105D deemed to be included in extradition treaties
 
@@ -10209,17 +10223,25 @@ The purpose of this Act is to implement the Convention on Combating Bribery of F
 
 see section 2
 
+<a id="LMS84520"></a>
+
 #### 1 Title
 
 This Act is the [Prostitution Reform Act 2003](../2003/28-prostitution-reform-act-2003.md#DLM197814).
 
+<a id="LMS84523"></a>
+
 ## Part 1 Preliminary provisions
+
+<a id="LMS84521"></a>
 
 #### 2 Commencement
 
 (1) This Act (other than the provisions referred to in subsection (2)) comes into force on the day after the date on which it receives the Royal assent.
 
 (2) Part 3 and sections 49 and 50(2) come into force 6 months after the date on which this Act receives the Royal assent.
+
+<a id="LMS84522"></a>
 
 #### 3 Purpose
 
@@ -10231,9 +10253,13 @@ The purpose of this Act is to decriminalise prostitution (while not endorsing or
 - (d) prohibits the use in prostitution of persons under 18 years of age:
 - (e) implements certain other related reforms.
 
+<a id="LMS84526"></a>
+
 ## Part 4 Miscellaneous provisions
 
 ### Repeals, amendments, and transitional provisions
+
+<a id="LMS84525"></a>
 
 #### 51 Transitional provisions for past offences
 
@@ -10250,6 +10276,8 @@ The purpose of this Act is to decriminalise prostitution (while not endorsing or
 2005-04-20
 
 see section 2
+
+<a id="LMS84527"></a>
 
 #### 1 Title
 
@@ -10269,12 +10297,16 @@ see section 2
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 6 and 8 brought into force, on 14 June 2006, by the [Crimes Amendment Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md#DLM381594) (SR 2006/121).
+- Section 2(1): sections 6 and 8 brought into force, on 14 June 2006, by [clause 2](../../../secondary-legislation/pco-drafted/2006/121-crimes-amendment-act-commencement-order-2006.md#DLM382001) of the Crimes Amendment Act Commencement Order 2006 (SR 2006/121).
 - Section 2(2): The provisions of Schedule 1 of this Act that relate to the Extradition Act 1999 and the Mutual Assistance in Criminal Matters Act 1992 brought into force, on 1 June 2017, by [clause 2](../../../secondary-legislation/pco-drafted/2017/68-crimes-amendment-act-2005-commencement-order-2017.md#DLM7192305) of the Crimes Amendment Act 2005 Commencement Order 2017 (LI 2017/68).
 
 </details>
 
+<a id="LMS84530"></a>
+
 ## Part 2 Amendments, repeals, and transitional matters
+
+<a id="LMS84528"></a>
 
 #### 12 Acts done before commencement of amending provisions
 
@@ -10290,6 +10322,8 @@ see section 2
 
 </details>
 
+<a id="LMS84529"></a>
+
 #### 13 Availability of new defences
 
 To the extent (if any) that, with or without modification, a provision of the principal Act substituted by a section of this Act replaces or corresponds to a provision of the principal Act repealed by that section, there are available to a person charged after the commencement of that section with an offence against the repealed provision, so far as they are applicable,—
@@ -10303,19 +10337,29 @@ To the extent (if any) that, with or without modification, a provision of the pr
 
 see section 2
 
+<a id="LMS84531"></a>
+
 #### 1 Title
 
 This Act is the [Crimes Amendment Act (No 3) 2011](../2011/79-crimes-amendment-act-no-3-2011.md#DLM3650002).
+
+<a id="LMS84532"></a>
 
 #### 2 Commencement
 
 This Act comes into force 6 months after the date on which it receives the Royal assent.
 
+<a id="LMS84533"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Crimes Act 1961.
 
+<a id="LMS84535"></a>
+
 ## Part 2 Amendments to other enactments and transitional provision
+
+<a id="LMS84534"></a>
 
 #### 12 Transitional provision
 
@@ -10339,6 +10383,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Intelligence and Security Act 2017 (2017 No 10): [sections 254](../2017/10-intelligence-and-security-act-2017.md#DLM6921310), [255](../2017/10-intelligence-and-security-act-2017.md#DLM6921318), [335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
@@ -10356,8 +10402,6 @@ Harmful Digital Communications Act 2015 (2015 No 63): Part 2 [subpart 1](../2015
 Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 141](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM6050232)
 
 [Crimes (Match-fixing) Amendment Act 2014](../2014/67-crimes-match-fixing-amendment-act-2014.md#DLM6088402) (2014 No 67)
-
-Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91): [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
@@ -10411,7 +10455,7 @@ Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): [section 81](../
 
 Evidence Act 2006 (2006 No 69): [sections 215](../2006/69-evidence-act-2006.md#DLM394551), [216](../2006/69-evidence-act-2006.md#DLM394552)
 
-[Crimes Amendment Act 2005](../2005/41-crimes-amendment-act-2005.md#DLM346154)(2005 No 41)
+[Crimes Amendment Act 2005](../2005/41-crimes-amendment-act-2005.md#DLM346154) (2005 No 41)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
@@ -10479,7 +10523,7 @@ Civil Aviation Act 1990 (1990 No 98): [section 101(1)](https://github.com/joshmc
 
 Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
 
-Abolition of the Death Penalty Act 1989 (1989 No 119): [section 3](../1989/119-abolition-of-the-death-penalty-act-1989.md#DLM193579)
+Abolition of the Death Penalty Act 1989 (1989 No 119): section 3
 
 Foreign Affairs Act 1988 (1988 No 159): [section 14(1)](../1988/159-external-relations-act-1988.md#DLM138741)
 
