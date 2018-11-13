@@ -9,19 +9,17 @@ assent: "2006-12-18"
 
 # Telecommunications Amendment Act (No 2) 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/83/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/83/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 13 November 2018
 
 **Assent:** 18 December 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
-
-This Act is administered by the Ministry of Economic Development.
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -66,14 +64,10 @@ OIC
 > - (ea) provisions requiring the operational separation of Telecom are set out in Part 2A; and
 > - (eb) provisions about the preparation and disclosure of information are set out in Part 2B; and
 
-.
-
 (4) Section [4](../2001/103-telecommunications-act-2001.md#DLM124969) is amended by inserting, after paragraph [(g)](../2001/103-telecommunications-act-2001.md#DLM124969):
 
 > - (ga) enforcement provisions are set out in Part 4A; and
 > - (gb) provisions facilitating the establishment of 1 or more complaints systems for the purpose of addressing complaints by consumers against service providers are set out in Part 4B; and
-
-.
 
 <a id="DLM401952"></a>
 
@@ -86,8 +80,6 @@ OIC
 > - (a) means, in relation to a designated service or specified service, the person named or described in Part 2, or Part 3, of Schedule 1 as the access provider for the designated service or specified service; and
 > - (b) means, in relation to a service that is supplied under a registered undertaking, the person that provided the undertaking under Schedule 3A
 
-.
-
 (2) Section [5](../2001/103-telecommunications-act-2001.md#DLM124974) is amended by repealing the definition of **access seeker** and substituting the following definition:
 
 > **access seeker**—
@@ -99,8 +91,6 @@ OIC
 
 > **financial year**, in relation to a TSO provider, means a period of 12 months beginning on 1 July in any year and ending on 30 June in the following year during some or all of which a TSO provider supplies services under a TSO instrument
 
-.
-
 (4) The definition of **liable person** in section [5](../2001/103-telecommunications-act-2001.md#DLM124974) is amended by omitting “TSP” and substituting “TSO provider”.
 
 (5) Section [5](../2001/103-telecommunications-act-2001.md#DLM124974) is amended by inserting the following definition in its appropriate alphabetical order:
@@ -110,8 +100,6 @@ OIC
 > - (a) telecommunications services by means of its PSTN:
 > - (b) telecommunications services by means that rely primarily on the existence of its PSTN or any other PSTN:
 > - (c) directory services in respect of PSTN numbers
-
-.
 
 (6) The definition of **local loop network** in section [5](../2001/103-telecommunications-act-2001.md#DLM124974) is repealed.
 
@@ -123,13 +111,9 @@ OIC
 > - (b) for a standard terms determination made under section 30M, a designated multinetwork service determination made under section 39, or an approved code under Schedule 2, all access seekers and all access providers of the service (whether they became an access seeker or an access provider before or after the determination was made or the code was approved); and
 > - (c) for a registered undertaking under Schedule 3A, the access provider of the service and the Commission
 
-.
-
 (8) Section [5](../2001/103-telecommunications-act-2001.md#DLM124974) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **registered undertaking** has the meaning set out in clause 1 of Schedule 3A
-
-.
 
 (9) The definition of **specified amount** in section [5](../2001/103-telecommunications-act-2001.md#DLM124974) is amended by omitting “section 70(5)” and substituting “section 71A”.
 
@@ -148,8 +132,6 @@ OIC
 > - (a) telecommunications services by means of its PSTN:
 > - (b) telecommunications services by means that rely primarily on the existence of its PSTN or any other PSTN:
 > - (c) directory services in respect of PSTN numbers
-
-.
 
 <a id="DLM401973"></a>
 
@@ -180,11 +162,9 @@ The following section is inserted after section [9](../2001/103-telecommunicatio
 >
 > 1986 No 5 s 25; 1986 No 121 s 6
 
-.
-
 <a id="DLM401977"></a>
 
-#### 8 Commission and Minister must consider purpose set out in section [18](../2001/103-telecommunications-act-2001.md#DLM125775) and additional matters
+#### 8 Commission and Minister must consider purpose set out in section 18 and additional matters
 
 (1) Section [19](../2001/103-telecommunications-act-2001.md#DLM125776) is amended by omitting “Schedules 1 to 3” and substituting “Schedules 1, 3, and 3A”.
 
@@ -216,8 +196,6 @@ The following section is inserted after section [19](../2001/103-telecommunicati
 (2) Section [22](../2001/103-telecommunications-act-2001.md#DLM125785) is amended by inserting the following paragraph after paragraph [(c)](../2001/103-telecommunications-act-2001.md#DLM125785):
 
 > - (ca) the standard terms development process for the service is proceeding or a standard terms determination for the service is in force; or
-
-.
 
 (3) Section [22](../2001/103-telecommunications-act-2001.md#DLM125785) is amended by adding the following subsections as subsections (2) to (4):
 
@@ -738,8 +716,6 @@ Section [49(a)](../2001/103-telecommunications-act-2001.md#DLM126420) is amended
 
 > - (ii) any regulations that relate to the applicable final pricing principle or, if there are no regulations, any requirements of the Commission; and
 
-.
-
 <a id="DLM402639"></a>
 
 #### 23 Matters to be included in determination
@@ -747,8 +723,6 @@ Section [49(a)](../2001/103-telecommunications-act-2001.md#DLM126420) is amended
 Section [52(a)](../2001/103-telecommunications-act-2001.md#DLM126426) is amended by repealing subparagraph [(ii)](../2001/103-telecommunications-act-2001.md#DLM126426) and substituting the following subparagraph:
 
 > - (ii) any regulations that relate to the applicable final pricing principle or, if there are no regulations, any requirements of the Commission; and
-
-.
 
 <a id="DLM402640"></a>
 
@@ -1273,8 +1247,6 @@ The following Parts are inserted after Part [2](../2001/103-telecommunications-a
 >
 > 1986 No 5 s 57W
 
-.
-
 <a id="DLM402914"></a>
 
 #### 33 Declaration of TSO instruments
@@ -1290,8 +1262,6 @@ The following section is inserted after section [71](../2001/103-telecommunicati
 > #### 71A TSO instrument or deemed TSO instrument may specify total amount payable by all liable persons
 >
 > A TSO instrument or a deemed TSO instrument may specify the total amount payable by all liable persons and the TSO provider under the instrument for each financial year of the TSO provider (the specified amount)
-
-.
 
 <a id="DLM402917"></a>
 
@@ -1516,11 +1486,11 @@ The heading above section [86](../2001/103-telecommunications-act-2001.md#DLM127
 >
 > - (a) for a TSO instrument that contains a specified amount, the amount calculated using the following formula:
 >
->   ![Image](83-telecommunications-amendment-act-no-2-2006/act_nzl_pub.2006_083_bdy_pt.1_s.44_gph.49_v1.jpg)
+>   ![formula](83-telecommunications-amendment-act-no-2-2006/act_nzl_pub.2006_083_bdy_pt.1_s.44_gph.49_v1.jpg)
 >
 > - (b) for a TSO instrument that does not contain a specified amount, the amount calculated using the following formula:
 >
->   ![Image](83-telecommunications-amendment-act-no-2-2006/act_nzl_pub.2006_083_bdy_pt.1_s.44_gph.50_v1.jpg)
+>   ![formula](83-telecommunications-amendment-act-no-2-2006/act_nzl_pub.2006_083_bdy_pt.1_s.44_gph.50_v1.jpg)
 >
 >   where—
 >
@@ -1559,7 +1529,7 @@ Section [96](../2001/103-telecommunications-act-2001.md#DLM127158) is amended by
 
 <a id="DLM402955"></a>
 
-#### 48 Certain matters not to prevent making of order under section [96](../2001/103-telecommunications-act-2001.md#DLM127158)
+#### 48 Certain matters not to prevent making of order under section 96
 
 Section [98(a)](../2001/103-telecommunications-act-2001.md#DLM127161) is amended by omitting “TSP” and substituting “TSO provider”.
 
@@ -1964,15 +1934,16 @@ The following Parts are inserted after Part [4](../2001/103-telecommunications-a
 >
 > #### 156T Process to apply before Part may be commenced
 >
-> (1) The Minister may recommend the making of an Order in Council under section 156S(1) only if the Minister is satisfied, at the time of making the recommendation, that—
+> (1) The Minister may recommend the making of an Order in Council under section 156S(1) only if the Minister is satisfied, at the time of making the recommendation, that any of the following applies:
 >
-> - (a) a reasonable period of time has elapsed since the commencement of the Telecommunications Amendment Act 2006 to enable the telecommunications industry to establish its own complaints resolution system; and
-> - (b) any of the following applies:
->   - (i) no industry-based complaints resolution system has been established during that period; or
->   - (ii) an industry-based complaints resolution system has been established during that period, but in the Minister's opinion it has failed to achieve the purpose of this Part set out in section 156U and the objectives of a consumer complaints system set out in section 156X; or
->   - (iii) the provisions are necessary to implement Government policy.
+> - (a) no industry-based complaints resolution system has been established:
+> - (b) an industry-based complaints resolution system has been established, but in the Minister's opinion it has failed to achieve the purpose of this Part set out in section 156U and the objectives of a consumer complaints system set out in section 156X:
+> - (c) the provisions being brought into force by the Order in Council are necessary to implement Government policy:
+> - (d) the Commission has reported to the Minister under section 246(5)(c) that, in relation to an industry dispute resolution scheme (as defined in Part 7),—
+>   - (i) the scheme fails to achieve the purpose set out in section 247; or
+>   - (ii) the scheme provider fails to achieve the purpose set out in section 248.
 >
-> (2) The Minister may not recommend the making of an Order in Council under section 156S(1) unless the Minister is satisfied that appropriate consultation has been carried out in accordance with section 156ZJ.
+> (2) The Minister may not recommend the making of an Order in Council under subsection (1)(a) to (c) unless the Minister is satisfied that appropriate consultation has been carried out in accordance with section 156ZJ.
 >
 > #### 156U Purpose of this Part
 >
@@ -1992,7 +1963,10 @@ The following Parts are inserted after Part [4](../2001/103-telecommunications-a
 > - (b) set rules for the system; and
 > - (c) set rules about the funding of the system.
 >
-> (2) To avoid doubt, this Part does not preclude the existence of 1 or more industry-based complaints resolution systems in addition to 1 or more systems appointed under this Part.
+> (2) To avoid doubt, this Part does not preclude—
+>
+> - (a) the existence of 1 or more industry-based complaints resolution systems in addition to 1 or more systems appointed under this Part; and
+> - (b) the dispute resolution scheme provider for a Commission RSQ code being the person responsible for a consumer complaints system.
 >
 > #### 156V Interpretation
 >
@@ -2049,6 +2023,8 @@ The following Parts are inserted after Part [4](../2001/103-telecommunications-a
 >
 > - (a) at the system's head office (during ordinary office hours); and
 > - (b) on an Internet site in an electronic form that is publicly available at all reasonable times.
+>
+> (4) To avoid doubt, a consumer complaints system may resolve complaints by consumers against service providers in relation to a Commission RSQ code.
 >
 > #### 156YA Obligation to publish rules
 >
@@ -2224,6 +2200,9 @@ The following Parts are inserted after Part [4](../2001/103-telecommunications-a
 
 <details><summary>Amendment history</summary>
 
+- Section 54: amended, on 13 November 2018, by [section 33](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111596) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 54: amended, on 13 November 2018, by [section 34](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111597) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 54: amended, on 13 November 2018, by [section 35](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111598) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 54: amended, on 1 July 2011, by [section 26(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629142) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27)
 
 </details>
@@ -2242,8 +2221,6 @@ The following Parts are inserted after Part [4](../2001/103-telecommunications-a
 > - (cf) specifying the time frames within which the procedures or minimum standards prescribed under paragraph (ce) must be followed:
 > - (cg) prescribing requirements and other matters concerning the operation and administration of a consumer complaints system:
 > - (ch) setting out minimum requirements for emergency call services and specifying which persons are subject to those requirements:
-
-.
 
 <a id="DLM403332"></a>
 
@@ -2294,8 +2271,6 @@ The Telecommunications (Fixed Public Data Network) Order 2004 is revoked.
 > - (a) all TSO providers' TSO-qualified revenues; and
 > - (b) all liable persons' TSO-qualified revenues
 
-.
-
 (3) Regulation [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/336-telecommunications-operators-commerce-commission-costs-levy-regulations-2002.md) is amended by revoking the definition of **revenue amount** and substituting the following definition:
 
 > **revenue amount**, in relation to a telecommunications operator, means—
@@ -2303,13 +2278,9 @@ The Telecommunications (Fixed Public Data Network) Order 2004 is revoked.
 > - (a) the amount of the TSO provider's TSO-qualified revenue; or
 > - (b) as the case may be, the amount of a liable person's TSO-qualified revenue
 
-.
-
 (4) Regulation [9(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/336-telecommunications-operators-commerce-commission-costs-levy-regulations-2002.md) is amended by revoking subparagraph [(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/336-telecommunications-operators-commerce-commission-costs-levy-regulations-2002.md) and substituting the following subparagraph:
 
 > - (i) any costs of the Commission in relation to a determination or application for a determination that are met by the parties to the determination under section 55 of the Act; and.
-
-.
 
 ### Transitional provisions
 
@@ -2372,21 +2343,19 @@ Despite the amendments made to the designated access services under Part [2](#DL
 
 <a id="DLM403350"></a>
 
-## Schedule 1 Amendments to Schedule [1](../2001/103-telecommunications-act-2001.md#DLM127744)
+## Schedule 1 Amendments to Schedule 1
 
 s [56](#DLM403332)
 
 <a id="DLM403351"></a>
 
-### 1 Amendments to preliminary provisions of Schedule [1](../2001/103-telecommunications-act-2001.md#DLM127744)
+### 1 Amendments to preliminary provisions of Schedule 1
 
 **Clause [1](../2001/103-telecommunications-act-2001.md#DLM127747)**
 
 Insert, in its appropriate alphabetical order:
 
 > **local loop network** means that part of Telecom's copper network that connects the end user's building (or, where relevant, the building distribution frames) to the handover point in Telecom's local telephone exchange or distribution cabinet (or equivalent facility)
-
-.
 
 **Clause [5](../2001/103-telecommunications-act-2001.md#DLM127768)**
 
@@ -2552,7 +2521,7 @@ Add:
 
 <a id="DLM403363"></a>
 
-### 4 Further amendments to Schedule [1](../2001/103-telecommunications-act-2001.md#DLM127744)
+### 4 Further amendments to Schedule 1
 
 **Subpart [1](../2001/103-telecommunications-act-2001.md#DLM127774) of Part 2**
 
@@ -2575,7 +2544,7 @@ Omit from the item “**National Roaming**” paragraph (d)(ii) of the item “*
 
 <a id="DLM403366"></a>
 
-## Schedule 2 Amendments to Schedule [2](../2001/103-telecommunications-act-2001.md#DLM128206)
+## Schedule 2 Amendments to Schedule 2
 
 s [57](#DLM403333)
 
@@ -2584,8 +2553,6 @@ s [57](#DLM403333)
 Insert above clause [1](../2001/103-telecommunications-act-2001.md#DLM128209):
 
 > ## Part 1 Telecommunications access codes prepared by Forum
-
-.
 
 **Clause [1](../2001/103-telecommunications-act-2001.md#DLM128209)**
 
@@ -2643,8 +2610,6 @@ Paragraph [(d)](../2001/103-telecommunications-act-2001.md#DLM128220): repeal an
 >   - (i) has the support of all eligible persons who voted on the draft code; or
 >   - (ii) is supported by at least 75% of eligible persons who voted on the draft code; and
 
-.
-
 **Clause [8](../2001/103-telecommunications-act-2001.md#DLM128225)**
 
 Insert before subclause [(1)](../2001/103-telecommunications-act-2001.md#DLM128225):
@@ -2692,8 +2657,6 @@ Subclause [(2)(a)](../2001/103-telecommunications-act-2001.md#DLM128238): repeal
 
 > - (a) requested to do so by 75% of eligible persons who voted on the approved code; and
 
-.
-
 Subclause [(2)(b)](../2001/103-telecommunications-act-2001.md#DLM128238): insert “or clause 3A” after “clause 3”.
 
 New subclause (3): add:
@@ -2726,7 +2689,7 @@ Add the following Part:
 
 <a id="DLM403373"></a>
 
-## Schedule 3 Amendments to Schedule [3](../2001/103-telecommunications-act-2001.md#DLM128253)
+## Schedule 3 Amendments to Schedule 3
 
 s [58](#DLM403334)
 
@@ -2884,7 +2847,7 @@ Repeal and substitute:
 
 ## Schedule 4 New Schedule 3A inserted
 
-s [59](#DLM403335)
+[s 59](#DLM403335)
 
 > ## Schedule 3A Undertakings
 >
@@ -3100,18 +3063,18 @@ s [59](#DLM403335)
 >
 > (3) Before determining the application, the commission must give the access provider who made the application a reasonable opportunity to amend it in light of any submissions received by the Commission under this clause.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Telecommunications Amendment Act (No 2) 2006. The eprint incorporates all the amendments to the Act as at 1 July 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Telecommunications (New Regulatory Framework) Amendment Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [sections 33–35](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111596)
 
 Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27): [section 26(2)](../2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md#DLM3629142)
