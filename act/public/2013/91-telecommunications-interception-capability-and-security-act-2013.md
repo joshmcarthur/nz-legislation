@@ -9,9 +9,9 @@ assent: "2013-11-11"
 
 # Telecommunications (Interception Capability and Security) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/91/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/91/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 13 November 2018
 
 **Assent:** 11 November 2013
 
@@ -132,6 +132,8 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 
 **national security**, in relation to New Zealand, includes its economic well-being
 
+**network** means a system comprising telecommunication links to permit telecommunication
+
 **network operations centre** means any part of an organisation or a network that is responsible for controlling the operation, performance, or security of a public telecommunications network (whether or not any of those activities are outsourced)
 
 **network operator** means—
@@ -207,24 +209,41 @@ This Act is the Telecommunications (Interception Capability and Security) Act 20
 - (a) a law enforcement agency; or
 - (b) an intelligence and security agency
 
+**telecommunication**—
+
+- (a) means the conveyance by electromagnetic means from one device to another of any encrypted or non-encrypted sign, signal, impulse, writing, image, sound, instruction, information, or intelligence of any nature, whether for the information of any person using the device or not; but
+- (b) does not include any conveyance that constitutes broadcasting (within the meaning of [section 2(1)](../1989/25-broadcasting-act-1989.md#DLM155371) of the Broadcasting Act 1989)
+
 **telecommunication device**—
 
 - (a) means any terminal device capable of being used for transmitting or receiving a telecommunication over a network; and
 - (b) includes a telephone device
+
+**telecommunication link** means any line, radio frequency, or other medium used for telecommunication
+
+**telecommunications service** means any goods, services, equipment, and facilities that enable or facilitate telecommunication
+
+**telephone device** means any terminal device capable of being used for transmitting or receiving any communications over a network designed for the transmission of voice frequency communication
 
 **wholesale network service** means a service, other than an infrastructure-level service or a purely resold telecommunications service, that—
 
 - (a) is provided by a network operator (**network operator A**) only to 1 or more other network operators; and
 - (b) is provided exclusively over 1 or more networks that are owned, controlled, or operated by network operator A.
 
-(2) In this Act, unless the context otherwise requires, **network**, **telecommunication**, **telecommunication link**, **telecommunications service**, and **telephone device** have the meanings given to them by [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 3(1) **Director**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) **interception warrant**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) **Minister responsible for the Government Communications Security Bureau**: amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) **network**: inserted, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 3(1) **other lawful interception authority**: replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 3(1) **telecommunication**: inserted, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 3(1) **telecommunication link**: inserted, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 3(1) **telecommunications service**: inserted, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 3(1) **telephone device**: inserted, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+- Section 3(2): repealed, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 
 </details>
 
@@ -2214,25 +2233,25 @@ The Governor-General may, by Order in Council, make regulations providing for an
 
 <a id="DLM5178197"></a>
 
-#### [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) (1961 No 43)
+#### Crimes Act 1961 (1961 No 43)
 
 In [section 216K(4)](../1961/43-crimes-act-1961.md#DLM329865), definition of **network operator**, replace “section 3(1) of the Telecommunications (Interception Capability) Act 2004” with “section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013”.
 
 <a id="DLM5178199"></a>
 
-#### [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) (1993 No 94)
+#### Films, Videos, and Publications Classification Act 1993 (1993 No 94)
 
 In [section 122A](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314129), definition of **network operator**, replace “section 3(1) of the Telecommunications (Interception Capability) Act 2004” with “section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013”.
 
 <a id="DLM5178201"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 In [section EX 20B(11)(b)](../2007/97-income-tax-act-2007.md#DLM2547211), replace “Telecommunications (Interception Capability) Act 2004” with “Telecommunications (Interception Capability and Security) Act 2013”.
 
 <a id="DLM5178202"></a>
 
-#### [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202) (2012 No 2)
+#### National Animal Identification and Tracing Act 2012 (2012 No 2)
 
 In [Schedule 2](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3752709), clause 1(1), definition of **call associated data**, replace “section 3(1) of the Telecommunications (Interception Capability) Act 2004” with “section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013”.
 
@@ -2240,7 +2259,7 @@ In [Schedule 2](../2012/2-national-animal-identification-and-tracing-act-2012.md
 
 <a id="DLM5678507"></a>
 
-#### [New Zealand Security Intelligence Service Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) (1969 No 24)
+#### New Zealand Security Intelligence Service Act 1969 (1969 No 24)
 
 After [section 5A(5)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md), insert:
 
@@ -2248,7 +2267,7 @@ After [section 5A(5)(f)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 <a id="DLM5178205"></a>
 
-#### [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500) (2012 No 24)
+#### Search and Surveillance Act 2012 (2012 No 24)
 
 In [section 55(3)(g)](../2012/24-search-and-surveillance-act-2012.md#DLM2136709), replace “section 3(1) of the Telecommunications (Interception Capability) Act 2004” with “section 3(1) of the Telecommunications (Interception Capability and Security) Act 2013”.
 
@@ -2256,7 +2275,7 @@ In [section 70](../2012/24-search-and-surveillance-act-2012.md#DLM2136737), defi
 
 <a id="DLM5178208"></a>
 
-#### [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960) (2001 No 103)
+#### Telecommunications Act 2001 (2001 No 103)
 
 In [section 69C](../2001/103-telecommunications-act-2001.md#DLM4187624), definition of **sharing arrangement**, paragraph (c)(vii)(A), replace “Telecommunications (Interception Capability) Act 2004” with “Telecommunications (Interception Capability and Security) Act 2013”.
 
@@ -2275,5 +2294,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
