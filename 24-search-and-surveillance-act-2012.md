@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 13 November 2018
 
 **Assent:** 5 April 2012
 
@@ -1121,7 +1121,7 @@ A Judge must not issue a surveillance device warrant that is primarily intended 
 - (d) the name, address, or other description of the person, place, vehicle, or other thing that is the object of the proposed surveillance:
 - (e) the evidential material relating to the suspected offence that may be obtained by use of the surveillance device:
 - (f) that an enforcement officer carrying out the activities authorised by the warrant may use any assistance that is reasonable in the circumstances:
-- (g) that an enforcement officer who, while carrying out the activities authorised by the warrant, obtains the content of a telecommunication may direct the relevant network operator to provide call associated data (as defined in [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013) that is—
+- (g) that an enforcement officer who, while carrying out the activities authorised by the warrant, obtains the content of a telecommunication may direct the relevant network operator to provide call associated data (as defined in [section 3](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013) that is—
   - (i) a document within the meaning of [section 70](#DLM2136737); and
   - (ii) related to that telecommunication:
 - (h) that, subject to [section 45](#DLM3330212), an enforcement officer carrying out the activities authorised by the warrant may do any or all of the following, using any force that is reasonable in the circumstances to do so, in order to install, maintain, or remove the surveillance device, or to access and use electricity to power the surveillance device:
@@ -1135,6 +1135,7 @@ A Judge must not issue a surveillance device warrant that is primarily intended 
 
 <details><summary>Amendment history</summary>
 
+- Section 55(3)(g): amended, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 55(3)(g): amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
 
 </details>
@@ -1363,12 +1364,13 @@ A Judge may make a declaratory order if he or she is satisfied that the use of a
 
 In this subpart,—
 
-**call associated data** and **network operator** have the same meanings as in [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
+**call associated data** and **network operator** have the same meanings as in [section 3](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
 
 **document** includes call associated data and the content of telecommunications in respect of which, at the time an application is made under [section 71](#DLM2136746) for a production order against a network operator, the network operator has storage capability for, and stores in the normal course of its business, that data and content.
 
 <details><summary>Amendment history</summary>
 
+- Section 70 **call associated data** and **network operator**: amended, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Section 70 **call associated data** and **network operator**: amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
 
 </details>
@@ -6929,6 +6931,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
 
 Maritime Powers Extension Act 2018 (2018 No 38): Part 2 [subpart 3](../2018/38-maritime-powers-extension-act-2018.md#LMS55055)
 
