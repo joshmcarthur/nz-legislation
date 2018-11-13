@@ -9,9 +9,9 @@ assent: "2017-03-01"
 
 # Contract and Commercial Law Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 13 November 2018
 
 **Assent:** 1 March 2017
 
@@ -4911,7 +4911,7 @@ This subpart has effect without prejudice to the application, in relation to any
 
 **information technology** includes any computer or other technology by means of which information or other matter may be recorded in electronic form or communicated by means of an electronic communication (where **electronic** and **electronic communication** have the same meanings as in [section 209](#DLM6844433))
 
-**network** has the same meaning as in [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001
+**network** has the same meaning as in [section 3](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
 
 **received for shipment bill of lading** has the meaning set out in [section 324](#DLM6844706).
 
@@ -4921,6 +4921,12 @@ This subpart has effect without prejudice to the application, in relation to any
 - (b) references to a person being identified in a document include references to that person being identified by a description that allows for the identity of the person to be varied, in accordance with the terms of the document, after its issue.
 
 1908 No 117 [ss 13(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md), [13A(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 312(2) **network**: replaced, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+</details>
 
 <a id="DLM6844685"></a>
 
@@ -5480,7 +5486,7 @@ If goods are placed in the custody of a wharf owner or a warehouse owner (**A**)
 - (j) [Sale of Goods (United Nations Convention) Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/60-sale-of-goods-united-nations-convention-act-1994.md) (1994 No 60):
 - (k) [Wages Protection and Contractors' Liens Act Repeal Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) (1987 No 188).
 
-(2) [Section 1(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) and (5) and [Parts 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md), [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md), and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) of the Mercantile Law Act 1908 (1908 No 117) and the [Mercantile Law Amendment Act 1922](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/25-mercantile-law-amendment-act-1922.md) (1922 No 25) are repealed.
+(2) [Section 1(4) and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) and [Parts 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md), [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md), and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) of the Mercantile Law Act 1908 (1908 No 117) and the [Mercantile Law Amendment Act 1922](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1922/25-mercantile-law-amendment-act-1922.md) (1922 No 25) are repealed.
 
 2017-09-01
 
@@ -5745,7 +5751,7 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [6(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) | [26](#DLM6844081) |
 | [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) | [29](#DLM6844088) |
 | [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) | [27](#DLM6844082) |
-| [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md), (5), (6) | [28](#DLM6844083) |
+| [7(3), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) | [28](#DLM6844083) |
 | [7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) | [30](#DLM6844089) |
 | [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) | [31](#DLM6844090) |
 | [8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/54-contractual-mistakes-act-1977.md) | [9](#DLM6844046) |
@@ -5764,12 +5770,12 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [35](#DLM6844098) |
 | [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [40](#DLM6844107) |
 | [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [36](#DLM6844102) |
-| [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), (4) | [37](#DLM6844104) |
+| [7(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [37](#DLM6844104) |
 | [7(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [38](#DLM6844105) |
-| [7(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), (7) | [39](#DLM6844106) |
-| [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), (2) | [41](#DLM6844108) |
-| [8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), (4) | [42](#DLM6844109) |
-| [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), (2) | [43](#DLM6844111) |
+| [7(6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [39](#DLM6844106) |
+| [8(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [41](#DLM6844108) |
+| [8(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [42](#DLM6844109) |
+| [9(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [43](#DLM6844111) |
 | [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [44](#DLM6844116) |
 | [9(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [45](#DLM6844117) |
 | [9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [46](#DLM6844118) |
@@ -5779,14 +5785,14 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [54](#DLM6844128) |
 | [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [55](#DLM6844129) |
 | [11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [56](#DLM6844130) |
-| [11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md), (5) | [57](#DLM6844131) |
+| [11(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [57](#DLM6844131) |
 | [14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [58](#DLM6844133) |
 | [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [59](#DLM6844134) |
 | [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md) | [cl 4](#DLM6844770), Schedule 1 |
 |  |  |
 | *Frustrated Contracts Act 1944 (1944 No 20)* |  |
 | [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/20-frustrated-contracts-act-1944.md) | [9](#DLM6844046) |
-| [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/20-frustrated-contracts-act-1944.md), (2) | [60](#DLM6844136) |
+| [3(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/20-frustrated-contracts-act-1944.md) | [60](#DLM6844136) |
 | [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/20-frustrated-contracts-act-1944.md) | [61](#DLM6844139), [62](#DLM6844141) |
 | [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/20-frustrated-contracts-act-1944.md) | [63](#DLM6844143) |
 | [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1944/20-frustrated-contracts-act-1944.md) | [65](#DLM6844151) |
@@ -5806,7 +5812,7 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) | [73](#DLM6844168), [74](#DLM6844169) |
 | [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) | [9](#DLM6844046) |
 | [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) | [75](#DLM6844171) |
-| [7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md), (5) | [76](#DLM6844172) |
+| [7(1), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) | [76](#DLM6844172) |
 | [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) | [81](#DLM6844181) |
 | [7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) | [78](#DLM6844178), [79](#DLM6844179) |
 | [7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) | [80](#DLM6844180) |
@@ -5821,24 +5827,24 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [85](#DLM6844187) |
 | [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [8](#DLM6844044) |
 | [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [92](#DLM6844203) |
-| [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), (3) | [93](#DLM6844204) |
-| [5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), (5) | [94](#DLM6844205) |
+| [5(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [93](#DLM6844204) |
+| [5(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [94](#DLM6844205) |
 | [6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [86](#DLM6844196) |
 | [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [87](#DLM6844197) |
 | [6(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [88](#DLM6844198) |
 | [6(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [89](#DLM6844199) |
 | [6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [90](#DLM6844200) |
-| [6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), (5) | [91](#DLM6844201) |
+| [6(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [91](#DLM6844201) |
 | [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [95](#DLM6844207) |
 | [8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [96](#DLM6844213) |
 | [8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [97](#DLM6844214) |
 | [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [98](#DLM6844216) |
 | [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [99](#DLM6844217) |
-| [9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), (4) | [100](#DLM6844218) |
+| [9(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [100](#DLM6844218) |
 | [9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [101](#DLM6844219) |
 | [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [102](#DLM6844221) |
 | [12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [103](#DLM6844224) |
-| [12(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), (7) | [104](#DLM6844225) |
+| [12(1)(a), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [104](#DLM6844225) |
 | [12(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [105](#DLM6844227) |
 | [12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [106](#DLM6844228) |
 | [12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [107](#DLM6844229) |
@@ -5849,7 +5855,7 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [112](#DLM6844237) |
 | [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [113](#DLM6844239) |
 | [14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [114](#DLM6844240) |
-| [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), (3), (4) | [115](#DLM6844242) |
+| [15(1), (3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [115](#DLM6844242) |
 | [15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [cl 7](#DLM6844776), Schedule 1 |
 | [16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [116](#DLM6844244) |
 | [16(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md) | [117](#DLM6844245) |
@@ -5860,17 +5866,17 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [120](#DLM6844301) |
 | [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [121](#DLM6844303) |
 | [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [122](#DLM6844304) |
-| [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), (5) | [123](#DLM6844305) |
+| [3(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [123](#DLM6844305) |
 | [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [124](#DLM6844308) |
 | [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [125](#DLM6844311) |
 | [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [126](#DLM6844313) |
 | [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [127](#DLM6844315) |
 | [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [128](#DLM6844316) |
-| [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), (2) | [129](#DLM6844318) |
+| [10(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [129](#DLM6844318) |
 | [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [199(1)](#DLM6844419) |
 | [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [130](#DLM6844319) |
 | [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [131](#DLM6844321) |
-| [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), (3) | [133](#DLM6844324) |
+| [13(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [133](#DLM6844324) |
 | [13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [132](#DLM6844323) |
 | [13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [134](#DLM6844325) |
 | [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [135](#DLM6844326) |
@@ -5890,8 +5896,8 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [150](#DLM6844346) |
 | [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [151](#DLM6844347) |
 | [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [152](#DLM6844348) |
-| [27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), (1A) | [153](#DLM6844349) |
-| [27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), (2A) | [154](#DLM6844353) |
+| [27(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [153](#DLM6844349) |
+| [27(2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [154](#DLM6844353) |
 | [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [155](#DLM6844357) |
 | [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [156](#DLM6844360) |
 | [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [157](#DLM6844361) |
@@ -5916,7 +5922,7 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [176](#DLM6844386) |
 | [44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [177](#DLM6844387) |
 | [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [178](#DLM6844389) |
-| [46(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md), (6) | [179](#DLM6844390) |
+| [46(1)–(4), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [179](#DLM6844390) |
 | [46(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [180](#DLM6844392) |
 | [46(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [181](#DLM6844393) |
 | [47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/168-sale-of-goods-act-1908.md) | [182](#DLM6844394), [183](#DLM6844395) |
@@ -5960,7 +5966,7 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) | [215](#DLM6844458) |
 | [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) | [216](#DLM6844459) |
 | [13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) | [217](#DLM6844460) |
-| [14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), (2) | [218](#DLM6844463) |
+| [14(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) | [218](#DLM6844463) |
 | [14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) | [239(2)](#DLM6844491) |
 | [14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) | [239(3)](#DLM6844491) |
 | [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) | [219](#DLM6844464) |
@@ -5993,7 +5999,7 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [259(4)](#DLM6844565) |
 | [4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [8](#DLM6844044) |
 | [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [243](#DLM6844499) |
-| [5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (2) | [242](#DLM6844498) |
+| [5(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [242](#DLM6844498) |
 | [5(3)–(4B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [243](#DLM6844499) |
 | [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [244](#DLM6844508) |
 | [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [245](#DLM6844509), [282](#DLM6844607) |
@@ -6001,10 +6007,10 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [8(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [249](#DLM6844551) |
 | [8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [250](#DLM6844552) |
 | [8(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [251](#DLM6844553) |
-| [8(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (8) | [252](#DLM6844554) |
-| [8(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (10) | [250](#DLM6844552), [251](#DLM6844553), [253](#DLM6844555) |
+| [8(7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [252](#DLM6844554) |
+| [8(9), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [250](#DLM6844552), [251](#DLM6844553), [253](#DLM6844555) |
 | [8(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [254](#DLM6844556) |
-| [8(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (13) | [255](#DLM6844558), [259(1)](#DLM6844565), [260(1)](#DLM6844567) |
+| [8(12), (13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [255](#DLM6844558), [259(1)](#DLM6844565), [260(1)](#DLM6844567) |
 | [8(14)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [245](#DLM6844509), [255(2)](#DLM6844558) |
 | [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [256](#DLM6844559) |
 | [9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [257(1)](#DLM6844560) |
@@ -6012,21 +6018,21 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [9(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [257(2)](#DLM6844560) |
 | [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [261](#DLM6844569) |
 | [10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [262](#DLM6844570) |
-| [10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (4) | [263](#DLM6844571) |
-| [10(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (6) | [264](#DLM6844572) |
+| [10(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [263](#DLM6844571) |
+| [10(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [264](#DLM6844572) |
 | [10(7)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [265](#DLM6844573) |
-| [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [266(1)](#DLM6844577), (2) |
+| [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [266(1), (2)](#DLM6844577) |
 | [11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [267](#DLM6844578) |
 | [11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [266(3)](#DLM6844577) |
 | [11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [266(4)](#DLM6844577), [267(3)](#DLM6844578) |
 | [12(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [268](#DLM6844581) |
-| [12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (5) | [269](#DLM6844582) |
+| [12(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [269](#DLM6844582) |
 | [13(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [270](#DLM6844584) |
-| [13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (6) | [271](#DLM6844589) |
-| [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [260(2)](#DLM6844567), (3) |
-| [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [259(2)](#DLM6844565), (3) |
+| [13(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [271](#DLM6844589) |
+| [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [260(2), (3)](#DLM6844567) |
+| [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [259(2), (3)](#DLM6844565) |
 | [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [272](#DLM6844591) |
-| [17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (2) | [273(1)](#DLM6844593), (2) |
+| [17(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [273(1), (2)](#DLM6844593) |
 | [17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [245](#DLM6844509), [273(3)](#DLM6844593) |
 | [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [274](#DLM6844595), [276](#DLM6844597) |
 | [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [275](#DLM6844596), [276](#DLM6844597) |
@@ -6039,7 +6045,7 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [281](#DLM6844604) |
 | [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [283](#DLM6844608) |
 | [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [284](#DLM6844609) |
-| [23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md), (2) | [285](#DLM6844610) |
+| [23(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [285](#DLM6844610) |
 | [23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [286](#DLM6844615) |
 | [23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [287](#DLM6844616) |
 | [23(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) | [288](#DLM6844617) |
@@ -6059,7 +6065,7 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [297](#DLM6844638) |
 | [3(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [298](#DLM6844641) |
 | [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [299](#DLM6844642) |
-| [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md), (4) | [300](#DLM6844643) |
+| [3(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [300](#DLM6844643) |
 | [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [301](#DLM6844645) |
 | [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [302](#DLM6844646) |
 | [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [303](#DLM6844647) |
@@ -6071,7 +6077,7 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [309](#DLM6844658) |
 | [13(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [312(2), (3)](#DLM6844664) |
 | [13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [313](#DLM6844685) |
-| [13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md), (6) | [323](#DLM6844704) |
+| [13(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [323](#DLM6844704) |
 | [13(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [311](#DLM6844662) |
 | [13A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [310(1)](#DLM6844661) |
 | [13A(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [312(1)](#DLM6844664) |
@@ -6080,17 +6086,17 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [13B(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [316](#DLM6844693) |
 | [13B(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [317](#DLM6844694) |
 | [13B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [318](#DLM6844697) |
-| [13C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md), (3) | [319](#DLM6844699) |
+| [13C(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [319](#DLM6844699) |
 | [13C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [320](#DLM6844701) |
 | [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [321](#DLM6844702) |
 | [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [322](#DLM6844703) |
 | [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [325(1)](#DLM6844710) |
 | [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [326](#DLM6844729) |
-| [22(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md), (d) | [327](#DLM6844731) |
+| [22(c), (d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [327](#DLM6844731) |
 | [22(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [328](#DLM6844732) |
 | [22(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [329](#DLM6844733) |
 | [22(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [330](#DLM6844734) |
-| [23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md), (2) | [331](#DLM6844739) |
+| [23(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [331](#DLM6844739) |
 | [23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [332](#DLM6844740) |
 | [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [333](#DLM6844741) |
 | [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [334](#DLM6844742) |
@@ -6102,12 +6108,12 @@ Nothing in this schedule limits [sections 17 to 22](https://github.com/joshmcart
 | [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/117-mercantile-law-act-1908.md) | [340](#DLM6844756) |
 |  |  |
 | *Wages Protection and Contractors' Liens Act Repeal Act 1987 (1987 No 188)* |  |
-| [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md), (2) | Spent. |
+| [2(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) | Spent. |
 | [2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) | [Clause 16(2)](#DLM7067814), Schedule 1 |
 | [3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) | [341](#DLM7067807) |
 | [3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) | [342](#DLM7067810) |
 | [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) | [344](#DLM7067813) |
-| [3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md), (5) | [343](#DLM7067812) |
+| [3(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/188-wages-protection-and-contractors-liens-act-repeal-act-1987.md) | [343](#DLM7067812) |
 
 <a id="DLM6844797"></a>
 
@@ -7148,7 +7154,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 <a id="DLM6844949"></a>
 
-#### [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062) (1971 No 53)
+#### Armed Forces Discipline Act 1971 (1971 No 53)
 
 In [section 87A(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM403026), replace “subsection (1) of section 26 of the Sale of Goods Act 1908” with “section 152(1) of the Contract and Commercial Law Act 2017”.
 
@@ -7158,19 +7164,19 @@ In [section 150(r)](../1971/53-armed-forces-discipline-act-1971.md#DLM403659), r
 
 <a id="DLM6844950"></a>
 
-#### [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (1995 No 16)
+#### Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16)
 
 In [section 89A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), replace “section 5 of the Electronic Transactions Act 2002” with “section 209 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844951"></a>
 
-#### [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) (2004 No 72)
+#### Building Act 2004 (2004 No 72)
 
 In [section 362P(4)](../2004/72-building-act-2004.md#DLM6371138), replace “Sections 8(3) and (4) and 9 of the Contractual Remedies Act 1979” with “Sections 42 to 48 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844952"></a>
 
-#### [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) (2002 No 40)
+#### Climate Change Response Act 2002 (2002 No 40)
 
 In [section 147(2)(b)(iii)](../2002/40-climate-change-response-act-2002.md#DLM1662720), replace “the Electronic Transactions Act 2002” with “Part 4 of the Contract and Commercial Law Act 2017”.
 
@@ -7178,13 +7184,13 @@ In [section 148(2)(b)(ii)(B)](../2002/40-climate-change-response-act-2002.md#DLM
 
 <a id="DLM6844953"></a>
 
-#### [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) (1986 No 5)
+#### Commerce Act 1986 (1986 No 5)
 
 In [section 89(5)](../1986/5-commerce-act-1986.md#DLM89495), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844954"></a>
 
-#### [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) (1993 No 105)
+#### Companies Act 1993 (1993 No 105)
 
 In [section 40](../1993/105-companies-act-1993.md#DLM320151), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7192,7 +7198,7 @@ In [section 182(5)](../1993/105-companies-act-1993.md#DLM320850), replace “Not
 
 <a id="DLM6844955"></a>
 
-#### [Construction Contracts Act 2002](../2002/46-construction-contracts-act-2002.md#DLM163058) (2002 No 46)
+#### Construction Contracts Act 2002 (2002 No 46)
 
 In [section 24A(4)(a)](../2002/46-construction-contracts-act-2002.md#DLM6675872), replace “the Contractual Remedies Act 1979” with “subpart 3 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7200,7 +7206,7 @@ In [section 24A(4)(b)](../2002/46-construction-contracts-act-2002.md#DLM6675872)
 
 <a id="DLM6844956"></a>
 
-#### [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052) (1993 No 91)
+#### Consumer Guarantees Act 1993 (1993 No 91)
 
 In [section 20(3)](../1993/91-consumer-guarantees-act-1993.md#DLM312826), replace “section 37 of the Sale of Goods Act 1908” with “section 170 of the Contract and Commercial Law Act 2017”.
 
@@ -7208,7 +7214,7 @@ In [section 43(3)](../1993/91-consumer-guarantees-act-1993.md#DLM312859), replac
 
 <a id="DLM6844957"></a>
 
-#### [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511) (2003 No 52)
+#### Credit Contracts and Consumer Finance Act 2003 (2003 No 52)
 
 In [section 95(4)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213174), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7216,19 +7222,19 @@ In [section 135(1A)](../2003/52-credit-contracts-and-consumer-finance-act-2003.m
 
 <a id="DLM6844958"></a>
 
-#### [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) (2011 No 81)
+#### Criminal Procedure Act 2011 (2011 No 81)
 
 In [section 352(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360557) and (2), replace “section 26(1) of the Sale of Goods Act 1908” with “section 152(1) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844959"></a>
 
-#### [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) (1950 No 54)
+#### Crown Proceedings Act 1950 (1950 No 54)
 
 In [Schedule 1](../1950/54-crown-proceedings-act-1950.md#DLM262405), repeal the items relating to the Mercantile Law Act 1908 and the Sale of Goods Act 1908.
 
 <a id="DLM6844960"></a>
 
-#### [Deaths by Accidents Compensation Act 1952](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265835) (1952 No 35)
+#### Deaths by Accidents Compensation Act 1952 (1952 No 35)
 
 In [section 17](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265882), replace “section 12 of the Minors' Contracts Act 1969” with “sections 103 to 110 of the Contract and Commercial Law Act 2017”.
 
@@ -7238,13 +7244,13 @@ In [section 21](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM26589
 
 <a id="DLM6844961"></a>
 
-#### [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) (1990 No 28)
+#### Defence Act 1990 (1990 No 28)
 
 In [section 36(7)](../1990/28-defence-act-1990.md#DLM206046), replace “the Minors’ Contracts Act 1969” with “subpart 6 of Part 2 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844962"></a>
 
-#### [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281) (1988 No 110)
+#### Disputes Tribunal Act 1988 (1988 No 110)
 
 In [section 27(4)](../1988/110-disputes-tribunals-act-1988.md#DLM133670), replace “section 12 of the Minors' Contracts Act 1969” with “sections 103 to 110 of the Contract and Commercial Law Act 2017”.
 
@@ -7260,25 +7266,25 @@ In Schedule 1, [Part 2](../1988/110-disputes-tribunals-act-1988.md#DLM134178), i
 
 <a id="DLM6844964"></a>
 
-#### [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) (1993 No 87)
+#### Electoral Act 1993 (1993 No 87)
 
 In [section 213(4)](../1993/87-electoral-act-1993.md#DLM310318), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844965"></a>
 
-#### [Electricity Industry Act 2010](../2010/116-electricity-industry-act-2010.md#DLM2634200) (2010 No 116)
+#### Electricity Industry Act 2010 (2010 No 116)
 
 In the heading to [section 93](../2010/116-electricity-industry-act-2010.md#DLM2634491), replace “**Contracts Act 1970**” with “**contracts**”.
 
 <a id="DLM6844966"></a>
 
-#### [Electronic Identity Verification Act 2012](../2012/123-electronic-identity-verification-act-2012.md#DLM1777800) (2012 No 123)
+#### Electronic Identity Verification Act 2012 (2012 No 123)
 
 In [section 19(6)](../2012/123-electronic-identity-verification-act-2012.md#DLM4502600), replace “sections 6 and 22(1)(a) of the Electronic Transactions Act 2002” with “sections 210 and 226(1)(a) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844967"></a>
 
-#### [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) (2000 No 24)
+#### Employment Relations Act 2000 (2000 No 24)
 
 In [section 69ZG(2)(b)](../2000/24-employment-relations-act-2000.md#DLM1940674) and (3)(b), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7293,7 +7299,7 @@ Replace [section 162(a) to (g)](../2000/24-employment-relations-act-2000.md#DLM6
 
 <a id="DLM6844968"></a>
 
-#### [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) (1986 No 121)
+#### Fair Trading Act 1986 (1986 No 121)
 
 In [section 5D(5)(b)](../1986/121-fair-trading-act-1986.md#DLM6156603), replace “the Contractual Remedies Act 1979” with “subpart 3 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7305,13 +7311,13 @@ In [section 50(3)](../1986/121-fair-trading-act-1986.md#DLM97351), replace “th
 
 <a id="DLM6844969"></a>
 
-#### [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) (2013 No 69)
+#### Financial Markets Conduct Act 2013 (2013 No 69)
 
 In [section 16(3)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090946), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017 (which relates to illegal contracts)”.
 
 <a id="DLM6844970"></a>
 
-#### [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) (2003 No 51)
+#### Gambling Act 2003 (2003 No 51)
 
 In [section 14(1)](../2003/51-gambling-act-2003.md#DLM208238), replace “the Illegal Contracts Act 1970, and that Act” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017, and that subpart”.
 
@@ -7319,13 +7325,13 @@ In [section 116(4)](../2003/51-gambling-act-2003.md#DLM208683), replace “the I
 
 <a id="DLM6844971"></a>
 
-#### [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) (1994 No 88)
+#### Health and Disability Commissioner Act 1994 (1994 No 88)
 
 In [section 57(6)(a)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334121), replace “section 12 of the Minors' Contracts Act 1969” with “sections 103 to 110 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844972"></a>
 
-#### [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) (2015 No 70)
+#### Health and Safety at Work Act 2015 (2015 No 70)
 
 In [section 28(b)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976892), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7333,25 +7339,25 @@ In [section 29(1)(b)](../2015/70-health-and-safety-at-work-act-2015.md#DLM637560
 
 <a id="DLM7067816"></a>
 
-#### [Hineuru Claims Settlement Act 2016](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491601) (2016 No 33)
+#### Hineuru Claims Settlement Act 2016 (2016 No 33)
 
 In Schedule 4, [clause 2](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6492039), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844973"></a>
 
-#### [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386) (2003 No 129)
+#### Holidays Act 2003 (2003 No 129)
 
 In [section 6(3)(b)](../2003/129-holidays-act-2003.md#DLM236849), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844974"></a>
 
-#### [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902) (2016 No 2)
+#### Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2)
 
 In [section 13(b)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6693510), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844975"></a>
 
-#### [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) (1992 No 76)
+#### Housing Restructuring and Tenancy Matters Act 1992 (1992 No 76)
 
 In [section 103(5)](../1992/76-housing-restructuring-act-1992.md#DLM6090025), replace “Part 2 of the Electronic Transactions Act 2002” with “subpart 2 of Part 4 of the Contract and Commercial Law Act 2017”.
 
@@ -7365,7 +7371,7 @@ In [section 192(1)(a)(iv)](../1992/76-housing-restructuring-act-1992.md#DLM60917
 
 <a id="DLM6844976"></a>
 
-#### [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) (1993 No 82)
+#### Human Rights Act 1993 (1993 No 82)
 
 In [section 92I(3)(g)](../1993/82-human-rights-act-1993.md#DLM304940), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7375,19 +7381,19 @@ In [section 153(2)](../1993/82-human-rights-act-1993.md#DLM305761), replace “t
 
 <a id="DLM6844978"></a>
 
-#### [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) (2009 No 51)
+#### Immigration Act 2009 (2009 No 51)
 
 In [section 365A(3)(a)](../2009/51-immigration-act-2009.md#DLM6471319), replace “sections 16 and 20(1)(b) of the Electronic Transactions Act 2002” with “sections 220 and 224(1)(b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844977"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 In [section EE 3(1)(c)](../2007/97-income-tax-act-2007.md#DLM1514500), replace “the Sale of Goods Act 1908” with “Part 3, subparts 1 to 6 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844979"></a>
 
-#### [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) (2006 No 40)
+#### KiwiSaver Act 2006 (2006 No 40)
 
 In [section 35(2)(b)](../2006/40-kiwisaver-act-2006.md#DLM378874), (3)(b), (4)(a), and (5)(b), replace “the Minors’ Contracts Act 1969” with “subpart 6 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7397,13 +7403,13 @@ In [section 219(1)](../2006/40-kiwisaver-act-2006.md#DLM379467), replace “the 
 
 <a id="DLM6844980"></a>
 
-#### [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) (2003 No 118)
+#### Land Transport Management Act 2003 (2003 No 118)
 
 In [section 52(3A)(b)](../2003/118-land-transport-management-act-2003.md#DLM227558), replace “the Electronic Transactions Act 2002” with “Part 4 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844981"></a>
 
-#### [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (2012 No 119)
+#### Legislation Act 2012 (2012 No 119)
 
 In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), repeal the item relating to the Electronic Transactions Act 2002.
 
@@ -7415,7 +7421,7 @@ In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <a id="DLM6844983"></a>
 
-#### [Life Insurance Act 1908](../1908/105-life-insurance-act-1908.md#DLM169542) (1908 No 105)
+#### Life Insurance Act 1908 (1908 No 105)
 
 In [section 66A](../1908/105-life-insurance-act-1908.md#DLM170344), replace “section 9 of the Minors' Contracts Act 1969” with “sections 98 to 101 of the Contract and Commercial Law Act 2017”.
 
@@ -7431,7 +7437,7 @@ In [section 67(2)](../1908/105-life-insurance-act-1908.md#DLM170353), replace �
 
 <a id="DLM6844984"></a>
 
-#### [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) (2010 No 110)
+#### Limitation Act 2010 (2010 No 110)
 
 In [section 4](../2010/110-limitation-act-2010.md#DLM2033127), definition of **Disputes Tribunal**, replace paragraph (b)(ii) with:
 
@@ -7451,7 +7457,7 @@ Replace [section 37(1)](../2010/110-limitation-act-2010.md#DLM2033246) with:
 
 <a id="DLM6844987"></a>
 
-#### [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463) (2004 No 78)
+#### Maori Fisheries Act 2004 (2004 No 78)
 
 In [section 73(3)](../2004/78-maori-fisheries-act-2004.md#DLM312344), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7461,13 +7467,13 @@ In [section 175(3)](../2004/78-maori-fisheries-act-2004.md#DLM313057), replace �
 
 <a id="DLM6844988"></a>
 
-#### [Maori Reserved Land Amendment Act 1997](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418642) (1997 No 101)
+#### Maori Reserved Land Amendment Act 1997 (1997 No 101)
 
 In [sections 7(2)](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418656), [8(4)](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418657), and [9(3)](../1997/101-maori-reserved-land-amendment-act-1997.md#DLM418664), replace “section 3 of the Illegal Contracts Act 1970” with “section 71 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844989"></a>
 
-#### [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) (1994 No 104)
+#### Maritime Transport Act 1994 (1994 No 104)
 
 In [section 86(4)(b)](../1994/104-maritime-transport-act-1994.md#DLM336205), replace “the Carriage of Goods Act 1979” with “subpart 1 of Part 5 of the Contract and Commercial Law Act 2017”.
 
@@ -7477,7 +7483,7 @@ In [section 198(6)](../1994/104-maritime-transport-act-1994.md#DLM336787), defin
 
 <a id="DLM6844991"></a>
 
-#### [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) (2003 No 12)
+#### Motor Vehicle Sales Act 2003 (2003 No 12)
 
 Replace [section 89(1)(a)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188866) with:
 
@@ -7494,7 +7500,7 @@ Replace [section 89(1)(b)(iv)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188
 
 <a id="DLM6844992"></a>
 
-#### [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) (1981 No 119)
+#### New Zealand Railways Corporation Act 1981 (1981 No 119)
 
 In [section 18(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57635) and (4), replace “the Carriage of Goods Act 1979” with “subpart 1 of Part 5 of the Contract and Commercial Law Act 2017”.
 
@@ -7506,37 +7512,37 @@ In [section 111(1)(k)](../1981/119-new-zealand-railways-corporation-act-1981.md#
 
 <a id="DLM6844993"></a>
 
-#### [NgāiTakoto Claims Settlement Act 2015](../2015/78-ngaitakoto-claims-settlement-act-2015.md#DLM6578300) (2015 No 78)
+#### NgāiTakoto Claims Settlement Act 2015 (2015 No 78)
 
 In Schedule 5, [clause 2](../2015/78-ngaitakoto-claims-settlement-act-2015.md#DLM6579014), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM7067817"></a>
 
-#### [Ngāruahine Claims Settlement Act 2016](../2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6536701) (2016 No 93)
+#### Ngāruahine Claims Settlement Act 2016 (2016 No 93)
 
 In Schedule 4, [clause 2](../2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6131275), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844994"></a>
 
-#### [Ngāti Hauā Claims Settlement Act 2014](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM5657901) (2014 No 75)
+#### Ngāti Hauā Claims Settlement Act 2014 (2014 No 75)
 
 In Schedule 5, [clause 2](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM6053003), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844995"></a>
 
-#### [Ngāti Koroki Kahukura Claims Settlement Act 2014](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5540900) (2014 No 74)
+#### Ngāti Koroki Kahukura Claims Settlement Act 2014 (2014 No 74)
 
 In Schedule 4, [clause 2](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM6052802), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844996"></a>
 
-#### [Ngāti Kuri Claims Settlement Act 2015](../2015/76-ngati-kuri-claims-settlement-act-2015.md#DLM6055801) (2015 No 76)
+#### Ngāti Kuri Claims Settlement Act 2015 (2015 No 76)
 
 In Schedule 5, [clause 2](../2015/76-ngati-kuri-claims-settlement-act-2015.md#DLM6058616), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6844997"></a>
 
-#### [Overseas Investment Act 2005](../2005/82-overseas-investment-act-2005.md#DLM356880) (2005 No 82)
+#### Overseas Investment Act 2005 (2005 No 82)
 
 In [section 29(1)(a)](../2005/82-overseas-investment-act-2005.md#DLM358041), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7544,19 +7550,19 @@ In [section 29(2)(a)](../2005/82-overseas-investment-act-2005.md#DLM358041), rep
 
 <a id="DLM6844998"></a>
 
-#### [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) (1999 No 126)
+#### Personal Property Securities Act 1999 (1999 No 126)
 
 In [section 53(2)](../1999/126-personal-property-securities-act-1999.md#DLM46264), replace “section 3 of the Mercantile Law Act 1908 and section 27 of the Sale of Goods Act 1908 where this section applies and either or both” with “sections 153, 154, and 297 to 300 of the Contract and Commercial Law Act 2017 where this section applies and any”.
 
 <a id="DLM6844999"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 In [section 88(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), replace “section 12 of the Minors' Contracts Act 1969” with “sections 103 to 110 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845000"></a>
 
-#### [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961) (2007 No 91)
+#### Property Law Act 2007 (2007 No 91)
 
 In [section 4](../2007/91-property-law-act-2007.md#DLM968969), definition of **instrument**, paragraph (a)(ii), replace “the Electronic Transactions Act 2002” with “Part 4 of the Contract and Commercial Law Act 2017”.
 
@@ -7566,19 +7572,19 @@ Replace [section 267(5)(a)(ii)](../2007/91-property-law-act-2007.md#DLM969478) w
 
 <a id="DLM7067818"></a>
 
-#### [Rangitāne o Manawatu Claims Settlement Act 2016](../2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md#DLM6679901) (2016 No 100)
+#### Rangitāne o Manawatu Claims Settlement Act 2016 (2016 No 100)
 
 In Schedule 4, [clause 2](../2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md#DLM6680330), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845002"></a>
 
-#### [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) (2008 No 66)
+#### Real Estate Agents Act 2008 (2008 No 66)
 
 In [section 126(4)](../2008/66-real-estate-agents-act-2008.md#DLM1152117), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845003"></a>
 
-#### [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) (1986 No 120)
+#### Residential Tenancies Act 1986 (1986 No 120)
 
 In [section 14(4)](../1986/120-residential-tenancies-act-1986.md#DLM95032) and (5), replace “the Minors’ Contracts Act 1969” with “subpart 6 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7586,25 +7592,25 @@ In [section 94(5)](../1986/120-residential-tenancies-act-1986.md#DLM95907), repl
 
 <a id="DLM6845004"></a>
 
-#### [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) (2003 No 112)
+#### Retirement Villages Act 2003 (2003 No 112)
 
 In [section 84(3)](../2003/112-retirement-villages-act-2003.md#DLM220946), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845005"></a>
 
-#### [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) (2012 No 1)
+#### Road User Charges Act 2012 (2012 No 1)
 
 In Schedule 2, [clauses 1(3)(c)](../2012/1-road-user-charges-act-2012.md#DLM3395091) and [2(3)(b)](../2012/1-road-user-charges-act-2012.md#DLM3395093), replace “the Electronic Transactions Act 2002” with “Part 4 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845006"></a>
 
-#### [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190) (1990 No 108)
+#### Smoke-free Environments Act 1990 (1990 No 108)
 
 In [section 28A(4)](../1990/108-smoke-free-environments-act-1990.md#DLM3913908), replace “the Illegal Contracts Act 1970” with “subpart 5 of Part 2 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845007"></a>
 
-#### [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) (2011 No 62)
+#### Student Loan Scheme Act 2011 (2011 No 62)
 
 In [section 205](../2011/62-student-loan-scheme-act-2011.md#DLM3180415), replace “the Minors’ Contracts Act 1969” with “subpart 6 of Part 2 of the Contract and Commercial Law Act 2017”.
 
@@ -7618,13 +7624,13 @@ In [section 212(4)](../2011/62-student-loan-scheme-act-2011.md#DLM3180431), repl
 
 <a id="DLM7067819"></a>
 
-#### [Taranaki Iwi Claims Settlement Act 2016](../2016/95-taranaki-iwi-claims-settlement-act-2016.md#DLM6684801) (2016 No 95)
+#### Taranaki Iwi Claims Settlement Act 2016 (2016 No 95)
 
 In Schedule 3, [clause 2](../2016/95-taranaki-iwi-claims-settlement-act-2016.md#DLM6685288), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845008"></a>
 
-#### [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (1994 No 166)
+#### Tax Administration Act 1994 (1994 No 166)
 
 In [section 13B(1)](../1994/166-tax-administration-act-1994.md#DLM6866161), replace “the Electronic Transactions Act 2002” with “Part 4 of the Contract and Commercial Law Act 2017”.
 
@@ -7646,31 +7652,31 @@ In [section 36(3)(a)(ii)](../1994/166-tax-administration-act-1994.md#DLM351127),
 
 <a id="DLM7067820"></a>
 
-#### [Te Atiawa Claims Settlement Act 2016](../2016/94-te-atiawa-claims-settlement-act-2016.md#DLM6460000) (2016 No 94)
+#### Te Atiawa Claims Settlement Act 2016 (2016 No 94)
 
 In Schedule 4, [clause 2](../2016/94-te-atiawa-claims-settlement-act-2016.md#DLM6460404), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845009"></a>
 
-#### [Te Aupouri Claims Settlement Act 2015](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576302) (2015 No 77)
+#### Te Aupouri Claims Settlement Act 2015 (2015 No 77)
 
 In Schedule 5, [clause 2](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6577075), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845010"></a>
 
-#### [Te Kawerau ā Maki Claims Settlement Act 2015](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055201) (2015 No 75)
+#### Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75)
 
 In Schedule 4, [clause 2](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055707), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845011"></a>
 
-#### [Te Rarawa Claims Settlement Act 2015](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577202) (2015 No 79)
+#### Te Rarawa Claims Settlement Act 2015 (2015 No 79)
 
 In Schedule 6, [clause 2](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6578221), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845012"></a>
 
-#### [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) (1993 No 4)
+#### Te Ture Whenua Maori Act 1993 (1993 No 4)
 
 Replace [section 24A](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290558) with:
 
@@ -7685,7 +7691,7 @@ Replace [section 24A](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290558) with
 
 <a id="DLM6845014"></a>
 
-#### [Tūhoe Claims Settlement Act 2014](../2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481200) (2014 No 50)
+#### Tūhoe Claims Settlement Act 2014 (2014 No 50)
 
 In Schedule 3, [clause 2](../2014/50-tuhoe-claims-settlement-act-2014.md#DLM6067309), replace “section 22(1)(a) and (b) of the Electronic Transactions Act 2002” with “section 226(1)(a) and (b) of the Contract and Commercial Law Act 2017”.
 
@@ -7695,7 +7701,7 @@ In Schedule 3, [clause 2](../2014/50-tuhoe-claims-settlement-act-2014.md#DLM6067
 
 <a id="DLM6845016"></a>
 
-#### [Armed Forces Discipline Rules of Procedure 2008](../../../secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md#DLM1462458) (SR 2008/237)
+#### Armed Forces Discipline Rules of Procedure 2008 (SR 2008/237)
 
 In [rule 152(1)](../../../secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md#DLM1462426)and (2), replace “section 26(1) of the Sale of Goods Act 1908” with “section 152(1) of the Contract and Commercial Law Act 2017”.
 
@@ -7703,25 +7709,25 @@ In [rule 153](../../../secondary-legislation/pco-drafted/2008/237-armed-forces-d
 
 <a id="DLM6845017"></a>
 
-#### [Crown Minerals (Minerals Other than Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120012) (SR 2007/399)
+#### Crown Minerals (Minerals Other than Petroleum) Regulations 2007 (SR 2007/399)
 
 In [regulation 6(3)](../../../secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md#DLM1120057), replace “section 22 of the Electronic Transactions Act 2002” with “section 226 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845018"></a>
 
-#### [Crown Minerals (Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md#DLM437862) (SR 2007/138)
+#### Crown Minerals (Petroleum) Regulations 2007 (SR 2007/138)
 
 In [regulation 6(3)](../../../secondary-legislation/pco-drafted/2007/138-crown-minerals-petroleum-regulations-2007.md#DLM438013), replace “section 22 of the Electronic Transactions Act 2002” with “section 226 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM7067821"></a>
 
-#### [Education (School Risk Management Scheme) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/39-education-school-risk-management-scheme-regulations-2003.md#DLM184546) (SR 2003/39)
+#### Education (School Risk Management Scheme) Regulations 2003 (SR 2003/39)
 
 In the Schedule, [clause 21](../../../secondary-legislation/pco-drafted/2003/39-education-school-risk-management-scheme-regulations-2003.md#DLM185357), replace “section 4 of the Contracts (Privity) Act 1982” with “section 12 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845019"></a>
 
-#### [Patents Regulations 2014](../../../secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md#DLM6166200) (LI 2014/275)
+#### Patents Regulations 2014 (LI 2014/275)
 
 In [regulation 17](../../../secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md#DLM6166250), replace “section 18 of the Electronic Transactions Act 2002” with “section 222 of the Contract and Commercial Law Act 2017”.
 
@@ -7729,13 +7735,13 @@ In [regulation 22(2)](../../../secondary-legislation/pco-drafted/2014/275-patent
 
 <a id="DLM6845020"></a>
 
-#### [Sports Fish Licences, Fees, and Forms Notice 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) (LI 2016/202)
+#### Sports Fish Licences, Fees, and Forms Notice 2016 (LI 2016/202)
 
 In [clause 17(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md), replace “the Electronic Transactions Act 2002” with “Part 4 of the Contract and Commercial Law Act 2017”.
 
 <a id="DLM6845021"></a>
 
-#### [Trade Marks Regulations 2003](../../../secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md#DLM200880) (SR 2003/187)
+#### Trade Marks Regulations 2003 (SR 2003/187)
 
 In [regulation 6(2)](../../../secondary-legislation/pco-drafted/2003/187-trade-marks-regulations-2003.md#DLM201916), replace “section 22 of the Electronic Transactions Act 2002” with “section 226 of the Contract and Commercial Law Act 2017”.
 
@@ -7743,7 +7749,7 @@ In [regulation 7](../../../secondary-legislation/pco-drafted/2003/187-trade-mark
 
 <a id="DLM6845022"></a>
 
-#### [Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md#DLM2055711) (SR 2009/144)
+#### Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009 (SR 2009/144)
 
 In [regulation 40](../../../secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md#DLM2055777), replace “the Electronic Transactions Act 2002” with “Part 4 of the Contract and Commercial Law Act 2017”.
 
@@ -7762,5 +7768,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
