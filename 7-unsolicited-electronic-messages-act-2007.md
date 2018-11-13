@@ -9,9 +9,9 @@ assent: "2007-03-05"
 
 # Unsolicited Electronic Messages Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/7/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/7-unsolicited-electronic-messages-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/7/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 13 November 2018
 
 **Assent:** 5 March 2007
 
@@ -155,7 +155,7 @@ where the production of the list, collection, or compilation is, to any extent, 
 
 **services** has the same meaning as in [section 2(1)](../1993/91-consumer-guarantees-act-1993.md#DLM311058) of the Consumer Guarantees Act 1993
 
-**telecommunication** has the same meaning as in [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001
+**telecommunication** has the same meaning as in [section 3](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
 
 **telecommunications service** means any goods, services, equipment, and facilities that enable or facilitate telecommunication
 
@@ -177,6 +177,12 @@ where the production of the list, collection, or compilation is, to any extent, 
   - (ii) begins with an international access code directly followed by “64”.
 
 2001 No 103 [s 5](../2001/103-telecommunications-act-2001.md#DLM124974); Spam Act 2003 ss 4, 7, Sch 2 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **telecommunication**: replaced, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
+
+</details>
 
 <a id="DLM405196"></a>
 
@@ -1118,6 +1124,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
