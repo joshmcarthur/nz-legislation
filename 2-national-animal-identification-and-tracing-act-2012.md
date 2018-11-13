@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2018-08-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 August 2018
+**Version as at:** 13 November 2018
 
 **Assent:** 20 February 2012
 
@@ -1787,7 +1787,7 @@ The enactments specified in [Schedule 4](#DLM3430575) are amended in the manner 
 
 **access information** includes codes, passwords, and encryption keys, and any related information that enables access to a computer system or any other data storage device
 
-**call associated data** has the meaning given in [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
+**call associated data** has the meaning given in [section 3](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
 
 **computer system**—
 
@@ -1809,7 +1809,7 @@ The enactments specified in [Schedule 4](#DLM3430575) are amended in the manner 
 
 **law enforcement agency** means the Ministry or the NAIT organisation
 
-**network operator** has the meaning given in [section 3(1)](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
+**network operator** has the meaning given in [section 3](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5177930) of the Telecommunications (Interception Capability and Security) Act 2013
 
 **Registrar** and **Deputy Registrar** mean the Registrar and Deputy Registrar of the District Court
 
@@ -1830,7 +1830,9 @@ The enactments specified in [Schedule 4](#DLM3430575) are amended in the manner 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 1(1) **call associated data**: amended, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Schedule 2 clause 1(1) **call associated data**: amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
+- Schedule 2 clause 1(1) **network operator**: amended, on 13 November 2018, by [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659) of the Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48).
 - Schedule 2 clause 1(1) **network operator**: amended, on 11 May 2014, by [section 123](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178193) of the Telecommunications (Interception Capability and Security) Act 2013 (2013 No 91).
 - Schedule 2 clause 1(1) **search power**: replaced, on 23 August 2018, by [section 8(1)](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72288) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
 
@@ -3667,6 +3669,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
 
 [National Animal Identification and Tracing Amendment Act 2018](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72266) (2018 No 26)
 
