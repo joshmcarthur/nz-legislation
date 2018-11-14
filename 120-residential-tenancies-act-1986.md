@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2017-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 17 December 1986
 
@@ -211,7 +211,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 
 (3) For the purposes of this Act, where any premises that are subject to a legal or an equitable lease are used for both commercial and residential purposes, the premises shall be deemed to be residential premises unless it is proved that the premises were let principally for purposes other than residential purposes.
 
-[1952 No 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) [s 104A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1955 No 50 s 2; 1973 No 26 s 2; 1975 No 36 s 4; Residential Tenancies Act 1978–1981 s 5 (SA)
+1952 No 51 [s 104A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1955 No 50 s 2; 1973 No 26 s 2; 1975 No 36 s 4; Residential Tenancies Act 1978–1981 s 5 (SA)
 
 <details><summary>Amendment history</summary>
 
@@ -389,7 +389,7 @@ Residential Tenancies Act 1978–1981 s 7 (SA)
 - (a) remains subject to [sections 104A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [104B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [107B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), and [116A to 116M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) (except [section 116B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)) of the Property Law Act 1952 (the **specified sections of the 1952 Act**), so far as those sections were applicable to the tenancy immediately before the commencement, on 1 January 2008, of the [Property Law Act 2007](../2007/91-property-law-act-2007.md#DLM968961), and as if those sections had not been repealed by that Act; and
 - (b) is subject to subsections (3) to (6).
 
-(3) No covenant or agreement, whether entered into before or after the commencement, on 19 September 1975, of the Property Law Amendment Act 1975 has, from that commencement, any force or effect to deprive the lessor or lessee of any dwellinghouse of any right, power, privilege, or other benefit provided for in any of the specified sections of the [1952 Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md).
+(3) No covenant or agreement, whether entered into before or after the commencement, on 19 September 1975, of the Property Law Amendment Act 1975 has, from that commencement, any force or effect to deprive the lessor or lessee of any dwellinghouse of any right, power, privilege, or other benefit provided for in any of the specified sections of the 1952 Act.
 
 (4) Subsection (3) does not apply in respect of any lease of a dwellinghouse if the rent thereby reserved does not exceed 50% of the equitable rent of the dwellinghouse.
 
@@ -567,7 +567,7 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 
 (2) For the purposes of subsection (1)(b), a person makes a complaint when proceedings in relation to that complaint are commenced by the complainant or the Commission.
 
-1991 No 22 s 39; [1993 No 82](../1993/82-human-rights-act-1993.md#DLM304211) [s 145](../1993/82-human-rights-act-1993.md#DLM305710)
+1991 No 22 s 39; 1993 No 82 [s 145](../1993/82-human-rights-act-1993.md#DLM305710)
 
 <details><summary>Amendment history</summary>
 
@@ -1608,7 +1608,7 @@ Residential Tenancies Act 1978–1981 s 47 (SA)
 
 (5) In this section, unless the context otherwise requires, **premises** includes facilities.
 
-[1952 No 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) [s 116D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 ss 42, 43 (SA)
+1952 No 51 [s 116D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 ss 42, 43 (SA)
 
 <details><summary>Amendment history</summary>
 
@@ -1630,7 +1630,7 @@ Residential Tenancies Act 1978–1981 s 47 (SA)
 
 (2) Where any person (other than the landlord or any person acting on the landlord's behalf or with the landlord's authority) intentionally or carelessly damages the premises while the tenant is in the premises, it shall be presumed that the tenant permitted that person to be in the premises unless the tenant proves that he or she took all reasonable steps to prevent that person from entering the premises or (as the case may require) to eject that person from the premises.
 
-[1952 No 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)[s 116E(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 s 52 (SA)
+1952 No 51[s 116E(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 s 52 (SA)
 
 <a id="DLM95092"></a>
 
@@ -1713,7 +1713,7 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 
 (6) Where a tenant assigns his or her interest under the tenancy agreement to any other person with the consent of the landlord and in accordance with any conditions attached to that consent by the landlord, the tenant shall, on the date on which the assignment takes effect, cease to be responsible to the landlord for the obligations imposed on the tenant by the agreement and this Act, but without prejudice to any liability already incurred by the tenant to the landlord in respect of anything done or omitted to be done before that date.
 
-[1952 No 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) [s 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1965 No 16 s 3; 1975 No 36 s 9(1); Residential Tenancies Act 1978–1981 s 52 (SA)
+1952 No 51 [s 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1965 No 16 s 3; 1975 No 36 s 9(1); Residential Tenancies Act 1978–1981 s 52 (SA)
 
 <details><summary>Amendment history</summary>
 
@@ -1765,7 +1765,7 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 
 (5) In this section **premises** includes facilities.
 
-[1952 No 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) s [116H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 s 46(1), (2), (4) (SA)
+1952 No 51 s [116H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 s 46(1), (2), (4) (SA)
 
 <details><summary>Amendment history</summary>
 
@@ -1865,7 +1865,7 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 
 (8) Nothing in this section shall apply in respect of any tenancy granted by the Armed Forces to any person subject to the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062).
 
-[1952 No 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) [s 116G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 s 49 (SA)
+1952 No 51 [s 116G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md); 1975 No 36 s 10; Residential Tenancies Act 1978–1981 s 49 (SA)
 
 <details><summary>Amendment history</summary>
 
@@ -3309,11 +3309,31 @@ A boarding house tenancy terminates 48 hours after the death of a sole tenant un
 
 </details>
 
+<a id="LMS137793"></a>
+
+#### 67A Appointment of temporary acting Principal Tenancy Adjudicator, Deputy Principal Tenancy Adjudicator, or Tenancy Adjudicator
+
+(1) If the Principal Tenancy Adjudicator, the Deputy Principal Tenancy Adjudicator, or a Tenancy Adjudicator becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if the Principal Tenancy Adjudicator, the Deputy Principal Tenancy Adjudicator, or a Tenancy Adjudicator considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Governor-General, on the joint recommendation of the Minister and the Minister of Justice, may appoint a suitable person as the acting Principal Tenancy Adjudicator, the acting Deputy Principal Tenancy Adjudicator, or an acting Tenancy Adjudicator for the period or purpose stated in the appointment.
+
+(2) No person may be appointed as an acting Principal Tenancy Adjudicator, acting Deputy Principal Tenancy Adjudicator, or acting Tenancy Adjudicator unless he or she is eligible for appointment to the relevant position.
+
+(3) An acting Principal Tenancy Adjudicator, acting Deputy Principal Tenancy Adjudicator, or acting Tenancy Adjudicator is, while acting in that position, to be treated as the Principal Tenancy Adjudicator, the Deputy Principal Tenancy Adjudicator, or a Tenancy Adjudicator.
+
+(4) No appointment of an acting Principal Tenancy Adjudicator, acting Deputy Principal Tenancy Adjudicator, or acting Tenancy Adjudicator, no act done by an acting Principal Tenancy Adjudicator, acting Deputy Principal Tenancy Adjudicator, or acting Tenancy Adjudicator, and no act done by the Tenancy Tribunal may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: inserted, on 14 November 2018, by [section 256](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374571) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM95554"></a>
 
 #### 68 Term of office of Tenancy Adjudicators
 
-(1) Every Tenancy Adjudicator shall be appointed for a term not exceeding 3 years commencing on the date of the appointment or on such other date as may be specified in the instrument of appointment.
+(1) Every Tenancy Adjudicator must be appointed for a term of up to 5 years commencing on the date of the appointment or on such other date as may be specified in the instrument of appointment.
+
+(1A) A person appointed under subsection (1) may be reappointed.
 
 (2) *\[Repealed\]*
 
@@ -3327,14 +3347,26 @@ A boarding house tenancy terminates 48 hours after the death of a sole tenant un
 - (b) a successor to that person is appointed; or
 - (c) that person is informed in writing by the Minister of Justice and the Minister that that person is not to be reappointed and that a successor to that person is not to be appointed.
 
-(6) Every person who was a Tenancy Adjudicator shall, notwithstanding the expiry of that Tenancy Adjudicator's term of office or that Tenancy Adjudicator's retirement or resignation from office, be deemed to continue to be a Tenancy Adjudicator for the purpose of finally disposing of any matter that was still before the Tribunal on the date of expiry of the term of office, or the effective date of the retirement or the resignation, of that Tenancy Adjudicator.
+(6) A Tenancy Adjudicator who continues in office for any period under subsection (5) may act as an Adjudicator during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Tribunal before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(7) A Tenancy Adjudicator who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
+(8) In this section, **Tenancy Adjudicator** includes the Principal Tenancy Adjudicator and the Deputy Principal Tenancy Adjudicator.
 
 <details><summary>Amendment history</summary>
 
+- Section 68(1): amended, on 14 November 2018, by [section 257(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374573) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 68(1A): inserted, on 14 November 2018, by [section 257(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374573) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 68(2): repealed, on 1 October 2010, by [section 51(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991395) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 68(3): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 68(5): replaced, on 1 May 1996, by [section 29](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373679) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 68(5)(c): amended, on 1 October 2010, by [section 51(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991395) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 68(6): replaced, on 14 November 2018, by [section 257(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374573) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 68(7): inserted, on 14 November 2018, by [section 257(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374573) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 68(8): inserted, on 14 November 2018, by [section 257(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374573) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3900,17 +3932,21 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 (4) In any case to which subsection (3)(a) applies, the Tenancy Mediator may include in the Tenancy Mediator’s report to the chief executive any statement of facts agreed to by the parties, a summary of the points settled in mediation and those still requiring determination by the Tribunal, and any comments that the Tenancy Mediator may wish to make on the conduct of the parties so far as that may be relevant to the question of costs before the Tribunal in accordance with [section 102(2)(c)](#DLM95921), but shall in all respects strictly observe the provisions of [sections 89](#DLM95595) and [90](#DLM95596).
 
-(5) The chief executive and the chief executive of the Ministry of Justice must make arrangements under which an order made by a Tenancy Mediator to give effect to an agreed settlement will be referred to a Tenancy Adjudicator for sealing on an application made by the Tenancy Mediator or a party—
+(5) The chief executive and the chief executive of the Ministry of Justice must make arrangements under which an order made by a Tenancy Mediator to give effect to an agreed settlement will be referred to a Tenancy Adjudicator or Registrar for sealing on an application made by the Tenancy Mediator or a party—
 
 - (a) to the appropriate Registrar; or
 - (b) by any electronic means (for example, through an Internet site) approved by the chief executive and the chief executive of the Ministry of Justice (if the arrangements allow applications to be made by electronic means).
 
-(5A) The Tenancy Adjudicator must seal a copy of the order, unless subsection (6) applies.
+(5A) The Tenancy Adjudicator or Registrar must seal a copy of the order, unless subsection (6) or (6A) applies.
 
 (6) Where that Tenancy Adjudicator believes that the order made by the Tenancy Mediator is outside the powers of the Tenancy Mediator to make, the Tenancy Adjudicator shall, instead of sealing the copy of the order,—
 
 - (a) decline to seal the order, and direct the chief executive to refer the matter to a Tenancy Mediator for further consideration in accordance with any directions given by the Tenancy Adjudicator; or
 - (b) direct that the matter be reconsidered and determined by the Tribunal.
+
+(6A) Where a Registrar to whom an order has been referred for sealing considers that the order is outside the powers of the Tenancy Mediator to make, the Registrar must, instead of sealing the copy of the order, decline to seal the order and refer the order to a Tenancy Adjudicator for consideration.
+
+(6B) If an order is referred to a Tenancy Adjudicator under subsection (6A), he or she must treat the order as if it had been referred directly to him or her under subsection (5).
 
 (7) Where any copy of an order made by a Tenancy Mediator is sealed under this section, it shall have effect as an order of the Tribunal, and shall be enforceable accordingly.
 
@@ -3931,8 +3967,13 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 - Section 88(4): amended, on 1 July 2016, by [section 28(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681442) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 88(4): amended, on 1 October 2010, by [section 61(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 88(5): replaced, on 1 July 2016, by [section 28(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681442) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 88(5): amended, on 14 November 2018, by [section 259(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374576) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 88(5A): inserted, on 1 July 2016, by [section 28(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681442) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 88(5A): amended, on 14 November 2018, by [section 259(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374576) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 88(5A): amended, on 14 November 2018, by [section 259(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374576) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 88(6)(a): replaced, on 1 October 2010, by [section 61(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 88(6A): inserted, on 14 November 2018, by [section 259(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374576) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 88(6B): inserted, on 14 November 2018, by [section 259(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374576) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 88(8): inserted, on 14 April 2014, by [section 6](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558310) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
 - Section 88(8)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -4108,6 +4149,23 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 </details>
 
+<a id="LMS137836"></a>
+
+#### 92A Tribunal may strike out proceeding
+
+The Tribunal may strike out, in whole or in part, a proceeding if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+<details><summary>Amendment history</summary>
+
+- Section 92A: inserted, on 14 November 2018, by [section 260](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374577) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM95903"></a>
 
 #### 93 Right of audience
@@ -4228,9 +4286,18 @@ prescribed by or under this Act and relating to the proceedings.
 
 (3) The Tribunal may extend any such time limit notwithstanding that the application for the extension is not made until after the expiration of the time appointed or fixed.
 
+(3A) The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the Tenancy Adjudicator conducting the hearing considers it appropriate and the necessary facilities are available.
+
 (4) Except as expressly provided in this Act or in any regulations made under this Act, the Tribunal may regulate its own procedure in such manner as it thinks fit.
 
-(5) Subject to the provisions of this Act and of any regulations made under this Act, and to any directions of the Principal Tenancy Adjudicator, the Tenancy Adjudicator who is sitting in any particular case, or, where 2 or more Tenancy Adjudicators are sitting, the Tenancy Adjudicator who is presiding, may give all such directions and do all such things as are necessary or desirable for the expeditious and just hearing and determination of the case.
+(5) Subject to the provisions of this Act and of any regulations made under this Act, and to any directions of the Principal Tenancy Adjudicator under [section 115](#DLM95951), the Tenancy Adjudicator who is sitting in any particular case, or, where 2 or more Tenancy Adjudicators are sitting, the Tenancy Adjudicator who is presiding, may give all such directions and do all such things as are necessary or desirable for the expeditious and just hearing and determination of the case.
+
+<details><summary>Amendment history</summary>
+
+- Section 96(3A): inserted, on 14 November 2018, by [section 261(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374579) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 96(5): amended, on 14 November 2018, by [section 261(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374579) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM95912"></a>
 
@@ -4421,13 +4488,15 @@ The Tribunal may state a case for the opinion of the High Court on any question 
 
 #### 106 Enforcement of possession orders
 
-(1) Every possession order shall, on being filed in the appropriate office of the District Court, have effect as if it were a warrant for the recovery of the premises issued by the Registrar of the court under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
+(1) Every possession order shall, on being filed in the appropriate office of the District Court, have effect as if it were a warrant for the recovery of land issued by the Registrar of the court under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200).
 
-(2) Where any such order is filed in the District Court, [section 139(1)](../2016/49-district-court-act-2016.md#DLM6942467) of the District Court Act 2016 applies as if the reference to a District Court Judge were a reference to a Tenancy Adjudicator.
+(2) Where any such order is filed in the District Court, [section 138(1)](../2016/49-district-court-act-2016.md#DLM6942466) of the District Court Act 2016 applies as if the reference to a District Court Judge were a reference to a Tenancy Adjudicator.
 
 <details><summary>Amendment history</summary>
 
+- Section 106(1): amended, on 14 November 2018, by [section 263(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374580) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 106(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 106(2): amended, on 14 November 2018, by [section 263(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374580) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 106(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -4602,14 +4671,26 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 
 </details>
 
+<a id="LMS137845"></a>
+
+#### 111A Offence of breaching suppression order
+
+A person who breaches an order made under [section 95(3)](#DLM95910) is liable on conviction to a fine not exceeding $3,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 111A: inserted, on 14 November 2018, by [section 264](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374581) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM95945"></a>
 
 #### 112 Contempt
 
 (1) Every person commits an offence and is liable on conviction to a fine not exceeding $2,000 who—
 
-- (a) wilfully assaults, insults, or obstructs a Tenancy Adjudicator, or any witness or any officer of the Tribunal during a sitting of the Tribunal or while a Tenancy Adjudicator, a witness, or an officer of the Tribunal is going to, or returning from, a sitting of the Tribunal; or
-- (b) wilfully assaults, insults, or obstructs any person in attendance at a sitting of the Tribunal; or
+- (a) wilfully insults, or obstructs a Tenancy Adjudicator, or any witness or any officer of the Tribunal during a sitting of the Tribunal or while a Tenancy Adjudicator, a witness, or an officer of the Tribunal is going to, or returning from, a sitting of the Tribunal; or
+- (b) wilfully insults, or obstructs any person in attendance at a sitting of the Tribunal; or
 - (c) wilfully interrupts, or otherwise misbehaves at, a sitting of a Tribunal; or
 - (d) wilfully and without lawful excuse disobeys any order or direction of the Tribunal (other than an order mentioned in [section 78](#DLM95580) or [section 108(2)](#DLM95933)) in the course of any hearing of any proceedings.
 
@@ -4624,6 +4705,8 @@ Every person commits an offence and is liable on conviction to imprisonment for 
 - Section 112: replaced, on 1 May 1996, by [section 44](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373694) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 112(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 112(1): amended, on 1 October 2010, by [section 74](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991426) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 112(1)(a): amended, on 14 November 2018, by [section 265(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS11950) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 112(1)(b): amended, on 14 November 2018, by [section 265(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS11950) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -6123,11 +6206,15 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 
 see section 1(2)
 
+<a id="LMS137582"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Residential Tenancies Amendment Act 1996](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373636), and shall be read together with and deemed part of the Residential Tenancies Act 1986 (hereinafter referred to as the **principal Act**).
 
 (2) Except as provided in sections 3, 4, 6, 7, and 17 of this Act, this Act shall come into force on 1 May 1996.
+
+<a id="LMS137583"></a>
 
 #### 4 Long fixed-term tenancies
 
@@ -6136,6 +6223,8 @@ see section 1(2)
 (2) Section 6 of the principal Act shall, notwithstanding its repeal by subsection (1) of this section, continue to apply to any tenancy that commenced before 1 December 1996.
 
 (3) This section shall come into force on 1 December 1996.
+
+<a id="LMS137584"></a>
 
 #### 6 New sections relating to tenancy agreements substituted
 
@@ -6146,6 +6235,8 @@ see section 1(2)
 (3) Sections 13 to 13D of the principal Act (as substituted by subsection (1) of this section) shall apply to any grant, variation, or renewal of a tenancy on or after 1 December 1996.
 
 (4) This section shall come into force on 1 December 1996.
+
+<a id="LMS137585"></a>
 
 #### 7 New sections relating to notification of new particulars
 
@@ -6163,9 +6254,13 @@ see section 1(2)
 
 see section 2
 
+<a id="LMS137586"></a>
+
 #### 1 Title
 
 This Act is the [Residential Tenancies Amendment Act 2010](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038600).
+
+<a id="LMS137587"></a>
 
 #### 2 Commencement
 
@@ -6173,15 +6268,21 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: this Act brought into force, on 1 October 2010, by the [Residential Tenancies Amendment Act 2010 Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/258-residential-tenancies-amendment-act-2010-commencement-order-2010.md#DLM3168504) (SR 2010/258).
+- Section 2: this Act brought into force, on 1 October 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/258-residential-tenancies-amendment-act-2010-commencement-order-2010.md#DLM3168509) of the Residential Tenancies Amendment Act 2010 Commencement Order 2010 (SR 2010/258).
 
 </details>
+
+<a id="LMS137588"></a>
 
 #### 3 Principal Act amended
 
 This Act amends the Residential Tenancies Act 1986.
 
+<a id="LMS137604"></a>
+
 ## Part 2 Transitional provisions
+
+<a id="LMS137593"></a>
 
 #### 89 Existing tenancies
 
@@ -6195,6 +6296,8 @@ This Act amends the Residential Tenancies Act 1986.
 - (b) subsisted immediately before that commencement.
 
 (2) A provision of the principal Act as amended, substituted, or inserted by this Act, so far as it is applicable to any tenancy, applies to the tenancy even if the tenancy is an existing tenancy.
+
+<a id="LMS137595"></a>
 
 #### 90 Existing tenancies not affected by certain amendments
 
@@ -6220,6 +6323,8 @@ This Act amends the Residential Tenancies Act 1986.
 
 (4) This section overrides section 89.
 
+<a id="LMS137596"></a>
+
 #### 91 Application of certain provisions to existing tenancies deferred
 
 (1) During the period of 6 months after the commencement of section 13 of this Act, section 16A of the principal Act (which requires a landlord to have an agent if out of New Zealand for longer than 21 consecutive days) does not apply to existing tenancies, but applies to those tenancies after the expiry of that period.
@@ -6228,11 +6333,15 @@ This Act amends the Residential Tenancies Act 1986.
 
 (3) This section overrides section 89.
 
+<a id="LMS137597"></a>
+
 #### 92 Goods abandoned in case of tenancies terminated before relevant commencement
 
 (1) This section applies to goods left on the premises by a tenant under a tenancy that is terminated before the commencement of section 44 of this Act.
 
 (2) The principal Act applies to the goods as if sections 24 and 44 of this Act had not been enacted.
+
+<a id="LMS137598"></a>
 
 #### 93 Boarding house tenancies
 
@@ -6249,11 +6358,15 @@ This Act amends the Residential Tenancies Act 1986.
 
 (5) Section 9(2) and (3) of the principal Act (which are transitional provisions) apply to existing tenancies as if the references in those provisions to the commencement of this Act were references to the commencement of Part 2A of the principal Act.
 
+<a id="LMS137599"></a>
+
 #### 94 References to Part 2A to be disregarded before its commencement
 
 (1) Until the commencement of Part 2A of the principal Act, section 50(ab) of the principal Act must be read as if it did not refer to a sole tenant under a boarding house tenancy agreement or to section 66W of the principal Act.
 
 (2) Until the commencement of Part 2A of the principal Act, Schedule 1A of the principal Act must be read as if it did not contain the items that relate to sections located in Part 2A of the principal Act.
+
+<a id="LMS137600"></a>
 
 #### 95 References to Unit Titles Act 2010 before operation of that Act
 
@@ -6261,9 +6374,13 @@ This Act amends the Residential Tenancies Act 1986.
 
 (2) Until section 37 of the Unit Titles Act 1972 ceases, by operation of sections 218, 220, and 221 of the Unit Titles Act 2010, to be in force in respect of any premises held in a stratum estate, the references in sections 16B(2), 25(2A), and 66(4) of the principal Act to body corporate operational rules must be read as references to rules prescribed by or under section 37 of the Unit Titles Act 1972.
 
+<a id="LMS137601"></a>
+
 #### 96 Bond refund applications
 
 If an application for payment of a bond under section 22 of the principal Act (as in force before the commencement of this section) is received by the chief executive and appears to have been posted or lodged before that commencement, then the application must be dealt with under the principal Act as in force before that commencement.
+
+<a id="LMS137602"></a>
 
 #### 97 Proceedings before Tribunal
 
@@ -6272,6 +6389,8 @@ If an application for payment of a bond under section 22 of the principal Act (a
 (2) The Tribunal may not determine or otherwise deal with any dispute that arose before the commencement of this Act unless the Tribunal could have determined or otherwise dealt with that dispute at the time it arose.
 
 (3) The Tribunal may not make any order in respect of a matter that arose before the commencement of this Act unless the Tribunal could have made that order at the time the matter arose.
+
+<a id="LMS137603"></a>
 
 #### 98 Unlawful acts
 
@@ -6292,6 +6411,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 17](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374568)
 
 [Healthy Homes Guarantee Act 2017](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6627700) (2017 No 46)
 
