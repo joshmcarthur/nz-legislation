@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 11 April 2011
 
@@ -1751,11 +1751,17 @@ The provisions of [section 115](#DLM3142963) apply to a deduction notice given t
 
 (1) An application for review must, subject to subsection (2), be made in the prescribed manner to the chairperson of the Tribunal within 20 working days after the date on which notice of the relevant decision is given to the applicant.
 
-(2) The chairperson of the Tribunal may accept a late application no later than 3 months after the date on which notice of the relevant decision was given to the applicant if the chairperson is satisfied that exceptional circumstances prevented the application from being made within 20 working days after the date on which notice was given.
+(2) The chairperson of the Tribunal may accept a late application no later than 60 working days after the date on which notice of the relevant decision was given to the applicant if the chairperson is satisfied that exceptional circumstances prevented the application from being made within 20 working days after the date on which notice was given.
 
 (3) In deciding whether to accept a late application for review under subsection (2), the chairperson must have regard to whether the applicant made a late application for reconsideration of the original decision, and the applicant’s reasons for that late application.
 
 2000 No 42 [s 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(2): amended, on 14 November 2018, by [section 137](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374380) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3142881"></a>
 
@@ -1809,11 +1815,33 @@ On receipt of an application for review, the chairperson of the Tribunal—
 
 2000 No 42 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
+<a id="LMS136806"></a>
+
+#### 57A Suppression orders
+
+(1) The Tribunal may order that any part of any evidence given or the name of any witness not be published.
+
+(2) An order may be made subject to any conditions that the Tribunal considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 57A: inserted, on 14 November 2018, by [section 139](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374384) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM3142885"></a>
 
 #### 58 Chairperson may direct publication of Tribunal decisions
 
-The chairperson of the Tribunal may direct such publication of decisions of the Tribunal as the chairperson considers necessary or desirable in the public interest.
+(1) The chairperson of the Tribunal may direct such publication of decisions of the Tribunal as the chairperson considers necessary or desirable in the public interest.
+
+(2) Subsection (1) is subject to [section 57A](#LMS136806).
+
+<details><summary>Amendment history</summary>
+
+- Section 58(2): inserted, on 14 November 2018, by [section 141](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374388) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 ### Appeals and references on question of law
 
@@ -1895,9 +1923,15 @@ The functions of the Tribunal are to—
 (2) The chairperson has all the powers necessary in order to perform his or her functions, including the power to—
 
 - (a) make the arrangements necessary to ensure each member of the Tribunal is able to perform his or her functions as a member of the Tribunal:
-- (b) issue practice notes (not inconsistent with this Act or the regulations) for regulating the practice and procedure of the Tribunal:
+- (b) issue practice notes (not inconsistent with this Act or the regulations) for regulating the practice and procedure of the Tribunal and for the guidance of members of the Tribunal, officers of the Tribunal, and parties before the Tribunal:
 - (c) develop a code of conduct for members of the Tribunal:
 - (d) require particular members of the Tribunal to determine particular reviews.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(2)(b): amended, on 14 November 2018, by [section 142](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS34417) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3142895"></a>
 
@@ -1919,6 +1953,24 @@ The functions of the Tribunal are to—
 (5) A person to whom any functions, duties, or powers are delegated must be paid remuneration and expenses (if any) determined in accordance with [clause 4](#DLM3143041) of Schedule 3 for work undertaken in that capacity.
 
 2000 No 42 [s 62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+<a id="LMS136818"></a>
+
+#### 66A Appointment of temporary acting chairperson or member
+
+(1) If the chairperson or a member of the Tribunal becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if the chairperson or a member considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Governor-General, on the recommendation of the Minister, may appoint a suitable person as the acting chairperson or an acting member for the period or purpose stated in the appointment.
+
+(2) No person may be appointed as the acting chairperson or an acting member unless he or she is eligible for appointment to the relevant position.
+
+(3) The acting chairperson or an acting member is, while acting in the position, to be treated as the chairperson or a member of the Tribunal.
+
+(4) No appointment of an acting chairperson or acting member, no act done by an acting chairperson or acting member, and no act done by the Tribunal may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 66A: inserted, on 14 November 2018, by [section 143](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374389) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3142896"></a>
 
@@ -2206,6 +2258,23 @@ A person may not apply for judicial review of any decision made under this subpa
 
 (2) The Review Authority may review a decision of the Secretary only on the application of a person in respect of whom the decision is made.
 
+<a id="LMS136824"></a>
+
+#### 85A Review Authority may strike out review
+
+The Review Authority may strike out, in whole or in part, a review if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+<details><summary>Amendment history</summary>
+
+- Section 85A: inserted, on 14 November 2018, by [section 144](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374391) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM3142922"></a>
 
 #### 86 Decisions of Review Authority
@@ -2215,6 +2284,20 @@ A person may not apply for judicial review of any decision made under this subpa
 (2) The Review Authority must provide reasons for its decision.
 
 (3) The Review Authority's decision is binding on the Secretary and the person to whom the decision applies.
+
+<a id="LMS137076"></a>
+
+#### 86A Suppression orders
+
+(1) The Review Authority may order that any part of any evidence given or the name of any witness not be published.
+
+(2) An order may be made subject to any conditions that the Review Authority considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 86A: inserted, on 14 November 2018, by [section 145](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374393) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3142923"></a>
 
@@ -2226,13 +2309,14 @@ A person may not apply for judicial review of any decision made under this subpa
 
 #### 87A Deputy Review Authority
 
-(1) A Deputy Review Authority appointed under [section 84(2)](#DLM3142920) has the functions, powers, duties, and immunities of the Review Authority and every reference to the Review Authority in [sections 85 to 87](#DLM3142921) and in [Part 3](#DLM3143059) of Schedule 3 is taken to include a reference to a Deputy Review Authority.
+(1) A Deputy Review Authority appointed under [section 84(2)](#DLM3142920) has the functions, powers, duties, and immunities of the Review Authority (except the function of issuing practice notes under [section 87D](#LMS137154)), and every reference to the Review Authority in [sections 85 to 87](#DLM3142921) and in [Part 3](#DLM3143059) of Schedule 3 is taken to include a reference to a Deputy Review Authority.
 
 (2) This section is subject to [section 87B](#DLM5588936).
 
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 2 September 2013, by [section 20](../2013/43-legal-services-amendment-act-2013.md#DLM3935449) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 87A(1): replaced, on 14 November 2018, by [section 146](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104556) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -2266,6 +2350,46 @@ A person may not apply for judicial review of any decision made under this subpa
 <details><summary>Amendment history</summary>
 
 - Section 87B: inserted, on 2 September 2013, by [section 20](../2013/43-legal-services-amendment-act-2013.md#DLM3935449) of the Legal Services Amendment Act 2013 (2013 No 43).
+
+</details>
+
+<a id="LMS137116"></a>
+
+#### 87C Appointment of temporary acting Review Authority or Deputy Review Authority
+
+(1) If the Review Authority or a Deputy Review Authority becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if the Review Authority or a Deputy Review Authority considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Minister may appoint a suitable person as the acting Review Authority or an acting Deputy Review Authority for the period or purpose stated in the appointment.
+
+(2) No person may be appointed as the acting Review Authority or an acting Deputy Review Authority unless he or she is eligible for appointment to the relevant position.
+
+(3) The acting Review Authority or an acting Deputy Review Authority is, while acting in the position, to be treated as the Review Authority or a Deputy Review Authority.
+
+(4) No appointment of an acting Review Authority or acting Deputy Review Authority and no act done by an acting Review Authority or acting Deputy Review Authority may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 87C: inserted, on 14 November 2018, by [section 147](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374396) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+### Practice notes, procedural information, and publication of decisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 November 2018, by [section 148](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374398) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS137154"></a>
+
+#### 87D Practice notes
+
+(1) The Review Authority may issue practice notes as he or she thinks fit.
+
+(2) The practice notes must not be inconsistent with this Act or any regulations made under it and are for the guidance of a Deputy Review Authority, officers of the Authority, and parties before the Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 87D: inserted, on 14 November 2018, by [section 148](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374398) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -2694,6 +2818,18 @@ Every provider commits an offence, and is liable on conviction to a fine not exc
 
 </details>
 
+<a id="LMS137122"></a>
+
+#### 112A Offence of breaching suppression order
+
+A person who breaches an order made under [section 57A](#LMS136806) or [86A](#LMS137076) is liable on conviction to a fine not exceeding $3,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 112A: inserted, on 14 November 2018, by [section 150](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374405) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM3142959"></a>
 
 #### 113 Offences in relation to examination and audit
@@ -2837,11 +2973,19 @@ Every provider or former provider commits an offence and is liable on conviction
 
 - (a) personally; or
 - (b) by leaving it at that person's usual or last known place of residence or business in New Zealand; or
-- (c) by posting it in a letter addressed to the person at his or her usual or last known place of residence or business in New Zealand.
+- (c) by posting it in a letter addressed to the person at his or her usual or last known place of residence or business in New Zealand; or
+- (d) by sending it to that person electronically.
 
 (2) If a notice or any other communication is sent to a person by post, then, in the absence of proof to the contrary, the notice or other communication is deemed to have been given to that person when the letter would have been delivered in the ordinary course of post.
 
 (3) In proving delivery, it is sufficient to prove that the letter was properly addressed and posted.
+
+(4) If a notice or any other communication is served in electronic form under subsection (1)(d), then, unless the contrary is shown,—
+
+- (a) the notice or other communication is served at the time the electronic communication containing the notice or communication first enters an information system outside the control of its originator; and
+- (b) in proving service, it is sufficient to prove that the electronic communication was properly addressed and sent.
+
+(5) In this section, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
 
 2000 No 42 [s 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
 
@@ -2849,6 +2993,9 @@ Every provider or former provider commits an offence and is liable on conviction
 
 - Section 115(1)(b): amended, on 2 September 2013, by [section 25](../2013/43-legal-services-amendment-act-2013.md#DLM4942406) of the Legal Services Amendment Act 2013 (2013 No 43).
 - Section 115(1)(c): amended, on 2 September 2013, by [section 25](../2013/43-legal-services-amendment-act-2013.md#DLM4942406) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 115(1)(d): inserted, on 14 November 2018, by [section 151(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS12070) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 115(4): inserted, on 14 November 2018, by [section 151(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS12070) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 115(5): inserted, on 14 November 2018, by [section 151(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS12070) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -3427,9 +3574,15 @@ If an applicant for legal aid is concerned in the matter only in a representativ
 
 #### 1 Term of appointment and reappointment of members
 
-(1) The term of office of a member of the Tribunal must not exceed 3 years.
+(1) The term of office of a member of the Tribunal must not exceed 5 years.
 
 (2) A member of the Tribunal may be reappointed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1(1): amended, on 14 November 2018, by [section 152(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374407) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3143039"></a>
 
@@ -3441,12 +3594,26 @@ Before performing his or her functions as a member of the Tribunal, each member 
 
 #### 3 Continuation of term of office
 
-A member continues in office despite the expiry of his or her term of office until—
+(1) A member continues in office despite the expiry of his or her term of office until—
 
 - (a) the member is reappointed; or
 - (b) the member’s successor is appointed; or
 - (c) the Governor-General informs the member by written notice (with a copy to the chairperson) that the member is not to be reappointed and no successor is to be appointed at that time; or
 - (d) the member vacates office under [clause 7](#DLM3143045).
+
+(2) A member who continues in office for any period under subclause (1) may (unless he or she is removed from office) act as a member during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Tribunal before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(3) A member who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 3(2): inserted, on 14 November 2018, by [section 152(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374407) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 3(3): inserted, on 14 November 2018, by [section 152(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374407) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3143041"></a>
 
@@ -3578,9 +3745,32 @@ The Ministry must provide the administrative support necessary to enable a commi
 
 #### 18 Term of office and reappointment
 
-(1) The term of office of the Review Authority must not exceed 3 years.
+(1) The term of office of the Review Authority must not exceed 5 years.
 
 (2) The Review Authority may be reappointed.
+
+(3) The Review Authority continues in office despite the expiry of his or her term of office until—
+
+- (a) the Review Authority is reappointed; or
+- (b) the Review Authority’s successor is appointed; or
+- (c) the Review Authority is notified that a replacement Review Authority will not be appointed; or
+- (d) the Review Authority vacates or is removed from office.
+
+(4) A person who continues in office for any period under subclause (3), unless he or she was removed from office, may act as the Review Authority during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by them before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(5) A person who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 18(1): amended, on 14 November 2018, by [section 152(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374407) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 18(3): inserted, on 14 November 2018, by [section 152(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374407) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 18(4): inserted, on 14 November 2018, by [section 152(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374407) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 3 clause 18(5): inserted, on 14 November 2018, by [section 152(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374407) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3143061"></a>
 
@@ -3639,13 +3829,30 @@ Civil proceedings may not be brought against any person who supplies information
 
 #### 25 Procedure
 
-The procedures of the Review Authority must be conducted in the manner set out in regulations.
+The Review Authority may regulate his or her procedure as he or she thinks fit, subject to this Act, any regulations made under it, and any practice notes issued under [section 87D](#LMS137154).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 25: replaced, on 14 November 2018, by [section 152(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374407) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3143069"></a>
 
-#### 26 Administrative support
+#### 26 Orderly and efficient operation
 
-The Ministry must provide the administrative support necessary to enable the Review Authority to perform its functions.
+(1) The Review Authority is responsible for making any arrangements that are practicable to ensure that he or she and any Deputy Authorities, perform their functions—
+
+- (a) in an orderly and efficient manner; and
+- (b) in a way that achieves the purposes of this Act.
+
+(2) The Ministry of Justice must provide the resources and administrative support necessary to enable the Review Authority to perform his or her functions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 26: replaced, on 14 November 2018, by [section 152(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374407) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM3143070"></a>
 
@@ -3808,6 +4015,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 11](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374377)
 
 Families Package (Income Tax and Benefits) Act 2017 (2017 No 51): [section 68](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512450)
 
