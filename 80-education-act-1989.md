@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 29 September 1989
 
@@ -19926,9 +19926,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **allowance** includes award, bursary, grant, and scholarship
 
-**Authority** means the Student Allowance Appeal Authority established by [section 304(1)](#DLM186867)
-
-**member** means the person who for the time being is the Authority
+**Authority** means a Student Allowance Appeal Authority appointed under [section 304(1)](#DLM186867)
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
@@ -19943,6 +19941,8 @@ In this Part of this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 302: inserted, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 302 **Authority**: amended, on 14 November 2018, by [section 65(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374259) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 302 **member**: repealed, on 14 November 2018, by [section 65(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374259) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 302 **Minister**: inserted, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 **Ministry**: inserted, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 **Secretary**: inserted, on 1 January 1992, by [section 2(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
@@ -20034,32 +20034,88 @@ Subsection (3BA) is repealed on 30 April 2016, and this subsection is repealed i
 
 <a id="DLM186867"></a>
 
-#### 304 Student Allowance Appeal Authority
+#### 304 Student Allowance Appeal Authorities
 
-(1) There is hereby established the Student Allowance Appeal Authority.
+(1) The Minister may appoint 1 or more Student Allowance Appeal Authorities and may give the Authorities distinctive designations and from time to time change any designation.
 
-(2) Subject to subsection (3), the Authority shall comprise 1 person, who shall be appointed by the Minister for a term of 3 years from the date of appointment, but shall be eligible for reappointment.
+(2) The function of an Authority is to hear appeals in accordance with [section 305](#DLM186871).
 
-(2A) Despite the expiry of the member's term of office, the member may remain in office until he or she is reappointed or a successor is appointed.
+(3) An Authority comprises a person appointed by the Minister for a term of up to 5 years from the date of his or her appointment, and any person may be reappointed.
 
-(3) The member may at any time be removed from office by the Minister by notice in the *Gazette* for inability to adequately perform the duties of office, bankruptcy, neglect of duty, or misconduct, proved to the Minister's satisfaction, and may at any time resign office by written notice to the Minister.
+(4) An Authority continues in office despite the expiry of his or her term of office until—
 
-(4) The Authority is a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+- (a) the Authority is reappointed; or
+- (b) the Authority’s successor is appointed; or
+- (c) the Authority is notified that a replacement Authority will not be appointed; or
+- (d) the Authority vacates or is removed from office.
 
-(5) The member is entitled to receive—
+(5) An Authority who continues in office for any period under subsection (4), unless he or she was removed from office, may act as an Authority during that period for the purpose of—
 
-- (a) remuneration by way of fees, salary, or allowances, for the member's services as the Authority:
-- (b) payment of travelling allowances or expenses in respect of time spent travelling as, or in connection with the member's function as, the Authority.
+- (a) completing any appeal partly or wholly heard by the Authority before the expiry of the person’s term of office:
+- (b) hearing any other appeal.
 
-(6) The Authority's function is to hear and determine appeals made to it in accordance with this section.
-
-(7) The Authority is the body formerly known as the Tertiary Assistance Grants Appeal Authority.
+(6) An Authority who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any appeal that is partly or wholly heard.
 
 <details><summary>Amendment history</summary>
 
-- Section 304: inserted, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 304(2A): inserted, on 17 May 2006, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 304(3): amended, on 25 October 2001, by [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 304: replaced, on 14 November 2018, by [section 66](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374262) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136186"></a>
+
+#### 304A Other provisions relating to Student Allowance Appeal Authorities
+
+(1) Any person who is an Authority may, at any time,—
+
+- (a) be removed from office by the Minister by notice in the *Gazette* for inability to adequately perform the duties of office, bankruptcy, neglect of duty, or misconduct, proved to the Minister’s satisfaction; and
+- (b) resign his or her office by written notice to the Minister.
+
+(2) An Authority is a statutory Board within the meaning of the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952).
+
+(3) A person is entitled to receive—
+
+- (a) remuneration by way of fees, salary, or allowances, for his or her services as an Authority:
+- (b) payment of travelling allowances or expenses in respect of time spent travelling, or in connection with the person’s function, as an Authority.
+
+(4) An Authority is not personally liable for any act done or omitted to be done by him or her in good faith in the performance or exercise, or intended performance or exercise, of his or her functions, duties, or powers under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 304A: inserted, on 14 November 2018, by [section 66](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374262) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136270"></a>
+
+#### 304B Appointment of temporary acting Authority
+
+(1) If an Authority becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if an Authority considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Minister may appoint a suitable person as an acting Authority for the period or purpose stated in the appointment.
+
+(2) No person may be appointed as an acting Authority unless he or she is eligible for appointment as an Authority.
+
+(3) An acting Authority is, while acting in the position, to be treated as an Authority.
+
+(4) No appointment of an acting Authority and no act done by an acting Authority may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 304B: inserted, on 14 November 2018, by [section 66](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374262) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136271"></a>
+
+#### 304C Orderly and efficient operation
+
+An Authority is responsible for making any arrangements that are practicable to ensure that he or she performs his or her functions—
+
+- (a) in an orderly and efficient manner; and
+- (b) in a way that achieves the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 304C: inserted, on 14 November 2018, by [section 66](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374262) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -20090,24 +20146,44 @@ Subsection (3BA) is repealed on 30 April 2016, and this subsection is repealed i
 - (b) any decision relating to the person substituted by the Secretary under subsection (2)(b) for any other decision; or
 - (c) any decision relating to the person made by the Secretary (other than by an employee of the Ministry under delegation) to which subsection (1) applies—
 
-the person may appeal against the decision; and in that case the Authority shall consider the appeal and, in the light of all the circumstances it considers relevant, shall either—
+the person may appeal against the decision; and in that case an Authority shall consider the appeal and, in the light of all the circumstances it considers relevant, shall either—
 
 - (d) confirm the decision; or
 - (e) substitute for it any other decision that the Secretary might have made,—
 
 and the confirmation or decision shall have effect as if it were the decision of the Secretary.
 
-(4) Every decision of the Authority shall be accompanied by written reasons for it.
+(3A) An Authority may strike out, in whole or in part, an appeal if satisfied that it—
 
-(5) When substituting for any decision of the Secretary any other decision that the Secretary might have made, the Authority may (if it thinks that in all the circumstances to do so would be appropriate) require the Secretary to pay a sum fixed by the Authority, being all or part of the costs incurred by the Authority in hearing the appeal; and in that case the Secretary shall cause that sum to be paid to the chief executive of the Ministry of Justice.
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+(4) Every decision of an Authority shall be accompanied by written reasons for it.
+
+(5) When substituting for any decision of the Secretary any other decision that the Secretary might have made, an Authority may (if it thinks that in all the circumstances to do so would be appropriate) require the Secretary to pay a sum fixed by the Authority, being all or part of the costs incurred by the Authority in hearing the appeal; and in that case the Secretary shall cause that sum to be paid to the chief executive of the Ministry of Justice.
+
+(6) An Authority may order that any part of the evidence given or the name of any witness not be published.
+
+(7) An order may be made subject to any conditions that the Tribunal considers appropriate.
+
+(8) A person who breaches an order made under subsection (6) is liable on conviction to a fine not exceeding $3,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 305: inserted, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 305(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 305(2A): inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 305(3): amended, on 14 November 2018, by [section 67(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374267) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 305(3)(c): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 305(3A): inserted, on 14 November 2018, by [section 67(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374267) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 305(4): amended, on 14 November 2018, by [section 67(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374267) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 305(5): amended, on 14 November 2018, by [section 67(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374267) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 305(5): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 305(6): inserted, on 14 November 2018, by [section 67(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374267) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 305(7): inserted, on 14 November 2018, by [section 67(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374267) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 305(8): inserted, on 14 November 2018, by [section 67(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374267) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -20117,17 +20193,40 @@ and the confirmation or decision shall have effect as if it were the decision of
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations prescribing how—
 
-- (a) appeals are to be made to the Authority; and
-- (b) the Authority is to deal with appeals and conduct its proceedings.
+- (a) appeals are to be made to an Authority; and
+- (b) an Authority is to deal with appeals and conduct its proceedings.
 
-(2) Subject to subsection (1), the Authority shall conduct its proceedings as it thinks fit.
+(2) An Authority may regulate his or her procedures as he or she thinks fit, subject to—
 
-(3) The Ministry of Justice shall provide for the Authority all administrative and secretarial services necessary to enable it to perform its functions.
+- (a) this Act and any regulations made under it; and
+- (b) any practice notes issued under [section 306AA](#LMS136214).
+
+(3) The Ministry of Justice shall provide for all the Authorities all administrative and secretarial services necessary to enable them to perform their functions.
 
 <details><summary>Amendment history</summary>
 
 - Section 306: inserted, on 23 July 1990, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 306(1)(a): amended, on 14 November 2018, by [section 68(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374268) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 306(1)(b): amended, on 14 November 2018, by [section 68(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374268) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 306(2): replaced, on 14 November 2018, by [section 68(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374268) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 306(3): amended, on 14 November 2018, by [section 68(4)(a)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374268) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 306(3): amended, on 14 November 2018, by [section 68(4)(b)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374268) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 306(3): amended, on 14 November 2018, by [section 68(4)(c)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374268) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 306(3): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+
+</details>
+
+<a id="LMS136214"></a>
+
+#### 306AA Practice notes
+
+(1) All Authorities acting together may issue practice notes, to apply to all of them, as they think fit.
+
+(2) The practice notes must not be inconsistent with this Act or any regulations made under it and are for the guidance of an Authority, officers of an Authority, and parties before an Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 306AA: inserted, on 14 November 2018, by [section 69](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374269) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -29154,6 +29253,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 5](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374256)
 
 [Education (National Education and Learning Priorities) Amendment Act 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/43-education-national-education-and-learning-priorities-amendment-act-2018.md) (2018 No 43)
 
