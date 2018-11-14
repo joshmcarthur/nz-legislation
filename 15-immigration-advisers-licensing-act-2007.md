@@ -9,9 +9,9 @@ assent: "2007-05-04"
 
 # Immigration Advisers Licensing Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 4 May 2007
 
@@ -708,6 +708,21 @@ The functions of the Tribunal are—
   - (i) a decision of the Registrar to cancel the licence of an immigration adviser under [section 27](#DLM407331); or
   - (ii) a determination by the Registrar to reject a complaint under [section 45(1)(b) or (c)](#DLM407352) as not disclosing a ground of complaint, or as being trivial or inconsequential.
 
+<a id="LMS136765"></a>
+
+#### 41A Orderly and efficient operation
+
+The chair of the Tribunal is responsible for making such arrangements as are practicable to ensure that he or she and each member performs his or her functions—
+
+- (a) in an orderly and efficient manner; and
+- (b) in a way that achieves the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 41A: inserted, on 14 November 2018, by [section 108](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374319) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM407348"></a>
 
 #### 42 Services for Tribunal
@@ -812,7 +827,7 @@ The provisions of the [Schedule](#DLM407619) have effect in relation to the Trib
 
 (1) The Tribunal may regulate its procedures as it thinks fit.
 
-(2) Subsection (1) is subject to this Act and any regulations made under this Act.
+(2) Subsection (1) is subject to this Act, any regulations made under this Act, and any practice notes issued under [clause 12](#LMS137193) of the Schedule.
 
 (3) Matters or complaints must be heard on the papers.
 
@@ -820,6 +835,12 @@ The provisions of the [Schedule](#DLM407619) have effect in relation to the Trib
 
 - (a) request further information from any person in relation to a complaint or matter:
 - (b) request that any person appear before the Tribunal to make a statement or an explanation in relation to a complaint or matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 49(2): amended, on 14 November 2018, by [section 110](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104531) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM407357"></a>
 
@@ -830,6 +851,20 @@ After hearing a complaint, the Tribunal may—
 - (a) determine to dismiss the complaint:
 - (b) uphold the complaint but determine to take no further action:
 - (c) uphold the complaint and impose on the licensed immigration adviser or former licensed immigration adviser any 1 or more of the sanctions set out in [section 51](#DLM407358).
+
+<a id="LMS136770"></a>
+
+#### 50A Suppression orders
+
+(1) The Tribunal may order that any part of any evidence given or the name of any witness not be published.
+
+(2) An order may be made subject to any conditions that the Tribunal considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 50A: inserted, on 14 November 2018, by [section 111](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374323) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM407358"></a>
 
@@ -1220,6 +1255,64 @@ may issue a warrant authorising the person named in it to enter that dwellinghou
 
 (2) A person convicted of an offence under subsection (1) is liable to a fine not exceeding $10,000.
 
+<a id="LMS136772"></a>
+
+#### 70A Offence of breaching suppression order
+
+A person who breaches an order made under [section 50A](#LMS136770) is liable on conviction to a fine not exceeding $3,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 70A: inserted, on 14 November 2018, by [section 112](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374326) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136774"></a>
+
+#### 70B Offence to fail to comply with summons
+
+(1) A person commits an offence who, after being summoned to attend to give evidence before the Tribunal or to produce to it any books, papers, documents, records, or things, without sufficient cause,—
+
+- (a) fails to attend in accordance with the summons; or
+- (b) refuses to be sworn or to give evidence, or having been sworn refuses to answer any question that the person is lawfully required by the Tribunal or any member of it to answer concerning the subject of the inquiry; or
+- (c) fails to produce any such paper, document, record, or thing.
+
+(2) A person commits an offence if the person—
+
+- (a) wilfully obstructs or hinders the Tribunal or any member of it or any authorised person in any inspection or examination of papers, documents, records, or things; or
+- (b) without sufficient cause, fails to comply with any requirement of the Tribunal or any authorised person made under [clause 6(3)](#DLM407625) of the Schedule.
+
+(3) A person who commits an offence against this section is liable on conviction to a fine not exceeding $1,000.
+
+(4) No person summoned to attend the inquiry may be convicted of an offence against subsection (1) unless at the time of the service of the summons, or at some other reasonable time before the date on which that person was required to attend, there was made to that person a payment or tender of the amount fixed in accordance with [clause 7](#DLM407626) of the Schedule.
+
+<details><summary>Amendment history</summary>
+
+- Section 70B: inserted, on 14 November 2018, by [section 112](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374326) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS136776"></a>
+
+#### 70C Contempt of Tribunal
+
+(1) A person commits an offence if the person—
+
+- (a) wilfully insults or obstructs the Tribunal or any member of it, a witness, or an officer of the Tribunal during a sitting of the Tribunal or while a member, a witness, or an officer is going to, or returning from, a sitting of the Tribunal; or
+- (b) wilfully insults or obstructs any person in attendance at a sitting of the Tribunal; or
+- (c) wilfully interrupts, or otherwise misbehaves, at a sitting of the Tribunal; or
+- (d) wilfully and without lawful excuse disobeys any order or direction of the Tribunal in the course of the hearing of any proceedings.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,000.
+
+(3) The Tribunal may order the exclusion from a sitting of the Tribunal of any person whose behaviour, in the opinion of the Tribunal, constitutes an offence against subsection (1), whether or not the person is charged with the offence; and any officer of the Tribunal or a constable may take any steps that are reasonably necessary to enforce the exclusion.
+
+<details><summary>Amendment history</summary>
+
+- Section 70C: inserted, on 14 November 2018, by [section 112](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374326) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM407380"></a>
 
 #### 71 Reparation
@@ -1600,9 +1693,15 @@ The chief executive of the department of State that has, with the authority of t
 
 (2) A notice or document that is sent to a person at a fax number or an email address must be treated as received by that person not later than 2 days after the date on which it is sent.
 
-(3) A notice or document that is posted to a person must be treated as received by that person not later than 7 days after the date on which it is posted.
+(3) A notice or document that is posted to a person must be treated as received by that person not later than 9 days after the date on which it is posted.
 
 (4) However, a notice or document must not be treated as received if the person to whom it is posted or sent proves that it was not received, otherwise than through fault on the person's part.
+
+<details><summary>Amendment history</summary>
+
+- Section 93(3): amended, on 14 November 2018, by [section 113](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374330) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM407612"></a>
 
@@ -1674,7 +1773,7 @@ Each member of the Tribunal must, before entering on the performance of his or h
 
 #### 2 Term of office
 
-(1) Every member of the Tribunal is to be appointed for a term not exceeding 3 years.
+(1) Every member of the Tribunal is to be appointed for a term of up to 5 years.
 
 (2) A member of the Tribunal is eligible for reappointment from time to time.
 
@@ -1683,6 +1782,21 @@ Each member of the Tribunal must, before entering on the performance of his or h
 - (a) that member is reappointed; or
 - (b) a successor to that member is appointed; or
 - (c) that member is informed in writing by the Minister of Justice, acting in consultation with the Minister, that he or she is not to be reappointed and is not to hold office until a successor is appointed.
+
+(4) A member who continues in office for any period under subclause (3) may act as a member during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Tribunal before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(5) A member who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 2(1): amended, on 14 November 2018, by [section 114(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule clause 2(4): inserted, on 14 November 2018, by [section 114(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule clause 2(5): inserted, on 14 November 2018, by [section 114(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM407622"></a>
 
@@ -1693,6 +1807,24 @@ Each member of the Tribunal must, before entering on the performance of his or h
 (2) A member of the Tribunal is deemed to have vacated his or her office if he or she is, under the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md), adjudged bankrupt.
 
 (3) A member of the Tribunal may at any time resign his or her office by giving notice in writing to that effect to the Minister.
+
+<a id="LMS137174"></a>
+
+#### 3A Appointment of temporary acting chair or member
+
+(1) If the chair or a member of the Tribunal becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if the chair or a member considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Governor-General, on the recommendation of the Minister of Justice acting in consultation with the Minister, may appoint a suitable person as the acting chair or an acting member for the period or purpose stated in the appointment.
+
+(2) No person may be appointed as the acting chair or an acting member unless he or she is eligible for appointment to the relevant position.
+
+(3) The acting chair or acting member is, while acting in the position, to be treated as the chair or a member of the Tribunal.
+
+(4) No appointment of an acting chair or acting member, no act done by an acting chair or acting member, and no act done by the Tribunal may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 3A: inserted, on 14 November 2018, by [section 114(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM407623"></a>
 
@@ -1710,11 +1842,19 @@ No person holding office as a member of the Tribunal is deemed by reason of his 
 
 #### 6 Witness summons
 
-(1) For the purposes of any matter before the Tribunal, the Tribunal may, of its own volition, issue a summons to any person requiring that person to attend before the Authority and give evidence.
+(1) For the purposes of any matter before the Tribunal, the Tribunal may, on its own initiative or at the request of a party, issue a summons to any person requiring that person to attend before the Tribunal and give evidence.
 
 (2) The summons must be in the prescribed form, and may require the person to produce before the Tribunal any books, papers, documents, records, or things in that person's possession or under that person's control in any way relating to the matter.
 
-(3) The power to issue a summons under this clause may be exercised by the Tribunal or by any officer of the Tribunal purporting to act by the direction or with the authority of the Tribunal.
+(3) The power to issue a summons under this clause may be exercised by the Tribunal or the chair of the Tribunal or by any officer of the Tribunal purporting to act by the direction or with the authority of the Tribunal or the chair of the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 6(1): replaced, on 14 November 2018, by [section 114(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule clause 6(3): amended, on 14 November 2018, by [section 114(6)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule clause 6(3): amended, on 14 November 2018, by [section 114(7)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM407626"></a>
 
@@ -1732,15 +1872,41 @@ No person holding office as a member of the Tribunal is deemed by reason of his 
 
 <a id="DLM407627"></a>
 
-#### 8 Power to take evidence on oath
+#### 8 Power to take evidence
 
-(1) The Tribunal may take evidence on oath and, for that purpose, the Tribunal or any other person acting under the express or implied direction of the Tribunal may administer the oath.
+(1) The Tribunal may take evidence on oath or affirmation and, for that purpose, the Tribunal or any other person acting under the express or implied direction of the Tribunal may administer the oath or affirmation.
 
-(2) On any charge of perjury it is sufficient to prove that the oath was administered in accordance with subclause (1).
+(2) The Tribunal may require that any documents or information be verified by oath, affirmation, statutory declaration, affidavit, or another means.
+
+(3) On any charge of perjury, it is sufficient to prove that the oath or affirmation was administered, or the documents or information were verified, in accordance with this clause.
 
 <details><summary>Amendment history</summary>
 
-- Schedule clause 8(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Schedule clause 8: replaced, on 14 November 2018, by [section 114(8)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS137184"></a>
+
+#### 8A Use of electronic facilities to hear matters
+
+The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the Tribunal or the chair of the Tribunal considers it appropriate and the necessary facilities are available.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 8A: inserted, on 14 November 2018, by [section 114(8)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS137187"></a>
+
+#### 8B Decisions to be in writing and state reasons
+
+Every decision of the Tribunal must be in writing and must state the reasons for the decision.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 8B: inserted, on 14 November 2018, by [section 114(8)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1762,17 +1928,39 @@ as witnesses have in a court of law.
 
 Neither the Tribunal, nor any member, officer, or agent of the Tribunal, is under any criminal or civil liability in respect of—
 
-- (a) any act done or omitted to be done in the course of performing or exercising any of their functions, duties, or powers under this Act or any rules made under this Act; or
-- (b) any words spoken or written at, for the purposes of, the hearing or any inquiry or other proceedings under this Act or any rules made under this Act; or
-- (c) anything contained in any notice given under this Act or any rules made under this Act,—
+- (a) any act done or omitted to be done in the course of performing or exercising any of their functions, duties, or powers under this Act or any regulations made under this Act; or
+- (b) any words spoken or written at, for the purposes of, the hearing or any inquiry or other proceedings under this Act or any regulations made under this Act; or
+- (c) anything contained in any notice given under this Act or any regulations made under this Act,—
 
 unless the Tribunal or person has acted in bad faith.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 10(a): amended, on 14 November 2018, by [section 114(9)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule clause 10(b): amended, on 14 November 2018, by [section 114(9)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule clause 10(c): amended, on 14 November 2018, by [section 114(9)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM407630"></a>
 
 #### 11 Tribunal to have seal
 
 The Tribunal must have a seal, which must be judicially noticed in all courts and for all purposes.
+
+<a id="LMS137193"></a>
+
+#### 12 Practice notes
+
+(1) The chair of the Tribunal may issue practice notes as he or she thinks fit.
+
+(2) The practice notes must not be inconsistent with this Act or any regulations made under it, and are for the guidance of members of the Tribunal, officers of the Tribunal, and parties before the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 12: inserted, on 14 November 2018, by [section 114(10)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374331) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 **Reprints notes**
 
@@ -1789,6 +1977,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 9](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374316)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
