@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 17 October 2016
 
@@ -804,7 +804,7 @@ A witness is not required to attend the hearing of a civil proceeding in the Hig
 - (b) any contested application for an extension of time to appeal:
 - (c) any other contested application or matter (other than an appeal) that effectively determines or disposes of the substantive proceeding.
 
-(3) A single Judge of the Court of Appeal may act as the court to determine any uncontested application of the kind referred to in subsection (2) or other uncontested matter in the court (other than an appeal).
+(3) Any other application to or matter in the Court of Appeal (other than an appeal) may be heard and determined by a single Judge of the Court of Appeal.
 
 (4) If a single Judge acting under subsection (3) determines not to grant an application or not to resolve a matter in favour of a party, the party may apply to have the Judge’s determination reviewed by 2 or more Judges of the Court of Appeal.
 
@@ -823,6 +823,12 @@ A witness is not required to attend the hearing of a civil proceeding in the Hig
 - (b) every review under this section must be conducted on the papers.
 
 1908 No 89 [s 61A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 49(3): replaced, on 14 November 2018, by [section 162](../2018/50-courts-matters-act-2018.md#LMS104265) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM5759365"></a>
 
@@ -4791,5 +4797,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 11](../2018/50-courts-matters-act-2018.md#LMS104266)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
