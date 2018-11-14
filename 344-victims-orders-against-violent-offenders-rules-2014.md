@@ -10,7 +10,9 @@ gazetted: "2014-11-20"
 
 # Victims' Orders Against Violent Offenders Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/344-victims-orders-against-violent-offenders-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/344-victims-orders-against-violent-offenders-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/344-victims-orders-against-violent-offenders-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/344/en/2014-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/344-victims-orders-against-violent-offenders-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/344-victims-orders-against-violent-offenders-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/344-victims-orders-against-violent-offenders-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/344/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 November 2018
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 17th day of November 2014
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Pursuant to [section 28](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5230710) of the Victims’ Orders Against Violent Offenders Act 2014, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Ministry of Justice.
+
+Pursuant to [section 28](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5230710) of the [Victims’ Orders Against Violent Offenders Act 2014](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228047), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
 
 **Rules**
 
@@ -666,15 +674,13 @@ LI 2014/179 [r 6.8](179-district-courts-rules-2014.md#DLM4874303)
 
 #### 44 Power to clear court
 
-(1) Where, in any proceedings under the Act, the court is of the opinion that it is desirable to do so, after having regard to the interests of any person (including, without limitation, the privacy of the applicant) and to the public interest, the court may make an order excluding all or any persons other than the parties to the proceedings, any lawyer engaged in the proceedings, and any officer of the court from the whole or any part of the proceedings.
+<details><summary>Amendment history</summary>
 
-(2) The court may make an order under this rule on its own motion or on the application of any party to the proceedings.
+- Rule 44: revoked, on 14 November 2018, by [section 168](../../../act/public/2018/50-courts-matters-act-2018.md#LMS9563) of the Courts Matters Act 2018 (2018 No 50).
 
-(3) Every application to the court for an order under this rule may be heard in open court or in chambers.
+</details>
 
-(4) Nothing in this rule limits or restricts any other power of the court to hear proceedings in private or to exclude any person from the court.
-
-1997 No 92 [s 39](../../../act/public/1997/92-harassment-act-1997.md#DLM417790)
+*\[Revoked\]*
 
 <a id="DLM6311928"></a>
 
@@ -696,18 +702,24 @@ LI 2014/179 [r 6.8](179-district-courts-rules-2014.md#DLM4874303)
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6312069"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 January 2015, apply to proceedings under the [Victims’ Orders Against Violent Offenders Act 2014](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5228047) (**VOAVOA proceedings**).
-
-VOAVOA proceedings are commenced in a District Court and the practice and procedure set out in these rules apply in place of the [District Courts Rules 2014](179-district-courts-rules-2014.md#DLM6129566). However, if no practice or procedure is set out in these rules for a particular situation, the general District Court practice and procedure prescribed in the District Courts Rules 2014 applies except as provided in *[rule 45](#DLM6311928)*.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 November 2014.
 
-These rules are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Victims' Orders Against Violent Offenders Rules 2014 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): [section 168](../../../act/public/2018/50-courts-matters-act-2018.md#LMS9563)
