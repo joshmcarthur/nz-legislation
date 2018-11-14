@@ -9,9 +9,9 @@ assent: "2008-06-25"
 
 # Criminal Disclosure Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/38-criminal-disclosure-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/38/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/38-criminal-disclosure-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/38/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 25 June 2008
 
@@ -39,7 +39,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Criminal Disclosure Act 2008 brought into force, on 29 June 2009, by the [Criminal Disclosure Act Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/130-criminal-disclosure-act-commencement-order-2009.md#DLM1986442) (SR 2009/130).
+- Section 2: Criminal Disclosure Act 2008 brought into force, on 29 June 2009, by [clause 2](../../../secondary-legislation/pco-drafted/2009/130-criminal-disclosure-act-commencement-order-2009.md#DLM1986447) of the Criminal Disclosure Act Commencement Order 2009 (SR 2009/130).
 
 </details>
 
@@ -53,12 +53,13 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 (2) A general overview of the disclosure regime set out in this Act is set out in diagrammatic form below.
 
-![General Overview of Disclosure](38-criminal-disclosure-act-2008/criminalsect3%282%29g1v1.jpg)
+![General Overview of Disclosure](38-criminal-disclosure-act-2008/criminalsect3%282%29g1v2.jpg)
 
 ![General Overview of Disclosure](38-criminal-disclosure-act-2008/criminalsect3%282%29g2v1.jpg)
 
 <details><summary>Amendment history</summary>
 
+- Section 3(2) flowchart: amended, on 14 November 2018, by [section 110](../2018/50-courts-matters-act-2018.md#DLM7371818) of the Courts Matters Act 2018 (2018 No 50).
 - Section 3(2) flowchart: amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 
 </details>
@@ -208,17 +209,23 @@ For the purposes of this Act, criminal proceedings are commenced at the earliest
 (1) Information required to be disclosed to, and any notice or application required to be given to or served on, any person under this Act may be given to or served on the person—
 
 - (a) by personal delivery to that person or, if the person refuses to accept the document or notice, by bringing the document or notice to that person's attention; or
-- (b) by post or facsimile addressed to that person, or by electronic means, at an address nominated by the person or, if no such address has been nominated, at the person's last known postal address or place of residence or business.
+- (b) by post addressed to that person, or by electronic means, at an address nominated by the person or, if no such address has been nominated, at the person's last known postal address or place of residence or business.
 
 (2) Information required to be disclosed to, and any notice or application required to be given to or served on, a defendant under this Act may, if the defendant is represented by counsel, be given by any of the methods described in subsection (1) to the defendant's counsel.
 
-(3) If information or a notice or application is posted to any person (whether physically or by electronic means), it will be treated as having been received by that person not later than 3 working days after the date on which it was posted, unless the person proves that, otherwise than through fault on the person's part, it was not so received.
+(3) Unless a person proves that, otherwise than through fault on the person’s part, it was not received, if information, a notice, or an application is sent—
+
+- (a) by post, it will be treated as having been received by the person 5 working days after the day it is posted:
+- (b) electronically, to a valid address,—
+  - (i) on a working day on or before 5 pm, it will be treated as having been received on that working day:
+  - (ii) after 5 pm on a working day or at any time on a non-working day, it will be treated as having been received on the next working day.
 
 (4) Information required to be disclosed under this Act may be disclosed in whatever form (including electronically) that the person disclosing the information holds it in at the time the obligation to disclose arises and that is readily accessible to the defendant.
 
 <details><summary>Amendment history</summary>
 
-- Section 10(3): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 10(1)(b): amended, on 14 November 2018, by [section 111(1)](../2018/50-courts-matters-act-2018.md#DLM7371819) of the Courts Matters Act 2018 (2018 No 50).
+- Section 10(3): replaced, on 14 November 2018, by [section 111(2)](../2018/50-courts-matters-act-2018.md#DLM7371819) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -752,6 +759,11 @@ If a defendant makes an application in accordance with [section 24](#DLM1378880)
   - (ii) the District Court in a proceeding for a category 3 offence after the defendant elected a jury trial:
 - (b) may, in any other case, be made to the High Court with the leave of that court.
 
+(3A) For the purposes of subsection (3), if a defendant elected a jury trial but subsequently withdrew his or her election before trial,—
+
+- (a) the defendant must be treated as if he or she had not elected a jury trial; but
+- (b) any appeal commenced before the date on which the defendant withdrew his or her election must be determined by the appeal court that had jurisdiction to determine the appeal at the time it was commenced.
+
 (4) [Subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3360379) of Part 6 of the Criminal Procedure Act 2011 applies to an appeal under this section with any necessary modifications.
 
 (5) Despite [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3360379) of Part 6 of the Criminal Procedure Act 2011,—
@@ -763,6 +775,7 @@ If a defendant makes an application in accordance with [section 24](#DLM1378880)
 
 - Section 33(3): replaced, on 1 July 2013, by [section 5(1)](../2013/28-criminal-disclosure-amendment-act-2013.md#DLM5189046) of the Criminal Disclosure Amendment Act 2013 (2013 No 28).
 - Section 33(3)(a)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 33(3A): inserted, on 14 November 2018, by [section 112](../2018/50-courts-matters-act-2018.md#DLM7371820) of the Courts Matters Act 2018 (2018 No 50).
 - Section 33(4): replaced, on 1 July 2013, by [section 5(2)](../2013/28-criminal-disclosure-amendment-act-2013.md#DLM5189046) of the Criminal Disclosure Amendment Act 2013 (2013 No 28).
 - Section 33(5): replaced, on 1 July 2013, by [section 5(2)](../2013/28-criminal-disclosure-amendment-act-2013.md#DLM5189046) of the Criminal Disclosure Amendment Act 2013 (2013 No 28).
 
@@ -979,6 +992,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 4](../2018/50-courts-matters-act-2018.md#DLM7371815)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
