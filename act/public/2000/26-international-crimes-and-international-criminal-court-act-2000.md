@@ -9,9 +9,9 @@ assent: "2000-09-06"
 
 # International Crimes and International Criminal Court Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 6 September 2000
 
@@ -39,7 +39,7 @@ This Act is the International Crimes and International Criminal Court Act 2000.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 6, 7, 14 to 23, Parts 3 to 10, sections 178 to 180, 183, 184, 186, 187, and the Schedule brought into force, on 1 July 2002, by the [International Crimes and International Criminal Court Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/131-international-crimes-and-international-criminal-court-act-commencement-order.md#DLM126722) (SR 2002/131).
+- Section 2(1): sections 6, 7, 14 to 23, Parts 3 to 10, sections 178 to 180, 183, 184, 186, 187, and the Schedule brought into force, on 1 July 2002, by [section 2](../../../secondary-legislation/pco-drafted/2002/131-international-crimes-and-international-criminal-court-act-commencement-order.md#DLM126727) of the International Crimes and International Criminal Court Act Commencement Order 2002 (SR 2002/131).
 
 </details>
 
@@ -847,7 +847,7 @@ After receiving a request under [section 33](#DLM64195), the District Court Judg
 
 (4) *\[Repealed\]*
 
-(5) [Section 169](../2011/81-criminal-procedure-act-2011.md#DLM3360289) of the Criminal Procedure Act 2011 and [sections 27](38-bail-act-2000.md#DLM68940), [30 to 33](38-bail-act-2000.md#DLM68944), [35](38-bail-act-2000.md#DLM68957), [37 to 39](38-bail-act-2000.md#DLM68959), [44](38-bail-act-2000.md#DLM68977), [45](38-bail-act-2000.md#DLM68979), and [52](38-bail-act-2000.md#DLM68993) of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under [section 46](#DLM64418) or [section 49](#DLM64423).
+(5) [Section 169](../2011/81-criminal-procedure-act-2011.md#DLM3360289) of the Criminal Procedure Act 2011 and [sections 27](38-bail-act-2000.md#DLM68940), [30 to 33](38-bail-act-2000.md#DLM68944), [35](38-bail-act-2000.md#DLM68957), [37 to 39](38-bail-act-2000.md#DLM68959), [41 to 43](38-bail-act-2000.md#DLM68973) and [52](38-bail-act-2000.md#DLM68993) of the Bail Act 2000 apply, so far as applicable and with the necessary modifications, to a person who is detained under [section 46](#DLM64418) or [section 49](#DLM64423).
 
 (6) To avoid doubt, if an application is made for the variation of conditions of bail of a person who is detained under [section 46](#DLM64418) or [section 49](#DLM64423), the procedure in [section 40(1) and (2)](#DLM64405) applies.
 
@@ -865,6 +865,7 @@ After receiving a request under [section 33](#DLM64195), the District Court Judg
 - Section 41(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(4): repealed, on 19 December 2002, by [section 4(3)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
 - Section 41(5): substituted, on 19 December 2002, by [section 4(4)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
+- Section 41(5): amended, on 14 November 2018, by [section 101](../2018/50-courts-matters-act-2018.md#LMS29364) of the Courts Matters Act 2018 (2018 No 50).
 - Section 41(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 41(6): added, on 19 December 2002, by [section 4(4)](../2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md#DLM169018) of the International Crimes and International Criminal Court Amendment Act 2002 (2002 No 67).
 
@@ -5298,6 +5299,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): [section 101](../2018/50-courts-matters-act-2018.md#LMS29364)
 
 Judicial Review Procedure Act 2016 (2016 No 50): [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157)
 
