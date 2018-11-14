@@ -10,9 +10,9 @@ gazetted: "2018-05-15"
 
 # Financial Advisers (Personalised Digital Advice) Exemption Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/67/en/2018-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/67-financial-advisers-personalised-digital-advice-exemption-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/67/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 August 2018
+**Version as at:** 14 November 2018
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -166,6 +166,8 @@ A provider that gives financial advice, or provides an investment planning servi
 
 [cl 4](#LMS39831)
 
+Cigna Life Insurance New Zealand Limited
+
 Kiwi Wealth Investments Limited Partnership
 
 Kiwi Wealth Limited
@@ -174,6 +176,7 @@ Nikko Asset Management New Zealand Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 14 November 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/222-financial-advisers-personalised-digital-advice-exemption-amendment-notice-no-2.md) of the Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 2) 2018 (LI 2018/222).
 - Schedule 1: amended, on 30 August 2018, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/150-financial-advisers-personalised-digital-advice-exemption-amendment-notice-2018.md) of the Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice 2018 (LI 2018/150).
 
 </details>
@@ -214,6 +217,7 @@ Liam Mason,<br>Director of Regulation,<br><br>Financial Markets Authority.
 
 **Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
 
+- **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 2) 2018**
 - **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice 2018**
 
 This notice comes into force on 1 June 2018 and is revoked on the close of 31 May 2023.
@@ -251,6 +255,7 @@ The Financial Markets Authority (the **FMA**), after satisfying itself as to the
 
 **Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
 
+- **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 2) 2018**
 - **Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice 2018**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -272,5 +277,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice (No 2) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/222-financial-advisers-personalised-digital-advice-exemption-amendment-notice-no-2.md) (LI 2018/222)
 
 [Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/150-financial-advisers-personalised-digital-advice-exemption-amendment-notice-2018.md) (LI 2018/150)
