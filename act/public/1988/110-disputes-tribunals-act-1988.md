@@ -9,9 +9,9 @@ assent: "1988-07-28"
 
 # Disputes Tribunal Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/110-disputes-tribunals-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/110-disputes-tribunals-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/110/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 14 November 2018
 
 **Former title:** Disputes Tribunals Act 1988
 
@@ -72,9 +72,16 @@ In this Act, unless the context otherwise requires,—
 
 **applicant** means a person who lodges a claim with the Tribunal or who claims relief in any proceedings transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686); and includes any person who becomes a party to proceedings on any claim in the capacity of an applicant
 
+**authenticated**, in relation to an acknowledgement under [section 28](#DLM133673) or [section 29](#DLM133674), means—
+
+- (a) that the acknowledgement is signed and dated; or
+- (b) if the acknowledgement is in electronic form, that it, by the use of any electronic means, adequately identifies the person responsible for its content and the date of authentication
+
+**chief executive** means the chief executive of the Ministry of Justice
+
 **claim** means a cause of action in respect of which—
 
-- (a) the Tribunal has jurisdiction under [sections 10 to 13](#DLM133638); and
+- (a) the Tribunal has jurisdiction under [sections 10 to 11](#DLM133638); and
 - (b) proceedings have been—
   - (i) commenced in the Tribunal under [section 24(1)](#DLM133667); or
   - (ii) transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686)
@@ -83,9 +90,9 @@ In this Act, unless the context otherwise requires,—
 
 **Investigator** means a person appointed under [section 41(1)](#DLM133691) to inquire into, and report to the Tribunal upon, any matter of fact
 
-**Minister** means the Minister of Justice
+**lodge**, except for the purposes of [sections 50](#DLM134102) and [51](#DLM134103), in relation to a document, means to lodge or file the document in, or to send it by post or electronically to, any office of the Disputes Tribunal together with the filing fee (if any) that is payable, and **lodges**, **lodging**, and **lodged** have corresponding meanings
 
-**no claims bonus** means a reduction in any premium payable by an insured under a contract of insurance, being a reduction that is made if the insured does not make a claim, or more than a certain number of claims, under that contract, or does not make a claim, or more than a certain number of claims, of a particular kind under that contract
+**Minister** means the Minister of Justice
 
 **prescribed** means prescribed by rules made under this Act
 
@@ -93,17 +100,25 @@ In this Act, unless the context otherwise requires,—
 
 **Referee** means a person holding office as such under [section 7](#DLM133630)
 
-**Registrar** means a Registrar of the District Court; and includes any Deputy Registrar of that court
+**Registrar** means—
+
+- (a) the person appointed under [section 4B(1)](#LMS136142) as the Disputes Tribunal Registrar; or
+- (b) a Registrar or Deputy Registrar of the District Court performing functions under this Act
 
 **respondent** means any person against whom a claim is made, and any person who becomes a party to the proceedings on that claim in the capacity of a respondent
 
 **Tribunal** means the Disputes Tribunal established as a division of the District Court under [section 4](#DLM133619)
 
-**work order** means an order to make good a defect in any property, or a deficiency in the performance of services, by doing such work or attending to such matters (including the replacement of any property) as may be specified in the order.
+**work order** means an order to make good a defect in any property, or a deficiency in the performance of services, by doing such work or attending to such matters (including the replacement of any property) as may be specified in the order
+
+**writing**, except for the purposes of [sections 6A](#DLM133624), [6B](#DLM133626), 6D, [7](#DLM133630), and [40](#DLM133690), includes writing in an electronic form, and **written record** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
 - Section 2 **applicant**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **authenticated**: inserted, on 14 November 2018, by [section 26(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374193) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 2 **chief executive**: inserted, on 14 November 2018, by [section 26(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374193) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 2 **claim** paragraph(a): amended, on 14 November 2018, by [section 26(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374193) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 2 **claim** paragraph (a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **claim** paragraph (b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 2 **claim** paragraph (b)(ii): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -111,9 +126,13 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **intellectual property**: amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 **intellectual property**: amended, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
 - Section 2 **Investigator**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **lodge**: inserted, on 14 November 2018, by [section 26(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374193) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 2 **no claims bonus**: repealed, on 14 November 2018, by [section 26(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374193) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 2 **Principal Disputes Referee**: inserted, on 3 July 1998, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
-- Section 2 **Registrar**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **Registrar**: replaced, on 14 November 2018, by [section 26(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374193) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 2 **Tribunal**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **work order**: amended, on 14 November 2018, by [section 26(6)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374193) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 2 **writing**: inserted, on 14 November 2018, by [section 26(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374193) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -162,6 +181,27 @@ The Minister may from time to time, by notice in the *Gazette*,—
 
 </details>
 
+<a id="LMS136142"></a>
+
+#### 4B Registry of Disputes Tribunal
+
+(1) The chief executive may establish a Registry for the Disputes Tribunal and may appoint a person to be the Disputes Tribunal Registrar.
+
+(2) The office of Disputes Tribunal Registrar may be held in conjunction with any other office in the public service.
+
+(3) The functions of the Disputes Tribunal Registrar are—
+
+- (a) to ensure the orderly and efficient administration of the Registry; and
+- (b) to give directions or advice, as appropriate, to Registry staff to enhance the consistency of the Registry’s performance.
+
+(4) The Ministry of Justice must provide the resources and administrative support necessary to enable the Disputes Tribunal to perform its functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 4B: inserted, on 14 November 2018, by [section 28](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374213) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM133621"></a>
 
 #### 5 Exercise of Tribunal's jurisdiction
@@ -180,16 +220,20 @@ The Minister may from time to time, by notice in the *Gazette*,—
 
 <a id="DLM133622"></a>
 
-#### 6 Rostering and training of Referees
+#### 6 Sittings of Tribunal and rostering and training of Referees
 
-(1) Subject to any directions given under subsection (2), a Registrar must determine the days, times, and places of the regular sessions of the Tribunal.
+(1) A Registrar must schedule the days, times, and places for the regular sittings of the Tribunal and, when doing so, must implement any directions given under subsection (2).
 
-(2) The Chief District Court Judge is responsible for the rostering and training of Referees and may, after consultation with the Principal Disputes Referee, give such directions as he or she considers necessary for the purpose.
+(2) The Principal Disputes Referee is responsible for the rostering and training of Referees and may give any directions he or she considers necessary for these purposes. Before giving any direction, the Principal Disputes Referee must consult the Chief District Court Judge.
+
+(3) If for any reason the office of Principal Disputes Referee is vacant, or if for any reason the Principal Disputes Referee is unable to perform his or her functions under subsection (2), the Chief District Court Judge must—
+
+- (a) assess and fulfil the training needs of Referees; and
+- (b) roster Referees.
 
 <details><summary>Amendment history</summary>
 
-- Section 6: substituted, on 3 July 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
-- Section 6(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 6: replaced, on 14 November 2018, by [section 29](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374215) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -206,18 +250,20 @@ The Minister may from time to time, by notice in the *Gazette*,—
 
 (3) The criteria and procedures for appointment may be further prescribed by rules made under [section 60](#DLM134115); but the failure to make any such rules does not preclude the appointment or reappointment of a person as Principal Disputes Referee.
 
-(4) Subject to subsection (5), every person appointed as Principal Disputes Referee holds office for a term of 5 years.
+(4) Subject to subsection (5), every person appointed as Principal Disputes Referee holds office for a term of up to 5 years and, subject to subsection (2), may from time to time be reappointed.
 
 (5) A Principal Disputes Referee may at any time be removed from office by the Governor-General for disability affecting the performance of duty, bankruptcy, neglect of duty, or inability, or misconduct, proved to the satisfaction of the Governor-General, or may at any time resign the office of Principal Disputes Referee by notice in writing addressed to the Minister.
 
 (6) Unless the person sooner vacates the office under subsection (5), a Principal Disputes Referee continues in office until—
 
 - (a) that Principal Disputes Referee's successor comes into office; or
-- (b) the chief executive of the Ministry of Justice notifies the Principal Disputes Referee that no successor to that Principal Disputes Referee is to be appointed.
+- (b) the chief executive notifies the Principal Disputes Referee that no successor to that Principal Disputes Referee is to be appointed.
 
 <details><summary>Amendment history</summary>
 
 - Section 6A: inserted, on 3 July 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 6A(4): amended, on 14 November 2018, by [section 30(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374217) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 6A(6)(b): amended, on 14 November 2018, by [section 30(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374217) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -241,7 +287,10 @@ The Minister may from time to time, by notice in the *Gazette*,—
 
 (1) The functions of the Principal Disputes Referee are—
 
-- (a) to undertake appropriate measures to ensure that the integrity of the office of Referee is maintained and that Referees operate effectively and efficiently:
+- (a) to undertake appropriate measures to ensure that the integrity of the office of Referee under this Act is maintained:
+- (ab) to make any arrangements that are practicable to ensure that the Principal Disputes Referee and each Referee perform their functions—
+  - (i) in an orderly and efficient manner; and
+  - (ii) in a way that achieves the purposes of this Act:
 - (b) to oversee and maintain the integrity of the selection process for Referees:
 - (c) to oversee the administrative performance of the Tribunal and of Referees:
 - (d) to give legal advice to Referees, as appropriate, to enhance the consistency of decision making:
@@ -249,6 +298,7 @@ The Minister may from time to time, by notice in the *Gazette*,—
 - (f) to advise the Chief District Court Judge on the rostering of Referees:
 - (g) to liaise, where appropriate, with interested persons on matters affecting the Referees or Tribunal proceedings:
 - (h) to liaise, where appropriate, with Referees:
+- (ha) to issue practice notes as he or she thinks fit, but that are not inconsistent with this Act or any regulations made under it; for the guidance of other Disputes Tribunal Referees, officers of the Tribunal, and parties before the Tribunal:
 - (i) to carry out such other functions as are conferred on the Principal Disputes Referee by rules made under [section 60](#DLM134115).
 
 (2) Without limiting the generality of subsection (1), the Principal Disputes Referee may sit as a Referee and exercise the jurisdiction conferred on a Referee by this Act.
@@ -258,7 +308,10 @@ The Minister may from time to time, by notice in the *Gazette*,—
 <details><summary>Amendment history</summary>
 
 - Section 6C: inserted, on 3 July 1998, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 6C(1)(a): replaced, on 14 November 2018, by [section 31(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374218) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 6C(1)(ab): inserted, on 14 November 2018, by [section 31(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374218) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 6C(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 6C(1)(ha): inserted, on 14 November 2018, by [section 31(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374218) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -287,7 +340,14 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 (6) Notwithstanding anything in subsection (3), every Referee shall, unless that Referee sooner vacates office under subsection (4), continue in office until—
 
 - (a) that Referee's successor comes into office; or
-- (b) the chief executive of the responsible department notifies that Referee that no successor to that Referee is to be appointed.
+- (b) the chief executive notifies that Referee that no successor to that Referee is to be appointed.
+
+(7) A Referee who continues in office for any period under subsection (6), unless he or she was removed from office, may act as a Referee during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Referee before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(8) A Referee who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
 
 1976 No 35 s 7
 
@@ -295,7 +355,9 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 - Section 7(3): amended, on 5 December 2013, by [section 4](../2013/113-disputes-tribunals-amendment-act-2013.md#DLM5621307) of the Disputes Tribunals Amendment Act 2013 (2013 No 113).
 - Section 7(4): amended, on 3 July 1998, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/84-disputes-tribunals-amendment-act-1998.md) of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
-- Section 7(6)(b): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 7(6)(b): amended, on 14 November 2018, by [section 33(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374221) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 7(7): inserted, on 14 November 2018, by [section 33(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374221) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 7(8): inserted, on 14 November 2018, by [section 33(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374221) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -303,16 +365,16 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 #### 8 Selection of candidates for appointment or reappointment as Referees
 
-(1) Where it is proposed to make an appointment or reappointment under [section 7](#DLM133630), the chief executive of the responsible department shall—
+(1) Where it is proposed to make an appointment or reappointment under [section 7](#DLM133630), the chief executive shall—
 
-- (a) by notice publicised in the area served or to be served by the Tribunal in respect of which the appointment or reappointment is proposed to be made, invite members of the public to submit to the chief executive of the responsible department the names of any persons whom they consider would be suitable for appointment as Referees; and
+- (a) by notice publicised in the area served or to be served by the Tribunal in respect of which the appointment or reappointment is proposed to be made, invite members of the public to submit to the chief executive the names of any persons whom they consider would be suitable for appointment as Referees; and
 - (b) appoint an assessment panel for the purpose of assessing the candidates for appointment or reappointment as Referees.
 
 (2) Every assessment panel appointed under subsection (1)(b) shall consist of—
 
-- (a) a Registrar; and
-- (b) a Referee; and
-- (c) not more than 2 other persons, who shall be appointed to the panel by the chief executive of the responsible department by reason of their expertise, training, and experience.
+- (a) the Disputes Tribunal Registrar or a Registrar of the District Court; and
+- (b) the Principal Disputes Referee or a Referee nominated by him or her; and
+- (c) not more than 2 other persons, who shall be appointed to the panel by the chief executive by reason of their expertise, training, and experience.
 
 (3) Every assessment panel appointed under subsection (1)(b) shall, in accordance with the criteria and procedures prescribed in rules made under this Act, assess the candidates for the appointment or reappointment in respect of which that panel was appointed, and shall—
 
@@ -321,10 +383,12 @@ that, in the opinion of the Governor-General, will not impair the proper dischar
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
-- Section 8(1)(a): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 8(1): amended, on 14 November 2018, by [section 34(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374222) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 8(1)(a): amended, on 14 November 2018, by [section 34(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374222) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 8(2)(a): amended, on 14 November 2018, by [section 34(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374222) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 8(2)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 8(2)(c): amended, on 1 July 1995, pursuant to [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 8(2)(b): replaced, on 14 November 2018, by [section 34(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374222) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 8(2)(c): amended, on 14 November 2018, by [section 34(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374222) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -413,9 +477,9 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 (1) A debt or liquidated demand may be the subject of a declaration under [section 10(1)(b)](#DLM133638), but, subject to subsection (2) of this section, a claim for a debt or liquidated demand is not within the jurisdiction conferred by section 10(1)(a) unless—
 
-- (a) the applicant satisfies the Registrar, before the claim is lodged in the Tribunal, that the claim, or a part of the claim, is in dispute; or
+- (a) the applicant satisfies a Registrar, before the claim is lodged in the Tribunal, that the claim, or a part of the claim, is in dispute; or
 - (b) the applicant either—
-  - (i) satisfies the Registrar before the claim is lodged in the Tribunal; or
+  - (i) satisfies a Registrar before the claim is lodged in the Tribunal; or
   - (ii) not having lodged or attempted to lodge the claim pursuant to subparagraph (i), satisfies the Tribunal at a hearing—
 
   that the claim is in the nature of a counterclaim by a respondent against an applicant; or
@@ -453,6 +517,8 @@ There shall be paid to every Referee, out of money appropriated by Parliament fo
 
 <details><summary>Amendment history</summary>
 
+- Section 11(1)(a): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 11(1)(b)(i): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 11(1)(b)(i): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 11(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 11(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -652,7 +718,16 @@ the Tribunal shall proceed to determine the dispute.
 - (d) the Tribunal may make a work order against any party to the proceedings:
 - (e) where it appears to the Tribunal that an agreement between the parties, or any term of any such agreement, is harsh or unconscionable, or that any power conferred by an agreement between them has been exercised in a harsh or unconscionable manner, the Tribunal may make an order varying the agreement, or setting it aside (either wholly or in part):
 - (f) where it appears to the Tribunal that an agreement between the parties has been induced by fraud, misrepresentation, or mistake, or any writing purporting to express the agreement between the parties does not accord with their true agreement, the Tribunal may make an order varying, or setting aside, the agreement or the writing (either wholly or in part):
-- (g) the Tribunal may make an order dismissing the claim.
+- (g) the Tribunal may make an order dismissing the claim:
+- (h) the Tribunal may strike out, in whole or in part, a proceeding if satisfied that it—
+  - (i) discloses no reasonable cause of action; or
+  - (ii) is likely to cause prejudice or delay; or
+  - (iii) is frivolous or vexatious; or
+  - (iv) is otherwise an abuse of process:
+- (i) if a party is neither present nor represented at the hearing of a proceeding, the Tribunal may,—
+  - (i) if the party is required to be present, strike out the proceeding; or
+  - (ii) determine the proceeding in the absence of the party; or
+  - (iii) adjourn the hearing.
 
 (1A) The Tribunal may record in an order made under subsection (1)(a) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) if—
 
@@ -700,6 +775,8 @@ the Tribunal shall proceed to determine the dispute.
 <details><summary>Amendment history</summary>
 
 - Section 19(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 19(1)(h): inserted, on 14 November 2018, by [section 40(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 19(1)(i): inserted, on 14 November 2018, by [section 40(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 19(1A): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
 - Section 19(1A): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 19(1B): inserted, on 14 April 2014, by [section 5](../2011/37-disputes-tribunals-amendment-act-2011.md#DLM3556304) of the Disputes Tribunals Amendment Act 2011 (2011 No 37).
@@ -757,34 +834,37 @@ the Tribunal shall proceed to determine the dispute.
 
 </details>
 
+<a id="LMS136268"></a>
+
+#### 20A Suppression orders
+
+(1) The Tribunal may order that any part of any evidence given or the name of any witness not be published.
+
+(2) An order may be made subject to any conditions that the Tribunal considers appropriate.
+
+(3) A person who breaches an order made under this section is liable on conviction to a fine not exceeding $3,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 14 November 2018, by [section 42](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374230) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM133662"></a>
 
 #### 21 Reasons for decisions
 
-(1) The Tribunal shall in all proceedings give its reasons for its final decision in the proceedings.
+(1) A Referee must give reasons for his or her final decision in every proceeding.
 
-(2) The Tribunal shall give its reasons for its final decision—
+(2) If a final decision is given orally at the end of a hearing, that decision must be recorded in writing and the reasons for that decision must be included in the written decision.
 
-- (a) orally, at the conclusion of the hearing; or
-- (b) in writing, as soon as practicable after the conclusion of the hearing.
+(3) The Tribunal must provide a copy of a final decision, including the written record of an oral decision, to the parties.
 
-(3) Where the Tribunal gives its reasons for its final decision orally, the Tribunal may of its own motion, and shall if any party to the proceedings so requests, record those reasons in writing.
-
-(4) A request made by a party under subsection (3),—
-
-- (a) if made at the conclusion of the hearing, may be made orally:
-- (b) if made after the conclusion of the hearing, shall be made—
-  - (i) in writing; and
-  - (ii) within 28 days of the conclusion of the hearing, or within such further time as a District Court Judge may, on application, allow.
-
-(5) Where, pursuant to subsection (2) or subsection (3), the Tribunal gives its reasons for its final decision in writing, every party to the proceedings shall, on request, be entitled to a copy of those reasons.
+(4) In this section, **final decision** means a decision that determines, or substantially determines, the outcome of any proceeding.
 
 <details><summary>Amendment history</summary>
 
-- Section 21(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 21(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 21(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 21(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 21: replaced, on 14 November 2018, by [section 43](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374232) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -800,11 +880,12 @@ the Tribunal shall proceed to determine the dispute.
 
 (2) The Tribunal shall, at the conclusion of the hearing, provide every party to the proceedings who is present at the hearing with a copy of every record made under subsection (1) in those proceedings.
 
-(3) The Registrar shall send a copy of every record made under subsection (1) in any proceedings to every party to those proceedings who is not present at the hearing.
+(3) A Registrar shall send a copy of every record made under subsection (1) in any proceedings to every party to those proceedings who is not present at the hearing.
 
 <details><summary>Amendment history</summary>
 
 - Section 22(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 22(3): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -844,7 +925,7 @@ Every agreed settlement approved by the Tribunal under [section 18(3)](#DLM13365
 
 (3) Where a claim is lodged with an office of the Tribunal, or transferred to that office under [section 37](#DLM133686), and the Tribunal is satisfied that the claim can be more conveniently or fairly heard in some other office of the Tribunal, the Tribunal may order that the proceedings be transferred to that other office.
 
-(4) Where a claim is lodged with an office of the Tribunal, or transferred to that office under [section 37](#DLM133686), the Registrar may, on the application of any party, if all the parties to the claim consent, order that the proceedings be transferred to another office of the Tribunal.
+(4) Where a claim is lodged with an office of the Tribunal, or transferred to that office under [section 37](#DLM133686), a Registrar may, on the application of any party, if all the parties to the claim consent, order that the proceedings be transferred to another office of the Tribunal.
 
 1976 No 35 s 18
 
@@ -854,6 +935,7 @@ Every agreed settlement approved by the Tribunal under [section 18(3)](#DLM13365
 - Section 24(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 24(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 24(4): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 24(4): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -861,7 +943,7 @@ Every agreed settlement approved by the Tribunal under [section 18(3)](#DLM13365
 
 #### 25 Notice of claim and of hearing
 
-(1) When a claim is lodged in accordance with [section 24](#DLM133667), the Registrar shall—
+(1) When a claim is lodged in accordance with [section 24](#DLM133667), a Registrar shall—
 
 - (a) fix a time and place of hearing and give notice of those details in the prescribed form to the applicant; and
 - (b) as soon as is reasonably practicable, give notice of the claim and of the time and place of hearing in the prescribed form to—
@@ -878,6 +960,7 @@ Every agreed settlement approved by the Tribunal under [section 18(3)](#DLM13365
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 25(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -947,7 +1030,7 @@ and includes any order made in proceedings as so defined.
 
 (1) This section applies to any claim for relief made by an applicant who has been, or is entitled to be, or seeks to be, indemnified (whether in whole or in part) by an insurer (in this section and in [sections 29 to 34](#DLM133674) referred to as the applicant's insurer) for any loss caused by or arising out of the act, omission, or event on which the claim is based.
 
-(2) Where, in any proceedings lodged in the Tribunal, or transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), the applicant makes a claim for relief to which this section applies, the applicant shall, at the time when the claim is lodged, or, in the case of a claim that is transferred to the Tribunal, as soon as practicable after the claim is transferred, notify the Registrar of the name and address of the applicant's insurer.
+(2) Where, in any proceedings lodged in the Tribunal, or transferred to the Tribunal under [section 24(3) or (4)](#DLM133667) or [section 37](#DLM133686), the applicant makes a claim for relief to which this section applies, the applicant shall, at the time when the claim is lodged, or, in the case of a claim that is transferred to the Tribunal, as soon as practicable after the claim is transferred, notify a Registrar of the name and address of the applicant's insurer.
 
 (3) Subject to [sections 25(4)](#DLM133668) and [29(3)](#DLM133674), where, in any proceedings before the Tribunal, a Registrar receives notice of the name and address of the applicant's insurer under subsection (2), the Registrar shall give notice of the proceedings to that insurer in accordance with section 25(1)(b)(ii).
 
@@ -957,16 +1040,18 @@ and includes any order made in proceedings as so defined.
 
 - (a) any claim for relief to which this section applies is made in any proceedings before the Tribunal; and
 - (b) the applicant's insurer has not received notice of those proceedings pursuant to subsection (3); and
-- (c) an acknowledgement signed by the applicant and the applicant's insurer has not been lodged with the Tribunal pursuant to [section 29(1)](#DLM133674),—
+- (c) an acknowledgement signed or authenticated by the applicant and the applicant's insurer has not been lodged with the Tribunal pursuant to [section 29(1)](#DLM133674),—
 
 the Tribunal or a Registrar shall, on the application of the applicant's insurer, order that that insurer be joined as a party to the proceedings.
 
 <details><summary>Amendment history</summary>
 
+- Section 28(2): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 28(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 28(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 28(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 28(5)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 28(5)(c): amended, on 14 November 2018, by [section 46](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374237) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -980,13 +1065,14 @@ the Tribunal or a Registrar shall, on the application of the applicant's insurer
 
 (3) Where, in any proceedings before the Tribunal, an acknowledgement from the applicant's insurer is lodged pursuant to subsection (1),—
 
-- (a) notwithstanding anything in [section 28(3)](#DLM133673), the Registrar shall not be required to give notice of those proceedings to that insurer; and
+- (a) notwithstanding anything in [section 28(3)](#DLM133673), a Registrar shall not be required to give notice of those proceedings to that insurer; and
 - (b) that insurer shall be deemed, for the purposes of this Act, to be a party to those proceedings.
 
 <details><summary>Amendment history</summary>
 
 - Section 29(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 29(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 29(3)(a): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1011,12 +1097,13 @@ the Tribunal or a Registrar shall, on the application of the applicant's insurer
 
 <a id="DLM133676"></a>
 
-#### 31 Applicant to control conduct of case where insurer a party
+#### 31 Applicant entitled to control conduct of case
 
 Where, in any proceedings before the Tribunal, a claim for relief to which [section 28](#DLM133673) applies is made, the applicant shall, subject to [section 27](#DLM133670) and [sections 32 to 34](#DLM133677), be entitled to control the conduct of the applicant's case, notwithstanding that the applicant's insurer becomes a party to those proceedings pursuant to section 28(4) or (5) or [section 29(3)](#DLM133674).
 
 <details><summary>Amendment history</summary>
 
+- Section 31 heading: replaced, on 14 November 2018, by [section 48](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374239) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 31: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -1113,15 +1200,17 @@ the Tribunal may,—
 
 (3) At the commencement of a hearing of a claim, the Tribunal shall ascertain whether the claim is a claim to which this section applies, and if so, whether the respondent has notified the respondent's insurer of that claim.
 
-(4) Where, pursuant to subsection (3), the Tribunal ascertains that the respondent has not notified the respondent's insurer of the claim, the Tribunal may adjourn the proceedings, and upon such adjournment the Registrar shall forthwith notify the respondent's insurer of the claim.
+(4) Where, pursuant to subsection (3), the Tribunal ascertains that the respondent has not notified the respondent's insurer of the claim, the Tribunal may adjourn the proceedings, and upon such adjournment a Registrar shall forthwith notify the respondent's insurer of the claim.
 
-(5) Where a claim is made in the course of any proceedings before the Tribunal, the Tribunal shall ascertain whether the claim is a claim to which this section applies, and if so, may adjourn the proceedings, and upon such adjournment the Registrar shall notify the respondent's insurer of that claim.
+(5) Where a claim is made in the course of any proceedings before the Tribunal, the Tribunal shall ascertain whether the claim is a claim to which this section applies, and if so, may adjourn the proceedings, and upon such adjournment a Registrar shall notify the respondent's insurer of that claim.
 
 (6) Where a claim to which this section applies is made in any proceedings before the Tribunal, the Tribunal or a Registrar shall, on the application of any insurer who is entitled, under this section, to be notified of that claim, order that the insurer be joined as a party to those proceedings.
 
 <details><summary>Amendment history</summary>
 
 - Section 35(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 35(4): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 35(5): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 35(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 35(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -1186,15 +1275,23 @@ the Tribunal may,—
 
 (1) At the hearing of a claim every party shall be entitled to attend and be heard.
 
-(2) Subject to subsection (3), no party shall be entitled to be represented at a hearing by a representative unless it appears to the Tribunal to be proper in all the circumstances to so allow, and the Tribunal approves such representative.
+(2) Subject to subsections (3) and (3A), no party shall be entitled to be represented at a hearing by a representative unless it appears to the Tribunal to be proper in all the circumstances to so allow, and the Tribunal approves such representative.
 
 (3) The following parties may be represented by a representative who is approved by the Tribunal:
 
 - (a) the Crown, if the representative is an officer or employee of the Crown:
-- (b) a corporation or an unincorporated body of persons, if the representative is an officer or employee or a member of the corporation or body or holds a majority interest in it:
+- (b) a corporation or an unincorporated body of persons, if the representative is an officer or employee or a member of the corporation or body or holds directly or indirectly, at least a 50% interest in it:
 - (c) a person jointly liable or entitled with another or others, if the representative is one of the persons jointly liable or entitled or, in the case of a partnership, is an employee of those persons:
 - (d) a minor, or other person under disability:
 - (e) any other person, if the Tribunal is satisfied that for sufficient cause that person is unable to appear in person or is unable to present his or her case adequately.
+
+(3A) If an insurer is a party, it may, subject to subsection (3B), be represented by any agent who—
+
+- (a) has been engaged by the insurer solely or principally as an underwriter or to administer insurance claims; and
+- (b) is authorised for the purpose by the insurer; and
+- (c) is approved by the Tribunal.
+
+(3B) For the purposes of subsection (3A), if the agent approved by the Tribunal is not an individual (for example a body corporate), an employee, officer, or member of the agent may carry out the duties of the agent under that subsection, but only if the individual concerned is also approved by the Tribunal.
 
 (4) Where a representative of a party is proposed for the Tribunal's approval, the Tribunal shall satisfy itself that the person proposed has sufficient knowledge of the case and sufficient authority to bind the party.
 
@@ -1205,24 +1302,32 @@ the Tribunal may,—
 (7) The Tribunal shall not—
 
 - (a) appoint under [section 27(2)(a)](#DLM133670); or
-- (b) approve as a representative under subsection (2) or subsection (3); or
+- (b) approve as a representative under subsections (2), (3), or (3A); or
 - (c) approve under subsection (5)—
 
 any person who is, or has been, enrolled as a barrister and solicitor, or who, in the opinion of the Tribunal, is, or has been, regularly engaged in advocacy work before other tribunals; but this prohibition does not apply where—
 
-- (d) the person proposed for approval under subsection (3) is a person or one of the persons jointly liable or entitled with another or others; or
-- (e) the party seeking to be represented is a company and the person proposed for approval under subsection (3) is the majority shareholder of the company.
+- (d) the person proposed for approval under subsection (3) or (3A) is a person or one of the persons jointly liable or entitled with another or others; or
+- (e) the party seeking to be represented is a company and the person proposed for approval under subsection (3) or (3A) is the majority shareholder of the company.
 
-(8) Where the Tribunal appoints any person under [section 27(2)(a)](#DLM133670) or approves any person under subsection (2) or subsection (3) or subsection (5) of this section, the Tribunal may impose in respect of any such appointment or approval such conditions as it considers necessary to ensure that any other party to the proceedings is not substantially disadvantaged by that appointment or approval.
+(8) Where the Tribunal appoints any person under [section 27(2)(a)](#DLM133670) or approves any person under subsection (2), (3), (3A), or (5) of this section, the Tribunal may impose in respect of any such appointment or approval such conditions as it considers necessary to ensure that any other party to the proceedings is not substantially disadvantaged by that appointment or approval.
 
 1976 No 35 s 24; 1986 No 120 [s 93](../1986/120-residential-tenancies-act-1986.md#DLM95903)
 
 <details><summary>Amendment history</summary>
 
+- Section 38(2): amended, on 14 November 2018, by [section 49(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40340) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 38(3)(b): amended, on 14 November 2018, by [section 49(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40340) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 38(3A): inserted, on 14 November 2018, by [section 49(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40340) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 38(3B): inserted, on 14 November 2018, by [section 49(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40340) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 38(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 38(5): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 38(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 38(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 38(7)(b): amended, on 14 November 2018, by [section 49(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40340) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 38(7)(d): amended, on 14 November 2018, by [section 49(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40340) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 38(7)(e): amended, on 14 November 2018, by [section 49(6)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40340) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 38(8): amended, on 14 November 2018, by [section 49(7)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40340) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 38(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -1277,10 +1382,10 @@ any person who is, or has been, enrolled as a barrister and solicitor, or who, i
 
 (2) Where, in any proceedings before the Tribunal, a person is appointed under subsection (1) to report to the Tribunal on any matter,—
 
-- (a) the Registrar shall ensure that a copy of the report is made available to every party to those proceedings as soon as practicable after it is presented to the Tribunal; and
+- (a) a Registrar shall ensure that a copy of the report is made available to every party to those proceedings as soon as practicable after it is presented to the Tribunal; and
 - (b) the hearing of those proceedings shall not begin or, as the case may require, resume until at least 10 days have elapsed after the date on which the report is made available to the parties.
 
-(3) A person appointed under subsection (1) shall be paid, out of money appropriated by Parliament for the purpose, such fees and expenses as are fixed by the Registrar.
+(3) A person appointed under subsection (1) shall be paid, out of money appropriated by Parliament for the purpose, such fees and expenses as are fixed by a Registrar.
 
 1976 No 35 s 27
 
@@ -1288,6 +1393,8 @@ any person who is, or has been, enrolled as a barrister and solicitor, or who, i
 
 - Section 41(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 41(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 41(2)(a): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 41(3): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1300,6 +1407,18 @@ any person who is, or has been, enrolled as a barrister and solicitor, or who, i
 (2) An order made by the Tribunal in the circumstances described in subsection (1) shall not be challenged on the ground that the case of the party was not presented to the Tribunal, but the party may apply for a rehearing under [section 49](#DLM134101) on the ground that there was sufficient reason for that party's failure to present that party's case.
 
 1976 No 35 s 28
+
+<a id="LMS136308"></a>
+
+#### 42A Use of electronic facilities to hear matters
+
+The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the Referee conducting the hearing of the matter, considers it appropriate and the necessary facilities are available.
+
+<details><summary>Amendment history</summary>
+
+- Section 42A: inserted, on 14 November 2018, by [section 50](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374241) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM133693"></a>
 
@@ -1347,12 +1466,13 @@ the Tribunal may order the first-mentioned party to pay to the party who commenc
 
 #### 44 Procedure where no provision made
 
-Subject to this Act and to any rules made under this Act, the Tribunal shall adopt such procedure as it thinks best suited to the ends of justice.
+Subject to this Act and to any rules made under this Act and any practice notes issued under [section 6C(1)(ha)](#DLM133628), the Tribunal shall adopt such procedure as it thinks best suited to the ends of justice.
 
 1976 No 35 s 30
 
 <details><summary>Amendment history</summary>
 
+- Section 44: amended, on 14 November 2018, by [section 51](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374243) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 44: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -1365,20 +1485,22 @@ Subject to this Act and to any rules made under this Act, the Tribunal shall ado
 
 (1) Every order made by the Tribunal requiring a party to pay money or deliver specific property to another party is taken to be an order of the District Court and, subject to this section, may be enforced accordingly.
 
-(2) Where application is made to the District Court for the issue of any process to enforce an order provided for by [section 19(3)](#DLM133657) (requiring a party to pay money to another as an alternative to compliance with a work order), the Registrar shall give notice of the application to the party against whom enforcement is sought.
+(2) Where application is made to the District Court for the issue of any process to enforce an order provided for by [section 19(3)](#DLM133657) (requiring a party to pay money to another as an alternative to compliance with a work order), a Registrar shall give notice of the application to the party against whom enforcement is sought.
 
 (3) If that party does not file in the court, within the period prescribed for so doing, a notice of objection in the prescribed form, the order may, after the expiry of that period, be enforced pursuant to subsection (1).
 
 (4) The notice referred to in subsection (3) may only be given on the ground that it is the belief of the party that the order of the Tribunal has been fully complied with and that that party therefore disputes the entitlement of the applicant to enforce it.
 
-(5) If the party against whom enforcement is sought files the notice referred to in subsection (3) within the prescribed time, the Registrar shall refer the matter to the Tribunal to be heard and determined under [section 46(2)](#DLM133697).
+(5) If the party against whom enforcement is sought files the notice referred to in subsection (3) within the prescribed time, a Registrar shall refer the matter to the Tribunal to be heard and determined under [section 46(2)](#DLM133697).
 
 1976 No 35 s 31(1)–(5)
 
 <details><summary>Amendment history</summary>
 
 - Section 45(1): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 45(2): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 45(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 45(5): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1463,7 +1585,7 @@ Notwithstanding [section 219](../2016/49-district-court-act-2016.md#DLM6942616) 
 
 (4) Upon a rehearing being granted,—
 
-- (a) the Registrar shall notify all parties to the proceedings of the making of the order and of the time and place appointed for the rehearing; and
+- (a) a Registrar shall notify all parties to the proceedings of the making of the order and of the time and place appointed for the rehearing; and
 - (b) the order or approval or variation made or given by the Tribunal upon the first hearing shall cease to have effect.
 
 (5) Notwithstanding subsection (4)(b), if the party on whose application a rehearing is ordered does not appear at the time and place for the rehearing or at any time and place to which the rehearing is adjourned, the Tribunal may, without rehearing or further rehearing the claim, direct that the original order or approval or variation, as the case may be, be restored to full force and effect.
@@ -1476,6 +1598,7 @@ Notwithstanding [section 219](../2016/49-district-court-act-2016.md#DLM6942616) 
 
 - Section 49(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 49(2)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 49(4)(a): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1497,11 +1620,11 @@ in a manner that was unfair to the appellant and prejudicially affected the resu
 
 (3) An appeal shall be brought by a party by the filing of a notice of appeal, in the prescribed form, in the District Court within 28 days of the making or giving of the order or approval or variation appealed against, or within such further time as a District Court Judge may, on application, allow.
 
-(4) As soon as practicable after such notice of appeal has been filed, the Registrar shall lodge a copy of the notice in the Tribunal's records relating to the proceedings.
+(4) As soon as practicable after such notice of appeal has been filed, a Registrar shall lodge a copy of the notice in the Tribunal's records relating to the proceedings.
 
-(5) The Registrar shall fix the time and place for the hearing of the appeal and shall notify the appellant.
+(5) A Registrar shall fix the time and place for the hearing of the appeal and shall notify the appellant.
 
-(6) A copy of every notice of appeal together with a notice of the time and place for hearing the appeal shall be served by the Registrar on every other party to the proceedings before the Tribunal, and each such party may appear and be heard.
+(6) A copy of every notice of appeal together with a notice of the time and place for hearing the appeal shall be served by a Registrar on every other party to the proceedings before the Tribunal, and each such party may appear and be heard.
 
 (7) The filing of a notice of appeal against an order or the approval of an agreed settlement or the variation of a term of an agreed settlement shall operate as a stay of any process for the enforcement of that order or that settlement or that variation, as the case may require, but the Tribunal may at any time, on the application of a party to the proceedings, order that any process may be resumed or commenced or, the process having been resumed or commenced, order that it be further stayed.
 
@@ -1511,6 +1634,9 @@ in a manner that was unfair to the appellant and prejudicially affected the resu
 
 - Section 50(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 50(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 50(4): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 50(5): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 50(6): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1518,19 +1644,22 @@ in a manner that was unfair to the appellant and prejudicially affected the resu
 
 #### 51 Referee or Investigator to furnish report
 
-(1) Within 28 days after the notice of appeal has been lodged in the Tribunal's records under [section 50(4)](#DLM134102), the Referee who heard the proceedings and, where applicable, the Investigator, shall furnish to the Registrar a report on the manner in which the proceedings were, or where applicable the inquiry was, conducted and the reasons therefor.
+(1) Within 28 days after the notice of appeal has been lodged in the Tribunal's records under [section 50(4)](#DLM134102), the Referee who heard the proceedings and, where applicable, the Investigator, shall furnish to a Registrar a report on the manner in which the proceedings were, or where applicable the inquiry was, conducted and the reasons therefor.
 
 (2) A Referee shall keep a record of the proceedings of the Tribunal sufficient to enable that Referee, if required, to furnish a report under subsection (1), and an Investigator shall do likewise in relation to an inquiry conducted by that Investigator.
 
-(3) Where, for any reason, the Referee who heard the proceedings or, where applicable, the Investigator, is unavailable to furnish the report, the report shall be compiled by the Registrar from such information as that Registrar is able to collect from the records of the Tribunal or otherwise.
+(3) Where, for any reason, the Referee who heard the proceedings or, where applicable, the Investigator, is unavailable to furnish the report, the report shall be compiled by a Registrar from such information as that Registrar is able to collect from the records of the Tribunal or otherwise.
 
-(4) The Registrar shall ensure that a copy of the report furnished or compiled under subsection (1) or subsection (3) is made available to the appellant, and to every other party to the proceedings, a reasonable time before the hearing of the appeal.
+(4) A Registrar shall ensure that a copy of the report furnished or compiled under subsection (1) or subsection (3) is made available to the appellant, and to every other party to the proceedings, a reasonable time before the hearing of the appeal.
 
 1976 No 35 s 35
 
 <details><summary>Amendment history</summary>
 
+- Section 51(1): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 51(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 51(3): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 51(4): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1554,6 +1683,7 @@ For the avoidance of doubt, it is hereby declared that [section 107](../2016/49-
 
 - (a) quash the order or the approval or the variation, as the case may be, and order a rehearing of the claim in the Tribunal on such terms as the Judge thinks fit; or
 - (b) quash the order or the approval or the variation, as the case may be, and transfer the proceedings to the District Court for hearing; or
+- (ba) vary the order, the approval, or the variation, as the case may be; or
 - (c) dismiss the appeal.
 
 (2) In ordering a rehearing under subsection (1)(a), the Judge may give to the Tribunal such directions as the Judge thinks fit as to the conduct of the rehearing.
@@ -1565,6 +1695,7 @@ For the avoidance of doubt, it is hereby declared that [section 107](../2016/49-
 <details><summary>Amendment history</summary>
 
 - Section 53(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 53(1)(ba): inserted, on 14 November 2018, by [section 58](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374250) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1606,8 +1737,8 @@ A Registrar shall ensure that assistance is reasonably available, either from th
 
 (1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
-- (a) wilfully assaults, insults, or obstructs a Referee, or any witness or any officer of the Tribunal during a sitting of the Tribunal or while a Referee, a witness, or an officer is going to, or returning from, a sitting of the Tribunal; or
-- (b) wilfully assaults, insults, or obstructs any person in attendance at a sitting of the Tribunal; or
+- (a) wilfully insults or obstructs a Referee, or any witness or any officer of the Tribunal during a sitting of the Tribunal or while a Referee, a witness, or an officer is going to, or returning from, a sitting of the Tribunal; or
+- (b) wilfully insults or obstructs any person in attendance at a sitting of the Tribunal; or
 - (c) wilfully interrupts, or otherwise misbehaves at, a sitting of the Tribunal; or
 - (d) wilfully and without lawful excuse disobeys any order or direction of the Tribunal (other than an order mentioned in [section 18(3)](#DLM133656) or section 18(8) or [section 46(2)](#DLM133697) or [section 47(3)(b)](#DLM133698)) in the course of the hearing of any proceedings.
 
@@ -1618,7 +1749,9 @@ A Registrar shall ensure that assistance is reasonably available, either from th
 <details><summary>Amendment history</summary>
 
 - Section 56(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 56(1)(a): amended, on 14 November 2018, by [section 59](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS11265) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 56(1)(a): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 56(1)(b): amended, on 14 November 2018, by [section 59](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS11265) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 56(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 56(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 56(1)(d): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -1626,17 +1759,37 @@ A Registrar shall ensure that assistance is reasonably available, either from th
 
 </details>
 
+<a id="LMS136326"></a>
+
+#### 56A Online publication of information about procedures, time frames, and progress of decisions
+
+The following information must be published on an Internet site maintained by or on behalf of the chief executive:
+
+- (a) information about the purpose of the Tribunal and how to commence a claim:
+- (b) any requirements that must be met for a claim:
+- (c) guidelines on how and when parties may obtain information on the progress of their case and when a decision may be expected.
+
+<details><summary>Amendment history</summary>
+
+- Section 56A: inserted, on 14 November 2018, by [section 60](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374251) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM134110"></a>
 
 #### 57 Publication of orders
 
-The Registrar shall cause to be published, in such manner as the Minister from time to time directs, such particulars relating to proceedings in the Tribunal as the Minister specifies in the direction.
+(1) A Registrar shall cause to be published, in such manner as the Minister from time to time directs, such particulars relating to proceedings in the Tribunal as the Minister specifies in the direction.
+
+(2) Subsection (1) is subject to [section 20A](#LMS136268).
 
 1976 No 35 s 40
 
 <details><summary>Amendment history</summary>
 
-- Section 57: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 57(1): amended, on 14 November 2018, by [section 63](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374255) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 57(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 57(2): inserted, on 14 November 2018, by [section 61](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374253) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -2154,6 +2307,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 4](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374190)
+
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
@@ -2172,7 +2327,7 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-proc
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
-[Disputes Tribunals Amendment Act 2009](../2009/22-disputes-tribunals-amendment-act-2009.md#DLM1919600) (2009 No 22)
+[Disputes Tribunals Amendment Act 2009](../2013/113-disputes-tribunals-amendment-act-2013.md#DLM5621300) (2009 No 22)
 
 Arbitration Amendment Act 2007 (2007 No 94): [section 11](../2007/94-arbitration-amendment-act-2007.md#DLM970264)
 
@@ -2180,7 +2335,7 @@ Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 139](../20
 
 Motor Vehicle Sales Act 2003 (2003 No 12): [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945)
 
-Disputes Tribunals Amendment Act 2002 (2002 No 80)
+[Disputes Tribunals Amendment Act 2002](../2002/80-disputes-tribunals-amendment-act-2002.md#DLM169821) (2002 No 80)
 
 Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443)
 
@@ -2195,8 +2350,6 @@ Hire Purchase Amendment Act 1999 (1999 No 6): section 3(a)
 Credit Contracts Amendment Act 1999 (1999 No 2): section 3
 
 Disputes Tribunals Amendment Act 1998 (1998 No 84)
-
-Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md)
 
 Disputes Tribunals Amendment Act 1995 (1995 No 8)
 
