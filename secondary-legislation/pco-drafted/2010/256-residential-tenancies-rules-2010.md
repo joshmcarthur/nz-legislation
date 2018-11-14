@@ -10,9 +10,9 @@ gazetted: "2010-08-26"
 
 # Residential Tenancies Rules 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/256/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/256/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 14 November 2018
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 116](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95952) of the Residential Tenancies Act 1986, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
+Pursuant to [section 116](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95952) of the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
 
 **Rules**
 
@@ -56,7 +56,7 @@ In these rules, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the department
 
-**department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of [the Act](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277).
+**department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Act.
 
 SR 1998/257 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/257-residential-tenancies-rules-1998.md)
 
@@ -149,13 +149,13 @@ SR 1998/257 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (a) must be in a form approved by the chief executive; and
 - (b) must contain a certificate, signed by the Tenancy Mediator who made the order, that states that the order gives effect to an agreement reached in mediation; and
 - (c) *\[Revoked\]*
-- (d) may contain the signatures of all or any of the parties, but a Tenancy Adjudicator may not refuse to seal an order solely on the ground that the parties have not signed it.
+- (d) may contain the signatures of all or any of the parties, but a Tenancy Adjudicator or Registrar may not refuse to seal an order solely on the ground that the parties have not signed it.
 
 (3) Before the chief executive approves a proposed form for the purposes of subclause (2)(a), the chief executive must consult the Principal Tenancy Adjudicator about the proposed form.
 
 (4) *\[Revoked\]*
 
-(5) If a Tenancy Adjudicator seals an order of a Tenancy Mediator under [section 88](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act, an authorised delegate must arrange for a sealed copy of the order to be made available to each party.
+(5) If a Tenancy Adjudicator or Registrar seals an order of a Tenancy Mediator under [section 88](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act, an authorised delegate must arrange for a sealed copy of the order to be made available to each party.
 
 (6) If a Tenancy Adjudicator declines to seal an order of a Tenancy Mediator under [section 88](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act, an authorised delegate must arrange for each party to be informed of that decision and the reasons for it (including whether the Tenancy Adjudicator has directed that the matter be reconsidered and determined by the Tribunal).
 
@@ -168,8 +168,10 @@ SR 1998/257 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 7(1): revoked, on 1 July 2016, by [rule 8(1)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
 - Rule 7(2): amended, on 1 July 2016, by [rule 8(2)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
 - Rule 7(2)(c): revoked, on 1 July 2016, by [rule 8(3)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+- Rule 7(2)(d): amended, on 14 November 2018, by [section 339](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374724) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Rule 7(4): revoked, on 1 July 2016, by [rule 8(4)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
 - Rule 7(5): replaced, on 1 July 2016, by [rule 8(5)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+- Rule 7(5): amended, on 14 November 2018, by [section 339](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374724) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Rule 7(6): replaced, on 1 July 2016, by [rule 8(5)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
 - Rule 7(7): revoked, on 1 July 2016, by [rule 8(5)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
 
@@ -362,6 +364,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 339](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374724)
 
 [Residential Tenancies Amendment Rules 2016](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872633) (LI 2016/143)
 
