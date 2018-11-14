@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Taxation Review Authorities Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 20 December 1994
 
@@ -86,6 +86,18 @@ Except where there is express provision to the contrary,—
 
 For example, a reference to paragraph (f) is to be construed as a reference to paragraph (f) of the section, subsection, definition, or clause in which that paragraph is contained.
 
+<a id="LMS138562"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in the [Schedule](#LMS138614) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 14 November 2018, by [section 311](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS37290) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM347465"></a>
 
 ## Part 2 Taxation Review Authorities
@@ -106,30 +118,61 @@ For example, a reference to paragraph (f) is to be construed as a reference to p
 
 1974 No 133 s 23
 
+<a id="LMS138565"></a>
+
+#### 5A Appointment of temporary acting Authority
+
+(1) If an Authority becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if an Authority considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Governor-General, on the recommendation of the Minister of Justice, may appoint a suitable person as an acting Authority for the period or purpose stated in the appointment.
+
+(2) No person may be appointed as an acting Authority unless he or she is eligible for appointment as an Authority.
+
+(3) An acting Authority is, while acting in that position, to be treated as an Authority.
+
+(4) No appointment of an acting Authority and no act done by an acting Authority may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 14 November 2018, by [section 312](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374676) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM347467"></a>
 
 #### 6 Term of office of an Authority
 
-(1) Except as otherwise provided in this Act, every person appointed as an Authority shall be appointed for such term, not exceeding 7 years, as the Governor-General thinks fit, and may from time to time be reappointed.
+(1) Except as otherwise provided in this Act, every person appointed as an Authority must be appointed for a term of up to 5 years, as the Governor-General thinks fit, and may from time to time be reappointed.
 
-(2) Notwithstanding that the term of office of a person appointed as an Authority has expired, that person shall, unless sooner vacating office under subsection (3), continue to hold office until the person’s successor comes into office.
+(2) *\[Repealed\]*
 
 (3) Any person appointed as an Authority may at any time be suspended or removed from office by the Governor-General for engaging in any occupation for reward outside the duties of that office, or for inability to perform the functions of the office, bankruptcy, neglect of duty, or misconduct proved to the satisfaction of the Governor-General, or may at any time resign that office by writing addressed to the Minister of Justice:
 
 provided that, where the terms of appointment of any person appointed as an Authority permit the person to engage in any occupation for reward outside the duties of the person’s office, the person shall not be liable to be suspended or removed from office under this subsection by reason of the person so engaging in any occupation for reward so permitted.
 
-(4) Notwithstanding that the term of office of a person appointed as an Authority has expired or that the person has resigned that office, the person shall be deemed to continue to be an Authority for the purpose of—
+(4) An Authority continues in office despite the expiry of his or her term of office until—
 
-- (a) deciding any objection or challenge that was wholly heard before the expiration of the person’s term of office or before the person’s resignation took effect:
-- (b) stating any case on appeal to the High Court from a decision given while the person was an Authority or while the person was deemed to continue to be an Authority under paragraph (a) where the objection giving rise to the Authority’s decision was lodged before 1 October 1996 in accordance with the requirements of the relevant tax laws prevailing at the time the objection was lodged.
+- (a) the Authority is reappointed; or
+- (b) the Authority’s successor is appointed; or
+- (c) the Authority is notified that a replacement Authority will not be appointed; or
+- (d) the Authority vacates or is removed from office.
+
+(5) An Authority who continues in office for any period under subsection (4), unless he or she was removed from office, may act as an Authority during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Authority before the expiry of his or her term of office:
+- (b) hearing any other proceedings:
+- (c) stating a case for the High Court from a decision given by the Authority.
+
+(6) An Authority who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
 
 1974 No 133 s 24
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 14 November 2018, by [section 313(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374678) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 6(2): repealed, on 14 November 2018, by [section 313(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374678) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 6(3): amended, on 1 January 2002, by [section 70(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122579) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 6(4)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 2(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 6(4)(b): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 2(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 6(4): replaced, on 14 November 2018, by [section 313(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374678) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 6(5): inserted, on 14 November 2018, by [section 313(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374678) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 6(6): inserted, on 14 November 2018, by [section 313(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374678) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -218,6 +261,23 @@ Every Authority established under [section 5](#DLM347466) has a general jurisdic
 
 </details>
 
+<a id="LMS138573"></a>
+
+#### 13AB Orderly and efficient operation
+
+(1) An Authority is responsible for making any arrangements that are practicable to ensure that he or she performs his or her functions—
+
+- (a) in an orderly and efficient manner; and
+- (b) in a way that achieves the purposes of this Act.
+
+(2) The Ministry of Justice must provide the resources and administrative support necessary to enable the Authorities to perform their functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 13AB: inserted, on 14 November 2018, by [section 314](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374679) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM347481"></a>
 
 #### 13B Small claims jurisdiction of Authorities
@@ -262,7 +322,7 @@ Every Authority shall have a seal which shall be judicially noticed in all court
 
 #### 16 Hearing of proceedings
 
-(1) The procedure for the institution, hearing, and determination of any proceedings before an Authority shall, subject to the provisions of the Act authorising the hearing and determination of the objection or challenge by an Authority, be in accordance with the provisions of this Act and with any regulations relating to those proceedings, and, subject to those provisions, an Authority may determine the Authority’s own procedure.
+(1) The procedure for the institution, hearing, and determination of any proceedings before an Authority shall, subject to the provisions of the Act authorising the hearing and determination of the objection or challenge by an Authority, be in accordance with the provisions of this Act and with any regulations relating to those proceedings, and, subject to those provisions and any practice notes issued under [section 25B](#LMS138609), an Authority may determine the Authority’s own procedure.
 
 (2) For the purpose of hearing and determining any objection or challenge, an Authority shall have all the powers, duties, functions, and discretions of the Commissioner in making the determination.
 
@@ -278,6 +338,7 @@ Every Authority shall have a seal which shall be judicially noticed in all court
 <details><summary>Amendment history</summary>
 
 - Section 16 heading: substituted, on 26 July 1996 (applying on and after 1 October 1996), by section 4 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 16(1): amended, on 14 November 2018, by [section 315](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374681) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 16(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(1)(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 16(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(1)(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 16(2): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 4(2) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
@@ -382,6 +443,32 @@ On the hearing and determination of any objection, the objector shall be limited
 
 </details>
 
+<a id="LMS138576"></a>
+
+#### 20A Hearing on papers
+
+(1) Despite anything in this Act to the contrary, an Authority may determine a proceeding on the papers if he or she considers it appropriate.
+
+(2) Before doing so, the Authority must give the parties an opportunity to comment on whether the proceeding should be dealt with in that manner.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 14 November 2018, by [section 316](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374682) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS138578"></a>
+
+#### 20B Use of electronic facilities to hear matters
+
+The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if an Authority considers it appropriate and the necessary facilities are available.
+
+<details><summary>Amendment history</summary>
+
+- Section 20B: inserted, on 14 November 2018, by [section 316](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374682) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM348312"></a>
 
 #### 21 Authority may dismiss frivolous or vexatious proceedings
@@ -397,6 +484,29 @@ An Authority may at any time dismiss any objection or challenge, if the Authorit
 
 </details>
 
+<a id="LMS138580"></a>
+
+#### 21A Authority may strike out, determine, or adjourn proceeding
+
+(1) An Authority may strike out, in whole or in part, a proceeding if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+(2) If a party is neither present nor represented at the hearing of a proceeding, an Authority may,—
+
+- (a) if the party is required to be present, strike out the proceeding; or
+- (b) determine the proceeding in the absence of the party; or
+- (c) adjourn the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 21A: inserted, on 14 November 2018, by [section 317](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374685) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM348314"></a>
 
 #### 22 Power to order costs in certain cases
@@ -404,7 +514,7 @@ An Authority may at any time dismiss any objection or challenge, if the Authorit
 (1) Where—
 
 - (a) the Commissioner or an objector or a disputant fails to appear at the time fixed for any hearing of an objection or challenge before an Authority, or fails to give adequate notice of the abandonment or settlement of the objection or challenge; or
-- (b) an Authority dismisses an objection or challenge under [section 21](#DLM348312) as being frivolous or vexatious or made solely for the purpose of delay,—
+- (b) an Authority strikes out a proceeding under [sections 21](#DLM348312) and [21A](#LMS138580),—
 
 the Authority may order the Commissioner or the objector or a disputant, as the case may require, to pay to the Crown such sum in respect of the costs of the Authority as the Authority considers reasonable.
 
@@ -424,7 +534,7 @@ and the provisions of [sections 25 to 29](#DLM348321) shall apply accordingly wi
 - Section 22(1): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 22(1)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(a) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 22(1)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
-- Section 22(1)(b): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 22(1)(b): replaced, on 14 November 2018, by [section 318](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374687) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 22(2)(a): amended, on 26 July 1996 (applying on and after 1 October 1996), by section 8(b) of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
 - Section 22(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
@@ -482,13 +592,49 @@ Proceedings before an Authority shall not abate by reason of the death of the ob
 
 #### 25 Decision of an Authority
 
-(1) On the determination of an objection or challenge, an Authority acting in its general jurisdiction shall give its decision in writing.
+(1) On the determination of an objection or challenge, an Authority acting in its general jurisdiction must give its decision in writing and state the reasons for the decision.
 
 (2) On the request of the objector, the disputant, or the Commissioner made at the hearing or at the time the decision is given, an Authority acting in its general jurisdiction shall state in writing its findings of fact and any reasons in law for the decision.
 
 <details><summary>Amendment history</summary>
 
 - Section 25: substituted, on 26 July 1996 (applying on and after 1 October 1996), by section 11 of the Taxation Review Authorities Amendment Act 1996 (1996 No 57).
+- Section 25(1): amended, on 14 November 2018, by [section 319](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374688) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS138604"></a>
+
+#### 25A Contempt of Authority
+
+(1) A person commits an offence if the person—
+
+- (a) wilfully insults or obstructs an Authority or any witness or officer of an Authority during a sitting of an Authority or while an Authority, a witness, or an officer is going to, or returning from, a sitting of an Authority; or
+- (b) wilfully insults or obstructs any person in attendance at a sitting of an Authority; or
+- (c) wilfully interrupts, or otherwise misbehaves at, a sitting of an Authority; or
+- (d) wilfully and without lawful excuse disobeys any order or direction of an Authority in the course of the hearing of any proceedings.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,000.
+
+(3) An Authority may order the exclusion from a sitting of that Authority of any person whose behaviour, in the opinion of the Authority, constitutes an offence against subsection (1), whether or not the person is charged with the offence, and any officer of the Authority or constable may take any steps that are reasonably necessary to enforce the exclusion.
+
+<details><summary>Amendment history</summary>
+
+- Section 25A: inserted, on 14 November 2018, by [section 320](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374689) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS138609"></a>
+
+#### 25B Practice notes
+
+(1) All Authorities acting together may issue practice notes, to apply to all of them, as they think fit.
+
+(2) The practice notes must not be inconsistent with this Act or any regulations made under it and are for the guidance of an Authority, officers of an Authority, and parties before an Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 25B: inserted, on 14 November 2018, by [section 320](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374689) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -629,13 +775,37 @@ The decision of the High Court on any case on appeal under [section 26](#DLM3483
 
 #### 31 Savings
 
-(1) The continuity of the operation of the law contained in the enactments repealed by [section YB 3](../2007/97-income-tax-act-2007.md#DLM1523003) of the Income Tax Act 1994 shall not be affected by the substitution of the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md), the [Tax Administration Act 1994](166-tax-administration-act-1994.md#DLM348342), and this Act, for those enactments.
+(1) The continuity of the operation of the law contained in the enactments repealed by section YB 3 of the Income Tax Act 1994 shall not be affected by the substitution of the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md), the [Tax Administration Act 1994](166-tax-administration-act-1994.md#DLM348342), and this Act, for those enactments.
 
 (2) Any person holding office immediately before the commencement of this Act as an Authority established under section 23 of the Inland Revenue Department Act 1974 shall continue in office as if, at the time of that person’s appointment, that person had been appointed as an Authority established under this Act.
 
 (3) Any person appointed as a Registrar, Deputy Registrar, clerk, or other officer of an Authority under section 29 of the Inland Revenue Department Act 1974 shall continue as such as if, at the time of that person’s appointment, that person had been appointed to the relevant position under [section 5](#DLM347466) of this Act.
 
 (4) Every reference to a Board of Review in any Act, regulation, or other enactment shall, unless the context otherwise requires, be read as a reference to a Taxation Review Authority.
+
+<a id="LMS138614"></a>
+
+## Schedule Transitional, savings, and related provisions
+
+[s 4A](#LMS138562)
+
+<a id="LMS138618"></a>
+
+## Part 1 Provisions relating to Tribunals Powers and Procedures Legislation Act 2018
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 14 November 2018, by [section 322](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS40431) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS138617"></a>
+
+#### 1 Authorities appointed for more than 5 years continue in office
+
+(1) A person who holds the position of Taxation Review Authority immediately before the commencement date and has been appointed for a term of more than 5 years continues in office for the balance of his or her term, despite [section 313](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374678) of the Tribunals Powers and Procedures Legislation Act 2018, and may be reappointed if he or she qualifies for reappointment, under the principal Act.
+
+(2) In this clause, **commencement date** means the date on which [section 313](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374678) of the Tribunals Powers and Procedures Legislation Act 2018 comes into force.
 
 **Reprints notes**
 
@@ -652,6 +822,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 21](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374673)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
