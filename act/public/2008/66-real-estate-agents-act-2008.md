@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 16 September 2008
 
@@ -429,9 +429,15 @@ The Minister must, in deciding whether to approve any practice rules, have regar
 
 #### 24 Payment of fees, levies, and fines
 
-(1) All fees and levies required to be paid under this Act are payable to the Registrar or the Authority.
+(1) All fees and levies required to be paid under this Act are payable to the Registrar or the Authority, except fees paid under regulations made under [section 156(1)(g)](#DLM1152166), which must be paid to the Ministry of Justice.
 
 (2) All fines imposed on a person by a Complaints Assessment Committee or by the Disciplinary Tribunal are payable to the Registrar.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1): amended, on 14 November 2018, by [section 230](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374535) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 ### Powers of intervention
 
@@ -1187,7 +1193,24 @@ For the purposes of this Act, a licensee is guilty of misconduct if the licensee
 
 (1) Any person may, in accordance with regulations made under this Act, complain in writing to the Authority about the conduct of a licensee.
 
-(2) When the Authority receives a complaint under this section, the Authority must refer the complaint to a Committee and notify the person complained about of the reference.
+(2) When the Authority receives a complaint under this section, the Authority must—
+
+- (a) refer the complaint to the Registrar of the register of licensees, who must consider whether to deal with the complaint under subsection (3); and
+- (b) if the Registrar decides not to deal with the complaint under that subsection, refer the complaint to a Committee for determination and notify the person complained about of the reference.
+
+(3) The Registrar may determine that—
+
+- (a) the complaint discloses only an inconsequential matter, and for that reason need not be pursued:
+- (b) the complaint is frivolous or vexatious or not made in good faith, and for that reason need not be pursued:
+- (c) the complaint should be referred to another agency, and refer it accordingly:
+- (d) the complaint has been resolved to the complainant’s satisfaction and no further action is needed.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(2): replaced, on 14 November 2018, by [section 231](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374536) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 74(3): inserted, on 14 November 2018, by [section 231](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374536) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 ### Complaints Assessment Committees
 
@@ -1268,9 +1291,15 @@ The functions of each Committee are—
 
 - (a) determine that the complaint alleges neither unsatisfactory conduct nor misconduct and dismiss it accordingly:
 - (b) determine that the complaint discloses only an inconsequential matter, and for this reason need not be pursued:
-- (c) determine that the complaint is frivolous or vexatious and not made in good faith, and for this reason need not be pursued:
+- (c) determine that the complaint is frivolous or vexatious or not made in good faith, and for this reason need not be pursued:
 - (d) determine that the complaint should be referred to another agency, and refer it accordingly:
 - (e) determine to inquire into the complaint.
+
+<details><summary>Amendment history</summary>
+
+- Section 79(2)(c): amended, on 14 November 2018, by [section 232](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104657) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152065"></a>
 
@@ -1469,12 +1498,18 @@ If, under [section 91(a)](#DLM1152076), a Committee lays before the Disciplinary
   - (i) to rectify, at his or her or its own expense, any error or omission; or
   - (ii) where it is not practicable to rectify the error or omission, to take steps to provide, at his or her or its own expense, relief, in whole or in part, from the consequences of the error or omission:
 - (g) order the licensee to pay to the Authority a fine not exceeding $10,000 in the case of an individual or $20,000 in the case of a company:
-- (h) order the licensee, or the agent for whom the person complained about works, to make his or her business available for inspection or take advice in relation to management from persons specified in the order:
+- (h) order the licensee, or the agent for whom the person complained about works, to make his or her or its business available for inspection or take advice in relation to management from persons specified in the order:
 - (i) order the licensee to pay the complainant any costs or expenses incurred in respect of the inquiry, investigation, or hearing by the Committee.
 
 (2) An order under this section may be made on and subject to any terms and conditions that the Committee thinks fit.
 
 2006 No 1 [s 156(1)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366196)
+
+<details><summary>Amendment history</summary>
+
+- Section 93(1)(h): amended, on 14 November 2018, by [section 233(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374537) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152079"></a>
 
@@ -1485,7 +1520,7 @@ If, under [section 91(a)](#DLM1152076), a Committee lays before the Disciplinary
 (2) The notice must—
 
 - (a) state the determination and the reasons for it; and
-- (b) specify any orders made under [section 93](#DLM1152078)and be accompanied by copies of those orders; and
+- (b) specify any orders made under [section 93](#DLM1152078) and be accompanied by copies of those orders; and
 - (c) describe the right of appeal conferred by [section 111](#DLM1152097).
 
 2006 No 1 [s 158](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366700)
@@ -1546,8 +1581,8 @@ If money payable by a person under an order by a Committee or by the Disciplinar
 
 (2) The Tribunal consists of—
 
-- (a) a person to act as chair of the Tribunal, who must be a barrister or solicitor with not less than 7 years’ legal experience; and
-- (b) up to 5 other members, at least one of whom must be a licensee.
+- (a) a person to act as chairperson of the Tribunal, who must be a barrister or solicitor with not less than 7 years’ legal experience; and
+- (b) at least 3 other members, at least one of whom must be a licensee.
 
 (3) The members of the Tribunal are appointed by the Minister.
 
@@ -1557,7 +1592,8 @@ If money payable by a person under an order by a Committee or by the Disciplinar
 
 <details><summary>Amendment history</summary>
 
-- Section 100(2)(b): amended, on 12 December 2012, by [section 6](../2012/112-real-estate-agents-amendment-act-2012.md#DLM4991114) of the Real Estate Agents Amendment Act 2012 (2012 No 112).
+- Section 100(2)(a): amended, on 14 November 2018, by [section 234(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374538) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 100(2)(b): amended, on 14 November 2018, by [section 234(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374538) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1567,8 +1603,14 @@ If money payable by a person under an order by a Committee or by the Disciplinar
 
 For the purposes of each hearing, the Tribunal consists of—
 
-- (a) the chairperson of the Tribunal or, if the chairperson is absent from duty for any reason, a member designated by the Minister to be the deputy chairperson; and
+- (a) the chairperson of the Tribunal, or, if he or she is absent from duty for any reason, the deputy chairperson of the Tribunal; and
 - (b) 2 other members.
+
+<details><summary>Amendment history</summary>
+
+- Section 101(a): replaced, on 14 November 2018, by [section 235](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374539) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152088"></a>
 
@@ -1579,7 +1621,14 @@ The functions of the Tribunal are—
 - (a) to hear and determine any application made by a Complaints Assessment Committee for the suspension of the licence of a licensee pending the determination of a charge that the Committee has laid against the licensee:
 - (b) to hear and determine any charge against a licensee brought by the Committee:
 - (c) to hear any appeal under [section 111](#DLM1152097) against a determination by the Committee (including a determination to take no action):
-- (d) to conduct any review, under [section 112](#DLM1152098), of a decision of the Registrar.
+- (d) to conduct any review, under [section 112](#DLM1152098), of a decision of the Registrar:
+- (e) any other functions conferred by this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 102(e): inserted, on 14 November 2018, by [section 236](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS35582) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152089"></a>
 
@@ -1599,7 +1648,13 @@ The provisions of [Schedule 1](#DLM1152187) have effect in relation to the Tribu
 
 (1) The Tribunal may regulate its procedures as it thinks fit.
 
-(2) Subsection (1) is subject to the rules of natural justice and to this Act and any regulations made under this Act.
+(2) Subsection (1) is subject to the rules of natural justice, this Act, any regulations made under this Act, and any practice notes issued under [section 115A](#LMS138481).
+
+<details><summary>Amendment history</summary>
+
+- Section 105(2): amended, on 14 November 2018, by [section 237](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104658) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152092"></a>
 
@@ -1611,7 +1666,7 @@ The provisions of [Schedule 1](#DLM1152187) have effect in relation to the Tribu
 
 <a id="DLM1152093"></a>
 
-#### 107 Hearings to be in public
+#### 107 Hearings
 
 (1) Every hearing of the Disciplinary Tribunal must be held in public.
 
@@ -1624,7 +1679,30 @@ The provisions of [Schedule 1](#DLM1152187) have effect in relation to the Tribu
 
 (4) The Disciplinary Tribunal may, in any case, deliberate in private on its decision or on any question arising in the course of a hearing.
 
+(5) The hearing of a matter, or any part of it, may be conducted by telephone, audiovisual link, or other remote access facility if the chairperson or the Tribunal considers it appropriate and the necessary facilities are available.
+
 2006 No 1 [s 238](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366792)
+
+<details><summary>Amendment history</summary>
+
+- Section 107 heading: replaced, on 14 November 2018, by [section 238(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374540) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 107(5): inserted, on 14 November 2018, by [section 238(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374540) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS138356"></a>
+
+#### 107A Hearing on papers
+
+(1) Despite anything in this Act to the contrary, the Disciplinary Tribunal may determine a proceeding on the papers if the Tribunal considers it appropriate.
+
+(2) Before doing so, the Tribunal must give the parties a reasonable opportunity to comment on whether the proceeding should be dealt with in that manner.
+
+<details><summary>Amendment history</summary>
+
+- Section 107A: inserted, on 14 November 2018, by [section 239](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374541) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152094"></a>
 
@@ -1640,13 +1718,21 @@ The provisions of [Schedule 1](#DLM1152187) have effect in relation to the Tribu
 
 (3) Subsection (1)(c) does not apply to any communications between the Disciplinary Tribunal and the Authority.
 
+(4) A person who breaches an order made under this section is liable on conviction to a fine not exceeding $3,000.
+
 2006 No 1 [s 240](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366795)
+
+<details><summary>Amendment history</summary>
+
+- Section 108(4): inserted, on 14 November 2018, by [section 240](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374543) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152095"></a>
 
 #### 109 Evidence
 
-(1) Subject to [section 105](#DLM1152091), the Disciplinary Tribunal may receive as evidence any statement, document, information, or matter that may, in its opinion, assist it to deal effectively with the matters before it, whether or not that statement, document, information, or matter would be admissible in a court of law.
+(1) Subject to [section 105](#DLM1152091), the Disciplinary Tribunal may receive as evidence any statement, document, information, or thing that may, in its opinion, assist it to deal effectively with the matters before it, whether or not that statement, document, information, or thing would be admissible in a court of law.
 
 (2) The Disciplinary Tribunal may take evidence on oath and, for that purpose, any member of the Disciplinary Tribunal may administer an oath.
 
@@ -1657,6 +1743,35 @@ The provisions of [Schedule 1](#DLM1152187) have effect in relation to the Tribu
 (5) A hearing before the Disciplinary Tribunal is a judicial proceeding within the meaning of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury).
 
 2006 No 1 [s 239](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366793)
+
+<details><summary>Amendment history</summary>
+
+- Section 109(1): amended, on 14 November 2018, by [section 241](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374544) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS138362"></a>
+
+#### 109A Disciplinary Tribunal may strike out, determine, or adjourn proceeding
+
+(1) The Disciplinary Tribunal may strike out, in whole or in part, a proceeding if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+(2) If a party is neither present nor represented at the hearing of a proceeding, the Disciplinary Tribunal may,—
+
+- (a) if the party is required to be present, strike out the proceeding; or
+- (b) determine the proceeding in the absence of the party; or
+- (c) adjourn the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 109A: inserted, on 14 November 2018, by [section 242](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374545) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152096"></a>
 
@@ -1678,15 +1793,40 @@ The provisions of [Schedule 1](#DLM1152187) have effect in relation to the Tribu
 
 (4) If the Disciplinary Tribunal, after hearing any charge against a licensee, is satisfied that the licensee, although not guilty of misconduct, has engaged in unsatisfactory conduct, the Tribunal may make any of the orders that a Complaints Assessment Committee may make under [section 93](#DLM1152078).
 
+<a id="LMS138394"></a>
+
+#### 110A Costs
+
+(1) In any proceedings under this Act, the Disciplinary Tribunal may make any award as to costs that it thinks fit, whether or not it grants any other remedy.
+
+(2) Without limiting the matters that the Disciplinary Tribunal may consider in determining whether to make an award of costs under this section, the Disciplinary Tribunal may take into account whether, and to what extent, any party to the proceedings—
+
+- (a) has participated in good faith in the proceedings:
+- (b) has facilitated or obstructed the process of information gathering by the Disciplinary Tribunal:
+- (c) has acted in a manner that facilitated the resolution of the issues that were the subject of the proceedings.
+
+(3) If a party fails to prosecute any proceedings at the time fixed for a hearing or to give adequate notice of the abandonment of any proceedings, the Disciplinary Tribunal, if it considers it proper to do so, may order the party in default to pay costs to the Crown in a sum that it considers reasonable.
+
+(4) A person to whom costs are awarded under this section, but who has not been paid in full, may file a copy of the order in the District Court, where it may be enforced for so much of the amount that is still owing as if it were a judgment of the District Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 110A: inserted, on 14 November 2018, by [section 244](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374548) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM1152097"></a>
 
 #### 111 Appeal to Tribunal against determination by Committee
 
-(1) A person affected by a determination of a Committee may appeal to the Tribunal against a determination of the Committee within 20 working days after the date of the notice given under [section 81](#DLM1152066) or [94](#DLM1152079).
+(1) A person affected by a determination of a Committee may appeal to the Disciplinary Tribunal against the determination within 20 working days after the day on which notice of the relevant decision was given under [section 81](#DLM1152066) or [94](#DLM1152079), except that no appeal may be made against a determination under [section 89(2)(a)](#DLM1152074) that a complaint or an allegation be considered by the Disciplinary Tribunal.
+
+(1A) The Disciplinary Tribunal may accept a late appeal no later than 60 working days after the day on which notice was given to the appellant if it is satisfied that exceptional circumstances prevented the appeal from being made in time.
 
 (2) The appeal is by way of written notice to the Tribunal of the appellant's intention to appeal, accompanied by—
 
 - (a) a copy of the notice given to the person under [section 81](#DLM1152066) or [94](#DLM1152079); and
+- (ab) the prescribed fee, if any; and
 - (b) any other information that the appellant wishes the Tribunal to consider in relation to the appeal.
 
 (3) The appeal is by way of rehearing.
@@ -1694,6 +1834,14 @@ The provisions of [Schedule 1](#DLM1152187) have effect in relation to the Tribu
 (4) After considering the appeal, the Tribunal may confirm, reverse, or modify the determination of the Committee.
 
 (5) If the Tribunal reverses or modifies a determination of the Committee, it may exercise any of the powers that the Committee could have exercised.
+
+<details><summary>Amendment history</summary>
+
+- Section 111(1): replaced, on 14 November 2018, by [section 245(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374550) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 111(1A): inserted, on 14 November 2018, by [section 245(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374550) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 111(2)(ab): inserted, on 14 November 2018, by [section 245(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374550) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152098"></a>
 
@@ -1704,6 +1852,7 @@ The provisions of [Schedule 1](#DLM1152187) have effect in relation to the Tribu
 (2) The application must be made by way of written notice to the Tribunal of the applicant’s intention to apply, accompanied by—
 
 - (a) a copy of the notification; and
+- (ab) the prescribed fee, if any; and
 - (b) any other information that the applicant wishes the Tribunal to consider in relation to the appeal.
 
 (3) The review must be conducted on the papers unless the applicant requests to be heard in his or her application.
@@ -1711,6 +1860,12 @@ The provisions of [Schedule 1](#DLM1152187) have effect in relation to the Tribu
 (4) After conducting the review, the Tribunal may confirm, reverse, or modify the decision of the Registrar.
 
 (5) If the Tribunal reverses or modifies a determination of the Registrar, it may exercise any of the powers that the Registrar could have exercised.
+
+<details><summary>Amendment history</summary>
+
+- Section 112(2)(ab): inserted, on 14 November 2018, by [section 246](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374551) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152099"></a>
 
@@ -1748,6 +1903,20 @@ Any order made by the Tribunal under [section 110](#DLM1152096) may be enforced 
 - (a) include in the notice the grounds for the decision, the date on which the suspension takes effect, and the period or duration of the suspension; and
 - (b) specify in the notice the right of the licensee to appeal to the High Court under [section 116](#DLM1152103).
 
+<a id="LMS138481"></a>
+
+#### 115A Practice notes
+
+(1) The chairperson of the Disciplinary Tribunal may issue practice notes as he or she thinks fit.
+
+(2) The practice notes must not be inconsistent with this Act or any regulations made under it, and are for the guidance of the members of the Disciplinary Tribunal, officers of the Disciplinary Tribunal, and parties before the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 115A: inserted, on 14 November 2018, by [section 247](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374552) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 ### Appeals against decisions of Tribunal
 
 <a id="DLM1152103"></a>
@@ -1755,6 +1924,20 @@ Any order made by the Tribunal under [section 110](#DLM1152096) may be enforced 
 #### 116 Right of appeal
 
 A person who is affected by a decision of the Tribunal may appeal to the High Court against the decision.
+
+<a id="LMS138483"></a>
+
+#### 116A Time for appeal to High Court
+
+(1) An appeal to the High Court must, subject to subsection (2), be made in the prescribed manner to the court within 20 working days after the day on which notice of the relevant decision is given to the appellant.
+
+(2) The court may accept a late appeal no later than 60 working days after the day on which notice was given to the appellant if the court is satisfied that exceptional circumstances prevented the appeal from being made in time.
+
+<details><summary>Amendment history</summary>
+
+- Section 116A: inserted, on 14 November 2018, by [section 249](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374556) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152104"></a>
 
@@ -1798,6 +1981,22 @@ A person who is affected by a decision of the Tribunal may appeal to the High Co
 (3) The decision of the Court of Appeal on any appeal under this section is final.
 
 2007 No 15 [s 85](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407398)
+
+<a id="LMS138485"></a>
+
+#### 120A Time for appeal to Court of Appeal
+
+(1) An appeal to the Court of Appeal must, subject to subsection (2), be made in the prescribed manner to the court within 20 working days after the day on which notice of the relevant decision is given to the appellant.
+
+(2) The court may accept a late appeal no later than 60 working days after the day on which notice was given to the appellant if the court is satisfied that exceptional circumstances prevented the appeal from being made in time.
+
+(3) In deciding whether to accept a late appeal, the court must have regard to whether the appellant made a late appeal against the original decision, and the appellant’s reasons for that late appeal.
+
+<details><summary>Amendment history</summary>
+
+- Section 120A: inserted, on 14 November 2018, by [section 250](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374558) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152108"></a>
 
@@ -2310,6 +2509,60 @@ A person commits an offence who, without reasonable excuse,—
 - (a) resists, obstructs, deceives, or attempts to deceive any person who is exercising or attempting to exercise any power or perform any function under this Act; or
 - (b) gives to any person who is exercising or attempting to exercise any power or perform any function under this Act any particulars knowing those particulars are false or misleading in any material respect.
 
+### Offences relating to witness summonses and contempt of Tribunal
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 November 2018, by [section 251](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374560) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS138843"></a>
+
+#### 153A Offence to fail to comply with summons
+
+(1) A person commits an offence who, after being summoned to attend to give evidence before the Tribunal or to produce to it any document, information, or thing, without sufficient cause—
+
+- (a) fails to attend in accordance with the summons; or
+- (b) refuses to be sworn or to give evidence, or having been sworn refuses to answer any question that the person is lawfully required by the Tribunal or any member of it to answer; or
+- (c) fails to produce any such document, information, or thing.
+
+(2) A person commits an offence who—
+
+- (a) wilfully obstructs or hinders the Tribunal or any member of it in any inspection or examination of any document, information, or thing; or
+- (b) without sufficient cause, fails to comply with any requirement of the Tribunal.
+
+(3) A person who commits an offence against this section is liable on conviction to a fine not exceeding $1,000.
+
+(4) No person summoned to attend the hearing may be convicted of an offence against subsection (1) unless at the time of the service of the summons, or at some other reasonable time before the date on which that person was required to attend, there was made to that person a payment or tender of the amount fixed in accordance with [clause 7](#DLM1152194) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 153A: inserted, on 14 November 2018, by [section 251](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374560) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS138844"></a>
+
+#### 153B Contempt of Tribunal
+
+(1) A person commits an offence who—
+
+- (a) wilfully insults or obstructs the Tribunal or any member of it, a witness, or an officer of the Tribunal during a sitting of the Tribunal or while a member, a witness, or an officer is going to, or returning from, a sitting of the Tribunal; or
+- (b) wilfully insults or obstructs any person in attendance at a sitting of the Tribunal; or
+- (c) wilfully interrupts, or otherwise misbehaves at, a sitting of the Tribunal; or
+- (d) wilfully and without lawful excuse disobeys any order or direction of the Tribunal in the course of the hearing of any proceedings.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $1,000.
+
+(3) The Tribunal may order the exclusion from a sitting of the Tribunal of any person whose behaviour, in the opinion of the Tribunal, constitutes an offence against subsection (1), whether or not the person is charged with the offence; and any officer of the Tribunal or constable may take any steps that are reasonably necessary to enforce the exclusion.
+
+<details><summary>Amendment history</summary>
+
+- Section 153B: inserted, on 14 November 2018, by [section 251](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374560) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM1152163"></a>
 
 ### Subpart 2 Service
@@ -2323,6 +2576,7 @@ A person commits an offence who, without reasonable excuse,—
 - (a) it is delivered to that person; or
 - (b) it is left at that person’s usual or last known place of abode or business or at an address specified for that purpose in any document received from that person; or
 - (c) it is posted in a letter addressed to that person by name at that place of abode or business or address; or
+- (ca) it is transmitted to an electronic address or a fax number provided by the person; or
 - (d) it is sent in the prescribed manner (if any).
 
 (2) Any notice or other document required or authorised by this Act to be given to or served on the Authority is sufficiently given or served if—
@@ -2334,9 +2588,25 @@ A person commits an offence who, without reasonable excuse,—
 
 (3) Any notice or other document required or authorised by this Act to be given or served on a business partnership is taken to be given or served on the partnership if, in accordance with subsection (1), it is given or served on any one of the partners.
 
-(4) If any notice or other document is sent by post, it is, unless the contrary is shown, treated to have been given or served on the addressee at the time when the letter would have been delivered in the ordinary course of the post, and, in proving service of the notice, it is sufficient to prove that the letter was properly addressed and posted.
+(4) If any notice or other document is sent by post, it is, unless the contrary is shown, treated to have been served 5 working days after it was posted, and, in proving service of the notice, it is sufficient to prove that the letter was properly addressed and posted.
+
+(4A) If a notice or any other communication is served in electronic form under subsection (1)(ca), then, unless the contrary is shown,—
+
+- (a) the notice or any other communication is served at the time the electronic communication containing the notice or communication first enters an information system outside the control of its originator; and
+- (b) in proving service, it is sufficient to prove that the electronic communication was properly addressed and sent.
+
+(4B) In this section, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
 
 (5) This section does not apply to notices or other documents served or given in any proceedings in any court.
+
+<details><summary>Amendment history</summary>
+
+- Section 154(1)(ca): inserted, on 14 November 2018, by [section 252(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374564) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 154(4): amended, on 14 November 2018, by [section 252(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374564) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 154(4A): inserted, on 14 November 2018, by [section 252(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374564) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 154(4B): inserted, on 14 November 2018, by [section 252(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374564) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1358243"></a>
 
@@ -2368,7 +2638,7 @@ A person commits an offence who, without reasonable excuse,—
 - (d) prescribing search criteria for the register:
 - (e) prescribing changes of circumstance that must be notified to the Registrar:
 - (f) prescribing the manner and form in which complaints may be made to the Authority about licensees or former licensees:
-- (g) prescribing any act or thing necessary to supplement or render more effectual the provisions of this Act as to the conduct of proceedings before the Disciplinary Tribunal:
+- (g) prescribing any act or thing necessary to supplement or render more effectual the provisions of this Act as to the conduct of proceedings before the Disciplinary Tribunal, or prescribing any fees in relation to the functions of the Disciplinary Tribunal:
 - (h) prescribing for the appointment of auditors, auditing requirements, and conferring such powers, including the power of inspection of documents and records, as may be necessary or desirable for the purposes of carrying out an audit:
 - (i) prescribing the form in which a client’s consent must be given for the purposes of [section 134](#DLM1152130):
 - (j) *\[Repealed\]*
@@ -2390,6 +2660,7 @@ A person commits an offence who, without reasonable excuse,—
 
 <details><summary>Amendment history</summary>
 
+- Section 156(1)(g): amended: on 14 November 2018, by [section 253](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374565) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 156(1)(j): repealed, on 7 July 2010, by [section 5](../2010/82-real-estate-agents-amendment-act-2010.md#DLM3044006) of the Real Estate Agents Amendment Act 2010 (2010 No 82).
 
 </details>
@@ -2610,7 +2881,7 @@ Each member of the Tribunal must, before entering on the performance of his or h
 
 #### 2 Term of office
 
-(1) Every member of the Tribunal is to be appointed for a term not exceeding 3 years.
+(1) Every member of the Tribunal is to be appointed for a term of up to 5 years.
 
 (2) A member of the Tribunal is eligible for reappointment from time to time.
 
@@ -2619,6 +2890,21 @@ Each member of the Tribunal must, before entering on the performance of his or h
 - (a) that member is reappointed; or
 - (b) a successor to that member is appointed; or
 - (c) that member is informed in writing by the Minister that he or she is not to be reappointed and is not to hold office until a successor is appointed.
+
+(4) A member of the Tribunal who continues in office for any period under subclause (3) may act as a member during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Tribunal before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(5) A member of the Tribunal who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(1): amended, on 14 November 2018, by [section 254(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374566) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 1 clause 2(4): inserted, on 14 November 2018, by [section 254(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374566) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 1 clause 2(5): inserted, on 14 November 2018, by [section 254(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374566) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152190"></a>
 
@@ -2630,11 +2916,35 @@ Each member of the Tribunal must, before entering on the performance of his or h
 
 (3) A member of the Tribunal may at any time resign his or her office by giving notice in writing to the Minister.
 
+<a id="LMS138670"></a>
+
+#### 3A Appointment of temporary acting chairperson, deputy chairperson, or member
+
+(1) If the chairperson, the deputy chairperson, or a member of the Tribunal becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if the chairperson, the deputy chairperson, or a member considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Minister may appoint a suitable person as the acting chairperson, the acting deputy chairperson, or an acting member for the period or purpose stated in the appointment.
+
+(2) No person may be appointed as the acting chairperson, the acting deputy chairperson, or an acting member unless he or she is eligible for appointment to the relevant position.
+
+(3) The acting chairperson, the acting deputy chairperson, or an acting member is, while acting in that position, to be treated as the chairperson, the deputy chairperson, or a member of the Tribunal.
+
+(4) No appointment of an acting chairperson, acting deputy chairperson, or acting member, no act done by an acting chairperson, acting deputy chairperson, or acting member, and no act done by the Tribunal may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3A: inserted, on 14 November 2018, by [section 254(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374566) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM1152191"></a>
 
 #### 4 Remuneration
 
-The chair and other members of the Tribunal are to be paid, out of public money, remuneration by way of fees, salary, or allowances and travelling allowances in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly as if the chair or any other member were a member of a statutory board within the meaning of that Act.
+The chairperson and other members of the Tribunal are to be paid, out of public money, remuneration by way of fees, salary, or allowances and travelling allowances in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act apply accordingly as if the chairperson or any other member were a member of a statutory board within the meaning of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: amended, on 14 November 2018, by [section 254(4)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374566) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152192"></a>
 
@@ -2646,11 +2956,19 @@ No person holding office as a member of the Tribunal is deemed by reason of his 
 
 #### 6 Witness summons
 
-(1) For the purposes of any matter before the Tribunal, the Tribunal may, of its own initiative, issue a summons to any person requiring that person to attend before the Tribunal and give evidence.
+(1) For the purposes of any matter before the Tribunal, the Tribunal may, of its own initiative or at the request of a party, issue a summons to any person requiring that person to attend before the Tribunal and give evidence.
 
-(2) The summons must be in the prescribed form, and may require the person to produce before the Tribunal any books, papers, documents, records, or things in that person’s possession or under that person’s control in any way relating to the matter.
+(2) The summons must be in the prescribed form, and may require the person to produce before the Tribunal any document, information, or thing in that person’s possession or under that person’s control in any way relating to the matter.
 
-(3) The power to issue a summons under this clause may be exercised by the Tribunal or by any officer of the Tribunal purporting to act by the direction or with the authority of the Tribunal.
+(3) The power to issue a witness summons may be exercised by the Tribunal, the chairperson, or the deputy chairperson, or by any officer of the Tribunal purporting to act by the direction or with the authority of the Tribunal, the chairperson, or the deputy chairperson.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6(1): amended, on 14 November 2018, by [section 254(5)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374566) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 1 clause 6(2): amended, on 14 November 2018, by [section 254(7)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374566) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Schedule 1 clause 6(3): replaced, on 14 November 2018, by [section 254(8)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374566) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152194"></a>
 
@@ -2688,7 +3006,13 @@ Every person has the same privileges and immunities as witnesses have in a court
 
 - (a) the giving of information to the Tribunal; and
 - (b) the giving of evidence to, or the answering of questions put by, the Tribunal; and
-- (c) the production of papers, documents, records, or things to the Tribunal.
+- (c) the production of any document, information, or thing to the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9(c): amended, on 14 November 2018, by [section 254(9)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374566) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM1152197"></a>
 
@@ -2803,6 +3127,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 16](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374532)
 
 Statutes Amendment Act 2018 (2018 No 27): [section 86](../2018/27-statutes-amendment-act-2018.md#DLM7227212)
 
