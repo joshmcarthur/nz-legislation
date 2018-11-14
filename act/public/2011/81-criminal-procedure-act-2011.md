@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 17 October 2011
 
@@ -308,15 +308,15 @@ and **private prosecutor** has a corresponding meaning
 
 - (a) an offence that is not punishable by a term of imprisonment, other than—
   - (i) an infringement offence; or
-  - (ii) an offence described in paragraph (b) or (c) of the definition of a category 2 offence; or
+  - (ii) an offence described in paragraph (b) of the definition of a category 2 offence; or
   - (iii) an offence described in paragraph (b) of the definition of a category 3 offence; or
 - (b) an infringement offence, if proceedings in relation to that offence are commenced by filing a charging document under [section 14](#DLM3360057), not by the issuing of an infringement notice
 
 **category 2 offence** means—
 
 - (a) an offence punishable by a term of imprisonment of less than 2 years; or
-- (b) an offence that, if committed by a body corporate, is punishable by only a fine, but that would be punishable by a term of imprisonment of less than 2 years if committed by an individual; or
-- (c) an offence punishable by a community-based sentence and not punishable by a term of imprisonment
+- (b) an offence that, if committed by a body corporate, is punishable by only a fine, but that would be punishable by a term of imprisonment of less than 2 years if committed by an individual
+- (c) *\[Repealed\]*
 
 **category 3 offence** means an offence, other than an offence listed in [Schedule 1](#DLM3360716),—
 
@@ -332,6 +332,14 @@ and **private prosecutor** has a corresponding meaning
 - (c) being an accessory after the fact to that offence.
 
 (3) If an offence is punishable by a greater penalty where the defendant has previously been convicted of that offence or of some other offence, the offence is an offence in the category that applies to offences punishable by that greater penalty only if the charge alleges that the defendant has such a previous conviction.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1) **category 1 offence** paragraph (a)(ii): amended, on 14 November 2018, by [section 29(1)](../2018/50-courts-matters-act-2018.md#DLM7371580) of the Courts Matters Act 2018 (2018 No 50).
+- Section 6(1) **category 2 offence** paragraph (b): amended, on 14 November 2018, by [section 29(2)](../2018/50-courts-matters-act-2018.md#DLM7371580) of the Courts Matters Act 2018 (2018 No 50).
+- Section 6(1) **category 2 offence** paragraph (c): repealed, on 14 November 2018, by [section 29(3)](../2018/50-courts-matters-act-2018.md#DLM7371580) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM3360048"></a>
 
@@ -787,6 +795,23 @@ If the Registrar accepts a charging document for filing under [section 26](#DLM3
 
 - Section 34(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 34(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="LMS138349"></a>
+
+#### 34A When warrant may be issued irrespective of whether summons has been issued or served
+
+(1) This section applies if a charging document has been filed for a category 2, 3, or 4 offence, whether or not a summons has been issued or served.
+
+(2) A judicial officer or Registrar may issue a warrant to arrest the defendant and bring him or her before the District Court if the judicial officer or Registrar is satisfied that—
+
+- (a) a warrant is necessary to compel the attendance of the defendant (for example, because the location of the defendant is unknown); or
+- (b) having regard to the gravity of the alleged offence and the circumstances of the case, a warrant is desirable to compel the attendance of the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Section 34A: inserted, on 14 November 2018, by [section 30](../2018/50-courts-matters-act-2018.md#DLM7371584) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -2274,7 +2299,21 @@ On a charge of murder, the jury—
 
 (3) If the court proceeds with a trial in the absence of the defendant, it must proceed as if the defendant had entered a plea of not guilty.
 
+(4) Despite subsection (2), a court may not impose a community-based sentence on a defendant in the defendant’s absence.
+
+(5) If the defendant pleads, or is found, guilty and the court has reason to believe that a community-based sentence may be imposed on the defendant, the court may—
+
+- (a) issue a summons to bring the defendant before the court; or
+- (b) issue a warrant to arrest the defendant to bring him or her before the court.
+
 1957 No 87 [s 61(b)(ii)](../1957/87-summary-proceedings-act-1957.md#DLM311776)
+
+<details><summary>Amendment history</summary>
+
+- Section 119(4): inserted, on 14 November 2018, by [section 33](../2018/50-courts-matters-act-2018.md#DLM7371588) of the Courts Matters Act 2018 (2018 No 50).
+- Section 119(5): inserted, on 14 November 2018, by [section 33](../2018/50-courts-matters-act-2018.md#DLM7371588) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM3360210"></a>
 
@@ -2363,7 +2402,7 @@ On a charge of murder, the jury—
 - (b) all provisions that relate to the conduct of the proceedings continue to apply, with any necessary modifications; and
 - (c) if the offence charged is a category 1 offence, evidence of a fact or opinion that would be admissible if given by oral evidence, is also admissible if given by way of an affidavit or a formal statement; and
 - (d) the charge against the defendant may be proceeded with up to and including,—
-  - (i) in the case of a category 1 offence, sentencing; or
+  - (i) in the case of a category 1 offence, sentencing (unless [section 119(4) or (5)](#DLM3360209) applies); or
   - (ii) in any other case, delivery of the decision or verdict of the Judge or jury.
 
 (3) If a person is found guilty in his or her absence at a hearing at which the defendant is required by [section 118](#DLM3360207) to be present, the court may—
@@ -2380,6 +2419,12 @@ On a charge of murder, the jury—
 - (b) if he or she wishes to apply for a rehearing under [section 126](#DLM3865750), the application must be filed no later than 15 working days after the date of service of the notice.
 
 (5) A formal statement admitted as evidence under subsection (2)(c) is to be treated as evidence on oath given in a judicial proceeding within the meaning of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury).
+
+<details><summary>Amendment history</summary>
+
+- Section 124(2)(d)(i): amended, on 14 November 2018, by [section 34](../2018/50-courts-matters-act-2018.md#DLM7371589) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 ### Retrial or rehearing if defendant found guilty or sentenced in his or her absence
 
@@ -2663,9 +2708,17 @@ If a retrial or rehearing is ordered under [section 125](#DLM3865749) or [126](#
 (2) If in accordance with [section 138](#DLM3360228) the charges against a defendant are to be heard with charges against 1 or more other defendants, unless there are exceptional circumstances that make separate trials necessary in the interests of justice, then,—
 
 - (a) if 1 defendant elects to be tried by a jury on 1 charge, all charges against all the defendants must be tried by a jury; and
-- (b) if 1 charge is to be tried in the High Court, all charges against all defendants must be tried in the High Court.
+- (b) if 1 charge is to be tried in the High Court, all charges against all defendants must be tried in the High Court; and
+- (c) if the charges against more than 1 defendant are tried by a jury, for the purposes of this Act, each defendant must be treated as if he or she had elected trial by jury.
 
 1961 No 43 [ss 329](../1961/43-crimes-act-1961.md#DLM331411), [340](../1961/43-crimes-act-1961.md#DLM331428)
+
+<details><summary>Amendment history</summary>
+
+- Section 139(2)(b): amended, on 14 November 2018, by [section 37(1)](../2018/50-courts-matters-act-2018.md#LMS25844) of the Courts Matters Act 2018 (2018 No 50).
+- Section 139(2)(c): inserted, on 14 November 2018, by [section 37(2)](../2018/50-courts-matters-act-2018.md#LMS25844) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM3865756"></a>
 
@@ -3108,21 +3161,43 @@ An order for a retrial under [section 151](#DLM3360243) or [154](#DLM3360264) ma
 - (a) announce his or her intention to enter the premises; and
 - (b) identify himself or herself.
 
-(5) Before or on entry onto the premises, the constable must—
+(5) Before or on entry into the premises, the constable must—
 
-- (a) give the occupier of the premises a copy of the warrant; and
-- (b) produce to the occupier of the premises evidence of his or her identity (which may include details of a unique identifier instead of a name).
+- (a) give or show the occupier of the premises a copy of the warrant; and
+- (b) identify himself or herself by name or by a unique identifier; and
+- (c) if not in Police uniform, produce evidence of his or her identity.
 
-(6) For the purposes of subsection (5), the following persons must not be treated as the occupier of the premises:
+(6) If the occupier of the premises is not present at any time during the entry, or no person is in charge of the premises during the entry, the constable carrying out the entry must, unless to do so would prejudice an ongoing investigation,—
 
-- (a) any person who is under the age of 14 years:
-- (b) any person who the constable has reasonable grounds to believe is not the occupier of the premises.
+- (a) on completion of the entry, leave a copy of the notice referred to in subsection (6A) and a copy of the arrest warrant (if applicable) in a prominent position at the premises; or
+- (b) if that is not reasonably practicable, provide a copy of the notice referred to in subsection (6A) and a copy of the arrest warrant (if applicable) to the occupier of the premises no later than 7 days after the exercise of the power.
 
-(7) The constable is not required to comply with subsection (4) or (5) if he or she has reasonable grounds to believe that compliance with subsection (4) or (5) would endanger the safety of any person or prejudice the successful exercise of the entry and execution of the warrant.
+(6A) The notice required by subsection (6) is a written notice containing the following particulars:
+
+- (a) the date and time of the commencement and completion of the entry:
+- (b) the name or unique identifier of the person who had overall responsibility for the entry:
+- (c) the address of the office to which inquiries should be made.
+
+(6B) For the purposes of this section, the following persons may not be treated as the occupier of the premises:
+
+- (a) any person who is under 14 years of age:
+- (b) any person who the constable executing the warrant has reasonable grounds to believe is not the occupier of the premises.
+
+(7) The constable is not required to comply with subsection (4), (5), or (6) if he or she has reasonable grounds to believe that compliance with subsection (4), (5), or (6) would endanger the safety of any person or prejudice the successful exercise of the entry and execution of the warrant.
 
 (8) The constable may use reasonable force in order to effect entry into the premises if subsection (7) applies or if, following a request, the person present refuses entry or does not allow entry within a reasonable time.
 
 1957 No 87 [s 22](../1957/87-summary-proceedings-act-1957.md#DLM311373)
+
+<details><summary>Amendment history</summary>
+
+- Section 162(5): replaced, on 14 November 2018, by [section 38(1)](../2018/50-courts-matters-act-2018.md#DLM7371592) of the Courts Matters Act 2018 (2018 No 50).
+- Section 162(6): replaced, on 14 November 2018, by [section 38(1)](../2018/50-courts-matters-act-2018.md#DLM7371592) of the Courts Matters Act 2018 (2018 No 50).
+- Section 162(6A): inserted, on 14 November 2018, by [section 38(1)](../2018/50-courts-matters-act-2018.md#DLM7371592) of the Courts Matters Act 2018 (2018 No 50).
+- Section 162(6B): inserted, on 14 November 2018, by [section 38(1)](../2018/50-courts-matters-act-2018.md#DLM7371592) of the Courts Matters Act 2018 (2018 No 50).
+- Section 162(7): amended, on 14 November 2018, by [section 38(2)](../2018/50-courts-matters-act-2018.md#DLM7371592) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM3360281"></a>
 
@@ -4211,7 +4286,7 @@ The duty of an appeal court to determine an appeal under [subparts 2 to 10](#DLM
 
 #### 219 First appeal courts
 
-The first appeal court for an appeal under this subpart is—
+(1) The first appeal court for an appeal under this subpart is—
 
 - (a) the District Court presided over by a District Court Judge, if the appeal is against a decision of the District Court presided over by 1 or more Community Magistrates or 1 or more Justices of the Peace; or
 - (b) the High Court, if the appeal is against a decision of the District Court presided over by a District Court Judge, other than a decision—
@@ -4219,10 +4294,16 @@ The first appeal court for an appeal under this subpart is—
   - (ii) made in proceedings for a category 4 offence; or
 - (c) either the Court of Appeal or the Supreme Court, in any other case.
 
+(2) For the purposes of subsection (1), if a defendant elected a jury trial but subsequently withdrew his or her election before trial,—
+
+- (a) the defendant must be treated as if he or she had not elected a jury trial; but
+- (b) any appeal commenced before the date on which the defendant withdrew his or her election must be determined by the appeal court that had jurisdiction to determine the appeal at the time it was commenced.
+
 <details><summary>Amendment history</summary>
 
-- Section 219(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 219(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 219(1)(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 219(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 219(2): inserted, on 14 November 2018, by [section 40](../2018/50-courts-matters-act-2018.md#DLM7371593) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4356,7 +4437,7 @@ Every determination of a second appeal under this subpart by the High Court is f
 
 #### 230 First appeal courts
 
-The first appeal court for an appeal under this subpart is—
+(1) The first appeal court for an appeal under this subpart is—
 
 - (a) the District Court presided over by a District Court Judge, if the appeal is against a conviction entered by the District Court presided over by 1 or more Community Magistrates or 1 or more Justices of the Peace; or
 - (b) the High Court, if the appeal is against a conviction entered by the District Court presided over by a District Court Judge, other than a conviction for—
@@ -4364,10 +4445,13 @@ The first appeal court for an appeal under this subpart is—
   - (ii) a category 4 offence; or
 - (c) either the Court of Appeal or the Supreme Court, in any other case.
 
+(2) For the purposes of subsection (1), if a convicted person elected a jury trial but subsequently withdrew his or her election before trial, the convicted person must be treated as if he or she had not elected a jury trial.
+
 <details><summary>Amendment history</summary>
 
-- Section 230(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 230(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 230(1)(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 230(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 230(2): inserted, on 14 November 2018, by [section 41](../2018/50-courts-matters-act-2018.md#DLM7371594) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4601,7 +4685,7 @@ The fact that a defendant has received a sentence indication does not affect the
 
 #### 247 First appeal courts
 
-The first appeal court for an appeal under this subpart is—
+(1) The first appeal court for an appeal under this subpart is—
 
 - (a) the District Court presided over by a District Court Judge, if the appeal is against a sentence imposed by the District Court presided over by 1 or more Community Magistrates or 1 or more Justices of the Peace; or
 - (b) the High Court, if the appeal is against a sentence imposed by the District Court presided over by a District Court Judge and if—
@@ -4613,11 +4697,14 @@ The first appeal court for an appeal under this subpart is—
   - (iii) the sentence appealed against is not a sentence of imprisonment exceeding 5 years; or
 - (d) either the Court of Appeal or the Supreme Court, in any other case.
 
+(2) For the purposes of subsection (1), if a convicted person elected a jury trial but subsequently withdrew his or her election before trial, the convicted person must be treated as if he or she had not elected a jury trial.
+
 <details><summary>Amendment history</summary>
 
-- Section 247(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 247(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 247(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 247(1)(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 247(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 247(1)(c): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 247(2): inserted, on 14 November 2018, by [section 42](../2018/50-courts-matters-act-2018.md#DLM7371595) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4962,7 +5049,7 @@ A person affected by a decision to make or refuse to make a costs order may appe
 
 #### 272 First appeal courts
 
-The first appeal court for an appeal under this subpart is—
+(1) The first appeal court for an appeal under this subpart is—
 
 - (a) the District Court presided over by a District Court Judge, if the appeal is against a decision of the District Court presided over by 1 or more Community Magistrates or 1 or more Justices of the Peace; or
 - (b) the High Court, if the appeal is against a decision of the District Court presided over by a District Court Judge other than a decision—
@@ -4970,10 +5057,16 @@ The first appeal court for an appeal under this subpart is—
   - (ii) made in proceedings for a category 4 offence; or
 - (c) either the Court of Appeal or the Supreme Court, in any other case.
 
+(2) For the purposes of subsection (1), if a defendant elected a jury trial but subsequently withdrew his or her election before trial,—
+
+- (a) the defendant must be treated as if he or she had not elected a jury trial; but
+- (b) any appeal commenced before the date on which the defendant withdrew his or her election must be determined by the appeal court that had jurisdiction to determine the appeal at the time it was commenced.
+
 <details><summary>Amendment history</summary>
 
-- Section 272(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 272(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 272(1)(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 272(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 272(2): inserted, on 14 November 2018, by [section 43](../2018/50-courts-matters-act-2018.md#DLM7371596) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -5286,18 +5379,25 @@ Every determination of a second appeal under this subpart by the High Court is f
 
 #### 297 First appeal courts
 
-The first appeal court for an appeal under this subpart is—
+(1) The first appeal court for an appeal under this subpart is—
 
 - (a) the District Court presided over by a District Court Judge, if the appeal is against a ruling by the District Court presided over by 1 or more Community Magistrates or 1 or more Justices of the Peace; or
 - (b) the High Court, if the appeal is against a ruling by the District Court presided over by a District Court Judge, other than a ruling—
-  - (i) made in proceedings for a category 3 offence after the person charged elected a jury trial; or
+  - (i) made in proceedings for a category 3 offence after the defendant elected a jury trial; or
   - (ii) made in proceedings for a category 4 offence; or
 - (c) either the Court of Appeal or the Supreme Court, in any other case.
 
+(2) For the purposes of subsection (1), if a defendant elected a jury trial but subsequently withdrew his or her election before trial,—
+
+- (a) the defendant must be treated as if he or she had not elected a jury trial; but
+- (b) any appeal commenced before the date on which the defendant withdrew his or her election must be determined by the appeal court that had jurisdiction to determine the appeal at the time it was commenced.
+
 <details><summary>Amendment history</summary>
 
-- Section 297(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 297(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 297(1)(a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 297(1)(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 297(1)(b)(i): amended, on 14 November 2018, by [section 44(1)](../2018/50-courts-matters-act-2018.md#DLM7371597) of the Courts Matters Act 2018 (2018 No 50).
+- Section 297(2): inserted, on 14 November 2018, by [section 44(2)](../2018/50-courts-matters-act-2018.md#DLM7371597) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -6354,12 +6454,12 @@ SR 2004/199 [r 46](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 
 <a id="DLM3360563"></a>
 
-#### 357 Jurisdiction of Community Magistrates to impose sentence in respect of certain category 2 offences
+#### 357 Jurisdiction of Community Magistrates to impose sentence in respect of certain category 1 and 2 offences
 
-(1) This section applies to any category 2 offence (not being a continuing offence) in respect of which—
+(1) This section applies to—
 
-- (a) the maximum term of imprisonment that can be imposed does not exceed 3 months:
-- (b) the sentence that can be imposed relates to an offence punishable by a community-based sentence and not punishable by a term of imprisonment.
+- (a) any category 1 offence in respect of which the maximum penalty that can be imposed is a community-based sentence and not a term of imprisonment; and
+- (b) any category 2 offence in respect of which the maximum term of imprisonment that can be imposed does not exceed 3 months.
 
 (2) If a person who is charged with an offence to which this section applies pleads guilty to that offence, the District Court presided over by 1 or more Community Magistrates may, in accordance with the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341), do 1 or more of the following acts:
 
@@ -6385,17 +6485,21 @@ SR 2004/199 [r 46](../../../secondary-legislation/pco-drafted/2004/199-supreme-c
 
 (4) The District Court presided over by 1 or more Community Magistrates does not have any jurisdiction to impose a sentence under this section in respect of a category 1 or 2 offence that is a continuing offence.
 
+(5) Nothing in this section applies when the District Court presided over by 1 or more Community Magistrates is exercising jurisdiction in accordance with [section 356](#DLM3360562).
+
 1957 No 87 [s 9C](../1957/87-summary-proceedings-act-1957.md#DLM311166)
 
 <details><summary>Amendment history</summary>
 
+- Section 357 heading: amended, on 14 November 2018, by [section 45(1)](../2018/50-courts-matters-act-2018.md#DLM7371598) of the Courts Matters Act 2018 (2018 No 50).
 - Section 357 heading: amended, on 1 July 2013, by [section 14(1)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785527) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
-- Section 357(1): replaced, on 1 July 2013, by [section 14(2)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785527) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
+- Section 357(1): replaced, on 14 November 2018, by [section 45(2)](../2018/50-courts-matters-act-2018.md#DLM7371598) of the Courts Matters Act 2018 (2018 No 50).
 - Section 357(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 357(2)(ma): inserted, on 1 July 2013, by [section 14(3)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785527) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 - Section 357(2)(mb): inserted, on 1 July 2013, by [section 14(3)](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785527) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 - Section 357(3): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 357(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 357(5): inserted, on 14 November 2018, by [section 45(3)](../2018/50-courts-matters-act-2018.md#DLM7371598) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -7268,21 +7372,24 @@ Any warrant of appointment held under section 28B of the District Courts Act 194
 
 <a id="DLM3360620"></a>
 
-#### 400 Defendants and proceedings to be tried together
+#### 400 When defendants or proceedings to be heard together under same procedural law
 
-(1) This section applies if proceedings were commenced (in any of the ways described in [section 397(3)](#DLM3865814)) against a defendant for an offence before the commencement date, and on or after the commencement date—
+(1) This section applies if—
 
-- (a) a charging document is filed against the defendant for an offence arising from the same transaction, or set of circumstances, or incident, or series of incidents, as the offence for which proceedings were commenced before the commencement date; or
-- (b) a charging document is filed against another person charging him or her with an offence arising from the same transaction, or set of circumstances, or incident, or series of incidents, specified in the information laid against the defendant, and the prosecutor wishes the charges against both defendants to be heard together.
+- (a) proceedings were commenced (in any of the ways described in [section 397(3)](#DLM3865814)) before 1 July 2013 against a defendant for an offence; and
+- (b) the proceedings have not been finally determined; and
+- (c) the proceedings are not proceedings to which [section 399](#DLM3360619) applies; and
+- (d) on or after 1 July 2013,—
+  - (i) a charging document is filed against the defendant for an offence arising from the same transaction, set of circumstances, incident, or series of incidents as the offence for which proceedings were commenced before 1 July 2013; or
+  - (ii) a charging document is filed against another person charging him or her with an offence arising from the same transaction, set of circumstances, incident, or series of incidents specified in the information laid against the defendant, and the prosecutor wishes the charges against both defendants to be heard together.
 
-(2) The proceedings against the defendant or defendants must be conducted in accordance with the law as it was before the commencement date as if any charging document filed under this Act were an information laid and filed under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
+(2) The proceedings against the defendant or defendants must be conducted in accordance with the law as it was before 1 July 2013 as if any charging document filed under the Act were an information laid and filed under the [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742).
 
-(3) The prosecutor must give a notice to the court and the defendant or defendants stating whether the charging document referred to in subsection (2) is to be treated as an information in form 1 of [Schedule 2](../1957/87-summary-proceedings-act-1957.md#DLM314528) of the Summary Proceedings Act 1957 or an information in form 2 of Schedule 2 of that Act.
+(3) The prosecutor must give a notice to the court and the defendant or defendants that states whether the charging document referred to in subsection (2) is to be treated as an information in form 1 of [Schedule 2](../1957/87-summary-proceedings-act-1957.md#DLM314528) of the Summary Proceedings Act 1957 (as it read before its repeal) or an information in form 2 of Schedule 2 of that Act (as it read before its repeal).
 
 <details><summary>Amendment history</summary>
 
-- Section 400(1): amended, on 1 July 2013, by [section 24](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785537) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
-- Section 400(3): amended, on 1 July 2013, by [section 24](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785537) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
+- Section 400: replaced, on 14 November 2018, by [section 46](../2018/50-courts-matters-act-2018.md#DLM7371700) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -7324,11 +7431,12 @@ If, in any proceeding to which [section 397](#DLM3865814) applies, a person is c
 
 - (a) the sentence of home detention is not suspended just because a notice of appeal or application for leave to appeal has been given unless the appeal court expressly directs that the sentence be suspended; and
 - (b) [section 399](../1961/43-crimes-act-1961.md#DLM332144) of the Crimes Act 1961 and [section 124](../1957/87-summary-proceedings-act-1957.md#DLM312920) of the Summary Proceedings Act 1957 (as each of those provisions read before the commencement date) do not apply; and
-- (c) the person sentenced to home detention may apply for bail and the provisions of the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) (as those provisions read before the commencement date) apply except that [sections 54](../2000/38-bail-act-2000.md#DLM68995), [55](../2000/38-bail-act-2000.md#DLM68996), [58](../2000/38-bail-act-2000.md#DLM69601) and 59A of the Bail Act (as those provisions read at the time of the appeal) apply with any necessary modifications.
+- (c) the person sentenced to home detention may apply for bail and the provisions of the [Bail Act 2000](../2000/38-bail-act-2000.md#DLM68379) (as those provisions read before the commencement date) apply except that [sections 14](../2000/38-bail-act-2000.md#DLM68919), [53](../2000/38-bail-act-2000.md#DLM68994), [54](../2000/38-bail-act-2000.md#DLM68995), [55](../2000/38-bail-act-2000.md#DLM68996), [58](../2000/38-bail-act-2000.md#DLM69601), and [60](../2000/38-bail-act-2000.md#DLM5693442) of that Act (as those provisions read at the time of the appeal) apply with any necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 403A: inserted, on 23 October 2013, by [section 58](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM5342112) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 403A(c): amended, on 14 November 2018, by [section 47](../2018/50-courts-matters-act-2018.md#DLM7371702) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -16882,6 +16990,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): [Part 2](../2018/50-courts-matters-act-2018.md#DLM7371577)
 
 Maritime Crimes Amendment Act 2017 (2017 No 49): [section 24](../2017/49-maritime-crimes-amendment-act-2017.md#DLM6831210)
 
