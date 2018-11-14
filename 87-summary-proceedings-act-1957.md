@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 24 October 1957
 
@@ -178,6 +178,18 @@ Title
 - Section 2(1) **summary offence**: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(1) **trial Judge**: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 2(2): repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+
+</details>
+
+<a id="LMS134882"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS135258) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 14 November 2018, by [section 50](../2018/50-courts-matters-act-2018.md#DLM7371706) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -767,56 +779,41 @@ In any proceedings, a computer printout of the particulars of a reminder notice 
 
 <a id="DLM4289103"></a>
 
-#### 23A Service of documents: sections 24 to 29 not to apply to Part 3
+#### 23A Service of documents under this Part
 
-[Sections 24 to 29](#DLM311378) do not apply to any summons or other document required to be served under [Part 3](#DLM311863); [sections 79A to 79D](#DLM4289162) apply instead.
+(1) [Sections 24](#DLM311378), [28](#DLM311600), and [29](#DLM311604) apply to the service of a document under this Part.
+
+(2) In this section and in [sections 24](#DLM311378), [28](#DLM311600), and [29](#DLM311604), **document** means—
+
+- (a) a reminder notice; or
+- (b) a notice of hearing.
 
 <details><summary>Amendment history</summary>
 
-- Section 23A: inserted, on 13 February 2012, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/32-securities-act-fletcher-building-limited-and-fletcher-building-industries.md) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 23A: replaced, on 14 November 2018, by [section 51](../2018/50-courts-matters-act-2018.md#DLM7371708) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
 <a id="DLM311378"></a>
 
-#### 24 Mode of service of documents on defendant
+#### 24 Ways documents may be served
 
-(1) Every summons to a defendant and every other document which is required to be served on a defendant shall be served on him in one of the following ways:
+(1) If, under this Part, an informant is required to serve a document on a defendant, the requirement may be met by the informant—
 
-- (a) by being delivered to him personally or by being brought to his notice if he refuses to accept it; or
-- (b) by being left for him at his place of residence with a member of his family living with him and appearing to be of or over the age of 18 years; or
-- (c) by being sent to him by prepaid post addressed to him at his last known or usual place of residence or at his place of business; or
-- (d) in the case of a notice relating to an infringement offence, by being sent by letter by prepaid post addressed to the defendant at the defendant's last known place of residence or business; or
-- (e) in the case of a notice relating to an infringement offence required to be served on a defendant who does not have a known place of residence in New Zealand but has a known electronic address, by being sent to the defendant at that address in electronic form:
+- (a) delivering the document to the defendant or, if the defendant refuses to accept it, bringing it to the defendant’s notice; or
+- (b) leaving the document for the defendant at the defendant’s place of residence with another person who appears to be of or over the age of 14 years; or
+- (c) leaving the document for the defendant at the defendant’s place of business or place of work with another person; or
+- (d) sending the document to the defendant by prepaid post addressed to the defendant’s last known place of residence or place of business or work; or
+- (e) sending the document in electronic form to the defendant’s electronic address in any case where the defendant does not have a known place of residence or business in New Zealand; or
+- (f) complying with a means of service prescribed by rules or regulations made under [section 212(2)(f)](#DLM314098).
 
-provided that a District Court Judge or Justice or Community Magistrate or the Registrar may if he thinks fit direct that the summons or other document shall be served in accordance with the provisions of paragraph (a).
+(2) However, a District Court Judge, a Justice, a Community Magistrate, or the Registrar may, if he or she thinks fit, direct that a document be served in accordance with subsection (1)(a).
 
-(1A) Despite subsection (1), if a summons or other document required to be served on a defendant is to be served on a defendant who is a Crown organisation, it may be served—
-
-- (a) by delivering it personally to an employee of the organisation at its head office or principal place of business; or
-- (b) by delivering it at the organisation's head office or principal place of business, including by facsimile; or
-- (c) in accordance with a method agreed between the informant and the organisation.
-
-(2) For the purposes of paragraph (b) of subsection (1) the expression **member of his family** means the defendant's father, mother, wife, husband, civil union partner, de facto partner, child, brother, sister, half brother, or half sister.
-
-(3) Where service is effected in accordance with paragraph (c) or paragraph (d) of subsection (1), then, unless the contrary is shown, service shall be deemed to have been effected on the person to whom the letter is addressed on the 6th working day after the day on which the letter was posted, and in proving service it shall be sufficient to prove that the letter was properly addressed and posted.
-
-1927 No 37 ss 262, 264
+(3) For defendants to whom section 28 applies, subsection (1) is modified to the extent provided by that section.
 
 <details><summary>Amendment history</summary>
 
-- Section 24(1)(c): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 24(1)(c): amended, on 1 April 1985, by section 3(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
-- Section 24(1)(d): replaced, on 1 August 2012, by [section 7](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557954) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 24(1)(d): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 24(1)(e): inserted, on 1 August 2012, by [section 7](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557954) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 24(1) proviso: amended, on 30 June 1998, by [section 8](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427940) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Section 24(1) proviso: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 24(1A): inserted, on 18 October 2002, by [section 30](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM157111) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 24(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 24(3): replaced, on 1 January 1969, by section 2(2) of the Summary Proceedings Amendment Act 1968 (1968 No 108).
-- Section 24(3): amended, on 26 March 2015, by [section 4](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404902) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
-- Section 24(3): amended, on 1 April 1985, by section 3(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
+- Section 24: replaced, on 14 November 2018, by [section 51](../2018/50-courts-matters-act-2018.md#DLM7371708) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -824,88 +821,90 @@ provided that a District Court Judge or Justice or Community Magistrate or the R
 
 #### 25 Who may serve documents on defendant
 
-(1) Except as provided in subsection (2), every summons to a defendant and every other document that is required to be served on a defendant may be served by—
-
-- (a) a constable:
-- (ab) a Police employee authorised by the Commissioner of Police to serve documents under this Act:
-- (b) an officer of the court:
-- (c) any person or member of a class of persons authorised by a District Court Judge or Registrar either generally or in respect of a particular case or class of case:
-- (d) in the case of a summons to the defendant or other document required to be served on the defendant in proceedings for an offence against any Act, regulation, or bylaw to which [section 113(1)](../1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998 applies, an enforcement officer under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612):
-- (e) in the case of a reminder notice or copy of a notice of hearing relating to an infringement offence, any person acting in the course of official duties as an officer or employee of the informant.
-
-(2) Where any such summons or document is to be served by prepaid or ordinary post it shall be so served—
-
-- (a) except in the case of a reminder notice or copy of a notice of hearing relating to an infringement offence, by an officer of the court posting the summons or document to the defendant:
-- (b) in the case of a reminder notice or copy of a notice of hearing relating to an infringement offence, by an officer or employee of the informant posting the notice to the defendant.
-
 <details><summary>Amendment history</summary>
 
-- Section 25: replaced, on 1 November 1987, by [section 7](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122228) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 25(1)(a): replaced, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 25(1)(ab): inserted, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 25(1)(d): replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656) of the Land Transport Act 1998 (1998 No 110).
-- Section 25(1)(d): amended, on 10 May 2011, by [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 25(2): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 25: repealed, on 14 November 2018, by [section 52](../2018/50-courts-matters-act-2018.md#DLM7371712) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM311397"></a>
 
 #### 26 Mode of service of documents on person other than defendant
 
-Every summons calling on any person to appear as a witness, and every other document which is required to be served on any person other than the defendant, shall be served on that person in accordance with the provisions of [section 24](#DLM311378) as if references in that section to the defendant were references to the person required to be served.
+<details><summary>Amendment history</summary>
+
+- Section 26: repealed, on 14 November 2018, by [section 52](../2018/50-courts-matters-act-2018.md#DLM7371712) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM311398"></a>
 
 #### 27 Who may serve documents on person other than defendant
 
-Every summons calling on any person to appear as a witness, and every other document which is required to be served on any person other than the defendant, may be served by a constable, a Police employee authorised by the Commissioner of Police to serve documents under this Act, or an officer of the court, by a party or his solicitor, or by any person authorised by a party or his solicitor to serve the summons or other document.
-
 <details><summary>Amendment history</summary>
 
-- Section 27: amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 27: repealed, on 14 November 2018, by [section 52](../2018/50-courts-matters-act-2018.md#DLM7371712) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM311600"></a>
 
-#### 28 Mode of service in particular cases
+#### 28 Service provisions modified in special cases
 
-(1) Notwithstanding anything in [section 24](#DLM311378) or [section 26](#DLM311397), service of any document may be effected in accordance with the provisions of this section in any case to which those provisions apply.
+(1) If a document is served in accordance with this section, it is, for the purposes of [section 24](#DLM311378), taken to be served on the defendant concerned.
 
-(2) Where a solicitor represents that he is authorised to accept service of any document on behalf of any person, it shall be sufficient service to deliver the document to him if he signs a memorandum stating that he accepts service of the document on behalf of that person.
+(2) If the defendant is a body corporate or a Crown organisation, a document may be served—
 
-(3) Where any person on whom any document is required to be served is living or serving on board any vessel (including any vessel belonging to any of Her Majesty's naval forces), it shall be sufficient service to deliver the document to the person on board who at the time of service is apparently in charge of the vessel.
+- (a) by being sent, in accordance with [section 24(1)(d) or (e)](#DLM311378), to the body corporate or Crown organisation for the attention of an officer or employee of that body or organisation:
+- (b) by being delivered to an officer or employee of the body corporate or Crown organisation at its head office, principal place of business, or registered office, or by bringing it to the officer’s notice or the employee’s notice if that person refuses to accept it.
 
-(4) Where any such person is in any barracks, camp, or station while serving as a member of any of Her Majesty's naval or military or air forces, it shall be sufficient service to deliver the document at the barracks, camp, or station to the Adjutant or to the officer for the time being in command of the unit or detachment to which the person to be served belongs.
+(3) If a lawyer has authenticated a memorandum stating that the lawyer is authorised to accept service of a document on behalf of the defendant, the document may be served on the lawyer in any way authorised by [section 24](#DLM311378).
 
-(5) Where any such person is a prisoner of any prison, it shall be sufficient service to deliver the document to the manager or other officer apparently in charge of the prison.
+(4) In addition to the ways of service authorised by [section 24](#DLM311378), a document may be served by delivering or sending it to, or by leaving it with,—
+
+- (a) in the case of a defendant who lives or works on board a vessel (including a vessel belonging to the Royal New Zealand Navy), the person on board who is apparently in charge of the vessel:
+- (b) in the case of a defendant who is a member of the New Zealand Armed Forces, the officer apparently in command of the unit or detachment to which the defendant belongs:
+- (c) in the case of a defendant who is a prisoner, the manager or any other officer apparently in charge of the prison.
 
 <details><summary>Amendment history</summary>
 
-- Section 28(5): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 28: replaced, on 14 November 2018, by [section 53](../2018/50-courts-matters-act-2018.md#DLM7371713) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
 <a id="DLM311604"></a>
 
-#### 29 Proof of service
+#### 29 Proof of service of documents
 
-(1) The service of any document may be proved by affidavit made by the person who served the document, showing the fact and the time and mode of service, or by that person on oath at the hearing, or by an endorsement on the copy of the document showing the fact and the time and mode of service. Any such endorsement shall be signed by the person who served the document or, if the service was effected by prepaid post, by any officer of the court who knows of the service.
+(1) Service of a document by an informant may be proved by an endorsement on a copy of the document showing the fact, date, time, and mode of service.
 
-(1A) If, pursuant to subsection (1), any person referred to in paragraph (c) or paragraph (e) of [section 25(1)](#DLM311391) proves service of any document by endorsement on a copy of the document, that person shall, when returning the endorsed copy to the court, provide proof that he or she is a person referred to in either of those paragraphs.
+(2) An endorsement under subsection (1) must be signed by the person who served the document.
 
-(2) Every person who wilfully endorses any false statement of the fact, time, or mode of service on a copy of any document commits an offence, and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000 or to both.
+(3) A person who wilfully endorses a false statement on a copy of a document commits an offence and is liable on conviction to imprisonment for a term not exceeding 2 years or to a fine not exceeding $2,000, or to both.
 
-1927 No 37 s 263(1), (2); 1955 No 12 s 4(1)
+(4) If a document is sent by prepaid post, then, unless the contrary is shown, the document is to be treated as having been served on the 5th working day after the date on which the document was posted, and, in proving service, it is sufficient to prove that the letter concerned was properly addressed and posted.
+
+(5) If a document is sent in electronic form, then, unless the contrary is shown, the document is to be treated as having been served at the time the electronic communication first enters an information system that is outside the control of the document's originator, and, in proving service, it is sufficient to prove that the document concerned was properly addressed and sent.
+
+(6) In this section, **information system** means a system for producing, sending, receiving, storing, displaying, or otherwise processing electronic communications.
 
 <details><summary>Amendment history</summary>
 
-- Section 29(1): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 29(1): amended, on 1 April 1996, by [section 2(1)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
-- Section 29(1A): inserted, on 1 April 1996, by [section 2(2)](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371084) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
-- Section 29(2): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 29(2): amended, on 1 May 1981, by section 24 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 29: replaced, on 14 November 2018, by [section 53](../2018/50-courts-matters-act-2018.md#DLM7371713) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+### Use of Māori language
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 November 2018, by [section 54](../2018/50-courts-matters-act-2018.md#DLM7371717) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -1949,15 +1948,16 @@ Where a document is served on any person who is a Maori within the meaning of [T
 
 **person who is registered**, in relation to a motor vehicle, means the person who is registered under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) in respect of the vehicle, and where several persons are so registered, means any one of those persons
 
-**property** includes money and negotiable instruments
+**property** has the same meaning as in [section 4](../2007/91-property-law-act-2007.md#DLM968969) of the Property Law Act 2007
 
 **resolved**, in relation to a defendant's obligation to pay a fine, means that—
 
 - (a) the fine is being reduced, or is to be reduced,—
-  - (i) by an arrangement under any of [sections 81](#DLM311883), [86](#DLM312217), and [86C](#DLM4289560); or
-  - (ii) by a deduction notice issued under [section 83(1B)(b)](#DLM311891), [83(2)(c)](#DLM311891), [87(2)(c)](#DLM312228), [87B(1A)](#DLM312242), or [88AE(1)(a)](#DLM4290130); or
-  - (iii) by an attachment order issued under [section 87(2)(b)](#DLM312228) or [88AE(1)(a)](#DLM4290130); or
+  - (i) by an arrangement under any of [sections 81](#DLM311883), [86](#DLM312217), [86C](#DLM4289560), and [86DA](#LMS135064); or
+  - (ii) by a deduction notice issued under [section 83(1B)(b)](#DLM311891), [83(2)(c)](#DLM311891), [86DB](#LMS135069), [87(2)(c)](#DLM312228), [87B(1A)](#DLM312242), or [88AE(1)(a)](#DLM4290130); or
+  - (iii) by an attachment order issued under section [86DB](#LMS135069), [87(2)(b)](#DLM312228), or [88AE(1)(a)](#DLM4290130); or
   - (iv) in accordance with a direction given under [section 88AE(1)(h)](#DLM4290130); or
+  - (v) by a sale order under [section 88AE(1)(ab)](#DLM4290130); or
 - (b) the defendant is currently subject to a substituted sentence in respect of that fine; or
 - (c) the fine may not be further enforced because of a direction given under [section 88AE(1)(i)](#DLM4290130); or
 - (d) the order to pay the fine is set aside under [section 78B(2)(d)](#DLM311858) or the fine otherwise ceases to be payable as a result of an appeal
@@ -1971,11 +1971,20 @@ Where a document is served on any person who is a Maori within the meaning of [T
 - (e) a payment in consideration of work performed under a contract for services:
 - (f) a benefit
 
-**secured party** has the same meaning as in [section 16](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999, except that the reference to security interest is a reference to security interest as defined by this subsection
+**secured party** includes—
 
-**security agreement** has the same meaning as in [section 16](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999, but does not include a lease
+- (a) a secured party (within the meaning of [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999), which applies as if the reference to a security interest is a reference to a security interest under this section; and
+- (b) a mortgagee (within the meaning of [section 4](../2007/91-property-law-act-2007.md#DLM968969) of the Property Law Act 2007)
 
-**security interest** has the same meaning as in [section 17](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999, but does not include a lease
+**security agreement** includes—
+
+- (a) a security agreement (within the meaning of [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999) other than a lease; and
+- (b) a mortgage (within the meaning of [section 4](../2007/91-property-law-act-2007.md#DLM968969) of the Property Law Act 2007)
+
+**security interest** includes—
+
+- (a) a security agreement (within the meaning of [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999) other than a lease; and
+- (b) a mortgage (within the meaning of [section 4](../2007/91-property-law-act-2007.md#DLM968969) of the Property Law Act 2007)
 
 **substituted sentence** means a warrant of commitment issued under [section 83(2)(a)](#DLM311891) or [88AE(1)(b)](#DLM4290130) or any sentence imposed under [section 88AE(1)(c) to (e)](#DLM4290130)
 
@@ -2012,6 +2021,14 @@ Where a document is served on any person who is a Maori within the meaning of [T
 - Section 79: replaced, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 79(1) **order of reparation** paragraph (b): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 79(1) **order of reparation** paragraph (c): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 79(1) **property**: replaced, on 14 November 2018, by [section 55(1)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) **resolved** paragraph (a)(i): amended, on 14 November 2018, by [section 55(2)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) **resolved** paragraph (a)(ii): amended, on 14 November 2018, by [section 55(3)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) **resolved** paragraph (a)(iii): amended, on 14 November 2018, by [section 55(4)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) **resolved** paragraph (a)(v): inserted, on 14 November 2018, by [section 55(5)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) **secured party**: replaced, on 14 November 2018, by [section 55(6)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) **security agreement**: replaced, on 14 November 2018, by [section 55(6)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79(1) **security interest**: replaced, on 14 November 2018, by [section 55(6)](../2018/50-courts-matters-act-2018.md#DLM7371719) of the Courts Matters Act 2018 (2018 No 50).
 - Section 79(1) **traffic offence** paragraph (a): amended, on 26 March 2015, by [section 6](../2015/35-summary-proceedings-amendment-act-2015.md#DLM6404904) of the Summary Proceedings Amendment Act 2015 (2015 No 35).
 
 </details>
@@ -2040,7 +2057,8 @@ Where a document is served on any person who is a Maori within the meaning of [T
     - (B) leaving the document for the recipient at the recipient's place of business or place of work with another person:
 - (b) by sending the document to the recipient by prepaid post addressed to the recipient's last known place of residence or business:
 - (c) if the recipient has a known electronic address, by sending it to the recipient at that address in electronic form:
-- (d) if authorised by regulations made under [section 212](#DLM314098), by the Registrar or the chief executive conveying, in accordance with those regulations, the contents of the document to the recipient orally (including by telephone).
+- (d) if authorised by rules or regulations made under [section 212(2)(e)](#DLM314098), by the Registrar or the chief executive communicating, in accordance with those rules or regulations, the contents of the document to the recipient orally (including by telephone):
+- (e) by complying with a means of service prescribed by rules or regulations made under [section 212(2)(f)](#DLM314098).
 
 (2) However, a District Court Judge or Justice or Community Magistrate or the Registrar may, if he or she thinks fit, direct that a document must be served in accordance with subsection (1)(a)(i).
 
@@ -2056,7 +2074,8 @@ Where a document is served on any person who is a Maori within the meaning of [T
 - (b) a Police employee authorised by the Commissioner of Police to serve documents under this Part; or
 - (c) an officer of the court; or
 - (d) a person or a member of a class of persons authorised by a District Court Judge or Registrar to serve documents either generally or in respect of a particular case or class of case; or
-- (e) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under this Part
+- (e) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under this Part; or
+- (f) an individual who is authorised by the Secretary for Justice to serve documents under this Part
 
 **officer**, in relation to a body corporate or Crown organisation, includes a person involved in the decision making or management of the body or organisation
 
@@ -2070,6 +2089,10 @@ Where a document is served on any person who is a Maori within the meaning of [T
 <details><summary>Amendment history</summary>
 
 - Section 79A: inserted, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 79A(1)(d): replaced, on 14 November 2018, by [section 56(1)](../2018/50-courts-matters-act-2018.md#DLM7371736) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79A(1)(e): inserted, on 14 November 2018, by [section 56(1)](../2018/50-courts-matters-act-2018.md#DLM7371736) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79A(5) **authorised process server** paragraph (e): amended, on 14 November 2018, by [section 56(2)](../2018/50-courts-matters-act-2018.md#DLM7371736) of the Courts Matters Act 2018 (2018 No 50).
+- Section 79A(5) **authorised process server** paragraph (f): inserted, on 14 November 2018, by [section 56(3)](../2018/50-courts-matters-act-2018.md#DLM7371736) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -2084,7 +2107,7 @@ Where a document is served on any person who is a Maori within the meaning of [T
 - (a) if it may be sent under [section 79A(1)(b) or (c)](#DLM4289162) by being sent, in accordance with either of those paragraphs, to the body corporate or Crown organisation for the attention of an officer or employee of that body or organisation:
 - (b) by an authorised process server delivering the document to an officer or employee of the body corporate or Crown organisation at its head office, principal place of business, or registered office, or bringing it to the officer's notice or the employee's notice if that person refuses to accept it.
 
-(3) If a solicitor has signed a memorandum stating that the solicitor is authorised to accept service of a document on behalf of the recipient, the document may be served on the solicitor in any way authorised by [section 79A](#DLM4289162).
+(3) If a lawyer has signed a memorandum stating that the lawyer is authorised to accept service of a document on behalf of the recipient, the document may be served on the lawyer in any way authorised by [section 79A](#DLM4289162).
 
 (4) In addition to the ways of service authorised by [section 79A](#DLM4289162), an authorised process server may, in the following cases, serve a document by delivering or sending it to, or by leaving it with,—
 
@@ -2095,6 +2118,7 @@ Where a document is served on any person who is a Maori within the meaning of [T
 <details><summary>Amendment history</summary>
 
 - Section 79B: inserted, on 13 February 2012, by [section 10](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557960) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 79B(3): amended, on 14 November 2018, by [section 57](../2018/50-courts-matters-act-2018.md#DLM7371739) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -2276,13 +2300,16 @@ Except as otherwise provided in this Act or the [Sentencing Act 2002](../2002/9-
 - (b) state the date on or before which payment of the fine is to be made:
 - (c) state the times and places at which payment of the fine may be made:
 - (d) inform the defendant of the defendant's rights of appeal:
-- (e) inform the defendant that a Registrar or bailiff may enter into an arrangement with the defendant for an extension of time to pay, whether by instalments or otherwise:
-- (f) inform the defendant that if the fine is not paid within 28 days after the day on which it was imposed, and no order has been made under [section 81(1)(a)](#DLM311883) and no arrangement has been entered into under [section 86](#DLM312217) or [86C](#DLM4289560), the following kinds of enforcement may be taken (which must be explained in general terms):
+- (e) inform the defendant that a Registrar, a bailiff, or the chief executive may enter into an arrangement with the defendant for an extension of time to pay, whether by instalments or otherwise:
+- (f) inform the defendant that if the fine is not paid within 28 days after the day on which it was imposed, and no order has been made under [section 81(1)(a)](#DLM311883) and no arrangement has been entered into under [section 86](#DLM312217), [86C](#DLM4289560), or [86DA](#LMS135064), the following kinds of enforcement may be taken (which must be explained in general terms):
   - (i) a warrant to seize property:
   - (ii) an attachment order:
   - (iii) a deduction notice:
+  - (iiia) the fine may be added to an existing arrangement, an attachment order, or a deduction notice under [section 86DB](#LMS135069):
   - (iv) a driver licence stop order:
-- (g) notify the defendant that, instead of taking the kinds of enforcement action described in paragraph (f), the Registrar may issue a warrant to arrest the defendant and have the defendant brought before a District Court Judge:
+  - (v) a statutory land charge:
+  - (vi) a sale order:
+- (g) notify the defendant that, instead of taking the kinds of enforcement action described in paragraph (f), the Registrar may issue a warrant to arrest the defendant and have the defendant brought before a District Court Judge, Community Magistrate, or Registrar:
 - (h) notify the defendant that any default balance of the defendant will be disclosed to recognised users (within the meaning of [section 92A](#DLM4294431)) who are authorised to receive that information.
 
 (3) Failure to comply with this section does not of itself invalidate any subsequent proceeding.
@@ -2293,12 +2320,19 @@ Except as otherwise provided in this Act or the [Sentencing Act 2002](../2002/9-
 
 - (a) a fine is paid in full; or
 - (b) an order is made under [section 81(1)(a)](#DLM311883) or [83(1)](#DLM311891); or
-- (c) an arrangement is entered into under [section 86](#DLM312217) or [86C](#DLM4289560).
+- (c) an arrangement is entered into under [section 86](#DLM312217), [86C](#DLM4289560), or [86DA](#LMS135064).
 
 <details><summary>Amendment history</summary>
 
 - Section 84: replaced, on 13 February 2012, by [section 16](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558618) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 84(1): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 84(2)(e): amended, on 14 November 2018, by [section 58(1)](../2018/50-courts-matters-act-2018.md#DLM7371740) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(2)(f): amended, on 14 November 2018, by [section 58(2)](../2018/50-courts-matters-act-2018.md#DLM7371740) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(2)(f)(iiia): inserted, on 14 November 2018, by [section 58(3)](../2018/50-courts-matters-act-2018.md#DLM7371740) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(2)(f)(v): inserted, on 14 November 2018, by [section 58(4)](../2018/50-courts-matters-act-2018.md#DLM7371740) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(2)(f)(vi): inserted, on 14 November 2018, by [section 58(4)](../2018/50-courts-matters-act-2018.md#DLM7371740) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(2)(g): amended, on 14 November 2018, by [section 58(5)](../2018/50-courts-matters-act-2018.md#DLM7371740) of the Courts Matters Act 2018 (2018 No 50).
+- Section 84(5)(c): amended, on 14 November 2018, by [section 58(6)](../2018/50-courts-matters-act-2018.md#DLM7371740) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -2329,7 +2363,7 @@ Except as otherwise provided in this Act or the [Sentencing Act 2002](../2002/9-
 
 (4) In any case where any information described in subsection (3) comes from a third party, the information must include details of the source of the information and the date to which the information relates.
 
-(5) In this section and in [sections 86A](#DLM312222), [86C](#DLM4289560), and [86D](#DLM4289561), **representative** means—
+(5) In this section and in [sections 86A](#DLM312222), [86C](#DLM4289560), [86D](#DLM4289561), and [86DA](#LMS135064), **representative** means—
 
 - (a) a person who—
   - (i) enters into the arrangement concerned with the defendant's written or oral consent; and
@@ -2339,6 +2373,7 @@ Except as otherwise provided in this Act or the [Sentencing Act 2002](../2002/9-
 <details><summary>Amendment history</summary>
 
 - Section 86: replaced, on 13 February 2012, by [section 18](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558621) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 86(5): amended, on 14 November 2018, by [section 59](../2018/50-courts-matters-act-2018.md#DLM7371741) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -2349,6 +2384,8 @@ Except as otherwise provided in this Act or the [Sentencing Act 2002](../2002/9-
 (1) A Registrar may determine that an arrangement extending the time to pay a fine, or an attachment order, be varied, suspended, or cancelled if the Registrar has reason to believe that—
 
 - (a) the defendant or, as the case requires, the defendant's representative has, for the purpose of entering into the arrangement, supplied false or misleading information about the financial position of the defendant or, as the case requires, the defendant's representative; or
+- (aa) the defendant’s or his or her representative’s financial position has improved significantly since the arrangement was entered into; or
+- (ab) the defendant or his or her representative entered into the arrangement for the purpose of avoiding interception at a New Zealand airport before departing from New Zealand and the defendant intends to leave New Zealand for an extended period within the next 10 days; or
 - (b) the financial position of the defendant or, as the case requires, the defendant's representative has changed significantly since the date on which the arrangement was entered into; or
 - (c) the defendant has, in connection with the making of the attachment order, supplied false or misleading information about the financial position of the defendant; or
 - (d) the financial position of the defendant has changed significantly since the date on which the attachment order was made.
@@ -2372,7 +2409,11 @@ Except as otherwise provided in this Act or the [Sentencing Act 2002](../2002/9-
 - (a) another fine that is not subject to the attachment order is imposed on the defendant; and
 - (b) the defendant defaults in the payment of the subsequent fine.
 
-(5) If subsection (1)(a) or (b), (2)(b)(ii), or (3)(b)(ii) applies, the Registrar must, before he or she makes a determination in relation to the arrangement,—
+(4A) If, under subsection (1)(a), (aa), or (ab), an arrangement extending the time to pay is cancelled, the cancellation may be made without notice and takes effect immediately.
+
+(4B) If the Registrar, after cancelling an arrangement extending the time to pay under subsection (1)(a), (aa), or (ab), becomes aware (whether as a result of new information or otherwise) that there were no or inadequate grounds for cancelling the arrangement, the Registrar must reinstate the arrangement and it continues in force as if it had not been cancelled.
+
+(5) Unless subsection (4A) applies, if subsection (1)(a), (aa), (ab), or (b), (2)(b)(ii), or (3)(b)(ii) applies, the Registrar must, before he or she makes a determination in relation to the arrangement,—
 
 - (a) notify the defendant or, as the case requires, the defendant's representative—
   - (i) of the proposed determination and the reasons for the proposed determination; and
@@ -2387,26 +2428,36 @@ Except as otherwise provided in this Act or the [Sentencing Act 2002](../2002/9-
 
 (7) In no case may a fine to which a determination relates remain unpaid for more than 5 years after the date on which the determination takes effect.
 
-(8) A determination under this section takes effect on the following dates:
+(8) Unless subsection (4A) applies, a determination under this section takes effect on the following dates:
 
-- (a) where subsection (1)(a) or (b), (2)(b)(ii), or (3)(b)(ii) applies,—
+- (a) where subsection (1)(a), (aa), (ab), or (b), (2)(b)(ii), or (3)(b)(ii) applies,—
   - (i) if the Registrar receives neither a request to make an oral submission nor a written submission within the 10-day period referred to in subsection (5)(a)(iii) or (iv), on the date on which that period expires; or
   - (ii) if after hearing an oral submission in accordance with subsection (5)(a)(iii), or considering a written submission received within the 10-day period referred to in subsection (5)(a)(iv), the Registrar decides to proceed with the proposed determination, on a specified date that the Registrar notifies to the defendant or, as the case requires, the defendant's representative:
 - (b) where subsection (2)(a) or (3)(a) applies, on the date that the Registrar obtains the agreement of the defendant or, as the case requires, the defendant's representative under either of those subsections:
 - (c) where subsection (1)(c) or (d), (2)(b)(i), (3)(b)(i), or (4) applies, on a date specified by the Registrar.
 
-(9) In this section and [sections 86C](#DLM4289560), [86D](#DLM4289561), [87](#DLM312228), and [87AA](#DLM312233), **arrangement extending the time to pay a fine** means an arrangement that—
+(9) In this section and [sections 86C](#DLM4289560), [86D](#DLM4289561), [86DA](#LMS135064), [87](#DLM312228), and [87AA](#DLM312233), **arrangement extending the time to pay a fine** means an arrangement that—
 
 - (a) allows for either or both of the following:
   - (i) a greater time to pay a fine:
   - (ii) payment by instalments; and
 - (b) is entered into by—
   - (i) a Registrar under [section 86](#DLM312217); or
+  - (ia) the chief executive under [section 86DA](#LMS135064);
   - (ii) a bailiff under [section 86C](#DLM4289560) (in which case the arrangement must have come into force in accordance with that section).
 
 <details><summary>Amendment history</summary>
 
 - Section 86A: replaced, on 13 February 2012, by [section 18](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558621) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 86A(1)(aa): inserted, on 14 November 2018, by [section 60(1)](../2018/50-courts-matters-act-2018.md#DLM7371742) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(1)(ab): inserted, on 14 November 2018, by [section 60(1)](../2018/50-courts-matters-act-2018.md#DLM7371742) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(4A): inserted, on 14 November 2018, by [section 60(2)](../2018/50-courts-matters-act-2018.md#DLM7371742) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(4B): inserted, on 14 November 2018, by [section 60(2)](../2018/50-courts-matters-act-2018.md#DLM7371742) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(5): amended, on 14 November 2018, by [section 60(3)](../2018/50-courts-matters-act-2018.md#DLM7371742) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(8): amended, on 14 November 2018, by [section 60(4)](../2018/50-courts-matters-act-2018.md#DLM7371742) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(8)(a): amended, on 14 November 2018, by [section 60(5)](../2018/50-courts-matters-act-2018.md#DLM7371742) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(9): amended, on 14 November 2018, by [section 60(6)](../2018/50-courts-matters-act-2018.md#DLM7371742) of the Courts Matters Act 2018 (2018 No 50).
+- Section 86A(9)(b)(ia): inserted, on 14 November 2018, by [section 60(7)](../2018/50-courts-matters-act-2018.md#DLM7371742) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -2506,6 +2557,109 @@ Except as otherwise provided in this Act or the [Sentencing Act 2002](../2002/9-
 
 </details>
 
+<a id="LMS135064"></a>
+
+#### 86DA Chief executive may approve automated electronic system to arrange extension of time to pay fine or to vary or suspend existing arrangement
+
+(1) If a fine is payable and not subject to an order for immediate payment, the chief executive may enter into an arrangement with a defendant or with his or her representative, or agree to vary or suspend an existing arrangement, to allow for either or both of the following:
+
+- (a) a greater time for payment:
+- (b) payment to be made by instalments.
+
+(2) An arrangement under subsection (1) may not permit a fine to remain unpaid,—
+
+- (a) unless paragraph (b) or (c) applies, for more than 5 years after the date on which the arrangement is entered into:
+- (b) if an existing arrangement is varied, for more than 5 years after the date on which the variation is agreed:
+- (c) if an existing arrangement is suspended, for more than 5 years after the date on which payments resume under the arrangement.
+
+(3) Subject to [section 86DC](#LMS135070), the chief executive may approve an automated electronic system to be administered by the Ministry of Justice to—
+
+- (a) receive and process applications for an arrangement or to vary or suspend an existing arrangement under subsection (1); and
+- (b) enter into or decline to enter into an arrangement, or vary or suspend or decline to vary or suspend an existing arrangement, under subsection (1).
+
+(4) If the chief executive approves an automated electronic system under subsection (3), he or she must also approve procedures for the operation of the system, which must include procedures for,—
+
+- (a) subject to this section, setting the criteria for determining whether an arrangement will be entered into, varied, or suspended; and
+- (b) identifying the information that will be sought from or about a defendant when an application under this section is made (which must be limited to information relevant to the application); and
+- (c) notifying the defendant or his or her representative that he or she may apply to vary or suspend an arrangement if it becomes too onerous or if the defendant’s financial circumstances change; and
+- (d) a review by a person, under [section 86DC(1)(b)](#LMS135070), of any action taken under this section by the system and notifying the defendant or his or her representative about that option.
+
+(5) If an application made under this section is declined, a defendant or his or her representative may apply to a Registrar or a bailiff under [section 86](#DLM312217) or [86C](#DLM4289560) to extend the time to pay the fine.
+
+(6) In this section and [section 86DB](#LMS135069),—
+
+**arrangement** means an arrangement extending the time to pay a fine
+
+**existing arrangement** means an arrangement that was previously entered into under this Part with a Registrar, a bailiff, or the chief executive and under which payments are still being made
+
+**vary** includes adding a further fine to an existing arrangement.
+
+<details><summary>Amendment history</summary>
+
+- Section 86DA: inserted, on 14 November 2018, by [section 61](../2018/50-courts-matters-act-2018.md#DLM7371743) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS135069"></a>
+
+#### 86DB Chief executive may approve automated electronic system to add fine to existing arrangement, attachment order, or deduction notice without notice
+
+(1) The chief executive may, without notice, but subject to subsection (2) and any procedures approved under subsection (4), add the amount of another fine to an existing arrangement, attachment order, or deduction notice if—
+
+- (a) another fine is imposed on the defendant; and
+- (b) the defendant defaults in the payment of the fine and does not enter into an arrangement with a Registrar, a bailiff, or the chief executive to extend the time to pay.
+
+(2) The addition of another fine to an existing arrangement or attachment order under subsection (1) must not have the effect that either of those measures continues to operate for more than 5 years after the date on which the last fine is added, unless the measure is varied or suspended under this Part.
+
+(3) Subject to [section 86DC](#LMS135070), the chief executive may approve an automated electronic system to be administered by the Ministry of Justice to perform the actions described in subsection (1).
+
+(4) If the chief executive approves an automated electronic system under subsection (3), he or she must also approve procedures for the operation of the system, which must include procedures for,—
+
+- (a) if a fine has been added to an existing arrangement, notifying the defendant of the new amount owing under the arrangement and the period over which payments will need to be made; and
+- (b) if a fine has been added to an existing attachment order or deduction notice, making a new order or issuing a new notice to replace the existing order or notice, giving a copy to the defendant, and serving a copy on the defendant’s employer or bank; and
+- (c) notifying the defendant that he or she may apply—
+  - (i) to vary or suspend an arrangement, attachment order, or deduction notice if the payments become too onerous or if his or her financial circumstances change:
+  - (ii) for a review by a person under [section 86DC(1)(b)](#LMS135070) of any action taken under this section by the system.
+
+<details><summary>Amendment history</summary>
+
+- Section 86DB: inserted, on 14 November 2018, by [section 61](../2018/50-courts-matters-act-2018.md#DLM7371743) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS135070"></a>
+
+#### 86DC Approval of automated electronic systems
+
+(1) The chief executive may approve the automated electronic systems described in this Part only if satisfied that—
+
+- (a) each system has the capacity to do any actions required with reasonable reliability; and
+- (b) there is a process available under which a person affected by an action performed by an electronic system can have that action reviewed by a person authorised by the chief executive to review those actions, without undue delay.
+
+(2) A person authorised by the chief executive under subsection (1) to review actions may, on a review of an action, confirm, vary, or cancel the action.
+
+(3) An action confirmed or varied under subsection (2) must, for the purposes of this Part, be treated as an arrangement with the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 86DC: inserted, on 14 November 2018, by [section 61](../2018/50-courts-matters-act-2018.md#DLM7371743) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS135071"></a>
+
+#### 86DD Registrar or chief executive may require bank to cancel automatic payment
+
+(1) When an arrangement to pay a fine is made with a Registrar, a bailiff, or the chief executive under this Part, a Registrar or the chief executive may, at any time, notify a bank from which any payment or payments have been received, including by way of automatic payment, to stop any further payments after a particular date.
+
+(2) If a bank receives advice from a Registrar or the chief executive under subsection (1), it must stop any further payments after the date stated in the notice, whether or not the bank has the permission of the customer or account holder to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 86DD: inserted, on 14 November 2018, by [section 61](../2018/50-courts-matters-act-2018.md#DLM7371743) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 <a id="DLM4289562"></a>
 
 #### 86E Priority of payments received from defendant
@@ -2582,6 +2736,23 @@ The Crown is not liable to any person for any error, omission, or delay in apply
 
 </details>
 
+<a id="LMS135196"></a>
+
+#### 86I Financial assessment if fine is unpaid
+
+(1) This section applies if—
+
+- (a) a fine is unpaid; and
+- (b) the Registrar considers it would be desirable to require the defendant to undertake a financial assessment before deciding what enforcement action to undertake under [section 87](#DLM312228).
+
+(2) The Registrar may order that the defendant be brought before the court to enable the Registrar to undertake a financial assessment of the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Section 86I: inserted, on 14 November 2018, by [section 62](../2018/50-courts-matters-act-2018.md#DLM7371755) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 <a id="DLM312228"></a>
 
 #### 87 Action if fine or instalment not paid or if arrangement or attachment order cancelled
@@ -2599,6 +2770,19 @@ The Crown is not liable to any person for any error, omission, or delay in apply
 - (b) make an attachment order attaching any salary or wages payable or to become payable to the defendant; or
 - (c) issue a deduction notice requiring a bank to deduct the amount due from a sum payable or to become payable to the defendant.
 
+(2A) If this section applies and the total amount of any fine or fines owed by a defendant is $5,000 or more,—
+
+- (a) a charge applies to that amount; and
+- (b) the charge may be registered against land owned by the defendant, in accordance with the [Statutory Land Charges Registration Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/18-statutory-land-charges-registration-act-1928.md) or [sections 117 to 121](../2017/30-land-transfer-act-2017.md#DLM6731269) of the Land Transfer Act 2017, as the case requires, and the provisions of those Acts apply accordingly.
+
+(2B) If a defendant defaults in payment of a fine, the chief executive may make an attachment order attaching any salary or wages payable or becoming payable to the defendant.
+
+(2C) Subject to [section 86DC](#LMS135070), the chief executive may approve an automated electronic system to be administered by the Ministry of Justice to make an attachment order under subsection (2B).
+
+(2D) If the chief executive approves an automated electronic system under subsection (2C), he or she must also approve procedures for the operation of the system, which (where relevant) must be consistent with [sections 103](#DLM312591), [104](#DLM312596), and [105](#DLM312606).
+
+(2E) For each attachment order (if any) made under subsection (2B), the defendant is liable to pay a single fee in the amount set under regulations made under this Act in respect of enforcement action taken under this Act to enforce a fine, except that the fee may be waived if the chief executive is satisfied that the defendant does not have the means to pay the fee.
+
 (3) Enforcement procedures commenced under this section must cease on payment of the unpaid amount of the fine.
 
 (4) If a default is made in the payment of any instalment in respect of a fine that may be paid by instalments, proceedings may be taken as if default had been made in the payment of all instalments that remain unpaid.
@@ -2610,6 +2794,11 @@ The Crown is not liable to any person for any error, omission, or delay in apply
 <details><summary>Amendment history</summary>
 
 - Section 87: replaced, on 13 February 2012, by [section 19](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556274) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87(2A): inserted, on 14 November 2018, by [section 63](../2018/50-courts-matters-act-2018.md#DLM7371757) of the Courts Matters Act 2018 (2018 No 50).
+- Section 87(2B): inserted, on 14 November 2018, by [section 63](../2018/50-courts-matters-act-2018.md#DLM7371757) of the Courts Matters Act 2018 (2018 No 50).
+- Section 87(2C): inserted, on 14 November 2018, by [section 63](../2018/50-courts-matters-act-2018.md#DLM7371757) of the Courts Matters Act 2018 (2018 No 50).
+- Section 87(2D): inserted, on 14 November 2018, by [section 63](../2018/50-courts-matters-act-2018.md#DLM7371757) of the Courts Matters Act 2018 (2018 No 50).
+- Section 87(2E): inserted, on 14 November 2018, by [section 63](../2018/50-courts-matters-act-2018.md#DLM7371757) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -2719,7 +2908,7 @@ the Registrar may require the chief executive of the department for the time bei
 (1) This section applies if—
 
 - (a) a fine is payable by a defendant; and
-- (b) the defendant is, by virtue of an order made under [section 81(1)(a)](#DLM311883) or[83(1)](#DLM311891), an arrangement made under [section 86](#DLM312217) or [86C](#DLM4289560), or a direction given under [section 88AE(1)(h)](#DLM4290130),—
+- (b) the defendant is, by virtue of an order made under [section 81(1)(a)](#DLM311883) or[83(1)](#DLM311891), an arrangement made under [section 86](#DLM312217), [86C](#DLM4289560), or [86DA](#LMS135064), or a direction given under [section 88AE(1)(h)](#DLM4290130),—
   - (i) ordered to pay the fine immediately; or
   - (ii) allowed a greater time for payment; or
   - (iii) allowed to pay by instalments; and
@@ -2757,6 +2946,7 @@ the Registrar may require the chief executive of the department for the time bei
 
 - Section 87B: inserted, on 1 November 1998, by [section 23](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428865) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 87B(1): replaced, on 13 February 2012, by [section 22](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556277) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87B(1)(b): amended, on 14 November 2018, by [section 65](../2018/50-courts-matters-act-2018.md#DLM7371761) of the Courts Matters Act 2018 (2018 No 50).
 - Section 87B(1A): inserted, on 13 February 2012, by [section 22](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556277) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 87B(2)(b): replaced, on 9 October 2006, by [section 15(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 87B(2)(ba): inserted, on 9 October 2006, by [section 15(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372276) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -2923,11 +3113,11 @@ the bank is liable to pay in accordance with [section 208](#DLM314087) a penalty
 
 (1) This section applies if—
 
-- (a) the Registrar has taken enforcement action under [section 87(2)](#DLM312228), but the fine remains unpaid; or
+- (a) the Registrar has taken enforcement action under [section 87(2), (2A), or (2B)](#DLM312228), but the fine remains unpaid; or
 - (b) the Registrar is satisfied that the defendant does not have the means to pay the fine; or
 - (c) the Registrar is satisfied that—
   - (i) reasonable steps have been taken to locate the defendant, but the defendant has not been located and therefore enforcement action would be unlikely to be effective; or
-  - (ii) for any other reason enforcement action would be unlikely to be effective.
+  - (ii) for any other reason (and even though enforcement action has not been taken), enforcement action would be unlikely to be effective.
 
 (2) The Registrar may—
 
@@ -2943,6 +3133,8 @@ the bank is liable to pay in accordance with [section 208](#DLM314087) a penalty
 <details><summary>Amendment history</summary>
 
 - Section 88: replaced, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 88(1)(a): amended, on 14 November 2018, by [section 66(1)](../2018/50-courts-matters-act-2018.md#DLM7371762) of the Courts Matters Act 2018 (2018 No 50).
+- Section 88(1)(c)(ii): amended, on 14 November 2018, by [section 66(2)](../2018/50-courts-matters-act-2018.md#DLM7371762) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -2964,9 +3156,12 @@ the bank is liable to pay in accordance with [section 208](#DLM314087) a penalty
 
 (4) This section does not limit any other provision of this Act.
 
+(5) For the purposes of this Act, a warrant to arrest is issued when a Registrar enters the details of that warrant into a computer system accessible to the Police or a bailiff.
+
 <details><summary>Amendment history</summary>
 
 - Section 88AA: inserted, on 13 February 2012, by [section 25](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556280) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 88AA(5): inserted, on 14 November 2018, by [section 67](../2018/50-courts-matters-act-2018.md#LMS11024) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -3166,7 +3361,7 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 
 #### 89 Rights of representation and appeal
 
-(1) Every defendant attending before a District Court Judge or Community Magistrate pursuant to any provision of [sections 88 to 88AG](#DLM312264) is entitled to be represented by a barrister or solicitor.
+(1) Every defendant attending before a District Court Judge or Community Magistrate pursuant to any provision of [sections 88 to 88AG](#DLM312264) is entitled to be represented by a lawyer.
 
 (2) If a defendant is sentenced to community work, community detention, or home detention under [section 88AE(1)](#DLM4290130) or is imprisoned pursuant to a warrant of commitment issued under that provision, the defendant has a right of appeal under [section 244](../2011/81-criminal-procedure-act-2011.md#DLM3360419) of the Criminal Procedure Act 2011 as if the defendant had been convicted of an offence.
 
@@ -3175,6 +3370,7 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 <details><summary>Amendment history</summary>
 
 - Section 89: replaced, on 30 June 1998, by [section 22(1)](../1998/77-summary-proceedings-amendment-act-no-2-1998.md#DLM427958) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 89(1): amended, on 14 November 2018, by [section 69](../2018/50-courts-matters-act-2018.md#DLM7371764) of the Courts Matters Act 2018 (2018 No 50).
 - Section 89(1): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Section 89(2): replaced, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 - Section 89(3): replaced, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
@@ -3319,14 +3515,15 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
   - (i) credit reporters to report that information to subscribers; and
   - (ii) recognised users other than credit reporters to assess the creditworthiness of query subjects and to protect themselves against the possible subordination of their security interests that might otherwise be required by this Act:
 - (b) authorise credit reporters to disclose fine status responses—
-  - (i) to subscribers to enable them to assess the creditworthiness of query subjects; and
-  - (ii) in particular, to those subscribers who are credit providers to enable them to protect themselves against the possible subordination of their security interests that might otherwise be required by this Act:
+  - (i) to subscribers to enable them to assess the creditworthiness of query subjects:
+  - (ii) to subscribers who are credit providers, to enable them to protect themselves against the possible subordination of their security interests that might otherwise be required by this Act:
 - (c) authorise the chief executive to use identifying particulars received from recognised users to enhance the accuracy and completeness of the fines enforcement records:
 - (d) require the chief executive to monitor the compliance of recognised users and to audit their records for that compliance.
 
 <details><summary>Amendment history</summary>
 
 - Section 92B: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92B(2)(b): replaced, on 14 November 2018, by [section 70](../2018/50-courts-matters-act-2018.md#DLM7371765) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -3439,7 +3636,7 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 
 (1) The chief executive must—
 
-- (a) monitor the compliance of recognised users with [sections 92D](#DLM4294456) and [92F](#DLM4294458), with regulations made under [section 92I](#DLM3912964), and with conditions imposed on recognised users by the chief executive:
+- (a) monitor the compliance of recognised users with [sections 92D](#DLM4294456) and [92F](#DLM4294458), with regulations made under [section 92I](#DLM3912964), and with conditions or restrictions imposed on recognised users by the chief executive:
 - (b) in accordance with regulations made under [section 92I](#DLM3912964), audit the records of recognised users for that compliance.
 
 (2) In performing the chief executive's functions under subsection (1), the chief executive must periodically report to the Privacy Commissioner on the performance of the chief executive's functions under that subsection.
@@ -3452,6 +3649,7 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 <details><summary>Amendment history</summary>
 
 - Section 92H: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92H(1)(a): amended, on 14 November 2018, by [section 71](../2018/50-courts-matters-act-2018.md#DLM7371766) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -3946,9 +4144,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 - (a) the property seized is subject to a lease; and
 - (b) the lessor is not the defendant; and
-- (c) the property is a motor vehicle seized in respect of a traffic fine, and the lessor is neither—
-  - (i) a substitute for the defendant; nor
-  - (ii) a nominee for the defendant or the substitute.
+- (c) in the case of a motor vehicle seized in respect of a traffic fine, the lessor is not a substitute for the defendant or a nominee for the defendant or the substitute.
 
 (2) The lessor may apply to the court, at any time before the Registrar has sold the property, for the release of the property to the lessor as if the defendant or the substitute for the defendant or the nominee for the defendant or the substitute had breached the terms of the lease.
 
@@ -3956,7 +4152,7 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 
 (4) Property that is a motor vehicle may also be released under subsection (3) if it has been seized while impounded under [section 96](../1998/110-land-transport-act-1998.md#DLM435033) or [96A](../1998/110-land-transport-act-1998.md#DLM435045) of the Land Transport Act 1998 even though the 28-day period of impoundment for which the motor vehicle would otherwise be required to be impounded under that Act has not yet expired.
 
-(5) On the release of property under subsection (3) to the lessor, the lease is cancelled.
+(5) On the release of a motor vehicle under subsection (3) to the lessor, the lease is cancelled.
 
 (6) This section is subject to [section 100M](#DLM2603839).
 
@@ -3965,6 +4161,8 @@ Consistent with the purposes stated in [section 97](#DLM312554), a motor vehicle
 <details><summary>Amendment history</summary>
 
 - Section 100H: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100H(1)(c): replaced, on 14 November 2018, by [section 75(2)](../2018/50-courts-matters-act-2018.md#DLM7371771) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100H(5): amended, on 14 November 2018, by [section 75(3)](../2018/50-courts-matters-act-2018.md#DLM7371771) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4118,15 +4316,18 @@ the Registrar must certify that the secured party's security interest is subject
 (1) A person to whom property is released under [section 100L(1)(a)](#DLM2603838) must, on selling the property,—
 
 - (a) account to the Registrar for the proceeds of the sale:
-- (b) pay into court the proceeds of the sale, less—
+- (b) pay into court the proceeds of sale, less—
   - (i) any amount paid under [section 100M](#DLM2603839); and
-  - (ii) the amount of the costs and expenses of, and incidental to, the sale.
+  - (ii) the amount owing under the security agreement relating to the secured property; and
+  - (iii) the amount of costs and expenses of, and incidental to, the sale.
 
-(2) The Registrar must then apply the balance remaining in accordance with [section 100R(1)(c) to (j) and (2)](#DLM2603845), with all necessary modifications.
+(2) The Registrar must then apply the balance remaining in accordance with [section 100R(1)(c) to (j) and (2)](#DLM2603845) or section 100RA(1)(b) to (g), with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 100N: replaced, on 13 February 2012, by [section 32](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558667) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 100N(1)(b): replaced, on 14 November 2018, by [section 79(1)](../2018/50-courts-matters-act-2018.md#DLM7371775) of the Courts Matters Act 2018 (2018 No 50).
+- Section 100N(2): amended, on 14 November 2018, by [section 79(2)](../2018/50-courts-matters-act-2018.md#DLM7371775) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4401,7 +4602,7 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 (1) No proceeding may be commenced against a bailiff for anything done under a warrant for arrest issued under [section 88(4)](#DLM312264) or a computer printout that, under [section 88AA](#DLM4290126), constitutes a warrant for arrest, unless—
 
-- (a) a demand for inspection of the warrant and for a copy of the warrant is made or left at the office of the court by the party intending to bring the proceeding, or by his or her solicitor or agent; and
+- (a) a demand for inspection of the warrant and for a copy of the warrant is made or left at the office of the court by the party intending to bring the proceeding, or by his or her lawyer or agent; and
 - (b) the demand is in writing and is signed by the person making the demand; and
 - (c) the bailiff refuses or neglects to comply with the demand within 6 days after it is made.
 
@@ -4413,6 +4614,7 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 - Sections 102B: inserted, on 1 November 1998, by [section 26](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428868) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 102B(1): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 102B(1)(a): amended, on 14 November 2018, by [section 84](../2018/50-courts-matters-act-2018.md#DLM7371781) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4420,7 +4622,9 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 #### 103 Effect of attachment order
 
-(1) An attachment order under [section 87(2)(b)](#DLM312228) or [section 88AE(1)(a)](#DLM4290130) shall be in a form approved under [section 209A](#DLM4296866) and shall be dealt with and have effect as provided in [sections 104 to 106B](#DLM312596).
+(1) An attachment order under [section 87(2)(b) or (2B)](#DLM312228) or [88AE(1)(a)](#DLM4290130) shall be in a form approved under [section 209A](#DLM4296866) and shall be dealt with and have effect as provided in [sections 104 to 106B](#DLM312596).
+
+(1A) A copy of an attachment order must be served on the defendant.
 
 (2) *\[Repealed\]*
 
@@ -4429,9 +4633,9 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 <details><summary>Amendment history</summary>
 
 - Section 103: replaced, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 103(1): amended, on 13 February 2012, by [section 26](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3556289) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 103(1): amended, on 13 February 2012, by [section 34(a)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557907) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 103(1): amended, on 14 November 2018, by [section 85(1)](../2018/50-courts-matters-act-2018.md#DLM7371782) of the Courts Matters Act 2018 (2018 No 50).
 - Section 103(1): amended, on 13 February 2012, by [section 34(b)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3557907) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 103(1A): inserted, on 14 November 2018, by [section 85(2)](../2018/50-courts-matters-act-2018.md#DLM7371782) of the Courts Matters Act 2018 (2018 No 50).
 - Section 103(2): repealed, on 1 April 1996, by [section 15](../1995/64-summary-proceedings-amendment-act-1995.md#DLM371201) of the Summary Proceedings Amendment Act 1995 (1995 No 64).
 
 </details>
@@ -4514,7 +4718,7 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 - (b) attaches to all salary or wages that become due by the employer to the defendant at any time while the attachment order is in force, whether or not the contract of employment in respect of which the salary or wages so become due existed at the date of the attachment order; and
 - (c) prevails over and has priority to any assignment or charge created by the defendant (whether before or after the making of the attachment order against the defendant), so that the attachment order has the same effect as if no such assignment or charge had been made or created.
 
-(3) Every attachment order applies for a fixed period stated in the order, and must not apply for a period of more than 5 years after the date on which the order is made by the Registrar.
+(3) Every attachment order applies for a fixed period stated in the order, and must not apply for a period of more than 5 years after the date on which the order is made by the Registrar or the chief executive.
 
 (4) Despite subsections (1) and (2), no attachment order is to operate so that, when its effect is considered either alone or with the effect of any item specified in subsection (5), the net amount paid to a defendant for an earnings period is below the protected earnings rate for the earnings period; and, where necessary, the amount to be deducted from the defendant's salary or wages for the earnings period is treated as being reduced or cancelled accordingly.
 
@@ -4537,6 +4741,7 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 <details><summary>Amendment history</summary>
 
 - Section 105: replaced, on 13 February 2012, by [section 36](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558699) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 105(3): amended, on 14 November 2018, by [section 86](../2018/50-courts-matters-act-2018.md#DLM7371783) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -4553,9 +4758,9 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 
 (3) All sums so deducted are hereby deemed to have been paid by the defendant in satisfaction of the defendant's liability to pay the fine.
 
-(4) If the defendant gives notice of resignation, or is given notice of dismissal, from the employment of the employer to whom the attachment order relates, the employer must, within 7 days after receiving or giving the notice, notify the Registrar of the court in which the attachment order was issued of the date of the last day of the defendant's employment.
+(4) If the defendant gives notice of resignation, or is given notice of dismissal, from the employment of the employer to whom the attachment order relates, the employer must, within 7 days after receiving or giving the notice, notify the Registrar of the court in which the attachment order was issued or the chief executive, if the attachment order was made by the chief executive, of the date of the last day of the defendant's employment.
 
-(4A) If the employer to whom the attachment order relates ceases to pay salary or wages to the defendant for a reason other than the defendant's dismissal or resignation from the employment of the employer, the employer must, within 7 days after ceasing to pay the salary or wages, notify the Registrar of the court in which the attachment order was issued of the day on which the salary or wages ceased to be paid.
+(4A) If the employer to whom the attachment order relates ceases to pay salary or wages to the defendant for a reason other than the defendant's dismissal or resignation from the employment of the employer, the employer must, within 7 days after ceasing to pay the salary or wages, notify the Registrar of the court in which the attachment order was issued or the chief executive, if the attachment order was made by the chief executive, of the day on which the salary or wages ceased to be paid.
 
 (5) Where the employer makes default in the payment of any money in satisfaction of any such charge, that money shall become a debt due by the employer to the Crown, and may be recovered by the Crown by action in any court of competent jurisdiction.
 
@@ -4568,7 +4773,9 @@ No Registrar and no bailiff, constable or other officer shall be personally liab
 - Section 106: replaced, on 1 November 1987, by [section 14](../1987/165-summary-proceedings-amendment-act-1987.md#DLM122235) of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 106(1)(b): amended, on 9 October 2006, by [section 23](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372284) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
 - Section 106(4): replaced, on 13 February 2012, by [section 37](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558706) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 106(4): amended, on 14 November 2018, by [section 87](../2018/50-courts-matters-act-2018.md#DLM7371784) of the Courts Matters Act 2018 (2018 No 50).
 - Section 106(4A): inserted, on 13 February 2012, by [section 37](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558706) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 106(4A): amended, on 14 November 2018, by [section 87](../2018/50-courts-matters-act-2018.md#DLM7371784) of the Courts Matters Act 2018 (2018 No 50).
 - Section 106(6): amended, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 
 </details>
@@ -7310,25 +7517,19 @@ No summons, sentence, order, bond, warrant, or other document under this Act, an
 
 - (a) prescribing the forms to be used in respect of any proceedings to which this Act applies:
 - (b) prescribing the court fees to be paid in respect of any proceedings or any processes to which this Act applies:
-- (c) *\[Repealed\]*
-- (ca) prescribing the fees and charges to be paid for the purposes of this Act:
-- (d) *\[Repealed\]*
-- (daa) providing for documents to be sent in electronic form under [section 24(1)(e)](#DLM311378) or [79A(1)(c)](#DLM4289162), including (without limitation) provisions for the retention of records that evidence the fact that, and the date and time when, such documents were sent to electronic addresses:
-- (dab) specifying, for the purposes of [section 79A(1)(d)](#DLM4289162), the kinds of documents that may be served by communicating their contents orally, and prescribing any conditions and restrictions for such communications and the ways in which such communications must be made, including any provisions for the recording of such communications and for the retention, custody, disclosure, use, and destruction of such recordings:
-- (da) prescribing requirements or other matters in relation to the provision of particulars of reminder notices in electronic form under [section 21](#DLM311346), and any matters in relation to the verification or processing of those particulars:
-- (db) regulating the searching of records of 1 or more of the following:
+- (c) prescribing the fees and charges to be paid for the purposes of this Act:
+- (d) providing for documents to be sent in electronic form under [section 24(1)(e)](#DLM311378) or [79A(1)(c)](#DLM4289162), including (without limitation) provisions for the retention of records that evidence the fact that, and the date and time when, such documents were sent to electronic addresses:
+- (e) specifying, for the purposes of [section 79A(1)(d)](#DLM4289162), the kinds of documents that may be served by communicating their contents orally, and prescribing any conditions and restrictions for such communications and the ways in which such communications must be made, including any provisions for the recording of such communications and for the retention, custody, disclosure, use, and destruction of such recordings:
+- (f) prescribing, for the purposes of [sections 24(1)(f)](#DLM311378) and [79A(1)(e)](#DLM4289162), a means by which documents may be served:
+- (g) prescribing requirements or other matters in relation to the provision of particulars of reminder notices in electronic form under [section 21](#DLM311346), and any matters in relation to the verification or processing of those particulars:
+- (h) regulating the searching of records of 1 or more of the following:
   - (i) particulars of reminder notices provided under [section 21](#DLM311346):
   - (ii) the results of any verification processes undertaken under [section 21](#DLM311346):
   - (iii) reminder notices deemed to have been filed and orders deemed to have been made under [section 21](#DLM311346):
   - (iv) notices of hearings filed under [section 21](#DLM311346):
   - (v) applications filed under [section 78B](#DLM311858):
-  - (vi) any related matter:
-- (e) *\[Repealed\]*
-- (ea) prescribing the factors to be taken into account in deciding, for the purposes of [Part 3](#DLM311863), whether or not a defendant has or has had sufficient means to pay a sum adjudged to be paid by a conviction:
-- (eb) *\[Repealed\]*
-- (ec) *\[Repealed\]*
-- (ed) *\[Repealed\]*
-- (f) providing for any other matters in respect of which regulations are contemplated under this Act.
+  - (vi) any matter related to the items in subparagraphs (i) to (v):
+- (i) providing for any other matters in respect of which rules or regulations are contemplated under this Act.
 
 (3) *\[Repealed\]*
 
@@ -7337,19 +7538,7 @@ No summons, sentence, order, bond, warrant, or other document under this Act, an
 <details><summary>Amendment history</summary>
 
 - Section 212(1): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 212(2)(b): amended, on 9 October 2006, by [section 30(1)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372292) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 212(2)(c): repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 212(2)(ca): inserted, on 23 July 2011, by [section 45(1)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558710) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 212(2)(d): repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 212(2)(daa): inserted, on 23 July 2011, by [section 45(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558710) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 212(2)(dab): inserted, on 23 July 2011, by [section 45(2)](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558710) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
-- Section 212(2)(da): inserted, on 9 October 2006, by [section 30(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372292) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 212(2)(db): inserted, on 9 October 2006, by [section 30(2)](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372292) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 212(2)(e): repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 212(2)(ea): inserted, on 23 November 1973, by section 25 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Section 212(2)(eb): repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 212(2)(ec): repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
-- Section 212(2)(ed): repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
+- Section 212(2): replaced, on 14 November 2018, by [section 88](../2018/50-courts-matters-act-2018.md#DLM7371785) of the Courts Matters Act 2018 (2018 No 50).
 - Section 212(3): repealed, on 19 December 1989, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md) of the Regulations (Disallowance) Act 1989 (1989 No 143).
 
 </details>
@@ -7378,7 +7567,7 @@ No summons, sentence, order, bond, warrant, or other document under this Act, an
 
 *\[Repealed\]*
 
-<a id="DLM314307"></a>
+<a id="LMS135258"></a>
 
 ## Schedule 1 Indictable offences triable summarily by District Court Judges
 
@@ -7389,6 +7578,30 @@ No summons, sentence, order, bond, warrant, or other document under this Act, an
 - Schedule 1: repealed, on 1 July 2013, by [section 7(2)](../2011/94-summary-proceedings-amendment-act-no-2-2011.md#DLM4059018) of the Summary Proceedings Amendment Act (No 2) 2011 (2011 No 94).
 
 </details>
+
+<a id="LMS136062"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2A](#LMS134882)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 14 November 2018, by [section 89](../2018/50-courts-matters-act-2018.md#DLM7371786) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS136061"></a>
+
+## Part 1 Provision relating to Part 3 of Courts Matters Act 2018
+
+The provisions of [Part 3](#DLM311863) of the principal Act (as amended by [Part 3](../2018/50-courts-matters-act-2018.md#DLM7371703) of the Courts Matters Act 2018) apply in respect of—
+
+- (a) any fine or amount owing, whether imposed or arising before, on, or after the commencement of this schedule:
+- (b) any arrangement to extend the time to pay a fine, whether entered before, on, or after the commencement of this schedule:
+- (c) any attachment order imposed, whether before, on, or after the commencement of this schedule:
+- (d) any deduction order issued, whether before, on, or after the commencement of this schedule:
+- (e) any payment made by a bank or any other financial institution under an attachment order, a deduction order, or any voluntary payment arrangement entered into under [section 86](#DLM312217) or [86C](#DLM4289560), whether the payment is made before, on, or after the commencement of this schedule.
 
 <a id="DLM314528"></a>
 
@@ -7531,6 +7744,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Courts Matters Act 2018 (2018 No 50): [Part 3](../2018/50-courts-matters-act-2018.md#DLM7371703) (except for sections 64, 68, 72, 73, 74, 75(1), 76 to 78, and 80 to 83)
+
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Food Safety Law Reform Act 2018 (2018 No 3): [section 253](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md)
@@ -7666,8 +7881,6 @@ Misuse of Drugs Amendment Act 2005 (2005 No 81): [section 23](../2005/81-misuse-
 Citizenship Amendment Act 2005 (2005 No 43): [section 16](../2005/43-citizenship-amendment-act-2005.md#DLM346765)
 
 Crimes Amendment Act 2005 (2005 No 41): [section 10](../2005/41-crimes-amendment-act-2005.md#DLM346419)
-
-Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795)
 
 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2): [section 46](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333759)
 
@@ -7855,8 +8068,6 @@ Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191)
 
 Criminal Justice Act 1985 (1985 No 120): [section 150(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
-Summary Proceedings Amendment Act 1985 (1985 No 51)
-
 Arms Act 1983 (1983 No 44): [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
 
 Crimes Amendment Act (No 2) 1982 (1982 No 157): section 5
@@ -7870,8 +8081,6 @@ Summary Offences Act 1981 (1981 No 113): [section 48(2)](../1981/113-summary-off
 Credit Contracts Act 1981 (1981 No 27): section 48(1)(i)
 
 Transport Amendment Act 1980 (1980 No 96): sections 15–18
-
-Summary Proceedings Amendment Act 1980 (1980 No 84)
 
 Summary Proceedings Amendment Act 1979 (1979 No 126)
 
@@ -7903,8 +8112,6 @@ Trustee Companies Management Act 1975 (1975 No 25): [section 20(3)](https://gith
 
 Cornish Companies Management Act 1974 (1974 No 27): section 22(3)
 
-Summary Proceedings Amendment Act 1973 (1973 No 117)
-
 Fire Services Act 1972 (1972 No 119): section 100(1)
 
 Summary Proceedings Amendment Act 1969 (1969 No 43)
@@ -7912,8 +8119,6 @@ Summary Proceedings Amendment Act 1969 (1969 No 43)
 Criminal Justice Amendment Act 1969 (1969 No 17): section 3
 
 Mental Health Act 1969 (1969 No 16): section 129(4)
-
-Summary Proceedings Amendment Act 1968 (1968 No 108)
 
 Costs in Criminal Cases Act 1967 (1967 No 129): [section 14(2)](../1967/129-costs-in-criminal-cases-act-1967.md#DLM385070)
 
