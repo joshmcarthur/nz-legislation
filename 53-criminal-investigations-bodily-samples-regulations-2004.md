@@ -10,9 +10,9 @@ gazetted: "2004-03-18"
 
 # Criminal Investigations (Bodily Samples) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 14 November 2018
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Justice.
 
-Pursuant to [section 80](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369866) of the Criminal Investigations (Bodily Samples) Act 1995, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 80](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM369866) of the [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -782,9 +782,9 @@ Your bodily sample, every record of the analysis of the sample, all information 
 
 ###### Can a court vary this order?
 
-You may apply to the District Court to have the date or place, or date and place, specified in this order varied by a District Court Judge. However, you may not apply to vary a date or place, or date and place, that has been varied by agreement between you and the Police.
+You may apply to the District Court or the High Court to have the date or place, or date and place, specified in this order varied by a District Court Judge or a High Court Judge. However, you may not apply to vary a date or place, or date and place, that has been varied by agreement between you and the Police.
 
-If you want to apply for this order to be varied by a District Court Judge, talk to your lawyer.
+If you want to apply for this order to be varied by a District Court Judge or High Court Judge, talk to your lawyer.
 
 Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
 
@@ -792,6 +792,8 @@ Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 3: amended, on 14 November 2018, by [section 119(2)](../../../act/public/2018/50-courts-matters-act-2018.md#LMS45966) of the Courts Matters Act 2018 (2018 No 50).
+- Schedule form 3: amended, on 14 November 2018, by [section 119(3)](../../../act/public/2018/50-courts-matters-act-2018.md#LMS45966) of the Courts Matters Act 2018 (2018 No 50).
 - Schedule form 3: amended, on 4 February 2016, by [regulation 6](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671009) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 3: amended, on 5 December 2011, by [regulation 4](../2011/314-criminal-investigations-bodily-samples-amendment-regulations-2011.md#DLM3983305) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2011 (SR 2011/314).
 - Schedule form 3: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
@@ -2876,6 +2878,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): [section 119](../../../act/public/2018/50-courts-matters-act-2018.md#LMS45966)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
