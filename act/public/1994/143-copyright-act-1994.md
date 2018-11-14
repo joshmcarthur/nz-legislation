@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 15 December 1994
 
@@ -7519,7 +7519,7 @@ The Tribunal constituted by section 30 of the Copyright Act 1962 and known as th
 
 #### 206 Membership of Tribunal
 
-(1) The Tribunal consists of a chairperson and at least 2, but not more than 5, other persons.
+(1) The Tribunal consists of a chairperson and at least 2 other persons.
 
 (2) The chairperson of the Tribunal—
 
@@ -7530,13 +7530,17 @@ The Tribunal constituted by section 30 of the Copyright Act 1962 and known as th
 
 (4) No person shall be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by virtue merely of his or her appointment to the Tribunal.
 
+(5) For the purposes of this Part, except for the reference in subsection (3), a reference to a **member** or **members** includes the chairperson.
+
 1962 No 33 s 30(1), (2), (7)
 
 <details><summary>Amendment history</summary>
 
 - Section 206(1): replaced, on 26 March 2015, by [section 4(1)](../2015/11-copyright-amendment-act-2015.md#DLM6402508) of the Copyright Amendment Act 2015 (2015 No 11).
+- Section 206(1): amended, on 14 November 2018, by [section 8(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374143) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 206(2)(a): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 206(3): amended, on 26 March 2015, by [section 4(2)](../2015/11-copyright-amendment-act-2015.md#DLM6402508) of the Copyright Amendment Act 2015 (2015 No 11).
+- Section 206(5): inserted, on 14 November 2018, by [section 8(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374143) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -7548,14 +7552,31 @@ The Tribunal constituted by section 30 of the Copyright Act 1962 and known as th
 
 (2) Any member of the Tribunal may hold that office concurrently with any other office held by him or her and may from time to time be reappointed.
 
-(3) Where the term for which a member was appointed expires, that member, unless sooner vacating or removed from office under [section 208](#DLM346877), shall continue to hold office, by virtue of the appointment for the term that has expired, until—
+(3) A member of the Tribunal continues in office despite the expiry of his or her term of office until—
 
-- (a) that member is reappointed; or
-- (b) a successor to that member is appointed.
+- (a) the member is reappointed; or
+- (b) the member’s successor is appointed; or
+- (c) the member is notified that a replacement member will not be appointed; or
+- (d) the member vacates or is removed from office.
+
+(3A) A member who continues in office for any period under subsection (3), unless he or she was removed from office, may act as a member during that period for the purpose of—
+
+- (a) completing any proceedings partly or wholly heard by the Tribunal before the expiry of his or her term of office:
+- (b) hearing any other proceedings.
+
+(3B) A member who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
 
 (4) The powers of the Tribunal shall not be affected by any vacancy in its membership.
 
 1962 No 33 s 30(3)–(6)
+
+<details><summary>Amendment history</summary>
+
+- Section 207(3): replaced, on 14 November 2018, by [section 9](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374146) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 207(3A): inserted, on 14 November 2018, by [section 9](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374146) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 207(3B): inserted, on 14 November 2018, by [section 9](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374146) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM346877"></a>
 
@@ -7577,22 +7598,21 @@ The Tribunal constituted by section 30 of the Copyright Act 1962 and known as th
 
 <a id="DLM346878"></a>
 
-#### 209 Deputies of members
+#### 209 Appointment of temporary acting chairperson or members
 
-(1) Where any member of the Tribunal—
+(1) If the chairperson or a member of the Tribunal becomes incapable of acting by reason of illness, absence, or other sufficient cause, or if the chairperson or a member considers it is not proper or not desirable that he or she should adjudicate on a specified matter, the Governor-General, on the recommendation of the Minister, made, in the case of an acting chairperson, after consultation with the Minister of Justice, may appoint a suitable person as the acting chairperson or an acting member for the period or purpose stated in the appointment.
 
-- (a) becomes incapable of acting by reason of illness, absence, or other sufficient cause; or
-- (b) deems it not proper or desirable that he or she should act in any particular proceedings,—
+(2) No person may be appointed as the acting chairperson or an acting member unless he or she is eligible for appointment to the relevant position.
 
-the Governor-General, on the recommendation of the Minister, may appoint a person to act as the deputy of the member for the period or purpose stated in the appointment.
+(3) The acting chairperson or acting member is, while acting in the position, to be treated as the chairperson or a member of the Tribunal.
 
-(2) No person shall be appointed as a deputy of the chairperson unless he or she is eligible for appointment as chairperson.
+(4) No appointment of an acting chairperson or acting member, no act done by an acting chairperson or acting member, and no act done by the Tribunal may be questioned in any proceedings on the ground that the occasion for the appointment had not arisen or had ceased.
 
-(3) Any deputy shall, while acting as such, be deemed to be a member of the Tribunal, and the deputy of the chairperson shall have all the powers of the chairperson.
+<details><summary>Amendment history</summary>
 
-(4) No appointment of a deputy, and no acts done by a deputy as such, and no acts done by the Tribunal while any deputy is acting as such, shall in any proceedings be questioned on the ground that the occasion for the appointment had not arisen or had ceased.
+- Section 209: replaced, on 14 November 2018, by [section 10](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374147) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
-1962 No 33 s 33
+</details>
 
 <a id="DLM346879"></a>
 
@@ -7614,6 +7634,23 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 1962 No 33 s 37
 
+<a id="LMS135896"></a>
+
+#### 211A Orderly and efficient operation
+
+(1) The chairperson of the Tribunal is responsible for making such arrangements as are practicable to ensure that he or she and each member performs his or her functions—
+
+- (a) in an orderly and efficient manner; and
+- (b) in a way that achieves the purposes of this Act.
+
+(2) The Ministry of Justice must provide the resources and administrative support necessary to enable the Tribunal to perform its functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 211A: inserted, on 14 November 2018, by [section 12](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374151) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM346882"></a>
 
 #### 212 Parties to proceedings
@@ -7631,7 +7668,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 <a id="DLM346883"></a>
 
-#### 213 Sittings of Tribunal
+#### 213 Hearing
 
 (1) The Tribunal shall fix a time and place for the hearing of proceedings and shall cause notice to be given to the parties of the time and place so fixed.
 
@@ -7647,12 +7684,22 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (7) Any sitting of the Tribunal may be adjourned from time to time and from place to place.
 
+(8) Despite anything in this Act to the contrary and except as provided in [section 122L](#DLM3976093), the Tribunal may determine a proceeding on the papers if the Tribunal considers it appropriate.
+
+(9) Before doing so, the Tribunal must give the parties a reasonable opportunity to comment on whether the proceeding should be dealt with in that manner.
+
+(10) The hearing of a matter or any part of it may be conducted by telephone, audiovisual link, or other remote access facility if the chairperson or the Tribunal considers it appropriate and the necessary facilities are available.
+
 1962 No 33 s 43(1)–(4)
 
 <details><summary>Amendment history</summary>
 
+- Section 213 heading: replaced, on 14 November 2018, by [section 13(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374153) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 213(2): amended, on 1 September 2011, by [section 9](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM3663208) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
 - Section 213(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 213(8): inserted, on 14 November 2018, by [section 13(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374153) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 213(9): inserted, on 14 November 2018, by [section 13(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374153) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 213(10): inserted, on 14 November 2018, by [section 13(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374153) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -7666,11 +7713,43 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (3) The decision of the majority of members shall be the decision of the Tribunal.
 
+(3A) If the members are equally divided in opinion, the decision of the chairperson is the decision of the Tribunal.
+
 (4) Every decision of the Tribunal shall be in writing and shall state the reasons for the decision.
 
-(5) Except as otherwise provided in this Part, the Tribunal shall determine its own procedure.
+(5) The Tribunal may regulate its procedures as it sees fit, subject to this Act, any regulations made under it, and any practice notes issued under [section 224A](#LMS135927).
 
 1962 No 33 s 43(5)–(8)
+
+<details><summary>Amendment history</summary>
+
+- Section 214(3A): inserted, on 14 November 2018, by [section 14(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374154) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 214(5): replaced, on 14 November 2018, by [section 14(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374154) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS135905"></a>
+
+#### 214A Tribunal may strike out, determine, or adjourn proceeding
+
+(1) The Tribunal may strike out, in whole or in part, a proceeding if satisfied that it—
+
+- (a) discloses no reasonable cause of action; or
+- (b) is likely to cause prejudice or delay; or
+- (c) is frivolous or vexatious; or
+- (d) is otherwise an abuse of process.
+
+(2) If a party is neither present nor represented at the hearing of a proceeding, the Tribunal may,—
+
+- (a) if the party is required to be present, strike out the proceeding; or
+- (b) determine the proceeding in the absence of the party; or
+- (c) adjourn the hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 214A: inserted, on 14 November 2018, by [section 15](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374155) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM346885"></a>
 
@@ -7716,7 +7795,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (1) A witness summons may be served—
 
-- (a) by delivering it personally to the person summoned; or
+- (a) by delivering the summons personally to the person summoned, or if he or she refuses to accept it, by bringing it to his or her attention; or
 - (b) by sending it to the person summoned, at that person’s usual place of residence, by a service that records delivery; or
 - (c) by emailing it to the person summoned at an email address that is used by that person.
 
@@ -7733,6 +7812,7 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 <details><summary>Amendment history</summary>
 
+- Section 217(1)(a): replaced, on 14 November 2018, by [section 16](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374157) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 217(1)(b): replaced, on 16 December 2017, by [section 57(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962200) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 217(1)(c): inserted, on 16 December 2017, by [section 57(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962200) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 217(2)(b): amended, on 16 December 2017, by [section 57(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962200) of the Electronic Interactions Reform Act 2017 (2017 No 50).
@@ -7774,12 +7854,15 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (2) Counsel and agents appearing before the Tribunal shall have the same privileges and immunities as counsel have in proceedings in the District Court.
 
+(3) The Tribunal, the chairperson, and the members are not personally liable for any act done or omitted to be done by the Tribunal, the chairperson, or any member in good faith in the performance or exercise, or intended performance or exercise, of their functions, duties, or powers under this Act.
+
 1993 No 82 [s 112](../1993/82-human-rights-act-1993.md#DLM305424)
 
 <details><summary>Amendment history</summary>
 
 - Section 219(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 219(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 219(3): inserted, on 14 November 2018, by [section 17](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374158) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -7811,15 +7894,17 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 
 (1) Every person commits an offence and is liable on conviction to a fine not exceeding $1,000 who—
 
-- (a) assaults, threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
+- (a) threatens, intimidates, or intentionally insults the Tribunal or any member of it, a special adviser to the Tribunal, a witness before the Tribunal, or an officer of the Tribunal during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
 - (b) intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
 - (c) intentionally and without lawful excuse disobeys an order or direction of a member of the Tribunal in the course of any proceedings before the Tribunal.
 
-(2) A member of the Tribunal may order the exclusion from a sitting of the Tribunal of any person whose behaviour, in that member's opinion, constitutes an offence against subsection (1), whether or not such person is charged with the offence; and any constable may take such steps as are reasonably necessary to enforce such an exclusion.
+(2) A member of the Tribunal may order the exclusion from a sitting of the Tribunal of any person whose behaviour, in that member's opinion, constitutes an offence against subsection (1), whether or not such person is charged with the offence; and any constable or any officer of the Tribunal may take such steps as are reasonably necessary to enforce such an exclusion.
 
 <details><summary>Amendment history</summary>
 
 - Section 221(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 221(1)(a): amended, on 14 November 2018, by [section 18(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374159) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 221(2): amended, on 14 November 2018, by [section 18(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374159) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 221(2): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -7883,6 +7968,28 @@ The Tribunal shall have such functions as are conferred on it by this Act or any
 (2) Every appeal under this section shall be dealt with in accordance with rules of court.
 
 1993 No 94 [s 58](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313818)
+
+### Practice notes, procedural information, and publication of decisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 November 2018, by [section 19](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374160) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
+<a id="LMS135927"></a>
+
+#### 224A Practice notes
+
+(1) The chairperson of the Tribunal may issue practice notes for any type of proceedings dealt with by the Tribunal as he or she thinks fit.
+
+(2) The practice notes must not be inconsistent with this Act or any regulations made under it, and are for the guidance of other members of the Tribunal, officers of the Tribunal, and parties before the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 224A: inserted, on 14 November 2018, by [section 19](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374160) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM346896"></a>
 
@@ -8394,6 +8501,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - (p) regulating the making, importation, sale, hire, or use of decoding equipment:
 - (q) prescribing offences in respect of the contravention of or non-compliance with any provision of any regulations made under paragraph (p), and prescribing fines, not exceeding $5,000, that may, on conviction, be imposed in respect of any such offences:
+- (qa) prescribing fees in relation to licensing scheme disputes before the Tribunal:
 - (r) providing for such matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
 1962 No 33 ss 29(4), (5), 66
@@ -8412,6 +8520,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - Section 234(i): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 234(m): substituted, on 16 September 2011, by [section 14](../2011/72-copyright-amendment-act-2011.md#DLM3987502) of the Copyright Amendment Act 2011 (2011 No 72).
 - Section 234(q): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 234(qa): inserted, on 14 November 2018, by [section 21](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374167) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -9331,6 +9440,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 2](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374138)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
