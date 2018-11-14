@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2018
+**Version as at:** 14 November 2018
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -8317,6 +8317,7 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
 - (a) prescribing rules for the conduct of reviews:
 - (b) prescribing rules for the lodging of notices in the District Court relating to appeals:
 - (c) prescribing the form of a notice of appeal:
+- (ca) prescribing a fee that must accompany a notice of appeal:
 - (d) defining specified registry for the purposes of sending or filing notices of appeal:
 - (e) prescribing rules for the conduct of appeals:
 - (f) prescribing a scale of costs for the purposes of [section 148](#DLM101840).
@@ -8326,6 +8327,7 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
 <details><summary>Amendment history</summary>
 
 - Section 328(b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 328(ca): inserted, on 14 November 2018, by [section 4](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374137) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -13644,6 +13646,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 4](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374137)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
