@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 14 November 2018
 
 **Assent:** 3 June 2005
 
@@ -710,9 +710,15 @@ In [sections 22](#DLM351449) and [28](#DLM351457), **sending date**, in relation
 
 (3) If the person is deceased, the notice or other document may be served on or given to the person’s personal representatives.
 
-(4) A notice or other document sent to a person by post must, unless the contrary is shown, be treated as having been delivered to the person on the seventh day after the day on which it was posted; and in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
+(4) A notice or other document sent to a person by post must, unless the contrary is shown, be treated as having been served 5 working days after it was posted; and in proving the delivery it is sufficient to prove that the letter was properly addressed and posted.
 
 (5) Despite anything in subsections (1) to (4), a Tribunal may in any circumstances make an order directing the manner in which a notice or other document is to be served or given, or dispensing with the service or giving of the notice or document.
+
+<details><summary>Amendment history</summary>
+
+- Section 27(4): amended, on 14 November 2018, by [section 173](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374453) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 ### Procedure for making and determination of victims’ claims
 
@@ -1024,7 +1030,7 @@ For the purposes of dealing with the matters before it, a Tribunal has the power
 
 (2) Every person who commits an offence against subsection (1) is liable on conviction,—
 
-- (a) in the case of an individual, to a fine not exceeding $1,000:
+- (a) in the case of an individual, to a fine not exceeding $3,000:
 - (b) in the case of a body corporate, to a fine not exceeding $5,000.
 
 1997 No 92 [s 41](../1997/92-harassment-act-1997.md#DLM417792)
@@ -1032,6 +1038,7 @@ For the purposes of dealing with the matters before it, a Tribunal has the power
 <details><summary>Amendment history</summary>
 
 - Section 43(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 43(2)(a): amended, on 14 November 2018, by [section 174](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374454) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
 
@@ -1055,7 +1062,13 @@ For the purposes of dealing with the matters before it, a Tribunal has the power
 
 #### 45 Other aspects of procedure
 
-Subject to [sections 28 to 44](#DLM351457), [46](#DLM351477), [59](#DLM351497), and [60](#DLM351498), the Tribunal may regulate the procedure for determining victims’ claims in any manner it thinks fit.
+Subject to [sections 28 to 44](#DLM351457), [46](#DLM351477), [59](#DLM351497), and [60](#DLM351498), and any practice notes issued under [section 60A](#LMS137494), the Tribunal may regulate the procedure for determining victims’ claims in any manner it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 45: amended, on 14 November 2018, by [section 175](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374455) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM351477"></a>
 
@@ -1291,6 +1304,21 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 (4) The function of a Tribunal is to determine, in accordance with this subpart, victims’ claims filed under this subpart.
 
+<a id="LMS137488"></a>
+
+#### 58A Orderly and efficient operation
+
+A Tribunal is responsible for making any arrangements that are practicable to ensure that he or she performs his or her functions—
+
+- (a) in an orderly and efficient manner; and
+- (b) in a way that achieves the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 58A: inserted, on 14 November 2018, by [section 176](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374456) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
+
 <a id="DLM351497"></a>
 
 #### 59 Evidence
@@ -1308,6 +1336,20 @@ A Tribunal may receive as evidence any statement, document, information, or matt
 - (c) the Secretary.
 
 (2) This section does not limit a Tribunal’s duty under [section 46](#DLM351477) to record in a single written order its determination of a group of victims’ claims filed under [section 28](#DLM351457).
+
+<a id="LMS137494"></a>
+
+#### 60A Practice notes
+
+(1) The Chief District Court Judge may issue practice notes as he or she thinks fit.
+
+(2) The practice notes must not be inconsistent with this Act or any regulations made under it and are for the guidance of the Tribunals, officers of Tribunals, and parties before Tribunals.
+
+<details><summary>Amendment history</summary>
+
+- Section 60A: inserted, on 14 November 2018, by [section 177](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374458) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+
+</details>
 
 <a id="DLM351499"></a>
 
@@ -1685,6 +1727,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 14](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374450)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
