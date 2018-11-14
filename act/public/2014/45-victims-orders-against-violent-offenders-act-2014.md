@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Victims' Orders Against Violent Offenders Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/45/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/45/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 30 June 2014
 
@@ -425,6 +425,93 @@ If, pursuant to [section 19](#DLM5956620), the offender notifies the court that 
 - (a) imprisonment for a term not exceeding 2 years; or
 - (b) a fine not exceeding $5,000.
 
+### Power to clear court and restrict publication of proceedings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 November 2018, by [section 167](../2018/50-courts-matters-act-2018.md#DLM7371892) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS135832"></a>
+
+#### 24A Power to clear court and restrict publication of proceedings
+
+(1) If, in any proceedings under this Act, the court is of the opinion that it is desirable to do so, after having regard to the interests of any person (including, without limitation, the privacy of the applicant) and to the public interest, the court may make 1 or more of the following orders:
+
+- (a) an order forbidding publication of any report or account of the whole or any part of—
+  - (i) the evidence adduced:
+  - (ii) the submissions made:
+- (b) an order forbidding the publication of—
+  - (i) the name of any person, or any name or particulars likely to lead to the identification of that person:
+  - (ii) the affairs of any person:
+- (c) an order excluding all or any persons other than the parties to the proceedings, any lawyer engaged in the proceedings, and any officer of the court from the whole or any part of the proceedings.
+
+(2) The court may make an order under this section on its own motion or on the application of any party to the proceedings.
+
+(3) Every application to the court for an order under this section may be heard in open court or in chambers.
+
+(4) An order made under subsection (1)(a) or (b)—
+
+- (a) may be made for a limited period or permanently; and
+- (b) if it is made for a limited period, may be renewed for a further period or periods by the court under [section 24B](#LMS135833); and
+- (c) if it is made permanently, may be reviewed by the court at any time under [section 24B](#LMS135833).
+
+(5) Nothing in this section limits or restricts any other power of the court—
+
+- (a) to prohibit or restrict the publication of reports or particulars relating to proceedings; or
+- (b) to hear proceedings in private or to exclude any person from the court.
+
+1997 No 92 [s 39](../1997/92-harassment-act-1997.md#DLM417790)
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 14 November 2018, by [section 167](../2018/50-courts-matters-act-2018.md#DLM7371892) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS135833"></a>
+
+#### 24B Application for renewal or review of order made under section 24A
+
+(1) If the court makes an order under [section 24A(1)(a) or (b)](#LMS135832), any person may at any time apply to the court—
+
+- (a) for a renewal of the order, if the order was made for a limited time:
+- (b) for a review of the order, if the order was made permanently.
+
+(2) An application may be made under subsection (1) by any person who was a party to the proceedings in which the order was made or by any other person.
+
+(3) After considering an application under this section, the court may renew, revoke, vary, or continue the order as it thinks fit.
+
+1997 No 92 [s 40](../1997/92-harassment-act-1997.md#DLM417791)
+
+<details><summary>Amendment history</summary>
+
+- Section 24B: inserted, on 14 November 2018, by [section 167](../2018/50-courts-matters-act-2018.md#DLM7371892) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS135834"></a>
+
+#### 24C Contravention of orders made under section 24A
+
+(1) A person commits an offence if the person breaches any order made under [section 24A(1)(a) or (b)](#LMS135832) or evades or attempts to evade any such order.
+
+(2) A person who commits an offence against subsection (1) is liable on conviction,—
+
+- (a) in the case of an individual, to a fine not exceeding $1,000:
+- (b) in the case of a body corporate, to a fine not exceeding $5,000.
+
+(3) The breach of any order made under [section 24A(1)(c)](#LMS135832), or any evasion or attempted evasion of it, may be dealt with as contempt of court.
+
+1997 No 92 [s 41](../1997/92-harassment-act-1997.md#DLM417792)
+
+<details><summary>Amendment history</summary>
+
+- Section 24C: inserted, on 14 November 2018, by [section 167](../2018/50-courts-matters-act-2018.md#DLM7371892) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 ### Miscellaneous matters
 
 <a id="DLM5956625"></a>
@@ -540,5 +627,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 13](../2018/50-courts-matters-act-2018.md#DLM7371889)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
