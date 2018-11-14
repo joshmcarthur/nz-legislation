@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Courts Security Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 14 November 2018
 
 **Assent:** 14 October 1999
 
@@ -25,8 +25,17 @@ This Act is administered by the Ministry of Justice.
 
 An Act to provide for—
 
-- (a) the security of courts; and
-- (b) the safety of the public and others who access and use the courts
+- (a) the security of courts and tribunals; and
+- (b) the safety of the public and others who access and use courts and tribunals; and
+- (c) **the promotion of the orderly operation of courts and tribunals**
+
+<details><summary>Amendment history</summary>
+
+- Long Title paragraph (a): amended, on 14 November 2018, by [section 4(1)](../2018/50-courts-matters-act-2018.md#DLM7371541) of the Courts Matters Act 2018 (2018 No 50).
+- Long Title paragraph (b): amended, on 14 November 2018, by [section 4(2)](../2018/50-courts-matters-act-2018.md#DLM7371541) of the Courts Matters Act 2018 (2018 No 50).
+- Long Title paragraph (c): inserted, on 14 November 2018, by [section 4(3)](../2018/50-courts-matters-act-2018.md#DLM7371541) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM43068"></a>
 
@@ -71,24 +80,8 @@ In this Act, unless the context otherwise requires,—
 
 **Judge** means—
 
-- (a) the Chief Justice of New Zealand:
-- (aa) any other Judge of the Supreme Court:
-- (b) the President of the Court of Appeal:
-- (c) any other Judge of the Court of Appeal:
-- (d) any other Judge of the High Court:
-- (e) the Chief District Court Judge:
-- (f) the Principal Family Court Judge:
-- (g) the Principal Youth Court Judge:
-- (h) the Principal Environment Judge:
-- (i) any other District Court Judge (including a Family Court Judge, a Youth Court Judge, an Environment Judge, and an alternate Environment Judge):
-- (j) the Chief Judge of the Maori Land Court:
-- (k) the Deputy Chief Judge of the Maori Land Court:
-- (l) any other Judge of the Maori Land Court:
-- (m) any Judge of the Court Martial Appeal Court:
-- (n) any Associate Judge of the High Court:
-- (o) any member of the Waitangi Tribunal:
-- (p) any Environment Commissioner:
-- (q) any officer, specified in regulations made under [section 36](#DLM43452), who presides over a body declared to be a body to which this Act applies by regulations made under section 36
+- (a) a Judge, including an Associate Judge, or member of any court or tribunal specified in [section 3](#DLM43407):
+- (b) a person who presides over, or is a member of, a body for the time being declared by regulations to be a court or tribunal for the purposes of this Act
 
 **Minister** means the Minister of the Crown who is for the time being responsible for the administration of this Act, under the authority of any warrant or with the authority of the Prime Minister
 
@@ -102,26 +95,38 @@ In this Act, unless the context otherwise requires,—
 - (d) a registrar or deputy registrar of a court:
 - (e) a coroner:
 - (f) the Principal Disputes Referee, or a referee, holding office under the [Disputes Tribunal Act 1988](../1988/110-disputes-tribunals-act-1988.md#DLM133281):
-- (g) the Principal Tenancy Adjudicator, or a tenancy adjudicator, holding office under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277)
+- (g) the Principal Tenancy Adjudicator, or a tenancy adjudicator, holding office under the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277):
+- (h) a member of a body described in [section 3(5)(l)](#DLM43407)
 
 **scanner search** means a search of a person or of property by means of equipment that does not require the touching of the person or the property
 
 **specified offence**—
 
-- (a) means an offence under any of—
-  - (i) [sections 87](../1961/43-crimes-act-1961.md#DLM328561), [121](../1961/43-crimes-act-1961.md#DLM329019), [167 to 177](../1961/43-crimes-act-1961.md#DLM329311), [188 to 194](../1961/43-crimes-act-1961.md#DLM329371), [196 to 199](../1961/43-crimes-act-1961.md#DLM329385), [202A](../1961/43-crimes-act-1961.md#DLM329710), [202C](../1961/43-crimes-act-1961.md#DLM329725), [305](../1961/43-crimes-act-1961.md#DLM330782), or [306](../1961/43-crimes-act-1961.md#DLM330785) of the Crimes Act 1961; or
-  - (ii) [sections 9](../1981/113-summary-offences-act-1981.md#DLM53528), [13](../1981/113-summary-offences-act-1981.md#DLM53543), or [13A](../1981/113-summary-offences-act-1981.md#DLM53545) of the Summary Offences Act 1981; or
-  - (iii) [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; and
-- (b) includes an attempt to commit an offence specified in paragraph (a).
+- (a) means—
+  - (i) an offence under any of—
+    - (A) [sections 87](../1961/43-crimes-act-1961.md#DLM328561), [121](../1961/43-crimes-act-1961.md#DLM329019), [167](../1961/43-crimes-act-1961.md#DLM329311), [168](../1961/43-crimes-act-1961.md#DLM329312), [171 to 177](../1961/43-crimes-act-1961.md#DLM329319), [188 to 194](../1961/43-crimes-act-1961.md#DLM329371), [196 to 199](../1961/43-crimes-act-1961.md#DLM329385), [202A](../1961/43-crimes-act-1961.md#DLM329710), [202C](../1961/43-crimes-act-1961.md#DLM329725), and [306](../1961/43-crimes-act-1961.md#DLM330785) of the Crimes Act 1961; and
+    - (B) [sections 3](../1981/113-summary-offences-act-1981.md#DLM53398), [9](../1981/113-summary-offences-act-1981.md#DLM53528), [11](../1981/113-summary-offences-act-1981.md#DLM53538), [11A](../1981/113-summary-offences-act-1981.md#DLM1405201), [11B](../1981/113-summary-offences-act-1981.md#DLM1405202), [13](../1981/113-summary-offences-act-1981.md#DLM53543), and [13A](../1981/113-summary-offences-act-1981.md#DLM53545) of the Summary Offences Act 1981; and
+    - (C) [sections 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) and [46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983; and
+    - (D) [sections 7](../1975/116-misuse-of-drugs-act-1975.md#DLM436239) and [13](../1975/116-misuse-of-drugs-act-1975.md#DLM436407) of the Misuse of Drugs Act 1975; and
+  - (ii) any other offence committed within a court that a court security officer believes on reasonable grounds—
+    - (A) threatens the safety or security of another person or that person’s property; or
+    - (B) may cause serious damage to the court; and
+- (b) includes an attempt to commit an offence specified in paragraph (a)
+
+**tribunal** means a body that—
+
+- (a) exercises judicial or quasi-judicial functions; and
+- (b) is, for the time being, designated by regulations as a tribunal for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 2 **department**: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 2 **Judge** paragraph (aa): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
-- Section 2 **Judge** paragraph (m): substituted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 2 **Judge** paragraph (n): amended, on 20 May 2004, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md) of the Judicature Amendment Act 2004 (2004 No 45).
+- Section 2 **Judge**: replaced, on 14 November 2018, by [section 5(1)](../2018/50-courts-matters-act-2018.md#DLM7371542) of the Courts Matters Act 2018 (2018 No 50).
 - Section 2 **Police officer**: amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2 **presiding judicial officer** paragraph (f): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 2 **presiding judicial officer** paragraph (h): inserted, on 14 November 2018, by [section 5(2)](../2018/50-courts-matters-act-2018.md#DLM7371542) of the Courts Matters Act 2018 (2018 No 50).
+- Section 2 **specified offence**: replaced, on 14 November 2018, by [section 5(3)](../2018/50-courts-matters-act-2018.md#DLM7371542) of the Courts Matters Act 2018 (2018 No 50).
+- Section 2 **tribunal**: inserted, on 14 November 2018, by [section 5(4)](../2018/50-courts-matters-act-2018.md#DLM7371542) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -137,21 +142,25 @@ In this Act, unless the context otherwise requires,—
 (2) In this Act, **courtroom** means the place in which proceedings before a body listed in subsection (5) are heard, subject to the following:
 
 - (a) if the place is usually a place in which such proceedings are heard, it is a courtroom whether or not such proceedings are being heard:
-- (b) if the place is not usually a place in which such proceedings are heard, it is a courtroom only on a day when such proceedings are scheduled to be heard, before the proceedings are heard and while they are being heard.
+- (b) if the place is not usually a place in which such proceedings are heard, it is a courtroom only on a day when such proceedings are scheduled to be heard, before the proceedings are heard, while they are being heard, and shortly after they finish being heard.
 
 (3) For the purposes of subsection (1)(a), the area is—
 
 - (a) each courtroom of each of the bodies listed in subsection (5); and
 - (b) if the courtroom is located in a building,—
   - (i) that part of the building associated with the servicing of the courtroom, including, for example, a foyer or a waiting area; and
+  - (ia) every other part of the building (including any cells) that is being used for services relating to the court; and
   - (ii) the grounds immediately adjacent to the building and either belonging to the building or servicing the building; and
+  - (iia) if the building is adjacent to a road, any footpath or other area between the building and the road; and
   - (iii) any car parking area in the building or in the grounds.
 
 (4) For the purposes of subsection (1)(b), the area is—
 
-- (a) each set of Judge's chambers of each of the bodies listed in subsection (5)(a) to (h); and
+- (a) each set of Judge's chambers of each of the bodies listed in subsection (5)(aa) to (h); and
 - (b) that part of the building in which each set of Judge's chambers is located that is associated with the servicing of the Judge's chambers, including, for example, a foyer or a waiting area; and
+- (ba) any other part of the building (including any cells) that is used for services relating to judicial or quasi-judicial functions; and
 - (c) the grounds immediately adjacent to the building and either belonging to the building or servicing the building; and
+- (ca) if the building is adjacent to a road, any footpath or other area between the building and the road; and
 - (d) any car parking area in the building or in the grounds.
 
 (5) The bodies are—
@@ -165,21 +174,30 @@ In this Act, unless the context otherwise requires,—
   - (ii) the Family Court:
   - (iii) the Youth Court:
 - (e) the Environment Court:
+- (ea) the Employment Court:
 - (f) the Maori Appellate Court:
 - (g) the Maori Land Court:
 - (h) the Court Martial Appeal Court:
 - (i) the Waitangi Tribunal:
 - (j) the Tenancy Tribunal:
 - (k) a coroner:
-- (l) every court or tribunal declared by regulations made under [section 36](#DLM43452) to be a body to which this Act applies:
+- (l) every court, tribunal, and other constituted dispute-resolution body that conducts proceedings in a building that also accommodates a court or tribunal listed in this subsection or is designated by regulations as a court or tribunal to which this Act applies:
 - (m) every place described in regulations made under [section 36](#DLM43452), and declared by the regulations to be a body to which this Act applies, for the period specified in the regulations.
 
 <details><summary>Amendment history</summary>
 
+- Section 3(2)(b): amended, on 14 November 2018, by [section 6(1)](../2018/50-courts-matters-act-2018.md#DLM7371551) of the Courts Matters Act 2018 (2018 No 50).
+- Section 3(3)(b)(ia): inserted, on 14 November 2018, by [section 6(2)](../2018/50-courts-matters-act-2018.md#DLM7371551) of the Courts Matters Act 2018 (2018 No 50).
+- Section 3(3)(b)(iia): inserted, on 14 November 2018, by [section 6(3)](../2018/50-courts-matters-act-2018.md#DLM7371551) of the Courts Matters Act 2018 (2018 No 50).
+- Section 3(4)(a): amended, on 14 November 2018, by [section 6(4)](../2018/50-courts-matters-act-2018.md#DLM7371551) of the Courts Matters Act 2018 (2018 No 50).
+- Section 3(4)(ba): inserted, on 14 November 2018, by [section 6(5)](../2018/50-courts-matters-act-2018.md#DLM7371551) of the Courts Matters Act 2018 (2018 No 50).
+- Section 3(4)(ca): inserted, on 14 November 2018, by [section 6(6)](../2018/50-courts-matters-act-2018.md#DLM7371551) of the Courts Matters Act 2018 (2018 No 50).
 - Section 3(5)(aa): inserted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 3(5)(c): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 3(5)(d): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 3(5)(ea): inserted, on 14 November 2018, by [section 6(7)](../2018/50-courts-matters-act-2018.md#DLM7371551) of the Courts Matters Act 2018 (2018 No 50).
 - Section 3(5)(h): substituted, on 1 July 2009, by [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 3(5)(l): replaced, on 14 November 2018, by [section 6(8)](../2018/50-courts-matters-act-2018.md#DLM7371551) of the Courts Matters Act 2018 (2018 No 50).
 
 </details>
 
@@ -351,6 +369,31 @@ The chief executive may agree to an extension of the term of a court security co
 
 (6) [Sections 24 to 29](#DLM43434) set out limits on the powers in this section.
 
+(7) This section is subject to [section 15A](#LMS134364).
+
+<details><summary>Amendment history</summary>
+
+- Section 15(7): inserted, on 14 November 2018, by [section 8](../2018/50-courts-matters-act-2018.md#DLM7371555) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
+<a id="LMS134364"></a>
+
+#### 15A Removal or disposal of alcohol
+
+(1) A court security officer may—
+
+- (a) require a person who brings alcohol into a court to remove it from the court:
+- (b) seize and dispose of the alcohol if the person who is required to remove it refuses or fails to do so promptly.
+
+(2) [Sections 24 to 29](#DLM43434) set out limits on the powers in subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 14 November 2018, by [section 9](../2018/50-courts-matters-act-2018.md#DLM7371556) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
+
 <a id="DLM43425"></a>
 
 #### 16 Power to seize detected items
@@ -381,7 +424,18 @@ The chief executive may agree to an extension of the term of a court security co
 
 (4) A court security officer may deny entry to, or remove, a person who does not comply with a request under subsection (2).
 
+(4A) If a person has left an item with a court security officer in compliance with a request under subsection (2),—
+
+- (a) the person may claim the item when leaving the court or at any time within 10 working days of leaving the item; and
+- (b) a court security officer may dispose of the item if it has not been claimed within 10 working days.
+
 (5) [Sections 24 to 29](#DLM43434) set out limits on the powers in this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(4A): inserted, on 14 November 2018, by [section 11](../2018/50-courts-matters-act-2018.md#DLM7371558) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 <a id="DLM43427"></a>
 
@@ -666,12 +720,19 @@ Every Police officer has and may exercise all or any of the powers and duties gi
 
 #### 35 Powers of other persons not affected
 
-(1) The powers in this Act are in addition to, and do not derogate from, any other powers given to or possessed by any court, judge, or person relating to—
+(1) The powers in this Act are in addition to, and do not derogate from, any other powers given to or possessed by any court, Judge or other presiding judicial officer, or person relating to—
 
 - (a) the conduct of proceedings in a courtroom or the regulation of the conduct of persons in a courtroom; or
 - (b) the maintenance of security elsewhere in a court.
 
-(2) Nothing in this Act affects any other power of a court or tribunal in relation to contempt of court or of a tribunal or any other similar power.
+(2) Nothing in this Act affects any other power of a court in relation to contempt of court or any other similar power.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 14 November 2018, by [section 25(1)](../2018/50-courts-matters-act-2018.md#DLM7371575) of the Courts Matters Act 2018 (2018 No 50).
+- Section 35(2): amended, on 14 November 2018, by [section 25(2)](../2018/50-courts-matters-act-2018.md#DLM7371575) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 ### Regulations
 
@@ -682,10 +743,17 @@ Every Police officer has and may exercise all or any of the powers and duties gi
 The Governor-General may, from time to time, by Order in Council, make regulations—
 
 - (a) declaring a specified court or tribunal to be a body to which this Act applies:
-- (b) specifying the title of the officer who presides over a body declared under paragraph (a) to be a body to which this Act applies:
+- (b) *\[Repealed\]*
 - (c) declaring any place described in the regulations to be a body to which this Act applies, either generally or for a specified period:
 - (d) defining precisely the boundaries of a body to which this Act applies:
-- (e) prescribing individual persons, or classes of persons, to whom [sections 12 to 23](#DLM43421) do not apply.
+- (e) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 36(b): repealed, on 14 November 2018, by [section 26](../2018/50-courts-matters-act-2018.md#DLM7371576) of the Courts Matters Act 2018 (2018 No 50).
+- Section 36(e): repealed, on 14 November 2018, by [section 26](../2018/50-courts-matters-act-2018.md#DLM7371576) of the Courts Matters Act 2018 (2018 No 50).
+
+</details>
 
 **Reprints notes**
 
@@ -703,6 +771,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Courts Matters Act 2018 (2018 No 50): [Part 1](../2018/50-courts-matters-act-2018.md#DLM7371538)
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -716,8 +786,6 @@ Policing Act 2008 (2008 No 72): [section 116(a)(vii)](../2008/72-policing-act-20
 Court Martial Appeals Amendment Act 2007 (2007 No 99): [section 35](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001866)
 
 Corrections Act 2004 (2004 No 50): [section 206](../2004/50-corrections-act-2004.md#DLM297136)
-
-Judicature Amendment Act 2004 (2004 No 45): [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/45-judicature-amendment-act-2004.md)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
